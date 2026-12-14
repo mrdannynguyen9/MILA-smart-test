@@ -1,0 +1,436 @@
+{
+  "id": "day13",
+  "programId": "naplan-y3-full",
+  "order": 13,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Numeracy Full Test 4",
+  "blurb": "Pack your bags: today’s maths visits markets, campsites and museums!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **five hundred and twelve**?",
+      "choices": [
+        "5012",
+        "521",
+        "512",
+        "5120"
+      ],
+      "answer": 2,
+      "explanation": "Five hundred is 500 and twelve is 12, so the number is 512."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "What is 70 − 30?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "7 tens take away 3 tens leaves 4 tens, which is 40."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "The signs at the bike track have this shape. What is the shape called?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='178.5,132.5 132.5,178.5 67.5,178.5 21.5,132.5 21.5,67.5 67.5,21.5 132.5,21.5 178.5,67.5' fill='#E5484D' stroke='#1F2937' stroke-width='3' stroke-linejoin='round'/><text x='100' y='113' font-size='36' text-anchor='middle' fill='white' font-weight='bold'>STOP</text></svg>",
+      "choices": [
+        "octagon",
+        "hexagon",
+        "pentagon",
+        "circle"
+      ],
+      "answer": 0,
+      "explanation": "The shape has 8 straight sides. A shape with 8 sides is an octagon."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "The campers eat breakfast at the time on this clock. What time is it?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2937' stroke-width='5'/><line x1='110' y1='15' x2='110' y2='25' stroke='#1F2937' stroke-width='3'/><line x1='119.9' y1='15.5' x2='119.4' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='17.1' x2='128.7' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='19.6' x2='137.8' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='148.6' y1='23.2' x2='146.6' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='27.7' x2='152.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='165.8' y1='33.1' x2='162.9' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='39.4' x2='170.2' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='46.4' x2='176.9' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='186.9' y1='54.2' x2='182.8' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='62.5' x2='183.6' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='196.8' y1='71.4' x2='192.2' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='80.6' x2='195.6' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='90.2' x2='198' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='204.5' y1='100.1' x2='199.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='205' y1='110' x2='195' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='204.5' y1='119.9' x2='199.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='129.8' x2='198' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='139.4' x2='195.6' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='196.8' y1='148.6' x2='192.2' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='157.5' x2='183.6' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='186.9' y1='165.8' x2='182.8' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='173.6' x2='176.9' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='180.6' x2='170.2' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='165.8' y1='186.9' x2='162.9' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='192.3' x2='152.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='148.6' y1='196.8' x2='146.6' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='200.4' x2='137.8' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='202.9' x2='128.7' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='119.9' y1='204.5' x2='119.4' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='205' x2='110' y2='195' stroke='#1F2937' stroke-width='3'/><line x1='100.1' y1='204.5' x2='100.6' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='202.9' x2='91.3' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='200.4' x2='82.2' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='71.4' y1='196.8' x2='73.4' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='192.3' x2='67.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='54.2' y1='186.9' x2='57.1' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='180.6' x2='49.8' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='173.6' x2='43.1' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='33.1' y1='165.8' x2='37.2' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='157.5' x2='36.4' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='23.2' y1='148.6' x2='27.8' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='139.4' x2='24.4' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='129.8' x2='22' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='15.5' y1='119.9' x2='20.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='15' y1='110' x2='25' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='15.5' y1='100.1' x2='20.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='90.2' x2='22' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='80.6' x2='24.4' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='23.2' y1='71.4' x2='27.8' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='62.5' x2='36.4' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='33.1' y1='54.2' x2='37.2' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='46.4' x2='43.1' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='39.4' x2='49.8' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='54.2' y1='33.1' x2='57.1' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='27.7' x2='67.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='71.4' y1='23.2' x2='73.4' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='19.6' x2='82.2' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='17.1' x2='91.3' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='100.1' y1='15.5' x2='100.6' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><text x='146' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='172.4' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='182' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='172.4' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><text x='146' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='110' y='189' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>6</text><text x='74' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>7</text><text x='47.6' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>8</text><text x='38' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>9</text><text x='47.6' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>10</text><text x='74' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>11</text><text x='110' y='45' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>12</text><line x1='110' y1='110' x2='74.6' y2='145.4' stroke='#1F2937' stroke-width='8' stroke-linecap='round'/><line x1='110' y1='110' x2='110' y2='192' stroke='#3B6FF0' stroke-width='4.5' stroke-linecap='round'/><circle cx='110' cy='110' r='7' fill='#1F2937'/></svg>",
+      "choices": [
+        "7 o’clock",
+        "half past 6",
+        "quarter past 7",
+        "half past 7"
+      ],
+      "answer": 3,
+      "explanation": "The long hand points to 6, so it is half past. The short hand is between 7 and 8, so it is half past 7."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Ruby takes these coins to the market. How much money does she have?",
+      "prefix": "$",
+      "image": "<svg viewBox='0 0 269 86' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='31' cy='43' r='21' fill='#E8B931' stroke='#1F2937' stroke-width='2'/><circle cx='31' cy='43' r='17' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='31' y='48.2' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>$2</text><circle cx='90' cy='43' r='26' fill='#E8B931' stroke='#1F2937' stroke-width='2'/><circle cx='90' cy='43' r='22' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='90' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>$1</text><polygon points='187,50.8 179.2,64.2 165.8,72 150.2,72 136.8,64.2 129,50.8 129,35.2 136.8,21.8 150.2,14 165.8,14 179.2,21.8 187,35.2' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='158' cy='43' r='26' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='158' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>50c</text><circle cx='228.5' cy='43' r='28.5' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='228.5' cy='43' r='24.5' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='228.5' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>20c</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "3.70",
+        "3.7"
+      ],
+      "explanation": "$2 + $1 = $3. Then 50c + 20c = 70c. That makes $3.70."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number comes next? **6, 16, 26, 36, __**",
+      "inputMode": "numeric",
+      "answer": [
+        "46"
+      ],
+      "explanation": "The pattern adds 10 each time. 36 + 10 = 46."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.data",
+      "prompt": "The picture graph shows the books Class 3 borrowed from the library. Which kind of book was borrowed the **least**?",
+      "image": "<svg viewBox='0 0 388 278' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='194' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Library books borrowed</text><rect x='10' y='38' width='110' height='46' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><rect x='120' y='38' width='258' height='46' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='65' y='66' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Animals</text><rect x='133' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='138' y1='48' x2='138' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='167' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='172' y1='48' x2='172' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='201' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='206' y1='48' x2='206' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='235' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='240' y1='48' x2='240' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='269' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='274' y1='48' x2='274' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='303' y='48' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='308' y1='48' x2='308' y2='76' stroke='#1F2937' stroke-width='1.5'/><rect x='10' y='84' width='110' height='46' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><rect x='120' y='84' width='258' height='46' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='65' y='112' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Sport</text><rect x='133' y='94' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='138' y1='94' x2='138' y2='122' stroke='#1F2937' stroke-width='1.5'/><rect x='167' y='94' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='172' y1='94' x2='172' y2='122' stroke='#1F2937' stroke-width='1.5'/><rect x='201' y='94' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='206' y1='94' x2='206' y2='122' stroke='#1F2937' stroke-width='1.5'/><rect x='235' y='94' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='240' y1='94' x2='240' y2='122' stroke='#1F2937' stroke-width='1.5'/><rect x='10' y='130' width='110' height='46' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><rect x='120' y='130' width='258' height='46' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='65' y='158' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Space</text><rect x='133' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='138' y1='140' x2='138' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='167' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='172' y1='140' x2='172' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='201' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='206' y1='140' x2='206' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='235' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='240' y1='140' x2='240' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='269' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='274' y1='140' x2='274' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='303' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='308' y1='140' x2='308' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='337' y='140' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='342' y1='140' x2='342' y2='168' stroke='#1F2937' stroke-width='1.5'/><rect x='10' y='176' width='110' height='46' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><rect x='120' y='176' width='258' height='46' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='65' y='204' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Jokes</text><rect x='133' y='186' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='138' y1='186' x2='138' y2='214' stroke='#1F2937' stroke-width='1.5'/><rect x='167' y='186' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='172' y1='186' x2='172' y2='214' stroke='#1F2937' stroke-width='1.5'/><rect x='201' y='186' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='206' y1='186' x2='206' y2='214' stroke='#1F2937' stroke-width='1.5'/><rect x='119' y='238' width='22' height='28' rx='2' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><line x1='124' y1='238' x2='124' y2='266' stroke='#1F2937' stroke-width='1.5'/><text x='154' y='256' font-size='15' text-anchor='start' fill='#1F2937' font-weight='bold'>= 1 book</text></svg>",
+      "choices": [
+        "Animals",
+        "Jokes",
+        "Sport",
+        "Space"
+      ],
+      "answer": 1,
+      "explanation": "Jokes has only 3 books. That is fewer than every other kind."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "At the market, eggs come in boxes of **5**. Dad buys **3** boxes. How many eggs is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "3 groups of 5 is 5 + 5 + 5 = 15."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Grandma cut a pie into equal pieces. The orange part has been eaten. What fraction of the pie has been eaten?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 100 100 L 100 15 A 85 85 0 0 1 173.6 142.5 Z' fill='#F59E0B' stroke='#1F2937' stroke-width='2.5'/><path d='M 100 100 L 173.6 142.5 A 85 85 0 0 1 26.4 142.5 Z' fill='#FEF3C7' stroke='#1F2937' stroke-width='2.5'/><path d='M 100 100 L 26.4 142.5 A 85 85 0 0 1 100 15 Z' fill='#FEF3C7' stroke='#1F2937' stroke-width='2.5'/></svg>",
+      "choices": [
+        "one half",
+        "one quarter",
+        "one third",
+        "two thirds"
+      ],
+      "answer": 2,
+      "explanation": "The pie has 3 equal pieces and 1 is orange. That is one third."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "Which unit would you use to measure how much water a camping bucket holds?",
+      "choices": [
+        "metres",
+        "litres",
+        "kilograms",
+        "centimetres"
+      ],
+      "answer": 1,
+      "explanation": "Litres measure how much liquid something holds."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "A jar of pencils has 9 green pencils and 1 yellow pencil. Mia takes one pencil without looking. How likely is it that she takes a **green** pencil?",
+      "choices": [
+        "certain",
+        "likely",
+        "unlikely",
+        "impossible"
+      ],
+      "answer": 1,
+      "explanation": "Almost all the pencils are green, so taking a green one is likely, but not certain."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "num.place-value",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "1089",
+        "1098",
+        "1809",
+        "1890"
+      ],
+      "explanation": "They all have 1 thousand. Compare the hundreds, then the tens: 1089, 1098, 1809, 1890."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "At the market, Lena sold **47** apples in the morning and **36** apples in the afternoon. How many apples did she sell altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "83"
+      ],
+      "explanation": "40 + 30 = 70 and 7 + 6 = 13. Then 70 + 13 = 83."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "The library closes at the time on this clock. What time is it?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2937' stroke-width='5'/><line x1='110' y1='15' x2='110' y2='25' stroke='#1F2937' stroke-width='3'/><line x1='119.9' y1='15.5' x2='119.4' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='17.1' x2='128.7' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='19.6' x2='137.8' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='148.6' y1='23.2' x2='146.6' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='27.7' x2='152.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='165.8' y1='33.1' x2='162.9' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='39.4' x2='170.2' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='46.4' x2='176.9' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='186.9' y1='54.2' x2='182.8' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='62.5' x2='183.6' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='196.8' y1='71.4' x2='192.2' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='80.6' x2='195.6' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='90.2' x2='198' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='204.5' y1='100.1' x2='199.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='205' y1='110' x2='195' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='204.5' y1='119.9' x2='199.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='129.8' x2='198' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='139.4' x2='195.6' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='196.8' y1='148.6' x2='192.2' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='157.5' x2='183.6' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='186.9' y1='165.8' x2='182.8' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='173.6' x2='176.9' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='180.6' x2='170.2' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='165.8' y1='186.9' x2='162.9' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='192.3' x2='152.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='148.6' y1='196.8' x2='146.6' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='200.4' x2='137.8' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='202.9' x2='128.7' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='119.9' y1='204.5' x2='119.4' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='205' x2='110' y2='195' stroke='#1F2937' stroke-width='3'/><line x1='100.1' y1='204.5' x2='100.6' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='202.9' x2='91.3' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='200.4' x2='82.2' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='71.4' y1='196.8' x2='73.4' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='192.3' x2='67.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='54.2' y1='186.9' x2='57.1' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='180.6' x2='49.8' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='173.6' x2='43.1' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='33.1' y1='165.8' x2='37.2' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='157.5' x2='36.4' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='23.2' y1='148.6' x2='27.8' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='139.4' x2='24.4' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='129.8' x2='22' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='15.5' y1='119.9' x2='20.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='15' y1='110' x2='25' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='15.5' y1='100.1' x2='20.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='90.2' x2='22' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='80.6' x2='24.4' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='23.2' y1='71.4' x2='27.8' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='62.5' x2='36.4' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='33.1' y1='54.2' x2='37.2' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='46.4' x2='43.1' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='39.4' x2='49.8' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='54.2' y1='33.1' x2='57.1' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='27.7' x2='67.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='71.4' y1='23.2' x2='73.4' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='19.6' x2='82.2' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='17.1' x2='91.3' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='100.1' y1='15.5' x2='100.6' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><text x='146' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='172.4' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='182' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='172.4' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><text x='146' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='110' y='189' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>6</text><text x='74' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>7</text><text x='47.6' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>8</text><text x='38' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>9</text><text x='47.6' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>10</text><text x='74' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>11</text><text x='110' y='45' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>12</text><line x1='110' y1='110' x2='159.6' y2='103.5' stroke='#1F2937' stroke-width='8' stroke-linecap='round'/><line x1='110' y1='110' x2='28' y2='110' stroke='#3B6FF0' stroke-width='4.5' stroke-linecap='round'/><circle cx='110' cy='110' r='7' fill='#1F2937'/></svg>",
+      "choices": [
+        "quarter past 3",
+        "quarter to 3",
+        "quarter to 2",
+        "half past 2"
+      ],
+      "answer": 1,
+      "explanation": "The long hand points to 9, so it is quarter to. The short hand is nearly at 3, so it is quarter to 3."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "A tin of tomatoes for cooking is shaped like a **cylinder**. How many **flat faces** does a cylinder have?",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "A cylinder has a flat circle at the top and another at the bottom. That is 2 flat faces."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "The graph shows how many bikes were ridden at the bike track each day. How many **more** bikes were ridden on Friday than on Tuesday?",
+      "image": "<svg viewBox='0 0 400 275' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Bikes at the bike track</text><text x='54' y='239.9' font-size='14' text-anchor='end' fill='#1F2937'>0</text><line x1='62' y1='221.4' x2='385' y2='221.4' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='207.9' x2='385' y2='207.9' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='212.8' font-size='14' text-anchor='end' fill='#1F2937'>2</text><line x1='62' y1='194.3' x2='385' y2='194.3' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='180.7' x2='385' y2='180.7' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='185.6' font-size='14' text-anchor='end' fill='#1F2937'>4</text><line x1='62' y1='167.1' x2='385' y2='167.1' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='153.6' x2='385' y2='153.6' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='158.5' font-size='14' text-anchor='end' fill='#1F2937'>6</text><line x1='62' y1='140' x2='385' y2='140' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='126.4' x2='385' y2='126.4' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='131.3' font-size='14' text-anchor='end' fill='#1F2937'>8</text><line x1='62' y1='112.9' x2='385' y2='112.9' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='99.3' x2='385' y2='99.3' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='104.2' font-size='14' text-anchor='end' fill='#1F2937'>10</text><line x1='62' y1='85.7' x2='385' y2='85.7' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='72.1' x2='385' y2='72.1' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='77' font-size='14' text-anchor='end' fill='#1F2937'>12</text><line x1='62' y1='58.6' x2='385' y2='58.6' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='45' x2='385' y2='45' stroke='#E5E7EB' stroke-width='1.2'/><text x='54' y='49.9' font-size='14' text-anchor='end' fill='#1F2937'>14</text><rect x='74.9' y='126.4' width='38.8' height='108.6' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='94.3' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Mon</text><rect x='139.5' y='167.1' width='38.8' height='67.9' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='158.9' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Tue</text><rect x='204.1' y='99.3' width='38.8' height='135.7' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='223.5' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Wed</text><rect x='268.7' y='140' width='38.8' height='95' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='288.1' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Thu</text><rect x='333.3' y='72.1' width='38.8' height='162.9' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='352.7' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Fri</text><line x1='62' y1='235' x2='385' y2='235' stroke='#1F2937' stroke-width='2'/><line x1='62' y1='40' x2='62' y2='235' stroke='#1F2937' stroke-width='2'/><text x='18' y='140' font-size='14' text-anchor='middle' fill='#1F2937' transform='rotate(-90 18 140)'>Number of bikes</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Friday had 12 bikes and Tuesday had 5. 12 − 5 = 7."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "**28** sausages are shared equally between **4** tents at camp. How many sausages does each tent get?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "28 shared into 4 equal groups is 7 each, because 4 × 7 = 28."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "At the museum shop, a pencil costs **$1.20** and a badge costs **$2.45**. How much do they cost together?",
+      "prefix": "$",
+      "inputMode": "numeric",
+      "answer": [
+        "3.65"
+      ],
+      "explanation": "$1 + $2 = $3, and 20c + 45c = 65c. Together that is $3.65."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "num.fractions",
+      "prompt": "There are **15** marshmallows. Jack toasts **one third** of them. How many marshmallows does he toast?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Split 15 into 3 equal groups: 5, 5 and 5. One third is 5."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number goes in the box? **23 + ☐ = 50**",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "From 23, add 7 to get 30, then 20 more to get 50. 7 + 20 = 27."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "How long is the piece of carrot?",
+      "image": "<svg viewBox='0 0 400 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='80' y='30' width='210' height='34' rx='6' fill='#F59E0B' stroke='#1F2937' stroke-width='2'/><rect x='10' y='90' width='380' height='50' fill='#FDF6E3' stroke='#1F2937' stroke-width='2'/><line x1='20' y1='90' x2='20' y2='108' stroke='#1F2937' stroke-width='2'/><text x='20' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>0</text><line x1='35' y1='90' x2='35' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='50' y1='90' x2='50' y2='108' stroke='#1F2937' stroke-width='2'/><text x='50' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>1</text><line x1='65' y1='90' x2='65' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='80' y1='90' x2='80' y2='108' stroke='#1F2937' stroke-width='2'/><text x='80' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>2</text><line x1='95' y1='90' x2='95' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='90' x2='110' y2='108' stroke='#1F2937' stroke-width='2'/><text x='110' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>3</text><line x1='125' y1='90' x2='125' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='140' y1='90' x2='140' y2='108' stroke='#1F2937' stroke-width='2'/><text x='140' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>4</text><line x1='155' y1='90' x2='155' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='170' y1='90' x2='170' y2='108' stroke='#1F2937' stroke-width='2'/><text x='170' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>5</text><line x1='185' y1='90' x2='185' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='200' y1='90' x2='200' y2='108' stroke='#1F2937' stroke-width='2'/><text x='200' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>6</text><line x1='215' y1='90' x2='215' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='230' y1='90' x2='230' y2='108' stroke='#1F2937' stroke-width='2'/><text x='230' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>7</text><line x1='245' y1='90' x2='245' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='260' y1='90' x2='260' y2='108' stroke='#1F2937' stroke-width='2'/><text x='260' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>8</text><line x1='275' y1='90' x2='275' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='290' y1='90' x2='290' y2='108' stroke='#1F2937' stroke-width='2'/><text x='290' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>9</text><line x1='305' y1='90' x2='305' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='320' y1='90' x2='320' y2='108' stroke='#1F2937' stroke-width='2'/><text x='320' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>10</text><line x1='335' y1='90' x2='335' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='350' y1='90' x2='350' y2='108' stroke='#1F2937' stroke-width='2'/><text x='350' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>11</text><line x1='365' y1='90' x2='365' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='380' y1='90' x2='380' y2='108' stroke='#1F2937' stroke-width='2'/><text x='380' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>12</text><text x='375' y='137' font-size='11' text-anchor='end' fill='#1F2937'>cm</text></svg>",
+      "choices": [
+        "9 cm",
+        "7 cm",
+        "2 cm",
+        "11 cm"
+      ],
+      "answer": 1,
+      "explanation": "The carrot starts at 2 and ends at 9. 9 − 2 = 7 cm."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Look at the map of the campsite. What is in square **B3**?",
+      "image": "<svg viewBox='0 0 292 292' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><text x='62' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>A</text><text x='126' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>B</text><text x='190' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>C</text><text x='254' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>D</text><text x='16' y='68' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='16' y='132' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='16' y='196' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='16' y='260' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><rect x='163' y='42' width='54' height='40' rx='6' fill='#93C5FD' stroke='#1F2937' stroke-width='1.2'/><text x='190' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Lake</text><rect x='227' y='42' width='54' height='40' rx='6' fill='#C4D4FA' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Boats</text><rect x='35' y='106' width='54' height='40' rx='6' fill='#FDE68A' stroke='#1F2937' stroke-width='1.2'/><text x='62' y='130.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Tents</text><rect x='99' y='170' width='54' height='40' rx='6' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='194.5' font-size='10.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Campfire</text><rect x='227' y='170' width='54' height='40' rx='6' fill='#E5E7EB' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Toilets</text><rect x='35' y='234' width='54' height='40' rx='6' fill='#D1D5DB' stroke='#1F2937' stroke-width='1.2'/><text x='62' y='251' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Car</text><text x='62' y='265' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>park</text><rect x='163' y='234' width='54' height='40' rx='6' fill='#BBF7D0' stroke='#1F2937' stroke-width='1.2'/><text x='190' y='251' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>Picnic</text><text x='190' y='265' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>tables</text></svg>",
+      "choices": [
+        "Tents",
+        "Toilets",
+        "Campfire",
+        "Picnic tables"
+      ],
+      "answer": 2,
+      "explanation": "Go across to column B, then down to row 3. The campfire is there."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Ava is at a city lookout facing **south**. She makes a **quarter turn anticlockwise**. Which way is she facing now?",
+      "choices": [
+        "east",
+        "west",
+        "north",
+        "south"
+      ],
+      "answer": 0,
+      "explanation": "Turning anticlockwise goes north, west, south, east. A quarter turn from south is east."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **100 more** than **4950**?",
+      "choices": [
+        "5050",
+        "4960",
+        "5950",
+        "4051"
+      ],
+      "answer": 0,
+      "explanation": "9 hundreds and 1 more hundred make 10 hundreds, which is 1 thousand. So 4950 becomes 5050."
+    },
+    {
+      "id": "q25",
+      "type": "input",
+      "skill": "num.time",
+      "prompt": "This is the calendar for October. The library has story time **every Tuesday**. How many story times are there in October?",
+      "image": "<svg viewBox='0 0 342 266' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='171' y='26' font-size='19' text-anchor='middle' fill='#1F2937' font-weight='bold'>October</text><rect x='10' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='33' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Sun</text><rect x='56' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='79' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Mon</text><rect x='102' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='125' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Tue</text><rect x='148' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='171' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Wed</text><rect x='194' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='217' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Thu</text><rect x='240' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='263' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Fri</text><rect x='286' y='40' width='46' height='36' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='309' y='63' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Sat</text><rect x='10' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='33' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>1</text><rect x='56' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='79' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>2</text><rect x='102' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='125' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>3</text><rect x='148' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='171' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>4</text><rect x='194' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='217' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>5</text><rect x='240' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='263' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>6</text><rect x='286' y='76' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='309' y='100' font-size='15' text-anchor='middle' fill='#1F2937'>7</text><rect x='10' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='33' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>8</text><rect x='56' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='79' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>9</text><rect x='102' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='125' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>10</text><rect x='148' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='171' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>11</text><rect x='194' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='217' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>12</text><rect x='240' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='263' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>13</text><rect x='286' y='112' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='309' y='136' font-size='15' text-anchor='middle' fill='#1F2937'>14</text><rect x='10' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='33' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>15</text><rect x='56' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='79' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>16</text><rect x='102' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='125' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>17</text><rect x='148' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='171' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>18</text><rect x='194' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='217' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>19</text><rect x='240' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='263' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>20</text><rect x='286' y='148' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='309' y='172' font-size='15' text-anchor='middle' fill='#1F2937'>21</text><rect x='10' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='33' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>22</text><rect x='56' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='79' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>23</text><rect x='102' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='125' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>24</text><rect x='148' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='171' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>25</text><rect x='194' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='217' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>26</text><rect x='240' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='263' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>27</text><rect x='286' y='184' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='309' y='208' font-size='15' text-anchor='middle' fill='#1F2937'>28</text><rect x='10' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='33' y='244' font-size='15' text-anchor='middle' fill='#1F2937'>29</text><rect x='56' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='79' y='244' font-size='15' text-anchor='middle' fill='#1F2937'>30</text><rect x='102' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><text x='125' y='244' font-size='15' text-anchor='middle' fill='#1F2937'>31</text><rect x='148' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><rect x='194' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><rect x='240' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/><rect x='286' y='220' width='46' height='36' fill='white' stroke='#1F2937' stroke-width='1.2'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The Tuesdays are 3, 10, 17, 24 and 31. That is 5 story times."
+    },
+    {
+      "id": "q26",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "This box of oats is a rectangular prism. How many **edges** does it have?",
+      "image": "<svg viewBox='0 0 240 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='40,70 150,70 150,230 40,230' fill='#FCA5A5' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='40,70 90,30 200,30 150,70' fill='#FECACA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='150,70 200,30 200,190 150,230' fill='#F87171' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><line x1='90' y1='30' x2='90' y2='190' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='190' x2='40' y2='230' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='190' x2='200' y2='190' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><text x='95' y='155' font-size='22' text-anchor='middle' fill='#1F2937' font-weight='bold'>OATS</text></svg>",
+      "choices": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "There are 4 edges on the top, 4 on the bottom and 4 going up the sides. That is 12."
+    },
+    {
+      "id": "q27",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "The city museum had **532** visitors on Saturday and **289** visitors on Sunday. How many **more** visitors came on Saturday?",
+      "inputMode": "numeric",
+      "answer": [
+        "243"
+      ],
+      "explanation": "532 − 289 = 243. Check: 289 + 243 = 532."
+    },
+    {
+      "id": "q28",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "A bike shop has **5** racks with **4** bikes on each rack. There are **3** more bikes by the door. Then the shop sells **6** bikes. How many bikes are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "5 × 4 = 20. 20 + 3 = 23. Then 23 − 6 = 17."
+    },
+    {
+      "id": "q29",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Here is the price list at a market stall. Nina buys **bread** and **jam**. She pays with a **$20** note. How much change does she get?",
+      "prefix": "$",
+      "image": "<svg viewBox='0 0 320 248' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='160' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Market stall</text><rect x='10' y='38' width='170' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Item</text><rect x='180' y='38' width='130' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Price</text><rect x='10' y='78' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>honey</text><rect x='180' y='78' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>$6.50</text><rect x='10' y='118' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>bread</text><rect x='180' y='118' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>$4.00</text><rect x='10' y='158' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>jam</text><rect x='180' y='158' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>$3.50</text><rect x='10' y='198' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>eggs</text><rect x='180' y='198' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>$5.00</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "12.50",
+        "12.5"
+      ],
+      "explanation": "Bread and jam cost $4.00 + $3.50 = $7.50. Then $20 − $7.50 = $12.50."
+    },
+    {
+      "id": "q30",
+      "type": "multi",
+      "skill": "num.data",
+      "prompt": "The table shows how many laps each child rode at the bike track. Choose the **two** children who **together** rode the same number of laps as Cal.",
+      "image": "<svg viewBox='0 0 300 288' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='150' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Laps of the bike track</text><rect x='10' y='38' width='150' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Child</text><rect x='160' y='38' width='130' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Laps</text><rect x='10' y='78' width='150' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>Ari</text><rect x='160' y='78' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>11</text><rect x='10' y='118' width='150' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>Bec</text><rect x='160' y='118' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>8</text><rect x='10' y='158' width='150' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>Cal</text><rect x='160' y='158' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>15</text><rect x='10' y='198' width='150' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>Dee</text><rect x='160' y='198' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>7</text><rect x='10' y='238' width='150' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='85' y='263.6' font-size='16' text-anchor='middle' fill='#1F2937'>Eli</text><rect x='160' y='238' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='225' y='263.6' font-size='16' text-anchor='middle' fill='#1F2937'>10</text></svg>",
+      "choices": [
+        "Ari",
+        "Bec",
+        "Dee",
+        "Eli"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "Cal rode 15 laps. Bec rode 8 and Dee rode 7, and 8 + 7 = 15."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "A museum tour starts at **10:35 am** and goes for **50 minutes**. What time does it finish?",
+      "choices": [
+        "11:25 am",
+        "11:35 am",
+        "11:15 am",
+        "12:25 pm"
+      ],
+      "answer": 0,
+      "explanation": "25 minutes takes you to 11:00. 25 more minutes makes 11:25 am."
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "At cooking class, Leo makes squares in a row with toothpicks. 1 square uses 4 toothpicks, 2 squares use 7 toothpicks and 3 squares use 10 toothpicks. How many toothpicks does he need for **5 squares**?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "Each new square adds 3 toothpicks: 4, 7, 10, 13, 16."
+    }
+  ]
+}

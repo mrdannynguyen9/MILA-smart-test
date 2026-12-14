@@ -1,0 +1,264 @@
+{
+  "id": "day07",
+  "programId": "naplan-y3",
+  "order": 7,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Sounds and Sentences",
+  "blurb": "Listen carefully, spell it out and fix those sentences!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "stay",
+      "sentence": "Can you stay for dinner?",
+      "answer": [
+        "stay"
+      ],
+      "explanation": "At the end of a word, the long 'a' sound is usually spelt 'ay'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "I packed a hat a towel, and a drink.",
+        "I packed, a hat a towel and a drink.",
+        "I packed a hat, a towel and a drink.",
+        "I packed a, hat, a towel and a drink."
+      ],
+      "answer": 2,
+      "explanation": "In a list, we put a comma between the things, and use 'and' before the last one."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the word that needs a capital letter.",
+      "sentence": "Last week my aunty flew to melbourne on a big plane.",
+      "answer": [
+        6
+      ],
+      "explanation": "Names of places, like Melbourne, start with a capital letter."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "beach",
+      "sentence": "We built a sandcastle at the beach.",
+      "answer": [
+        "beach"
+      ],
+      "explanation": "'Beach' uses 'ea' for the long 'e' sound and ends in 'ch'."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: The [[skool]] bell rang loudly. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "school"
+      ],
+      "explanation": "'School' is spelt with 'sch' at the start and 'oo' in the middle."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence? My brother ___ playing soccer right now.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "'My brother' is one person, and it is happening now, so we use 'is'."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "bright",
+      "sentence": "The sun is very bright today.",
+      "answer": [
+        "bright"
+      ],
+      "explanation": "'Bright' uses 'igh' for the long 'i' sound."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence? Tomorrow we ___ visit Grandma.",
+      "choices": [
+        "will",
+        "did",
+        "were",
+        "was"
+      ],
+      "answer": 0,
+      "explanation": "'Tomorrow' is in the future, so we use 'will'."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "snowing",
+      "sentence": "It was snowing on the mountain.",
+      "answer": [
+        "snowing"
+      ],
+      "explanation": "'Snowing' is 'snow' + 'ing'. 'Snow' uses 'ow' for the long 'o' sound."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence should end with an exclamation mark (!)?",
+      "choices": [
+        "Watch out, there is a snake",
+        "I have a blue pencil",
+        "Where do you live",
+        "My dog is called Max"
+      ],
+      "answer": 0,
+      "explanation": "An exclamation mark shows strong feeling, like a warning or a shout."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: She [[nows]] the answer to the question. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "knows"
+      ],
+      "explanation": "'Knows' starts with a silent 'k'."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence? Tom and I went to the park. ___ played on the swings.",
+      "choices": [
+        "We",
+        "Our",
+        "Us",
+        "Them"
+      ],
+      "answer": 0,
+      "explanation": "'Tom and I' are the ones playing, and that includes me, so we say 'We'."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "could",
+      "sentence": "I could hear the birds singing.",
+      "answer": [
+        "could"
+      ],
+      "explanation": "'Could' is a tricky word with a silent 'l'. It goes with 'would' and 'should'."
+    },
+    {
+      "id": "q14",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the verb (the doing word).",
+      "sentence": "The frog leapt into the cold pond.",
+      "answer": [
+        2
+      ],
+      "explanation": "'Leapt' is what the frog did, so it is the verb."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word correctly completes the sentence? I ___ find my shoes anywhere.",
+      "choices": [
+        "can't",
+        "cant",
+        "ca'nt",
+        "cann't"
+      ],
+      "answer": 0,
+      "explanation": "'Can't' is short for 'cannot'. The apostrophe goes where the letters 'no' were taken out."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "hopping",
+      "sentence": "The kangaroo was hopping across the paddock.",
+      "answer": [
+        "hopping"
+      ],
+      "explanation": "'Hop' has a short vowel, so we double the 'p' before adding 'ing'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: The [[flowa]] smells sweet. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "flower"
+      ],
+      "explanation": "'Flower' ends in 'er', not 'a'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence? Ella wore a jumper ___ it was cold.",
+      "choices": [
+        "because",
+        "unless",
+        "or",
+        "so"
+      ],
+      "answer": 0,
+      "explanation": "'Because' tells us why Ella wore a jumper."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "foxes",
+      "sentence": "Two foxes ran into the bush.",
+      "answer": [
+        "foxes"
+      ],
+      "explanation": "Words ending in 'x' add 'es' to mean more than one."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence? We went ___ the shops after school.",
+      "choices": [
+        "to",
+        "too",
+        "two",
+        "tow"
+      ],
+      "answer": 0,
+      "explanation": "'To' shows where we are going."
+    }
+  ]
+}

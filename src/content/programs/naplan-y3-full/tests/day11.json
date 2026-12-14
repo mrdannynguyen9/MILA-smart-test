@@ -1,0 +1,469 @@
+{
+  "id": "day11",
+  "programId": "naplan-y3-full",
+  "order": 11,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar Full Test 3",
+  "blurb": "Ready for more spelling and grammar? Take your time and you will do great!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "brain",
+      "sentence": "Your brain helps you think.",
+      "answer": [
+        "brain"
+      ],
+      "explanation": "The long a sound in brain is spelt ai: b-r-ai-n."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "Ella and i played at the park.",
+        "Ella and I played at the park.",
+        "ella and I played at the park.",
+        "Ella and I played at the Park."
+      ],
+      "answer": 1,
+      "explanation": "Names (Ella) and the word I always need capitals. \"park\" is not a name."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "glasses",
+      "sentence": "Grandma wears glasses to read.",
+      "answer": [
+        "glasses"
+      ],
+      "explanation": "Glass ends in ss, so we add -es to make more than one: glasses."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "Do you like pizza.",
+        "Do you like pizza?",
+        "Do you like pizza!",
+        "do you like pizza?"
+      ],
+      "answer": 1,
+      "explanation": "It asks a question, so it needs a question mark. It also starts with a capital letter."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "homework",
+      "sentence": "I finish my homework before dinner.",
+      "answer": [
+        "homework"
+      ],
+      "explanation": "Homework is a compound word: home + work."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe puppy [[beged]] for a treat.",
+      "answer": [
+        "begged"
+      ],
+      "explanation": "Beg has a short e and ends in one consonant, so we double the g before -ed: begged."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Choose the word that fits.\n\nRight now, my sister ___ her teeth.",
+      "choices": [
+        "brushed",
+        "will brush",
+        "is brushing",
+        "was brushing"
+      ],
+      "answer": 2,
+      "explanation": "\"Right now\" means it is happening at this moment, so we use \"is brushing\"."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "crowd",
+      "sentence": "A big crowd watched the footy.",
+      "answer": [
+        "crowd"
+      ],
+      "explanation": "The \"ow\" sound in crowd is spelt ow: c-r-ow-d."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which is the short way of writing **we will**?",
+      "choices": [
+        "well",
+        "we'll",
+        "wel'l",
+        "we'ill"
+      ],
+      "answer": 1,
+      "explanation": "The apostrophe takes the place of the missing letters wi: we'll."
+    },
+    {
+      "id": "q10",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the **adjective** (describing word) in this sentence.",
+      "sentence": "My uncle has a noisy parrot.",
+      "answer": [
+        4
+      ],
+      "explanation": "\"Noisy\" describes what the parrot is like, so it is an adjective."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "chopped",
+      "sentence": "Dad chopped the carrots for the soup.",
+      "answer": [
+        "chopped"
+      ],
+      "explanation": "Chop has a short o and ends in one consonant, so we double the p before -ed: chopped."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThank you for [[giveing]] me a present.",
+      "answer": [
+        "giving"
+      ],
+      "explanation": "Give ends in e. Drop the e before adding -ing: giving."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "field",
+      "sentence": "The cows are eating grass in the field.",
+      "answer": [
+        "field"
+      ],
+      "explanation": "The long e sound in field is spelt ie: f-ie-l-d."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Choose the word that fits.\n\nThe kids ___ playing tag when the bell rang.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Kids means more than one, and it happened in the past, so we use \"were\"."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "My favourite colours are red green, blue, and, yellow.",
+        "My favourite colours are red, green, blue and yellow.",
+        "My favourite, colours are red green blue and yellow.",
+        "My favourite colours are, red, green blue and yellow."
+      ],
+      "answer": 1,
+      "explanation": "Put a comma between each colour in the list, and \"and\" before the last one."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "honest",
+      "sentence": "Always be honest and tell the truth.",
+      "answer": [
+        "honest"
+      ],
+      "explanation": "Honest starts with a silent h: h-o-n-e-s-t."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe [[donkies]] carried bags up the hill.",
+      "answer": [
+        "donkeys"
+      ],
+      "explanation": "Donkey ends in ey (a vowel then y), so we just add s: donkeys."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Choose the correct word.\n\n___ going to love this game!",
+      "choices": [
+        "Your",
+        "You're",
+        "Yore",
+        "You"
+      ],
+      "answer": 1,
+      "explanation": "\"You're\" is short for \"you are\": You are going to love this game!"
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "daisies",
+      "sentence": "We made a chain of daisies.",
+      "answer": [
+        "daisies"
+      ],
+      "explanation": "Daisy ends in a consonant then y, so change the y to i and add -es: daisies."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word could replace the highlighted words?\n\n[[Mum and Dad]] went for a walk.",
+      "choices": [
+        "They",
+        "Them",
+        "He",
+        "Us"
+      ],
+      "answer": 0,
+      "explanation": "\"They\" can take the place of Mum and Dad at the start of the sentence."
+    },
+    {
+      "id": "q21",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "flour",
+      "sentence": "Mix the flour and the eggs together.",
+      "answer": [
+        "flour"
+      ],
+      "explanation": "Flour for baking is spelt our. A flower is a plant."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Choose the best joining word.\n\nI was very tired, ___ I went to bed early.",
+      "choices": [
+        "so",
+        "but",
+        "or",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "\"So\" shows what happened because I was tired: I went to bed early."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nA baby sheep is called a [[lam]].",
+      "answer": [
+        "lamb"
+      ],
+      "explanation": "Lamb ends with a silent b: l-a-m-b."
+    },
+    {
+      "id": "q24",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "cheerful",
+      "sentence": "Our teacher is always cheerful.",
+      "answer": [
+        "cheerful"
+      ],
+      "explanation": "Cheerful is cheer + the suffix -ful. The suffix -ful has only one l."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "choices": [
+        "\"It's my turn now, said Noah.\"",
+        "It's my turn \"now,\" said Noah.",
+        "\"It's my turn now,\" said Noah.",
+        "\"It's my turn now\" said, Noah."
+      ],
+      "answer": 2,
+      "explanation": "Speech marks go around only the words Noah said, with the comma inside them."
+    },
+    {
+      "id": "q26",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "collection",
+      "sentence": "My brother has a shell collection.",
+      "answer": [
+        "collection"
+      ],
+      "explanation": "The \"shun\" sound at the end of collection is spelt -tion. Collect has a double l."
+    },
+    {
+      "id": "q27",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "The hat belongs to Lily. Which sentence is correct?",
+      "choices": [
+        "Lilys hat blew away.",
+        "Lilys' hat blew away.",
+        "Lily's hat blew away.",
+        "Lily's hat's blew away."
+      ],
+      "answer": 2,
+      "explanation": "For one owner, add an apostrophe and s: Lily's hat."
+    },
+    {
+      "id": "q28",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "misplaced",
+      "sentence": "I misplaced my sunhat, so I could not play outside.",
+      "answer": [
+        "misplaced"
+      ],
+      "explanation": "Misplaced is mis + place + d. The prefix mis- means \"wrongly\"."
+    },
+    {
+      "id": "q29",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Which **two** words are verbs (doing words)?\n\nThe wombat dug a burrow and slept inside.",
+      "choices": [
+        "wombat",
+        "dug",
+        "burrow",
+        "slept",
+        "inside"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "\"Dug\" and \"slept\" are things the wombat did, so they are verbs."
+    },
+    {
+      "id": "q30",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "castle",
+      "sentence": "The king lived in a stone castle.",
+      "answer": [
+        "castle"
+      ],
+      "explanation": "Castle has a silent t: c-a-s-t-l-e."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which is the best way to join these two sentences?\n\nThe dog was wet. It had jumped in the pool.",
+      "choices": [
+        "The dog was wet but it had jumped in the pool.",
+        "The dog was wet, it had jumped in the pool.",
+        "The dog was wet so it had jumped in the pool.",
+        "The dog was wet because it had jumped in the pool."
+      ],
+      "answer": 3,
+      "explanation": "\"Because\" tells why the dog was wet: it had jumped in the pool."
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nCan you [[gess]] what is in the box?",
+      "answer": [
+        "guess"
+      ],
+      "explanation": "Guess has a silent u after the g: g-u-e-s-s."
+    },
+    {
+      "id": "q33",
+      "type": "tapword",
+      "skill": "conv.spelling",
+      "prompt": "Tap the word that is spelt **wrong**.",
+      "sentence": "We hung our coats on the hooks beside the dore.",
+      "answer": [
+        9
+      ],
+      "explanation": "Door is spelt with oo: d-o-o-r."
+    },
+    {
+      "id": "q34",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "machine",
+      "sentence": "The washing machine is very noisy.",
+      "answer": [
+        "machine"
+      ],
+      "explanation": "In machine, ch makes a \"sh\" sound: m-a-ch-i-n-e."
+    },
+    {
+      "id": "q35",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt correctly?",
+      "choices": [
+        "libary",
+        "liberry",
+        "library",
+        "librery"
+      ],
+      "answer": 2,
+      "explanation": "Library has two r sounds: li-brar-y. Say every part when you spell it."
+    },
+    {
+      "id": "q36",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe ball rolled into the [[midle]] of the road.",
+      "answer": [
+        "middle"
+      ],
+      "explanation": "Middle has a double d: m-i-d-d-l-e."
+    }
+  ]
+}

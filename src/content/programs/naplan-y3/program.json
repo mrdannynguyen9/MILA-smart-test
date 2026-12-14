@@ -1,0 +1,64 @@
+{
+  "id": "naplan-y3",
+  "title": "NAPLAN Year 3 Practice",
+  "shortTitle": "NAPLAN Y3",
+  "description": "30 days of practice for the Year 3 NAPLAN tests: Numeracy, Reading, Conventions of Language and Writing.",
+  "sections": [
+    { "id": "numeracy", "name": "Numeracy", "icon": "🔢", "color": "#3B6FF0", "readAloud": true },
+    { "id": "reading", "name": "Reading", "icon": "📖", "color": "#1E9E68" },
+    { "id": "conventions", "name": "Spelling & Grammar", "icon": "✏️", "color": "#E07B2E" },
+    { "id": "writing", "name": "Writing", "icon": "📝", "color": "#9A55D6" }
+  ],
+  "skills": {
+    "num.place-value": "Place value & numbers",
+    "num.add-sub": "Adding & subtracting",
+    "num.mult-div": "Groups, sharing & times tables",
+    "num.fractions": "Fractions",
+    "num.money": "Money",
+    "num.patterns": "Patterns & number sentences",
+    "num.time": "Time & calendars",
+    "num.measure": "Length, mass & capacity",
+    "num.shapes": "2D & 3D shapes",
+    "num.position": "Maps, position & turns",
+    "num.data": "Graphs & tables",
+    "num.chance": "Chance",
+
+    "read.literal": "Finding information",
+    "read.inference": "Working things out",
+    "read.vocab": "Word meanings",
+    "read.character": "Characters & feelings",
+    "read.main-idea": "Main idea",
+    "read.purpose": "Why the author wrote it",
+    "read.structure": "How texts are set out",
+
+    "conv.spelling": "Spelling",
+    "conv.capitals": "Capital letters",
+    "conv.end-punct": "Full stops, ? and !",
+    "conv.commas": "Commas",
+    "conv.apostrophes": "Apostrophes",
+    "conv.speech": "Speech marks",
+    "conv.word-types": "Nouns, verbs & adjectives",
+    "conv.tense": "Past, present & future",
+    "conv.agreement": "Matching words (is/are, was/were)",
+    "conv.pronouns": "Pronouns",
+    "conv.conjunctions": "Joining words",
+    "conv.word-choice": "Choosing the right word",
+    "conv.sentences": "Complete sentences",
+
+    "writing.narrative": "Story writing",
+    "writing.persuasive": "Persuasive writing"
+  },
+  "writingRubric": [
+    { "id": "audience", "name": "Audience", "max": 6, "description": "Orients, engages and affects the reader." },
+    { "id": "structure", "name": "Text structure", "max": 4, "description": "Organises the writing into a clear beginning, middle and end (story) or introduction, body and conclusion (persuasive)." },
+    { "id": "ideas", "name": "Ideas", "max": 5, "description": "Chooses, develops and builds on interesting ideas." },
+    { "id": "character", "name": "Character & setting", "max": 4, "genre": "narrative", "description": "Brings characters and places to life." },
+    { "id": "devices", "name": "Persuasive devices", "max": 4, "genre": "persuasive", "description": "Uses ways of convincing the reader (questions, strong words, reasons, facts)." },
+    { "id": "vocabulary", "name": "Vocabulary", "max": 5, "description": "Uses precise and interesting words." },
+    { "id": "cohesion", "name": "Cohesion", "max": 4, "description": "Links ideas so the writing flows (then, because, however, pronouns)." },
+    { "id": "paragraphing", "name": "Paragraphing", "max": 2, "description": "Groups ideas into paragraphs." },
+    { "id": "sentences", "name": "Sentence structure", "max": 6, "description": "Writes correct, varied sentences." },
+    { "id": "punctuation", "name": "Punctuation", "max": 5, "description": "Uses capitals, full stops and other punctuation correctly." },
+    { "id": "spelling", "name": "Spelling", "max": 6, "description": "Spells simple and harder words correctly." }
+  ]
+}

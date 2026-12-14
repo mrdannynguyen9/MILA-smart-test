@@ -1,0 +1,228 @@
+{
+  "id": "day01",
+  "programId": "naplan-y3",
+  "order": 1,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Numbers and Shapes",
+  "blurb": "Warm up your brain with numbers and shapes!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "What number has **3 hundreds**, **4 tens** and **2 ones**?",
+      "choices": [
+        "324",
+        "342",
+        "432",
+        "3042"
+      ],
+      "answer": 1,
+      "explanation": "3 hundreds is 300, 4 tens is 40 and 2 ones is 2. 300 + 40 + 2 = 342."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "25 + 13 = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "38"
+      ],
+      "explanation": "Add the tens: 20 + 10 = 30. Add the ones: 5 + 3 = 8. 30 + 8 = 38."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.patterns",
+      "prompt": "What number comes next?\n\n5, 10, 15, 20, __",
+      "choices": [
+        "21",
+        "22",
+        "25",
+        "30"
+      ],
+      "answer": 2,
+      "explanation": "The pattern counts by 5s. 20 + 5 = 25."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "What is the name of this shape?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><polygon points='185.0,100.0 142.5,173.6 57.5,173.6 15.0,100.0 57.5,26.4 142.5,26.4' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "pentagon",
+        "hexagon",
+        "octagon",
+        "square"
+      ],
+      "answer": 1,
+      "explanation": "This shape has 6 straight sides and 6 corners, so it is a hexagon."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "48 − 6 = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "42"
+      ],
+      "explanation": "Take 6 away from the ones: 8 − 6 = 2. The 4 tens stay the same, so the answer is 42."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.money",
+      "prompt": "How much money is here altogether?",
+      "image": "<svg viewBox='0 0 330 90' xmlns='http://www.w3.org/2000/svg'><circle cx='45' cy='45' r='30' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='45' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>20c</text><circle cx='125' cy='45' r='30' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='125' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>20c</text><circle cx='205' cy='45' r='24' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='205' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>10c</text><circle cx='285' cy='45' r='20' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='285' y='46' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>5c</text></svg>",
+      "choices": [
+        "45c",
+        "50c",
+        "55c",
+        "35c"
+      ],
+      "answer": 2,
+      "explanation": "20c + 20c = 40c. Then 40c + 10c = 50c. Then 50c + 5c = 55c."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "In the number **618**, what is the value of the **1**?",
+      "choices": [
+        "1",
+        "10",
+        "100",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "The 1 is in the tens place, so it is worth 1 ten, which is 10."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "num.place-value",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "109",
+        "190",
+        "901",
+        "910"
+      ],
+      "explanation": "Look at the hundreds first. 109 and 190 have 1 hundred, so they come first. 109 has 0 tens, so it is smaller than 190. Then 901, then 910."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number comes next?\n\n100, 90, 80, 70, __",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "The numbers go down by 10 each time. 70 − 10 = 60."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "num.shapes",
+      "prompt": "Pick the **TWO** shapes that have exactly **4** sides.",
+      "image": "<svg viewBox='0 0 550 140' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='25' width='70' height='70' fill='#FF8C42' stroke='#2B2D42' stroke-width='3'/><text x='50' y='120' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>A</text><polygon points='150.0,20.0 189.0,87.5 111.0,87.5' fill='#7BC67E' stroke='#2B2D42' stroke-width='3'/><text x='150' y='120' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>B</text><rect x='215' y='35' width='110' height='55' fill='#4FB0E8' stroke='#2B2D42' stroke-width='3'/><text x='270' y='120' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>C</text><circle cx='385' cy='62' r='38' fill='#E85D75' stroke='#2B2D42' stroke-width='3'/><text x='385' y='120' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>D</text><polygon points='490.0,23.0 529.9,52.0 514.7,99.0 465.3,99.0 450.1,52.0' fill='#B784E0' stroke='#2B2D42' stroke-width='3'/><text x='490' y='120' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>E</text></svg>",
+      "choices": [
+        "Shape A",
+        "Shape B",
+        "Shape C",
+        "Shape D",
+        "Shape E"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Shape A is a square and Shape C is a rectangle. Both have 4 sides. B has 3 sides, D is a circle and E has 5 sides."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "Mia had 34 stickers. Her friend gave her 15 more. How many stickers does Mia have now?",
+      "inputMode": "numeric",
+      "suffix": "stickers",
+      "answer": [
+        "49"
+      ],
+      "explanation": "Adding more means we add. 34 + 15: 30 + 10 = 40 and 4 + 5 = 9, so 49 stickers."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "image": "<svg viewBox='0 0 500 120' xmlns='http://www.w3.org/2000/svg'><line x1='20' y1='70' x2='480' y2='70' stroke='#2B2D42' stroke-width='3'/><line x1='30.0' y1='58' x2='30.0' y2='82' stroke='#2B2D42' stroke-width='3'/><text x='30.0' y='100' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>200</text><line x1='74.0' y1='62' x2='74.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='118.0' y1='62' x2='118.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='162.0' y1='62' x2='162.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='206.0' y1='62' x2='206.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='250.0' y1='58' x2='250.0' y2='82' stroke='#2B2D42' stroke-width='3'/><text x='250.0' y='100' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>250</text><line x1='294.0' y1='62' x2='294.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='338.0' y1='62' x2='338.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='382.0' y1='62' x2='382.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='426.0' y1='62' x2='426.0' y2='78' stroke='#2B2D42' stroke-width='2'/><line x1='470.0' y1='58' x2='470.0' y2='82' stroke='#2B2D42' stroke-width='3'/><text x='470.0' y='100' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>300</text><polygon points='294.0,58 285.0,38 303.0,38' fill='#D7263D'/><line x1='294.0' y1='18' x2='294.0' y2='40' stroke='#D7263D' stroke-width='4'/></svg>",
+      "choices": [
+        "206",
+        "250",
+        "260",
+        "270"
+      ],
+      "answer": 2,
+      "explanation": "Each small step on this line is 10. From 250, one more step of 10 is 260."
+    },
+    {
+      "id": "q13",
+      "type": "tapword",
+      "skill": "num.patterns",
+      "prompt": "This pattern counts by 2s, but one number is wrong. Tap the wrong number.",
+      "sentence": "2 4 6 9 10 12",
+      "answer": [
+        3
+      ],
+      "explanation": "Counting by 2s goes 2, 4, 6, 8, 10, 12. The number 9 should be 8."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "num.money",
+      "prompt": "Ella has these coins. How much money does she have?",
+      "image": "<svg viewBox='0 0 250 90' xmlns='http://www.w3.org/2000/svg'><circle cx='45' cy='45' r='27' fill='#E8B923' stroke='#A67C00' stroke-width='3'/><text x='45' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>$1</text><circle cx='125' cy='45' r='27' fill='#E8B923' stroke='#A67C00' stroke-width='3'/><text x='125' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>$1</text><polygon points='234.9,53.0 226.9,66.9 213.0,74.9 197.0,74.9 183.1,66.9 175.1,53.0 175.1,37.0 183.1,23.1 197.0,15.1 213.0,15.1 226.9,23.1 234.9,37.0' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='205' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>50c</text></svg>",
+      "choices": [
+        "$2.50",
+        "$1.50",
+        "$3.00",
+        "$2.05"
+      ],
+      "answer": 0,
+      "explanation": "Two $1 coins make $2. Add the 50c coin and you get $2.50."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "46 + 27 = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "73"
+      ],
+      "explanation": "6 + 7 = 13, so write 3 and carry 1 ten. 40 + 20 + 10 = 70. 70 + 3 = 73."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "num.add-sub",
+      "prompt": "There were 52 birds in a tree. 19 birds flew away. How many birds are still in the tree?",
+      "choices": [
+        "43",
+        "71",
+        "37",
+        "33"
+      ],
+      "answer": 3,
+      "explanation": "Flying away means we take away. 52 − 19: 52 − 20 = 32, then add 1 back because we took 1 too many. That gives 33."
+    }
+  ]
+}

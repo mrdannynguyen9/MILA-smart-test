@@ -1,0 +1,240 @@
+{
+  "id": "day02",
+  "programId": "naplan-y3",
+  "order": 2,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Hats, Spines and Parties",
+  "blurb": "Read about a windy beach day, a prickly animal and a party invitation!",
+  "timeLimitMin": 20,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Leo's Hat",
+      "kind": "Story",
+      "body": "Leo had a new green hat. It had a picture of a shark on the front. He wore it to the beach with Mum and his little sister, Ava.\n\nThe sun was hot, so Leo kept his hat on. He built a sandcastle with a moat around it. Ava filled the moat with buckets of water.\n\nThen a big gust of wind came. Whoosh! Leo's hat flew off his head and rolled along the sand.\n\n\"My hat!\" Leo yelled. He ran after it, but the wind was too fast.\n\nA lifesaver in a red and yellow cap saw the hat. She jumped up and grabbed it just before it reached the waves.\n\n\"Here you go,\" she said with a smile. \"Hold on tight next time!\"\n\nLeo pulled the hat down hard over his ears. \"Thank you!\" he said."
+    },
+    {
+      "id": "p2",
+      "title": "Echidnas",
+      "kind": "Information",
+      "body": "Echidnas are small Australian animals. They are covered in sharp spines, a bit like a porcupine. Between the spines is short, brown fur.\n\nAn echidna has a long, thin snout. It uses its snout to sniff out ants and termites. Echidnas do not have teeth. Instead, they catch their food with a long, sticky tongue.\n\nWhen an echidna is scared, it does not run away. It digs straight down into the soil until only its spines are showing. It can also curl up into a prickly ball.\n\nEchidnas are very unusual because they lay eggs. A mother echidna lays one soft egg and keeps it in a pouch on her tummy. The baby is called a puggle."
+    },
+    {
+      "id": "p3",
+      "title": "Party Invitation",
+      "kind": "Invitation",
+      "body": "**You're Invited!**\n\nCome to Mia's 8th Birthday Party!\n\nMia is turning eight, and she would love you to come and celebrate with her.\n\n**When:** Saturday 14 March, 2 pm to 5 pm\n\n**Where:** Koala Park Playground, Banksia Street\n\n**What to bring:** A hat, a water bottle and your bathers for the water play area\n\nThere will be a sausage sizzle, a treasure hunt and a chocolate cake shaped like a koala! Mums and dads are welcome to stay and have a cup of tea in the shade.\n\nPlease tell Mia's mum, Mrs Tran, if you can come. Let her know by Monday 9 March."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "What picture was on the front of Leo's hat?",
+      "choices": [
+        "a dolphin",
+        "a starfish",
+        "a crab",
+        "a shark"
+      ],
+      "answer": 3,
+      "explanation": "The story says the hat \"had a picture of a shark on the front\"."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Leo built a sandcastle.",
+        "The wind blew Leo's hat away.",
+        "A lifesaver grabbed the hat.",
+        "Leo pulled his hat down over his ears."
+      ],
+      "explanation": "First Leo built a sandcastle, then the wind took his hat, then the lifesaver caught it, and last Leo pulled it down tight."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Then a big [[gust]] of wind came.\" What is a **gust**?",
+      "choices": [
+        "a loud clap of thunder",
+        "a sudden, strong rush of wind",
+        "a soft, gentle breeze",
+        "a big wave"
+      ],
+      "answer": 1,
+      "explanation": "A gust is a sudden strong puff of wind. It was strong enough to blow Leo's hat off."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How did Leo most likely feel when his hat flew away?",
+      "choices": [
+        "bored",
+        "sleepy",
+        "worried",
+        "proud"
+      ],
+      "answer": 2,
+      "explanation": "Leo yelled \"My hat!\" and ran after it. He was worried he would lose it."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why did Leo pull his hat down hard over his ears at the end?",
+      "choices": [
+        "so the wind would not blow it away again",
+        "because the lifesaver told him to swim",
+        "because his ears were cold",
+        "so he could not hear Ava"
+      ],
+      "answer": 0,
+      "explanation": "The lifesaver said \"Hold on tight next time!\" Leo pulled the hat down so the wind could not take it again."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "Which **two** facts about echidnas are in the text?",
+      "choices": [
+        "Echidnas lay eggs.",
+        "Echidnas have long tails.",
+        "Echidnas run fast when they are scared.",
+        "Echidnas eat leaves.",
+        "Echidnas do not have teeth."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "The text says \"Echidnas do not have teeth\" and \"they lay eggs\"."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "Tap the word that means **not like most others**.",
+      "sentence": "Echidnas are very unusual because they lay eggs.",
+      "answer": [
+        3
+      ],
+      "explanation": "Unusual means different from most others. Most animals with fur do not lay eggs, so echidnas are unusual."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is the **third** paragraph mostly about?",
+      "choices": [
+        "what an echidna eats",
+        "what an echidna's fur looks like",
+        "how echidna babies are born",
+        "what an echidna does when it is scared"
+      ],
+      "answer": 3,
+      "explanation": "The third paragraph starts \"When an echidna is scared...\" and tells how it digs down or curls up."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "What is a baby echidna called? Copy the word from the text.",
+      "inputMode": "text",
+      "answer": [
+        "puggle",
+        "a puggle"
+      ],
+      "explanation": "The last sentence says \"The baby is called a puggle.\""
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Why did the author write this text?",
+      "choices": [
+        "to give facts about echidnas",
+        "to tell people to keep echidnas as pets",
+        "to tell a funny story about an echidna",
+        "to explain how to draw an echidna"
+      ],
+      "answer": 0,
+      "explanation": "The text is full of true facts about echidnas: their spines, food, eggs and babies."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "Where is Mia's party?",
+      "choices": [
+        "at Banksia School",
+        "at Mia's house",
+        "at Koala Park Playground",
+        "at the beach"
+      ],
+      "answer": 2,
+      "explanation": "The invitation says \"Where: Koala Park Playground, Banksia Street\"."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why should the guests bring their bathers?",
+      "choices": [
+        "because it might rain",
+        "because there is a water play area",
+        "because they will swim at the beach",
+        "because the cake will be messy"
+      ],
+      "answer": 1,
+      "explanation": "The invitation says to bring \"your bathers for the water play area\"."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "Why are the words **When:**, **Where:** and **What to bring:** in bold?",
+      "choices": [
+        "because they are the funniest words",
+        "because they are people's names",
+        "to help readers find the important information quickly",
+        "because they are questions to answer"
+      ],
+      "answer": 2,
+      "explanation": "Bold words stand out, so readers can quickly find the time, the place and what to bring."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p3",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to explain how to bake a koala cake",
+        "to tell facts about koalas",
+        "to sell tickets to a playground",
+        "to ask friends to come to Mia's party"
+      ],
+      "answer": 3,
+      "explanation": "It is an invitation. It asks people to come to Mia's 8th birthday party."
+    }
+  ]
+}

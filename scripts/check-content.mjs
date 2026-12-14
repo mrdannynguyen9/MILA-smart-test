@@ -1,0 +1,146 @@
+// Checks every program and test under src/content/programs for mistakes.
+// Usage: node scripts/check-content.mjs [path-to-one-test.json ...]
+import { readdirSync, readFileSync, existsSync } from 'node:fs'
+import { join, basename, dirname } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'programs')
+const errors = []
+const warn = []
+const err = (where, msg) => errors.push(`${where}: ${msg}`)
+
+const QTYPES = ['mc', 'multi', 'input', 'tapword', 'order', 'spell']
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0
+
+function checkSvg(where, svg) {
+  if (!isStr(svg)) return err(where, 'image must be a non-empty string')
+  if (!svg.trim().startsWith('<svg')) err(where, 'image must start with <svg')
+  if (!svg.includes('viewBox')) err(where, 'image needs a viewBox')
+  if (!svg.trim().endsWith('</svg>')) err(where, 'image must end with </svg>')
+  if (/\s(width|height)=['"][^'"]*['"][^>]*>/.test(svg.slice(0, svg.indexOf('>') + 1)))
+    err(where, 'root <svg> must not have width/height')
+  if (/href=['"]http/.test(svg)) err(where, 'image must not link to external files')
+}
+
+function checkTest(file, program) {
+  const where = `${program.id}/${basename(file)}`
+  let t
+  try {
+    t = JSON.parse(readFileSync(file, 'utf8'))
+  } catch (e) {
+    return err(where, `invalid JSON: ${e.message}`)
+  }
+  if (t.id !== basename(file, '.json')) err(where, `id "${t.id}" must match filename`)
+  if (t.programId !== program.id) err(where, `programId must be "${program.id}"`)
+  if (!Number.isInteger(t.order) || t.order < 1) err(where, 'order must be a positive integer')
+  if (!program.sections.some((s) => s.id === t.section)) err(where, `unknown section "${t.section}"`)
+  for (const k of ['title', 'blurb']) if (!isStr(t[k])) err(where, `missing ${k}`)
+  if (!(t.timeLimitMin > 0)) err(where, 'timeLimitMin must be > 0')
+
+  if (t.kind === 'writing') {
+    if (!['narrative', 'persuasive'].includes(t.genre)) err(where, 'genre must be narrative or persuasive')
+    if (!isStr(t.prompt)) err(where, 'missing prompt')
+    if (!Array.isArray(t.ideas) || !t.ideas.length) err(where, 'ideas must be a non-empty array')
+    if (!Array.isArray(t.tips) || !t.tips.length) err(where, 'tips must be a non-empty array')
+    if (t.image) checkSvg(where, t.image)
+    return t
+  }
+  if (t.kind !== 'quiz') return err(where, 'kind must be quiz or writing')
+
+  const passageIds = new Set()
+  for (const p of t.passages ?? []) {
+    if (!isStr(p.id) || !isStr(p.title) || !isStr(p.body)) err(where, `passage ${p.id}: needs id, title, body`)
+    if (passageIds.has(p.id)) err(where, `duplicate passage id ${p.id}`)
+    passageIds.add(p.id)
+    if (p.image) checkSvg(`${where} passage ${p.id}`, p.image)
+  }
+  if (!Array.isArray(t.questions) || !t.questions.length) return err(where, 'questions must be non-empty')
+  const ids = new Set()
+  const usedPassages = new Set()
+  t.questions.forEach((q, i) => {
+    const w = `${where} ${q.id ?? `#${i + 1}`}`
+    if (!isStr(q.id)) err(w, 'missing id')
+    if (ids.has(q.id)) err(w, 'duplicate question id')
+    ids.add(q.id)
+    if (!QTYPES.includes(q.type)) return err(w, `unknown type "${q.type}"`)
+    if (!(q.skill in program.skills)) err(w, `unknown skill "${q.skill}"`)
+    if (!isStr(q.prompt)) err(w, 'missing prompt')
+    if (!isStr(q.explanation)) err(w, 'missing explanation')
+    if (q.image) checkSvg(w, q.image)
+    if (q.passageId) {
+      if (!passageIds.has(q.passageId)) err(w, `unknown passageId "${q.passageId}"`)
+      usedPassages.add(q.passageId)
+    }
+    switch (q.type) {
+      case 'mc':
+        if (!Array.isArray(q.choices) || q.choices.length < 2) err(w, 'needs 2+ choices')
+        else {
+          if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length) err(w, 'answer index out of range')
+          if (new Set(q.choices).size !== q.choices.length) err(w, 'duplicate choices')
+          if (q.choiceImages) {
+            if (q.choiceImages.length !== q.choices.length) err(w, 'choiceImages length must match choices')
+            q.choiceImages.forEach((s, j) => checkSvg(`${w} choice ${j}`, s))
+          }
+        }
+        break
+      case 'multi':
+        if (!Array.isArray(q.choices) || q.choices.length < 3) err(w, 'needs 3+ choices')
+        else if (!Array.isArray(q.answer) || !q.answer.length || q.answer.some((a) => !Number.isInteger(a) || a < 0 || a >= q.choices.length))
+          err(w, 'answer must be an array of valid indexes')
+        else if (!/(two|three|four|all|2|3|4)/i.test(q.prompt)) warn.push(`${w}: multi prompt should say how many to pick`)
+        break
+      case 'input':
+        if (!['numeric', 'text'].includes(q.inputMode)) err(w, 'inputMode must be numeric or text')
+        if (!Array.isArray(q.answer) || !q.answer.length || !q.answer.every(isStr)) err(w, 'answer must be non-empty array of strings')
+        break
+      case 'tapword': {
+        if (!isStr(q.sentence)) { err(w, 'missing sentence'); break }
+        if (/\s{2,}/.test(q.sentence)) err(w, 'sentence has double spaces')
+        const n = q.sentence.split(' ').length
+        if (!Array.isArray(q.answer) || !q.answer.length || q.answer.some((a) => !Number.isInteger(a) || a < 0 || a >= n))
+          err(w, `answer must be token indexes 0..${n - 1}`)
+        break
+      }
+      case 'order':
+        if (!Array.isArray(q.items) || q.items.length < 3) err(w, 'needs 3+ items')
+        else if (new Set(q.items).size !== q.items.length) err(w, 'duplicate items')
+        break
+      case 'spell':
+        if (!isStr(q.word) || !isStr(q.sentence)) err(w, 'needs word and sentence')
+        if (!Array.isArray(q.answer) || !q.answer.includes(q.word)) err(w, 'answer must include word')
+        if (isStr(q.word) && q.prompt.toLowerCase().includes(q.word.toLowerCase())) err(w, 'prompt gives away the word')
+        break
+    }
+  })
+  for (const p of passageIds) if (!usedPassages.has(p)) warn.push(`${where}: passage ${p} has no questions`)
+  return t
+}
+
+const only = process.argv.slice(2)
+let count = 0
+for (const pid of readdirSync(root)) {
+  const pfile = join(root, pid, 'program.json')
+  if (!existsSync(pfile)) continue
+  const program = JSON.parse(readFileSync(pfile, 'utf8'))
+  if (program.id !== pid) err(pid, 'program.id must match folder name')
+  const tdir = join(root, pid, 'tests')
+  if (!existsSync(tdir)) continue
+  const orders = new Map()
+  for (const f of readdirSync(tdir).filter((f) => f.endsWith('.json'))) {
+    const full = join(tdir, f)
+    if (only.length && !only.some((o) => full.endsWith(o.replace(/\//g, '\\')) || full.endsWith(o))) continue
+    const t = checkTest(full, program)
+    count++
+    if (t && !t.bonus) {
+      if (orders.has(t.order)) err(pid, `order ${t.order} used by ${orders.get(t.order)} and ${t.id}`)
+      orders.set(t.order, t.id)
+    }
+  }
+}
+for (const w of warn) console.log('warning:', w)
+if (errors.length) {
+  for (const e of errors) console.log('ERROR:', e)
+  console.log(`\n${errors.length} error(s) in ${count} test(s)`)
+  process.exit(1)
+}
+console.log(`OK — ${count} test(s) checked, no errors`)

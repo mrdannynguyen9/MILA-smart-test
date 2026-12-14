@@ -1,0 +1,254 @@
+{
+  "id": "day12",
+  "programId": "naplan-y3",
+  "order": 12,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Camp, Crocs and Coral",
+  "blurb": "Read a camp diary, learn a running game and dive into the Great Barrier Reef!",
+  "timeLimitMin": 25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Camp Diary",
+      "kind": "Diary",
+      "body": "**Friday 6 November**\n\nToday was Day 1 of Year 3 camp at Wattle Creek. On the bus, my stomach felt like it was full of jumping frogs. I've never slept away from home before, except at Nan's.\n\nWhen we got there, we put our bags in the cabins. I'm in Cabin 4 with Oscar, Jayden and Will. I got the top bunk! Oscar wanted it too, so we're going to swap tomorrow night.\n\nIn the afternoon we went canoeing. Mr Dunn showed us how to hold the paddle. Jayden and I kept going around in circles because we both paddled on the same side. Everyone on the shore was laughing, and in the end we laughed too.\n\nDinner was spaghetti bolognese, which was alright but not as good as Dad's.\n\nAfter dinner we went on a night walk with torches. We saw a possum in a gum tree. Its eyes glowed like two little orange lights.\n\nNow it's 9 o'clock and lights out. Will is already snoring. I miss Mum a little bit, but I'm not worried any more. I can't wait for the flying fox tomorrow!"
+    },
+    {
+      "id": "p2",
+      "title": "Croc Crossing",
+      "kind": "Game rules",
+      "body": "**Croc Crossing: a running game for 6 or more players**\n\n**What you need:** a big grassy space, 4 cones and a whistle\n\n**Setting up:** Use the cones to mark out a river about 10 big steps wide. One player is the Crocodile. The Crocodile stands in the middle of the river. Everyone else is a Wallaby and lines up on one bank.\n\n**How to play:**\n\n1. The Crocodile calls out, \"Who wants to cross my river?\"\n\n2. The Wallabies call back, \"We do!\"\n\n3. The Crocodile names a colour, for example \"Blue!\" Any Wallaby wearing that colour may walk across to the other bank safely.\n\n4. When the Crocodile blows the whistle, all the other Wallabies must run across.\n\n5. If the Crocodile tags a Wallaby, that player becomes a Crocodile too and joins in the middle.\n\n**Winning:** The last Wallaby who has not been tagged is the winner. They become the new Crocodile for the next game.\n\n**Remember:** Tag gently with one hand. No pushing!"
+    },
+    {
+      "id": "p3",
+      "title": "The Great Barrier Reef",
+      "kind": "Information",
+      "body": "The Great Barrier Reef lies off the coast of Queensland. It is the largest coral reef in the world. It is so big that astronauts can see it from space!\n\n**What is coral?**\n\nCoral might look like colourful rocks or plants, but it is actually made of tiny animals called polyps. Most polyps are smaller than your fingernail. Polyps build hard skeletons around their soft bodies. Over thousands of years, millions of these skeletons pile up to make a reef.\n\n**Who lives there?**\n\nThe reef is home to thousands of kinds of fish, as well as sea turtles, sharks, dolphins and giant clams. Clownfish hide among the stinging arms of sea anemones, which keep them safe from bigger fish.\n\n**Why is the reef in danger?**\n\nWhen the ocean becomes too warm, coral can lose its colour and turn white. This is called coral bleaching. Bleached coral is not dead, but it is weak. It can die if the water stays hot for too long. Rubbish and pollution can also harm the reef.\n\n**How can we help?**\n\nWe can help by never leaving rubbish on the beach and by using less plastic. Every small action helps keep the reef healthy for the animals that live there."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"On the bus, my stomach felt like it was full of [[jumping frogs]].\" What does this tell you?",
+      "choices": [
+        "The writer had eaten a frog.",
+        "The writer felt nervous.",
+        "The writer felt sleepy.",
+        "The writer was hungry."
+      ],
+      "answer": 1,
+      "explanation": "A fluttery, jumpy feeling in your tummy means you are nervous. The writer had never slept away from home before."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Why did Jayden and the writer keep going around in circles?",
+      "choices": [
+        "The wind was too strong.",
+        "Mr Dunn turned their canoe around.",
+        "They did not have paddles.",
+        "They both paddled on the same side."
+      ],
+      "answer": 3,
+      "explanation": "The diary says they went in circles \"because we both paddled on the same side\"."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Put these parts of the day in order.",
+      "items": [
+        "riding on the bus",
+        "canoeing",
+        "eating spaghetti bolognese",
+        "going on a night walk",
+        "lights out"
+      ],
+      "explanation": "The diary tells the day in time order: the bus, canoeing in the afternoon, dinner, the night walk, then lights out at 9 o'clock."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "How can you tell this text is a diary?",
+      "choices": [
+        "It has a date at the top and tells about the writer's own day.",
+        "It has headings with questions.",
+        "It has a list of things you need.",
+        "It has numbered steps to follow."
+      ],
+      "answer": 0,
+      "explanation": "A diary starts with a date and uses \"I\" and \"we\" to tell what happened to the writer that day."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How does the writer feel about camp at the end of the day?",
+      "choices": [
+        "bored with all the activities",
+        "scared and wanting to go home",
+        "happy and excited about tomorrow",
+        "angry with Oscar"
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"I'm not worried any more\" and \"I can't wait for the flying fox tomorrow!\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "What happens to a Wallaby who gets tagged?",
+      "choices": [
+        "They become a Crocodile too.",
+        "They win the game.",
+        "They must blow the whistle.",
+        "They are out and must sit down."
+      ],
+      "answer": 0,
+      "explanation": "Rule 5 says \"that player becomes a Crocodile too and joins in the middle\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Ruby is wearing a blue shirt. The Crocodile calls \"Blue!\" Why is Ruby lucky?",
+      "choices": [
+        "She wins the game straight away.",
+        "She can walk across without being chased.",
+        "She gets to blow the whistle.",
+        "She becomes the Crocodile."
+      ],
+      "answer": 1,
+      "explanation": "Rule 3 says any Wallaby wearing the colour \"may walk across to the other bank safely\"."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "Tap the word that means **the edge of a river**.",
+      "sentence": "Everyone else is a Wallaby and lines up on one bank.",
+      "answer": [
+        10
+      ],
+      "explanation": "A bank is the land along the side of a river. The Wallabies line up there before they cross."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "Why does the text use headings like **Setting up** and **Winning**?",
+      "choices": [
+        "to make the game more exciting",
+        "to tell you the names of the players",
+        "to show what the players say",
+        "to split the rules into parts so they are easy to find"
+      ],
+      "answer": 3,
+      "explanation": "Headings break the rules into parts. If you want to know who wins, you look under **Winning**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a wallaby",
+        "to persuade you to buy a whistle",
+        "to explain how to play a game",
+        "to give facts about real crocodiles"
+      ],
+      "answer": 2,
+      "explanation": "It tells you what you need, how to set up, how to play and how to win. It explains a game."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "What is coral made of?",
+      "choices": [
+        "tiny animals called polyps",
+        "old shells from giant clams",
+        "sea plants",
+        "colourful rocks"
+      ],
+      "answer": 0,
+      "explanation": "The text says coral \"is actually made of tiny animals called polyps\"."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p3",
+      "prompt": "What is [[coral bleaching]]?",
+      "choices": [
+        "when coral grows very fast",
+        "when rubbish covers the coral",
+        "when people clean the coral",
+        "when coral loses its colour and turns white"
+      ],
+      "answer": 3,
+      "explanation": "The text says when the ocean is too warm, coral can \"lose its colour and turn white. This is called coral bleaching.\""
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why do bigger fish most likely stay away from sea anemones?",
+      "choices": [
+        "Clownfish chase them away.",
+        "The water there is too warm.",
+        "The anemones have stinging arms.",
+        "The anemones are too small to see."
+      ],
+      "answer": 2,
+      "explanation": "The text says anemones have \"stinging arms\" that keep clownfish safe. Bigger fish don't want to get stung."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "Under which heading would you find out what **you** can do to look after the reef?",
+      "choices": [
+        "What is coral?",
+        "How can we help?",
+        "Who lives there?",
+        "Why is the reef in danger?"
+      ],
+      "answer": 1,
+      "explanation": "The section \"How can we help?\" tells us to pick up rubbish and use less plastic."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p3",
+      "prompt": "Which sentence best tells what the whole text is about?",
+      "choices": [
+        "Clownfish are the most important fish on the reef.",
+        "The Great Barrier Reef is a huge, living place that needs looking after.",
+        "Coral is a kind of colourful rock.",
+        "Astronauts like to look at Queensland from space."
+      ],
+      "answer": 1,
+      "explanation": "The text tells what the reef is, who lives there, why it is in danger and how we can help it."
+    }
+  ]
+}

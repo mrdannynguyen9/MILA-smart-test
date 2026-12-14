@@ -1,0 +1,469 @@
+{
+  "id": "day19",
+  "programId": "naplan-y3-full",
+  "order": 19,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar Full Test 5",
+  "blurb": "Last Spelling & Grammar test, superstar. Take your time and check each answer!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "soap",
+      "sentence": "Wash your hands with soap and water.",
+      "answer": [
+        "soap"
+      ],
+      "explanation": "The long o sound in soap is spelt oa: s-o-a-p."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "We visited uluru in July.",
+        "we visited Uluru in july.",
+        "We visited Uluru in July.",
+        "We Visited Uluru in July."
+      ],
+      "answer": 2,
+      "explanation": "The first word, a place name (Uluru) and a month (July) need capitals."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "sharp",
+      "sentence": "Be careful, the knife is sharp.",
+      "answer": [
+        "sharp"
+      ],
+      "explanation": "Sharp starts with sh, and the ar sound is spelt ar."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence should end with an exclamation mark (!)?",
+      "choices": [
+        "Watch out for that car",
+        "My name is Ben",
+        "Where is my bag",
+        "I like apples"
+      ],
+      "answer": 0,
+      "explanation": "Watch out for that car is a sudden warning, so it needs an exclamation mark."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe baby is [[sleaping]] in her cot.",
+      "answer": [
+        "sleeping"
+      ],
+      "explanation": "The long e sound in sleep is spelt ee: sleep + ing = sleeping."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "queen",
+      "sentence": "The queen wore a golden crown.",
+      "answer": [
+        "queen"
+      ],
+      "explanation": "Queen starts with qu, and the long e sound is spelt ee."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Choose the word that fits.\n\nMy friends ___ at the park yesterday.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Friends is more than one, and yesterday is past, so we use were."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "smoke",
+      "sentence": "Grey smoke rose from the campfire.",
+      "answer": [
+        "smoke"
+      ],
+      "explanation": "Smoke has a long o sound made with o_e: s-m-o-k-e."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Choose the word that fits.\n\nLily and Zoe baked a cake. ___ shared it with the class.",
+      "choices": [
+        "She",
+        "Them",
+        "They",
+        "Their"
+      ],
+      "answer": 2,
+      "explanation": "Lily and Zoe are two people doing the sharing, so we use They."
+    },
+    {
+      "id": "q10",
+      "type": "tapword",
+      "skill": "conv.spelling",
+      "prompt": "Tap the word that is spelt **wrong**.",
+      "sentence": "Please put the plates on the tabel.",
+      "answer": [
+        6
+      ],
+      "explanation": "Table is spelt t-a-b-l-e. It ends in le, not el."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "spinning",
+      "sentence": "The top kept spinning on the floor.",
+      "answer": [
+        "spinning"
+      ],
+      "explanation": "Spin has a short i and ends in one n, so double the n before -ing."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Choose the correct word.\n\nWe each ate ___ sandwiches at lunch.",
+      "choices": [
+        "two",
+        "too",
+        "to",
+        "tow"
+      ],
+      "answer": 0,
+      "explanation": "Two (with tw) is the number 2."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "skipped",
+      "sentence": "The girls skipped along the path.",
+      "answer": [
+        "skipped"
+      ],
+      "explanation": "Skip has a short i and ends in one p, so double the p before -ed."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct word to replace the highlighted word.\n\nThe farmer has ten [[sheeps]] in the paddock.",
+      "answer": [
+        "sheep"
+      ],
+      "explanation": "Sheep stays the same for one or many: one sheep, ten sheep."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which is the short way of writing **could not**?",
+      "choices": [
+        "couldnt",
+        "could'nt",
+        "couldn't",
+        "couldn'ot"
+      ],
+      "answer": 2,
+      "explanation": "The apostrophe goes where the o in not was taken out: couldn't."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "puppies",
+      "sentence": "Our dog had four puppies.",
+      "answer": [
+        "puppies"
+      ],
+      "explanation": "Puppy ends in a consonant then y, so change y to i and add -es."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Choose the words that fit.\n\nRight now, Dad ___ the dishes.",
+      "choices": [
+        "washed",
+        "is washing",
+        "will wash",
+        "wash"
+      ],
+      "answer": 1,
+      "explanation": "Right now means it is happening at this moment: is washing."
+    },
+    {
+      "id": "q18",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "torches",
+      "sentence": "We took torches on the night walk.",
+      "answer": [
+        "torches"
+      ],
+      "explanation": "Words ending in ch add -es to make more than one: torch → torches."
+    },
+    {
+      "id": "q19",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Which **two** words are adjectives (describing words)?\n\nThe hungry koala munched juicy leaves.",
+      "choices": [
+        "hungry",
+        "koala",
+        "munched",
+        "juicy",
+        "leaves"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Hungry describes the koala and juicy describes the leaves."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "Dad bought milk eggs, bread, and cheese.",
+        "Dad, bought milk eggs bread and cheese.",
+        "Dad bought milk, eggs bread, and, cheese.",
+        "Dad bought milk, eggs, bread and cheese."
+      ],
+      "answer": 3,
+      "explanation": "Commas go between the things in the list, and and goes before the last one."
+    },
+    {
+      "id": "q21",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "toothbrush",
+      "sentence": "I put toothpaste on my toothbrush.",
+      "answer": [
+        "toothbrush"
+      ],
+      "explanation": "Toothbrush is a compound word: tooth + brush."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nGrandpa [[replyed]] to my letter straight away.",
+      "answer": [
+        "replied"
+      ],
+      "explanation": "Reply ends in a consonant then y, so change y to i and add -ed."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Choose the best joining word.\n\nWe played outside ___ it got dark.",
+      "choices": [
+        "because",
+        "or",
+        "until",
+        "so"
+      ],
+      "answer": 2,
+      "explanation": "Until tells us when we stopped playing: when it got dark."
+    },
+    {
+      "id": "q24",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "useful",
+      "sentence": "A hat is useful on a hot day.",
+      "answer": [
+        "useful"
+      ],
+      "explanation": "Useful is use + the suffix -ful. The suffix -ful has only one l."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "choices": [
+        "\"Ava asked, Where are my shoes?\"",
+        "Ava asked, \"Where are my shoes?\"",
+        "Ava \"asked, Where are my shoes?\"",
+        "Ava asked, Where are \"my shoes?\""
+      ],
+      "answer": 1,
+      "explanation": "Speech marks go around only the words Ava said: \"Where are my shoes?\""
+    },
+    {
+      "id": "q26",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "untidy",
+      "sentence": "My bedroom is very untidy.",
+      "answer": [
+        "untidy"
+      ],
+      "explanation": "The prefix un- means not. Untidy is un + tidy."
+    },
+    {
+      "id": "q27",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt **wrong**?\n\nWe swam in the pool untill lunch.",
+      "choices": [
+        "swam",
+        "pool",
+        "untill",
+        "lunch"
+      ],
+      "answer": 2,
+      "explanation": "Until has only one l at the end: u-n-t-i-l."
+    },
+    {
+      "id": "q28",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nDad is [[shaveing]] in the bathroom.",
+      "answer": [
+        "shaving"
+      ],
+      "explanation": "Shave ends in e. Drop the e before adding -ing: shaving."
+    },
+    {
+      "id": "q29",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "whistle",
+      "sentence": "The referee blew the whistle.",
+      "answer": [
+        "whistle"
+      ],
+      "explanation": "Whistle starts with wh and has a silent t: w-h-i-s-t-l-e."
+    },
+    {
+      "id": "q30",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "choices": [
+        "Its raining again.",
+        "It's raining again.",
+        "Its' raining again.",
+        "I'ts raining again."
+      ],
+      "answer": 1,
+      "explanation": "It's is short for it is. The apostrophe takes the place of the missing i."
+    },
+    {
+      "id": "q31",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "tightly",
+      "sentence": "Hold on tightly to the rope.",
+      "answer": [
+        "tightly"
+      ],
+      "explanation": "Tightly is tight + ly. The long i sound in tight is spelt igh."
+    },
+    {
+      "id": "q32",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is **not** a complete sentence?",
+      "choices": [
+        "The baby giggled.",
+        "Under the old bridge by the river.",
+        "We ate dinner outside.",
+        "Owls hunt at night."
+      ],
+      "answer": 1,
+      "explanation": "It does not say who did something or what happened, so it is not complete."
+    },
+    {
+      "id": "q33",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI [[rote]] a letter to Grandma yesterday.",
+      "answer": [
+        "wrote"
+      ],
+      "explanation": "Wrote, the past of write, starts with a silent w: w-r-o-t-e."
+    },
+    {
+      "id": "q34",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "special",
+      "sentence": "Today is a special day for our family.",
+      "answer": [
+        "special"
+      ],
+      "explanation": "Special is tricky: the sh sound in the middle is spelt ci: s-p-e-c-i-a-l."
+    },
+    {
+      "id": "q35",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWe had a [[picnik]] in the park on Sunday.",
+      "answer": [
+        "picnic"
+      ],
+      "explanation": "Picnic ends with c, not k: p-i-c-n-i-c."
+    },
+    {
+      "id": "q36",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the **adjective** (describing word) in this sentence.",
+      "sentence": "Lucy quickly climbed the tall ladder.",
+      "answer": [
+        4
+      ],
+      "explanation": "Tall describes what the ladder is like, so it is the adjective."
+    }
+  ]
+}

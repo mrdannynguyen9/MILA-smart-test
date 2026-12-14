@@ -1,0 +1,145 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import type { Attempt, Child, ChildPrefs, FamilySettings, Settings } from '../types'
+import { defaultPrefs, LocalStore, type Store, type StoreData } from './store'
+
+export type DeviceRole = 'child' | 'parent'
+
+interface AppDataValue {
+  ready: boolean
+  store: Store
+  children: Child[]
+  child: Child | null
+  family: FamilySettings | null
+  /** Family settings plus the current child's prefs. */
+  settings: Settings | null
+  attempts: Attempt[] // attempts of the current child
+  deviceRole: DeviceRole
+  setDeviceRole: (r: DeviceRole) => void
+  selectChild: (id: string) => void
+  saveChild: (c: Child) => Promise<void>
+  saveFamily: (f: FamilySettings) => Promise<void>
+  /** Saves the PIN to the family and everything else to the current child. */
+  saveSettings: (s: Settings) => Promise<void>
+  saveAttempt: (a: Attempt) => Promise<void>
+  deleteAttempt: (a: Attempt) => Promise<void>
+}
+
+const Ctx = createContext<AppDataValue | null>(null)
+
+const ROLE_KEY = 'smarttest.deviceRole'
+const CHILD_KEY = 'smarttest.childId'
+
+type Legacy = Partial<ChildPrefs> | null
+
+export function AppDataProvider({ store: given, children: ui }: { store?: Store; children: ReactNode }) {
+  const [store] = useState<Store>(() => given ?? new LocalStore())
+  const [ready, setReady] = useState(false)
+  const [kids, setKids] = useState<Child[]>([])
+  const [family, setFamily] = useState<FamilySettings | null>(null)
+  const [legacy, setLegacy] = useState<Legacy>(null)
+  const [allAttempts, setAllAttempts] = useState<Attempt[]>([])
+  const [childId, setChildId] = useState<string | null>(() => localStorage.getItem(CHILD_KEY))
+  const [deviceRole, setRole] = useState<DeviceRole>(() => (localStorage.getItem(ROLE_KEY) as DeviceRole) || 'child')
+
+  useEffect(() => {
+    const apply = (d: StoreData) => {
+      setKids([...d.children].sort((a, b) => a.name.localeCompare(b.name)))
+      setFamily(d.family ? { parentPin: d.family.parentPin } : null)
+      setLegacy(d.family)
+      setAllAttempts(d.attempts)
+      setReady(true)
+    }
+    // Cloud: live updates from every device. Local: load once.
+    if (store.subscribe) return store.subscribe(apply)
+    store.load().then(apply)
+  }, [store])
+
+  const child = kids.find((k) => k.id === childId) ?? kids[0] ?? null
+
+  const saveChild = useCallback(
+    async (c: Child) => {
+      setKids((ks) => [...ks.filter((k) => k.id !== c.id), c].sort((a, b) => a.name.localeCompare(b.name)))
+      await store.saveChild(c)
+    },
+    [store],
+  )
+  const saveFamily = useCallback(
+    async (f: FamilySettings) => {
+      setFamily(f)
+      await store.saveFamily(f)
+    },
+    [store],
+  )
+  const saveSettings = useCallback(
+    async ({ parentPin, ...prefs }: Settings) => {
+      if (!child) return
+      if (family?.parentPin !== parentPin) await saveFamily({ parentPin })
+      await saveChild({ ...child, prefs })
+    },
+    [child, family, saveChild, saveFamily],
+  )
+  const saveAttempt = useCallback(
+    async (a: Attempt) => {
+      setAllAttempts((as) => [...as.filter((x) => x.id !== a.id), a])
+      await store.saveAttempt(a)
+    },
+    [store],
+  )
+  const deleteAttempt = useCallback(
+    async (a: Attempt) => {
+      setAllAttempts((as) => as.filter((x) => x.id !== a.id))
+      await store.deleteAttempt(a)
+    },
+    [store],
+  )
+
+  const settings = useMemo<Settings | null>(() => {
+    if (!child || !family) return null
+    const prefs: ChildPrefs = child.prefs ?? {
+      ...defaultPrefs(),
+      ...Object.fromEntries(Object.entries(legacy ?? {}).filter(([k]) => k !== 'parentPin')),
+    }
+    return { parentPin: family.parentPin, ...prefs }
+  }, [child, family, legacy])
+
+  const value = useMemo<AppDataValue>(
+    () => ({
+      ready,
+      store,
+      children: kids,
+      child,
+      family,
+      settings,
+      attempts: child ? allAttempts.filter((a) => a.childId === child.id) : [],
+      deviceRole,
+      setDeviceRole: (r) => {
+        localStorage.setItem(ROLE_KEY, r)
+        setRole(r)
+      },
+      selectChild: (id) => {
+        localStorage.setItem(CHILD_KEY, id)
+        setChildId(id)
+      },
+      saveChild,
+      saveFamily,
+      saveSettings,
+      saveAttempt,
+      deleteAttempt,
+    }),
+    [ready, store, kids, child, family, settings, allAttempts, deviceRole, saveChild, saveFamily, saveSettings, saveAttempt, deleteAttempt],
+  )
+  return <Ctx.Provider value={value}>{ui}</Ctx.Provider>
+}
+
+export function useAppData() {
+  const v = useContext(Ctx)
+  if (!v) throw new Error('useAppData outside provider')
+  return v
+}
+
+/** Same as useAppData but asserts setup is complete. */
+export function useReadyData() {
+  const v = useAppData()
+  if (!v.child || !v.settings) throw new Error('not set up')
+  return { ...v, child: v.child, settings: v.settings }
+}

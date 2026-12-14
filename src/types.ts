@@ -1,0 +1,228 @@
+// ─────────────────────────────────────────────────────────────
+// Content: programs and tests
+// A "program" is one course of tests (e.g. NAPLAN Year 3, a selective
+// school course). Each program has its own sections, skills and tests.
+// Adding a new program = adding a new folder under src/content/programs.
+// ─────────────────────────────────────────────────────────────
+
+export interface Section {
+  id: string // e.g. "numeracy"
+  name: string // e.g. "Numeracy"
+  icon: string // emoji
+  color: string // hex, used for cards and charts
+  /** Show a 🔊 button that reads question prompts aloud. */
+  readAloud?: boolean
+}
+
+export interface RubricCriterion {
+  id: string
+  name: string
+  max: number
+  /** Only applies to this genre (omit = all genres). */
+  genre?: string
+  description: string
+}
+
+export interface Program {
+  id: string // e.g. "naplan-y3"
+  title: string // e.g. "NAPLAN Year 3 Practice"
+  shortTitle: string // e.g. "NAPLAN Y3"
+  description: string
+  sections: Section[]
+  /** skill id → label, e.g. "num.fractions": "Fractions" */
+  skills: Record<string, string>
+  /** Rubric for writing tests in this program, if any. */
+  writingRubric?: RubricCriterion[]
+}
+
+/** Inline text supports **bold**, __underline__ and [[highlight]]. */
+export type RichText = string
+
+interface QuestionBase {
+  id: string // unique within the test, e.g. "q1"
+  skill: string // key into Program.skills
+  prompt: RichText
+  /** Inline SVG markup shown with the question (clocks, shapes, graphs…). */
+  image?: string
+  /** Id of a passage in Test.passages, shown beside the question. */
+  passageId?: string
+  /** Short kid-friendly explanation shown in the review. */
+  explanation: string
+}
+
+/** Pick one. `answer` is the index into choices. */
+export interface MCQuestion extends QuestionBase {
+  type: 'mc'
+  choices: RichText[]
+  answer: number
+  /** Optional SVG per choice (same order as choices). */
+  choiceImages?: string[]
+}
+
+/** Pick all that apply. */
+export interface MultiQuestion extends QuestionBase {
+  type: 'multi'
+  choices: RichText[]
+  answer: number[]
+}
+
+/** Type an answer. Matching ignores case, spaces and trailing full stops. */
+export interface InputQuestion extends QuestionBase {
+  type: 'input'
+  answer: string[] // all accepted answers
+  inputMode: 'numeric' | 'text'
+  prefix?: string // e.g. "$"
+  suffix?: string // e.g. "cm"
+}
+
+/** Tap word(s) in a sentence. Tokens are split on spaces; answer = token indexes. */
+export interface TapWordQuestion extends QuestionBase {
+  type: 'tapword'
+  sentence: string
+  answer: number[]
+}
+
+/** Put items in order. `items` is listed in the CORRECT order; the app shuffles. */
+export interface OrderQuestion extends QuestionBase {
+  type: 'order'
+  items: RichText[]
+}
+
+/** Listen to a word read aloud and type it (spelling dictation). */
+export interface SpellQuestion extends QuestionBase {
+  type: 'spell'
+  /** The word on its own, read aloud first. */
+  word: string
+  /** A sentence that uses the word, read aloud after it. */
+  sentence: string
+  answer: string[]
+}
+
+export type Question =
+  | MCQuestion
+  | MultiQuestion
+  | InputQuestion
+  | TapWordQuestion
+  | OrderQuestion
+  | SpellQuestion
+
+export interface Passage {
+  id: string
+  title: string
+  /** Paragraphs separated by blank lines. RichText allowed. */
+  body: string
+  /** Optional type label, e.g. "Story", "Information", "Poem". */
+  kind?: string
+  image?: string
+}
+
+interface TestBase {
+  id: string // unique within the program, e.g. "day01"
+  programId: string
+  order: number // 1-based position in the program
+  section: string // Section.id
+  title: string
+  /** Suggested time; the timer shows this when on. */
+  timeLimitMin: number
+  /** Kid-facing intro shown on the Today card. */
+  blurb: string
+  /**
+   * Extra practice made on request. Not part of the daily sequence:
+   * shown as a bonus card under today's task until finished.
+   */
+  bonus?: boolean
+}
+
+export interface QuizTest extends TestBase {
+  kind: 'quiz'
+  passages?: Passage[]
+  questions: Question[]
+}
+
+export interface WritingTest extends TestBase {
+  kind: 'writing'
+  genre: 'narrative' | 'persuasive'
+  prompt: RichText
+  /** Idea starters shown under the prompt. */
+  ideas: string[]
+  /** Reminders shown in the "how to do well" box. */
+  tips: string[]
+  image?: string
+}
+
+export type Test = QuizTest | WritingTest
+
+// ─────────────────────────────────────────────────────────────
+// Results
+// ─────────────────────────────────────────────────────────────
+
+export type AnswerValue = number | number[] | string | null
+
+export interface AnswerRecord {
+  value: AnswerValue
+  correct: boolean
+  /** Milliseconds spent on the question (summed over visits). */
+  timeMs: number
+}
+
+export interface WritingMarking {
+  transcript: string
+  scores: Record<string, number> // criterion id → score
+  total: number
+  max: number
+  strengths: string[]
+  nextSteps: string[]
+  markedAt: number
+  /** Parent's own note. */
+  parentNote?: string
+}
+
+export interface Attempt {
+  id: string
+  childId: string
+  programId: string
+  testId: string
+  /** "in-progress" → "done" (quiz) or "submitted" → "marked" (writing). */
+  status: 'in-progress' | 'done' | 'submitted' | 'marked'
+  startedAt: number
+  finishedAt?: number
+  /** Retakes are kept; the first finished attempt is the "real" score. */
+  isRetake?: boolean
+  // quiz
+  answers: Record<string, AnswerRecord>
+  currentIndex: number
+  score?: number
+  maxScore?: number
+  // writing (currentIndex is the step: 0 read prompt, 1 writing, 2 hand in)
+  writingStartedAt?: number
+  photos?: string[] // only on attempts saved by older versions (photo upload was removed)
+  marking?: WritingMarking
+}
+
+export interface Child {
+  id: string
+  name: string
+  avatar: string // emoji
+  /** Programs shown on this child's Today screen, in order. */
+  activePrograms: string[]
+  /** This child's own test settings (missing on profiles made before v2: use defaults). */
+  prefs?: ChildPrefs
+}
+
+/** Settings that belong to one child. */
+export interface ChildPrefs {
+  timerOn: boolean
+  paused: boolean
+  /** "programId/testId" keys the parent unlocked early. */
+  earlyUnlocks: string[]
+  /** "programId/testId" keys the parent allowed to retake. */
+  retakesAllowed: string[]
+}
+
+/** Settings shared by the whole family. */
+export interface FamilySettings {
+  parentPin: string // 4 digits
+}
+
+/** What pages see: the family settings plus the current child's prefs. */
+export interface Settings extends FamilySettings, ChildPrefs {}

@@ -1,0 +1,265 @@
+{
+  "id": "day03",
+  "programId": "naplan-y3",
+  "order": 3,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Warm-Up Words",
+  "blurb": "Let's warm up your spelling and sentence skills!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "train",
+      "sentence": "We rode the train into the city.",
+      "answer": [
+        "train"
+      ],
+      "explanation": "'Train' uses 'ai' to make the long 'a' sound in the middle of a word."
+    },
+    {
+      "id": "q2",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the word that needs a capital letter.",
+      "sentence": "We went to the beach on saturday.",
+      "answer": [
+        6
+      ],
+      "explanation": "Days of the week always start with a capital letter."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which mark should go at the end of this sentence? __Where is my hat__",
+      "choices": [
+        ".",
+        "?",
+        "!",
+        ","
+      ],
+      "answer": 1,
+      "explanation": "It is asking something, so it needs a question mark."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "green",
+      "sentence": "My favourite colour is green.",
+      "answer": [
+        "green"
+      ],
+      "explanation": "'Green' uses 'ee' to make the long 'e' sound."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: I can see a big [[tre]] in the park. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "tree"
+      ],
+      "explanation": "'Tree' has two e's to make the long 'e' sound."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence? The dogs ___ barking loudly.",
+      "choices": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "'Dogs' means more than one, so we use 'are'."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "night",
+      "sentence": "The stars shine at night.",
+      "answer": [
+        "night"
+      ],
+      "explanation": "'Night' uses 'igh' to make the long 'i' sound."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence? Yesterday I ___ to the shop.",
+      "choices": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "answer": 2,
+      "explanation": "'Yesterday' means it already happened, so we use 'went'."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "coat",
+      "sentence": "Put on your coat because it is cold.",
+      "answer": [
+        "coat"
+      ],
+      "explanation": "'Coat' uses 'oa' to make the long 'o' sound."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.word-types",
+      "prompt": "Which word is a noun (a person, place or thing)?",
+      "choices": [
+        "ran",
+        "happy",
+        "apple",
+        "quickly"
+      ],
+      "answer": 2,
+      "explanation": "An apple is a thing, so 'apple' is a noun. 'Ran' is a doing word, 'happy' describes and 'quickly' tells how."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: My [[muther]] made pancakes for us. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "mother"
+      ],
+      "explanation": "'Mother' starts with 'mo', even though it sounds like 'mu'."
+    },
+    {
+      "id": "q12",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the TWO words that need a capital letter.",
+      "sentence": "my friend sam has a red bike.",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Every sentence starts with a capital letter, and names like Sam do too."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "said",
+      "sentence": "Mum said it was time for bed.",
+      "answer": [
+        "said"
+      ],
+      "explanation": "'Said' is a tricky word. It sounds like 'sed' but is spelt s-a-i-d."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence? Mia lost her hat. ___ looked everywhere for it.",
+      "choices": [
+        "Her",
+        "She",
+        "Hers",
+        "It"
+      ],
+      "answer": 1,
+      "explanation": "Mia is the one doing the looking, so we use 'She'. We don't say 'Her looked'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence? It was raining, ___ we took an umbrella.",
+      "choices": [
+        "so",
+        "but",
+        "or",
+        "until"
+      ],
+      "answer": 0,
+      "explanation": "'So' tells us what happened because of the rain."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "jumped",
+      "sentence": "The frog jumped into the pond.",
+      "answer": [
+        "jumped"
+      ],
+      "explanation": "'Jumped' is 'jump' + 'ed'. The 'ed' sounds like 't' but we still write 'ed'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: The dog [[barkt]] at the cat. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "barked"
+      ],
+      "explanation": "When something already happened we add 'ed', even when it sounds like 't'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence is written correctly?",
+      "choices": [
+        "the bird sang a song.",
+        "The bird sang a song.",
+        "The bird sang a song",
+        "the bird sang a song"
+      ],
+      "answer": 1,
+      "explanation": "A sentence starts with a capital letter and ends with a full stop."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "they",
+      "sentence": "They are going to the beach.",
+      "answer": [
+        "they"
+      ],
+      "explanation": "'They' is a tricky word that ends in 'ey'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence? I have ___ apples in my lunchbox.",
+      "choices": [
+        "two",
+        "too",
+        "to",
+        "tow"
+      ],
+      "answer": 0,
+      "explanation": "'Two' is the number 2."
+    }
+  ]
+}

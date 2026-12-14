@@ -1,0 +1,254 @@
+{
+  "id": "day08",
+  "programId": "naplan-y3",
+  "order": 8,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Fractions, Measuring and Maps",
+  "blurb": "Share it, measure it, find it on the map. You've got this!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "What fraction of the circle is shaded?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M100,100 L100.0,15.0 A85,85 0 0 1 100.0,185.0 Z' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L100.0,185.0 A85,85 0 0 1 100.0,15.0 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "one quarter",
+        "one half",
+        "one third",
+        "two halves"
+      ],
+      "answer": 1,
+      "explanation": "The circle is cut into 2 equal parts and 1 part is shaded. That is one half."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "A bag has only **red** marbles in it. Zac takes one marble without looking. Getting a red marble is …",
+      "choices": [
+        "certain",
+        "likely",
+        "unlikely",
+        "impossible"
+      ],
+      "answer": 0,
+      "explanation": "Every marble in the bag is red, so Zac will get red for sure. That is certain."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "Which unit is best for measuring the length of a pencil?",
+      "choices": [
+        "metres",
+        "centimetres",
+        "kilograms",
+        "litres"
+      ],
+      "answer": 1,
+      "explanation": "A pencil is short, so we use centimetres. Kilograms are for mass and litres are for how much a container holds."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Which animal is just to the **right** of the cat?",
+      "image": "<svg viewBox='0 0 450 100' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='100' height='80' rx='12' fill='#E07B2E'/><text x='60' y='50' font-family='sans-serif' font-size='20' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>dog</text><rect x='120' y='10' width='100' height='80' rx='12' fill='#9A55D6'/><text x='170' y='50' font-family='sans-serif' font-size='20' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>cat</text><rect x='230' y='10' width='100' height='80' rx='12' fill='#3B6FF0'/><text x='280' y='50' font-family='sans-serif' font-size='20' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>fish</text><rect x='340' y='10' width='100' height='80' rx='12' fill='#2BA84A'/><text x='390' y='50' font-family='sans-serif' font-size='20' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>bird</text></svg>",
+      "choices": [
+        "dog",
+        "bird",
+        "fish",
+        "cat"
+      ],
+      "answer": 2,
+      "explanation": "Find the cat, then look at the box next to it on the right-hand side. That is the fish."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "What fraction of the rectangle is shaded?",
+      "image": "<svg viewBox='0 0 260 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='60.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='70.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='130.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='190.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "one half",
+        "one third",
+        "one quarter",
+        "four"
+      ],
+      "answer": 2,
+      "explanation": "The rectangle has 4 equal parts and 1 is shaded. That is one quarter."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "Which colour is the spinner **most likely** to land on?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'><path d='M110,110 L110.0,15.0 A95,95 0 0 1 192.3,62.5 Z' fill='#3B6FF0' stroke='#FFFFFF' stroke-width='3'/><text x='141.0' y='56.3' font-family='sans-serif' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>blue</text><path d='M110,110 L192.3,62.5 A95,95 0 0 1 192.3,157.5 Z' fill='#3B6FF0' stroke='#FFFFFF' stroke-width='3'/><text x='172.0' y='110.0' font-family='sans-serif' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>blue</text><path d='M110,110 L192.3,157.5 A95,95 0 0 1 110.0,205.0 Z' fill='#F5D000' stroke='#FFFFFF' stroke-width='3'/><text x='141.0' y='163.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>yellow</text><path d='M110,110 L110.0,205.0 A95,95 0 0 1 27.7,157.5 Z' fill='#3B6FF0' stroke='#FFFFFF' stroke-width='3'/><text x='79.0' y='163.7' font-family='sans-serif' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>blue</text><path d='M110,110 L27.7,157.5 A95,95 0 0 1 27.7,62.5 Z' fill='#3B6FF0' stroke='#FFFFFF' stroke-width='3'/><text x='48.0' y='110.0' font-family='sans-serif' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>blue</text><path d='M110,110 L27.7,62.5 A95,95 0 0 1 110.0,15.0 Z' fill='#3B6FF0' stroke='#FFFFFF' stroke-width='3'/><text x='79.0' y='56.3' font-family='sans-serif' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>blue</text><circle cx='110' cy='110' r='95' fill='none' stroke='#2B2D42' stroke-width='3'/><line x1='110' y1='110' x2='140' y2='70' stroke='#2B2D42' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='7' fill='#2B2D42'/></svg>",
+      "choices": [
+        "yellow",
+        "blue",
+        "red",
+        "blue and yellow are just as likely"
+      ],
+      "answer": 1,
+      "explanation": "5 of the 6 parts are blue and only 1 part is yellow. Blue takes up the most space, so it is most likely."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Kai is facing the school. He makes a **half turn**. What is he facing now?",
+      "image": "<svg viewBox='0 0 400 340' xmlns='http://www.w3.org/2000/svg'><rect x='150' y='25' width='100' height='50' rx='10' fill='#3B6FF0'/><text x='200' y='50' font-family='sans-serif' font-size='18' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>school</text><rect x='300' y='145' width='100' height='50' rx='10' fill='#2BA84A'/><text x='350' y='170' font-family='sans-serif' font-size='18' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>park</text><rect x='150' y='265' width='100' height='50' rx='10' fill='#E07B2E'/><text x='200' y='290' font-family='sans-serif' font-size='18' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>shop</text><rect x='0' y='145' width='100' height='50' rx='10' fill='#9A55D6'/><text x='50' y='170' font-family='sans-serif' font-size='18' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>pool</text><circle cx='200' cy='170' r='26' fill='#FFD6A5' stroke='#2B2D42' stroke-width='3'/><text x='200' y='171' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>Kai</text><line x1='200' y1='140' x2='200' y2='100' stroke='#D7263D' stroke-width='5'/><polygon points='200,85 190,104 210,104' fill='#D7263D'/></svg>",
+      "choices": [
+        "park",
+        "pool",
+        "school",
+        "shop"
+      ],
+      "answer": 3,
+      "explanation": "A half turn means you turn around to face the opposite way. The shop is opposite the school."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "How heavy is the bag of potatoes on the scale?",
+      "image": "<svg viewBox='0 0 300 285' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='245' width='260' height='30' rx='8' fill='#8D99AE'/><rect x='130' y='230' width='40' height='20' fill='#8D99AE'/><circle cx='150' cy='150' r='122' fill='#EDF2F4' stroke='#2B2D42' stroke-width='4'/><line x1='72.2' y1='227.8' x2='84.9' y2='215.1' stroke='#2B2D42' stroke-width='3'/><text x='96.3' y='204.7' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>0</text><line x1='45.4' y1='184.0' x2='54.9' y2='180.9' stroke='#2B2D42' stroke-width='2'/><line x1='41.4' y1='132.8' x2='59.1' y2='135.6' stroke='#2B2D42' stroke-width='3'/><text x='74.9' y='139.1' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>2</text><line x1='61.0' y1='85.3' x2='69.1' y2='91.2' stroke='#2B2D42' stroke-width='2'/><line x1='100.1' y1='52.0' x2='108.2' y2='68.0' stroke='#2B2D42' stroke-width='3'/><text x='115.5' y='83.3' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>4</text><line x1='150.0' y1='40.0' x2='150.0' y2='50.0' stroke='#2B2D42' stroke-width='2'/><line x1='199.9' y1='52.0' x2='191.8' y2='68.0' stroke='#2B2D42' stroke-width='3'/><text x='184.5' y='83.3' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>6</text><line x1='239.0' y1='85.3' x2='230.9' y2='91.2' stroke='#2B2D42' stroke-width='2'/><line x1='258.6' y1='132.8' x2='240.9' y2='135.6' stroke='#2B2D42' stroke-width='3'/><text x='225.1' y='139.1' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>8</text><line x1='254.6' y1='184.0' x2='245.1' y2='180.9' stroke='#2B2D42' stroke-width='2'/><line x1='227.8' y1='227.8' x2='215.1' y2='215.1' stroke='#2B2D42' stroke-width='3'/><text x='203.7' y='204.7' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>10</text><text x='150' y='200' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>kg</text><line x1='150' y1='150' x2='232.5' y2='90.0' stroke='#D7263D' stroke-width='4' stroke-linecap='round'/><circle cx='150' cy='150' r='7' fill='#2B2D42'/></svg>",
+      "choices": [
+        "6 kg",
+        "7 kg",
+        "8 kg",
+        "70 kg"
+      ],
+      "answer": 1,
+      "explanation": "The arrow is one small mark past 6 and one small mark before 8. That is 7 kg."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Which shape has **one third** shaded?",
+      "choices": [
+        "Shape A",
+        "Shape B",
+        "Shape C",
+        "Shape D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 260 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='60.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='70.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='130.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='190.0' y='10' width='60.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 260 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='40.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='50.0' y='10' width='120.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='170.0' y='10' width='80.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M100,100 L100.0,15.0 A85,85 0 0 1 173.6,142.5 Z' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L173.6,142.5 A85,85 0 0 1 26.4,142.5 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L26.4,142.5 A85,85 0 0 1 100.0,15.0 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 260 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='90.0' y='10' width='80.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='170.0' y='10' width='80.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "One third means 3 **equal** parts with 1 shaded. Shape B has 3 parts, but they are not the same size. Shape C is right."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Look at the map. Where is the **tree**?",
+      "image": "<svg viewBox='0 0 370 370' xmlns='http://www.w3.org/2000/svg'><text x='80.0' y='20' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>A</text><text x='160.0' y='20' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>B</text><text x='240.0' y='20' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>C</text><text x='320.0' y='20' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>D</text><text x='20' y='80.0' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>1</text><text x='20' y='160.0' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>2</text><text x='20' y='240.0' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>3</text><text x='20' y='320.0' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>4</text><rect x='40' y='40' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='120' y='40' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='200' y='40' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='280' y='40' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='40' y='120' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='120' y='120' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='200' y='120' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='280' y='120' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='40' y='200' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='120' y='200' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='200' y='200' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='280' y='200' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='40' y='280' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='120' y='280' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='200' y='280' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='280' y='280' width='80' height='80' fill='#F1F8E9' stroke='#2B2D42' stroke-width='2'/><rect x='126' y='206' width='68' height='68' rx='10' fill='#2BA84A'/><text x='160.0' y='240.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>tree</text><rect x='286' y='46' width='68' height='68' rx='10' fill='#E07B2E'/><text x='320.0' y='80.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>house</text><rect x='46' y='126' width='68' height='68' rx='10' fill='#3B6FF0'/><text x='80.0' y='160.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>pond</text><rect x='206' y='286' width='68' height='68' rx='10' fill='#9A55D6'/><text x='240.0' y='320.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>swing</text><rect x='206' y='126' width='68' height='68' rx='10' fill='#8D6E63'/><text x='240.0' y='160.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>bench</text></svg>",
+      "choices": [
+        "C2",
+        "B3",
+        "B2",
+        "A3"
+      ],
+      "answer": 1,
+      "explanation": "Go along the top to letter B, then down the side to number 3. The tree is in B3."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "What fraction of the rectangle is shaded?",
+      "image": "<svg viewBox='0 0 260 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='30.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='40.0' y='10' width='30.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='70.0' y='10' width='30.0' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='100.0' y='10' width='30.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='130.0' y='10' width='30.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='160.0' y='10' width='30.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='190.0' y='10' width='30.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='220.0' y='10' width='30.0' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "three quarters",
+        "five eighths",
+        "three eighths",
+        "three fifths"
+      ],
+      "answer": 2,
+      "explanation": "There are 8 equal parts and 3 are shaded. That is three eighths."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "How much water is in the jug?",
+      "image": "<svg viewBox='0 0 280 305' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='130.0' width='130' height='150.0' fill='#8EC5FF'/><path d='M70,20 L70,280 L200,280 L200,20' fill='none' stroke='#2B2D42' stroke-width='4'/><path d='M200,50 C250,50 250,150 200,150' fill='none' stroke='#2B2D42' stroke-width='6'/><line x1='70' y1='255.0' x2='84' y2='255.0' stroke='#2B2D42' stroke-width='2'/><line x1='70' y1='230.0' x2='96' y2='230.0' stroke='#2B2D42' stroke-width='3'/><text x='64' y='230.0' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>200</text><line x1='70' y1='205.0' x2='84' y2='205.0' stroke='#2B2D42' stroke-width='2'/><line x1='70' y1='180.0' x2='96' y2='180.0' stroke='#2B2D42' stroke-width='3'/><text x='64' y='180.0' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>400</text><line x1='70' y1='155.0' x2='84' y2='155.0' stroke='#2B2D42' stroke-width='2'/><line x1='70' y1='130.0' x2='96' y2='130.0' stroke='#2B2D42' stroke-width='3'/><text x='64' y='130.0' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>600</text><line x1='70' y1='105.0' x2='84' y2='105.0' stroke='#2B2D42' stroke-width='2'/><line x1='70' y1='80.0' x2='96' y2='80.0' stroke='#2B2D42' stroke-width='3'/><text x='64' y='80.0' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>800</text><line x1='70' y1='55.0' x2='84' y2='55.0' stroke='#2B2D42' stroke-width='2'/><line x1='70' y1='30.0' x2='96' y2='30.0' stroke='#2B2D42' stroke-width='3'/><text x='64' y='30.0' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>1000</text><text x='64' y='298' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='end' font-weight='bold' dominant-baseline='middle'>mL</text></svg>",
+      "choices": [
+        "500 mL",
+        "600 mL",
+        "700 mL",
+        "60 mL"
+      ],
+      "answer": 1,
+      "explanation": "The water comes up to the line with 600 next to it. So there are 600 mL of water."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "num.chance",
+      "prompt": "Pick the **TWO** things that are **impossible**.",
+      "choices": [
+        "A dog flies to the Moon on its own today.",
+        "You flip a coin and get heads.",
+        "You roll a normal dice and get a 7.",
+        "It will be dark tonight.",
+        "Your teacher reads a story today."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Dogs cannot fly to the Moon, and a normal dice only has the numbers 1 to 6. Those two can never happen."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "num.measure",
+      "prompt": "How long is the pencil?",
+      "image": "<svg viewBox='0 0 440 130' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='60' width='420' height='60' fill='#FFE8A3' stroke='#2B2D42' stroke-width='2'/><line x1='20.0' y1='60' x2='20.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='20.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>0</text><line x1='24.0' y1='60' x2='24.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='28.0' y1='60' x2='28.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='32.0' y1='60' x2='32.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='36.0' y1='60' x2='36.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='40.0' y1='60' x2='40.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='44.0' y1='60' x2='44.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='48.0' y1='60' x2='48.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='52.0' y1='60' x2='52.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='56.0' y1='60' x2='56.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='60.0' y1='60' x2='60.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='60.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>1</text><line x1='64.0' y1='60' x2='64.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='68.0' y1='60' x2='68.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='72.0' y1='60' x2='72.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='76.0' y1='60' x2='76.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='80.0' y1='60' x2='80.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='84.0' y1='60' x2='84.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='88.0' y1='60' x2='88.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='92.0' y1='60' x2='92.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='96.0' y1='60' x2='96.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='100.0' y1='60' x2='100.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='100.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>2</text><line x1='104.0' y1='60' x2='104.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='108.0' y1='60' x2='108.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='112.0' y1='60' x2='112.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='116.0' y1='60' x2='116.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='120.0' y1='60' x2='120.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='124.0' y1='60' x2='124.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='128.0' y1='60' x2='128.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='132.0' y1='60' x2='132.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='136.0' y1='60' x2='136.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='140.0' y1='60' x2='140.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='140.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>3</text><line x1='144.0' y1='60' x2='144.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='148.0' y1='60' x2='148.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='152.0' y1='60' x2='152.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='156.0' y1='60' x2='156.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='160.0' y1='60' x2='160.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='164.0' y1='60' x2='164.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='168.0' y1='60' x2='168.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='172.0' y1='60' x2='172.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='176.0' y1='60' x2='176.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='180.0' y1='60' x2='180.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='180.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>4</text><line x1='184.0' y1='60' x2='184.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='188.0' y1='60' x2='188.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='192.0' y1='60' x2='192.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='196.0' y1='60' x2='196.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='200.0' y1='60' x2='200.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='204.0' y1='60' x2='204.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='208.0' y1='60' x2='208.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='212.0' y1='60' x2='212.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='216.0' y1='60' x2='216.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='220.0' y1='60' x2='220.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='220.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>5</text><line x1='224.0' y1='60' x2='224.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='228.0' y1='60' x2='228.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='232.0' y1='60' x2='232.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='236.0' y1='60' x2='236.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='240.0' y1='60' x2='240.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='244.0' y1='60' x2='244.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='248.0' y1='60' x2='248.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='252.0' y1='60' x2='252.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='256.0' y1='60' x2='256.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='260.0' y1='60' x2='260.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='260.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>6</text><line x1='264.0' y1='60' x2='264.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='268.0' y1='60' x2='268.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='272.0' y1='60' x2='272.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='276.0' y1='60' x2='276.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='280.0' y1='60' x2='280.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='284.0' y1='60' x2='284.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='288.0' y1='60' x2='288.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='292.0' y1='60' x2='292.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='296.0' y1='60' x2='296.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='300.0' y1='60' x2='300.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='300.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>7</text><line x1='304.0' y1='60' x2='304.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='308.0' y1='60' x2='308.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='312.0' y1='60' x2='312.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='316.0' y1='60' x2='316.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='320.0' y1='60' x2='320.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='324.0' y1='60' x2='324.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='328.0' y1='60' x2='328.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='332.0' y1='60' x2='332.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='336.0' y1='60' x2='336.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='340.0' y1='60' x2='340.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='340.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>8</text><line x1='344.0' y1='60' x2='344.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='348.0' y1='60' x2='348.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='352.0' y1='60' x2='352.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='356.0' y1='60' x2='356.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='360.0' y1='60' x2='360.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='364.0' y1='60' x2='364.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='368.0' y1='60' x2='368.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='372.0' y1='60' x2='372.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='376.0' y1='60' x2='376.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='380.0' y1='60' x2='380.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='380.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>9</text><line x1='384.0' y1='60' x2='384.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='388.0' y1='60' x2='388.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='392.0' y1='60' x2='392.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='396.0' y1='60' x2='396.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='400.0' y1='60' x2='400.0' y2='74' stroke='#2B2D42' stroke-width='1'/><line x1='404.0' y1='60' x2='404.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='408.0' y1='60' x2='408.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='412.0' y1='60' x2='412.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='416.0' y1='60' x2='416.0' y2='68' stroke='#2B2D42' stroke-width='1'/><line x1='420.0' y1='60' x2='420.0' y2='82' stroke='#2B2D42' stroke-width='2'/><text x='420.0' y='100' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>10</text><text x='415' y='112' font-family='sans-serif' font-size='12' fill='#2B2D42' text-anchor='end' font-weight='normal' dominant-baseline='middle'>cm</text><rect x='100' y='20' width='250' height='26' fill='#F5B700' stroke='#2B2D42' stroke-width='2'/><rect x='100' y='20' width='14' height='26' fill='#E85D75' stroke='#2B2D42' stroke-width='2'/><polygon points='350,20 380,33 350,46' fill='#F3D9B1' stroke='#2B2D42' stroke-width='2'/><polygon points='371,29.1 380,33 371,36.9' fill='#2B2D42'/><line x1='100' y1='46' x2='100' y2='60' stroke='#D7263D' stroke-width='2' stroke-dasharray='3,3'/><line x1='380' y1='33' x2='380' y2='60' stroke='#D7263D' stroke-width='2' stroke-dasharray='3,3'/></svg>",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "7"
+      ],
+      "explanation": "The pencil starts at 2 and ends at 9. Count the centimetres from 2 to 9: that is 7 cm."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "num.fractions",
+      "prompt": "There are 20 children in a class. **One quarter** of them wear glasses. How many children wear glasses?",
+      "inputMode": "numeric",
+      "suffix": "children",
+      "answer": [
+        "5"
+      ],
+      "explanation": "One quarter means 4 equal groups. 20 shared into 4 groups is 5 in each group, so 5 children."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Start on the star. Move **2 squares right** and then **1 square up**. Where do you land?",
+      "image": "<svg viewBox='0 0 420 340' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='90' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='170' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='250' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='330' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='10' y='90' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='90' y='90' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='170' y='90' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='250' y='90' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='330' y='90' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='10' y='170' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='90' y='170' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='170' y='170' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='250' y='170' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='330' y='170' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='10' y='250' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='90' y='250' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='170' y='250' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='250' y='250' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><rect x='330' y='250' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2'/><polygon points='50.0,260.0 57.6,279.5 78.5,280.7 62.4,294.0 67.6,314.3 50.0,303.0 32.4,314.3 37.6,294.0 21.5,280.7 42.4,279.5' fill='#F5B700' stroke='#C98E00' stroke-width='2'/><circle cx='210.0' cy='210.0' r='32' fill='#E63946'/><text x='210.0' y='210.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>apple</text><circle cx='210.0' cy='290.0' r='32' fill='#3B6FF0'/><text x='210.0' y='290.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>ball</text><circle cx='130.0' cy='210.0' r='32' fill='#2BA84A'/><text x='130.0' y='210.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>kite</text><circle cx='210.0' cy='130.0' r='32' fill='#9A55D6'/><text x='210.0' y='130.0' font-family='sans-serif' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>bell</text></svg>",
+      "choices": [
+        "ball",
+        "kite",
+        "bell",
+        "apple"
+      ],
+      "answer": 3,
+      "explanation": "From the star, go right 2 squares, then up 1 square. You land on the apple."
+    }
+  ]
+}

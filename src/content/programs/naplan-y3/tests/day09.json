@@ -1,0 +1,258 @@
+{
+  "id": "day09",
+  "programId": "naplan-y3",
+  "order": 9,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Letters, the Moon and a Cheeky Magpie",
+  "blurb": "Read a letter from the outback, blast off to the Moon and duck from a magpie!",
+  "timeLimitMin": 20,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Ella",
+      "kind": "Letter",
+      "body": "Dear Jack,\n\nThank you for the photo of your new puppy. Biscuit looks so cute! I showed it to my teacher on the computer.\n\nDid you know that I do school on a computer now? Our cattle station is 300 kilometres from the nearest town, so I go to School of the Air. Every morning at 8:30, I log in and see my teacher and nine other kids on the screen. Some of them live even further away than me!\n\nAfter lessons, I help Dad feed the poddy calves. A poddy calf is a baby cow that has lost its mother, so we feed it milk from a big bottle. My favourite one is called Rusty because he is the colour of the red dirt.\n\nLast week we had our first rain in six months. Everyone ran outside and danced in the mud, even Dad!\n\nI can't wait to visit you in Brisbane in the holidays. Can Biscuit come to the beach with us?\n\nYour cousin,\n\nElla"
+    },
+    {
+      "id": "p2",
+      "title": "Our Moon",
+      "kind": "Information",
+      "body": "The Moon is Earth's closest neighbour in space. It is about 384 000 kilometres away. If you could drive a car there, it would take about five months, driving day and night!\n\nThe Moon does not make its own light. It looks bright because sunlight bounces off it. As the Moon travels around Earth, we see different amounts of its sunny side. That is why the Moon seems to change shape. These shapes are called phases. A full moon is a complete circle. A crescent moon looks like a thin banana.\n\nThere is no air to breathe and no running water on the Moon, so nothing can live there. There is no wind, either. The footprints that astronauts left in the dusty ground in 1969 are probably still there today.\n\nThe Moon has lots of round holes called craters. They were made long ago when space rocks crashed into it.\n\nNext time you see the Moon, look closely. Can you see the dark patches? They are flat plains made of old lava."
+    },
+    {
+      "id": "p3",
+      "title": "Swooping Season",
+      "kind": "Comic",
+      "body": "**Panel 1:** Two friends, Zac and Priya, are walking to school.\n\n**Zac:** Why are you wearing a bike helmet? You're not even riding a bike!\n\n**Priya:** It's spring. That means it's swooping season.\n\n**Panel 2:** A magpie sits on a branch above the footpath, watching them.\n\n**Zac:** Swooping season? What's that?\n\n**Priya:** In spring, magpies have babies in their nests. Some magpie dads swoop at people who walk too close. They're just protecting their chicks.\n\n**Panel 3:** WHOOSH! The magpie dives at Zac's head. Zac ducks.\n\n**Zac:** Aaargh! It nearly got me!\n\n**Priya:** Quick, let's cross the road and go the long way.\n\n**Panel 4:** The friends are safe on the other side of the road. Zac is holding his school hat on his head with both hands.\n\n**Zac:** Tomorrow I'm wearing my helmet too. Maybe Dad's footy helmet as well!\n\n**Priya:** (laughing) One helmet will do, Zac."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Why does Ella go to School of the Air?",
+      "choices": [
+        "Her home is 300 kilometres from the nearest town.",
+        "She wants to play on the computer.",
+        "She is too sick to go to school.",
+        "Her teacher lives in Brisbane."
+      ],
+      "answer": 0,
+      "explanation": "Ella says the cattle station is \"300 kilometres from the nearest town, so I go to School of the Air\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a [[poddy calf]]?",
+      "choices": [
+        "a cow that is red like the dirt",
+        "a puppy that lives on a farm",
+        "a baby cow that has lost its mother",
+        "a big bottle for milk"
+      ],
+      "answer": 2,
+      "explanation": "Ella explains it: \"A poddy calf is a baby cow that has lost its mother.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why did everyone run outside and dance in the mud?",
+      "choices": [
+        "It was Ella's birthday party.",
+        "They were happy because it had not rained for a long time.",
+        "Dad told them to wash the calves.",
+        "They wanted to get clean."
+      ],
+      "answer": 1,
+      "explanation": "It was \"our first rain in six months\". After such a long dry time, everyone was excited."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the letter end with **Your cousin, Ella**?",
+      "choices": [
+        "to show who the letter is for",
+        "to tell where Ella lives",
+        "to ask Jack a question",
+        "to show who wrote the letter"
+      ],
+      "answer": 3,
+      "explanation": "A letter ends with the writer's name. This shows Ella wrote it to her cousin Jack."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Which city does Jack live in? Copy the word from the letter.",
+      "inputMode": "text",
+      "answer": [
+        "Brisbane"
+      ],
+      "explanation": "Ella writes \"I can't wait to visit you in Brisbane\", so Jack lives in Brisbane."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "Why does the Moon look bright at night?",
+      "choices": [
+        "It is covered in lava.",
+        "It makes its own light.",
+        "It is very close to the stars.",
+        "Sunlight bounces off it."
+      ],
+      "answer": 3,
+      "explanation": "The text says \"It looks bright because sunlight bounces off it.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"These shapes are called [[phases]].\" What are **phases**?",
+      "choices": [
+        "the different shapes the Moon seems to have",
+        "the footprints of astronauts",
+        "the dark patches on the Moon",
+        "the round holes on the Moon"
+      ],
+      "answer": 0,
+      "explanation": "The text says the Moon seems to change shape, and \"these shapes are called phases\", like a full moon or a crescent moon."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why are the astronauts' footprints probably still on the Moon?",
+      "choices": [
+        "The footprints are made of lava.",
+        "The astronauts painted them.",
+        "There is no wind or water to wipe them away.",
+        "Space rocks keep them safe."
+      ],
+      "answer": 2,
+      "explanation": "On Earth, wind and rain would wipe footprints away. The Moon has no air, water or wind, so they stay."
+    },
+    {
+      "id": "q9",
+      "type": "multi",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "Which **two** things does the text say are **not** on the Moon?",
+      "choices": [
+        "dark patches",
+        "air",
+        "dust",
+        "craters",
+        "water"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "The text says \"There is no air to breathe and no running water on the Moon.\" It does have craters, dusty ground and dark patches."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is the whole text mostly about?",
+      "choices": [
+        "how to become an astronaut",
+        "facts about the Moon",
+        "how to drive a car a long way",
+        "why the Sun is hot"
+      ],
+      "answer": 1,
+      "explanation": "Every paragraph gives facts about the Moon: how far away it is, its light, its shapes and its craters."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why was Priya wearing a bike helmet on the way to school?",
+      "choices": [
+        "to keep her head safe from swooping magpies",
+        "because it was going to rain",
+        "because her bike helmet was new",
+        "because she was going to ride her bike home"
+      ],
+      "answer": 0,
+      "explanation": "Priya says \"It's spring. That means it's swooping season.\" The helmet protects her head from magpies."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "Why do some magpies swoop at people in spring?",
+      "choices": [
+        "because they are hungry",
+        "to protect their chicks",
+        "because they want to play",
+        "to steal people's hats"
+      ],
+      "answer": 1,
+      "explanation": "Priya says \"They're just protecting their chicks.\""
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p3",
+      "prompt": "How did Zac feel when the magpie dived at him?",
+      "choices": [
+        "calm",
+        "jealous",
+        "frightened",
+        "bored"
+      ],
+      "answer": 2,
+      "explanation": "Zac ducked and yelled \"Aaargh! It nearly got me!\" He was frightened."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "What do the **Panel** parts, like \"A magpie sits on a branch\", tell the reader?",
+      "choices": [
+        "what the characters are saying",
+        "what the magpie is thinking",
+        "the title of the comic",
+        "what you would see in the pictures"
+      ],
+      "answer": 3,
+      "explanation": "In a comic, the panel notes describe the pictures. The words after a name like **Zac:** are what the characters say."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p3",
+      "prompt": "Why did the author most likely write this comic?",
+      "choices": [
+        "to tell people to hurt magpies",
+        "to sell bike helmets",
+        "to entertain readers and teach them about swooping magpies",
+        "to explain how magpies build nests"
+      ],
+      "answer": 2,
+      "explanation": "The comic is funny (like Zac wanting two helmets), and it also teaches why magpies swoop in spring."
+    }
+  ]
+}

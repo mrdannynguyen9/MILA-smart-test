@@ -1,0 +1,193 @@
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import type { Attempt, Test } from '../../types'
+import { useReadyData } from '../../data/AppData'
+import { content, sectionOf } from '../../content'
+import { isFinished, mainAttempt, streak, todayFor } from '../../logic/schedule'
+import { sectionTrend, skillStats } from '../../logic/stats'
+import { addDays, dayKey, fmtDate, testKey } from '../../logic/util'
+import { TrendChart } from '../../components/TrendChart'
+
+export function Overview() {
+  const { child, attempts, settings, saveSettings } = useReadyData()
+  return (
+    <div className="parent-body">
+      {child.activePrograms.map((pid) => {
+        const p = content.programById[pid]
+        if (!p) return null
+        const seq = content.testsByProgram[pid].filter((t) => !t.bonus)
+        const done = seq.filter((t) => mainAttempt(attempts, pid, t.id)).length
+        const state = todayFor(pid, attempts, settings)
+        const weak = skillStats(pid, attempts)
+          .filter((s) => s.total >= 3)
+          .sort((a, b) => a.pct - b.pct)
+          .slice(0, 3)
+          .filter((s) => s.pct < 80)
+        const toMark = attempts.filter((a) => a.programId === pid && a.status === 'submitted')
+        return (
+          <section key={pid} className="panel">
+            <h2>{p.title}</h2>
+            <div className="stat-row">
+              <div className="stat">
+                <span className="stat-num">
+                  {done}<small>/{seq.length}</small>
+                </span>
+                <span className="muted">days done</span>
+              </div>
+              <div className="stat">
+                <span className="stat-num">🔥 {streak(attempts)}</span>
+                <span className="muted">days in a row</span>
+              </div>
+              <div className="stat">
+                <span className="stat-num small">
+                  {state.kind === 'ready'
+                    ? state.resume ? 'Started, not finished' : 'Not done yet'
+                    : state.kind === 'done-today' ? '✅ Done' : state.kind === 'paused' ? '🌴 Paused' : state.kind === 'finished' ? '🏆 All done' : '—'}
+                </span>
+                <span className="muted">today</span>
+              </div>
+            </div>
+
+            {state.kind === 'done-today' && state.next && (
+              <button
+                className="big-btn"
+                disabled={settings.earlyUnlocks.includes(testKey(pid, state.next.id))}
+                onClick={() => saveSettings({ ...settings, earlyUnlocks: [...settings.earlyUnlocks, testKey(pid, state.next!.id)] })}
+              >
+                {settings.earlyUnlocks.includes(testKey(pid, state.next.id)) ? `Unlocked: ${state.next.title}` : `Unlock the next test now (Day ${state.next.order})`}
+              </button>
+            )}
+
+            {toMark.length > 0 && (
+              <div className="info-box next-box">
+                <h3>📝 Writing waiting to be marked</h3>
+                <ul>
+                  {toMark.map((a) => (
+                    <li key={a.id}>
+                      <Link to={`/parent/attempt/${a.id}`}>{content.getTest(pid, a.testId)?.title}</Link>
+                    </li>
+                  ))}
+                </ul>
+                <p className="muted">Take a photo of the writing and send it to Claude to mark. Then tap the title above to enter the marks.</p>
+              </div>
+            )}
+
+            {weak.length > 0 && (
+              <div className="info-box">
+                <h3>🎯 Needs practice</h3>
+                <ul className="weak-list">
+                  {weak.map((s) => (
+                    <li key={s.skill}>
+                      <span>{sectionOf(pid, s.section)?.icon} {s.label}</span>
+                      <strong>{s.pct}%</strong>
+                      <span className="muted">({s.right}/{s.total})</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link to="/parent/skills" className="small-link">All skills ▶</Link>
+              </div>
+            )}
+
+            <h3>Scores over time</h3>
+            <div className="trend-grid">
+              {p.sections.map((s) => (
+                <TrendChart
+                  key={s.id}
+                  name={`${s.icon} ${s.name}`}
+                  color={s.color}
+                  points={sectionTrend(pid, s.id, attempts)}
+                  totalTests={seq.filter((t) => t.section === s.id).length}
+                />
+              ))}
+            </div>
+          </section>
+        )
+      })}
+
+      <section className="panel">
+        <h3>Last 5 weeks</h3>
+        <Calendar />
+      </section>
+    </div>
+  )
+}
+
+function Calendar() {
+  const { attempts, child } = useReadyData()
+  const [picked, setPicked] = useState<string | null>(null)
+  type Item = { attempt: Attempt; test: Test; color: string; icon: string }
+  const byDay = new Map<string, Item[]>()
+  for (const a of attempts.filter(isFinished)) {
+    const t = content.getTest(a.programId, a.testId)
+    if (!t) continue
+    const s = sectionOf(a.programId, t.section)
+    const k = dayKey(a.finishedAt!)
+    byDay.set(k, [...(byDay.get(k) ?? []), { attempt: a, test: t, color: s?.color ?? '#888', icon: s?.icon ?? '' }])
+  }
+  const today = dayKey()
+  const start = (() => {
+    const d = new Date()
+    const back = (d.getDay() + 6) % 7 // back to Monday
+    return addDays(today, -back - 28)
+  })()
+  const days = Array.from({ length: 35 }, (_, i) => addDays(start, i))
+  // Legend: the sections of the programs this child has on.
+  const legend = child.activePrograms
+    .flatMap((pid) => content.programById[pid]?.sections ?? [])
+    .filter((s, i, all) => all.findIndex((x) => x.name === s.name) === i)
+  const pickedItems = picked ? byDay.get(picked) ?? [] : []
+
+  return (
+    <>
+      <div className="calendar">
+        {['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((d, i) => <span key={i} className="cal-head">{d}</span>)}
+        {days.map((d) => {
+          const items = byDay.get(d) ?? []
+          return (
+            <button
+              key={d}
+              className={`cal-day ${d === today ? 'today' : ''} ${d > today ? 'future' : ''} ${d === picked ? 'picked' : ''}`}
+              disabled={!items.length}
+              onClick={() => setPicked(d === picked ? null : d)}
+              aria-label={`${d}: ${items.map((x) => x.test.title).join(', ') || 'no tests'}`}
+            >
+              <span className="cal-num">{Number(d.slice(8))}</span>
+              <span className="cal-dots">{items.map((x, i) => <i key={i} style={{ background: x.color }} />)}</span>
+            </button>
+          )
+        })}
+      </div>
+      <div className="cal-legend">
+        <span className="muted">Each dot is a finished test:</span>
+        {legend.map((s) => (
+          <span key={s.id} className="legend-item">
+            <i style={{ background: s.color }} /> {s.icon} {s.name}
+          </span>
+        ))}
+      </div>
+      {picked ? (
+        <div className="info-box cal-detail">
+          <h3>{fmtDate(new Date(picked + 'T12:00').getTime())}</h3>
+          <ul>
+            {pickedItems.map((x) => (
+              <li key={x.attempt.id}>
+                <i className="legend-dot" style={{ background: x.color }} /> {x.icon}{' '}
+                <Link to={`/parent/attempt/${x.attempt.id}`}>Day {x.test.order}: {x.test.title}</Link>{' '}
+                <span className="muted">
+                  {x.test.kind === 'quiz'
+                    ? `${x.attempt.score}/${x.attempt.maxScore}`
+                    : x.attempt.marking
+                      ? `${x.attempt.marking.total}/${x.attempt.marking.max}`
+                      : 'waiting to be marked'}
+                  {x.attempt.isRetake && ' (retake)'}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : (
+        <p className="muted small">Tap a day with a dot to see what was done.</p>
+      )}
+    </>
+  )
+}

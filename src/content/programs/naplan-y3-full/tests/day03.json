@@ -1,0 +1,468 @@
+{
+  "id": "day03",
+  "programId": "naplan-y3-full",
+  "order": 3,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar Full Test 1",
+  "blurb": "Your first big Spelling & Grammar test. Listen carefully and do your best!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "boat",
+      "sentence": "We rowed the boat across the lake.",
+      "answer": [
+        "boat"
+      ],
+      "explanation": "Boat has a long o sound spelt with oa: b-oa-t."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "my dog Rex likes to swim.",
+        "My Dog rex likes to swim.",
+        "My dog Rex likes to swim.",
+        "my Dog Rex likes to swim."
+      ],
+      "answer": 2,
+      "explanation": "The first word of a sentence and a name (Rex) need capital letters. \"dog\" does not."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "dishes",
+      "sentence": "After dinner I helped Dad wash the dishes.",
+      "answer": [
+        "dishes"
+      ],
+      "explanation": "Dish ends in sh, so we add -es to make more than one: dishes."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which mark should go at the end of this sentence?\n\nWhat time does the movie start",
+      "choices": [
+        "a full stop .",
+        "a question mark ?",
+        "an exclamation mark !",
+        "a comma ,"
+      ],
+      "answer": 1,
+      "explanation": "The sentence asks something, so it ends with a question mark."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "bedroom",
+      "sentence": "My bedroom has a big window.",
+      "answer": [
+        "bedroom"
+      ],
+      "explanation": "Bedroom is a compound word: bed + room."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nAre you [[comeing]] to my party on Saturday?",
+      "answer": [
+        "coming"
+      ],
+      "explanation": "Come ends in e. Drop the e before adding -ing: coming."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Choose the word that fits.\n\nLast night, Grandpa ___ us a funny story.",
+      "choices": [
+        "tell",
+        "tells",
+        "told",
+        "telling"
+      ],
+      "answer": 2,
+      "explanation": "\"Last night\" means it already happened, so we use the past tense: told."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "light",
+      "sentence": "Please turn on the light.",
+      "answer": [
+        "light"
+      ],
+      "explanation": "The long i sound in light is spelt igh: l-igh-t."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which is the short way of writing **I am**?",
+      "choices": [
+        "Im",
+        "I'm",
+        "Iam'",
+        "I'am"
+      ],
+      "answer": 1,
+      "explanation": "The apostrophe takes the place of the missing a: I'm."
+    },
+    {
+      "id": "q10",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the **verb** (doing word) in this sentence.",
+      "sentence": "The little puppy dug a deep hole.",
+      "answer": [
+        3
+      ],
+      "explanation": "\"Dug\" is what the puppy did, so it is the verb."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "digging",
+      "sentence": "The children were digging in the sandpit.",
+      "answer": [
+        "digging"
+      ],
+      "explanation": "Dig has a short i and ends in one consonant, so we double the g before -ing: digging."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThat is the [[bigest]] pumpkin I have ever seen!",
+      "answer": [
+        "biggest"
+      ],
+      "explanation": "Big has a short i, so we double the g before adding -est: biggest."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "cloud",
+      "sentence": "A dark cloud covered the sun.",
+      "answer": [
+        "cloud"
+      ],
+      "explanation": "The \"ow\" sound in cloud is spelt ou: c-l-ou-d."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Choose the word that fits.\n\nMy new shoes ___ under the bed.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "Shoes means more than one, so we use \"are\"."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "At the farm we saw cows sheep, goats, and, ducks.",
+        "At the farm, we saw, cows sheep goats and ducks.",
+        "At the farm we saw cows, sheep, goats and ducks.",
+        "At the farm we saw cows, sheep goats, and ducks."
+      ],
+      "answer": 2,
+      "explanation": "In a list, put a comma between the things and use \"and\" before the last one."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "knock",
+      "sentence": "Please knock on the door before you come in.",
+      "answer": [
+        "knock"
+      ],
+      "explanation": "Knock starts with a silent k and ends with ck."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe [[monkies]] swung from branch to branch.",
+      "answer": [
+        "monkeys"
+      ],
+      "explanation": "Monkey ends in ey (a vowel then y), so we just add s: monkeys."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Choose the correct word.\n\nI have ___ pet rabbits called Fluff and Bean.",
+      "choices": [
+        "to",
+        "too",
+        "two"
+      ],
+      "answer": 2,
+      "explanation": "\"Two\" is the number 2. There are two rabbits."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "cities",
+      "sentence": "Sydney and Melbourne are big cities.",
+      "answer": [
+        "cities"
+      ],
+      "explanation": "City ends in a consonant then y, so change the y to i and add -es: cities."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Choose the word that fits.\n\nLucy lost her hat, so Tom helped ___ find it.",
+      "choices": [
+        "she",
+        "her",
+        "hers",
+        "he"
+      ],
+      "answer": 1,
+      "explanation": "Tom helped Lucy, so we use \"her\"."
+    },
+    {
+      "id": "q21",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "blew",
+      "sentence": "The wind blew my hat into the pond.",
+      "answer": [
+        "blew"
+      ],
+      "explanation": "Blew (the past of blow) is spelt ew. Blue is the colour."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Choose the best joining word.\n\nWe took our umbrellas ___ the sky was dark and grey.",
+      "choices": [
+        "because",
+        "but",
+        "or",
+        "until"
+      ],
+      "answer": 0,
+      "explanation": "\"Because\" gives the reason we took umbrellas: the sky was grey."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nMum cooked dinner in the [[kichen]].",
+      "answer": [
+        "kitchen"
+      ],
+      "explanation": "Kitchen has a t before the ch: k-i-t-ch-e-n."
+    },
+    {
+      "id": "q24",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "kindness",
+      "sentence": "Thank you for your kindness.",
+      "answer": [
+        "kindness"
+      ],
+      "explanation": "Kindness is kind + the suffix -ness."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "choices": [
+        "\"Look at that huge wave! shouted Ava.\"",
+        "Look at that \"huge wave!\" shouted Ava.",
+        "\"Look at that huge wave!\" shouted Ava.",
+        "\"Look at that huge wave!\" \"shouted Ava.\""
+      ],
+      "answer": 2,
+      "explanation": "Speech marks go around only the words Ava said: \"Look at that huge wave!\""
+    },
+    {
+      "id": "q26",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "lotion",
+      "sentence": "Mum rubbed lotion on my dry skin.",
+      "answer": [
+        "lotion"
+      ],
+      "explanation": "The \"shun\" sound at the end of lotion is spelt -tion."
+    },
+    {
+      "id": "q27",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "The desk belongs to the teacher. Which sentence is correct?",
+      "choices": [
+        "The teachers desk is tidy.",
+        "The teacher's desk is tidy.",
+        "The teachers' desk's is tidy.",
+        "The teacher,s desk is tidy."
+      ],
+      "answer": 1,
+      "explanation": "For one owner, add an apostrophe and s: the teacher's desk."
+    },
+    {
+      "id": "q28",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "dislike",
+      "sentence": "I dislike cold, soggy chips.",
+      "answer": [
+        "dislike"
+      ],
+      "explanation": "The prefix dis- means \"not\". Dislike is dis + like."
+    },
+    {
+      "id": "q29",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Which **two** words are nouns (naming words)?\n\nThe hungry koala ate leaves slowly.",
+      "choices": [
+        "hungry",
+        "koala",
+        "ate",
+        "leaves",
+        "slowly"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "\"Koala\" and \"leaves\" name things, so they are nouns."
+    },
+    {
+      "id": "q30",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "climb",
+      "sentence": "We will climb to the top of the hill.",
+      "answer": [
+        "climb"
+      ],
+      "explanation": "Climb ends with a silent b: c-l-i-m-b."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is a complete sentence?",
+      "choices": [
+        "After the long walk home.",
+        "My grandma knitted a warm scarf.",
+        "Because it was cold.",
+        "The shiny new scooter."
+      ],
+      "answer": 1,
+      "explanation": "It tells who (my grandma) and what she did (knitted a scarf), so it makes sense on its own."
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI eat some fruit [[evry]] day.",
+      "answer": [
+        "every"
+      ],
+      "explanation": "Every has three parts: ev-er-y. Don't forget the middle e."
+    },
+    {
+      "id": "q33",
+      "type": "tapword",
+      "skill": "conv.spelling",
+      "prompt": "Tap the word that is spelt **wrong**.",
+      "sentence": "My brother hurt his nee when he fell off his bike.",
+      "answer": [
+        4
+      ],
+      "explanation": "Knee starts with a silent k: k-n-e-e."
+    },
+    {
+      "id": "q34",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "friend",
+      "sentence": "My best friend lives next door.",
+      "answer": [
+        "friend"
+      ],
+      "explanation": "Friend is a tricky word: f-r-i-e-n-d. It ends with \"end\"."
+    },
+    {
+      "id": "q35",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt correctly?",
+      "choices": [
+        "elefant",
+        "eliphant",
+        "elephant",
+        "elephent"
+      ],
+      "answer": 2,
+      "explanation": "Elephant uses ph for the f sound: e-l-e-ph-a-n-t."
+    },
+    {
+      "id": "q36",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nOur class went on an [[excurshun]] to the museum.",
+      "answer": [
+        "excursion"
+      ],
+      "explanation": "The \"shun\" sound in excursion is spelt -sion: ex-cur-sion."
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "id": "day07",
+  "programId": "naplan-y3-full",
+  "order": 7,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar Full Test 2",
+  "blurb": "Spelling & Grammar time again! Listen carefully and check each answer.",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "dream",
+      "sentence": "Last night I had a funny dream.",
+      "answer": [
+        "dream"
+      ],
+      "explanation": "The long e sound in dream is spelt ea: d-r-ea-m."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "we visited uncle Ben in Darwin.",
+        "We visited Uncle Ben in darwin.",
+        "We visited Uncle Ben in Darwin.",
+        "We Visited uncle ben in Darwin."
+      ],
+      "answer": 2,
+      "explanation": "The first word, a name (Uncle Ben) and a place (Darwin) all need capital letters."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "benches",
+      "sentence": "We sat on the benches in the park.",
+      "answer": [
+        "benches"
+      ],
+      "explanation": "Bench ends in ch, so we add -es to make more than one: benches."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence should end with an **exclamation mark** (!)?",
+      "choices": [
+        "The cat is asleep on the couch",
+        "Watch out for that snake",
+        "Can I have a drink",
+        "We are going home now"
+      ],
+      "answer": 1,
+      "explanation": "\"Watch out for that snake\" is a sudden warning, so it needs an exclamation mark."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "campfire",
+      "sentence": "We toasted marshmallows over the campfire.",
+      "answer": [
+        "campfire"
+      ],
+      "explanation": "Campfire is a compound word: camp + fire."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWe [[droped]] our school bags at the door.",
+      "answer": [
+        "dropped"
+      ],
+      "explanation": "Drop has a short o and ends in one consonant, so we double the p before -ed: dropped."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Choose the words that fit.\n\nTomorrow I ___ my cousins in Hobart.",
+      "choices": [
+        "visited",
+        "was visiting",
+        "will visit",
+        "have visited"
+      ],
+      "answer": 2,
+      "explanation": "\"Tomorrow\" is in the future, so we use \"will visit\"."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "might",
+      "sentence": "I might go swimming after school.",
+      "answer": [
+        "might"
+      ],
+      "explanation": "The long i sound in might is spelt igh: m-igh-t."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "What is the long way of writing [[can't]]?",
+      "choices": [
+        "could not",
+        "cannot",
+        "can it",
+        "do not"
+      ],
+      "answer": 1,
+      "explanation": "Can't is the short way of writing cannot."
+    },
+    {
+      "id": "q10",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the word that should start with a capital letter.",
+      "sentence": "We went to the beach on saturday morning.",
+      "answer": [
+        6
+      ],
+      "explanation": "Saturday is a day of the week, so it needs a capital letter."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "hugged",
+      "sentence": "She hugged her little brother.",
+      "answer": [
+        "hugged"
+      ],
+      "explanation": "Hug has a short u and ends in one consonant, so we double the g before -ed: hugged."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWe went [[hikeing]] in the bush.",
+      "answer": [
+        "hiking"
+      ],
+      "explanation": "Hike ends in e. Drop the e before adding -ing: hiking."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "mouth",
+      "sentence": "Open your mouth wide.",
+      "answer": [
+        "mouth"
+      ],
+      "explanation": "The \"ow\" sound in mouth is spelt ou: m-ou-th."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Choose the word that fits.\n\nOur dog ___ barking at the postie.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "There is only one dog, so we use \"is\"."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "For lunch I had, a sandwich an orange some grapes and a drink.",
+        "For lunch I had a sandwich an orange, some grapes, and, a drink.",
+        "For lunch, I had a sandwich, an orange some grapes, and a drink.",
+        "For lunch I had a sandwich, an orange, some grapes and a drink."
+      ],
+      "answer": 3,
+      "explanation": "Put a comma between each thing in a list, and \"and\" before the last thing."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "comb",
+      "sentence": "I comb my hair every morning.",
+      "answer": [
+        "comb"
+      ],
+      "explanation": "Comb ends with a silent b: c-o-m-b."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nMiss Lee made [[copys]] of the map for the class.",
+      "answer": [
+        "copies"
+      ],
+      "explanation": "Copy ends in a consonant then y, so change the y to i and add -es: copies."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Choose the correct word.\n\n___ are you going after school?",
+      "choices": [
+        "Where",
+        "Wear",
+        "Were",
+        "We're"
+      ],
+      "answer": 0,
+      "explanation": "\"Where\" asks about a place. \"Wear\" is for clothes."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "berries",
+      "sentence": "We picked berries from the bush.",
+      "answer": [
+        "berries"
+      ],
+      "explanation": "Berry ends in a consonant then y, so change the y to i and add -es: berries."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Choose the word that fits.\n\nThe boys finished ___ paintings before lunch.",
+      "choices": [
+        "their",
+        "they",
+        "them",
+        "his"
+      ],
+      "answer": 0,
+      "explanation": "\"Their\" means belonging to them. The paintings belong to the boys."
+    },
+    {
+      "id": "q21",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "meat",
+      "sentence": "The butcher sells meat.",
+      "answer": [
+        "meat"
+      ],
+      "explanation": "Meat (food) is spelt ea. Meet (to see someone) is spelt ee."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Choose the best joining word.\n\nYou can have an apple ___ a banana, but not both.",
+      "choices": [
+        "and",
+        "or",
+        "so",
+        "because"
+      ],
+      "answer": 1,
+      "explanation": "\"Or\" means you choose one thing, not both."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI got up [[erly]] to watch the sunrise.",
+      "answer": [
+        "early"
+      ],
+      "explanation": "The \"er\" sound in early is spelt ear: ear-ly."
+    },
+    {
+      "id": "q24",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "darkness",
+      "sentence": "The owl hunted in the darkness.",
+      "answer": [
+        "darkness"
+      ],
+      "explanation": "Darkness is dark + the suffix -ness."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence uses speech marks correctly?",
+      "choices": [
+        "\"Where are my keys? asked Dad.\"",
+        "Where are my \"keys?\" asked Dad.",
+        "\"Where are my keys\"? asked Dad.",
+        "\"Where are my keys?\" asked Dad."
+      ],
+      "answer": 3,
+      "explanation": "The speech marks go around the spoken words and the question mark: \"Where are my keys?\""
+    },
+    {
+      "id": "q26",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "direction",
+      "sentence": "Which direction is north?",
+      "answer": [
+        "direction"
+      ],
+      "explanation": "The \"shun\" sound at the end of direction is spelt -tion."
+    },
+    {
+      "id": "q27",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "The car belongs to my aunt. Which sentence is correct?",
+      "choices": [
+        "My aunts car is blue.",
+        "My aunts' car is blue.",
+        "My aunt's car is blue.",
+        "My aunt,s car is blue."
+      ],
+      "answer": 2,
+      "explanation": "For one owner, add an apostrophe and s: my aunt's car."
+    },
+    {
+      "id": "q28",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "disappear",
+      "sentence": "Watch the magician make the coin disappear.",
+      "answer": [
+        "disappear"
+      ],
+      "explanation": "Disappear is dis + appear. Appear has a double p."
+    },
+    {
+      "id": "q29",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Which **two** words are adjectives (describing words)?\n\nA tiny frog sat on the wet rock.",
+      "choices": [
+        "tiny",
+        "frog",
+        "sat",
+        "wet",
+        "rock"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "\"Tiny\" describes the frog and \"wet\" describes the rock, so they are adjectives."
+    },
+    {
+      "id": "q30",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "knife",
+      "sentence": "Use a knife to cut the bread.",
+      "answer": [
+        "knife"
+      ],
+      "explanation": "Knife starts with a silent k: k-n-i-f-e."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which group of words is **not** a complete sentence?",
+      "choices": [
+        "The bus was late.",
+        "Under the old bridge.",
+        "Mia laughed.",
+        "The wind howled all night."
+      ],
+      "answer": 1,
+      "explanation": "\"Under the old bridge\" does not say who did what, so it is not a complete sentence."
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nCan you [[cach]] the ball?",
+      "answer": [
+        "catch"
+      ],
+      "explanation": "Catch has a t before the ch: c-a-t-ch."
+    },
+    {
+      "id": "q33",
+      "type": "tapword",
+      "skill": "conv.spelling",
+      "prompt": "Tap the word that is spelt **wrong**.",
+      "sentence": "The dragon flew over the hills and into the dark forrest.",
+      "answer": [
+        10
+      ],
+      "explanation": "Forest has only one r: f-o-r-e-s-t."
+    },
+    {
+      "id": "q34",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "believe",
+      "sentence": "I believe you can do it.",
+      "answer": [
+        "believe"
+      ],
+      "explanation": "Believe has ie in the middle: be-l-ie-ve."
+    },
+    {
+      "id": "q35",
+      "type": "mc",
+      "skill": "conv.spelling",
+      "prompt": "Which word is spelt correctly?",
+      "choices": [
+        "beutiful",
+        "beautiful",
+        "beautyful",
+        "butiful"
+      ],
+      "answer": 1,
+      "explanation": "Beautiful starts with beau: b-e-a-u-t-i-f-u-l."
+    },
+    {
+      "id": "q36",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI ate [[harf]] of my sandwich.",
+      "answer": [
+        "half"
+      ],
+      "explanation": "Half has a silent l: h-a-l-f."
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "day05",
+  "programId": "naplan-y3",
+  "order": 5,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Crabs, Rain and Sandcastles",
+  "blurb": "Make a crab, listen to the rain and build a castle!",
+  "timeLimitMin": 20,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "How to Make a Paper Plate Crab",
+      "kind": "Procedure",
+      "body": "**You will need:**\n\n1 paper plate, red paint, a paintbrush, scissors, red paper, glue and 2 googly eyes\n\n**Steps:**\n\n1. Fold the paper plate in half. This will be the crab's body.\n\n2. Paint the plate red on both sides. Let it dry.\n\n3. Cut 8 thin strips of red paper for legs and 2 wider strips for arms.\n\n4. Cut out two claw shapes. Glue one on the end of each arm.\n\n5. Glue four legs on each side of the plate, under the fold.\n\n6. Glue the googly eyes on top of the fold.\n\n**Tip:** Ask an adult to help you with the scissors. When you are finished, your crab can stand up on its legs on a shelf!"
+    },
+    {
+      "id": "p2",
+      "title": "Rain on the Tin Roof",
+      "kind": "Poem",
+      "body": "The clouds rolled in at half past three,\nAs grey as Grandpa's old settee.\nOne drop fell down — a tiny **plink** —\nThen ten, then twenty, quick as a wink!\n\nThey tapped and rapped upon the tin\nLike marching ants all coming in.\nThe dog crept underneath my bed\nAnd hid his nose and floppy head.\n\nI pressed my face against the glass\nAnd watched the puddles swallow grass.\nThe gutters gurgled, splashed and spun,\nThe garden drank till it was done.\n\nAnd when at last the noise was through,\nThe sky was washed a brand new blue.\nThe frogs began their croaky song —\nI wish the rain had lasted long!"
+    },
+    {
+      "id": "p3",
+      "title": "The Sandcastle Contest",
+      "kind": "Story",
+      "body": "Every summer, Seaview Beach holds a sandcastle contest. This year, Sam and his best friend Noah entered together.\n\n\"Let's build the tallest castle on the beach,\" said Noah.\n\n\"Let's build the best one,\" said Sam. He had a plan. He drew it in the sand with a stick: four towers, a wall, and a bridge made of driftwood.\n\nThe boys dug and patted for two hours. Sam carefully carved windows into each tower with a paddle-pop stick. Noah carried bucket after bucket of wet sand up from the water.\n\nJust as they finished, a big wave rushed up the beach. It crashed into the wall and knocked down one tower.\n\nNoah's face fell. \"It's ruined,\" he groaned.\n\nSam looked at the castle for a moment. Then he grinned. \"No, it's not. Now it's an old castle that's been in a battle!\"\n\nThey stuck a seagull feather on top of the broken tower like a flag. When the judges came past, they laughed and gave the boys a ribbon for Most Creative Castle."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Why was this text written?",
+      "choices": [
+        "to tell you how to make something",
+        "to tell a story about a crab",
+        "to give facts about real crabs",
+        "to ask you to come to a party"
+      ],
+      "answer": 0,
+      "explanation": "It is a procedure. It has a list of things you need and steps that tell you how to make a paper plate crab."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "How many legs does the paper plate crab have?",
+      "choices": [
+        "6",
+        "2",
+        "10",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "Step 3 says to cut \"8 thin strips of red paper for legs\"."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Fold the paper plate in half.",
+        "Paint the plate red.",
+        "Cut strips of paper for legs and arms.",
+        "Glue on the googly eyes."
+      ],
+      "explanation": "The numbered steps show the order: fold, paint, cut the strips, and last of all glue on the eyes."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why does the tip say to ask an adult to help with the scissors?",
+      "choices": [
+        "The paper plate is too heavy to lift.",
+        "Adults are better at painting.",
+        "Scissors are sharp and could hurt you.",
+        "Googly eyes are hard to find."
+      ],
+      "answer": 2,
+      "explanation": "Scissors are sharp. An adult can help you use them safely."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is this poem mostly about?",
+      "choices": [
+        "frogs singing in a pond",
+        "a rainstorm and what happens during it",
+        "a dog that is lost",
+        "Grandpa's old settee"
+      ],
+      "answer": 1,
+      "explanation": "Each part of the poem tells about the rain: it starting, the noise on the roof, the puddles and the sky after."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why did the dog crawl under the bed?",
+      "choices": [
+        "It wanted to go to sleep.",
+        "It was scared of the noisy rain.",
+        "It was too hot in the sun.",
+        "It was looking for a bone."
+      ],
+      "answer": 1,
+      "explanation": "The rain was loud on the tin roof. The dog \"crept underneath my bed\" and hid, which shows it was scared."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"And watched the puddles [[swallow]] grass.\" What does this mean?",
+      "choices": [
+        "The grass grew taller than the puddles.",
+        "The dog drank the puddles.",
+        "The puddles ate the grass.",
+        "The puddles grew and covered the grass with water."
+      ],
+      "answer": 3,
+      "explanation": "Puddles can't really eat. The poet means the water spread out until you could not see the grass."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "Which word from the poem rhymes with **three**?",
+      "choices": [
+        "grass",
+        "plink",
+        "settee",
+        "blue"
+      ],
+      "answer": 2,
+      "explanation": "Three and settee rhyme. They are at the end of the first two lines."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "How does the person in the poem feel when the rain stops?",
+      "choices": [
+        "a bit sad, because they enjoyed the rain",
+        "scared of the frogs",
+        "angry, because the garden got wet",
+        "happy, because the noise was too loud"
+      ],
+      "answer": 0,
+      "explanation": "The last line says \"I wish the rain had lasted long!\" They wanted the rain to keep going."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "What did Sam use to carve the windows?",
+      "choices": [
+        "a paddle-pop stick",
+        "a seagull feather",
+        "a piece of driftwood",
+        "a spade"
+      ],
+      "answer": 0,
+      "explanation": "The story says Sam \"carved windows into each tower with a paddle-pop stick\"."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p3",
+      "prompt": "\"Noah's face [[fell]].\" What does this mean?",
+      "choices": [
+        "Noah started to laugh.",
+        "Noah suddenly looked sad.",
+        "Noah fell over in the sand.",
+        "Noah's face got sandy."
+      ],
+      "answer": 1,
+      "explanation": "When someone's face falls, they suddenly look sad or disappointed. Noah said \"It's ruined.\""
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Sam drew a plan in the sand.",
+        "The boys built for two hours.",
+        "A wave knocked down a tower.",
+        "The boys put a feather on the broken tower.",
+        "The judges gave the boys a ribbon."
+      ],
+      "explanation": "Sam planned, they built, the wave came, they added the feather, and then the judges gave the ribbon."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p3",
+      "prompt": "What does Sam's idea about the \"old castle\" show about him?",
+      "choices": [
+        "He is angry with Noah.",
+        "He does not care about the contest.",
+        "He gives up when things go wrong.",
+        "He can think of a new idea when something goes wrong."
+      ],
+      "answer": 3,
+      "explanation": "Instead of giving up, Sam turned the broken castle into a castle that had \"been in a battle\"."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why did the boys win the ribbon for **Most Creative** Castle?",
+      "choices": [
+        "They finished their castle first.",
+        "Their castle did not have any towers.",
+        "They turned their broken castle into a fun new idea.",
+        "Their castle was the tallest on the beach."
+      ],
+      "answer": 2,
+      "explanation": "Creative means having new ideas. The judges liked how they made the broken castle into a battle castle with a flag."
+    }
+  ]
+}

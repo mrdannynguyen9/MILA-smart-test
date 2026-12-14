@@ -1,0 +1,271 @@
+{
+  "id": "day21",
+  "programId": "naplan-y3",
+  "order": 21,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Champion Challenge",
+  "blurb": "This one is just like the real test. Show what you know!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "station",
+      "sentence": "We waited at the station for the train.",
+      "answer": [
+        "station"
+      ],
+      "explanation": "The 'shun' sound at the end of a word is often spelt 'tion'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"I'm ready,\" said Leo. \"Let's go!\"",
+        "\"I'm ready\" said Leo, \"Let's go!\"",
+        "\"I'm ready, said Leo. Let's go!\"",
+        "I'm ready,\" said Leo. \"Let's go!"
+      ],
+      "answer": 0,
+      "explanation": "Each thing Leo says has its own speech marks. A comma goes inside the first speech marks, before 'said Leo'."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word correctly completes the sentence? The cat licked ___ paw.",
+      "choices": [
+        "its",
+        "it's",
+        "its'",
+        "it is"
+      ],
+      "answer": 0,
+      "explanation": "'Its' with no apostrophe means 'belonging to it'. 'It's' means 'it is'."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "action",
+      "sentence": "The movie was full of action.",
+      "answer": [
+        "action"
+      ],
+      "explanation": "'Action' ends in 'tion', which says 'shun'."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: The [[informashun]] was on the poster. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "information"
+      ],
+      "explanation": "The 'shun' sound at the end is spelt 'tion': information."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the TWO words that need a capital letter.",
+      "sentence": "Last christmas my family went camping near the murray River.",
+      "answer": [
+        1,
+        8
+      ],
+      "explanation": "Special days like Christmas and names of places like the Murray River start with capital letters."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "beginning",
+      "sentence": "This is the beginning of the story.",
+      "answer": [
+        "beginning"
+      ],
+      "explanation": "'Begin' ends in a short vowel and 'n', so we double the 'n' before adding 'ing'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence? By the time we arrived, the movie ___ already started.",
+      "choices": [
+        "has",
+        "had",
+        "have",
+        "having"
+      ],
+      "answer": 1,
+      "explanation": "The movie started before we arrived, and both things are in the past, so we use 'had'."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "families",
+      "sentence": "Many families came to the picnic.",
+      "answer": [
+        "families"
+      ],
+      "explanation": "'Family' ends in a consonant and 'y', so we change 'y' to 'i' and add 'es'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence? One of my friends ___ a pet lizard.",
+      "choices": [
+        "have",
+        "has",
+        "are",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "Only ONE friend has the lizard, so we use 'has'."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: Mum had a [[surprize]] for us. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "surprise"
+      ],
+      "explanation": "'Surprise' is spelt with an 's' before the last 'e', not a 'z'."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Pick the TWO adjectives in this sentence: __The tiny puppy chewed an old shoe.__",
+      "choices": [
+        "tiny",
+        "puppy",
+        "chewed",
+        "old"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "'Tiny' describes the puppy and 'old' describes the shoe, so they are adjectives."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "different",
+      "sentence": "My socks are different colours.",
+      "answer": [
+        "different"
+      ],
+      "explanation": "Say it slowly: dif-fer-ent. It has double 'f'."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence? ___ coming to the party on Saturday?",
+      "choices": [
+        "Who's",
+        "Whose",
+        "Whos",
+        "Who'se"
+      ],
+      "answer": 0,
+      "explanation": "'Who's' is short for 'who is'. 'Whose' asks who owns something."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses a comma correctly?",
+      "choices": [
+        "When the bell rang, the children lined up.",
+        "When the bell, rang the children lined up.",
+        "When, the bell rang the children lined up.",
+        "When the bell rang the children, lined up."
+      ],
+      "answer": 0,
+      "explanation": "The comma goes after the 'when' part of the sentence, before the main part."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "laughed",
+      "sentence": "We laughed at the funny clown.",
+      "answer": [
+        "laughed"
+      ],
+      "explanation": "'Laugh' ends in 'gh', which sounds like 'f'. Then add 'ed'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: Is there [[enuff]] cake for everyone? Write the correct spelling of the highlighted word.",
+      "answer": [
+        "enough"
+      ],
+      "explanation": "'Enough' ends in 'ough', which sounds like 'uff'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence? You must swim between the flags ___ you want to stay safe.",
+      "choices": [
+        "if",
+        "unless",
+        "although",
+        "but"
+      ],
+      "answer": 0,
+      "explanation": "'If' tells us what you need to do to stay safe."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "eighteen",
+      "sentence": "There are eighteen children in my class.",
+      "answer": [
+        "eighteen"
+      ],
+      "explanation": "'Eighteen' starts with 'eigh', like 'eight', and ends with 'teen'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is a complete sentence?",
+      "choices": [
+        "Because the dog was barking.",
+        "The dog that lived next door.",
+        "Barking at the postman every day.",
+        "The dog next door barks at the postman."
+      ],
+      "answer": 3,
+      "explanation": "A complete sentence makes sense on its own. It tells us who (the dog) and what it does (barks)."
+    }
+  ]
+}

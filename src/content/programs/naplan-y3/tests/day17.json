@@ -1,0 +1,265 @@
+{
+  "id": "day17",
+  "programId": "naplan-y3",
+  "order": 17,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Tricky Bits",
+  "blurb": "Some sneaky words today. You've got this!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "should",
+      "sentence": "You should wear a helmet when you ride.",
+      "answer": [
+        "should"
+      ],
+      "explanation": "'Should' has a silent 'l', just like 'could' and 'would'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "Mum said, \"Please tidy your room.\"",
+        "Mum said \"please tidy your room\".",
+        "Mum said, Please tidy your room.\"",
+        "Mum said, \"please tidy your room\""
+      ],
+      "answer": 0,
+      "explanation": "Speech starts with a capital letter, and the speech marks go around all the spoken words and the full stop."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "choices": [
+        "The girl's bike is red.",
+        "The girls bike is red.",
+        "The girl,s bike is red.",
+        "The girls bike's is red."
+      ],
+      "answer": 0,
+      "explanation": "The bike belongs to the girl, so we write girl's with an apostrophe."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "always",
+      "sentence": "I always brush my teeth before bed.",
+      "answer": [
+        "always"
+      ],
+      "explanation": "'Always' starts with 'al' (only one 'l') and ends with 'ways'."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: The children [[claped]] at the end of the show. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "clapped"
+      ],
+      "explanation": "'Clap' has a short vowel, so we double the 'p' before adding 'ed'."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the word that should NOT have a capital letter.",
+      "sentence": "Last Summer we swam at Bondi Beach.",
+      "answer": [
+        1
+      ],
+      "explanation": "Seasons like summer and winter don't need a capital letter. Bondi Beach is a place name, so it does."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "carried",
+      "sentence": "She carried the heavy bag home.",
+      "answer": [
+        "carried"
+      ],
+      "explanation": "'Carry' ends in a consonant and 'y', so we change 'y' to 'i' before adding 'ed'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which sentence is all in the past tense?",
+      "choices": [
+        "I walk to the park and played.",
+        "I walked to the park and played.",
+        "I walked to the park and play.",
+        "I will walk to the park and played."
+      ],
+      "answer": 1,
+      "explanation": "Both verbs, 'walked' and 'played', end in 'ed', so they both happened in the past."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "shiny",
+      "sentence": "He found a shiny coin on the path.",
+      "answer": [
+        "shiny"
+      ],
+      "explanation": "'Shine' ends in 'e'. We drop the 'e' before adding 'y'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence? Mia and her brother ___ late for school.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "has"
+      ],
+      "answer": 1,
+      "explanation": "Mia and her brother are two people, so we use 'were'."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: There were [[fourty]] people at the party. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "forty"
+      ],
+      "explanation": "'Four' has a 'u', but 'forty' does not. It is spelt f-o-r-t-y."
+    },
+    {
+      "id": "q12",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the verb (the doing word).",
+      "sentence": "Every morning the noisy birds sing in our garden.",
+      "answer": [
+        5
+      ],
+      "explanation": "'Sing' is what the birds do, so it is the verb."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "lunchboxes",
+      "sentence": "We put our lunchboxes in our bags.",
+      "answer": [
+        "lunchboxes",
+        "lunch boxes"
+      ],
+      "explanation": "'Lunchbox' is a compound word. It ends in 'x', so we add 'es' for more than one."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence? Jake and Sam said the idea was ___.",
+      "choices": [
+        "theirs",
+        "there's",
+        "their's",
+        "theirs'"
+      ],
+      "answer": 0,
+      "explanation": "'Theirs' means it belongs to them. It never has an apostrophe."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence? ___ it was late, we stayed up to watch the stars.",
+      "choices": [
+        "Although",
+        "So",
+        "Or",
+        "But"
+      ],
+      "answer": 0,
+      "explanation": "'Although' shows a surprise: it was late, but we still stayed up."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "frightened",
+      "sentence": "The loud thunder frightened the puppy.",
+      "answer": [
+        "frightened"
+      ],
+      "explanation": "'Frightened' is 'fright' + 'en' + 'ed'. 'Fright' uses 'igh'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: My sister is [[hapyer]] than she was yesterday. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "happier"
+      ],
+      "explanation": "'Happy' has double 'p'. Change the 'y' to 'i' before adding 'er'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence needs a question mark?",
+      "choices": [
+        "I wonder where my shoes are",
+        "Did you see the rainbow",
+        "Please shut the door",
+        "What a mess you made"
+      ],
+      "answer": 1,
+      "explanation": "'Did you see the rainbow' is asking something, so it needs a question mark."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "kneel",
+      "sentence": "Please kneel on the mat.",
+      "answer": [
+        "kneel"
+      ],
+      "explanation": "'Kneel' starts with a silent 'k', like 'knee'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence? Ava is ___ than her sister.",
+      "choices": [
+        "taller",
+        "tallest",
+        "more tall",
+        "tall"
+      ],
+      "answer": 0,
+      "explanation": "When we compare two people, we add 'er': taller."
+    }
+  ]
+}

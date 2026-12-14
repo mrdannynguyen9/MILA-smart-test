@@ -1,0 +1,271 @@
+{
+  "id": "day14",
+  "programId": "naplan-y3",
+  "order": 14,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Word Detective",
+  "blurb": "Put on your detective hat and hunt for mistakes!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "because",
+      "sentence": "I wore a hat because it was sunny.",
+      "answer": [
+        "because"
+      ],
+      "explanation": "'Because' is a tricky word. Say it in parts: be-cau-se."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"Can I have a turn?\" asked Noah.",
+        "\"Can I have a turn,\" asked Noah?",
+        "\"Can I have a turn\". asked Noah?",
+        "Can I have a turn? \"asked Noah.\""
+      ],
+      "answer": 0,
+      "explanation": "Noah's question goes inside the speech marks with its question mark. The sentence ends with a full stop."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word is the short way to write 'they are'?",
+      "choices": [
+        "there",
+        "their",
+        "they're",
+        "theyre"
+      ],
+      "answer": 2,
+      "explanation": "'They're' joins 'they' and 'are'. The apostrophe shows where the 'a' was taken out."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "sunflower",
+      "sentence": "The sunflower grew taller than me.",
+      "answer": [
+        "sunflower"
+      ],
+      "explanation": "'Sunflower' is a compound word: 'sun' + 'flower'."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: Grandpa told us a funny [[stori]]. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "story"
+      ],
+      "explanation": "'Story' ends in 'y', which makes the 'ee' sound at the end."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the TWO words that need a capital letter.",
+      "sentence": "In april we drove to sydney to see the Harbour Bridge.",
+      "answer": [
+        1,
+        5
+      ],
+      "explanation": "Months of the year and names of places start with a capital letter."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "stopped",
+      "sentence": "The bus stopped at the corner.",
+      "answer": [
+        "stopped"
+      ],
+      "explanation": "'Stop' has a short vowel, so we double the 'p' before adding 'ed'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence? Yesterday Jack ___ a big fish.",
+      "choices": [
+        "catched",
+        "caught",
+        "catches",
+        "catching"
+      ],
+      "answer": 1,
+      "explanation": "'Catch' is a tricky verb. In the past it becomes 'caught', not 'catched'."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "smiling",
+      "sentence": "Everyone was smiling in the photo.",
+      "answer": [
+        "smiling"
+      ],
+      "explanation": "'Smile' ends in 'e'. We drop the 'e' before adding 'ing'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence? The box of pencils ___ on the desk.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "The thing on the desk is the box, and there is only one box, so we use 'is'."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: I [[tryed]] to catch the ball. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "tried"
+      ],
+      "explanation": "'Try' ends in 'y', so we change 'y' to 'i' before adding 'ed'."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Pick the TWO nouns in this sentence: __The farmer fed the hungry sheep.__",
+      "choices": [
+        "farmer",
+        "fed",
+        "hungry",
+        "sheep"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "A farmer is a person and sheep are animals, so they are nouns. 'Fed' is a verb and 'hungry' is an adjective."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "ponies",
+      "sentence": "The ponies ate hay in the stable.",
+      "answer": [
+        "ponies"
+      ],
+      "explanation": "'Pony' ends in a consonant and 'y', so we change 'y' to 'i' and add 'es'."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence? The children packed ___ bags for the camp.",
+      "choices": [
+        "their",
+        "there",
+        "they're",
+        "them"
+      ],
+      "answer": 0,
+      "explanation": "'Their' means the bags belong to them."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses a comma correctly?",
+      "choices": [
+        "After school we played, in the park.",
+        "After school, we played in the park.",
+        "After, school we played in the park.",
+        "After school we, played in the park."
+      ],
+      "answer": 1,
+      "explanation": "When a sentence starts with when something happened, like 'After school', we put a comma after it."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "coach",
+      "sentence": "Our coach blew the whistle.",
+      "answer": [
+        "coach"
+      ],
+      "explanation": "'Coach' uses 'oa' for the long 'o' sound and ends in 'ch'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "This sentence has a spelling mistake: We [[whent]] to the park after lunch. Write the correct spelling of the highlighted word.",
+      "answer": [
+        "went"
+      ],
+      "explanation": "'Went' has no 'h'. It is spelt w-e-n-t."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "First I brushed my teeth. Then I went to bed. Which word correctly completes the sentence? I brushed my teeth ___ I went to bed.",
+      "choices": [
+        "before",
+        "after",
+        "because",
+        "unless"
+      ],
+      "answer": 0,
+      "explanation": "Brushing teeth happened first, so it was 'before' going to bed."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "float",
+      "sentence": "The leaves float on the water.",
+      "answer": [
+        "float"
+      ],
+      "explanation": "'Float' uses 'oa' for the long 'o' sound."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence? We could ___ the waves crashing on the rocks.",
+      "choices": [
+        "here",
+        "hear",
+        "hair",
+        "heard"
+      ],
+      "answer": 1,
+      "explanation": "'Hear' is what you do with your ears. 'Here' means a place."
+    }
+  ]
+}
