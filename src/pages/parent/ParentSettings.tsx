@@ -47,6 +47,9 @@ export function ParentSettings() {
           <button className={deviceRole === 'child' ? 'on' : ''} onClick={() => setDeviceRole('child')}>
             {child.name}'s iPad
           </button>
+          <button className={deviceRole === 'shared' ? 'on' : ''} onClick={() => setDeviceRole('shared')}>
+            Shared by the kids
+          </button>
           <button className={deviceRole === 'parent' ? 'on' : ''} onClick={() => setDeviceRole('parent')}>
             Parent's device
           </button>
@@ -54,7 +57,9 @@ export function ParentSettings() {
         <p className="muted">
           {deviceRole === 'child'
             ? `This device opens to ${child.name}'s Today screen. To change whose screen it shows, pick a child at the top of the parent area.`
-            : "A parent's device opens straight to this parent area without a PIN."}
+            : deviceRole === 'shared'
+              ? 'Each time the app is opened, or after a 20-minute break, it asks "Who\'s doing a test?" first.'
+              : "A parent's device opens straight to this parent area without a PIN."}
         </p>
         <p className="muted">
           {store.kind === 'local' ? 'Results are saved on this device only.' : `Results are saved to the cloud, signed in as ${store.account?.email ?? 'your family account'}.`}

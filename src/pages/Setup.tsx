@@ -92,6 +92,9 @@ export function Setup({ adding, onDone }: { adding?: boolean; onDone?: () => voi
           <button className={role === 'child' ? 'on' : ''} onClick={() => setRole('child')}>
             {name.trim() || 'My child'}'s iPad
           </button>
+          <button className={role === 'shared' ? 'on' : ''} onClick={() => setRole('shared')}>
+            Shared by my kids
+          </button>
           <button className={role === 'parent' ? 'on' : ''} onClick={() => setRole('parent')}>
             Parent's device
           </button>

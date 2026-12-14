@@ -2,7 +2,11 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import type { Attempt, Child, ChildPrefs, FamilySettings, Settings } from '../types'
 import { defaultPrefs, LocalStore, type Store, type StoreData } from './store'
 
-export type DeviceRole = 'child' | 'parent'
+/** child: one child's own iPad. shared: an iPad the children take turns on. parent: a parent's phone/computer. */
+export type DeviceRole = 'child' | 'shared' | 'parent'
+
+/** On a shared iPad: set (in sessionStorage) once a child has said who they are. */
+export const WHO_KEY = 'smarttest.whoPicked'
 
 interface AppDataValue {
   ready: boolean

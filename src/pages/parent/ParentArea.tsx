@@ -25,7 +25,7 @@ export function ParentArea() {
         <span className="hello">
           👤 Parent area
         </span>
-        {deviceRole === 'child' && (
+        {deviceRole !== 'parent' && (
           <Link to="/" className="small-link" onClick={lock}>
             ◀ Back to {child.name}'s screen
           </Link>

@@ -1,5 +1,6 @@
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
-import { useAppData } from './data/AppData'
+import { useEffect } from 'react'
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { useAppData, WHO_KEY } from './data/AppData'
 import { Setup } from './pages/Setup'
 import { Today } from './pages/Today'
 import { DoTest } from './pages/DoTest'
@@ -10,12 +11,15 @@ import { WhoIsIt } from './pages/WhoIsIt'
 
 export default function App() {
   const { ready, child, children, settings, deviceRole } = useAppData()
-  // A shared iPad with no child picked yet asks who it is.
-  const askWho = children.length > 1 && !localStorage.getItem('smarttest.childId')
+  // Ask "Who's doing a test?": on a shared iPad every time the app opens; elsewhere until a child is picked.
+  const askWho =
+    children.length > 1 &&
+    (deviceRole === 'shared' ? !sessionStorage.getItem(WHO_KEY) : !localStorage.getItem('smarttest.childId'))
   if (!ready) return <div className="splash">Loading…</div>
   if (!child || !settings) return <Setup />
   return (
     <BrowserRouter>
+      {deviceRole === 'shared' && children.length > 1 && <AskAgainAfterBreak />}
       <Routes>
         <Route path="/" element={deviceRole === 'parent' ? <Navigate to="/parent" replace /> : askWho ? <Navigate to="/who" replace /> : <Today />} />
         <Route path="/today" element={<Today />} />
@@ -28,4 +32,28 @@ export default function App() {
       </Routes>
     </BrowserRouter>
   )
+}
+
+const BREAK_MS = 20 * 60 * 1000
+
+/** Shared iPad: after it has been put away for a while, ask who is using it before showing anyone's tests. */
+function AskAgainAfterBreak() {
+  const nav = useNavigate()
+  const { pathname } = useLocation()
+  useEffect(() => {
+    const onChange = () => {
+      if (document.visibilityState === 'hidden') {
+        localStorage.setItem('smarttest.hiddenAt', String(Date.now()))
+        return
+      }
+      const hiddenAt = Number(localStorage.getItem('smarttest.hiddenAt') ?? 0)
+      if (hiddenAt && Date.now() - hiddenAt > BREAK_MS && !pathname.startsWith('/parent')) {
+        sessionStorage.removeItem(WHO_KEY)
+        nav('/who', { replace: true })
+      }
+    }
+    document.addEventListener('visibilitychange', onChange)
+    return () => document.removeEventListener('visibilitychange', onChange)
+  }, [nav, pathname])
+  return null
 }

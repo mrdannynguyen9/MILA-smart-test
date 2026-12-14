@@ -11,7 +11,7 @@ function greeting() {
 }
 
 export function Today() {
-  const { child, children, attempts, settings } = useReadyData()
+  const { child, children, attempts, settings, deviceRole } = useReadyData()
   const days = streak(attempts)
   const programs = child.activePrograms.map((id) => content.programById[id]).filter(Boolean)
 
@@ -32,7 +32,12 @@ export function Today() {
           <span className="avatar-big">{child.avatar}</span> {greeting()}, {child.name}!
         </span>
         <span className="top-links">
-          {children.length > 1 && <Link to="/who" className="small-link">Not {child.name}?</Link>}
+          {children.length > 1 &&
+            (deviceRole === 'shared' ? (
+              <Link to="/who" className="switch-btn">🔄 Switch child</Link>
+            ) : (
+              <Link to="/who" className="small-link">Not {child.name}?</Link>
+            ))}
           <Link to="/tests" className="small-link">All tests</Link>
           <Link to="/parent" className="icon-btn" aria-label="Parent area">👤</Link>
         </span>
