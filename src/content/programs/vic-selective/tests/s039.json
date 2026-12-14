@@ -1,0 +1,179 @@
+{
+  "id": "s039",
+  "programId": "vic-selective",
+  "order": 39,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Mix-up Day",
+  "blurb": "A bit of everything: numbers, time, money, shapes and more!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Mix-up day!",
+    "body": "Mix-up day! Today's questions come from every maths topic you have practised: numbers, groups, fractions, money, time, shapes and graphs.\n\n**1. Read each question twice.**\n\n**2. Work out what it is asking**, then do one step at a time.\n\n**3. Check your answer makes sense.**\n\n**Example:** A quarter of 12 cookies are eaten. How many are left?\n**Answer:** 9, because a quarter of 12 is 3, and 12 − 3 = 9."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "A pizza is cut into **8** equal slices. Ruby eats **half** of the pizza. How many slices does she eat?",
+      "inputMode": "numeric",
+      "suffix": "slices",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Half of 8 is 4, because 4 + 4 = 8."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.geometry",
+      "prompt": "I am a flat shape. I have **2 more sides** than a triangle. What am I?",
+      "choices": [
+        "square",
+        "pentagon",
+        "hexagon",
+        "octagon"
+      ],
+      "answer": 1,
+      "explanation": "A triangle has 3 sides. 3 + 2 = 5 sides, and a 5-sided shape is a pentagon."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "How much money is here altogether?",
+      "image": "<svg viewBox='0 0 408 90' xmlns='http://www.w3.org/2000/svg'><circle cx='36' cy='45' r='26' fill='#E2B13C' stroke='#A07A1A' stroke-width='3'/><text x='36' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>$2</text><circle cx='109' cy='45' r='33' fill='#E2B13C' stroke='#A07A1A' stroke-width='3'/><text x='109' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>$1</text><polygon points='228.7,54.6 219.2,71.2 202.6,80.7 183.4,80.7 166.8,71.2 157.3,54.6 157.3,35.4 166.8,18.8 183.4,9.3 202.6,9.3 219.2,18.8 228.7,35.4' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='193' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>50c</text><circle cx='278' cy='45' r='34' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='278' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>20c</text><circle cx='360' cy='45' r='34' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='360' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>20c</text></svg>",
+      "choices": [
+        "$2.90",
+        "$3.70",
+        "$3.90",
+        "$4.10"
+      ],
+      "answer": 2,
+      "explanation": "$2 + $1 = $3. 50c + 20c + 20c = 90c. Altogether $3.90."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "This spinner has 8 equal parts numbered 1 to 8. Landing on a number **less than 9** is…",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M 100 100 L 100 10 A 90 90 0 0 1 163.6 36.4 Z' fill='#FFD8B5' stroke='#2B2D42' stroke-width='2'/><text x='121.4' y='48.4' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>1</text><path d='M 100 100 L 163.6 36.4 A 90 90 0 0 1 190 100 Z' fill='#C8E6FF' stroke='#2B2D42' stroke-width='2'/><text x='151.6' y='78.6' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>2</text><path d='M 100 100 L 190 100 A 90 90 0 0 1 163.6 163.6 Z' fill='#D3F5D3' stroke='#2B2D42' stroke-width='2'/><text x='151.6' y='121.4' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>3</text><path d='M 100 100 L 163.6 163.6 A 90 90 0 0 1 100 190 Z' fill='#FFF3A3' stroke='#2B2D42' stroke-width='2'/><text x='121.4' y='151.6' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>4</text><path d='M 100 100 L 100 190 A 90 90 0 0 1 36.4 163.6 Z' fill='#FFD8B5' stroke='#2B2D42' stroke-width='2'/><text x='78.6' y='151.6' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>5</text><path d='M 100 100 L 36.4 163.6 A 90 90 0 0 1 10 100 Z' fill='#C8E6FF' stroke='#2B2D42' stroke-width='2'/><text x='48.4' y='121.4' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>6</text><path d='M 100 100 L 10 100 A 90 90 0 0 1 36.4 36.4 Z' fill='#D3F5D3' stroke='#2B2D42' stroke-width='2'/><text x='48.4' y='78.6' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>7</text><path d='M 100 100 L 36.4 36.4 A 90 90 0 0 1 100 10 Z' fill='#FFF3A3' stroke='#2B2D42' stroke-width='2'/><text x='78.6' y='48.4' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>8</text><line x1='100' y1='100' x2='100' y2='62.2' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#2B2D42'/></svg>",
+      "choices": [
+        "impossible",
+        "unlikely",
+        "even chance",
+        "certain"
+      ],
+      "answer": 3,
+      "explanation": "Every number on the spinner is less than 9, so it is certain."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Count back by 5s from 52: **52, 47, 42, …** Which number will you say?",
+      "choices": [
+        "25",
+        "30",
+        "32",
+        "35"
+      ],
+      "answer": 2,
+      "explanation": "Keep taking 5 away: 52, 47, 42, 37, 32. All the numbers end in 2 or 7."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Which is the same as **6 × 5**?",
+      "choices": [
+        "6 + 5",
+        "3 × 10",
+        "5 × 5",
+        "4 × 10"
+      ],
+      "answer": 1,
+      "explanation": "6 × 5 = 30 and 3 × 10 = 30. Double 3 is 6 and half of 10 is 5, so they match."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "The clock shows when Amy started her homework. She finished **40 minutes** later. What time did she finish?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><circle cx='100' cy='100' r='88' fill='#FFFFFF' stroke='#2B2D42' stroke-width='4'/><line x1='100' y1='24' x2='100' y2='14' stroke='#2B2D42' stroke-width='3'/><line x1='108.6' y1='18.4' x2='109' y2='14.5' stroke='#2B2D42' stroke-width='1'/><line x1='117' y1='19.8' x2='117.9' y2='15.9' stroke='#2B2D42' stroke-width='1'/><line x1='125.3' y1='22' x2='126.6' y2='18.2' stroke='#2B2D42' stroke-width='1'/><line x1='133.4' y1='25.1' x2='135' y2='21.4' stroke='#2B2D42' stroke-width='1'/><line x1='138' y1='34.2' x2='143' y2='25.5' stroke='#2B2D42' stroke-width='3'/><line x1='148.2' y1='33.7' x2='150.5' y2='30.4' stroke='#2B2D42' stroke-width='1'/><line x1='154.9' y1='39.1' x2='157.5' y2='36.1' stroke='#2B2D42' stroke-width='1'/><line x1='160.9' y1='45.1' x2='163.9' y2='42.5' stroke='#2B2D42' stroke-width='1'/><line x1='166.3' y1='51.8' x2='169.6' y2='49.5' stroke='#2B2D42' stroke-width='1'/><line x1='165.8' y1='62' x2='174.5' y2='57' stroke='#2B2D42' stroke-width='3'/><line x1='174.9' y1='66.6' x2='178.6' y2='65' stroke='#2B2D42' stroke-width='1'/><line x1='178' y1='74.7' x2='181.8' y2='73.4' stroke='#2B2D42' stroke-width='1'/><line x1='180.2' y1='83' x2='184.1' y2='82.1' stroke='#2B2D42' stroke-width='1'/><line x1='181.6' y1='91.4' x2='185.5' y2='91' stroke='#2B2D42' stroke-width='1'/><line x1='176' y1='100' x2='186' y2='100' stroke='#2B2D42' stroke-width='3'/><line x1='181.6' y1='108.6' x2='185.5' y2='109' stroke='#2B2D42' stroke-width='1'/><line x1='180.2' y1='117' x2='184.1' y2='117.9' stroke='#2B2D42' stroke-width='1'/><line x1='178' y1='125.3' x2='181.8' y2='126.6' stroke='#2B2D42' stroke-width='1'/><line x1='174.9' y1='133.4' x2='178.6' y2='135' stroke='#2B2D42' stroke-width='1'/><line x1='165.8' y1='138' x2='174.5' y2='143' stroke='#2B2D42' stroke-width='3'/><line x1='166.3' y1='148.2' x2='169.6' y2='150.5' stroke='#2B2D42' stroke-width='1'/><line x1='160.9' y1='154.9' x2='163.9' y2='157.5' stroke='#2B2D42' stroke-width='1'/><line x1='154.9' y1='160.9' x2='157.5' y2='163.9' stroke='#2B2D42' stroke-width='1'/><line x1='148.2' y1='166.3' x2='150.5' y2='169.6' stroke='#2B2D42' stroke-width='1'/><line x1='138' y1='165.8' x2='143' y2='174.5' stroke='#2B2D42' stroke-width='3'/><line x1='133.4' y1='174.9' x2='135' y2='178.6' stroke='#2B2D42' stroke-width='1'/><line x1='125.3' y1='178' x2='126.6' y2='181.8' stroke='#2B2D42' stroke-width='1'/><line x1='117' y1='180.2' x2='117.9' y2='184.1' stroke='#2B2D42' stroke-width='1'/><line x1='108.6' y1='181.6' x2='109' y2='185.5' stroke='#2B2D42' stroke-width='1'/><line x1='100' y1='176' x2='100' y2='186' stroke='#2B2D42' stroke-width='3'/><line x1='91.4' y1='181.6' x2='91' y2='185.5' stroke='#2B2D42' stroke-width='1'/><line x1='83' y1='180.2' x2='82.1' y2='184.1' stroke='#2B2D42' stroke-width='1'/><line x1='74.7' y1='178' x2='73.4' y2='181.8' stroke='#2B2D42' stroke-width='1'/><line x1='66.6' y1='174.9' x2='65' y2='178.6' stroke='#2B2D42' stroke-width='1'/><line x1='62' y1='165.8' x2='57' y2='174.5' stroke='#2B2D42' stroke-width='3'/><line x1='51.8' y1='166.3' x2='49.5' y2='169.6' stroke='#2B2D42' stroke-width='1'/><line x1='45.1' y1='160.9' x2='42.5' y2='163.9' stroke='#2B2D42' stroke-width='1'/><line x1='39.1' y1='154.9' x2='36.1' y2='157.5' stroke='#2B2D42' stroke-width='1'/><line x1='33.7' y1='148.2' x2='30.4' y2='150.5' stroke='#2B2D42' stroke-width='1'/><line x1='34.2' y1='138' x2='25.5' y2='143' stroke='#2B2D42' stroke-width='3'/><line x1='25.1' y1='133.4' x2='21.4' y2='135' stroke='#2B2D42' stroke-width='1'/><line x1='22' y1='125.3' x2='18.2' y2='126.6' stroke='#2B2D42' stroke-width='1'/><line x1='19.8' y1='117' x2='15.9' y2='117.9' stroke='#2B2D42' stroke-width='1'/><line x1='18.4' y1='108.6' x2='14.5' y2='109' stroke='#2B2D42' stroke-width='1'/><line x1='24' y1='100' x2='14' y2='100' stroke='#2B2D42' stroke-width='3'/><line x1='18.4' y1='91.4' x2='14.5' y2='91' stroke='#2B2D42' stroke-width='1'/><line x1='19.8' y1='83' x2='15.9' y2='82.1' stroke='#2B2D42' stroke-width='1'/><line x1='22' y1='74.7' x2='18.2' y2='73.4' stroke='#2B2D42' stroke-width='1'/><line x1='25.1' y1='66.6' x2='21.4' y2='65' stroke='#2B2D42' stroke-width='1'/><line x1='34.2' y1='62' x2='25.5' y2='57' stroke='#2B2D42' stroke-width='3'/><line x1='33.7' y1='51.8' x2='30.4' y2='49.5' stroke='#2B2D42' stroke-width='1'/><line x1='39.1' y1='45.1' x2='36.1' y2='42.5' stroke='#2B2D42' stroke-width='1'/><line x1='45.1' y1='39.1' x2='42.5' y2='36.1' stroke='#2B2D42' stroke-width='1'/><line x1='51.8' y1='33.7' x2='49.5' y2='30.4' stroke='#2B2D42' stroke-width='1'/><line x1='62' y1='34.2' x2='57' y2='25.5' stroke='#2B2D42' stroke-width='3'/><line x1='66.6' y1='25.1' x2='65' y2='21.4' stroke='#2B2D42' stroke-width='1'/><line x1='74.7' y1='22' x2='73.4' y2='18.2' stroke='#2B2D42' stroke-width='1'/><line x1='83' y1='19.8' x2='82.1' y2='15.9' stroke='#2B2D42' stroke-width='1'/><line x1='91.4' y1='18.4' x2='91' y2='14.5' stroke='#2B2D42' stroke-width='1'/><text x='130.5' y='48.2' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>1</text><text x='152.8' y='70.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>2</text><text x='161' y='101' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>3</text><text x='152.8' y='131.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>4</text><text x='130.5' y='153.8' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>5</text><text x='100' y='162' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>6</text><text x='69.5' y='153.8' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>7</text><text x='47.2' y='131.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>8</text><text x='39' y='101' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>9</text><text x='47.2' y='70.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>10</text><text x='69.5' y='48.2' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>11</text><text x='100' y='40' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>12</text><line x1='100' y1='100' x2='147.6' y2='93.7' stroke='#2B2D42' stroke-width='7' stroke-linecap='round'/><line x1='100' y1='100' x2='28' y2='100' stroke='#3B6FF0' stroke-width='4' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#2B2D42'/></svg>",
+      "choices": [
+        "3:05",
+        "3:15",
+        "3:25",
+        "3:35"
+      ],
+      "answer": 2,
+      "explanation": "The clock shows 2:45. 15 minutes takes you to 3:00, and 25 more makes 3:25."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "A pencil is **15 cm** long. Bec lays **4** of these pencils end to end. How much **shorter** than **1 metre** is her line?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "40"
+      ],
+      "explanation": "4 × 15 = 60 cm. 1 metre is 100 cm. 100 − 60 = 40 cm."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "There are **20** children in a class. **A quarter** of them wear glasses. How many children do **not** wear glasses?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "A quarter of 20 is 5, because 4 × 5 = 20. 20 − 5 = 15 do not wear glasses."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Each bench seats **4** people. **30** people need a seat. What is the **smallest** number of benches needed?",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "7 benches seat 28 people. The 2 people left need one more bench, so 8."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am a **3-digit** number. My hundreds digit is **2**. My tens digit is **double** my hundreds digit. My ones digit is the **sum** of the other two digits. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "246"
+      ],
+      "explanation": "Hundreds 2. Tens is double 2, which is 4. Ones is 2 + 4 = 6. So 246."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "Kit has **three $5 notes** and **two 50c coins**. She buys a game for **$12**. How much money does she have left?",
+      "choices": [
+        "$3",
+        "$3.50",
+        "$4",
+        "$5"
+      ],
+      "answer": 2,
+      "explanation": "She has $15 + $1 = $16. $16 − $12 = $4."
+    }
+  ]
+}

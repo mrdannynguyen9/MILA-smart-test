@@ -50,7 +50,7 @@ export function ParentArea() {
         <NavLink to="/parent/tests">Tests</NavLink>
         <NavLink to="/parent/settings">Settings</NavLink>
       </nav>
-      <Routes>
+      <Routes key={child.id}>
         <Route index element={<Overview />} />
         <Route path="skills" element={<Skills />} />
         <Route path="tests" element={<TestsList />} />

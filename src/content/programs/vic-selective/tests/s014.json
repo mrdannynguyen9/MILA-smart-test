@@ -1,0 +1,175 @@
+{
+  "id": "s014",
+  "programId": "vic-selective",
+  "order": 14,
+  "section": "quant",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Number Grids",
+  "blurb": "Crack the number pyramids and grid puzzles!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Number pyramids and grids",
+    "body": "In a **number pyramid**, each brick is the two bricks under it added together.\n\n1. Find a brick where you know two of the three numbers.\n2. Add to go up. Take away to go down.\n3. In a **grid**, use the rule (like \"every row adds up to 10\") to find the gap.\n\n**Example:** The bottom bricks are 3 and 6. What is the top brick?\n\n**Answer:** 9, because 3 + 6 = 9."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "In a number pyramid, each brick is the two bricks under it **added together**. What number goes in the top brick?",
+      "image": "<svg viewBox='0 0 140 96' xmlns='http://www.w3.org/2000/svg'><rect x='38' y='6' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='70' y='34.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='6' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='70' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Add the two bricks underneath: 4 + 5 = 9."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each brick is the two bricks under it added together. What is the missing number?",
+      "image": "<svg viewBox='0 0 140 96' xmlns='http://www.w3.org/2000/svg'><rect x='38' y='6' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='70' y='34.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>10</text><rect x='6' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='70' y='48' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "6 + ? = 10. Count on from 6 to 10: that is 4."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Every row in this grid adds up to **10**. What is the missing number?",
+      "image": "<svg viewBox='0 0 176 176' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='60' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='116' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='4' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='60' y='60' width='56' height='56' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='116' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='4' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='60' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='116' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The middle row has 4 and 1, which make 5. 10 − 5 = 5, so the missing number is 5."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each brick is the two bricks under it added together. What number goes in the top brick?",
+      "image": "<svg viewBox='0 0 204 138' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='6' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='34.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='38' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='102' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='6' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='70' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='134' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='166' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "First fill the middle row: 2 + 3 = 5 and 3 + 4 = 7. Then 5 + 7 = 12."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each row follows the **same rule**. Find the rule, then find the missing number.",
+      "image": "<svg viewBox='0 0 176 176' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='60' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='116' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>8</text><rect x='4' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='60' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='116' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>8</text><rect x='4' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='60' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>9</text><rect x='116' y='116' width='56' height='56' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "explanation": "In each row the first two numbers add to make the third: 3 + 5 = 8. So 4 + 9 = 13."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "The numbers **1, 2 and 3** go once in every row and once in every column. What number goes where the **?** is?",
+      "image": "<svg viewBox='0 0 176 176' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='60' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='116' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='4' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='60' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='116' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='4' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='60' y='116' width='56' height='56' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='116' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "The bottom row already has 2 and 1, so it needs a 3. The middle column agrees: 2, 1, 3."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "quant.grids",
+      "prompt": "Each row follows the **same rule**. What is the missing number?",
+      "image": "<svg viewBox='0 0 176 176' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>9</text><rect x='60' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='116' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='4' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>12</text><rect x='60' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>7</text><rect x='116' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='4' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>15</text><rect x='60' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='116' y='116' width='56' height='56' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "choices": [
+        "9",
+        "21",
+        "11",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Here the rule is take away: 9 − 4 = 5 and 12 − 7 = 5. So 15 − 6 = 9."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each brick is the two bricks under it added together. What is the missing number?",
+      "image": "<svg viewBox='0 0 204 138' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='6' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='38' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='70' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='102' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='134' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>9</text><rect x='6' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='70' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='134' y='90' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='166' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The 9 sits on 4 and the missing brick. 4 + ? = 9, so the missing number is 5."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Every row **and** every column adds up to **12**. What number goes where the **?** is?",
+      "image": "<svg viewBox='0 0 176 176' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='56' height='56' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='60' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='116' y='4' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='40' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='4' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='60' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text><rect x='116' y='60' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='96' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='4' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='32' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='60' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='88' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='116' y='116' width='56' height='56' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='152' font-family='sans-serif' font-size='22' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The middle row needs 12 − 6 − 4 = 2. Then the first column is ? + 2 + 5 = 12, so ? is 5."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**11, 14, 17, 20, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "23"
+      ],
+      "explanation": "The numbers go up by 3 each time. 20 + 3 = 23."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which shape comes next?",
+      "image": "<svg viewBox='0 0 722 92' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='46,19.6 73,66.4 19,66.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='96' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='136,19.6 163,66.4 109,66.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='186' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='226' cy='46' r='24' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='276' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='316,19.6 343,66.4 289,66.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='366' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='406,19.6 433,66.4 379,66.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='456' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='496' cy='46' r='24' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='546' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='586,19.6 613,66.4 559,66.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='636' y='6' width='80' height='80' rx='10' fill='#EEF3FF' stroke='#3B6FF0' stroke-width='2.5' stroke-dasharray='6 4'/><text x='676' y='58.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "The pattern repeats triangle, triangle, circle. After one triangle comes another triangle.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='30' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,14.9 59.2,39.8 85.7,40.8 64.8,57.2 72,82.7 50,68 28,82.7 35.2,57.2 14.3,40.8 40.8,39.8' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**64, 56, 48, 40, ?**",
+      "choices": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "answer": 1,
+      "explanation": "The numbers go down by 8 each time. 40 − 8 = 32."
+    }
+  ]
+}

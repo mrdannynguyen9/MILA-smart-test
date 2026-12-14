@@ -3,6 +3,8 @@ import { useAppData, type DeviceRole } from '../data/AppData'
 import { defaultPrefs } from '../data/store'
 import { content } from '../content'
 import { uid } from '../logic/util'
+import { startsFor, yearLevelOn, yearName } from '../logic/plan'
+import type { Child } from '../types'
 
 const AVATARS = ['🦊', '🐯', '🦁', '🐼', '🐨', '🦖', '🚀', '⚽', '🐬', '🦉']
 
@@ -11,6 +13,7 @@ export function Setup({ adding, onDone }: { adding?: boolean; onDone?: () => voi
   const { saveChild, saveFamily, selectChild, setDeviceRole } = useAppData()
   const [name, setName] = useState('')
   const [avatar, setAvatar] = useState(AVATARS[0])
+  const [dob, setDob] = useState('')
   const [pin, setPin] = useState('')
   const [pin2, setPin2] = useState('')
   const [role, setRole] = useState<DeviceRole>('child')
@@ -20,7 +23,9 @@ export function Setup({ adding, onDone }: { adding?: boolean; onDone?: () => voi
 
   async function finish() {
     const id = uid()
-    await saveChild({ id, name: name.trim(), avatar, activePrograms: programs, prefs: defaultPrefs() })
+    const kid: Child = { id, name: name.trim(), avatar, activePrograms: programs, prefs: defaultPrefs(), ...(dob ? { dob } : {}) }
+    const starts = startsFor(kid, programs.map((p) => content.programById[p]))
+    await saveChild(Object.keys(starts).length ? { ...kid, programStart: starts } : kid)
     if (!adding) {
       await saveFamily({ parentPin: pin })
       setDeviceRole(role)
@@ -43,6 +48,16 @@ export function Setup({ adding, onDone }: { adding?: boolean; onDone?: () => voi
       <label className="field">
         <span>Child's name</span>
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Sam" />
+      </label>
+
+      <label className="field">
+        <span>Date of birth</span>
+        <input type="date" value={dob} onChange={(e) => setDob(e.target.value)} />
+        <small className="muted">
+          {dob
+            ? `${yearName(yearLevelOn({ id: '', name: '', avatar: '', activePrograms: [], dob }))} this year (Victorian school starting age). You can adjust this later.`
+            : 'Works out the school year, and when each test is sat, so practice starts at the right time.'}
+        </small>
       </label>
 
       <div className="field">

@@ -1,0 +1,186 @@
+{
+  "id": "s005",
+  "programId": "vic-selective",
+  "order": 5,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Word Pairs",
+  "blurb": "Find the link between two words, then use it again!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Word Pairs (Analogies)",
+    "body": "**Cat** is to **kitten** as **dog** is to **puppy**. This kind of puzzle is called an analogy.\n\n1. Look at the first pair. How are the two words linked?\n2. Say the link as a sentence: \"A kitten is a baby cat.\"\n3. Use the same sentence for the second pair: \"A puppy is a baby dog.\"\n\n**Example:** Bird is to nest as bee is to ___.\n\n**Answer:** hive, because a bird lives in a nest and a bee lives in a hive."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Cat** is to **kitten** as **dog** is to ___.",
+      "choices": [
+        "bone",
+        "puppy",
+        "cub",
+        "kennel"
+      ],
+      "answer": 1,
+      "explanation": "A kitten is a baby cat, so we need a baby dog: a puppy."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Hot** is to **cold** as **up** is to ___.",
+      "choices": [
+        "down",
+        "top",
+        "high",
+        "sky"
+      ],
+      "answer": 0,
+      "explanation": "Hot is the opposite of cold. The opposite of up is down."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Fish** is to **swim** as **bird** is to ___.",
+      "choices": [
+        "feather",
+        "nest",
+        "fly",
+        "tree"
+      ],
+      "answer": 2,
+      "explanation": "A fish moves by swimming. A bird moves by flying."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Hand** is to **glove** as **foot** is to ___.",
+      "choices": [
+        "toe",
+        "leg",
+        "hat",
+        "sock"
+      ],
+      "answer": 3,
+      "explanation": "A glove goes on your hand. A sock goes on your foot."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Cow** is to **milk** as **hen** is to ___.",
+      "choices": [
+        "farm",
+        "eggs",
+        "chick",
+        "feathers"
+      ],
+      "answer": 1,
+      "explanation": "We get milk from a cow. We get eggs from a hen."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Pen** is to **write** as **scissors** is to ___.",
+      "choices": [
+        "paper",
+        "sharp",
+        "cut",
+        "draw"
+      ],
+      "answer": 2,
+      "explanation": "You use a pen to write. You use scissors to cut."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Big** is to **bigger** as **small** is to ___.",
+      "choices": [
+        "smallest",
+        "smaller",
+        "tiny",
+        "little"
+      ],
+      "answer": 1,
+      "explanation": "Bigger means a bit more big. A bit more small is smaller."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Mouse** is to **mice** as **foot** is to ___.",
+      "choices": [
+        "foots",
+        "toes",
+        "feet",
+        "shoe"
+      ],
+      "answer": 2,
+      "explanation": "Mice means more than one mouse. More than one foot is feet."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Writer** is to **story** as **painter** is to ___.",
+      "choices": [
+        "brush",
+        "painting",
+        "colour",
+        "wall"
+      ],
+      "answer": 1,
+      "explanation": "A writer makes a story. A painter makes a painting."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "spoon",
+        "fork",
+        "plate",
+        "knife"
+      ],
+      "answer": 2,
+      "explanation": "Spoons, forks and knives are cutlery you hold. A plate is not."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "rose",
+        "oak",
+        "daisy",
+        "tulip"
+      ],
+      "answer": 1,
+      "explanation": "Roses, daisies and tulips are flowers. An oak is a tree."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "one",
+        "three",
+        "eight",
+        "five"
+      ],
+      "answer": 2,
+      "explanation": "One, three and five are odd numbers. Eight is even."
+    }
+  ]
+}

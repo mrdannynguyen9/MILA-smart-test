@@ -1,0 +1,181 @@
+{
+  "id": "s026",
+  "programId": "vic-selective",
+  "order": 26,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Time Detectives",
+  "blurb": "Work out times and days like a clock expert!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Working out time",
+    "body": "**1. Jump to the next o'clock first.** Then add the minutes that are left.\n\n**2. Remember:** 60 minutes = 1 hour, and 7 days = 1 week.\n\n**3. Days of the week:** 7 days later is the same day again. Count on only the extra days.\n\n**Example:** A game starts at 2:45 and lasts 30 minutes. When does it end?\n**Answer:** 3:15, because 2:45 to 3:00 is 15 minutes, and 15 more minutes makes 3:15."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A movie starts at the time on the clock. It lasts **2 hours**. What time does it finish?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><circle cx='100' cy='100' r='88' fill='#FFFFFF' stroke='#2B2D42' stroke-width='4'/><line x1='100' y1='24' x2='100' y2='14' stroke='#2B2D42' stroke-width='3'/><line x1='108.6' y1='18.4' x2='109' y2='14.5' stroke='#2B2D42' stroke-width='1'/><line x1='117' y1='19.8' x2='117.9' y2='15.9' stroke='#2B2D42' stroke-width='1'/><line x1='125.3' y1='22' x2='126.6' y2='18.2' stroke='#2B2D42' stroke-width='1'/><line x1='133.4' y1='25.1' x2='135' y2='21.4' stroke='#2B2D42' stroke-width='1'/><line x1='138' y1='34.2' x2='143' y2='25.5' stroke='#2B2D42' stroke-width='3'/><line x1='148.2' y1='33.7' x2='150.5' y2='30.4' stroke='#2B2D42' stroke-width='1'/><line x1='154.9' y1='39.1' x2='157.5' y2='36.1' stroke='#2B2D42' stroke-width='1'/><line x1='160.9' y1='45.1' x2='163.9' y2='42.5' stroke='#2B2D42' stroke-width='1'/><line x1='166.3' y1='51.8' x2='169.6' y2='49.5' stroke='#2B2D42' stroke-width='1'/><line x1='165.8' y1='62' x2='174.5' y2='57' stroke='#2B2D42' stroke-width='3'/><line x1='174.9' y1='66.6' x2='178.6' y2='65' stroke='#2B2D42' stroke-width='1'/><line x1='178' y1='74.7' x2='181.8' y2='73.4' stroke='#2B2D42' stroke-width='1'/><line x1='180.2' y1='83' x2='184.1' y2='82.1' stroke='#2B2D42' stroke-width='1'/><line x1='181.6' y1='91.4' x2='185.5' y2='91' stroke='#2B2D42' stroke-width='1'/><line x1='176' y1='100' x2='186' y2='100' stroke='#2B2D42' stroke-width='3'/><line x1='181.6' y1='108.6' x2='185.5' y2='109' stroke='#2B2D42' stroke-width='1'/><line x1='180.2' y1='117' x2='184.1' y2='117.9' stroke='#2B2D42' stroke-width='1'/><line x1='178' y1='125.3' x2='181.8' y2='126.6' stroke='#2B2D42' stroke-width='1'/><line x1='174.9' y1='133.4' x2='178.6' y2='135' stroke='#2B2D42' stroke-width='1'/><line x1='165.8' y1='138' x2='174.5' y2='143' stroke='#2B2D42' stroke-width='3'/><line x1='166.3' y1='148.2' x2='169.6' y2='150.5' stroke='#2B2D42' stroke-width='1'/><line x1='160.9' y1='154.9' x2='163.9' y2='157.5' stroke='#2B2D42' stroke-width='1'/><line x1='154.9' y1='160.9' x2='157.5' y2='163.9' stroke='#2B2D42' stroke-width='1'/><line x1='148.2' y1='166.3' x2='150.5' y2='169.6' stroke='#2B2D42' stroke-width='1'/><line x1='138' y1='165.8' x2='143' y2='174.5' stroke='#2B2D42' stroke-width='3'/><line x1='133.4' y1='174.9' x2='135' y2='178.6' stroke='#2B2D42' stroke-width='1'/><line x1='125.3' y1='178' x2='126.6' y2='181.8' stroke='#2B2D42' stroke-width='1'/><line x1='117' y1='180.2' x2='117.9' y2='184.1' stroke='#2B2D42' stroke-width='1'/><line x1='108.6' y1='181.6' x2='109' y2='185.5' stroke='#2B2D42' stroke-width='1'/><line x1='100' y1='176' x2='100' y2='186' stroke='#2B2D42' stroke-width='3'/><line x1='91.4' y1='181.6' x2='91' y2='185.5' stroke='#2B2D42' stroke-width='1'/><line x1='83' y1='180.2' x2='82.1' y2='184.1' stroke='#2B2D42' stroke-width='1'/><line x1='74.7' y1='178' x2='73.4' y2='181.8' stroke='#2B2D42' stroke-width='1'/><line x1='66.6' y1='174.9' x2='65' y2='178.6' stroke='#2B2D42' stroke-width='1'/><line x1='62' y1='165.8' x2='57' y2='174.5' stroke='#2B2D42' stroke-width='3'/><line x1='51.8' y1='166.3' x2='49.5' y2='169.6' stroke='#2B2D42' stroke-width='1'/><line x1='45.1' y1='160.9' x2='42.5' y2='163.9' stroke='#2B2D42' stroke-width='1'/><line x1='39.1' y1='154.9' x2='36.1' y2='157.5' stroke='#2B2D42' stroke-width='1'/><line x1='33.7' y1='148.2' x2='30.4' y2='150.5' stroke='#2B2D42' stroke-width='1'/><line x1='34.2' y1='138' x2='25.5' y2='143' stroke='#2B2D42' stroke-width='3'/><line x1='25.1' y1='133.4' x2='21.4' y2='135' stroke='#2B2D42' stroke-width='1'/><line x1='22' y1='125.3' x2='18.2' y2='126.6' stroke='#2B2D42' stroke-width='1'/><line x1='19.8' y1='117' x2='15.9' y2='117.9' stroke='#2B2D42' stroke-width='1'/><line x1='18.4' y1='108.6' x2='14.5' y2='109' stroke='#2B2D42' stroke-width='1'/><line x1='24' y1='100' x2='14' y2='100' stroke='#2B2D42' stroke-width='3'/><line x1='18.4' y1='91.4' x2='14.5' y2='91' stroke='#2B2D42' stroke-width='1'/><line x1='19.8' y1='83' x2='15.9' y2='82.1' stroke='#2B2D42' stroke-width='1'/><line x1='22' y1='74.7' x2='18.2' y2='73.4' stroke='#2B2D42' stroke-width='1'/><line x1='25.1' y1='66.6' x2='21.4' y2='65' stroke='#2B2D42' stroke-width='1'/><line x1='34.2' y1='62' x2='25.5' y2='57' stroke='#2B2D42' stroke-width='3'/><line x1='33.7' y1='51.8' x2='30.4' y2='49.5' stroke='#2B2D42' stroke-width='1'/><line x1='39.1' y1='45.1' x2='36.1' y2='42.5' stroke='#2B2D42' stroke-width='1'/><line x1='45.1' y1='39.1' x2='42.5' y2='36.1' stroke='#2B2D42' stroke-width='1'/><line x1='51.8' y1='33.7' x2='49.5' y2='30.4' stroke='#2B2D42' stroke-width='1'/><line x1='62' y1='34.2' x2='57' y2='25.5' stroke='#2B2D42' stroke-width='3'/><line x1='66.6' y1='25.1' x2='65' y2='21.4' stroke='#2B2D42' stroke-width='1'/><line x1='74.7' y1='22' x2='73.4' y2='18.2' stroke='#2B2D42' stroke-width='1'/><line x1='83' y1='19.8' x2='82.1' y2='15.9' stroke='#2B2D42' stroke-width='1'/><line x1='91.4' y1='18.4' x2='91' y2='14.5' stroke='#2B2D42' stroke-width='1'/><text x='130.5' y='48.2' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>1</text><text x='152.8' y='70.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>2</text><text x='161' y='101' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>3</text><text x='152.8' y='131.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>4</text><text x='130.5' y='153.8' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>5</text><text x='100' y='162' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>6</text><text x='69.5' y='153.8' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>7</text><text x='47.2' y='131.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>8</text><text x='39' y='101' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>9</text><text x='47.2' y='70.5' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>10</text><text x='69.5' y='48.2' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>11</text><text x='100' y='40' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>12</text><line x1='100' y1='100' x2='148' y2='100' stroke='#2B2D42' stroke-width='7' stroke-linecap='round'/><line x1='100' y1='100' x2='100' y2='28' stroke='#3B6FF0' stroke-width='4' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#2B2D42'/></svg>",
+      "choices": [
+        "1:00",
+        "4:00",
+        "5:00",
+        "5:30"
+      ],
+      "answer": 2,
+      "explanation": "The clock shows 3:00. Two hours later is 4:00, then 5:00."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Today is **Tuesday**. What day will it be in **3 days**?",
+      "choices": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Monday"
+      ],
+      "answer": 1,
+      "explanation": "Count on 3 days from Tuesday: Wednesday, Thursday, Friday."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "Lunch starts at **12:30** and finishes at **1:15**. How many minutes long is lunch?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "45"
+      ],
+      "explanation": "12:30 to 1:00 is 30 minutes. 1:00 to 1:15 is 15 more. 30 + 15 = 45."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Look at the calendar. What day of the week is **18 June**?",
+      "image": "<svg viewBox='0 0 346 262' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='8' width='322' height='34' fill='#3B6FF0'/><text x='173' y='26' font-family='sans-serif' font-size='19' fill='#FFFFFF' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>June</text><text x='35' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Mon</text><text x='81' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Tue</text><text x='127' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Wed</text><text x='173' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Thu</text><text x='219' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Fri</text><text x='265' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Sat</text><text x='311' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Sun</text><rect x='104' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>1</text><rect x='150' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>2</text><rect x='196' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>3</text><rect x='242' y='70' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>4</text><rect x='288' y='70' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>5</text><rect x='12' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>6</text><rect x='58' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>7</text><rect x='104' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>8</text><rect x='150' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>9</text><rect x='196' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>10</text><rect x='242' y='106' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>11</text><rect x='288' y='106' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>12</text><rect x='12' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>13</text><rect x='58' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>14</text><rect x='104' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>15</text><rect x='150' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>16</text><rect x='196' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>17</text><rect x='242' y='142' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>18</text><rect x='288' y='142' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>19</text><rect x='12' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>20</text><rect x='58' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>21</text><rect x='104' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>22</text><rect x='150' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>23</text><rect x='196' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>24</text><rect x='242' y='178' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>25</text><rect x='288' y='178' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>26</text><rect x='12' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>27</text><rect x='58' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>28</text><rect x='104' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>29</text><rect x='150' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>30</text></svg>",
+      "choices": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "answer": 2,
+      "explanation": "Find 18 on the calendar and look up to the top of its column: Sat."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "Lily has a swimming lesson **every Monday** in June. How many lessons does she have in June?",
+      "image": "<svg viewBox='0 0 346 262' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='8' width='322' height='34' fill='#3B6FF0'/><text x='173' y='26' font-family='sans-serif' font-size='19' fill='#FFFFFF' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>June</text><text x='35' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Mon</text><text x='81' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Tue</text><text x='127' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Wed</text><text x='173' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Thu</text><text x='219' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Fri</text><text x='265' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Sat</text><text x='311' y='56' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Sun</text><rect x='104' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>1</text><rect x='150' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>2</text><rect x='196' y='70' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>3</text><rect x='242' y='70' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>4</text><rect x='288' y='70' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='88' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>5</text><rect x='12' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>6</text><rect x='58' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>7</text><rect x='104' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>8</text><rect x='150' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>9</text><rect x='196' y='106' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>10</text><rect x='242' y='106' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>11</text><rect x='288' y='106' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='124' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>12</text><rect x='12' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>13</text><rect x='58' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>14</text><rect x='104' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>15</text><rect x='150' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>16</text><rect x='196' y='142' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>17</text><rect x='242' y='142' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>18</text><rect x='288' y='142' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>19</text><rect x='12' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>20</text><rect x='58' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>21</text><rect x='104' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>22</text><rect x='150' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>23</text><rect x='196' y='178' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='219' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>24</text><rect x='242' y='178' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='265' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>25</text><rect x='288' y='178' width='46' height='36' fill='#F1F3F5' stroke='#AEB5BF' stroke-width='1'/><text x='311' y='196' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>26</text><rect x='12' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='35' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>27</text><rect x='58' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='81' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>28</text><rect x='104' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='127' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>29</text><rect x='150' y='214' width='46' height='36' fill='#FFFFFF' stroke='#AEB5BF' stroke-width='1'/><text x='173' y='232' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>30</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "The Mondays in June are the 6th, 13th, 20th and 27th. That is 4 lessons."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A cake goes in the oven at **4:40**. It needs **35 minutes**. When will it be ready?",
+      "choices": [
+        "5:05",
+        "5:15",
+        "5:25",
+        "5:35"
+      ],
+      "answer": 1,
+      "explanation": "4:40 to 5:00 is 20 minutes. 35 − 20 = 15 more minutes, so 5:15."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "How many days are there in **2 weeks and 3 days**?",
+      "inputMode": "numeric",
+      "suffix": "days",
+      "answer": [
+        "17"
+      ],
+      "explanation": "2 weeks is 7 + 7 = 14 days. 14 + 3 = 17 days."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Today is **Thursday the 10th**. Mum's birthday is on the **24th** of the same month. What day of the week is her birthday?",
+      "choices": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "explanation": "From the 10th to the 24th is 14 days, which is exactly 2 weeks. So it is Thursday again."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Josh started reading at **7:45 pm**. He read for **1 hour and 20 minutes**. What time did he stop?",
+      "choices": [
+        "8:05 pm",
+        "9:05 pm",
+        "9:15 pm",
+        "9:20 pm"
+      ],
+      "answer": 1,
+      "explanation": "Add 1 hour: 8:45 pm. Then add 20 minutes: 15 takes you to 9:00, and 5 more is 9:05 pm."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "This spinner has 6 equal parts. Which colour is it **least likely** to land on?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M 100 100 L 100 10 A 90 90 0 0 1 177.9 55 Z' fill='#F5D90A' stroke='#2B2D42' stroke-width='2'/><text x='127.9' y='51.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>yellow</text><path d='M 100 100 L 177.9 55 A 90 90 0 0 1 177.9 145 Z' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><text x='155.8' y='100' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>green</text><path d='M 100 100 L 177.9 145 A 90 90 0 0 1 100 190 Z' fill='#F5D90A' stroke='#2B2D42' stroke-width='2'/><text x='127.9' y='148.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>yellow</text><path d='M 100 100 L 100 190 A 90 90 0 0 1 22.1 145 Z' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><text x='72.1' y='148.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>purple</text><path d='M 100 100 L 22.1 145 A 90 90 0 0 1 22.1 55 Z' fill='#F5D90A' stroke='#2B2D42' stroke-width='2'/><text x='44.2' y='100' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>yellow</text><path d='M 100 100 L 22.1 55 A 90 90 0 0 1 100 10 Z' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><text x='72.1' y='51.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>green</text><line x1='100' y1='100' x2='100' y2='62.2' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#2B2D42'/></svg>",
+      "choices": [
+        "yellow",
+        "green",
+        "purple",
+        "They are all the same"
+      ],
+      "answer": 2,
+      "explanation": "Yellow has 3 parts, green has 2, purple has only 1. Fewest parts means least likely."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "How many **more** children come to school by car than walk?",
+      "image": "<svg viewBox='0 0 340 284' xmlns='http://www.w3.org/2000/svg'><text x='170' y='22' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>How we get to school</text><line x1='10' y1='96' x2='330' y2='96' stroke='#C9CED6' stroke-width='1'/><text x='15' y='73' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Bus</text><circle cx='147' cy='73' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='73' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='73' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='142' x2='330' y2='142' stroke='#C9CED6' stroke-width='1'/><text x='15' y='119' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Car</text><circle cx='147' cy='119' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='119' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='119' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='119' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='188' x2='330' y2='188' stroke='#C9CED6' stroke-width='1'/><text x='15' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Walk</text><circle cx='147' cy='165' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='165' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='234' x2='330' y2='234' stroke='#C9CED6' stroke-width='1'/><text x='15' y='211' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Bike</text><circle cx='147' cy='211' r='17' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='50' x2='330' y2='50' stroke='#C9CED6' stroke-width='1'/><circle cx='100' cy='259' r='12' fill='#8E4EC6' stroke='#2B2D42' stroke-width='2'/><text x='120' y='259' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>= 5 children</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Each circle is 5 children. Car is 4 × 5 = 20. Walk is 2 × 5 = 10. 20 − 10 = 10."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Ella wins if a dice shows an **even** number. Tom wins if it shows an **odd** number. Is the game fair?",
+      "choices": [
+        "Yes, because there are 3 even numbers and 3 odd numbers.",
+        "No, because Ella has more chances.",
+        "No, because Tom has more chances.",
+        "No, because 6 is the biggest number."
+      ],
+      "answer": 0,
+      "explanation": "Even: 2, 4, 6. Odd: 1, 3, 5. Each player has 3 chances, so it is fair."
+    }
+  ]
+}

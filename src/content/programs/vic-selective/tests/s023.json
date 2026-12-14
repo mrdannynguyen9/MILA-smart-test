@@ -1,0 +1,209 @@
+{
+  "id": "s023",
+  "programId": "vic-selective",
+  "order": 23,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Poems and Myths",
+  "blurb": "Find the pictures hiding in a poem, then meet a famous weaver.",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "What does a poem mean?",
+    "body": "Poems often say one thing is **like** another thing, to help you picture it.\n\n**1.** Read the poem twice: once for fun, then once slowly.\n\n**2.** When something is compared to something else, ask: how are these two alike?\n\n**3.** Think about the feeling the poem gives you. Calm? Excited? Sad?\n\n**Example:** \"The fog is a grey blanket over the town.\" What does this mean?\n\n**Answer:** the fog covers the whole town, thick and soft, the way a blanket covers a bed."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Old Gum Tree",
+      "kind": "Poem",
+      "body": "The old gum tree is a grandmother,\nher arms spread wide and grey.\nShe hums to the birds at sunrise\nand rocks them through the day.\n\nHer bark peels off in ribbons\nof cream and pink and tan;\nshe lets them fall like letters,\nas only old trees can.\n\nThe children climb her elbows,\nthe possums sleep inside,\nand in her hollow pocket\nthe shy small lizards hide.\n\nAt dusk the cockatoos come screeching\nand settle on her head;\nshe smooths their ruffled feathers\nand tucks them into bed.\n\nWhen thunder growls and rattles\nand the wind begins to roar,\nshe holds her nest of rosellas\nand whispers, \"Hush, no more.\""
+    },
+    {
+      "id": "p2",
+      "title": "Arachne the Weaver",
+      "kind": "Myth",
+      "body": "Long ago in Greece lived a girl named Arachne who could weave the most beautiful cloth in the land. People travelled for days just to watch her fingers fly across the loom.\n\nBut Arachne grew boastful. \"I am a better weaver than Athena, the goddess of weaving herself!\" she said to anyone who would listen.\n\nAthena heard this. Disguised as an old woman, she visited Arachne and warned her, \"Be careful. Never say you are better than the gods.\"\n\nArachne only laughed. \"Let Athena come and prove me wrong.\"\n\nSo the old woman threw off her cloak, and there stood the goddess. The two of them wove side by side all day. Arachne's cloth was perfect, but its pictures made fun of the gods. Athena was furious.\n\nWith one touch, Athena shrank Arachne smaller and smaller until she became a spider. \"Since you love weaving so much,\" said the goddess, \"you can weave forever.\"\n\nAnd that, the ancient Greeks said, is why spiders spin webs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "In this poem, the gum tree is compared to a…",
+      "choices": [
+        "rosella",
+        "grandmother",
+        "possum",
+        "letter"
+      ],
+      "answer": 1,
+      "explanation": "The very first line says \"The old gum tree is a grandmother\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Her arms spread wide and grey.\"\n\nWhat are the tree's **arms** really?",
+      "choices": [
+        "its roots",
+        "its leaves",
+        "its branches",
+        "the birds"
+      ],
+      "answer": 2,
+      "explanation": "A tree has no real arms. The parts that spread out wide from a tree, like arms, are its branches."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "\"Her bark peels off in ribbons.\" What does this tell you about the bark?",
+      "choices": [
+        "It is tied up in bows.",
+        "It is very hard and thick.",
+        "It is bright and shiny.",
+        "It comes off in long, thin strips."
+      ],
+      "answer": 3,
+      "explanation": "Ribbons are long and thin. The poet means the bark peels off in long, thin strips."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Tap the **two** words in this verse that rhyme.",
+      "sentence": "When thunder growls and rattles and the wind begins to roar, she holds her nest of rosellas and whispers, \"Hush, no more.\"",
+      "answer": [
+        10,
+        21
+      ],
+      "explanation": "In this poem, the 2nd and 4th lines of each verse rhyme. Here they end with \"roar\" and \"more\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "In the last verse, the tree holds the rosellas and whispers \"Hush, no more.\" What does this show the tree is like?",
+      "choices": [
+        "scared of the thunder",
+        "cross with the noisy birds",
+        "caring and protective",
+        "loud and bossy"
+      ],
+      "answer": 2,
+      "explanation": "She holds the birds safe in a storm and calms them, the way a loving grandmother would."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p1",
+      "prompt": "What feeling does the **whole** poem give you about the gum tree?",
+      "choices": [
+        "scary and angry",
+        "sad and lonely",
+        "silly and noisy",
+        "warm and gentle"
+      ],
+      "answer": 3,
+      "explanation": "The tree hums, rocks, shelters and hushes the animals. The whole poem feels warm and gentle."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "What was Arachne very good at?",
+      "choices": [
+        "weaving cloth",
+        "making spider webs",
+        "painting pictures",
+        "telling stories"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence says she \"could weave the most beautiful cloth in the land\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"But Arachne grew [[boastful]].\"\n\nWhat does **boastful** mean?",
+      "choices": [
+        "kind and gentle",
+        "very shy and quiet",
+        "always saying how great you are",
+        "lazy and slow"
+      ],
+      "answer": 2,
+      "explanation": "Right after, she says she is better than a goddess, to anyone who will listen. That is boasting."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why did Athena visit Arachne **disguised** as an old woman?",
+      "choices": [
+        "so she could warn Arachne without being recognised",
+        "because Athena really was an old woman",
+        "so she could steal Arachne's cloth",
+        "because she was scared of Arachne"
+      ],
+      "answer": 0,
+      "explanation": "A disguise hides who you are. Athena came to give a warning first, before showing she was a goddess."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Arachne's cloth was perfect. So why was Athena **furious**?",
+      "choices": [
+        "Arachne had not finished her cloth.",
+        "The pictures in the cloth made fun of the gods.",
+        "Arachne's cloth had mistakes in it.",
+        "Athena had forgotten how to weave."
+      ],
+      "answer": 1,
+      "explanation": "The sentence says the cloth was perfect, \"but its pictures made fun of the gods\". That is what made Athena angry."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Long ago, people told myths to explain things in nature. What does **this** myth explain?",
+      "choices": [
+        "why goddesses like weaving",
+        "why old women wear cloaks",
+        "why Greece has beautiful cloth",
+        "why spiders spin webs"
+      ],
+      "answer": 3,
+      "explanation": "The last line tells you: \"that, the ancient Greeks said, is why spiders spin webs.\""
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What lesson does this myth teach?",
+      "choices": [
+        "Don't boast that you are better than everyone else.",
+        "Practise your weaving every day.",
+        "Never talk to old women you don't know.",
+        "Spiders are dangerous animals."
+      ],
+      "answer": 0,
+      "explanation": "Arachne's trouble came from boasting and not listening to the warning. That is the lesson."
+    }
+  ]
+}

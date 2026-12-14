@@ -1,23 +1,31 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import type { Attempt, Test } from '../../types'
+import type { Attempt, Child, Program, Test } from '../../types'
 import { useReadyData } from '../../data/AppData'
 import { content, sectionOf } from '../../content'
 import { isFinished, mainAttempt, streak, todayFor } from '../../logic/schedule'
 import { sectionTrend, skillStats } from '../../logic/stats'
 import { addDays, dayKey, fmtDate, testKey } from '../../logic/util'
 import { TrendChart } from '../../components/TrendChart'
+import { fmtDay, fmtMonthYear, targetDate, timeUntil, yearLevelOn, yearName } from '../../logic/plan'
+import type { TodayState } from '../../logic/schedule'
 
 export function Overview() {
   const { child, attempts, settings, saveSettings } = useReadyData()
   return (
     <div className="parent-body">
+      {!child.dob && (
+        <div className="info-box next-box">
+          <strong>Add {child.name}'s date of birth</strong> in{' '}
+          <Link to="/parent/settings">Settings</Link> so SmartTest can work out their school year and plan each test at the right time.
+        </div>
+      )}
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
         if (!p) return null
         const seq = content.testsByProgram[pid].filter((t) => !t.bonus)
         const done = seq.filter((t) => mainAttempt(attempts, pid, t.id)).length
-        const state = todayFor(pid, attempts, settings)
+        const state = todayFor(pid, attempts, settings, child)
         const weak = skillStats(pid, attempts)
           .filter((s) => s.total >= 3)
           .sort((a, b) => a.pct - b.pct)
@@ -27,12 +35,13 @@ export function Overview() {
         return (
           <section key={pid} className="panel">
             <h2>{p.title}</h2>
+            <PlanBox program={p} child={child} state={state} remaining={seq.length - done} />
             <div className="stat-row">
               <div className="stat">
                 <span className="stat-num">
                   {done}<small>/{seq.length}</small>
                 </span>
-                <span className="muted">days done</span>
+                <span className="muted">{p.ongoing ? 'sessions done' : 'days done'}</span>
               </div>
               <div className="stat">
                 <span className="stat-num">🔥 {streak(attempts)}</span>
@@ -42,7 +51,8 @@ export function Overview() {
                 <span className="stat-num small">
                   {state.kind === 'ready'
                     ? state.resume ? 'Started, not finished' : 'Not done yet'
-                    : state.kind === 'done-today' ? '✅ Done' : state.kind === 'paused' ? '🌴 Paused' : state.kind === 'finished' ? '🏆 All done' : '—'}
+                    : state.kind === 'done-today' ? '✅ Done' : state.kind === 'paused' ? '🌴 Paused' : state.kind === 'finished' ? '🏆 All done'
+                    : state.kind === 'not-started' ? '⏳ Not started' : state.kind === 'more-coming' ? '⏳ Waiting for more' : state.kind === 'wait-year' ? '🏅 Year done' : '—'}
                 </span>
                 <span className="muted">today</span>
               </div>
@@ -189,5 +199,45 @@ function Calendar() {
         <p className="muted small">Tap a day with a dot to see what was done.</p>
       )}
     </>
+  )
+}
+
+/** Where this program is heading for this child: the test date, the current stage, and whether more content is needed. */
+function PlanBox({ program, child, state, remaining }: { program: Program; child: Child; state: TodayState; remaining: number }) {
+  const lines: React.ReactNode[] = []
+  const td = targetDate(child, program)
+  if (program.target && td)
+    lines.push(
+      <>🎯 <strong>{program.target.label}</strong>: around {fmtMonthYear(td)}, in {yearName(program.target.yearLevel)}. {td > new Date() ? `${timeUntil(td)} to go.` : ''}</>,
+    )
+  if (state.kind === 'not-started')
+    lines.push(<>⏳ Starts on <strong>{fmtDay(state.startsOn)}</strong>. Change this in <Link to="/parent/settings">Settings</Link>.</>)
+  const level = yearLevelOn(child)
+  const stage = level === undefined ? undefined : [...(program.stages ?? [])].filter((s) => s.yearLevel <= level).pop()
+  if (stage) lines.push(<>📍 Now: <strong>{stage.title}</strong>. {stage.description}</>)
+  if (state.kind === 'wait-year')
+    lines.push(
+      <>
+        🏅 The next sessions are for {yearName(program.stages?.find((s) => s.id === state.next.stage)?.yearLevel)}
+        {state.opensOn ? ` and open in ${fmtMonthYear(state.opensOn)}` : ''}.
+      </>,
+    )
+  if (program.ongoing && state.kind !== 'not-started' && state.kind !== 'wait-year') {
+    if (state.kind === 'more-coming' || remaining === 0)
+      lines.push(<span className="warn">⚠️ {child.name} has done every session written so far. Ask Claude to write the next block of {program.shortTitle} sessions.</span>)
+    else if (remaining <= 14)
+      lines.push(
+        <span className="warn">
+          ⚠️ Only {remaining} session{remaining === 1 ? '' : 's'} left (about {remaining} day{remaining === 1 ? '' : 's'}). Ask Claude to write the next block by{' '}
+          {fmtDay(new Date(Date.now() + remaining * 86400000))}.
+        </span>,
+      )
+    else lines.push(<>📚 {remaining} sessions ready (about {Math.round(remaining / 7)} weeks of daily practice).</>)
+  }
+  if (!lines.length) return null
+  return (
+    <ul className="plan-box">
+      {lines.map((l, i) => <li key={i}>{l}</li>)}
+    </ul>
   )
 }

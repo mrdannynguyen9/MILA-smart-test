@@ -1,0 +1,170 @@
+{
+  "id": "s032",
+  "programId": "vic-selective",
+  "order": 32,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Groups and Sharing",
+  "blurb": "Make equal groups, share things out and find what is left over!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Equal groups and sharing",
+    "body": "**1. Equal groups:** count the groups and how many in each. Then skip-count or multiply.\n\n**2. Sharing:** split things into equal groups. What cannot be shared is **left over** (the remainder).\n\n**3. Read the question carefully.** Does it ask how many groups, how many in each, or how many left over? Sometimes you need one extra group so nobody misses out.\n\n**Example:** 22 children go on a trip. Each car takes 5 children. How many cars are needed?\n**Answer:** 5 cars, because 4 cars take 20 children, and the 2 children left over need one more car."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "How many dots are there?",
+      "image": "<svg viewBox='0 0 220 180' xmlns='http://www.w3.org/2000/svg'><circle cx='30' cy='30' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='70' cy='30' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='110' cy='30' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='150' cy='30' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='190' cy='30' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='30' cy='70' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='70' cy='70' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='110' cy='70' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='150' cy='70' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='190' cy='70' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='30' cy='110' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='70' cy='110' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='110' cy='110' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='150' cy='110' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='190' cy='110' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='30' cy='150' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='70' cy='150' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='110' cy='150' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='150' cy='150' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/><circle cx='190' cy='150' r='13' fill='#F76B15' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "choices": [
+        "9",
+        "16",
+        "20",
+        "25"
+      ],
+      "answer": 2,
+      "explanation": "There are 4 rows with 5 dots in each row. 4 × 5 = 20."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "**15** stickers are shared equally between **3** friends. How many stickers does each friend get?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "15 shared into 3 equal groups is 5 each, because 3 × 5 = 15."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Which is the same as **4 groups of 5**?",
+      "choices": [
+        "4 + 5",
+        "5 + 5 + 5 + 5",
+        "4 + 4 + 4 + 4",
+        "5 + 4 + 5"
+      ],
+      "answer": 1,
+      "explanation": "4 groups of 5 means adding 5 four times: 5 + 5 + 5 + 5 = 20."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Tom has this block of chocolate. He eats **4** pieces. How many pieces are left?",
+      "image": "<svg viewBox='0 0 248 160' xmlns='http://www.w3.org/2000/svg'><rect x='14' y='14' width='220' height='132' fill='#7A4A2A' stroke='#2B2D42' stroke-width='3' rx='4'/><rect x='19' y='19' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='63' y='19' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='107' y='19' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='151' y='19' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='195' y='19' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='19' y='63' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='63' y='63' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='107' y='63' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='151' y='63' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='195' y='63' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='19' y='107' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='63' y='107' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='107' y='107' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='151' y='107' width='34' height='34' fill='#9C6B45' rx='3'/><rect x='195' y='107' width='34' height='34' fill='#9C6B45' rx='3'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "The block has 3 rows of 5, so 15 pieces. 15 − 4 = 11."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "**24** children get into teams of **4**. How many teams are there?",
+      "inputMode": "numeric",
+      "suffix": "teams",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Count in 4s to 24: 4, 8, 12, 16, 20, 24. That is 6 teams."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Mum shares **17** strawberries equally between **5** children. Each child gets as many as possible. How many strawberries are **left over**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Each child gets 3, because 5 × 3 = 15. 17 − 15 = 2 left over."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "A minibus holds **10** children. **34** children are going on an excursion. How many minibuses are needed?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "3 minibuses take 30 children. The 4 children left still need a bus, so 4 minibuses."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Chairs are set out in **4 rows of 5**. Then **3 more rows of 5** are added. How many chairs are there now?",
+      "inputMode": "numeric",
+      "suffix": "chairs",
+      "answer": [
+        "35"
+      ],
+      "explanation": "Now there are 4 + 3 = 7 rows of 5. 7 × 5 = 35."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Pens come in packs of **3** or packs of **5**. Sami needs **exactly 14** pens. Which packs could he buy?",
+      "choices": [
+        "2 packs of 5 and 1 pack of 3",
+        "1 pack of 5 and 2 packs of 3",
+        "1 pack of 5 and 3 packs of 3",
+        "4 packs of 3"
+      ],
+      "answer": 2,
+      "explanation": "5 + 3 + 3 + 3 = 14. The others make 13, 11 and 12."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am an **odd** number. I am more than 40 and less than 50. My two digits **add up to 13**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "49"
+      ],
+      "explanation": "The odd numbers are 41, 43, 45, 47, 49. Only 49 works, because 4 + 9 = 13."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Today is **Monday**. Grandma arrives in **15 days**. On what day will she arrive?",
+      "choices": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": 2,
+      "explanation": "14 days is exactly 2 weeks, so day 14 is Monday. One more day is Tuesday."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "Each whole circle = 4 apples, so half a circle = 2 apples. How many apples were sold on the three days **altogether**?",
+      "image": "<svg viewBox='0 0 340 238' xmlns='http://www.w3.org/2000/svg'><text x='170' y='22' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Apples sold</text><line x1='10' y1='96' x2='330' y2='96' stroke='#C9CED6' stroke-width='1'/><text x='15' y='73' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Monday</text><circle cx='147' cy='73' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='73' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='73' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='142' x2='330' y2='142' stroke='#C9CED6' stroke-width='1'/><text x='15' y='119' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Tuesday</text><circle cx='147' cy='119' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='119' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><path d='M 231 102 A 17 17 0 0 0 231 136 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='188' x2='330' y2='188' stroke='#C9CED6' stroke-width='1'/><text x='15' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Wednesday</text><circle cx='147' cy='165' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='165' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='165' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='165' r='17' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='50' x2='330' y2='50' stroke='#C9CED6' stroke-width='1'/><circle cx='100' cy='213' r='12' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='120' y='213' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>= 4 apples</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "38"
+      ],
+      "explanation": "Monday 3 × 4 = 12. Tuesday 2 × 4 + 2 = 10. Wednesday 4 × 4 = 16. 12 + 10 + 16 = 38."
+    }
+  ]
+}

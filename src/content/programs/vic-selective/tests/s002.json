@@ -1,0 +1,173 @@
+{
+  "id": "s002",
+  "programId": "vic-selective",
+  "order": 2,
+  "section": "maths",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Number Detective",
+  "blurb": "Crack some number clues using hundreds, tens and ones!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Hundreds, tens and ones",
+    "body": "Every digit has a job. In **352**, the 3 means 3 hundreds, the 5 means 5 tens and the 2 means 2 ones.\n\n1. Read the clue slowly.\n\n2. Work out one step at a time.\n\n3. Write down the number after each step so you don't lose it.\n\n**Example:** What is 10 more than 352?\n\n**Answer:** 362, because adding 10 makes the tens digit go up by 1. The hundreds and ones stay the same."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number has **4 hundreds**, **0 tens** and **7 ones**?",
+      "choices": [
+        "47",
+        "407",
+        "470",
+        "4007"
+      ],
+      "answer": 1,
+      "explanation": "4 hundreds is 400, no tens, and 7 ones: 400 + 7 = 407. The 0 holds the tens place."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "What number is **10 more** than 386?",
+      "inputMode": "numeric",
+      "answer": [
+        "396"
+      ],
+      "explanation": "Adding 10 makes the tens digit go up by 1: 8 tens becomes 9 tens. So 386 becomes 396."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "What number is **100 less** than 512?",
+      "choices": [
+        "502",
+        "412",
+        "402",
+        "511"
+      ],
+      "answer": 1,
+      "explanation": "Taking away 100 makes the hundreds digit go down by 1: 5 becomes 4. So 512 becomes 412."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "In the number 563, how much is the digit **6** worth?",
+      "choices": [
+        "6",
+        "600",
+        "60",
+        "63"
+      ],
+      "answer": 2,
+      "explanation": "The 6 is in the tens place, so it means 6 tens. 6 tens is 60."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "math.number",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "93",
+        "309",
+        "339",
+        "390"
+      ],
+      "explanation": "93 has no hundreds, so it is smallest. The others all have 3 hundreds, so compare the tens: 0, 3, then 9."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am a number between 40 and 50. I am **odd**. My two digits add up to **9**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "Numbers in the 40s start with 4. 4 + 5 = 9, and 45 is odd. So the number is 45."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number is **30 more** than the number that is **5 less** than 47?",
+      "choices": [
+        "77",
+        "82",
+        "72",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "First, 5 less than 47 is 42. Then 30 more than 42 is 72."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "Use the digits **5**, **2** and **8** once each. What is the **largest** 3-digit number you can make?",
+      "inputMode": "numeric",
+      "answer": [
+        "852"
+      ],
+      "explanation": "Put the biggest digit in the hundreds place, the next biggest in the tens: 8, then 5, then 2. That makes 852."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Use the digits **3**, **0** and **7** once each. What is the **smallest** 3-digit number you can make?",
+      "choices": [
+        "037",
+        "370",
+        "703",
+        "307"
+      ],
+      "answer": 3,
+      "explanation": "A 3-digit number can't start with 0, so start with 3. Then put 0 next and 7 last: 307."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Mia counts back by tens from 243: 243, 233, 223 … Which of these numbers will she say?",
+      "choices": [
+        "200",
+        "183",
+        "190",
+        "188"
+      ],
+      "answer": 1,
+      "explanation": "Counting back by tens, the ones digit always stays 3. Only 183 ends in 3."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "How many **tens** are there altogether in 340?",
+      "choices": [
+        "4",
+        "3",
+        "340",
+        "34"
+      ],
+      "answer": 3,
+      "explanation": "340 is 3 hundreds and 4 tens. Each hundred is 10 tens, so 30 tens + 4 tens = 34 tens."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "A 3-digit number has **2** in the hundreds place. Its tens digit is **double** the hundreds digit. Its ones digit is **1 more** than the tens digit. What is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "245"
+      ],
+      "explanation": "Hundreds is 2. Double 2 is 4, so tens is 4. One more than 4 is 5. The number is 245."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "s009",
+  "programId": "vic-selective",
+  "order": 9,
+  "section": "maths",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Two-Step Stories",
+  "blurb": "Solve story problems that need two steps!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "One step at a time",
+    "body": "Some story problems need **two** sums.\n\n1. Read the whole story.\n\n2. Find what happens **first**, and work it out.\n\n3. Use that answer for the **second** step.\n\n**Example:** Ben has 12 stickers. He gets 5 more, then gives 3 away. How many does he have now?\n\n**Answer:** 14, because first 12 + 5 = 17, then 17 − 3 = 14."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Zoe had 15 marbles. She found 6 more, then lost 4. How many marbles does she have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "First 15 + 6 = 21. Then she lost 4: 21 − 4 = 17."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "A bus has 20 people on it. At the first stop, 7 people get off and 5 people get on. How many people are on the bus now?",
+      "choices": [
+        "22",
+        "32",
+        "18",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "7 get off: 20 − 7 = 13. Then 5 get on: 13 + 5 = 18."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "There are 3 bags with 5 apples in each bag. Mum eats 2 apples. How many apples are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "explanation": "3 bags of 5 is 15 apples. Then 15 − 2 = 13."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Tom has 4 packets of cards with 10 cards in each. He gives 8 cards to his sister. How many cards does Tom have now?",
+      "choices": [
+        "48",
+        "32",
+        "22",
+        "38"
+      ],
+      "answer": 1,
+      "explanation": "4 packets of 10 is 40 cards. Then 40 − 8 = 32."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Ella reads 5 pages every day for 4 days. On the fifth day she reads 7 pages. How many pages does she read altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "4 days of 5 pages is 20 pages. Then 20 + 7 = 27."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Kai has 18 stickers. Ana has 6 **fewer** stickers than Kai. How many stickers do they have **altogether**?",
+      "choices": [
+        "24",
+        "30",
+        "42",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "Ana has 18 − 6 = 12. Together they have 18 + 12 = 30."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "20 children make teams of 5. Then 2 of the teams go home. How many children are left?",
+      "choices": [
+        "15",
+        "2",
+        "10",
+        "18"
+      ],
+      "answer": 2,
+      "explanation": "20 children make 4 teams of 5. If 2 teams go, 2 teams are left, and 2 teams of 5 is 10."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A hen lays 2 eggs every day. How many eggs does she lay in **2 weeks**?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "2 weeks is 14 days. 2 eggs each day for 14 days is 14 + 14 = 28."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Leo is 9 years old. Mia is 2 years **younger** than Leo. Jack is 3 years **older** than Mia. How old is Jack?",
+      "choices": [
+        "12",
+        "14",
+        "10",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Mia is 9 − 2 = 7. Jack is 3 older than Mia: 7 + 3 = 10."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Work out **39 + 46**. (Hint: 39 is nearly 40.)",
+      "inputMode": "numeric",
+      "answer": [
+        "85"
+      ],
+      "explanation": "40 + 46 = 86. We added 1 too many, so take it away: 86 − 1 = 85."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "What number is **10 less** than 603?",
+      "choices": [
+        "503",
+        "602",
+        "593",
+        "693"
+      ],
+      "answer": 2,
+      "explanation": "603 has 0 tens, so swap 1 hundred for 10 tens. 600 − 10 = 590, plus 3 is 593."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Which of these has the **same answer** as 68 + 25?",
+      "choices": [
+        "70 + 27",
+        "60 + 35",
+        "65 + 20",
+        "70 + 23"
+      ],
+      "answer": 3,
+      "explanation": "Move 2 from 25 to 68: 68 + 2 = 70 and 25 − 2 = 23. Both make 93."
+    }
+  ]
+}

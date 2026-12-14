@@ -1,0 +1,211 @@
+{
+  "id": "s013",
+  "programId": "vic-selective",
+  "order": 13,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Word Detectives",
+  "blurb": "Use the words around a new word to work out what it means.",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Work out a new word",
+    "body": "Found a word you don't know? The sentence can help you!\n\n**1.** Read the whole sentence, and the one after it too.\n\n**2.** Look for clue words that explain the new word, or show its opposite.\n\n**3.** Try each answer in place of the word. The one that still makes sense is right.\n\n**Example:** \"The puppy was so [[timid]] that it hid under the bed whenever visitors came.\" What does timid mean?\n\n**Answer:** shy and easily scared. The clue is that it hides whenever visitors come."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mangroves: Trees with Wet Feet",
+      "kind": "Information",
+      "body": "Along muddy coastlines in many parts of Australia, you might find a strange kind of forest. Mangrove trees grow where the sea meets the land. Twice a day the tide rises, and their roots are submerged, hidden completely under salty water.\n\nMost plants would die in salt water, but mangroves have clever ways to cope. Some mangroves push salt out through their leaves. If you licked one of these leaves (please don't!), it would taste salty.\n\nMud has very little air in it, so some mangroves grow special roots that poke up out of the mud like pencils. These roots help the tree to breathe.\n\nMangroves are a nursery for young fish, crabs and prawns. The tangled roots give the babies a sheltered place to grow, away from bigger animals that might eat them. When they are bigger, many of them move out to the open sea."
+    },
+    {
+      "id": "p2",
+      "title": "Grandpa's Shed",
+      "kind": "Story",
+      "body": "Grandpa's shed was crammed with things: jars of rusty nails, coils of rope, three broken lawnmowers and a canoe hanging from the roof. Ruby loved it.\n\n\"Can I help?\" she asked.\n\nGrandpa handed her a sheet of sandpaper and a wooden bird he was carving. \"Rub it gently until it's smooth,\" he said. \"Be patient. If you rush, you'll scratch it.\"\n\nRuby rubbed. And rubbed. Her arm grew tired and her fingers were covered in fine dust. She wanted to stop, but she remembered what Grandpa had said and kept going, slowly and carefully.\n\nAt last Grandpa ran his thumb along the bird's wing. \"Smooth as an egg,\" he said. \"That's flawless work.\"\n\nRuby beamed. She held the little bird up to the window, and the afternoon light made the wood glow like honey."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Their roots are [[submerged]], hidden completely under salty water.\"\n\nWhat does **submerged** mean?",
+      "choices": [
+        "dried out by the sun",
+        "pulled out of the mud",
+        "covered by water",
+        "eaten by crabs"
+      ],
+      "answer": 2,
+      "explanation": "The words straight after it explain it: \"hidden completely under salty water\". So submerged means under water."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Most plants would die in salt water, but mangroves have clever ways to [[cope]].\"\n\nWhat does **cope** mean here?",
+      "choices": [
+        "taste salty",
+        "manage a hard problem",
+        "grow very tall",
+        "swim away"
+      ],
+      "answer": 1,
+      "explanation": "Salt water is a problem that kills most plants. Mangroves have ways to manage it, so cope means manage."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "How do some mangroves get rid of salt?",
+      "choices": [
+        "They push it out through their leaves.",
+        "They push it down through their roots.",
+        "They bury it deep in the mud.",
+        "Fish and crabs eat it for them."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 2 says \"Some mangroves push salt out through their leaves.\" That is why the leaves taste salty."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Mangroves are a [[nursery]] for young fish, crabs and prawns.\"\n\nWhat does **nursery** mean in **this** text?",
+      "choices": [
+        "a room where human babies sleep",
+        "a safe place where young animals grow",
+        "a shop that sells plants",
+        "a kind of salty mud"
+      ],
+      "answer": 1,
+      "explanation": "A word can have more than one meaning. Here the next sentence says babies grow there safely."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the writer put \"(please don't!)\" in paragraph 2?",
+      "choices": [
+        "to tell readers to try it at home",
+        "to warn readers not to really lick the leaves",
+        "to show that mangrove leaves taste sweet",
+        "to explain how the roots breathe"
+      ],
+      "answer": 1,
+      "explanation": "\"Please don't\" is a warning. The writer tells you about the salt but doesn't want you to actually lick a leaf."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why do some mangrove roots poke **up** out of the mud?",
+      "choices": [
+        "to catch small fish swimming past",
+        "to reach the air, because mud has very little air",
+        "to hold the tree up in strong winds",
+        "to drink the salty sea water"
+      ],
+      "answer": 1,
+      "explanation": "The sentence starts \"Mud has very little air in it, so…\" The roots stick up to breathe air."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"Grandpa's shed was [[crammed]] with things.\"\n\nWhat does **crammed** mean?",
+      "choices": [
+        "very clean and tidy",
+        "packed very full",
+        "almost empty",
+        "locked up tight"
+      ],
+      "answer": 1,
+      "explanation": "After the colon comes a long list: nails, rope, three lawnmowers, a canoe. The shed was packed full."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"Be [[patient]]. If you rush, you'll scratch it.\"\n\nWhat does **patient** mean here?",
+      "choices": [
+        "sick and in hospital",
+        "very strong",
+        "calm and willing to take your time",
+        "quick and careful"
+      ],
+      "answer": 2,
+      "explanation": "The next sentence gives the opposite: \"If you rush\". So being patient means taking your time."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"Smooth as an egg,\" he said. \"That's [[flawless]] work.\"\n\nWhat does **flawless** mean?",
+      "choices": [
+        "full of tiny holes",
+        "without any mistakes or marks",
+        "very heavy",
+        "not quite finished"
+      ],
+      "answer": 1,
+      "explanation": "Grandpa is praising the bird: it is smooth as an egg. Flawless means it has no faults at all."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "\"Ruby [[beamed]].\" What does this tell you about Ruby?",
+      "choices": [
+        "She shone a torch at the bird.",
+        "She felt cross and tired.",
+        "She smiled because she was proud.",
+        "She wanted to go home."
+      ],
+      "answer": 2,
+      "explanation": "Grandpa has just praised her work. Beamed means smiled a big, bright smile."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why did Ruby keep sanding even though her arm was tired?",
+      "choices": [
+        "Grandpa said she couldn't leave the shed.",
+        "She was trying to scratch the bird.",
+        "She liked getting dust on her fingers.",
+        "She remembered Grandpa telling her to be patient."
+      ],
+      "answer": 3,
+      "explanation": "The text says \"she remembered what Grandpa had said and kept going\". He had said \"Be patient.\""
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "\"The afternoon light made the wood glow like honey.\" What does this tell you about the bird?",
+      "choices": [
+        "It was sticky to touch.",
+        "It was made out of honey.",
+        "It was hot from the sun.",
+        "It looked a warm golden colour and shone."
+      ],
+      "answer": 3,
+      "explanation": "Honey is golden and shiny. The writer compares the wood to honey to show its colour and shine."
+    }
+  ]
+}

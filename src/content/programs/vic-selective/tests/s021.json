@@ -1,0 +1,180 @@
+{
+  "id": "s021",
+  "programId": "vic-selective",
+  "order": 21,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Letter Patterns",
+  "blurb": "Use the alphabet to crack letter patterns!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Letter Patterns",
+    "body": "Some puzzles use the alphabet:\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\n1. Count the jump from each letter to the next, using the alphabet.\n2. Check the jump is the same each time.\n3. Make the same jump to find the next letter.\n\n**Example:** A C E G ?\n\n**Answer:** I, because the pattern jumps 2 letters each time (it skips one): A, C, E, G, I."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**A B C D ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "D",
+        "E",
+        "F",
+        "Z"
+      ],
+      "answer": 1,
+      "explanation": "Each letter is the next one in the alphabet. After D comes E."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**B D F H ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "I",
+        "K",
+        "J",
+        "L"
+      ],
+      "answer": 2,
+      "explanation": "Each jump is 2 letters (skip one). H, skip I, J."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "verb.sequences",
+      "prompt": "What comes next? Type the letter.\n\n**Z Y X W ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "V"
+      ],
+      "explanation": "The letters go backwards through the alphabet. Before W comes V."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**A D G J ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "answer": 2,
+      "explanation": "Each jump is 3 letters: J, K, L, M."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**AB CD EF GH ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "HI",
+        "IJ",
+        "IK",
+        "JK"
+      ],
+      "answer": 1,
+      "explanation": "The letters go in pairs in alphabet order. After G H come I J."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**Y W U S ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "Q",
+        "R",
+        "P",
+        "T"
+      ],
+      "answer": 0,
+      "explanation": "The letters go backwards, jumping 2 each time. S, back to R, back to Q."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "verb.sequences",
+      "prompt": "Which letter is missing? Type it.\n\n**D F ? J L**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "H"
+      ],
+      "explanation": "Each jump is 2 letters. F, skip G, H. Then H, skip I, J."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**A B D G K ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "L",
+        "O",
+        "P",
+        "Q"
+      ],
+      "answer": 2,
+      "explanation": "The jumps grow: 1, 2, 3, 4. The next jump is 5, so K, L, M, N, O, P."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**A Z B Y C ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "D",
+        "W",
+        "Y",
+        "X"
+      ],
+      "answer": 3,
+      "explanation": "Two patterns take turns: A B C going forward and Z Y X going backward. Next is X."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**club ate**",
+      "choices": [
+        "cub",
+        "bat",
+        "ate",
+        "cat"
+      ],
+      "answer": 1,
+      "explanation": "Push them together: clu**bat**e. The \"b\" is from club and \"at\" from ate: bat."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **noisy**?",
+      "choices": [
+        "loud",
+        "busy",
+        "quiet",
+        "happy"
+      ],
+      "answer": 2,
+      "explanation": "Noisy and quiet are opposites. Loud means the same as noisy."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Three** is to **triangle** as **four** is to ___.",
+      "choices": [
+        "circle",
+        "five",
+        "square",
+        "corner"
+      ],
+      "answer": 2,
+      "explanation": "A triangle has three sides. A square has four sides."
+    }
+  ]
+}

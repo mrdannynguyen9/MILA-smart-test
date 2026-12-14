@@ -5,6 +5,7 @@ import { sectionOf } from '../content'
 import type { AnswerValue, Attempt, QuizTest } from '../types'
 import { QuestionView } from '../components/QuestionView'
 import { RichParagraphs, Svg } from '../components/Rich'
+import { LearnIt } from '../components/LearnIt'
 import { isAnswered, isCorrect } from '../logic/grade'
 import { stopSpeaking } from '../logic/speech'
 
@@ -14,6 +15,8 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
   const [attempt, setAttempt] = useState(initial)
   const [confirmFinish, setConfirmFinish] = useState(false)
   const [showMap, setShowMap] = useState(false)
+  // "Learn it" card before the first question of a new kind of question.
+  const [showIntro, setShowIntro] = useState(() => !!test.intro && !Object.keys(initial.answers).length && initial.currentIndex === 0)
   const section = sectionOf(test.programId, test.section)!
   const idx = Math.min(attempt.currentIndex, test.questions.length - 1)
   const q = test.questions[idx]
@@ -92,12 +95,26 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
   const leftMs = test.timeLimitMin * 60000 - usedMs
   const last = idx === test.questions.length - 1
 
+  if (showIntro && test.intro)
+    return (
+      <div className="page player" style={{ ['--c' as string]: section.color }}>
+        <LearnIt title={test.intro.title} body={test.intro.body} onStart={() => { shownAt.current = Date.now(); setShowIntro(false) }} />
+      </div>
+    )
+
   return (
     <div className="page player" style={{ ['--c' as string]: section.color }}>
       <header className="player-bar">
-        <button className="small-link" onClick={() => { flushTime(); nav('/') }}>
-          ✕ Stop for now
-        </button>
+        <span className="bar-left">
+          <button className="small-link" onClick={() => { flushTime(); nav('/') }}>
+            ✕ Stop for now
+          </button>
+          {test.intro && (
+            <button className="small-link" onClick={() => { flushTime(); setShowIntro(true) }}>
+              💡 How to
+            </button>
+          )}
+        </span>
         <button className="q-counter" onClick={() => setShowMap((s) => !s)}>
           Question {idx + 1} of {test.questions.length} ▾
         </button>

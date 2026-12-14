@@ -1,0 +1,181 @@
+{
+  "id": "s035",
+  "programId": "vic-selective",
+  "order": 35,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Mix-up Day",
+  "blurb": "Every kind of word puzzle, all mixed together!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Mix-up Day!",
+    "body": "Mix-up day! Today has every kind of word puzzle you have learned: odd one out, word pairs, same and opposite, hidden words, letter patterns, codes and logic.\n\n1. Read each question and work out which kind it is.\n2. Use the trick you learned for that kind.\n3. Check your answer before you move on.\n\n**Tip:** If you get stuck, say the rule out loud, like \"each letter moves one step along\"."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "milk",
+        "juice",
+        "bread",
+        "water"
+      ],
+      "answer": 2,
+      "explanation": "Milk, juice and water are drinks. Bread is a food you eat."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Ear** is to **hear** as **eye** is to ___.",
+      "choices": [
+        "nose",
+        "see",
+        "glasses",
+        "cry"
+      ],
+      "answer": 1,
+      "explanation": "You hear with your ears. You see with your eyes."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **same** as **shout**?",
+      "choices": [
+        "whisper",
+        "sing",
+        "yell",
+        "talk"
+      ],
+      "answer": 2,
+      "explanation": "Shout and yell both mean to call out loudly. Whisper is the opposite."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**the mud**",
+      "choices": [
+        "mud",
+        "hen",
+        "emu",
+        "the"
+      ],
+      "answer": 2,
+      "explanation": "Push them together: th**emu**d. The \"e\" is from the and \"mu\" from mud: emu."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**A E I M ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "N",
+        "P",
+        "Q",
+        "R"
+      ],
+      "answer": 2,
+      "explanation": "Each jump is 4 letters: M, N, O, P, Q."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "If **RED** is written **SFE**, how is **BIG** written? Type the code.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "CJH",
+        "C J H"
+      ],
+      "explanation": "Each letter moves one step along: B→C, I→J, G→H: CJH."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Lily, Omar and Pia ran a race. Omar finished before Lily. Pia finished after Lily.\n\nWho **won** the race?",
+      "choices": [
+        "Lily",
+        "Omar",
+        "Pia",
+        "can't tell"
+      ],
+      "answer": 1,
+      "explanation": "The order is Omar, Lily, Pia. Omar finished first, so he won."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which word can go on the **end** of all three to make new words?\n\nsnow___   foot___   basket___",
+      "choices": [
+        "man",
+        "flake",
+        "ball",
+        "print"
+      ],
+      "answer": 2,
+      "explanation": "Snowball, football and basketball. \"Basketman\" and \"basketprint\" are not words."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Write** is to **wrote** as **eat** is to ___.",
+      "choices": [
+        "eaten",
+        "ate",
+        "eated",
+        "eats"
+      ],
+      "answer": 1,
+      "explanation": "Wrote is how we say write for yesterday. For eat, we say ate: \"I ate it yesterday.\""
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**AZ BY CX ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "DX",
+        "EW",
+        "DW",
+        "CW"
+      ],
+      "answer": 2,
+      "explanation": "The first letters go forward (A, B, C, D). The second letters go back (Z, Y, X, W)."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Jess, Kim and Liam sit on three chairs in a row. Jess sits on the left. Kim does **not** sit next to Jess.\n\nWho sits on the **right**?",
+      "choices": [
+        "Jess",
+        "Kim",
+        "Liam",
+        "can't tell"
+      ],
+      "answer": 1,
+      "explanation": "Kim cannot sit in the middle, next to Jess, so Kim sits on the right and Liam in the middle."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "If A = 1, B = 2, C = 3 and so on, **add** the numbers for the letters in **BED**. What do you get?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "B = 2, E = 5 and D = 4. 2 + 5 + 4 = 11."
+    }
+  ]
+}

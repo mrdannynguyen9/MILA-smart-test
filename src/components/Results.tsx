@@ -87,6 +87,13 @@ export function QuizResults({ test, attempt, parent }: { test: QuizTest; attempt
         </div>
       </section>
 
+      {test.intro && (
+        <details className="info-box learn-box">
+          <summary>💡 {test.intro.title}</summary>
+          <RichParagraphs text={test.intro.body} />
+        </details>
+      )}
+
       <section className="skill-chips">
         {[...bySkill].map(([skill, r]) => (
           <span key={skill} className={`chip ${r.right === r.total ? 'good' : r.right / r.total < 0.5 ? 'bad' : ''}`}>

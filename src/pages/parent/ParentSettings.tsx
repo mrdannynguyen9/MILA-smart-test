@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useReadyData } from '../../data/AppData'
 import { content } from '../../content'
+import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName } from '../../logic/plan'
 
 export function ParentSettings() {
   const { child, settings, saveChild, saveSettings, deviceRole, setDeviceRole, store } = useReadyData()
@@ -8,11 +9,26 @@ export function ParentSettings() {
   const [pin, setPin] = useState('')
   const [pinSaved, setPinSaved] = useState(false)
 
-  const toggleProgram = (id: string) =>
+  const toggleProgram = (id: string) => {
+    const on = child.activePrograms.includes(id)
+    const start = on ? undefined : suggestedStart(child, content.programById[id])
+    const programStart = { ...child.programStart }
+    if (start) programStart[id] = start
+    else delete programStart[id]
     saveChild({
       ...child,
-      activePrograms: child.activePrograms.includes(id) ? child.activePrograms.filter((x) => x !== id) : [...child.activePrograms, id],
+      activePrograms: on ? child.activePrograms.filter((x) => x !== id) : [...child.activePrograms, id],
+      programStart,
     })
+  }
+  const setStart = (id: string, date: string) => {
+    const programStart = { ...child.programStart }
+    if (date) programStart[id] = date
+    else delete programStart[id]
+    saveChild({ ...child, programStart })
+  }
+  const level = yearLevelOn(child)
+  const thisYear = new Date().getFullYear()
 
   return (
     <div className="parent-body">
@@ -28,9 +44,22 @@ export function ParentSettings() {
           Turned-on programs show on {child.name}'s Today screen. Each one adds a test to every day, so most families turn on one at a time.
           Results are kept when you switch.
         </p>
-        {content.programs.map((p) => (
-          <Toggle key={p.id} on={child.activePrograms.includes(p.id)} label={p.title} sub={`${p.description} (${content.testsByProgram[p.id].length} tests)`} onChange={() => toggleProgram(p.id)} />
-        ))}
+        {content.programs.map((p) => {
+          const on = child.activePrograms.includes(p.id)
+          const count = content.testsByProgram[p.id].length
+          return (
+            <div key={p.id}>
+              <Toggle on={on} label={p.title} sub={`${p.description} (${count} ${p.ongoing ? 'sessions so far, more added over time' : 'tests'})`} onChange={() => toggleProgram(p.id)} />
+              {on && (
+                <label className="start-row">
+                  <span>Starts on</span>
+                  <input type="date" value={child.programStart?.[p.id] ?? ''} onChange={(e) => setStart(p.id, e.target.value)} />
+                  <small className="muted">{child.programStart?.[p.id] ? `Shows on ${child.name}'s Today screen from ${fmtDay(child.programStart[p.id])}.` : 'Started.'}</small>
+                </label>
+              )}
+            </div>
+          )
+        })}
       </section>
 
       <section className="panel">
@@ -39,6 +68,25 @@ export function ParentSettings() {
           <span>Name</span>
           <input value={name} onChange={(e) => setName(e.target.value)} onBlur={() => name.trim() && saveChild({ ...child, name: name.trim() })} />
         </label>
+        <label className="field">
+          <span>Date of birth</span>
+          <input type="date" value={child.dob ?? ''} onChange={(e) => saveChild({ ...child, dob: e.target.value || undefined })} />
+          <small className="muted">
+            {child.dob
+              ? `${child.name} is in ${yearName(level)} this year, and ${yearName(yearLevelIn(child, thisYear + 1))} in ${thisYear + 1}.`
+              : 'Used to work out the school year and when each test is sat.'}
+          </small>
+        </label>
+        {child.dob && (
+          <label className="field">
+            <span>School year</span>
+            <select value={child.yearAdjust ?? 0} onChange={(e) => saveChild({ ...child, yearAdjust: Number(e.target.value) || undefined })}>
+              <option value={0}>As usual for their birthday (Victoria)</option>
+              <option value={1}>One year ahead (started school early)</option>
+              <option value={-1}>One year behind (started late or repeated)</option>
+            </select>
+          </label>
+        )}
       </section>
 
       <section className="panel">

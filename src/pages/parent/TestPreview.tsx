@@ -26,6 +26,12 @@ export function TestPreview() {
       <p className="muted">
         {s.name} • {test.kind === 'quiz' ? `${test.questions.length} questions • ` : ''}about {test.timeLimitMin} minutes
       </p>
+      {test.intro && (
+        <details className="info-box learn-box">
+          <summary>💡 Learn it: {test.intro.title}</summary>
+          <RichParagraphs text={test.intro.body} />
+        </details>
+      )}
     </>
   )
 

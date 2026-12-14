@@ -1,0 +1,180 @@
+{
+  "id": "s031",
+  "programId": "vic-selective",
+  "order": 31,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Clue Detective",
+  "blurb": "Use the clues to work out the answer, like a detective!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Logic Puzzles",
+    "body": "Logic puzzles give you clues. Use them one at a time.\n\n1. Write or draw the names in a line.\n2. Move them as each clue tells you.\n3. Check your answer against **every** clue.\n\n**Example:** Ali is taller than Ben. Ben is taller than Cara. Who is the shortest?\n\n**Answer:** Cara. Line them up from tallest to shortest: Ali, Ben, Cara."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Mia is older than Sam. Sam is older than Leo.\n\nWho is the **oldest**?",
+      "choices": [
+        "Mia",
+        "Sam",
+        "Leo",
+        "can't tell"
+      ],
+      "answer": 0,
+      "explanation": "From oldest to youngest: Mia, Sam, Leo. Mia is the oldest."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Tom has more stickers than Zara. Zara has more stickers than Jack.\n\nWho has the **fewest** stickers?",
+      "choices": [
+        "Tom",
+        "Zara",
+        "Jack",
+        "can't tell"
+      ],
+      "answer": 2,
+      "explanation": "From most to fewest: Tom, Zara, Jack. Jack has the fewest."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "A red car, a blue car and a green car are in a line. The red car is first. The green car is not last.\n\nWhich car is **last**?",
+      "choices": [
+        "red",
+        "blue",
+        "green",
+        "can't tell"
+      ],
+      "answer": 1,
+      "explanation": "Red is first. Green is not last, so green is second. Blue must be last."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Ella runs faster than Noah. Ruby runs faster than Ella.\n\nWho runs the **fastest**?",
+      "choices": [
+        "Ella",
+        "Noah",
+        "Ruby",
+        "can't tell"
+      ],
+      "answer": 2,
+      "explanation": "From fastest to slowest: Ruby, Ella, Noah. Ruby is the fastest."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Every child in Room 5 has a hat. Kai is in Room 5.\n\nWhich of these **must** be true?",
+      "choices": [
+        "Kai has a red hat",
+        "Kai has a hat",
+        "Kai is the tallest in Room 5",
+        "Everyone with a hat is in Room 5"
+      ],
+      "answer": 1,
+      "explanation": "Every child in Room 5 has a hat, and Kai is one of them. We are not told the colour."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Three friends sit on a bench. Amy sits in the middle. Ben sits on the left.\n\nWhere does Chloe sit?",
+      "choices": [
+        "on the left",
+        "in the middle",
+        "on the right",
+        "can't tell"
+      ],
+      "answer": 2,
+      "explanation": "The left and middle seats are taken, so Chloe sits on the right."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Jo, Pat and Lin each have one pet: a dog, a cat or a fish. Jo has the dog. Lin does not have the cat.\n\nWhich pet does **Pat** have?",
+      "choices": [
+        "dog",
+        "cat",
+        "fish",
+        "can't tell"
+      ],
+      "answer": 1,
+      "explanation": "Jo has the dog. Lin has no cat, so Lin has the fish. That leaves the cat for Pat."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Sam is taller than Max. Ivy is also taller than Max.\n\nWho is the **shortest**?",
+      "choices": [
+        "Sam",
+        "Ivy",
+        "Max",
+        "can't tell"
+      ],
+      "answer": 2,
+      "explanation": "Sam and Ivy are both taller than Max, so Max is the shortest."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Ava is older than Ben. Cleo is also older than Ben.\n\nWho is the **oldest**?",
+      "choices": [
+        "Ava",
+        "Ben",
+        "Cleo",
+        "can't tell"
+      ],
+      "answer": 3,
+      "explanation": "We know Ben is the youngest, but no clue says if Ava or Cleo is older. We can't tell."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **MAP** is written **NBQ**, how is **CAP** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "DBP",
+        "DBQ",
+        "BZO",
+        "DAQ"
+      ],
+      "answer": 1,
+      "explanation": "Each letter moves one step along: C→D, A→B, P→Q: DBQ."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "verb.sequences",
+      "prompt": "What comes next? Type the letter.\n\n**Z X V T ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "R"
+      ],
+      "explanation": "The letters go backwards, jumping 2 each time. T, back to S, back to R."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "verb.hidden-words",
+      "prompt": "Which word can go in front of all three to make new words? Type it.\n\n___light   ___shine   ___flower",
+      "inputMode": "text",
+      "answer": [
+        "sun"
+      ],
+      "explanation": "Sunlight, sunshine and sunflower all start with sun."
+    }
+  ]
+}

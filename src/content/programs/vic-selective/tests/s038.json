@@ -1,0 +1,211 @@
+{
+  "id": "s038",
+  "programId": "vic-selective",
+  "order": 38,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Reading Mix-Up",
+  "blurb": "Use every reading trick you know: feelings, words and purpose!",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Mix-up day!",
+    "body": "Mix-up day! Today you need every trick you've learned.\n\n**1.** Read the question first, then find the clue.\n\n**2.** Feelings? Look at what characters do and say.\n\n**3.** New word? Try each answer in the sentence.\n\n**4.** Why was it written? To inform, to persuade or to entertain?\n\nTake your time with the last few questions. They are the trickiest yet!"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Antarctica",
+      "kind": "Letter",
+      "body": "Dear Year 3,\n\nGreetings from Davis Station in Antarctica! I am a scientist here, and your teacher asked me to tell you about my life at the bottom of the world.\n\nIt is summer here now, so the sun never sets. At midnight it is still bright enough to read outside. That sounds fun, but it makes sleeping tricky. I wear an eye mask like a superhero.\n\nBefore I go outside, I put on five layers of clothes. Even so, the wind bites my cheeks, and my breath freezes on my scarf.\n\nMy job is to count the elephant seals that rest on the beaches nearby. Last week I counted more than 300. My fingers got so cold that I could barely hold my pencil.\n\nI miss fresh fruit, my dog and green grass. But when I watch the seals snoozing in a big, snoring heap, I know I am the luckiest person alive.\n\nWarm wishes from a very cold place,\nDr Anna Ruiz"
+    },
+    {
+      "id": "p2",
+      "title": "The Bowerbird and the Blue Feather",
+      "kind": "Fable",
+      "body": "Satin Bowerbird had built the finest bower in the forest. He had decorated it with blue treasures: bottle tops, berries, a scrap of ribbon and three shiny blue pegs.\n\nOne morning he spotted a blue feather caught on a fence wire. It was the most beautiful blue he had ever seen. But the fence belonged to the farm, and the farm belonged to the farm cat.\n\n\"Leave it,\" warned Wren from a branch. \"Your bower is already splendid.\"\n\nBowerbird did not listen. He crept towards the fence, hopped onto the wire and tugged at the feather. Snap! Out shot a paw. Bowerbird flapped away just in time, but he left three of his own tail feathers in the cat's claws.\n\nBack home, he looked at his collection for a long time. It seemed bluer and brighter than ever.\n\n**Moral:** Be thankful for what you already have."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Where is Dr Ruiz writing from?",
+      "choices": [
+        "her school",
+        "a farm",
+        "a zoo",
+        "Antarctica"
+      ],
+      "answer": 3,
+      "explanation": "The title and the first line tell you: \"Greetings from Davis Station in Antarctica!\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The wind [[bites]] my cheeks.\"\n\nWhat does she mean?",
+      "choices": [
+        "An animal bit her on the cheek.",
+        "The wind is soft and gentle.",
+        "The icy wind stings her face.",
+        "She bites her cheeks when she is cold."
+      ],
+      "answer": 2,
+      "explanation": "Wind can't really bite. She means it is so cold that it stings, like a bite would."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why does Dr Ruiz wear an eye mask?",
+      "choices": [
+        "She wants to look like a superhero.",
+        "It keeps her eyes warm outside.",
+        "It stops the seals from seeing her.",
+        "It is light all night, so the mask helps her sleep."
+      ],
+      "answer": 3,
+      "explanation": "The sun never sets, which \"makes sleeping tricky\". The mask blocks the light. \"Like a superhero\" is just a joke."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Dr Ruiz write this letter?",
+      "choices": [
+        "to persuade the class to become scientists",
+        "to tell the class what life in Antarctica is like",
+        "to ask the class to send her fresh fruit",
+        "to complain about the cold weather"
+      ],
+      "answer": 1,
+      "explanation": "The teacher asked her to tell the class about her life there, and that is what the whole letter does."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "Overall, how does Dr Ruiz feel about living in Antarctica?",
+      "choices": [
+        "It is hard at times, but she loves it.",
+        "She hates it and wants to go home.",
+        "It is easy and comfortable.",
+        "She is bored most of the time."
+      ],
+      "answer": 0,
+      "explanation": "She misses things and her fingers freeze, but she says she is \"the luckiest person alive\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "She ends with \"Warm wishes from a very cold place.\" Why is this a clever ending?",
+      "choices": [
+        "It plays with warm and cold: her wishes are kind, though she is somewhere freezing.",
+        "It shows that Antarctica is really quite warm.",
+        "It asks the class to send her warm clothes.",
+        "It means she is feeling too hot."
+      ],
+      "answer": 0,
+      "explanation": "\"Warm wishes\" means friendly wishes. Putting it next to \"very cold place\" makes a little word joke."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"Your bower is already [[splendid]].\"\n\nWhat does **splendid** mean?",
+      "choices": [
+        "broken and messy",
+        "small and plain",
+        "too far away",
+        "very fine and impressive"
+      ],
+      "answer": 3,
+      "explanation": "The first sentence says it was \"the finest bower in the forest\". Splendid means very fine."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why was the blue feather in a **dangerous** place?",
+      "choices": [
+        "It was hanging over a deep river.",
+        "The fence wire was very sharp.",
+        "It was on the farm, where the cat lived.",
+        "Wren was guarding it."
+      ],
+      "answer": 2,
+      "explanation": "The text says the fence belonged to the farm, \"and the farm belonged to the farm cat\". Cats hunt birds."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "What does Wren's warning show about Wren?",
+      "choices": [
+        "Wren is jealous of the bower.",
+        "Wren wants the feather too.",
+        "Wren is careful and wise.",
+        "Wren is lazy and grumpy."
+      ],
+      "answer": 2,
+      "explanation": "Wren sees the danger and tells Bowerbird that he already has enough. Wren is right, so Wren is wise."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Back home, his collection \"seemed bluer and brighter than ever.\" Why?",
+      "choices": [
+        "He now saw how lucky he was to have it.",
+        "He had cleaned every piece.",
+        "He had added the blue feather to it.",
+        "The sun had come out."
+      ],
+      "answer": 0,
+      "explanation": "He nearly lost everything chasing one more feather. Now he values what he already has, as the moral says."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "Which of these shows the **same** moral as the fable?",
+      "choices": [
+        "Sam shares his lunch with a friend who forgot hers.",
+        "Ben practises the piano every single day.",
+        "Kim says sorry after bumping into someone.",
+        "Mia still loves her old bike, even though her friend just got a new one."
+      ],
+      "answer": 3,
+      "explanation": "The moral is to be thankful for what you have. Mia is happy with her own bike instead of wanting a new one."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Think about **both** texts. Which sentence is true?",
+      "choices": [
+        "Both texts are true stories about real animals.",
+        "The letter teaches a lesson. The fable gives facts.",
+        "The letter shares facts about a real place. The fable is a made-up story with a lesson.",
+        "Both texts try to persuade you to do something."
+      ],
+      "answer": 2,
+      "explanation": "The scientist shares facts about Antarctica and her job there. Talking birds and a moral show the fable is made up to teach a lesson."
+    }
+  ]
+}

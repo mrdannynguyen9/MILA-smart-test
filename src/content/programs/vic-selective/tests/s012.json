@@ -1,0 +1,187 @@
+{
+  "id": "s012",
+  "programId": "vic-selective",
+  "order": 12,
+  "section": "maths",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Fair Shares",
+  "blurb": "Cut shapes and share groups into equal parts!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Equal parts",
+    "body": "A fraction is a part of something cut into **equal** parts.\n\n1. The bottom number says how many equal parts there are.\n\n2. The top number says how many parts we are talking about.\n\n3. To find a fraction of a group, share the group into that many equal groups.\n\n**Example:** What is 1/4 of 12 strawberries?\n\n**Answer:** 3, because sharing 12 into 4 equal groups gives 3 in each group."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "What fraction of this circle is shaded?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M100,100 L100,20 A80,80 0 0,1 180,100 Z' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L180,100 A80,80 0 0,1 100,180 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L100,180 A80,80 0 0,1 20,100 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L20,100 A80,80 0 0,1 100,20 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "1/4",
+        "1/3",
+        "3/4",
+        "1/2"
+      ],
+      "answer": 0,
+      "explanation": "The circle has 4 equal parts and 1 is shaded. That is 1/4."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "What fraction of this rectangle is shaded?",
+      "image": "<svg viewBox='0 0 220 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='60' y='10' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='110' y='10' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='160' y='10' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='10' y='60' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='60' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='110' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='160' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "3/5",
+        "5/8",
+        "3/8",
+        "8/3"
+      ],
+      "answer": 2,
+      "explanation": "There are 8 equal parts and 3 are shaded, so it is 3/8. (3/5 compares shaded with unshaded.)"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "Which shape is **not** cut into halves?",
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='100' height='100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='10,10 110,10 10,110' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='20' width='70' height='80' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='80' y='20' width='70' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='20' width='45' height='80' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='55' y='20' width='95' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><path d='M60,10 A50,50 0 0,0 60,110 Z' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><path d='M60,10 A50,50 0 0,1 60,110 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>"
+      ],
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Halves must be 2 equal parts. Shape C is cut into one small part and one big part, so they are not halves."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "What is **1/4 of 20**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Share 20 into 4 equal groups. Each group has 5."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "What is **1/3 of 12**?",
+      "choices": [
+        "3",
+        "9",
+        "4",
+        "36"
+      ],
+      "answer": 2,
+      "explanation": "Share 12 into 3 equal groups. Each group has 4."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "Sam cuts a pizza into 3 equal slices. Kim cuts the same size pizza into 8 equal slices. Whose slices are **bigger**?",
+      "choices": [
+        "Kim's",
+        "Sam's",
+        "They are the same",
+        "You can't tell"
+      ],
+      "answer": 1,
+      "explanation": "Sharing the same pizza into fewer slices makes each slice bigger. 3 slices are bigger than 8 slices."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "Ella has these counters. She colours **1/4** of them red. How many counters are **not** red?",
+      "image": "<svg viewBox='0 0 285 105' xmlns='http://www.w3.org/2000/svg'><circle cx='30' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='75' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='120' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='165' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='210' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='255' cy='30' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='30' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='75' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='120' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='165' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='210' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/><circle cx='255' cy='75' r='17' fill='#7AA7E8' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "8",
+        "9"
+      ],
+      "answer": 3,
+      "explanation": "12 shared into 4 groups is 3, so 3 are red. 12 − 3 = 9 are not red."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "2 of the 4 equal parts are shaded. Which fraction is **another way** to say how much is shaded?",
+      "image": "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='70' height='70' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='80' y='10' width='70' height='70' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='10' y='80' width='70' height='70' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='80' y='80' width='70' height='70' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "2/2"
+      ],
+      "answer": 1,
+      "explanation": "Half of 4 parts is 2 parts. So 2/4 is the same as 1/2."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "Ali eats 1/2 of a cake. Bea eats 1/4 of the same cake. How much of the cake is **left**?",
+      "choices": [
+        "1/2",
+        "3/4",
+        "1/4",
+        "2/6"
+      ],
+      "answer": 2,
+      "explanation": "Cut the cake into 4 quarters. Ali eats 2 quarters and Bea eats 1, so 1 quarter is left."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A packet has 10 pencils. Ms Lee buys 4 packets and gives out 25 pencils. How many pencils are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "4 packets of 10 is 40 pencils. Then 40 − 25 = 15."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Which way gives the right answer for **45 + 19**?",
+      "choices": [
+        "45 + 20, then add 1",
+        "45 + 10, then add 1",
+        "45 + 20, then take away 1",
+        "50 + 19, then add 5"
+      ],
+      "answer": 2,
+      "explanation": "19 is 1 less than 20. So add 20, then take 1 away: 65 − 1 = 64."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am a number between 300 and 400. My tens digit is 5. My ones digit is 2 more than my tens digit. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "357"
+      ],
+      "explanation": "Between 300 and 400 means 3 hundreds. Tens is 5. Ones is 5 + 2 = 7. So the number is 357."
+    }
+  ]
+}

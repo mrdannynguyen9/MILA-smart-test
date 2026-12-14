@@ -1,0 +1,186 @@
+{
+  "id": "s011",
+  "programId": "vic-selective",
+  "order": 11,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Same or Opposite?",
+  "blurb": "Find words that mean the same, and words that mean the opposite!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Same and Opposite",
+    "body": "Some words mean the **same** (or nearly the same): big and large. Some words mean the **opposite**: big and small.\n\n1. Check the question: does it ask for the SAME or the OPPOSITE?\n2. Put the word in a short sentence.\n3. Swap in each choice and see which one works.\n\n**Example:** Which word means the opposite of **early**?\n\n**Answer:** late, because \"I was early\" turns into \"I was late\"."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **same** as **big**?",
+      "choices": [
+        "small",
+        "large",
+        "long",
+        "heavy"
+      ],
+      "answer": 1,
+      "explanation": "Something big is large. Small is the opposite."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **happy**?",
+      "choices": [
+        "glad",
+        "funny",
+        "sad",
+        "tired"
+      ],
+      "answer": 2,
+      "explanation": "Happy and sad are opposites. Glad means the same as happy."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **same** as **quick**?",
+      "choices": [
+        "fast",
+        "slow",
+        "quiet",
+        "late"
+      ],
+      "answer": 0,
+      "explanation": "Quick and fast both mean moving with speed."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **empty**?",
+      "choices": [
+        "open",
+        "full",
+        "light",
+        "clean"
+      ],
+      "answer": 1,
+      "explanation": "An empty box has nothing in it. A full box has no room left."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **loud**?",
+      "choices": [
+        "noisy",
+        "slow",
+        "quiet",
+        "dark"
+      ],
+      "answer": 2,
+      "explanation": "Loud and quiet are opposites. Noisy means the same as loud."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **same** as **begin**?",
+      "choices": [
+        "finish",
+        "start",
+        "try",
+        "open"
+      ],
+      "answer": 1,
+      "explanation": "To begin is to start. Finish is the opposite."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **brave**?",
+      "choices": [
+        "strong",
+        "kind",
+        "bold",
+        "scared"
+      ],
+      "answer": 3,
+      "explanation": "A brave person is not scared. Bold means the same as brave."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which pair of words mean the **same**?",
+      "choices": [
+        "hot – cold",
+        "little – small",
+        "wet – dry",
+        "near – far"
+      ],
+      "answer": 1,
+      "explanation": "Little and small mean the same. The other pairs are opposites."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **opposite** of **arrive**?",
+      "choices": [
+        "come",
+        "reach",
+        "leave",
+        "stay"
+      ],
+      "answer": 2,
+      "explanation": "To arrive is to get to a place. To leave is to go away from it."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Bee** is to **buzz** as **dog** is to ___.",
+      "choices": [
+        "bone",
+        "bark",
+        "tail",
+        "meow"
+      ],
+      "answer": 1,
+      "explanation": "A bee makes a buzz sound. A dog makes a bark sound."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "Sydney",
+        "Perth",
+        "Australia",
+        "Melbourne"
+      ],
+      "answer": 2,
+      "explanation": "Sydney, Perth and Melbourne are cities. Australia is a whole country."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Glove** is to **hand** as **hat** is to ___.",
+      "choices": [
+        "hair",
+        "coat",
+        "head",
+        "cap"
+      ],
+      "answer": 2,
+      "explanation": "A glove goes on your hand. A hat goes on your head."
+    }
+  ]
+}

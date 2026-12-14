@@ -96,3 +96,48 @@ Generate geometry (clock hands, angles, bar heights) with a script, not by hand.
 - Exactly one correct answer for `mc`. Wrong choices should be believable
   mistakes, not silly.
 - Check every answer key twice. A wrong key teaches a child the wrong thing.
+
+## Multi-year programs (e.g. `vic-selective`)
+
+A program can prepare a child over several years. In `program.json`:
+
+```json
+"target": { "label": "Selective Entry High School exam", "yearLevel": 8, "month": 6 },
+"startAt": { "yearLevel": 3, "month": 4 },
+"ongoing": true,
+"stages": [
+  { "id": "y3", "yearLevel": 3, "title": "Year 3: Foundations", "description": "..." }
+]
+```
+
+- `target`: when the real test is sat (school year, Victoria: Prep = 0; month 1–12).
+  The parent overview shows the date and how long to go, from the child's date of birth.
+- `startAt` (or `startWeeksBefore`): suggested first day when the program is turned on.
+  The parent can change it in Settings. Before that day the program is hidden from the child.
+- `ongoing`: content is added in blocks. When the child has done every session written so far,
+  the app says more is coming, and the parent overview warns 2 weeks ahead
+  ("Ask Claude to write the next block").
+- `stages`: each test has `"stage": "y3"`. A stage's tests open once the child reaches that
+  school year, so a block written ahead of time waits for them.
+
+Tests are named `s001.json`, `s002.json` … with `order` = the number; keep numbering on
+from the last block. One session is shown per day.
+
+### "Learn it" cards
+
+Any test can have an intro, shown before question 1 (and again from the 💡 How to button,
+on the review page and in the parent preview):
+
+```json
+"intro": { "title": "How to solve odd one out", "body": "Step 1 …\n\n**Example:** … **Answer:** …" }
+```
+
+Use one on the first session of each new kind of question: 2–4 short steps and one worked
+example, under about 120 words.
+
+### Writing the next block (selective)
+
+Ask Claude: "write the next block of selective sessions". It should continue the numbering,
+keep the same rotation of sections (word puzzles, maths reasoning, reading, number & shape
+puzzles, writing), make each block a little harder than the last, and use the stage for the
+school year the child will be in when the block is used.

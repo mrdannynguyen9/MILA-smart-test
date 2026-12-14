@@ -1,0 +1,186 @@
+{
+  "id": "s001",
+  "programId": "vic-selective",
+  "order": 1,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Odd One Out",
+  "blurb": "Find the word that does not belong with the others!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Odd One Out",
+    "body": "In each group, most of the words belong together. One word does not fit. That word is the **odd one out**.\n\n1. Read all the words.\n2. Ask: what do most of them have in common?\n3. Find the one word that is different.\n\n**Example:** dog, horse, chair, cat\n\n**Answer:** chair, because the others are all animals and a chair is not."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "apple",
+        "banana",
+        "carrot",
+        "pear"
+      ],
+      "answer": 2,
+      "explanation": "Apple, banana and pear are fruit. A carrot is a vegetable."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "red",
+        "happy",
+        "blue",
+        "green"
+      ],
+      "answer": 1,
+      "explanation": "Red, blue and green are colours. Happy is a feeling, not a colour."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "Monday",
+        "Friday",
+        "Wednesday",
+        "January"
+      ],
+      "answer": 3,
+      "explanation": "Monday, Friday and Wednesday are days of the week. January is a month."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "hand",
+        "glove",
+        "foot",
+        "knee"
+      ],
+      "answer": 1,
+      "explanation": "Hand, foot and knee are parts of your body. A glove is something you wear."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "car",
+        "bus",
+        "road",
+        "train"
+      ],
+      "answer": 2,
+      "explanation": "A car, bus and train carry people. A road is what some of them drive on."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "two",
+        "seven",
+        "nine",
+        "tall"
+      ],
+      "answer": 3,
+      "explanation": "Two, seven and nine are numbers. Tall is not a number."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "happy",
+        "angry",
+        "glad",
+        "cheerful"
+      ],
+      "answer": 1,
+      "explanation": "Happy, glad and cheerful all mean feeling good. Angry does not."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "cup",
+        "mug",
+        "plate",
+        "glass"
+      ],
+      "answer": 2,
+      "explanation": "You drink from a cup, a mug and a glass. You eat from a plate."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "robin",
+        "bat",
+        "eagle",
+        "parrot"
+      ],
+      "answer": 1,
+      "explanation": "Robins, eagles and parrots are birds. A bat can fly, but it is not a bird."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "kitten",
+        "puppy",
+        "cow",
+        "calf"
+      ],
+      "answer": 2,
+      "explanation": "Kitten, puppy and calf are baby animals. A cow is a grown-up animal."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "triangle",
+        "square",
+        "circle",
+        "rectangle"
+      ],
+      "answer": 2,
+      "explanation": "Triangles, squares and rectangles have straight sides and corners. A circle has none."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "shark",
+        "dolphin",
+        "goldfish",
+        "salmon"
+      ],
+      "answer": 1,
+      "explanation": "Sharks, goldfish and salmon are fish. A dolphin breathes air, so it is not a fish."
+    }
+  ]
+}

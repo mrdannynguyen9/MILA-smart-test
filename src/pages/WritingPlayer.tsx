@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useReadyData } from '../data/AppData'
 import { sectionOf } from '../content'
 import type { Attempt, WritingTest } from '../types'
-import { Rich, Svg } from '../components/Rich'
+import { Rich, RichParagraphs, Svg } from '../components/Rich'
 
 const STEPS = ['Read', 'Write', 'Hand in']
 
@@ -58,6 +58,12 @@ export function WritingPlayer({ test, initial }: { test: WritingTest; initial: A
           <p className="writing-prompt">
             <Rich text={test.prompt} />
           </p>
+          {test.intro && (
+            <div className="info-box learn-box">
+              <h3>💡 {test.intro.title}</h3>
+              <RichParagraphs text={test.intro.body} />
+            </div>
+          )}
           <div className="info-box">
             <h3>💡 Ideas to get you started</h3>
             <ul>{test.ideas.map((x) => <li key={x}>{x}</li>)}</ul>

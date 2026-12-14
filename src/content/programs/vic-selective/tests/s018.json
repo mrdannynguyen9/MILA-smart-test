@@ -1,0 +1,211 @@
+{
+  "id": "s018",
+  "programId": "vic-selective",
+  "order": 18,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Why Did They Write It?",
+  "blurb": "Is the writer telling, persuading or entertaining? Let's find out!",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Why did the author write it?",
+    "body": "Every text has a job. Ask yourself: what does the writer want **me** to know, think or do?\n\n**To inform:** give you facts, like how penguins live.\n\n**To persuade:** make you agree or do something. Look for words like **should**, **must** and **best**.\n\n**To entertain:** tell a story or poem for you to enjoy.\n\n**Example:** \"Every family should have a dog. Dogs make you exercise and they are loyal friends.\" Why was this written?\n\n**Answer:** to persuade. It says \"should\" and gives reasons to agree."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Kid Should Learn to Cook",
+      "kind": "Persuasive text",
+      "body": "By Priya, Year 4\n\nI believe every child in Australia should learn to cook at school. Here is why.\n\nFirstly, cooking is a skill you will use for your whole life. One day we will all live on our own, and we cannot eat toast for every meal!\n\nSecondly, cooking uses lots of other subjects. When you double a recipe, you are doing maths. When you read the steps, you are reading. When you watch an egg change in a hot pan, you are doing science.\n\nSome people say cooking is too dangerous for children. However, with an adult watching and safe tools, kids can learn to use knives and stoves carefully.\n\nFinally, food you make yourself tastes better. Trust me, my pancakes are famous in my family.\n\nSo please, schools, put cooking on the timetable!"
+    },
+    {
+      "id": "p2",
+      "title": "A Letter to the Ranger",
+      "kind": "Letter",
+      "body": "Dear Ranger Tom,\n\nThank you for showing our class around Stony Creek Reserve last Friday. I am writing because I have a question that nobody in my family can answer.\n\nWhen we walked along the creek, you showed us a platypus burrow in the bank. You said platypuses come out mostly at dawn and dusk. I have sat by the creek near my house at dusk every night this week, but I have not seen a single one. My brother says I am wasting my time.\n\nIs there a trick to spotting a platypus? Should I be quieter? Should I sit further away?\n\nI have put in a drawing of what I hope to see one day.\n\nYour friend (and future ranger),\nOscar"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Priya write this text?",
+      "choices": [
+        "to give readers a pancake recipe",
+        "to tell a story about her family",
+        "to explain how an egg cooks",
+        "to convince schools to teach cooking"
+      ],
+      "answer": 3,
+      "explanation": "She says \"should\", gives reasons, and ends with \"please, schools, put cooking on the timetable!\" That is persuading."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "What is Priya's **first** reason?",
+      "choices": [
+        "Cooking is a skill you will use your whole life.",
+        "Cooking uses lots of other subjects.",
+        "Food you make yourself tastes better.",
+        "Kids can use knives carefully."
+      ],
+      "answer": 0,
+      "explanation": "Find the word \"Firstly\". The reason after it is that cooking is a skill for your whole life."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "\"We cannot eat toast for every meal!\" What does Priya mean?",
+      "choices": [
+        "Toast is very bad for you.",
+        "Bread costs too much money.",
+        "She does not like toast.",
+        "If you can't cook, you can only make very simple food."
+      ],
+      "answer": 3,
+      "explanation": "Toast is about the easiest food to make. She means that people who can't cook would be stuck with it."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Why does Priya use the words **Firstly**, **Secondly** and **Finally**?",
+      "choices": [
+        "to count how many recipes she knows",
+        "to show what time of day it is",
+        "to make her writing rhyme",
+        "to help readers follow her reasons in order"
+      ],
+      "answer": 3,
+      "explanation": "These words show where each new reason starts, so readers can follow them one by one."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Priya writes, \"Some people say cooking is too dangerous for children.\" Why did she put this in?",
+      "choices": [
+        "so she could answer a worry that readers might have",
+        "because she agrees cooking is too dangerous",
+        "to scare readers away from the kitchen",
+        "to tell a story about getting hurt"
+      ],
+      "answer": 0,
+      "explanation": "Straight after, she says \"However…\" and explains how kids can cook safely. She answers the worry."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Which of these is an **opinion** (what someone thinks), not a fact?",
+      "choices": [
+        "Food you make yourself tastes better.",
+        "Priya is in Year 4.",
+        "An egg changes when it cooks in a hot pan.",
+        "Doubling a recipe uses maths."
+      ],
+      "answer": 0,
+      "explanation": "You can check that the others are true. Whether food \"tastes better\" is what Priya thinks, so it is an opinion."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "How do you know who **wrote** this letter?",
+      "choices": [
+        "The first line, \"Dear Ranger Tom\"",
+        "The name at the end, after \"Your friend\"",
+        "The question in paragraph 3",
+        "The name of the creek"
+      ],
+      "answer": 1,
+      "explanation": "A letter starts with who it is to (\"Dear…\") and ends with who it is from. Oscar signs his name at the end."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"I have sat by the creek near my house at [[dusk]] every night this week.\"\n\nWhen is **dusk**?",
+      "choices": [
+        "early in the morning, as the sun comes up",
+        "in the evening, as the sun goes down",
+        "in the middle of the night",
+        "at lunchtime"
+      ],
+      "answer": 1,
+      "explanation": "The clue is \"every night\". Dusk is when it gets dark in the evening. (Dawn is the morning one.)"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "What is the **main** reason Oscar wrote this letter?",
+      "choices": [
+        "to ask for advice on how to spot a platypus",
+        "to thank Ranger Tom for a drawing",
+        "to complain about his brother",
+        "to teach Ranger Tom about platypuses"
+      ],
+      "answer": 0,
+      "explanation": "He says \"I am writing because I have a question\", then asks how to spot a platypus."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "What does this letter show about Oscar?",
+      "choices": [
+        "He always does what his brother says.",
+        "He is scared of the dark.",
+        "He does not give up easily.",
+        "He does not like animals much."
+      ],
+      "answer": 2,
+      "explanation": "He went to the creek every night this week, even without seeing one, and now asks for help to keep trying."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Oscar signs off \"Your friend (and future ranger)\". What does this tell you?",
+      "choices": [
+        "Oscar is already a ranger.",
+        "Ranger Tom is Oscar's brother.",
+        "Oscar would like to be a ranger when he grows up.",
+        "Oscar is going to stop visiting the creek."
+      ],
+      "answer": 2,
+      "explanation": "\"Future\" means later on. He is saying he hopes to become a ranger one day."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Think about **both** texts. Which is true?",
+      "choices": [
+        "Priya is asking a question. Oscar is giving reasons to agree.",
+        "Priya wants to change people's minds. Oscar wants an answer to a question.",
+        "Both texts are made-up stories.",
+        "Both texts are mostly about animals."
+      ],
+      "answer": 1,
+      "explanation": "Priya gives reasons so schools will agree with her. Oscar asks the ranger for help."
+    }
+  ]
+}

@@ -59,14 +59,16 @@ export function isCorrect(q: Question, v: AnswerValue): boolean {
 }
 
 const letter = (i: number) => String.fromCharCode(65 + i)
+/** "B. 342", or just "B" for a picture choice whose text is its letter. */
+const choiceText = (choices: string[], i: number) => (choices[i]?.trim() === letter(i) ? letter(i) : `${letter(i)}. ${choices[i] ?? '?'}`)
 
 /** How the correct answer is shown in the review. */
 export function correctAnswerText(q: Question): string {
   switch (q.type) {
     case 'mc':
-      return `${letter(q.answer)}. ${q.choices[q.answer]}`
+      return choiceText(q.choices, q.answer)
     case 'multi':
-      return q.answer.map((i) => `${letter(i)}. ${q.choices[i]}`).join('\n')
+      return q.answer.map((i) => choiceText(q.choices, i)).join('\n')
     case 'tapword': {
       const words = q.sentence.split(' ')
       return q.answer.map((i) => words[i]).join(', ')
@@ -85,9 +87,9 @@ export function givenAnswerText(q: Question, v: AnswerValue): string {
   if (!isAnswered(v)) return '(no answer)'
   switch (q.type) {
     case 'mc':
-      return `${letter(v as number)}. ${q.choices[v as number] ?? '?'}`
+      return choiceText(q.choices, v as number)
     case 'multi':
-      return (v as number[]).map((i) => `${letter(i)}. ${q.choices[i]}`).join('\n')
+      return (v as number[]).map((i) => choiceText(q.choices, i)).join('\n')
     case 'tapword': {
       const words = q.sentence.split(' ')
       return (v as number[]).map((i) => words[i]).join(', ')

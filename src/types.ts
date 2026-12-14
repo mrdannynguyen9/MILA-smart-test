@@ -33,6 +33,27 @@ export interface Program {
   skills: Record<string, string>
   /** Rubric for writing tests in this program, if any. */
   writingRubric?: RubricCriterion[]
+  /** The real test this program prepares for, sat in this school year (Victoria: Prep = 0) and month (1-12). */
+  target?: { label: string; yearLevel: number; month: number }
+  /** Suggested start for a child: this school year and month (e.g. April of Year 3). */
+  startAt?: { yearLevel: number; month: number }
+  /** Or: this many weeks before the target. */
+  startWeeksBefore?: number
+  /**
+   * Content is added in blocks over the years. When a child finishes everything written so far
+   * the app says more is coming (instead of "all done") and reminds the parent.
+   */
+  ongoing?: boolean
+  /** Stages of a multi-year program, by school year. Tests name their stage. */
+  stages?: Stage[]
+}
+
+export interface Stage {
+  id: string // e.g. "y3"
+  /** Tests in this stage open once the child reaches this school year. */
+  yearLevel: number
+  title: string // e.g. "Year 3: Foundations"
+  description: string
 }
 
 /** Inline text supports **bold**, __underline__ and [[highlight]]. */
@@ -126,6 +147,10 @@ interface TestBase {
   timeLimitMin: number
   /** Kid-facing intro shown on the Today card. */
   blurb: string
+  /** Stage id (multi-year programs). */
+  stage?: string
+  /** "Learn it" card shown before the first question: how to do this kind of question. */
+  intro?: { title: string; body: RichText }
   /**
    * Extra practice made on request. Not part of the daily sequence:
    * shown as a bonus card under today's task until finished.
@@ -207,6 +232,12 @@ export interface Child {
   activePrograms: string[]
   /** This child's own test settings (missing on profiles made before v2: use defaults). */
   prefs?: ChildPrefs
+  /** Date of birth, "YYYY-MM-DD": works out their school year (Victorian rules). */
+  dob?: string
+  /** Shift the worked-out school year, e.g. -1 if they repeated a year, +1 if they started early. */
+  yearAdjust?: number
+  /** programId → "YYYY-MM-DD": the program shows up on the Today screen from this day. */
+  programStart?: Record<string, string>
 }
 
 /** Settings that belong to one child. */

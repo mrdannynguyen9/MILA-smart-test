@@ -1,0 +1,180 @@
+{
+  "id": "s025",
+  "programId": "vic-selective",
+  "order": 25,
+  "section": "verbal",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Secret Codes",
+  "blurb": "Crack the code and write secret words!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Secret Codes",
+    "body": "In a code, every letter is changed in the same way.\n\n1. Line up the word and its code, letter by letter.\n2. Find the rule. Does each letter move one step along the alphabet? Two steps? Back one?\n3. Use the same rule on the new word.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z\n\n**Example:** If CAT is written DBU, how is DOG written?\n\n**Answer:** EPH, because each letter moves one step along: C→D, A→B, T→U. So D→E, O→P, G→H."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **BAT** is written **CBU**, how is **HAT** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "ICU",
+        "IBU",
+        "GZS",
+        "IBT"
+      ],
+      "answer": 1,
+      "explanation": "Each letter moves one step along: B→C, A→B, T→U. So H→I, A→B, T→U: IBU."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "If **DOG** is written **EPH**, how is **PIG** written? Type the code.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "QJH",
+        "Q J H"
+      ],
+      "explanation": "Each letter moves one step along. P→Q, I→J, G→H: QJH."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If A = 1, B = 2, C = 3 and so on, what is the code for **CAB**?",
+      "choices": [
+        "3 2 1",
+        "1 2 3",
+        "3 1 2",
+        "2 1 3"
+      ],
+      "answer": 2,
+      "explanation": "C is 3, A is 1 and B is 2, so CAB is 3 1 2."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **SUN** is written **RTM**, how is **HEN** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "IFO",
+        "GDM",
+        "GDN",
+        "HDM"
+      ],
+      "answer": 1,
+      "explanation": "Each letter moves one step back: S→R, U→T, N→M. So H→G, E→D, N→M: GDM."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **PEN** is written **RGP**, how is **CUP** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "DVQ",
+        "EVR",
+        "EWR",
+        "AWN"
+      ],
+      "answer": 2,
+      "explanation": "Each letter moves two steps along: P→R, E→G, N→P. So C→E, U→W, P→R: EWR."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "If A = 1, B = 2, C = 3 and so on, which word is **2 1 4**? Type the word.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "BAD",
+        "B A D"
+      ],
+      "explanation": "Letter 2 is B, letter 1 is A and letter 4 is D: BAD."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **TOP** is written **POT**, how is **TAP** written?",
+      "choices": [
+        "APT",
+        "TAP",
+        "PAT",
+        "PTA"
+      ],
+      "answer": 2,
+      "explanation": "The code writes the word backwards. TAP backwards is PAT."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "In a code, each letter moves **one step along** the alphabet. The code word is **GJTI**. What is the real word? Type it.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "FISH",
+        "F I S H"
+      ],
+      "explanation": "To undo the code, move each letter one step back: G→F, J→I, T→S, I→H: FISH."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "If **CAT** is written **3 1 20**, how is **BAT** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "2 1 19",
+        "3 1 20",
+        "2 1 20",
+        "2 2 20"
+      ],
+      "answer": 2,
+      "explanation": "Each letter is its place in the alphabet. B is 2, A is 1, T is 20."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**C E G I ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "J",
+        "K",
+        "L",
+        "H"
+      ],
+      "answer": 1,
+      "explanation": "Each jump is 2 letters (skip one). I, skip J, K."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**the elf**",
+      "choices": [
+        "elf",
+        "eel",
+        "bee",
+        "hen"
+      ],
+      "answer": 1,
+      "explanation": "Push them together: th**eel**f. The \"e\" is from the and \"el\" from elf: eel."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which pair of words are **opposites**?",
+      "choices": [
+        "tiny – small",
+        "polite – rude",
+        "shout – yell",
+        "quick – fast"
+      ],
+      "answer": 1,
+      "explanation": "Polite and rude are opposites. The other pairs mean the same."
+    }
+  ]
+}

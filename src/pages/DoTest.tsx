@@ -14,7 +14,7 @@ export function DoTest() {
   const { child, attempts, settings, saveAttempt, saveSettings } = useReadyData()
   const test = content.getTest(programId, testId)
   const [attempt, setAttempt] = useState<Attempt | null>(() => inProgressAttempt(attempts, programId, testId) ?? null)
-  const allowed = canStart(programId, testId, attempts, settings)
+  const allowed = canStart(programId, testId, attempts, settings, child)
   const started = useRef(false)
 
   useEffect(() => {

@@ -36,6 +36,9 @@ function checkTest(file, program) {
   if (!program.sections.some((s) => s.id === t.section)) err(where, `unknown section "${t.section}"`)
   for (const k of ['title', 'blurb']) if (!isStr(t[k])) err(where, `missing ${k}`)
   if (!(t.timeLimitMin > 0)) err(where, 'timeLimitMin must be > 0')
+  if (t.stage !== undefined && !(program.stages ?? []).some((s) => s.id === t.stage)) err(where, `unknown stage "${t.stage}"`)
+  if (program.stages && !t.bonus && !t.stage) err(where, 'this program has stages: every test needs a "stage"')
+  if (t.intro !== undefined && (!isStr(t.intro?.title) || !isStr(t.intro?.body))) err(where, 'intro needs a title and body')
 
   if (t.kind === 'writing') {
     if (!['narrative', 'persuasive'].includes(t.genre)) err(where, 'genre must be narrative or persuasive')

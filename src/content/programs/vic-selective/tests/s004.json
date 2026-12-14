@@ -1,0 +1,169 @@
+{
+  "id": "s004",
+  "programId": "vic-selective",
+  "order": 4,
+  "section": "quant",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "What Comes Next?",
+  "blurb": "Find the secret jump and keep the number pattern going!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Number series",
+    "body": "A number series is a list of numbers that follows a rule.\n\n1. Look at the first two numbers. How much did it go up or down?\n2. Check that the same jump works all the way along.\n3. Do the jump one more time.\n\n**Example:** 4, 7, 10, 13, ?\n\n**Answer:** 16, because each number is 3 more than the one before, and 13 + 3 = 16."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**2, 4, 6, 8, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "The numbers go up by 2 each time. 8 + 2 = 10."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**30, 40, 50, 60, ?**",
+      "choices": [
+        "61",
+        "70",
+        "65",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "The numbers go up by 10 each time. 60 + 10 = 70."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**20, 18, 16, 14, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "The numbers go down by 2 each time. 14 − 2 = 12."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**3, 7, 11, 15, ?**",
+      "choices": [
+        "16",
+        "17",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Each number is 4 more than the one before. 15 + 4 = 19."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**50, 45, 40, 35, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "The numbers go down by 5 each time. 35 − 5 = 30."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What is the missing number?\n\n**6, 9, ?, 15, 18**",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "The jump is 3 each time. 9 + 3 = 12, and 12 + 3 = 15 checks it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**1, 11, 21, 31, ?**",
+      "choices": [
+        "32",
+        "40",
+        "41",
+        "42"
+      ],
+      "answer": 2,
+      "explanation": "The numbers go up by 10, so the ones digit stays 1. 31 + 10 = 41."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**95, 85, 75, 65, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "The numbers go down by 10 each time. 65 − 10 = 55."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What is the missing number?\n\n**8, ?, 20, 26, 32**",
+      "choices": [
+        "12",
+        "14",
+        "10",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "From 20 to 26 to 32 the jump is 6. So 8 + 6 = 14, and 14 + 6 = 20."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**27, 23, 19, 15, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "The numbers go down by 4 each time. 15 − 4 = 11."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "This pattern should go up by the same amount each time, but **one number is wrong**. Which one?\n\n**4, 8, 12, 15, 20**",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "15",
+        "20"
+      ],
+      "answer": 3,
+      "explanation": "The pattern goes up by 4: 4, 8, 12, 16, 20. So 15 should be 16."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "Two numbers are missing. What are they?\n\n**7, 12, ?, 22, ?**",
+      "choices": [
+        "17 and 27",
+        "17 and 26",
+        "16 and 27",
+        "18 and 28"
+      ],
+      "answer": 0,
+      "explanation": "The jump is 5 (7 to 12). 12 + 5 = 17, 17 + 5 = 22, 22 + 5 = 27."
+    }
+  ]
+}

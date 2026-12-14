@@ -52,9 +52,12 @@ function Body({ q, value, set, seed, review }: { q: Question; value: AnswerValue
               <button key={i} className={`choice ${cls}`} onClick={() => set(i)} disabled={review}>
                 <span className="choice-letter">{String.fromCharCode(65 + i)}</span>
                 {q.choiceImages?.[i] && <Svg markup={q.choiceImages[i]} className="choice-image" />}
-                <span className="choice-text">
-                  <Rich text={c} />
-                </span>
+                {/* A picture choice labelled just "A" already has its letter badge. */}
+                {c.trim() !== String.fromCharCode(65 + i) && (
+                  <span className="choice-text">
+                    <Rich text={c} />
+                  </span>
+                )}
               </button>
             )
           })}

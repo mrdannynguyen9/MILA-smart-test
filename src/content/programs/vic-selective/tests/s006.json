@@ -1,0 +1,171 @@
+{
+  "id": "s006",
+  "programId": "vic-selective",
+  "order": 6,
+  "section": "maths",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Clever Adding",
+  "blurb": "Learn some sneaky shortcuts that make adding easy!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Shortcuts for adding",
+    "body": "1. **Make a ten.** Look for numbers that add to 10, like 7 + 3 or 6 + 4. Add those first.\n\n2. **Near doubles.** 25 + 26 is double 25 (50), plus 1 more.\n\n3. **Round and fix.** 9 is nearly 10. Add 10, then take 1 away.\n\n**Example:** 39 + 26\n\n**Answer:** 65, because 39 is 1 less than 40. 40 + 26 = 66, then take away the extra 1 to get 65."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "7 + 8 + 3 = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "Make a ten first: 7 + 3 = 10. Then 10 + 8 = 18."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Lily adds 6 + 9 + 4 + 1 by finding pairs that make 10. What is the total?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "6 + 4 = 10 and 9 + 1 = 10. Then 10 + 10 = 20."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Use a near double to work out **25 + 26**.",
+      "choices": [
+        "50",
+        "51",
+        "52",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "Double 25 is 50. 26 is 1 more than 25, so the answer is 50 + 1 = 51."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Sam knows that 40 + 40 = 80. Which sum is **exactly 1 less** than 80?",
+      "choices": [
+        "40 + 41",
+        "41 + 41",
+        "40 + 39",
+        "39 + 39"
+      ],
+      "answer": 2,
+      "explanation": "39 is 1 less than 40, so 40 + 39 is 1 less than 80. It equals 79."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Work out **29 + 14**. (Hint: 29 is nearly 30.)",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "30 + 14 = 44. But we added 1 too many, so take it away: 44 − 1 = 43."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "To work out 58 + 9, Ava first does 58 + 10 = 68. What should she do next?",
+      "choices": [
+        "Add 1",
+        "Take away 9",
+        "Add 9",
+        "Take away 1"
+      ],
+      "answer": 3,
+      "explanation": "She added 10 instead of 9, which is 1 too many. So she takes away 1: 68 − 1 = 67."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Work out **63 − 9**. (Hint: take away 10 first.)",
+      "inputMode": "numeric",
+      "answer": [
+        "54"
+      ],
+      "explanation": "63 − 10 = 53. We took away 1 too many, so add it back: 53 + 1 = 54."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "Which of these has the **same answer** as 47 + 28?",
+      "choices": [
+        "50 + 28",
+        "40 + 28",
+        "50 + 25",
+        "47 + 30"
+      ],
+      "answer": 2,
+      "explanation": "Move 3 from 28 to 47: 47 + 3 = 50 and 28 − 3 = 25. So 50 + 25 = 75, the same as 47 + 28."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "What is **99 + 99**?",
+      "choices": [
+        "199",
+        "198",
+        "200",
+        "189"
+      ],
+      "answer": 1,
+      "explanation": "100 + 100 = 200. Each 99 is 1 less than 100, so take away 2: 200 − 2 = 198."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number is **20 more** than the number that is **100 less** than 365?",
+      "choices": [
+        "245",
+        "485",
+        "285",
+        "265"
+      ],
+      "answer": 2,
+      "explanation": "First, 100 less than 365 is 265. Then 20 more than 265 is 285."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "How many **tens** are there altogether in 520?",
+      "inputMode": "numeric",
+      "answer": [
+        "52"
+      ],
+      "explanation": "520 is 5 hundreds and 2 tens. 5 hundreds is 50 tens, so 50 + 2 = 52 tens."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Use the digits **4**, **1** and **6** once each. What is the **largest even** number you can make?",
+      "choices": [
+        "641",
+        "614",
+        "416",
+        "146"
+      ],
+      "answer": 1,
+      "explanation": "An even number must end in 4 or 6. 641 ends in 1, so it is odd. The biggest even one is 614."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "s036",
+  "programId": "vic-selective",
+  "order": 36,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Step by Step",
+  "blurb": "Solve bigger word problems one step at a time!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Solving step by step",
+    "body": "**1. Read the whole problem.** Find what the question is asking.\n\n**2. Do one step at a time.** Write down each answer before the next step.\n\n**3. Check:** does your answer make sense?\n\n**Example:** Ben has 3 bags with 5 lollies in each. He eats 4 lollies. How many are left?\n**Answer:** 11, because step 1: 3 × 5 = 15 lollies, and step 2: 15 − 4 = 11."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Ava had **25** marbles. She won **8** more, then gave **6** to her brother. How many marbles does she have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "Step 1: 25 + 8 = 33. Step 2: 33 − 6 = 27."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Pencils cost **50c** each. Leo buys **4** pencils and pays with a **$5** note. How much change does he get?",
+      "choices": [
+        "$1",
+        "$2",
+        "$3",
+        "$4.50"
+      ],
+      "answer": 2,
+      "explanation": "4 pencils cost 4 × 50c = $2. Change from $5 is $5 − $2 = $3."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "There are **32** children in a class. **9** walk to school, **14** come by car and the rest come by bus. How many come by bus?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Step 1: 9 + 14 = 23. Step 2: 32 − 23 = 9 come by bus."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Grace reads **5** pages every night. Tom reads **3** pages every night. After **one week**, how many more pages has Grace read than Tom?",
+      "inputMode": "numeric",
+      "suffix": "pages",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Grace reads 2 more pages each night. A week is 7 nights, so 7 × 2 = 14."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A farmer has **4 cows** and **3 chickens**. How many **legs** are there altogether?",
+      "inputMode": "numeric",
+      "suffix": "legs",
+      "answer": [
+        "22"
+      ],
+      "explanation": "Cows: 4 × 4 = 16 legs. Chickens: 3 × 2 = 6 legs. 16 + 6 = 22."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Mia has **$20**. She buys a book for **$8** and a hat for **$7**. Then her Nan gives her **$5**. How much money does she have now?",
+      "choices": [
+        "$5",
+        "$10",
+        "$15",
+        "$40"
+      ],
+      "answer": 1,
+      "explanation": "She spends $8 + $7 = $15, leaving $5. Then $5 + $5 = $10."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A ribbon is **50 cm** long. Sara cuts off **3** pieces that are each **10 cm** long. How long is the ribbon that is left?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "20"
+      ],
+      "explanation": "She cuts off 3 × 10 = 30 cm. 50 − 30 = 20 cm left."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Jack is **3 years older** than Kim. Kim is **2 years younger** than Lou. Lou is **9**. How old is Jack?",
+      "inputMode": "numeric",
+      "suffix": "years old",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Kim is 2 younger than Lou: 9 − 2 = 7. Jack is 3 older than Kim: 7 + 3 = 10."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.word-problems",
+      "prompt": "Apples cost **3 for $1**. Sam needs **12** apples. He pays with a **$5** note. How much change does he get?",
+      "choices": [
+        "$1",
+        "$2",
+        "$3",
+        "$4"
+      ],
+      "answer": 0,
+      "explanation": "12 apples is 4 groups of 3, so they cost $4. Change from $5 is $1."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.operations",
+      "prompt": "**27** eggs are packed into boxes of **5**. How many boxes are full, and how many eggs are left over?",
+      "choices": [
+        "4 full boxes, 7 left over",
+        "6 full boxes, 0 left over",
+        "5 full boxes, 2 left over",
+        "5 full boxes, 3 left over"
+      ],
+      "answer": 2,
+      "explanation": "5 boxes hold 5 × 5 = 25 eggs. 27 − 25 = 2 eggs are left over."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am a **2-digit** number. My tens digit is **3 more** than my ones digit. My two digits **add up to 9**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "63"
+      ],
+      "explanation": "Try pairs that add to 9: 6 and 3 work, because 6 is 3 more than 3. So the number is 63."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A train leaves at **10:40 am**. The trip takes **1 hour and 35 minutes**. When does it arrive?",
+      "choices": [
+        "11:15 am",
+        "12:05 pm",
+        "12:15 pm",
+        "12:25 pm"
+      ],
+      "answer": 2,
+      "explanation": "Add 1 hour: 11:40 am. Add 20 minutes to get to 12:00, then 15 more: 12:15 pm."
+    }
+  ]
+}

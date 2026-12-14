@@ -17,13 +17,24 @@ if (typeof window !== 'undefined' && window.speechSynthesis) {
 
 export const canSpeak = () => typeof window !== 'undefined' && !!window.speechSynthesis
 
+const DENOM: Record<number, [string, string]> = {
+  2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'],
+  6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'],
+}
+/** "3/4" → "3 quarters", so fractions aren't read as "3 slash 4". */
+export const sayFractions = (text: string) =>
+  text.replace(/\b(\d+)\/(\d+)\b/g, (_m, a: string, b: string) => {
+    const d = DENOM[Number(b)]
+    return d ? `${a === '1' ? 'one' : a} ${a === '1' ? d[0] : d[1]}` : `${a} over ${b}`
+  })
+
 /** Speak a list of phrases in order, with a short pause between each. */
 export function speak(parts: string[], rate = 0.85) {
   if (!canSpeak()) return
   const s = window.speechSynthesis
   s.cancel()
   for (const text of parts) {
-    const u = new SpeechSynthesisUtterance(text)
+    const u = new SpeechSynthesisUtterance(sayFractions(text))
     if (voice) u.voice = voice
     u.lang = voice?.lang ?? 'en-AU'
     u.rate = rate

@@ -1,6 +1,7 @@
-import type { Attempt, Settings, Test } from '../types'
+import type { Attempt, Child, Settings, Test } from '../types'
 import { content } from '../content'
 import { addDays, dayKey, testKey } from './util'
+import { dateInYearLevel, stageOf, startsOn, yearLevelOn } from './plan'
 
 export const isFinished = (a: Attempt) => a.status !== 'in-progress'
 
@@ -20,12 +21,21 @@ export type TodayState =
   | { kind: 'done-today'; doneTest: Test; doneAttempt: Attempt; next?: Test; dayNumber: number; total: number }
   | { kind: 'paused' }
   | { kind: 'finished'; total: number }
+  /** Ongoing program: everything written so far is done; more is on the way. */
+  | { kind: 'more-coming'; total: number }
+  /** The next test belongs to a later school year. */
+  | { kind: 'wait-year'; next: Test; opensOn?: Date; total: number }
+  /** The child's start date for this program is still ahead. */
+  | { kind: 'not-started'; startsOn: string }
   | { kind: 'empty' }
 
 /** What the Today screen should show for one program. */
-export function todayFor(programId: string, attempts: Attempt[], settings: Settings, now = Date.now()): TodayState {
+export function todayFor(programId: string, attempts: Attempt[], settings: Settings, child?: Child, now = Date.now()): TodayState {
   const seq = (content.testsByProgram[programId] ?? []).filter((t) => !t.bonus)
   if (!seq.length) return { kind: 'empty' }
+  const program = content.programById[programId]
+  const start = child && startsOn(child, programId, now)
+  if (start) return { kind: 'not-started', startsOn: start }
   const total = seq.length
   const next = seq.find((t) => !mainAttempt(attempts, programId, t.id))
   const today = dayKey(now)
@@ -40,11 +50,17 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
       const t = content.getTest(programId, doneToday.testId)!
       return { kind: 'done-today', doneTest: t, doneAttempt: doneToday, dayNumber: t.order, total }
     }
-    return { kind: 'finished', total }
+    return program?.ongoing ? { kind: 'more-coming', total } : { kind: 'finished', total }
   }
   const resume = inProgressAttempt(attempts, programId, next.id)
   if (resume) return { kind: 'ready', test: next, resume, dayNumber: next.order, total }
   if (settings.paused) return { kind: 'paused' }
+
+  // Multi-year programs: tests for a later school year wait until the child gets there.
+  const stage = stageOf(program, next.stage)
+  const level = child && yearLevelOn(child, new Date(now))
+  if (stage && level !== undefined && level < stage.yearLevel)
+    return { kind: 'wait-year', next, opensOn: dateInYearLevel(child!, stage.yearLevel, 1), total }
 
   if (doneToday && !settings.earlyUnlocks.includes(testKey(programId, next.id))) {
     const t = content.getTest(programId, doneToday.testId)!
@@ -54,13 +70,13 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
 }
 
 /** Can the child open this test now (to do it)? */
-export function canStart(programId: string, testId: string, attempts: Attempt[], settings: Settings) {
+export function canStart(programId: string, testId: string, attempts: Attempt[], settings: Settings, child?: Child) {
   const test = content.getTest(programId, testId)
   if (!test) return false
   if (inProgressAttempt(attempts, programId, testId)) return true
   if (test.bonus) return !mainAttempt(attempts, programId, testId)
   if (settings.retakesAllowed.includes(testKey(programId, testId))) return true
-  const s = todayFor(programId, attempts, settings)
+  const s = todayFor(programId, attempts, settings, child)
   return s.kind === 'ready' && s.test.id === testId
 }
 

@@ -1,0 +1,215 @@
+{
+  "id": "s033",
+  "programId": "vic-selective",
+  "order": 33,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Reading Between the Lines",
+  "blurb": "Work out what the writer doesn't say out loud.",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Reading between the lines",
+    "body": "Sometimes the answer isn't written anywhere. You have to **put clues together** with what you already know.\n\n**1.** Find the clues in the text.\n\n**2.** Add what you know about the world.\n\n**3.** Pick the answer the clues **prove**, not just one that could be true.\n\n**Example:** \"Lena opened the door. Her raincoat dripped on the mat and her shoes squelched.\" What was the weather like?\n\n**Answer:** rainy. The text never says \"rain\", but a dripping raincoat and squelchy shoes prove it."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "King Canute and the Waves",
+      "kind": "Legend",
+      "body": "Long ago, a king named Canute ruled England. His courtiers, the people who served him, were always trying to please him.\n\n\"Your Majesty, you are the greatest king who ever lived,\" said one.\n\n\"You are so powerful that even the sea would obey you!\" said another.\n\nCanute sighed. The next morning, he ordered his servants to carry his throne down to the beach. He sat on it at the edge of the water while the tide was coming in, and his courtiers gathered around him.\n\n\"Sea!\" commanded the king. \"I order you to stop. Do not wet my feet!\"\n\nThe waves rolled in anyway. They splashed over his boots, then his knees. The courtiers shuffled their feet and stared at the sand.\n\nCanute stood up, dripping. \"Now you see,\" he said quietly, \"how much power a king really has.\"\n\nFrom that day on, the courtiers chose their words more carefully."
+    },
+    {
+      "id": "p2",
+      "title": "The Biscuit Mystery",
+      "kind": "Story",
+      "body": "When Mum came home, the biscuit tin was empty.\n\n\"Who ate all the Anzac biscuits?\" she asked.\n\n\"Not me,\" said Leo, who was lying on the couch reading. He didn't look up.\n\n\"Not me,\" said Ava from the table, where she was busy painting. Her fingers were covered in blue paint.\n\nMum looked around the kitchen. A chair had been pushed against the bench, right under the high shelf where the tin was kept. On the seat of the chair was a small, round, blue fingerprint. A trail of crumbs led across the floor… to the table.\n\nMum folded her arms and raised one eyebrow.\n\nAva put down her brush. \"I only had one,\" she said. \"Well… maybe five.\"\n\nLeo grinned behind his book."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "Who were the king's **courtiers**?",
+      "choices": [
+        "the king's children",
+        "the people who served him",
+        "the soldiers in his army",
+        "the fishermen on the beach"
+      ],
+      "answer": 1,
+      "explanation": "The writer explains the word straight after it: \"the people who served him\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "After the courtiers praise him, \"Canute sighed.\" Why?",
+      "choices": [
+        "He was tired of them saying things that weren't true.",
+        "He was sleepy and wanted to go to bed.",
+        "He was excited to go to the beach.",
+        "He was pleased with all the praise."
+      ],
+      "answer": 0,
+      "explanation": "A sigh often means you are fed up. Then he goes to prove the sea won't obey him, so he didn't believe them."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "\"The courtiers shuffled their feet and stared at the sand.\" How did they feel?",
+      "choices": [
+        "excited",
+        "cold",
+        "bored",
+        "embarrassed"
+      ],
+      "answer": 3,
+      "explanation": "They had said the sea would obey, and it didn't. Looking down and shuffling are clues they felt embarrassed."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Did Canute **really** think the sea would obey him?",
+      "choices": [
+        "Yes. He was sure the waves would stop.",
+        "Yes, but the sea was too rough that day.",
+        "No. He wanted to show the courtiers they were wrong.",
+        "No. He just wanted to go for a swim."
+      ],
+      "answer": 2,
+      "explanation": "He says \"Now you see how much power a king really has.\" He planned it to teach the courtiers."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "\"From that day on, the courtiers chose their words more carefully.\" What does this mean?",
+      "choices": [
+        "They stopped saying silly things just to please the king.",
+        "They learned lots of new words.",
+        "They only spoke in whispers.",
+        "They stopped talking to the king."
+      ],
+      "answer": 0,
+      "explanation": "Their mistake was saying untrue things to please him. Choosing words carefully means they stopped doing that."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p1",
+      "prompt": "What lesson does this legend teach?",
+      "choices": [
+        "Even the most powerful person cannot control everything.",
+        "Never sit too close to the sea.",
+        "Kings should always be obeyed.",
+        "It is rude to stare at the sand."
+      ],
+      "answer": 0,
+      "explanation": "Even a king could not stop the waves. The legend shows that nobody is powerful enough to control nature."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why had a chair been pushed against the bench?",
+      "choices": [
+        "so Mum could sit down",
+        "so Ava could paint at the bench",
+        "because Leo needed a footrest",
+        "so someone could climb up and reach the high shelf"
+      ],
+      "answer": 3,
+      "explanation": "The chair was \"right under the high shelf where the tin was kept\". Someone stood on it to reach the tin."
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Which **two** clues point to **Ava**? Pick two.",
+      "choices": [
+        "Leo not looking up from his book",
+        "the blue fingerprint on the chair",
+        "Mum folding her arms",
+        "the trail of crumbs leading to the table",
+        "the chair pushed under the shelf"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Only Ava has blue paint on her fingers, and she is the one at the table where the crumbs lead."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "Mum \"folded her arms and raised one eyebrow.\" What was she saying without words?",
+      "choices": [
+        "\"I am very confused.\"",
+        "\"I know who did it, and I'm waiting for the truth.\"",
+        "\"I am feeling cold.\"",
+        "\"I am so happy with you.\""
+      ],
+      "answer": 1,
+      "explanation": "Mum had seen the clues. Folded arms and a raised eyebrow mean \"Come on, tell me the truth.\""
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "\"I only had one,\" she said. \"Well… maybe five.\"\n\nWhy did the writer put the dots (…) after \"Well\"?",
+      "choices": [
+        "to show Ava pausing before she admits the truth",
+        "to show that Ava forgot how to count",
+        "to show that Ava was whispering to Leo",
+        "to show that some words are missing from the story"
+      ],
+      "answer": 0,
+      "explanation": "The dots show a pause. Ava stops for a moment because it is hard to own up."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why did Leo grin behind his book?",
+      "choices": [
+        "He had eaten all the biscuits himself.",
+        "He was proud of Ava's painting.",
+        "He thought it was funny that Ava got caught.",
+        "He wanted Mum to bake more biscuits."
+      ],
+      "answer": 2,
+      "explanation": "He grins straight after Ava owns up. He is amused that the clues caught her out."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Why did the author **most likely** write \"The Biscuit Mystery\"?",
+      "choices": [
+        "to teach readers how to bake Anzac biscuits",
+        "to entertain readers with a funny little mystery",
+        "to persuade kids not to eat biscuits",
+        "to give facts about painting"
+      ],
+      "answer": 1,
+      "explanation": "It is a made-up story with clues and a funny ending. Its job is to entertain."
+    }
+  ]
+}

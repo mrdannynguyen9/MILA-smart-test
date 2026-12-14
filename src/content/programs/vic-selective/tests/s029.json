@@ -1,0 +1,169 @@
+{
+  "id": "s029",
+  "programId": "vic-selective",
+  "order": 29,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Number Detectives",
+  "blurb": "Follow the clues to find the secret numbers!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Number clues",
+    "body": "**1. Read one clue at a time.**\n\n**2. List every number that fits the first clue.**\n\n**3. Cross out numbers that break the next clue.** Keep going until one number is left.\n\n**Remember:** even numbers end in 0, 2, 4, 6 or 8. Odd numbers end in 1, 3, 5, 7 or 9.\n\n**Example:** I am in the 5 times table. I am less than 30. I am even. I am more than 15.\n**Answer:** 20, because 5, 10, 15, 20, 25 fit the first two clues, only 10 and 20 are even, and only 20 is more than 15."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am thinking of a number. It is **more than 11** and **less than 19**. It is in the **5 times table**. What is my number?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "The 5 times table goes 5, 10, 15, 20. Only 15 is between 11 and 19."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number is **odd**?",
+      "choices": [
+        "34",
+        "58",
+        "71",
+        "90"
+      ],
+      "answer": 2,
+      "explanation": "Odd numbers end in 1, 3, 5, 7 or 9. 71 ends in 1."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "Use the digits **4, 7 and 2** once each. What is the **biggest** number you can make?",
+      "inputMode": "numeric",
+      "answer": [
+        "742"
+      ],
+      "explanation": "Put the biggest digit in the hundreds place, then the next biggest: 742."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Use the digits **5, 0 and 8** once each to make a **3-digit** number. What is the **smallest** one you can make?",
+      "choices": [
+        "058",
+        "508",
+        "580",
+        "805"
+      ],
+      "answer": 1,
+      "explanation": "A 3-digit number cannot start with 0. Start with the smallest other digit, 5, then 0, then 8: 508."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Add **two odd numbers** together, like 3 + 5 or 7 + 9. The answer is always…",
+      "choices": [
+        "odd",
+        "even",
+        "more than 10",
+        "a 2-digit number"
+      ],
+      "answer": 1,
+      "explanation": "Try some: 3 + 5 = 8, 7 + 9 = 16, 1 + 1 = 2. Two odd numbers always make an even number."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am an **even** number between 30 and 40. My two digits **add up to 7**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "34"
+      ],
+      "explanation": "The even numbers are 32, 34, 36, 38. Only 34 works, because 3 + 4 = 7."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am thinking of a number. I **double** it and then **add 3**. I get **19**. What was my number?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Work backwards. Take away 3: 19 − 3 = 16. Halve it: 16 ÷ 2 = 8."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "How many **2-digit** numbers have digits that **add up to 4**?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "They are 13, 22, 31 and 40. Don't forget 40, because 4 + 0 = 4."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "I am **more than 20** and **less than 50**. I am in the **2 times table** and the **5 times table**. My tens digit is **odd**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "Numbers in both tables end in 0: 30 and 40. The tens digit of 30 is 3, which is odd."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Swimming starts at **9:50 am** and lasts **25 minutes**. When does it finish?",
+      "choices": [
+        "9:15 am",
+        "10:05 am",
+        "10:15 am",
+        "10:25 am"
+      ],
+      "answer": 2,
+      "explanation": "9:50 to 10:00 is 10 minutes. 15 more minutes makes 10:15 am."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "The graph shows goals scored by four players. How many goals did they score **altogether**?",
+      "image": "<svg viewBox='0 0 386 290' xmlns='http://www.w3.org/2000/svg'><text x='193' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Goals scored</text><line x1='60' y1='240' x2='366' y2='240' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='240' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>0</text><line x1='60' y1='220' x2='366' y2='220' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='200' x2='366' y2='200' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='200' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>2</text><line x1='60' y1='180' x2='366' y2='180' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='160' x2='366' y2='160' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='160' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>4</text><line x1='60' y1='140' x2='366' y2='140' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='120' x2='366' y2='120' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='120' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>6</text><line x1='60' y1='100' x2='366' y2='100' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='80' x2='366' y2='80' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='80' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>8</text><line x1='60' y1='60' x2='366' y2='60' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='40' x2='366' y2='40' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='40' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>10</text><rect x='86' y='120' width='44' height='120' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='108' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Kai</text><rect x='156' y='60' width='44' height='180' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='178' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Leo</text><rect x='226' y='160' width='44' height='80' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='248' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Max</text><rect x='296' y='100' width='44' height='140' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='318' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Noa</text><line x1='60' y1='40' x2='60' y2='240' stroke='#2B2D42' stroke-width='2'/><line x1='60' y1='240' x2='366' y2='240' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "26"
+      ],
+      "explanation": "Kai 6, Leo 9, Max 4, Noa 7. 6 + 9 + 4 + 7 = 26."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Today is **Saturday**. What day of the week will it be in **10 days**?",
+      "choices": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "explanation": "7 days later is Saturday again. 3 more days: Sunday, Monday, Tuesday."
+    }
+  ]
+}

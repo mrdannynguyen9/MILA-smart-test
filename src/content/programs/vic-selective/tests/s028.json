@@ -1,0 +1,211 @@
+{
+  "id": "s028",
+  "programId": "vic-selective",
+  "order": 28,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "What's It Mostly About?",
+  "blurb": "Find the big idea hiding in a text.",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Find the main idea",
+    "body": "The **main idea** is what a whole text, or a paragraph, is mostly about. The small details hold it up, like legs on a table.\n\n**1.** After reading, ask: what is this **mostly** about?\n\n**2.** Check: do most of the sentences talk about it?\n\n**3.** Watch out for answers that are true but only about one small detail.\n\n**Example:** \"Camels can go for days without drinking. Their humps store fat for energy. Long eyelashes keep the sand out of their eyes.\" What is the main idea?\n\n**Answer:** camels are built for life in the desert. Every sentence shows a way they cope there."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "From Sheep to Jumper",
+      "kind": "Information",
+      "body": "Have you ever wondered how a woolly jumper is made? It starts on a farm, with a sheep.\n\nOnce a year, often in spring, the sheep are shorn. A shearer clips off the thick fleece in one big piece, a bit like peeling off a coat. A good shearer can shear a sheep in just a few minutes, and it does not hurt the sheep.\n\nNext, the fleece is washed to remove dirt and grease. Then it is combed to pull out prickly burrs and make all the fibres lie in the same direction.\n\nAfter that, the fibres are twisted together to make long strands of yarn. This is called spinning. Twisting makes the yarn much stronger than the loose fibres.\n\nFinally, the yarn can be dyed any colour and knitted into a jumper. So next time you pull on something woolly, remember the sheep that grew it first!"
+    },
+    {
+      "id": "p2",
+      "title": "The Night Baker",
+      "kind": "Poem",
+      "body": "While all the town is sleeping\nand the stars are shining bright,\nthe baker ties his apron on\nand switches on the light.\n\nHe tips the flour like snowfall\nand cracks the eggs in two;\nhe kneads the dough and folds it,\nthe way he's taught to do.\n\nHe tucks the loaves in tins to rise,\nlike babies in their beds,\nthen slides them in the oven\nto bake their golden heads.\n\nBy dawn the shop is humming\nwith rolls and buns and pies,\nand the smell drifts down the sleepy street\nto open people's eyes.\n\nI crunch my toast at breakfast\nand never think to ask\nwho stayed awake all night for me\nto do this warm, slow task."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p1",
+      "prompt": "What is this text **mostly** about?",
+      "choices": [
+        "how to look after sheep on a farm",
+        "how to knit a scarf",
+        "why woolly jumpers keep you warm",
+        "the steps that turn a sheep's wool into a jumper"
+      ],
+      "answer": 3,
+      "explanation": "Every paragraph is one step on the way from sheep to jumper. That is the main idea."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "Put the steps in the order they happen.",
+      "items": [
+        "The sheep is shorn.",
+        "The fleece is washed.",
+        "The fibres are combed.",
+        "The fibres are spun into yarn.",
+        "The yarn is dyed and knitted."
+      ],
+      "explanation": "Use the order words: first shearing, \"Next\" washing, \"Then\" combing, \"After that\" spinning, \"Finally\" dyeing and knitting."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Once a year, often in spring, the sheep are [[shorn]].\"\n\nWhat happens to the sheep?",
+      "choices": [
+        "They are washed in a river.",
+        "Their wool is cut off.",
+        "They are moved to a new farm.",
+        "They have baby lambs."
+      ],
+      "answer": 1,
+      "explanation": "The next sentence explains it: a shearer clips off the thick fleece. Shorn means the wool is cut off."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p1",
+      "prompt": "What is **paragraph 4** mostly about?",
+      "choices": [
+        "dyeing the yarn bright colours",
+        "washing out the dirt and grease",
+        "how fast a shearer can work",
+        "twisting the fibres into yarn"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 starts \"After that, the fibres are twisted\" and every sentence is about spinning yarn."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "The writer says shearing is \"a bit like peeling off a coat.\" Why?",
+      "choices": [
+        "to help you picture the fleece coming off in one piece",
+        "because sheep wear coats in winter",
+        "to show that shearing hurts the sheep",
+        "to tell you to take off your coat"
+      ],
+      "answer": 0,
+      "explanation": "A coat comes off in one piece. The comparison helps you picture the whole fleece coming off at once."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why do you think sheep are shorn in **spring**, and not in winter?",
+      "choices": [
+        "Sheep are smaller in spring.",
+        "Shearers go on holidays in winter.",
+        "The weather is getting warmer, so they won't be cold without wool.",
+        "Wool only grows in spring."
+      ],
+      "answer": 2,
+      "explanation": "The text doesn't tell you why. But you know wool keeps sheep warm, so losing it in warm weather makes sense."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is this poem **mostly** about?",
+      "choices": [
+        "a child eating toast before school",
+        "how to make bread at home",
+        "a busy shop full of customers",
+        "a baker who works all night so the town has bread in the morning"
+      ],
+      "answer": 3,
+      "explanation": "The toast and the busy shop are small details. Almost every verse is about the baker working through the night."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"He [[kneads]] the dough and folds it.\"\n\nWhat does **kneads** mean?",
+      "choices": [
+        "presses and squeezes it with his hands",
+        "cuts it into small pieces",
+        "wants it very badly",
+        "throws it in the bin"
+      ],
+      "answer": 0,
+      "explanation": "It sounds like \"needs\", but the clue \"and folds it\" tells you he is working the dough with his hands."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "\"He tips the flour like snowfall.\" What does this tell you about the flour?",
+      "choices": [
+        "It is very cold.",
+        "It is white and falls softly.",
+        "It is wet and sticky.",
+        "It is falling from the sky."
+      ],
+      "answer": 1,
+      "explanation": "Snow is white and falls softly. The poet compares the flour to snow to help you picture it."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "\"The smell drifts down the sleepy street to open people's eyes.\" What does this mean?",
+      "choices": [
+        "The smell stings people's eyes.",
+        "People open their eyes to look for the baker.",
+        "The smell of baking wakes people up.",
+        "The street wakes up all by itself."
+      ],
+      "answer": 2,
+      "explanation": "The street is \"sleepy\" because people are asleep. The yummy smell reaches them and wakes them up."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "How does the child in the **last** verse feel about the baker?",
+      "choices": [
+        "thankful, and surprised they never thought about him before",
+        "cross that the toast is too crunchy",
+        "jealous that the baker stays up late",
+        "bored of eating toast every day"
+      ],
+      "answer": 0,
+      "explanation": "\"Never think to ask who stayed awake all night for me\" shows the child is only now noticing, and is grateful."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "The poet says the loaves are tucked in tins \"like babies in their beds\". Why compare them to babies?",
+      "choices": [
+        "to show the loaves are as small as babies",
+        "to tell you the baker has babies at home",
+        "to show the bread is fast asleep",
+        "to show the baker handles the loaves gently and with care"
+      ],
+      "answer": 3,
+      "explanation": "People tuck babies into bed gently and lovingly. The comparison shows how carefully the baker treats his bread."
+    }
+  ]
+}

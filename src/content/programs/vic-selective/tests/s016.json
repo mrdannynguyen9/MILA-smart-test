@@ -1,0 +1,176 @@
+{
+  "id": "s016",
+  "programId": "vic-selective",
+  "order": 16,
+  "section": "maths",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Shop and Measure",
+  "blurb": "Count money, find change and measure things!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Money and measuring",
+    "body": "1. **Money:** $1 = 100c. Count the biggest coins first.\n\n2. **Change:** count up from the price to the money you paid.\n\n3. **Measuring:** 1 metre = 100 cm, 1 hour = 60 minutes, 1 kilogram = 1000 grams.\n\n**Example:** An ice block costs 70c. You pay with a $1 coin. How much change do you get?\n\n**Answer:** 30c, because counting up from 70c to 100c is 30c."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "How much money is here altogether?",
+      "image": "<svg viewBox='0 0 296 90' xmlns='http://www.w3.org/2000/svg'><circle cx='38' cy='45' r='26' fill='#E8C25A' stroke='#A07A1E' stroke-width='3'/><text x='38' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>$2</text><circle cx='108' cy='45' r='32' fill='#E8C25A' stroke='#A07A1E' stroke-width='3'/><text x='108' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>$1</text><polygon points='215.9,53.5 207.3,68.3 192.5,76.9 175.5,76.9 160.7,68.3 152.1,53.5 152.1,36.5 160.7,21.7 175.5,13.1 192.5,13.1 207.3,21.7 215.9,36.5' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='184' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>50c</text><circle cx='256' cy='45' r='28' fill='#C9CED6' stroke='#7D8590' stroke-width='3'/><text x='256' y='46' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' font-weight='bold' dominant-baseline='middle'>20c</text></svg>",
+      "choices": [
+        "$4.70",
+        "$3.20",
+        "$3.70",
+        "73c"
+      ],
+      "answer": 2,
+      "explanation": "$2 + $1 = $3. Then 50c + 20c = 70c. Altogether that is $3.70."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "math.money",
+      "prompt": "Lola buys a drink for $3 and a pie for $5. She pays with a $10 note. How much change does she get?",
+      "prefix": "$",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "She spends $3 + $5 = $8. Counting up from $8 to $10 is $2."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "Apples cost 40c each. How much do **3 apples** cost?",
+      "choices": [
+        "80c",
+        "$1.60",
+        "$1.00",
+        "$1.20"
+      ],
+      "answer": 3,
+      "explanation": "40c + 40c + 40c = 120c. 100c is $1, so 120c is $1.20."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "How many centimetres are in **2 metres**?",
+      "suffix": "cm",
+      "inputMode": "numeric",
+      "answer": [
+        "200"
+      ],
+      "explanation": "1 metre is 100 cm, so 2 metres is 100 + 100 = 200 cm."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A movie starts at 3:30 pm. It goes for **1 hour and 45 minutes**. What time does it end?",
+      "choices": [
+        "4:15 pm",
+        "5:15 pm",
+        "5:45 pm",
+        "4:45 pm"
+      ],
+      "answer": 1,
+      "explanation": "1 hour after 3:30 is 4:30. 30 more minutes is 5:00, and 15 more is 5:15 pm."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Which is **heavier**: 1 kilogram of feathers or 900 grams of rocks?",
+      "choices": [
+        "900 grams of rocks",
+        "1 kilogram of feathers",
+        "They weigh the same",
+        "You can't tell"
+      ],
+      "answer": 1,
+      "explanation": "1 kilogram is 1000 grams, which is more than 900 grams. Feathers are light, but there are lots of them!"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "Which set of coins makes **exactly $1**?",
+      "choices": [
+        "50c, 20c, 20c, 5c",
+        "20c, 20c, 20c, 20c",
+        "50c, 20c, 20c, 10c",
+        "50c, 50c, 5c"
+      ],
+      "answer": 2,
+      "explanation": "50c + 20c + 20c + 10c = 100c, which is $1. The others make 95c, 80c and $1.05."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "A ribbon is **1 metre** long. Ruby cuts off 35 cm. How long is the piece that is left?",
+      "suffix": "cm",
+      "inputMode": "numeric",
+      "answer": [
+        "65"
+      ],
+      "explanation": "1 metre is 100 cm. 100 − 35 = 65 cm."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "Pens cost $2 each. Kai has $15. What is the **most** pens he can buy?",
+      "choices": [
+        "8",
+        "5",
+        "13",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "7 pens cost $14, and 8 pens would cost $16, which is too much. So he can buy 7."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "How many minutes are in **1/4 of an hour**?",
+      "suffix": "minutes",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "An hour is 60 minutes. Share 60 into 4 equal parts: each part is 15 minutes."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A hall has 5 rows of chairs with 4 chairs in each row. 6 chairs are empty. How many chairs have someone sitting on them?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "5 rows of 4 is 20 chairs. 20 − 6 = 14 chairs have someone on them."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number is **100 more** than the number that is **1 less** than 400?",
+      "choices": [
+        "501",
+        "499",
+        "509",
+        "490"
+      ],
+      "answer": 1,
+      "explanation": "First, 1 less than 400 is 399. Then 100 more than 399 is 499."
+    }
+  ]
+}

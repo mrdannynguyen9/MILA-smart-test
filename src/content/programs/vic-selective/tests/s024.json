@@ -1,0 +1,244 @@
+{
+  "id": "s024",
+  "programId": "vic-selective",
+  "order": 24,
+  "section": "quant",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Grid Puzzles",
+  "blurb": "Find the rule hiding in the grid and fill the gap!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Shape grids (matrices)",
+    "body": "In a shape grid, the rows and columns follow a rule.\n\n1. Look **across** a full row. What changes?\n2. Look **down** a full column. What changes?\n3. Use both rules to build the missing shape.\n\n**Example:** Top row: big circle, small circle. Bottom row: big square, ?\n\n**Answer:** small square, because each row goes from big to small, and the bottom row is squares."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which shape is missing from the grid?",
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='160' height='160' fill='#FFFFFF'/><circle cx='44' cy='44' r='24' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='44' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='22.8,102.8 65.2,102.8 65.2,145.2 22.8,145.2' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='84' y='84' width='80' height='80' fill='#EEF3FF'/><text x='124' y='136.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='164' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='164' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "The top row goes red then blue. The bottom row is squares, so the missing one is a blue square.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='30' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which shape is missing from the grid?",
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='160' height='160' fill='#FFFFFF'/><polygon points='44,13.6 75.1,67.5 12.9,67.5' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='124,29.5 138.9,55.2 109.1,55.2' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,91.7 52.4,114.6 76.8,115.5 57.6,130.6 64.3,154.1 44,140.6 23.7,154.1 30.4,130.6 11.2,115.5 35.6,114.6' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='84' y='84' width='80' height='80' fill='#EEF3FF'/><text x='124' y='136.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='164' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='164' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "In each row the shape goes from big to small. So the missing one is a small purple star.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,30.7 55,44.4 69.6,44.9 58.2,54 62.1,68 50,59.9 37.9,68 41.8,54 30.4,44.9 45,44.4' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,9.6 60.5,38.2 91,39.4 67.1,58.3 75.3,87.6 50,70.7 24.7,87.6 32.9,58.3 9,39.4 39.5,38.2' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,31.9 68.6,64 31.4,64' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,30.7 55,44.4 69.6,44.9 58.2,54 62.1,68 50,59.9 37.9,68 41.8,54 30.4,44.9 45,44.4' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which arrow is missing from the grid?",
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='160' height='160' fill='#FFFFFF'/><polygon points='44,14 68,42.5 53.6,42.5 53.6,74 34.4,74 34.4,42.5 20,42.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 44 44)'/><polygon points='124,14 148,42.5 133.6,42.5 133.6,74 114.4,74 114.4,42.5 100,42.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 124 44)'/><polygon points='44,94 68,122.5 53.6,122.5 53.6,154 34.4,154 34.4,122.5 20,122.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 44 124)'/><rect x='84' y='84' width='80' height='80' fill='#EEF3FF'/><text x='124' y='136.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='164' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='164' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "In the top row the arrow flips to point the opposite way. Right flips to left.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 50 50)'/></svg>"
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which box is missing from the grid?",
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='160' height='160' fill='#FFFFFF'/><circle cx='44' cy='44' r='12.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='110.4' cy='44' r='7.3' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='137.6' cy='44' r='7.3' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='32.7,112.7 55.3,112.7 55.3,135.3 32.7,135.3' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='84' y='84' width='80' height='80' fill='#EEF3FF'/><text x='124' y='136.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='164' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='164' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Each row goes from 1 shape to 2 shapes. So the bottom row needs 2 red squares.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='35.9,35.9 64.1,35.9 64.1,64.1 35.9,64.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='24.9,28.4 41.1,28.4 41.1,44.6 24.9,44.6' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='58.9,28.4 75.1,28.4 75.1,44.6 58.9,44.6' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='41.9,55.4 58.1,55.4 58.1,71.6 41.9,71.6' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='24.9,41.9 41.1,41.9 41.1,58.1 24.9,58.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='58.9,41.9 75.1,41.9 75.1,58.1 58.9,58.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='33' cy='50' r='9.2' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='67' cy='50' r='9.2' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Each row and each column has one circle, one square and one triangle. Which shape is missing?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='102.8,22.8 145.2,22.8 145.2,65.2 102.8,65.2' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='204,17.6 231,64.4 177,64.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,97.6 71,144.4 17,144.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='124' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='182.8,102.8 225.2,102.8 225.2,145.2 182.8,145.2' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='22.8,182.8 65.2,182.8 65.2,225.2 22.8,225.2' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='124,177.6 151,224.4 97,224.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='216.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "The bottom row has a square and a triangle, so it needs a circle. The last column agrees.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='30' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,14.9 59.2,39.8 85.7,40.8 64.8,57.2 72,82.7 50,68 28,82.7 35.2,57.2 14.3,40.8 40.8,39.8' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which shape is missing from the grid?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='24' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='44' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='204' cy='44' r='24' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='22.8,102.8 65.2,102.8 65.2,145.2 22.8,145.2' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='102.8,102.8 145.2,102.8 145.2,145.2 102.8,145.2' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='182.8,102.8 225.2,102.8 225.2,145.2 182.8,145.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,177.6 71,224.4 17,224.4' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='124,177.6 151,224.4 97,224.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='216.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Each row keeps the same shape, and each column keeps the same colour. Bottom row, green column: a green triangle.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which box is missing from the grid?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='12.8' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='110.4' cy='44' r='7.3' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='137.6' cy='44' r='7.3' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='190.4' cy='33.2' r='7.3' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='217.6' cy='33.2' r='7.3' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='204' cy='54.8' r='7.3' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='23.9,117.5 36.9,117.5 36.9,130.5 23.9,130.5' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='51.1,117.5 64.1,117.5 64.1,130.5 51.1,130.5' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='103.9,106.7 116.9,106.7 116.9,119.7 103.9,119.7' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='131.1,106.7 144.1,106.7 144.1,119.7 131.1,119.7' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='117.5,128.3 130.5,128.3 130.5,141.3 117.5,141.3' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='183.9,106.7 196.9,106.7 196.9,119.7 183.9,119.7' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='211.1,106.7 224.1,106.7 224.1,119.7 211.1,119.7' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='183.9,128.3 196.9,128.3 196.9,141.3 183.9,141.3' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='211.1,128.3 224.1,128.3 224.1,141.3 211.1,141.3' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='30.4,185.1 38.7,199.4 22.1,199.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='57.6,185.1 65.9,199.4 49.3,199.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,206.7 52.3,221 35.7,221' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='110.4,185.1 118.7,199.4 102.1,199.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='137.6,185.1 145.9,199.4 129.3,199.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='110.4,206.7 118.7,221 102.1,221' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='137.6,206.7 145.9,221 129.3,221' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='216.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "In each row there is one more shape each time. The bottom row goes 3, 4, so next is 5 blue triangles.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='33,26.4 43.3,44.3 22.7,44.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,26.4 77.3,44.3 56.7,44.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='33,53.4 43.3,71.3 22.7,71.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,53.4 77.3,71.3 56.7,71.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='33,13.4 43.2,31 22.8,31' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,13.4 77.2,31 56.8,31' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='33,40 43.2,57.7 22.8,57.7' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,40 77.2,57.7 56.8,57.7' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,66.7 60.2,84.4 39.8,84.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='33,13.4 43.2,31 22.8,31' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,13.4 77.2,31 56.8,31' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='33,40 43.2,57.7 22.8,57.7' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,40 77.2,57.7 56.8,57.7' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='33,66.7 43.2,84.4 22.8,84.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='67,66.7 77.2,84.4 56.8,84.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='25,15.3 41,15.3 41,31.3 25,31.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='59,15.3 75,15.3 75,31.3 59,31.3' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='25,42 41,42 41,58 25,58' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='59,42 75,42 75,58 59,58' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='42,68.7 58,68.7 58,84.7 42,84.7' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Every row and every column has each shape once **and** each colour once. Which shape is missing?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='24' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='102.8,22.8 145.2,22.8 145.2,65.2 102.8,65.2' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='204,17.6 231,64.4 177,64.4' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='22.8,102.8 65.2,102.8 65.2,145.2 22.8,145.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='124,97.6 151,144.4 97,144.4' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='204' cy='124' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,177.6 71,224.4 17,224.4' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='204' r='24' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='216.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "explanation": "The bottom row has a triangle and a circle, so it needs a square. It has blue and green, so it needs red.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,17 83.8,75.5 16.2,75.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='23.5,23.5 76.5,23.5 76.5,76.5 23.5,76.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='30' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which arrow is missing from the grid?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><polygon points='44,14 68,42.5 53.6,42.5 53.6,74 34.4,74 34.4,42.5 20,42.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 44 44)'/><polygon points='124,14 148,42.5 133.6,42.5 133.6,74 114.4,74 114.4,42.5 100,42.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 124 44)'/><polygon points='204,14 228,42.5 213.6,42.5 213.6,74 194.4,74 194.4,42.5 180,42.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 204 44)'/><polygon points='44,94 68,122.5 53.6,122.5 53.6,154 34.4,154 34.4,122.5 20,122.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 44 124)'/><polygon points='124,94 148,122.5 133.6,122.5 133.6,154 114.4,154 114.4,122.5 100,122.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 124 124)'/><polygon points='204,94 228,122.5 213.6,122.5 213.6,154 194.4,154 194.4,122.5 180,122.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 204 124)'/><polygon points='44,174 68,202.5 53.6,202.5 53.6,234 34.4,234 34.4,202.5 20,202.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 44 204)'/><polygon points='124,174 148,202.5 133.6,202.5 133.6,234 114.4,234 114.4,202.5 100,202.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 124 204)'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='216.8' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Across each row the arrow makes a quarter turn clockwise. Down, left, so next it points up.",
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12.5 80,48.1 62,48.1 62,87.5 38,87.5 38,48.1 20,48.1' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 50 50)'/></svg>"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "quant.balance",
+      "prompt": "The scale is balanced. Both circles are worth the same. What is one circle worth?",
+      "image": "<svg viewBox='0 0 360 126' xmlns='http://www.w3.org/2000/svg'><polygon points='180,64 150,118 210,118' fill='#9AA3AE' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='20' y='56' width='320' height='9' rx='4' fill='#7D8590' stroke='#2B2D42' stroke-width='2'/><circle cx='50' cy='32' r='17' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='100' cy='32' r='17' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='128' y='10' width='44' height='44' rx='6' fill='#FCE7C8' stroke='#2B2D42' stroke-width='2.5'/><text x='150' y='39.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='238' y='10' width='44' height='44' rx='6' fill='#FCE7C8' stroke='#2B2D42' stroke-width='2.5'/><text x='260' y='39.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>11</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Take the 3 away from both sides: two circles make 8. So one circle is 4."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each brick is the two bricks under it added together. What is the missing number?",
+      "image": "<svg viewBox='0 0 204 138' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='6' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='34.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>20</text><rect x='38' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='70' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>11</text><rect x='102' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='6' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='70' y='90' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='134' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='166' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "The 11 sits on 5 and the missing brick. 5 + ? = 11, so it is 6."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**100, 93, 86, 79, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "72"
+      ],
+      "explanation": "The numbers go down by 7 each time. 79 − 7 = 72."
+    }
+  ]
+}

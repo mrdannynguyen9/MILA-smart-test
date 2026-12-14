@@ -3,6 +3,7 @@ import { useReadyData } from '../data/AppData'
 import { content, sectionOf } from '../content'
 import { canStart, inProgressAttempt, mainAttempt } from '../logic/schedule'
 import { stars } from '../components/Results'
+import { startsOn } from '../logic/plan'
 
 /** Every test, in order: finished ones show their score, future ones are locked. */
 export function AllTests() {
@@ -16,7 +17,7 @@ export function AllTests() {
       </header>
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
-        if (!p) return null
+        if (!p || startsOn(child, pid)) return null
         return (
           <section key={pid}>
             <h2>{p.title}</h2>
@@ -24,7 +25,7 @@ export function AllTests() {
               {content.testsByProgram[pid].map((t) => {
                 const s = sectionOf(pid, t.section)!
                 const done = mainAttempt(attempts, pid, t.id)
-                const open = canStart(pid, t.id, attempts, settings)
+                const open = canStart(pid, t.id, attempts, settings, child)
                 const going = inProgressAttempt(attempts, pid, t.id)
                 const locked = !done && !open
                 const onClick = done ? () => nav(`/review/${done.id}`) : open ? () => nav(`/do/${pid}/${t.id}`) : undefined

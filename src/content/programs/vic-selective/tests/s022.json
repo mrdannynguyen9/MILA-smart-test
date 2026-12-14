@@ -1,0 +1,185 @@
+{
+  "id": "s022",
+  "programId": "vic-selective",
+  "order": 22,
+  "stage": "y3",
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Graphs and Chances",
+  "blurb": "Read graphs like a detective and decide how likely things are!",
+  "timeLimitMin": 15,
+  "intro": {
+    "title": "Graphs and chance",
+    "body": "**1. Read the title and the key first.** In a picture graph, one picture can stand for more than one thing.\n\n**2. Count the pictures, then use the key.** Half a picture is half the key number.\n\n**3. Chance words:** impossible, unlikely, even chance, likely, certain. Count how many ways each thing can happen.\n\n**Example:** The key says each picture = 2 children. Cats has 4 pictures. How many children chose cats?\n**Answer:** 8, because 4 lots of 2 is 8."
+  },
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Look at the picture graph. How many children chose **banana**?",
+      "image": "<svg viewBox='0 0 370 238' xmlns='http://www.w3.org/2000/svg'><text x='185' y='22' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Our favourite fruit</text><line x1='10' y1='96' x2='360' y2='96' stroke='#C9CED6' stroke-width='1'/><text x='15' y='73' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Apple</text><circle cx='147' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='142' x2='360' y2='142' stroke='#C9CED6' stroke-width='1'/><text x='15' y='119' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Banana</text><circle cx='147' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='188' x2='360' y2='188' stroke='#C9CED6' stroke-width='1'/><text x='15' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Orange</text><circle cx='147' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='315' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='50' x2='360' y2='50' stroke='#C9CED6' stroke-width='1'/><circle cx='115' cy='213' r='12' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><text x='135' y='213' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>= 2 children</text></svg>",
+      "choices": [
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Banana has 3 pictures and each picture is 2 children. 3 lots of 2 is 6."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "How many **more** children chose orange than apple?",
+      "image": "<svg viewBox='0 0 370 238' xmlns='http://www.w3.org/2000/svg'><text x='185' y='22' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Our favourite fruit</text><line x1='10' y1='96' x2='360' y2='96' stroke='#C9CED6' stroke-width='1'/><text x='15' y='73' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Apple</text><circle cx='147' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='73' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='142' x2='360' y2='142' stroke='#C9CED6' stroke-width='1'/><text x='15' y='119' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Banana</text><circle cx='147' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='119' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='188' x2='360' y2='188' stroke='#C9CED6' stroke-width='1'/><text x='15' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Orange</text><circle cx='147' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><circle cx='315' cy='165' r='17' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='50' x2='360' y2='50' stroke='#C9CED6' stroke-width='1'/><circle cx='115' cy='213' r='12' fill='#F5A524' stroke='#2B2D42' stroke-width='2'/><text x='135' y='213' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>= 2 children</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Orange is 5 × 2 = 10 children. Apple is 4 × 2 = 8 children. 10 − 8 = 2."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "Every child in 3B has exactly one pet. How many children in 3B have a pet?",
+      "image": "<svg viewBox='0 0 340 230' xmlns='http://www.w3.org/2000/svg'><text x='170' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Pets in 3B</text><rect x='20' y='40' width='300' height='36' fill='#DCE7FD'/><text x='105' y='58' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Pet</text><text x='255' y='58' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Children</text><text x='105' y='94' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Dog</text><text x='255' y='94' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>7</text><text x='105' y='130' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Cat</text><text x='255' y='130' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>5</text><text x='105' y='166' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Fish</text><text x='255' y='166' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>3</text><text x='105' y='202' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Bird</text><text x='255' y='202' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>2</text><line x1='20' y1='40' x2='320' y2='40' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='76' x2='320' y2='76' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='112' x2='320' y2='112' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='148' x2='320' y2='148' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='184' x2='320' y2='184' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='220' x2='320' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='40' x2='20' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='190' y1='40' x2='190' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='320' y1='40' x2='320' y2='220' stroke='#2B2D42' stroke-width='1.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "Add all the numbers: 7 + 5 + 3 + 2 = 17."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "This spinner has 4 equal parts. Which word best describes the chance of landing on **blue**?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M 100 100 L 100 10 A 90 90 0 0 1 190 100 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='139.5' y='60.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 100 100 L 190 100 A 90 90 0 0 1 100 190 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='139.5' y='139.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 100 100 L 100 190 A 90 90 0 0 1 10 100 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='60.5' y='139.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><path d='M 100 100 L 10 100 A 90 90 0 0 1 100 10 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='60.5' y='60.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><line x1='100' y1='100' x2='100' y2='62.2' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='100' cy='100' r='6' fill='#2B2D42'/></svg>",
+      "choices": [
+        "impossible",
+        "unlikely",
+        "likely",
+        "certain"
+      ],
+      "answer": 1,
+      "explanation": "Only 1 of the 4 parts is blue and 3 are red, so blue is unlikely."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Sam takes one marble from this bag without looking. Taking a **green** marble is…",
+      "image": "<svg viewBox='0 0 240 230' xmlns='http://www.w3.org/2000/svg'><path d='M 50 60 Q 30 210 120 215 Q 210 210 190 60 Z' fill='#F4E1C1' stroke='#2B2D42' stroke-width='3'/><path d='M 50 60 Q 120 40 190 60' fill='none' stroke='#2B2D42' stroke-width='3'/><circle cx='63' cy='154' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='101' cy='154' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='139' cy='154' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='177' cy='154' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='101' cy='190' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='139' cy='190' r='16' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "choices": [
+        "impossible",
+        "unlikely",
+        "even chance",
+        "certain"
+      ],
+      "answer": 3,
+      "explanation": "Every marble in the bag is green, so Sam must get a green one. That is certain."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "On which day were the **most** books read?",
+      "image": "<svg viewBox='0 0 456 290' xmlns='http://www.w3.org/2000/svg'><text x='228' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Books read this week</text><line x1='60' y1='240' x2='436' y2='240' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='240' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>0</text><line x1='60' y1='220' x2='436' y2='220' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='200' x2='436' y2='200' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='200' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>2</text><line x1='60' y1='180' x2='436' y2='180' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='160' x2='436' y2='160' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='160' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>4</text><line x1='60' y1='140' x2='436' y2='140' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='120' x2='436' y2='120' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='120' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>6</text><line x1='60' y1='100' x2='436' y2='100' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='80' x2='436' y2='80' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='80' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>8</text><line x1='60' y1='60' x2='436' y2='60' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='40' x2='436' y2='40' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='40' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>10</text><rect x='86' y='160' width='44' height='80' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='108' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Mon</text><rect x='156' y='120' width='44' height='120' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='178' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Tue</text><rect x='226' y='180' width='44' height='60' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='248' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Wed</text><rect x='296' y='80' width='44' height='160' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='318' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Thu</text><rect x='366' y='140' width='44' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='388' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Fri</text><line x1='60' y1='40' x2='60' y2='240' stroke='#2B2D42' stroke-width='2'/><line x1='60' y1='240' x2='436' y2='240' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "choices": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Friday"
+      ],
+      "answer": 2,
+      "explanation": "The tallest bar is Thursday, at 8 books."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "How many books were read on **Monday and Wednesday together**?",
+      "image": "<svg viewBox='0 0 456 290' xmlns='http://www.w3.org/2000/svg'><text x='228' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Books read this week</text><line x1='60' y1='240' x2='436' y2='240' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='240' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>0</text><line x1='60' y1='220' x2='436' y2='220' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='200' x2='436' y2='200' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='200' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>2</text><line x1='60' y1='180' x2='436' y2='180' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='160' x2='436' y2='160' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='160' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>4</text><line x1='60' y1='140' x2='436' y2='140' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='120' x2='436' y2='120' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='120' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>6</text><line x1='60' y1='100' x2='436' y2='100' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='80' x2='436' y2='80' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='80' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>8</text><line x1='60' y1='60' x2='436' y2='60' stroke='#E2E5EA' stroke-width='1'/><line x1='60' y1='40' x2='436' y2='40' stroke='#AEB5BF' stroke-width='1'/><text x='52' y='40' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>10</text><rect x='86' y='160' width='44' height='80' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='108' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Mon</text><rect x='156' y='120' width='44' height='120' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='178' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Tue</text><rect x='226' y='180' width='44' height='60' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='248' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Wed</text><rect x='296' y='80' width='44' height='160' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='318' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Thu</text><rect x='366' y='140' width='44' height='100' fill='#3B6FF0' stroke='#2B2D42' stroke-width='1.5'/><text x='388' y='260' font-family='sans-serif' font-size='15' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Fri</text><line x1='60' y1='40' x2='60' y2='240' stroke='#2B2D42' stroke-width='2'/><line x1='60' y1='240' x2='436' y2='240' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Monday is 4 and Wednesday is 3. 4 + 3 = 7."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Mia wins if the spinner lands on red. Ben wins if it lands on blue. Which spinner makes the game **fair**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><path d='M 80 80 L 80 10 A 70 70 0 0 1 150 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 150 80 A 70 70 0 0 1 80 150 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 80 150 A 70 70 0 0 1 10 80 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><path d='M 80 80 L 10 80 A 70 70 0 0 1 80 10 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><line x1='80' y1='80' x2='80' y2='50.6' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='80' cy='80' r='6' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><path d='M 80 80 L 80 10 A 70 70 0 0 1 150 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 150 80 A 70 70 0 0 1 80 150 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><path d='M 80 80 L 80 150 A 70 70 0 0 1 10 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 10 80 A 70 70 0 0 1 80 10 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><line x1='80' y1='80' x2='80' y2='50.6' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='80' cy='80' r='6' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><path d='M 80 80 L 80 10 A 70 70 0 0 1 150 80 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><path d='M 80 80 L 150 80 A 70 70 0 0 1 80 150 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><path d='M 80 80 L 80 150 A 70 70 0 0 1 10 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 10 80 A 70 70 0 0 1 80 10 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><line x1='80' y1='80' x2='80' y2='50.6' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='80' cy='80' r='6' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><path d='M 80 80 L 80 10 A 70 70 0 0 1 150 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 150 80 A 70 70 0 0 1 80 150 Z' fill='#F5D90A' stroke='#2B2D42' stroke-width='2'/><text x='110.7' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>yellow</text><path d='M 80 80 L 80 150 A 70 70 0 0 1 10 80 Z' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='110.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>red</text><path d='M 80 80 L 10 80 A 70 70 0 0 1 80 10 Z' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><text x='49.3' y='49.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>blue</text><line x1='80' y1='80' x2='80' y2='50.6' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='80' cy='80' r='6' fill='#2B2D42'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A game is fair when both players have the same chance. Spinner B has 2 red parts and 2 blue parts."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "Some children were asked their favourite colour. How many children were asked **altogether**?",
+      "image": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg'><text x='180' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Favourite colour</text><rect x='20' y='40' width='320' height='50' fill='none' stroke='#2B2D42' stroke-width='1.5'/><line x1='120' y1='40' x2='120' y2='90' stroke='#2B2D42' stroke-width='1.5'/><text x='32' y='65' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Red</text><line x1='138' y1='51' x2='138' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='148' y1='51' x2='148' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='158' y1='51' x2='158' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='168' y1='51' x2='168' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='132' y1='75' x2='174' y2='55' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='200' y1='51' x2='200' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='210' y1='51' x2='210' y2='79' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><rect x='20' y='90' width='320' height='50' fill='none' stroke='#2B2D42' stroke-width='1.5'/><line x1='120' y1='90' x2='120' y2='140' stroke='#2B2D42' stroke-width='1.5'/><text x='32' y='115' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Blue</text><line x1='138' y1='101' x2='138' y2='129' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='148' y1='101' x2='148' y2='129' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='158' y1='101' x2='158' y2='129' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='168' y1='101' x2='168' y2='129' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><rect x='20' y='140' width='320' height='50' fill='none' stroke='#2B2D42' stroke-width='1.5'/><line x1='120' y1='140' x2='120' y2='190' stroke='#2B2D42' stroke-width='1.5'/><text x='32' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Green</text><line x1='138' y1='151' x2='138' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='148' y1='151' x2='148' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='158' y1='151' x2='158' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='168' y1='151' x2='168' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='132' y1='175' x2='174' y2='155' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='200' y1='151' x2='200' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='210' y1='151' x2='210' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='220' y1='151' x2='220' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='230' y1='151' x2='230' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='194' y1='175' x2='236' y2='155' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/><line x1='262' y1='151' x2='262' y2='179' stroke='#2B2D42' stroke-width='3' stroke-linecap='round'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "22"
+      ],
+      "explanation": "Each bundle of 5 is a crossed group. Red is 7, blue is 4, green is 11. 7 + 4 + 11 = 22."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "Each whole circle = 2 children, so half a circle = 1 child. How many children voted **altogether**?",
+      "image": "<svg viewBox='0 0 370 238' xmlns='http://www.w3.org/2000/svg'><text x='185' y='22' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Favourite sport</text><line x1='10' y1='96' x2='360' y2='96' stroke='#C9CED6' stroke-width='1'/><text x='15' y='73' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Soccer</text><circle cx='147' cy='73' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='73' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='73' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='273' cy='73' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><path d='M 315 56 A 17 17 0 0 0 315 90 Z' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='142' x2='360' y2='142' stroke='#C9CED6' stroke-width='1'/><text x='15' y='119' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Netball</text><circle cx='147' cy='119' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='119' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='231' cy='119' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='188' x2='360' y2='188' stroke='#C9CED6' stroke-width='1'/><text x='15' y='165' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>Cricket</text><circle cx='147' cy='165' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><circle cx='189' cy='165' r='17' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><path d='M 231 148 A 17 17 0 0 0 231 182 Z' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><line x1='10' y1='50' x2='360' y2='50' stroke='#C9CED6' stroke-width='1'/><circle cx='115' cy='213' r='12' fill='#30A46C' stroke='#2B2D42' stroke-width='2'/><text x='135' y='213' font-family='sans-serif' font-size='17' fill='#2B2D42' dominant-baseline='middle'>= 2 children</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "Soccer 9, netball 6, cricket 5. 9 + 6 + 5 = 20."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Zoe takes one marble from this bag without looking. Which sentence is **true**?",
+      "image": "<svg viewBox='0 0 240 230' xmlns='http://www.w3.org/2000/svg'><path d='M 50 60 Q 30 210 120 215 Q 210 210 190 60 Z' fill='#F4E1C1' stroke='#2B2D42' stroke-width='3'/><path d='M 50 60 Q 120 40 190 60' fill='none' stroke='#2B2D42' stroke-width='3'/><circle cx='63' cy='118' r='16' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='101' cy='118' r='16' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='139' cy='118' r='16' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='177' cy='118' r='16' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='63' cy='154' r='16' fill='#E5484D' stroke='#2B2D42' stroke-width='2'/><circle cx='101' cy='154' r='16' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><circle cx='139' cy='154' r='16' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><circle cx='177' cy='154' r='16' fill='#3B82F6' stroke='#2B2D42' stroke-width='2'/><circle cx='120' cy='190' r='16' fill='#F5D90A' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "choices": [
+        "Red is more likely than blue.",
+        "Red and blue are equally likely.",
+        "Yellow is impossible.",
+        "Blue is the most likely."
+      ],
+      "answer": 0,
+      "explanation": "There are 5 red, 3 blue and 1 yellow. Red has the most, so red is more likely than blue."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "All **25** children in 3C voted once. One number is missing from the table. How many children voted for **pasta**?",
+      "image": "<svg viewBox='0 0 340 230' xmlns='http://www.w3.org/2000/svg'><text x='170' y='20' font-family='sans-serif' font-size='18' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Lunch vote in 3C</text><rect x='20' y='40' width='300' height='36' fill='#DCE7FD'/><text x='105' y='58' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Food</text><text x='255' y='58' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Votes</text><text x='105' y='94' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Pizza</text><text x='255' y='94' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>9</text><text x='105' y='130' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Pasta</text><text x='255' y='130' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>?</text><text x='105' y='166' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Tacos</text><text x='255' y='166' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>5</text><text x='105' y='202' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Sushi</text><text x='255' y='202' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>4</text><line x1='20' y1='40' x2='320' y2='40' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='76' x2='320' y2='76' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='112' x2='320' y2='112' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='148' x2='320' y2='148' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='184' x2='320' y2='184' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='220' x2='320' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='40' x2='20' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='190' y1='40' x2='190' y2='220' stroke='#2B2D42' stroke-width='1.5'/><line x1='320' y1='40' x2='320' y2='220' stroke='#2B2D42' stroke-width='1.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "The others add to 9 + 5 + 4 = 18. 25 − 18 = 7 voted for pasta."
+    }
+  ]
+}

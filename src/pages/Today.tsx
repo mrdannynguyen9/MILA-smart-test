@@ -4,6 +4,7 @@ import { content, sectionOf } from '../content'
 import { canStart, inProgressAttempt, mainAttempt, streak, todayFor, type TodayState } from '../logic/schedule'
 import type { Test } from '../types'
 import { testKey } from '../logic/util'
+import { startsOn, yearName } from '../logic/plan'
 
 function greeting() {
   const h = new Date().getHours()
@@ -13,14 +14,15 @@ function greeting() {
 export function Today() {
   const { child, children, attempts, settings, deviceRole } = useReadyData()
   const days = streak(attempts)
-  const programs = child.activePrograms.map((id) => content.programById[id]).filter(Boolean)
+  // Programs whose start date hasn't come yet stay hidden from the child.
+  const programs = child.activePrograms.map((id) => content.programById[id]).filter((p) => p && !startsOn(child, p.id))
 
   // Bonus practice and retakes the parent allowed — shown under today's task.
   const extras: { test: Test; label: string }[] = []
   for (const p of programs) {
     for (const t of content.testsByProgram[p.id]) {
       if (t.bonus && !mainAttempt(attempts, p.id, t.id)) extras.push({ test: t, label: 'Bonus practice' })
-      else if (settings.retakesAllowed.includes(testKey(p.id, t.id)) && canStart(p.id, t.id, attempts, settings))
+      else if (settings.retakesAllowed.includes(testKey(p.id, t.id)) && canStart(p.id, t.id, attempts, settings, child))
         extras.push({ test: t, label: 'Try again' })
     }
   }
@@ -45,7 +47,7 @@ export function Today() {
 
       {programs.length === 0 && <p className="muted center">No tests turned on yet. Ask Mum or Dad!</p>}
       {programs.map((p) => (
-        <ProgramCard key={p.id} programId={p.id} state={todayFor(p.id, attempts, settings)} showTitle={programs.length > 1} />
+        <ProgramCard key={p.id} programId={p.id} state={todayFor(p.id, attempts, settings, child)} showTitle={programs.length > 1} />
       ))}
 
       {extras.map(({ test, label }) => (
@@ -74,7 +76,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
       <div className="today-card" style={{ ['--c' as string]: s.color }}>
         {title}
         <div className="day-label">
-          Day {state.dayNumber} of {state.total}
+          {p.ongoing ? `Day ${state.dayNumber}` : `Day ${state.dayNumber} of ${state.total}`}
         </div>
         <div className="section-label">
           <span className="section-icon">{s.icon}</span> {s.name}
@@ -116,6 +118,37 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
         <p className="blurb">No test today. Have fun!</p>
       </div>
     )
+  if (state.kind === 'more-coming')
+    return (
+      <div className="today-card done">
+        {title}
+        <div className="big-emoji">🎉</div>
+        <h1>You've done all of them so far!</h1>
+        <p className="blurb">New {p.shortTitle.toLowerCase()} practice is on its way. Great work!</p>
+        <Link className="big-btn" to="/tests">See all my tests</Link>
+      </div>
+    )
+  if (state.kind === 'wait-year') {
+    const started = attempts.some((a) => a.programId === programId)
+    const yr = yearName(p.stages?.find((x) => x.id === state.next.stage)?.yearLevel)
+    if (!started)
+      return (
+        <div className="today-card done">
+          {title}
+          <div className="big-emoji">🌱</div>
+          <h1>{p.shortTitle} practice starts in {yr}</h1>
+          <p className="blurb">Something to look forward to!</p>
+        </div>
+      )
+    return (
+      <div className="today-card done">
+        {title}
+        <div className="big-emoji">🏅</div>
+        <h1>You finished this year's {p.shortTitle.toLowerCase()} practice!</h1>
+        <p className="blurb">The next part starts when you're in {yr}.</p>
+      </div>
+    )
+  }
   if (state.kind === 'finished')
     return (
       <div className="today-card done">

@@ -1,0 +1,211 @@
+{
+  "id": "s008",
+  "programId": "vic-selective",
+  "order": 8,
+  "section": "reading",
+  "kind": "quiz",
+  "stage": "y3",
+  "title": "Feelings Detectives",
+  "blurb": "Find the clues that show how a character feels.",
+  "timeLimitMin": 20,
+  "intro": {
+    "title": "Finding feelings",
+    "body": "Writers don't always tell you how someone feels. They leave clues!\n\n**1.** Look at what the character **does**: shaking hands, a big grin, a slammed door.\n\n**2.** Look at what the character **says**, and how they say it.\n\n**3.** Ask yourself: how would I feel if that happened to me?\n\n**Example:** \"Jai stared at the floor and kicked a pebble. 'I didn't get picked,' he mumbled.\" How does Jai feel?\n\n**Answer:** disappointed. He stares at the floor, kicks a pebble and mumbles that he wasn't picked."
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Deep End",
+      "kind": "Story",
+      "body": "Zara stood at the edge of the pool, her toes curled over the cold tiles. Below her, the water looked darker than it ever had before.\n\n\"Ready?\" called Coach Lin from the other side.\n\nZara's mouth felt dry. She glanced back at the line of children behind her. Some were whispering. One boy was tapping his foot.\n\nShe thought about all the Saturday mornings she had practised in the shallow end, kicking and kicking until her legs ached. She took a deep breath, pinched her nose and jumped.\n\nFor a moment there was only cold and bubbles. Then her head popped up and her arms began to move, just the way she had practised. Stroke, stroke, breathe. When her fingers touched the far wall, she turned around, grinning so widely that she swallowed a mouthful of water.\n\nCoach Lin gave her a thumbs-up. \"Told you so,\" she said."
+    },
+    {
+      "id": "p2",
+      "title": "Hamish's Diary",
+      "kind": "Diary",
+      "body": "**Monday**\nMum and Dad brought my new baby sister home today. Her name is Isla. Everyone crowded around her and said \"Ooh!\" and \"Aww!\" Nobody even noticed my rocket drawing on the fridge. I went to my room and shut the door. Not loudly. Just enough.\n\n**Wednesday**\nIsla cried for most of the night. I put my pillow over my head. At breakfast, Dad's eyes were red and he poured orange juice on his cereal by mistake.\n\n**Saturday**\nSomething happened today. I was holding Isla on the couch (Mum was right next to me) and she grabbed my finger and would not let go. Her whole hand is smaller than a 50c coin. Then she fell asleep on me. I didn't move for an hour, even when my arm went numb.\n\nMaybe being a big brother isn't so bad."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How did Zara feel at the **start** of the story?",
+      "choices": [
+        "nervous",
+        "bored",
+        "angry",
+        "sleepy"
+      ],
+      "answer": 0,
+      "explanation": "Her mouth felt dry and the water looked darker than ever. Those are clues that she was nervous."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Which sentence shows that Zara had worked hard to get ready?",
+      "choices": [
+        "Below her, the water looked darker than it ever had before.",
+        "She glanced back at the line of children behind her.",
+        "She thought about all the Saturday mornings she had practised in the shallow end.",
+        "Coach Lin gave her a thumbs-up."
+      ],
+      "answer": 2,
+      "explanation": "Practising every Saturday until her legs ached shows hard work. The other sentences don't mention practice."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Her toes [[curled]] over the cold tiles.\"\n\nWhat did Zara's toes do?",
+      "choices": [
+        "They bent over the edge.",
+        "They slipped off the edge.",
+        "They pointed straight up.",
+        "They turned blue with cold."
+      ],
+      "answer": 0,
+      "explanation": "Curled means bent round, like a curl of hair. Her toes bent over the edge of the pool."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why was one boy in the line **most likely** tapping his foot?",
+      "choices": [
+        "He was dancing to some music.",
+        "He was impatient for Zara to hurry up.",
+        "He was counting the children in the line.",
+        "He had hurt his foot."
+      ],
+      "answer": 1,
+      "explanation": "He is waiting in a line behind Zara. Tapping your foot while you wait shows you want things to hurry up."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How did Zara feel when she touched the far wall?",
+      "choices": [
+        "tired and cross",
+        "scared and lonely",
+        "surprised and upset",
+        "proud and happy"
+      ],
+      "answer": 3,
+      "explanation": "She was \"grinning so widely\" that she swallowed water. A huge grin shows she was proud and happy."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Coach Lin says, \"Told you so.\" What had she **probably** told Zara before?",
+      "choices": [
+        "that the water would be cold",
+        "that Zara should stay in the shallow end",
+        "that Zara could do it",
+        "that the line was too long"
+      ],
+      "answer": 2,
+      "explanation": "\"Told you so\" means \"I said this would happen.\" Zara swam it, so Coach Lin had said she could do it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "How did Hamish feel on **Monday**?",
+      "choices": [
+        "excited",
+        "proud",
+        "left out",
+        "scared"
+      ],
+      "answer": 2,
+      "explanation": "Everyone crowded around Isla and nobody noticed his drawing. Then he went off to his room alone. He felt left out."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "\"I went to my room and shut the door. Not loudly. Just enough.\"\n\nWhat does \"Just enough\" tell us?",
+      "choices": [
+        "He wanted to slam the door as hard as he could.",
+        "He was happy and wanted to play quietly.",
+        "The door was too heavy to close all the way.",
+        "He wanted people to notice he was upset, without getting in trouble."
+      ],
+      "answer": 3,
+      "explanation": "Not loud, but \"just enough\" to be heard. He wanted someone to notice how he felt."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why did Dad pour orange juice on his cereal?",
+      "choices": [
+        "He likes orange juice on his cereal.",
+        "He was in a rush to get to work.",
+        "Hamish asked him to do it.",
+        "He was very tired after a night of crying."
+      ],
+      "answer": 3,
+      "explanation": "Isla cried most of the night and Dad's eyes were red. Tired people make silly mistakes."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"I didn't move for an hour, even when my arm went [[numb]].\"\n\nWhat does **numb** mean?",
+      "choices": [
+        "very strong",
+        "sore from a bite",
+        "unable to feel anything",
+        "red and hot"
+      ],
+      "answer": 2,
+      "explanation": "If you keep still for a long time with weight on your arm, it stops feeling things. That is numb."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why didn't Hamish move for an hour?",
+      "choices": [
+        "He didn't want to wake Isla up.",
+        "Mum told him he had to sit still.",
+        "He had fallen asleep as well.",
+        "His arm was stuck in the couch."
+      ],
+      "answer": 0,
+      "explanation": "Isla fell asleep on him. He stayed still so he would not wake her, even though his arm went numb."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "How do Hamish's feelings about Isla **change** across the diary?",
+      "choices": [
+        "He starts off loving her, but ends up cross.",
+        "He starts off scared, but ends up bored.",
+        "He starts off feeling left out, but begins to love her.",
+        "His feelings stay the same all week."
+      ],
+      "answer": 2,
+      "explanation": "On Monday he shuts himself away. By Saturday he holds her and says being a big brother \"isn't so bad\"."
+    }
+  ]
+}
