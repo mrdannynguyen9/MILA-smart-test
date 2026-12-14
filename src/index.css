@@ -343,3 +343,15 @@ button.cal-day:disabled { color: inherit; }
 .who-card { display: grid; gap: 8px; justify-items: center; min-width: 160px; padding: 24px; border: 2px solid var(--line); border-radius: 20px; background: var(--surface); font-size: 1.2rem; }
 .who-card .avatar-big { font-size: 3.5rem; }
 .mark-total { text-align: right; margin: 8px 0 16px; }
+
+/* Sign-in screen: centred card */
+.sign-in { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; }
+.sign-in-card { width: 100%; max-width: 420px; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 28px; padding: 40px 32px 32px; box-shadow: 0 12px 40px rgba(30, 50, 120, 0.1); box-sizing: border-box; }
+.sign-in-icon { display: block; margin: 0 auto 16px; border-radius: 22px; box-shadow: 0 6px 18px rgba(42, 79, 208, 0.3); }
+.sign-in-card h1 { margin: 0; font-size: 2rem; }
+.sign-in-sub { margin: 4px 0 28px; color: var(--ink-2); }
+.google-btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; width: 100%; padding: 14px 20px; border-radius: 14px; border: 1px solid var(--line); background: #fff; font-size: 1.05rem; font-weight: 600; color: #1f1f1f; cursor: pointer; }
+.google-btn:hover:not(:disabled) { background: #f7f8fa; }
+.google-btn:disabled { opacity: 0.6; }
+.google-btn svg { width: 22px; height: 22px; }
+.sign-in-note { margin: 24px 0 0; font-size: 0.9rem; color: var(--ink-2); line-height: 1.45; }
