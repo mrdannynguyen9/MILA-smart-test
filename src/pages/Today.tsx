@@ -72,9 +72,9 @@ export function Today() {
 
 function ProgramCard({ programId, state, showTitle }: { programId: string; state: TodayState; showTitle: boolean }) {
   const nav = useNavigate()
-  const { attempts, child } = useReadyData()
+  const { attempts, child, settings } = useReadyData()
   const p = content.programById[programId]
-  const left = countdown(child, p)
+  const left = settings.showCountdown ? countdown(child, p) : undefined
   const dateLine = (
     <p className="date-line">
       Today is {fmtLongDay()}

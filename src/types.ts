@@ -257,6 +257,8 @@ export interface Child {
 /** Settings that belong to one child. */
 export interface ChildPrefs {
   timerOn: boolean
+  /** Show "about N days until your Year 3 NAPLAN test" on the Today screen (off unless turned on). */
+  showCountdown?: boolean
   paused: boolean
   /** "programId/testId" keys the parent unlocked early. */
   earlyUnlocks: string[]

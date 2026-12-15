@@ -39,6 +39,12 @@ export function ParentSettings() {
         <h3>{child.name}'s daily tests</h3>
         <Toggle on={!settings.paused} label="Daily tests are on" sub="Turn off for holidays or sick days. Today's screen will say “Day off!”." onChange={(v) => saveSettings({ ...settings, paused: !v })} />
         <Toggle on={settings.timerOn} label="Show the timer" sub="The timer is a guide only; tests never stop by themselves." onChange={(v) => saveSettings({ ...settings, timerOn: v })} />
+        <Toggle
+          on={!!settings.showCountdown}
+          label="Show the countdown to the test"
+          sub={`Adds a line to ${child.name}'s Today screen, e.g. “about 85 days until your Year 3 NAPLAN test”.`}
+          onChange={(v) => saveSettings({ ...settings, showCountdown: v })}
+        />
       </section>
 
       <section className="panel">

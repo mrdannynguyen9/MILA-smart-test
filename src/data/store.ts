@@ -30,6 +30,7 @@ export interface Store {
 
 export const defaultPrefs = (): ChildPrefs => ({
   timerOn: true,
+  showCountdown: false,
   paused: false,
   earlyUnlocks: [],
   retakesAllowed: [],
