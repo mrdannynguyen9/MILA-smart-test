@@ -1,0 +1,265 @@
+{
+  "id": "day61",
+  "programId": "naplan-y3",
+  "order": 61,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Camping Trip Maths",
+  "blurb": "Pitch the tent and light the lanterns! Today’s maths goes camping in the bush.",
+  "timeLimitMin": 25,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **between 3098 and 3105**?",
+      "choices": [
+        "3109",
+        "3089",
+        "3100",
+        "3015"
+      ],
+      "answer": 2,
+      "explanation": "3100 is bigger than 3098 and smaller than 3105. 3109 is too big, and 3089 and 3015 are too small."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "What is **75 + 68 + 25**?",
+      "inputMode": "numeric",
+      "answer": [
+        "168"
+      ],
+      "explanation": "Add the easy pair first: 75 + 25 = 100. Then 100 + 68 = 168."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "Tent pegs come in packs of **5**. Dad needs **32** pegs. How many packs must he buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "6 packs give only 30 pegs, which is not enough. 7 packs give 35 pegs, so he must buy 7 packs."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Here are the marshmallows for the campfire. What fraction of them are **pink**?",
+      "image": "<svg viewBox='0 0 250 176' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='76' y='20' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='132' y='20' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='188' y='20' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='20' y='70' width='42' height='36' rx='12' fill='#F9A8D4' stroke='#1F2937' stroke-width='2'/><rect x='76' y='70' width='42' height='36' rx='12' fill='#F9A8D4' stroke='#1F2937' stroke-width='2'/><rect x='132' y='70' width='42' height='36' rx='12' fill='#F9A8D4' stroke='#1F2937' stroke-width='2'/><rect x='188' y='70' width='42' height='36' rx='12' fill='#F9A8D4' stroke='#1F2937' stroke-width='2'/><rect x='20' y='120' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='76' y='120' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='132' y='120' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/><rect x='188' y='120' width='42' height='36' rx='12' fill='white' stroke='#1F2937' stroke-width='2'/></svg>",
+      "choices": [
+        "1/4",
+        "1/3",
+        "3/4",
+        "1/12"
+      ],
+      "answer": 1,
+      "explanation": "The marshmallows are in 3 equal rows and 1 row is pink. So one third of them are pink."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "A campsite costs **$35** a night. The family stays for **3** nights. How much do they pay?",
+      "prefix": "$",
+      "inputMode": "numeric",
+      "answer": [
+        "105",
+        "105.00"
+      ],
+      "explanation": "3 lots of $35: $35 + $35 = $70, and $70 + $35 = $105."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number goes in the box to make this true? **45 − ☐ = 18 + 9**",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "18 + 9 = 27, so 45 − ☐ must also be 27. 45 − 18 = 27, so the box is 18."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "num.measure",
+      "prompt": "How long is the stick for toasting marshmallows?",
+      "suffix": "cm",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='140' y='30' width='330' height='34' rx='6' fill='#F59E0B' stroke='#1F2937' stroke-width='2'/><rect x='10' y='90' width='500' height='50' fill='#FDF6E3' stroke='#1F2937' stroke-width='2'/><line x1='20' y1='90' x2='20' y2='108' stroke='#1F2937' stroke-width='2'/><text x='20' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>0</text><line x1='35' y1='90' x2='35' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='50' y1='90' x2='50' y2='108' stroke='#1F2937' stroke-width='2'/><text x='50' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>1</text><line x1='65' y1='90' x2='65' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='80' y1='90' x2='80' y2='108' stroke='#1F2937' stroke-width='2'/><text x='80' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>2</text><line x1='95' y1='90' x2='95' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='90' x2='110' y2='108' stroke='#1F2937' stroke-width='2'/><text x='110' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>3</text><line x1='125' y1='90' x2='125' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='140' y1='90' x2='140' y2='108' stroke='#1F2937' stroke-width='2'/><text x='140' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>4</text><line x1='155' y1='90' x2='155' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='170' y1='90' x2='170' y2='108' stroke='#1F2937' stroke-width='2'/><text x='170' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>5</text><line x1='185' y1='90' x2='185' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='200' y1='90' x2='200' y2='108' stroke='#1F2937' stroke-width='2'/><text x='200' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>6</text><line x1='215' y1='90' x2='215' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='230' y1='90' x2='230' y2='108' stroke='#1F2937' stroke-width='2'/><text x='230' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>7</text><line x1='245' y1='90' x2='245' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='260' y1='90' x2='260' y2='108' stroke='#1F2937' stroke-width='2'/><text x='260' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>8</text><line x1='275' y1='90' x2='275' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='290' y1='90' x2='290' y2='108' stroke='#1F2937' stroke-width='2'/><text x='290' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>9</text><line x1='305' y1='90' x2='305' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='320' y1='90' x2='320' y2='108' stroke='#1F2937' stroke-width='2'/><text x='320' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>10</text><line x1='335' y1='90' x2='335' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='350' y1='90' x2='350' y2='108' stroke='#1F2937' stroke-width='2'/><text x='350' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>11</text><line x1='365' y1='90' x2='365' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='380' y1='90' x2='380' y2='108' stroke='#1F2937' stroke-width='2'/><text x='380' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>12</text><line x1='395' y1='90' x2='395' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='410' y1='90' x2='410' y2='108' stroke='#1F2937' stroke-width='2'/><text x='410' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>13</text><line x1='425' y1='90' x2='425' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='440' y1='90' x2='440' y2='108' stroke='#1F2937' stroke-width='2'/><text x='440' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>14</text><line x1='455' y1='90' x2='455' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='470' y1='90' x2='470' y2='108' stroke='#1F2937' stroke-width='2'/><text x='470' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>15</text><line x1='485' y1='90' x2='485' y2='100' stroke='#1F2937' stroke-width='1.2'/><line x1='500' y1='90' x2='500' y2='108' stroke='#1F2937' stroke-width='2'/><text x='500' y='126' font-size='14' text-anchor='middle' fill='#1F2937'>16</text><text x='495' y='137' font-size='11' text-anchor='end' fill='#1F2937'>cm</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "The stick starts at 4 and ends at 15. 15 − 4 = 11 cm."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Look at the map of the campsite. What is **2 squares south** of the **campfire**?",
+      "image": "<svg viewBox='0 0 416 292' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><text x='62' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>A</text><text x='126' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>B</text><text x='190' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>C</text><text x='254' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>D</text><text x='318' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>E</text><text x='16' y='68' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='16' y='132' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='16' y='196' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='16' y='260' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><rect x='163' y='42' width='54' height='40' rx='6' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.2'/><text x='190' y='66.5' font-size='10.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>campfire</text><rect x='35' y='106' width='54' height='40' rx='6' fill='#FDE68A' stroke='#1F2937' stroke-width='1.2'/><text x='62' y='130.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>tents</text><rect x='99' y='106' width='54' height='40' rx='6' fill='#E5E7EB' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='130.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>toilets</text><rect x='163' y='170' width='54' height='40' rx='6' fill='#FED7AA' stroke='#1F2937' stroke-width='1.2'/><text x='190' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>canoes</text><rect x='291' y='170' width='54' height='40' rx='6' fill='#BAE6FD' stroke='#1F2937' stroke-width='1.2'/><text x='318' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>creek</text><rect x='227' y='234' width='54' height='40' rx='6' fill='#D1D5DB' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='251' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>car</text><text x='254' y='265' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>park</text><polygon points='386,34 377,60 395,60' fill='#1F2937'/><text x='386' y='78' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>N</text></svg>",
+      "choices": [
+        "canoes",
+        "tents",
+        "toilets",
+        "creek"
+      ],
+      "answer": 0,
+      "explanation": "The campfire is in C1. South is down. Two squares down from C1 is C3, where the canoes are."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "num.time",
+      "prompt": "The family arrives at the camp on **28 March** and goes home on **3 April**. March has 31 days. How many **nights** do they sleep at the camp?",
+      "suffix": "nights",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "They sleep there on the nights of 28, 29, 30 and 31 March, then 1 and 2 April. That is 6 nights."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "The graph shows how many fish each person caught on the camping trip. How many fish did they catch **altogether**?",
+      "image": "<svg viewBox='0 0 400 275' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Fish caught</text><line x1='62' y1='219.2' x2='385' y2='219.2' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='203.3' x2='385' y2='203.3' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='187.5' x2='385' y2='187.5' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='171.7' x2='385' y2='171.7' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='155.8' x2='385' y2='155.8' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='140' x2='385' y2='140' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='124.2' x2='385' y2='124.2' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='108.3' x2='385' y2='108.3' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='92.5' x2='385' y2='92.5' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='76.7' x2='385' y2='76.7' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='60.8' x2='385' y2='60.8' stroke='#E5E7EB' stroke-width='1.2'/><line x1='62' y1='45' x2='385' y2='45' stroke='#C7CCD4' stroke-width='1.2'/><text x='54' y='239.9' font-size='14' text-anchor='end' fill='#1F2937'>0</text><text x='54' y='208.2' font-size='14' text-anchor='end' fill='#1F2937'>2</text><text x='54' y='176.6' font-size='14' text-anchor='end' fill='#1F2937'>4</text><text x='54' y='144.9' font-size='14' text-anchor='end' fill='#1F2937'>6</text><text x='54' y='113.2' font-size='14' text-anchor='end' fill='#1F2937'>8</text><text x='54' y='81.6' font-size='14' text-anchor='end' fill='#1F2937'>10</text><text x='54' y='49.9' font-size='14' text-anchor='end' fill='#1F2937'>12</text><rect x='78.2' y='140' width='48.4' height='95' fill='#22A06B' stroke='#1F2937' stroke-width='1.5'/><text x='102.4' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Nan</text><rect x='158.9' y='92.5' width='48.4' height='142.5' fill='#22A06B' stroke='#1F2937' stroke-width='1.5'/><text x='183.1' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Jai</text><rect x='239.7' y='171.7' width='48.4' height='63.3' fill='#22A06B' stroke='#1F2937' stroke-width='1.5'/><text x='263.9' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Pia</text><rect x='320.4' y='124.2' width='48.4' height='110.8' fill='#22A06B' stroke='#1F2937' stroke-width='1.5'/><text x='344.6' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Dad</text><line x1='62' y1='235' x2='385' y2='235' stroke='#1F2937' stroke-width='2'/><line x1='62' y1='40' x2='62' y2='235' stroke='#1F2937' stroke-width='2'/><text x='18' y='140' font-size='14' text-anchor='middle' fill='#1F2937' transform='rotate(-90 18 140)'>Number of fish</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "26"
+      ],
+      "explanation": "Read each bar carefully, because the scale counts by 2s. Nan 6, Jai 9, Pia 4 and Dad 7. 6 + 9 + 4 + 7 = 26."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "num.shapes",
+      "prompt": "The tent is shaped like a **triangular prism**. How many **faces** does a triangular prism have?",
+      "image": "<svg viewBox='0 0 320 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='30,190 90,80 150,190' fill='#C4D4FA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='90,80 230,40 290,150 150,190' fill='#9DB8F7' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><line x1='30' y1='190' x2='170' y2='150' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='170' y1='150' x2='290' y2='150' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='170' y1='150' x2='230' y2='40' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "It has 2 triangle faces at the ends and 3 rectangle faces. 2 + 3 = 5 faces."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "Tess rolls a normal dice with the numbers 1 to 6. Which of these is **least likely**?",
+      "choices": [
+        "rolling an even number",
+        "rolling a number less than 5",
+        "rolling a 6",
+        "rolling a number bigger than 1"
+      ],
+      "answer": 2,
+      "explanation": "Only 1 number on the dice is a 6. The others can happen in 3, 4 or 5 ways, so rolling a 6 is least likely."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "num.place-value",
+      "prompt": "Use each of the digits **7, 0, 9, 4** once. What is the **largest** 4-digit number you can make?",
+      "inputMode": "numeric",
+      "answer": [
+        "9740"
+      ],
+      "explanation": "Put the biggest digit in the thousands place, then the next biggest, and so on: 9, 7, 4, 0. The number is 9740."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "num.add-sub",
+      "prompt": "Which of these is the same as **63 − 28**?",
+      "choices": [
+        "63 − 30 + 2",
+        "63 − 30 − 2",
+        "63 − 20 − 2",
+        "60 − 20 + 8"
+      ],
+      "answer": 0,
+      "explanation": "Taking away 30 takes away 2 too many, so add 2 back: 63 − 30 + 2 = 35, and 63 − 28 = 35."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "There are **7** tents at the camp. **4** tents have **3** people each. The other tents have **2** people each. How many people are camping?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "4 tents × 3 people = 12. That leaves 3 tents × 2 people = 6. 12 + 6 = 18 people."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "num.fractions",
+      "prompt": "The walk to the waterfall is **12 km**. The family has walked **three quarters** of the way. How many kilometres do they still have to walk?",
+      "suffix": "km",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "One quarter of 12 is 3. They have walked 3 quarters (9 km), so one quarter is left: 3 km."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Mum buys a gas bottle for **$7.45** and matches for **$1.80**. She pays with a **$10** note. How much change does she get, in cents?",
+      "suffix": "c",
+      "inputMode": "numeric",
+      "answer": [
+        "75"
+      ],
+      "explanation": "$7.45 + $1.80 = $9.25. Then $10.00 − $9.25 = 75c."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "num.patterns",
+      "prompt": "Lanterns are hung in a pattern: **red, blue, blue, yellow, red, blue, blue, yellow …** What colour is the **15th** lantern?",
+      "choices": [
+        "red",
+        "blue",
+        "yellow",
+        "green"
+      ],
+      "answer": 1,
+      "explanation": "The pattern repeats every 4 lanterns. Lanterns 13 to 16 are red, blue, blue, yellow, so the 15th is blue."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "num.measure",
+      "prompt": "A camping bucket holds **5 litres** of water. How many **500 mL** cups of water does it take to fill it?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "1 litre is 1000 mL, which is 2 cups of 500 mL. So 5 litres is 5 × 2 = 10 cups."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Jo is facing **west**. She makes a **half turn**, then a **quarter turn anticlockwise**. Which way is she facing now?",
+      "choices": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "answer": 0,
+      "explanation": "A half turn from west faces east. A quarter turn anticlockwise from east faces north."
+    }
+  ]
+}

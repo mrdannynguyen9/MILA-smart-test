@@ -34,7 +34,7 @@ export interface Program {
   /** Rubric for writing tests in this program, if any. */
   writingRubric?: RubricCriterion[]
   /** The real test this program prepares for, sat in this school year (Victoria: Prep = 0) and month (1-12). */
-  target?: { label: string; yearLevel: number; month: number }
+  target?: { label: string; yearLevel: number; month: number; /** Day of the month, if known (default 1). */ day?: number }
   /** Suggested start for a child: this school year and month (e.g. April of Year 3). */
   startAt?: { yearLevel: number; month: number }
   /** Or: this many weeks before the target. */

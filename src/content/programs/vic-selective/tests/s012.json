@@ -21,12 +21,12 @@
       "prompt": "What fraction of this circle is shaded?",
       "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><path d='M100,100 L100,20 A80,80 0 0,1 180,100 Z' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L180,100 A80,80 0 0,1 100,180 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L100,180 A80,80 0 0,1 20,100 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><path d='M100,100 L20,100 A80,80 0 0,1 100,20 Z' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
       "choices": [
-        "1/4",
+        "1/2",
         "1/3",
         "3/4",
-        "1/2"
+        "1/4"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The circle has 4 equal parts and 1 is shaded. That is 1/4."
     },
     {
@@ -36,12 +36,12 @@
       "prompt": "What fraction of this rectangle is shaded?",
       "image": "<svg viewBox='0 0 220 120' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='60' y='10' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='110' y='10' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='160' y='10' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='10' y='60' width='50' height='50' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='60' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='110' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='160' y='60' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
       "choices": [
-        "3/5",
-        "5/8",
         "3/8",
+        "5/8",
+        "3/5",
         "8/3"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "There are 8 equal parts and 3 are shaded, so it is 3/8. (3/5 compares shaded with unshaded.)"
     },
     {
@@ -82,11 +82,11 @@
       "prompt": "What is **1/3 of 12**?",
       "choices": [
         "3",
-        "9",
         "4",
+        "9",
         "36"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Share 12 into 3 equal groups. Each group has 4."
     },
     {
@@ -96,11 +96,11 @@
       "prompt": "Sam cuts a pizza into 3 equal slices. Kim cuts the same size pizza into 8 equal slices. Whose slices are **bigger**?",
       "choices": [
         "Kim's",
-        "Sam's",
         "They are the same",
+        "Sam's",
         "You can't tell"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Sharing the same pizza into fewer slices makes each slice bigger. 3 slices are bigger than 8 slices."
     },
     {
@@ -126,11 +126,11 @@
       "image": "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='70' height='70' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='80' y='10' width='70' height='70' fill='#FFB84C' stroke='#2B2D42' stroke-width='3'/><rect x='10' y='80' width='70' height='70' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='80' y='80' width='70' height='70' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
       "choices": [
         "1/4",
-        "1/2",
+        "2/2",
         "1/3",
-        "2/2"
+        "1/2"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Half of 4 parts is 2 parts. So 2/4 is the same as 1/2."
     },
     {
@@ -139,12 +139,12 @@
       "skill": "math.fractions",
       "prompt": "Ali eats 1/2 of a cake. Bea eats 1/4 of the same cake. How much of the cake is **left**?",
       "choices": [
-        "1/2",
-        "3/4",
         "1/4",
+        "3/4",
+        "1/2",
         "2/6"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Cut the cake into 4 quarters. Ali eats 2 quarters and Bea eats 1, so 1 quarter is left."
     },
     {
@@ -165,11 +165,11 @@
       "prompt": "Which way gives the right answer for **45 + 19**?",
       "choices": [
         "45 + 20, then add 1",
-        "45 + 10, then add 1",
         "45 + 20, then take away 1",
+        "45 + 10, then add 1",
         "50 + 19, then add 5"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "19 is 1 less than 20. So add 20, then take 1 away: 65 − 1 = 64."
     },
     {

@@ -43,3 +43,12 @@ export function fmtDate(t: number) {
 }
 
 export const testKey = (programId: string, testId: string) => `${programId}/${testId}`
+
+/** "family.name@gmail.com" → "fa•••••••e@gmail.com": enough to recognise the account, not to read it out. */
+export function maskEmail(email?: string | null) {
+  if (!email) return 'your family account'
+  const [user, domain] = email.split('@')
+  if (!domain) return email
+  const shown = user.length <= 3 ? user.slice(0, 1) + '•'.repeat(Math.max(1, user.length - 1)) : user.slice(0, 2) + '•'.repeat(user.length - 3) + user.slice(-1)
+  return `${shown}@${domain}`
+}

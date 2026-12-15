@@ -117,6 +117,15 @@ function checkTest(file, program) {
     }
   })
   for (const p of passageIds) if (!usedPassages.has(p)) warn.push(`${where}: passage ${p} has no questions`)
+  // The app shows choices in the order written: the right answer must not keep landing in the same place.
+  const mcs = t.questions.filter((q) => q.type === 'mc' && Number.isInteger(q.answer))
+  if (mcs.length >= 6) {
+    const counts = {}
+    for (const q of mcs) counts[q.answer] = (counts[q.answer] ?? 0) + 1
+    const [pos, n] = Object.entries(counts).sort((x, y) => y[1] - x[1])[0]
+    if (n / mcs.length > 0.5)
+      warn.push(`${where}: ${n} of ${mcs.length} multiple-choice answers are choice ${String.fromCharCode(65 + Number(pos))}: spread them out`)
+  }
   return t
 }
 

@@ -3,6 +3,7 @@ import { useReadyData } from '../../data/AppData'
 import { content } from '../../content'
 import { downloadBackup, makeBackup, parseBackup } from '../../logic/backup'
 import { useAppData } from '../../data/AppData'
+import { maskEmail } from '../../logic/util'
 import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName } from '../../logic/plan'
 
 export function ParentSettings() {
@@ -112,7 +113,7 @@ export function ParentSettings() {
               : "A parent's device opens straight to this parent area without a PIN."}
         </p>
         <p className="muted">
-          {store.kind === 'local' ? 'Results are saved on this device only.' : `Results are saved to the cloud, signed in as ${store.account?.email ?? 'your family account'}.`}
+          {store.kind === 'local' ? 'Results are saved on this device only.' : `Results are saved to the cloud, signed in as ${maskEmail(store.account?.email)}.`}
         </p>
         {store.signOut && (
           <button className="mini-btn" onClick={() => confirm('Sign out on this device? Results stay saved in the cloud.') && store.signOut!()}>

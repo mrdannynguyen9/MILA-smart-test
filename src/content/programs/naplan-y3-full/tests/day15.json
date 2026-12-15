@@ -29,10 +29,10 @@
       "choices": [
         "mia flew to Perth on Monday.",
         "Mia flew to perth on Monday.",
-        "Mia Flew to Perth on monday.",
-        "Mia flew to Perth on Monday."
+        "Mia flew to Perth on Monday.",
+        "Mia Flew to Perth on monday."
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "The first word, a name (Mia), a place (Perth) and a day (Monday) need capitals."
     },
     {
@@ -54,11 +54,11 @@
       "prompt": "Which mark should go at the end of this sentence?\n\nWhere did you put my library book",
       "choices": [
         ".",
-        "?",
+        ",",
         "!",
-        ","
+        "?"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The sentence asks something, so it ends with a question mark."
     },
     {
@@ -90,12 +90,12 @@
       "skill": "conv.agreement",
       "prompt": "Choose the word that fits.\n\nThe dog ___ barking at the postman.",
       "choices": [
-        "are",
         "is",
+        "are",
         "were",
         "be"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "There is only one dog, and it is happening now, so we use is."
     },
     {
@@ -154,11 +154,11 @@
       "prompt": "Choose the correct word.\n\nI can ___ a boat far out at sea.",
       "choices": [
         "sea",
-        "see",
         "seen",
+        "see",
         "saw"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "See (with ee) means to look with your eyes. Sea is the ocean."
     },
     {
@@ -191,11 +191,11 @@
       "prompt": "Which is the short way of writing **we are**?",
       "choices": [
         "were",
-        "we're",
+        "wer'e",
         "w'ere",
-        "wer'e"
+        "we're"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The apostrophe takes the place of the missing a in are: we're."
     },
     {
@@ -322,12 +322,12 @@
       "skill": "conv.speech",
       "prompt": "Which sentence uses speech marks correctly?",
       "choices": [
-        "\"Can I feed the ducks?\" asked Ruby.",
+        "\"Can I feed\" the ducks? asked Ruby.",
         "\"Can I feed the ducks? asked Ruby.\"",
         "Can I feed the ducks?\" asked Ruby.",
-        "\"Can I feed\" the ducks? asked Ruby."
+        "\"Can I feed the ducks?\" asked Ruby."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Speech marks go around only the words Ruby says, and the question mark goes inside them."
     },
     {
@@ -348,12 +348,12 @@
       "skill": "conv.spelling",
       "prompt": "Which word is spelt **wrong**?\n\nTom put his shooes on before school.",
       "choices": [
-        "put",
         "shooes",
+        "put",
         "before",
         "school"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Shoes is spelt s-h-o-e-s, with oe, not ooe."
     },
     {
@@ -412,11 +412,11 @@
       "prompt": "Which of these is a complete sentence?",
       "choices": [
         "After the long walk home.",
-        "The children built a sandcastle.",
         "Because the dog was hungry.",
+        "The children built a sandcastle.",
         "A big wave on the beach."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "It tells who (the children) and what they did (built a sandcastle)."
     },
     {

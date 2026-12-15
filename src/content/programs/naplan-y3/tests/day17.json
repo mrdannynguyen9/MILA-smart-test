@@ -27,12 +27,12 @@
       "skill": "conv.speech",
       "prompt": "Which sentence is punctuated correctly?",
       "choices": [
-        "Mum said, \"Please tidy your room.\"",
-        "Mum said \"please tidy your room\".",
         "Mum said, Please tidy your room.\"",
+        "Mum said \"please tidy your room\".",
+        "Mum said, \"Please tidy your room.\"",
         "Mum said, \"please tidy your room\""
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Speech starts with a capital letter, and the speech marks go around all the spoken words and the full stop."
     },
     {
@@ -41,12 +41,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Which sentence uses an apostrophe correctly?",
       "choices": [
-        "The girl's bike is red.",
+        "The girls bike's is red.",
         "The girls bike is red.",
         "The girl,s bike is red.",
-        "The girls bike's is red."
+        "The girl's bike is red."
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The bike belongs to the girl, so we write girl's with an apostrophe."
     },
     {
@@ -101,12 +101,12 @@
       "skill": "conv.tense",
       "prompt": "Which sentence is all in the past tense?",
       "choices": [
-        "I walk to the park and played.",
         "I walked to the park and played.",
+        "I walk to the park and played.",
         "I walked to the park and play.",
         "I will walk to the park and played."
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Both verbs, 'walked' and 'played', end in 'ed', so they both happened in the past."
     },
     {
@@ -176,12 +176,12 @@
       "skill": "conv.pronouns",
       "prompt": "Which word correctly completes the sentence? Jake and Sam said the idea was ___.",
       "choices": [
-        "theirs",
-        "there's",
         "their's",
+        "there's",
+        "theirs",
         "theirs'"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'Theirs' means it belongs to them. It never has an apostrophe."
     },
     {
@@ -190,12 +190,12 @@
       "skill": "conv.conjunctions",
       "prompt": "Which word correctly completes the sentence? ___ it was late, we stayed up to watch the stars.",
       "choices": [
-        "Although",
+        "But",
         "So",
         "Or",
-        "But"
+        "Although"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'Although' shows a surprise: it was late, but we still stayed up."
     },
     {
@@ -227,12 +227,12 @@
       "skill": "conv.end-punct",
       "prompt": "Which sentence needs a question mark?",
       "choices": [
-        "I wonder where my shoes are",
         "Did you see the rainbow",
+        "I wonder where my shoes are",
         "Please shut the door",
         "What a mess you made"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "'Did you see the rainbow' is asking something, so it needs a question mark."
     },
     {
@@ -253,12 +253,12 @@
       "skill": "conv.word-choice",
       "prompt": "Which word correctly completes the sentence? Ava is ___ than her sister.",
       "choices": [
-        "taller",
         "tallest",
+        "taller",
         "more tall",
         "tall"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "When we compare two people, we add 'er': taller."
     }
   ]

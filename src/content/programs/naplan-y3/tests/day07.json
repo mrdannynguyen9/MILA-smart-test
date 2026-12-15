@@ -28,11 +28,11 @@
       "prompt": "Which sentence uses commas correctly?",
       "choices": [
         "I packed a hat a towel, and a drink.",
-        "I packed, a hat a towel and a drink.",
         "I packed a hat, a towel and a drink.",
+        "I packed, a hat a towel and a drink.",
         "I packed a, hat, a towel and a drink."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "In a list, we put a comma between the things, and use 'and' before the last one."
     },
     {
@@ -75,12 +75,12 @@
       "skill": "conv.agreement",
       "prompt": "Which word correctly completes the sentence? My brother ___ playing soccer right now.",
       "choices": [
-        "is",
-        "are",
         "were",
+        "are",
+        "is",
         "am"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'My brother' is one person, and it is happening now, so we use 'is'."
     },
     {
@@ -101,12 +101,12 @@
       "skill": "conv.tense",
       "prompt": "Which word correctly completes the sentence? Tomorrow we ___ visit Grandma.",
       "choices": [
-        "will",
+        "was",
         "did",
         "were",
-        "was"
+        "will"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'Tomorrow' is in the future, so we use 'will'."
     },
     {
@@ -152,12 +152,12 @@
       "skill": "conv.pronouns",
       "prompt": "Which word correctly completes the sentence? Tom and I went to the park. ___ played on the swings.",
       "choices": [
-        "We",
         "Our",
+        "We",
         "Us",
         "Them"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'Tom and I' are the ones playing, and that includes me, so we say 'We'."
     },
     {
@@ -189,12 +189,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Which word correctly completes the sentence? I ___ find my shoes anywhere.",
       "choices": [
-        "can't",
-        "cant",
         "ca'nt",
+        "cant",
+        "can't",
         "cann't"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'Can't' is short for 'cannot'. The apostrophe goes where the letters 'no' were taken out."
     },
     {
@@ -226,12 +226,12 @@
       "skill": "conv.conjunctions",
       "prompt": "Which word correctly completes the sentence? Ella wore a jumper ___ it was cold.",
       "choices": [
-        "because",
+        "so",
         "unless",
         "or",
-        "so"
+        "because"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'Because' tells us why Ella wore a jumper."
     },
     {

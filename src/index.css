@@ -396,3 +396,5 @@ button.cal-day:disabled { color: inherit; }
 .ondemand-card { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 16px 0; padding: 16px 20px; border: 2px dashed var(--line); border-radius: 20px; background: var(--surface); }
 .ondemand-card > div { flex: 1; min-width: 220px; }
 .ondemand-card p { margin: 4px 0 0; }
+.date-line { margin: 2px 0 8px; font-size: 0.95rem; color: var(--ink-2); font-weight: 600; }
+.account-line { margin: 0 0 10px; font-size: 0.9rem; color: var(--ink-2); }

@@ -1,0 +1,270 @@
+{
+  "id": "day60",
+  "programId": "naplan-y3",
+  "order": 60,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Down on the Farm",
+  "blurb": "Pull on your boots! There are words and sentences to round up on the farm.",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "thirsty",
+      "sentence": "After the long walk, I was very thirsty.",
+      "answer": [
+        "thirsty"
+      ],
+      "explanation": "'Thirsty' has 'ir' for the 'er' sound and ends in 'y'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "In April, Dr Patel visited our school in Geelong.",
+        "In april, Dr Patel visited our School in Geelong.",
+        "In April, dr patel visited our school in Geelong.",
+        "in April, Dr Patel visited our school in geelong."
+      ],
+      "answer": 0,
+      "explanation": "Months (April), people's names and titles (Dr Patel) and places (Geelong) start with capital letters. 'School' does not."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "visitor",
+      "sentence": "Our class had a special visitor today.",
+      "answer": [
+        "visitor"
+      ],
+      "explanation": "'Visit' + 'or'. A visitor is someone who visits."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence needs an exclamation mark at the end?",
+      "choices": [
+        "Can we feed the lambs",
+        "The tractor is red",
+        "Oh no, the pigs have escaped",
+        "I think it might rain later"
+      ],
+      "answer": 2,
+      "explanation": "'Oh no' shows surprise and strong feeling, so this sentence ends with an exclamation mark."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "sandwich",
+      "sentence": "I had a cheese sandwich for lunch.",
+      "answer": [
+        "sandwich"
+      ],
+      "explanation": "'Sandwich' is 'sand' + 'wich'. Say both parts slowly."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "conv.commas",
+      "prompt": "Tap the word that should have a comma after it.",
+      "sentence": "We fed the pigs goats and chickens before breakfast.",
+      "answer": [
+        3
+      ],
+      "explanation": "This is a list: pigs, goats and chickens. A comma goes after pigs."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "return",
+      "sentence": "Please return your library books on Friday.",
+      "answer": [
+        "return"
+      ],
+      "explanation": "'Re' + 'turn'. 'Re' at the start means 'back' or 'again'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which is the short way of writing **they will**?",
+      "choices": [
+        "they'il",
+        "they'll",
+        "theyll",
+        "the'yll"
+      ],
+      "answer": 1,
+      "explanation": "The apostrophe goes where the letters 'wi' were taken out: they'll."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWe picked strawberries [[yesturday]].",
+      "answer": [
+        "yesterday"
+      ],
+      "explanation": "'Yesterday' has 'ter' in the middle: yes-ter-day."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"The eggs are in the basket\" said Ruby.",
+        "\"The eggs are in the basket.\" said Ruby.",
+        "The eggs are in the basket, \"said Ruby.\"",
+        "\"The eggs are in the basket,\" said Ruby."
+      ],
+      "answer": 3,
+      "explanation": "A comma goes at the end of Ruby's words, inside the speech marks, before 'said Ruby'."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "scarves",
+      "sentence": "We wore woolly scarves on the frosty morning.",
+      "answer": [
+        "scarves"
+      ],
+      "explanation": "Some words that end in 'f' change the 'f' to 'v' and add 'es': scarf, scarves."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence?\n\nEvery morning, Dad ___ the chickens before he goes to work.",
+      "choices": [
+        "feeding",
+        "feed",
+        "feeds",
+        "fed"
+      ],
+      "answer": 2,
+      "explanation": "'Every morning' and 'goes' tell us it happens now, again and again, so we use 'feeds'."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nMy brother and sister ___ helping on the farm today.",
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "'My brother and sister' are two people, so we use 'are'."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "often",
+      "sentence": "We often go fishing at the lake.",
+      "answer": [
+        "often"
+      ],
+      "explanation": "'Often' is spelt of-ten. Some people don't say the 't', but it is there."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nThe cows were hungry, so we gave ___ some hay.",
+      "choices": [
+        "they",
+        "their",
+        "it",
+        "them"
+      ],
+      "answer": 3,
+      "explanation": "'Them' takes the place of 'the cows' after 'gave'."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence?\n\nWe stayed in the barn ___ the rain stopped.",
+      "choices": [
+        "so",
+        "until",
+        "unless",
+        "but"
+      ],
+      "answer": 1,
+      "explanation": "'Until' means 'up to the time when'. We stayed inside up to the time the rain stopped."
+    },
+    {
+      "id": "q17",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "writing",
+      "sentence": "I am writing a letter to my pen pal.",
+      "answer": [
+        "writing"
+      ],
+      "explanation": "'Write' starts with a quiet 'w'. Drop the 'e' before adding 'ing': writing."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nThe farmer has ___ sheep than cows.",
+      "choices": [
+        "most",
+        "much",
+        "many",
+        "more"
+      ],
+      "answer": 3,
+      "explanation": "When we compare two groups, we use 'more … than'."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe tractor was [[realy]] loud.",
+      "answer": [
+        "really"
+      ],
+      "explanation": "'Real' + 'ly' keeps both l's: really."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which is written correctly?",
+      "choices": [
+        "The barn was dark. And turned on the light.",
+        "The barn was dark. We turned on the light.",
+        "The barn was dark we turned on the light.",
+        "The barn was dark, we turned on the light."
+      ],
+      "answer": 1,
+      "explanation": "These are two complete ideas, so they are two sentences, each with a capital letter and a full stop."
+    }
+  ]
+}

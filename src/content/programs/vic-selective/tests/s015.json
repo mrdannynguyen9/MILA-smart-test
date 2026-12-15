@@ -21,11 +21,11 @@
       "prompt": "Which word joins with **tooth** to make a new word?",
       "choices": [
         "teeth",
-        "brush",
         "smile",
+        "brush",
         "mouth"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Tooth + brush = toothbrush."
     },
     {
@@ -35,11 +35,11 @@
       "prompt": "Which two words join to make a real word?",
       "choices": [
         "cat + dog",
-        "star + fish",
+        "sit + table",
         "red + run",
-        "sit + table"
+        "star + fish"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Star + fish = starfish. The others do not make real words."
     },
     {
@@ -48,12 +48,12 @@
       "skill": "verb.hidden-words",
       "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**with end**",
       "choices": [
-        "wit",
-        "end",
         "hen",
+        "end",
+        "wit",
         "ten"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Push them together: wit**hen**d. The \"h\" is from with and \"en\" from end: hen."
     },
     {
@@ -62,12 +62,12 @@
       "skill": "verb.hidden-words",
       "prompt": "Which word joins with **foot** to make a new word?",
       "choices": [
-        "ball",
         "run",
+        "ball",
         "kick",
         "leg"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Foot + ball = football."
     },
     {
@@ -77,11 +77,11 @@
       "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**stop igloo**",
       "choices": [
         "top",
-        "pig",
         "igloo",
+        "pig",
         "pot"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Push them together: sto**pig**loo. The \"p\" is from stop and \"ig\" from igloo: pig."
     },
     {
@@ -92,10 +92,10 @@
       "choices": [
         "rainbow",
         "sunshine",
-        "animal",
-        "cupcake"
+        "cupcake",
+        "animal"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Rain + bow, sun + shine and cup + cake. Animal is not two words joined."
     },
     {
@@ -104,12 +104,12 @@
       "skill": "verb.hidden-words",
       "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**snow lake**",
       "choices": [
-        "now",
         "owl",
+        "now",
         "lake",
         "cow"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Push them together: sn**owl**ake. The \"ow\" is from snow and the \"l\" from lake: owl."
     },
     {
@@ -119,11 +119,11 @@
       "prompt": "Which word can go in front of all three to make new words?\n\n___room   ___time   ___side",
       "choices": [
         "play",
-        "bath",
         "bed",
+        "bath",
         "class"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Bedroom, bedtime and bedside. Play and bath do not make \"playside\" or \"bathside\"."
     },
     {
@@ -158,11 +158,11 @@
       "prompt": "**Lamb** is to **sheep** as **calf** is to ___.",
       "choices": [
         "horse",
-        "cow",
+        "farm",
         "goat",
-        "farm"
+        "cow"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "A lamb is a baby sheep. A calf is a baby cow."
     },
     {
@@ -171,12 +171,12 @@
       "skill": "verb.odd-one-out",
       "prompt": "Which word is the **odd one out**?",
       "choices": [
-        "hour",
         "metre",
+        "hour",
         "minute",
         "second"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Hours, minutes and seconds measure time. A metre measures length."
     }
   ]

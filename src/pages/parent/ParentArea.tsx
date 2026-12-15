@@ -9,12 +9,13 @@ import { ParentSettings } from './ParentSettings'
 import { TestPreview } from './TestPreview'
 import { Setup } from '../Setup'
 import { parentAlerts } from '../../logic/alerts'
+import { maskEmail } from '../../logic/util'
 
 const UNLOCK_KEY = 'smarttest.parentUnlocked'
 
 /** PIN-gated parent area. On a parent's own device the PIN is skipped. */
 export function ParentArea() {
-  const { settings, deviceRole, child, children, selectChild, allAttempts, family } = useReadyData()
+  const { settings, deviceRole, child, children, selectChild, allAttempts, family, store } = useReadyData()
   const alerts = parentAlerts(children, allAttempts, family)
   const nav = useNavigate()
   const [unlocked, setUnlocked] = useState(() => deviceRole === 'parent' || sessionStorage.getItem(UNLOCK_KEY) === '1')
@@ -38,6 +39,11 @@ export function ParentArea() {
           </Link>
         )}
       </header>
+      <p className="account-line">
+        {store.kind === 'firebase'
+          ? <>🔐 You are signed in as <strong>{maskEmail(store.account?.email)}</strong></>
+          : <>💾 Saved on this device only (not signed in)</>}
+      </p>
       {alerts.length > 0 && (
         <ul className="parent-alerts" aria-label="Reminders">
           {alerts.map((a, i) => (
@@ -114,3 +120,4 @@ function PinGate({ pin, onOk }: { pin: string; onOk: () => void }) {
     </div>
   )
 }
+

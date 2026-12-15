@@ -4,7 +4,7 @@ import { content, sectionOf } from '../content'
 import { canStart, inProgressAttempt, mainAttempt, streak, todayFor, type TodayState } from '../logic/schedule'
 import type { Test } from '../types'
 import { testKey } from '../logic/util'
-import { startsOn, yearName } from '../logic/plan'
+import { countdown, fmtLongDay, startsOn, yearName } from '../logic/plan'
 
 function greeting() {
   const h = new Date().getHours()
@@ -72,8 +72,15 @@ export function Today() {
 
 function ProgramCard({ programId, state, showTitle }: { programId: string; state: TodayState; showTitle: boolean }) {
   const nav = useNavigate()
-  const { attempts } = useReadyData()
+  const { attempts, child } = useReadyData()
   const p = content.programById[programId]
+  const left = countdown(child, p)
+  const dateLine = (
+    <p className="date-line">
+      Today is {fmtLongDay()}
+      {left && <> · {left}</>}
+    </p>
+  )
   const title = showTitle && <div className="card-program">{p.shortTitle}</div>
 
   if (state.kind === 'ready') {
@@ -85,6 +92,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
         <div className="day-label">
           {state.test.checkpoint ? '🏁 Monthly checkpoint test' : p.ongoing ? `Day ${state.dayNumber}` : `Day ${state.dayNumber} of ${state.total}`}
         </div>
+        {dateLine}
         <div className="section-label">
           <span className="section-icon">{s.icon}</span> {s.name}
         </div>
@@ -105,6 +113,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
         {title}
         <div className="big-emoji">⭐</div>
         <h1>All done for today!</h1>
+        {dateLine}
         <p className="blurb">
           {state.doneTest.kind === 'quiz' ? `You got ${a.score} out of ${a.maxScore}. ` : waiting ? 'Your writing is being marked. ' : 'Your writing has been marked! '}
           See you tomorrow.

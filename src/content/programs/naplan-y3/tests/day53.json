@@ -1,0 +1,255 @@
+{
+  "id": "day53",
+  "programId": "naplan-y3",
+  "order": 53,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Harbour Views, Raised Dots and a Night Hike",
+  "blurb": "An email from Sydney, an amazing invention and a hike in the dark. Look back at the text to check!",
+  "timeLimitMin": 25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "An Email from Sydney",
+      "kind": "Email",
+      "body": "**From:** Zara\n**To:** Grandpa Tom\n**Subject:** Sydney!!!\n\nHi Grandpa,\n\nWe made it to Sydney! The train trip from Melbourne took about eleven hours, but I didn't mind because I read two whole books and played cards with Leo.\n\nYesterday we caught a ferry from Circular Quay to Manly. As we pulled away from the wharf, the Opera House was right beside us. Up close, the roof isn't smooth at all. It is covered in tiles, some white and some cream. Dad says there are more than a million of them. I tried counting but gave up at forty.\n\nToday we walked across the Harbour Bridge. It is so long that it took us about twenty minutes, and cars and buses roar past right beside the footpath. Leo was scared at first and held Mum's hand tightly, but by the other side he was pretending to be a tour guide and telling everyone facts. Mum says some people climb right over the top of the arch, wearing special suits and clipped to a safety line. I am definitely doing that when I'm old enough!\n\nTomorrow we are going to the museum, and on Friday we fly home. I'll show you all my photos on Sunday.\n\nLove,\nZara\n\nP.S. I bought you a fridge magnet shaped like the Opera House. Don't tell Mum it cost $8!"
+    },
+    {
+      "id": "p2",
+      "title": "Reading with Your Fingertips",
+      "kind": "Information",
+      "body": "Run your fingers over the buttons in a lift and you might feel tiny raised bumps next to the numbers. These bumps are braille, a way of reading and writing for people who are blind or cannot see well. Braille was invented by a teenager.\n\nLouis Braille was born in France in 1809. His father was a leather worker. When Louis was three years old, he was playing in his father's workshop when a sharp tool slipped and hurt his eye. The injury became infected, and the infection spread to his other eye. By the age of five, Louis was completely blind.\n\nLouis was clever and he loved to learn. When he was ten, he won a place at a school for blind children in Paris. The school had a few books with large raised letters, but they were heavy, and feeling the shape of every letter was very slow.\n\nOne day, a soldier visited the school. He showed the students a code of raised dots that soldiers could read in the dark, without lighting a lamp. The code was too complicated to use for everyday reading, but it gave Louis an idea.\n\nLouis worked on his own code for years. By the time he was fifteen, he had made a system that used just six dots, arranged in two columns of three, like the six on a dice. Different patterns of dots stand for different letters. A fingertip can feel a whole letter at once, so reading is much faster.\n\nSadly, braille did not become popular until after Louis had died. Today, though, it is used all around the world. You can find it on lift buttons, on signs beside doors and on some medicine boxes."
+    },
+    {
+      "id": "p3",
+      "title": "The Night Hike",
+      "kind": "Story",
+      "body": "At Camp Wirraway, the night hike was the activity everyone talked about. On the second night, after dinner, Ms Haddad lined up Group Four at the start of the bush track. \"Torches on,\" she said. \"Stay together, and stay on the path.\"\n\nNoah switched on his torch and held it with both hands. He hadn't told anyone, but he had been dreading this all week. At home he slept with the hall light on.\n\nThe track wound up the hill between tall, dark trees. Every snapping twig made Noah jump. He walked so close to the person in front that he kept treading on her heels.\n\n\"Sorry,\" he whispered, for the third time.\n\n\"That's okay,\" said Sophie. She slowed down and walked beside him instead. \"Shine your torch over here. I think I saw a sign.\"\n\nAt the top of the hill there was a wooden lookout. Ms Haddad said, \"Now, everybody, switch off your torches for one whole minute.\"\n\nNoah's thumb froze on the switch. Then, slowly, he pressed it.\n\nAt first everything was black. But as his eyes got used to the dark, shapes appeared: the railing, the trees, Sophie's woolly beanie. And far below, tiny and golden, were the lights of the camp dining hall.\n\n\"We walked all that way?\" Noah said.\n\nWhen the minute was up, Noah pressed the switch. Nothing happened. He shook the torch and pressed again. Flat batteries.\n\nSophie held up her torch. \"We can share,\" she said, and she kept the light pointed at his feet the whole way down.\n\nBack at the cabins, Noah took a deep breath. \"I was a bit scared before,\" he admitted.\n\nSophie grinned. \"Me too. That's why I wanted someone to walk next to.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Zara write this email?",
+      "choices": [
+        "to ask Grandpa to come to Sydney",
+        "to explain how the Harbour Bridge was built",
+        "to tell Grandpa about her holiday so far",
+        "to persuade Grandpa to climb the bridge"
+      ],
+      "answer": 2,
+      "explanation": "Zara tells Grandpa what she has done and seen in Sydney, and what is coming next."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "How did Zara's family travel **from Melbourne to Sydney**?",
+      "choices": [
+        "by plane",
+        "by train",
+        "by ferry",
+        "by car"
+      ],
+      "answer": 1,
+      "explanation": "Zara writes, \"The train trip from Melbourne took about eleven hours.\" They will fly on the way home."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How did Leo's feelings change as he walked across the bridge?",
+      "choices": [
+        "He was excited at first, then bored.",
+        "He was happy at first, then scared.",
+        "He was scared the whole way across.",
+        "He was scared at first, then confident and having fun."
+      ],
+      "answer": 3,
+      "explanation": "At first Leo held Mum's hand tightly, but by the other side he was pretending to be a tour guide."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Zara writes, \"Don't tell Mum it cost $8!\" Why does she say this?",
+      "choices": [
+        "She thinks Mum might feel she spent too much on a magnet.",
+        "She wants the magnet to be a surprise for Mum.",
+        "Mum told her not to buy anything at all.",
+        "She thinks $8 is very cheap for a magnet."
+      ],
+      "answer": 0,
+      "explanation": "Zara is joking that $8 is a lot to spend on a small magnet, and Mum might not be pleased."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is this text mostly about?",
+      "choices": [
+        "how to find the buttons in a lift",
+        "what life was like in France long ago",
+        "how Louis Braille made a way for blind people to read",
+        "how soldiers sent secret messages"
+      ],
+      "answer": 2,
+      "explanation": "Most of the text tells the story of Louis Braille and the six-dot code he invented."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "Put these events in Louis Braille's life in order.",
+      "items": [
+        "Louis hurt his eye in his father's workshop.",
+        "Louis went to a school for blind children in Paris.",
+        "A soldier showed the students a code of raised dots.",
+        "Louis finished his six-dot system.",
+        "Braille became popular around the world."
+      ],
+      "explanation": "The text follows his life in time order: the accident at three, school at ten, the soldier's visit, his system at fifteen, and braille spreading after he died."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "The soldier's code was too complicated. Why was it still important?",
+      "choices": [
+        "Louis used it to read books at his school.",
+        "It gave Louis the idea of reading with raised dots.",
+        "It helped soldiers find the school in the dark.",
+        "It was the code that is used in lifts today."
+      ],
+      "answer": 1,
+      "explanation": "The text says the code \"gave Louis an idea\". He then made a simpler dot code of his own."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "How many dots does Louis Braille's system use?",
+      "inputMode": "numeric",
+      "answer": [
+        "6",
+        "six"
+      ],
+      "explanation": "The text says his system \"used just six dots, arranged in two columns of three\"."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"Braille did not become [[popular]] until after Louis had died.\" What does **popular** mean here?",
+      "choices": [
+        "difficult to learn",
+        "kept secret",
+        "very old",
+        "used and liked by many people"
+      ],
+      "answer": 3,
+      "explanation": "Something popular is liked and used by lots of people. Many people only started using braille after Louis died."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "Why does the text **begin** by talking about lift buttons?",
+      "choices": [
+        "because Louis Braille invented the lift",
+        "to link braille to something readers may have seen or felt",
+        "to explain how lifts work",
+        "because the text is mostly about buildings"
+      ],
+      "answer": 1,
+      "explanation": "Starting with something familiar, like a lift button, helps readers connect to the topic before they learn the history."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p3",
+      "prompt": "How did Noah feel about the night hike **before** it started?",
+      "choices": [
+        "excited and keen to go first",
+        "bored, because he had done it before",
+        "worried, but he kept it to himself",
+        "angry that he was in Group Four"
+      ],
+      "answer": 2,
+      "explanation": "He \"had been dreading this all week\" but \"hadn't told anyone\". He was afraid of the dark."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p3",
+      "prompt": "\"Noah's thumb [[froze]] on the switch.\" What does this tell you?",
+      "choices": [
+        "His thumb was very cold.",
+        "He stopped for a moment because he did not want to switch it off.",
+        "The switch was stuck.",
+        "He pressed the switch very quickly."
+      ],
+      "answer": 1,
+      "explanation": "Here \"froze\" means he stopped still. Noah was afraid of the dark, so he waited before slowly pressing the switch."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why did Noah say, \"We walked all that way?\"",
+      "choices": [
+        "He was tired and wanted to go back.",
+        "He thought they were lost.",
+        "He could not see anything in the dark.",
+        "He was surprised to see how far below the camp was."
+      ],
+      "answer": 3,
+      "explanation": "He could see the dining hall lights \"far below\" and realised how far up the hill they had climbed."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Sophie says, \"Me too. That's why I wanted someone to walk next to.\" What does this show?",
+      "choices": [
+        "She was also scared, and walking with Noah helped her too.",
+        "She only walked with Noah because Ms Haddad told her to.",
+        "She was laughing at Noah for being scared.",
+        "She was never scared of the dark."
+      ],
+      "answer": 0,
+      "explanation": "Sophie admits she was scared as well. Helping Noah meant she had company too."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p3",
+      "prompt": "Which sentence best tells the main message of the story?",
+      "choices": [
+        "Always check your torch batteries before a hike.",
+        "Camp is more fun when you are in a big group.",
+        "Scary things are easier when friends help each other.",
+        "You should never go out in the dark."
+      ],
+      "answer": 2,
+      "explanation": "Noah and Sophie were both scared, but by walking together and sharing a torch they both got through the hike."
+    }
+  ]
+}

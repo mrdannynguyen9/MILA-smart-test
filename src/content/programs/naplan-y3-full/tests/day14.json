@@ -69,12 +69,12 @@
       "passageId": "p1",
       "prompt": "\"His legs felt like [[jelly]].\" What does this tell you about Sam's legs?",
       "choices": [
-        "They felt wobbly and weak.",
         "They felt cold and wet.",
+        "They felt wobbly and weak.",
         "They felt strong and fast.",
         "They felt sore and scratched."
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Jelly wobbles. Sam was so nervous that his legs felt wobbly."
     },
     {
@@ -85,11 +85,11 @@
       "prompt": "How did Sam feel when he first walked onto the stage?",
       "choices": [
         "Bored",
-        "Nervous",
         "Angry",
+        "Nervous",
         "Sleepy"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "His legs felt like jelly and his hands were shaking. These are signs he was nervous."
     },
     {
@@ -116,10 +116,10 @@
       "choices": [
         "Mrs Patel whispered the words to him.",
         "Kenji held up a sign for him.",
-        "He had practised it so many times that he knew it by heart.",
-        "His line was written on the microphone."
+        "His line was written on the microphone.",
+        "He had practised it so many times that he knew it by heart."
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Sam \"remembered how many times he had practised\", so he knew the words without the paper."
     },
     {
@@ -157,12 +157,12 @@
       "passageId": "p2",
       "prompt": "Lina wants to take her bike to Palm Point. She must get there before 10 o'clock. Which ferry should she catch?",
       "choices": [
-        "The 8:00 am ferry",
         "The 9:30 am ferry",
+        "The 8:00 am ferry",
         "The 11:00 am ferry",
         "There is no ferry she can catch"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Bikes are not allowed on the 8:00 am ferry. The 9:30 am ferry gets to Palm Point at 9:45 am, before 10."
     },
     {
@@ -201,11 +201,11 @@
       "prompt": "What is the paperclip used for?",
       "choices": [
         "To make a hole in the cup",
-        "To stop the string slipping back out of the cup",
         "To make the sound louder",
+        "To stop the string slipping back out of the cup",
         "To join the two cups together"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Step 3 says, \"The paperclip stops the string from slipping back out.\""
     },
     {
@@ -230,12 +230,12 @@
       "passageId": "p3",
       "prompt": "Your voice makes the cup \"shake very quickly, or [[vibrate]]\". What does **vibrate** mean?",
       "choices": [
-        "Move backwards and forwards very fast",
+        "Get very hot",
         "Break into small pieces",
         "Change colour",
-        "Get very hot"
+        "Move backwards and forwards very fast"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The text explains it: to vibrate is to shake very quickly."
     },
     {
@@ -245,12 +245,12 @@
       "passageId": "p3",
       "prompt": "Zoe made a cup telephone, but her friend could not hear her. What is the most likely reason?",
       "choices": [
-        "She used paper cups.",
-        "Her string was 5 metres long.",
         "The string was hanging loose.",
+        "Her string was 5 metres long.",
+        "She used paper cups.",
         "She spoke into her cup."
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The tip says if the string hangs loose, the sound will not travel well."
     },
     {
@@ -289,11 +289,11 @@
       "prompt": "The lanterns are \"strung [[like necklaces]]\". What picture does this give you?",
       "choices": [
         "The lanterns are tiny and shiny like jewels.",
-        "The lanterns hang in long rows, like beads on a string.",
         "People are wearing lanterns around their necks.",
+        "The lanterns hang in long rows, like beads on a string.",
         "The lanterns are for sale at a jewellery stall."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "A necklace is beads on a string. The lanterns hang in rows along a string in the same way."
     },
     {
@@ -303,12 +303,12 @@
       "passageId": "p4",
       "prompt": "Why does the poet write, \"no, I mean the best I've ever SMELLED!\"?",
       "choices": [
-        "To fix a funny mistake, because you smell noodles, you don't see them",
+        "To start a new story about noodles",
         "To show the noodles smell bad",
         "To tell us the child cannot see well",
-        "To start a new story about noodles"
+        "To fix a funny mistake, because you smell noodles, you don't see them"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The child first says \"seen\", then fixes it. You smell food, so it is a joke about the mix-up."
     },
     {
@@ -337,12 +337,12 @@
       "passageId": "p4",
       "prompt": "How does the child feel about the night market?",
       "choices": [
-        "Scared of the crowds",
-        "Bored and keen to go home",
         "Excited and happy to be there",
+        "Bored and keen to go home",
+        "Scared of the crowds",
         "Cross with Nan and Dad"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "The child enjoys the lights, smells, food and music, and even jokes about being hungry."
     },
     {
@@ -368,11 +368,11 @@
       "prompt": "What is this text mostly about?",
       "choices": [
         "How to build a bridge out of logs",
-        "Different kinds of bridges and how they work",
         "The workers who built the Sydney Harbour Bridge",
+        "Different kinds of bridges and how they work",
         "Why the Romans liked stone"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Each part explains a type of bridge, with a famous example at the end."
     },
     {
@@ -382,12 +382,12 @@
       "passageId": "p5",
       "prompt": "Why does the writer tell us about people laying a fallen log across a creek?",
       "choices": [
-        "To give a simple example of a beam bridge",
+        "To tell us that creeks are dangerous",
         "To show that logs are stronger than steel",
         "To explain how the Romans built bridges",
-        "To tell us that creeks are dangerous"
+        "To give a simple example of a beam bridge"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "A log held up at each end is a beam bridge. It helps us picture the simplest kind of bridge."
     },
     {
@@ -409,12 +409,12 @@
       "passageId": "p5",
       "prompt": "Sydney locals gave the bridge a [[nickname]]. What is a nickname?",
       "choices": [
-        "A name for a bridge that is very old",
         "An extra, friendly name people use instead of the real name",
+        "A name for a bridge that is very old",
         "The name of the person who built something",
         "A secret name that nobody knows"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "\"The Coathanger\" is not its real name. It is a fun extra name, which is a nickname."
     },
     {
@@ -425,11 +425,11 @@
       "prompt": "A town needs a bridge to cross a very wide river. Which kind of bridge does the text suggest would be best?",
       "choices": [
         "A beam bridge",
-        "A log bridge",
         "A suspension bridge",
+        "A log bridge",
         "A small stone bridge"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The text says suspension bridges \"can cross very wide stretches of water\"."
     },
     {
@@ -440,11 +440,11 @@
       "prompt": "Why did Ruby write this letter?",
       "choices": [
         "To explain the rules of knucklebones",
-        "To persuade schools to bring back old playground games",
         "To tell a story about her grandfather",
+        "To persuade schools to bring back old playground games",
         "To complain about the price of marbles"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Ruby says \"every school should bring back the playground games\" and gives reasons to convince readers."
     },
     {
@@ -456,10 +456,10 @@
       "choices": [
         "A bag of marbles",
         "A long piece of elastic",
-        "Only a piece of chalk",
-        "A screen"
+        "A screen",
+        "Only a piece of chalk"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Ruby writes, \"You can play hopscotch with nothing but a piece of chalk.\""
     },
     {
@@ -469,12 +469,12 @@
       "passageId": "p6",
       "prompt": "Why does Ruby tell the story about her grandfather playing knucklebones?",
       "choices": [
-        "To show that her grandfather likes to win",
         "To show that old games can bring people of all ages together",
+        "To show that her grandfather likes to win",
         "To show that knucklebones is too hard for children",
         "To show that her class is not good at games"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The story comes in her \"old games bring people together\" reason. A grandfather and children all played together."
     },
     {
@@ -500,11 +500,11 @@
       "prompt": "Some people say the games are [[old-fashioned]]. What does **old-fashioned** mean?",
       "choices": [
         "Broken and worn out",
-        "From an earlier time and not modern",
         "Very expensive to buy",
+        "From an earlier time and not modern",
         "Only for adults"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Old-fashioned means something comes from long ago and is not modern."
     },
     {

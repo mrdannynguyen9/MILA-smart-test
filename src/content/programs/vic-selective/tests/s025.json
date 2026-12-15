@@ -21,11 +21,11 @@
       "prompt": "If **BAT** is written **CBU**, how is **HAT** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
       "choices": [
         "ICU",
-        "IBU",
+        "IBT",
         "GZS",
-        "IBT"
+        "IBU"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Each letter moves one step along: B→C, A→B, T→U. So H→I, A→B, T→U: IBU."
     },
     {
@@ -46,12 +46,12 @@
       "skill": "verb.codes",
       "prompt": "If A = 1, B = 2, C = 3 and so on, what is the code for **CAB**?",
       "choices": [
-        "3 2 1",
-        "1 2 3",
         "3 1 2",
+        "1 2 3",
+        "3 2 1",
         "2 1 3"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "C is 3, A is 1 and B is 2, so CAB is 3 1 2."
     },
     {
@@ -102,10 +102,10 @@
       "choices": [
         "APT",
         "TAP",
-        "PAT",
-        "PTA"
+        "PTA",
+        "PAT"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The code writes the word backwards. TAP backwards is PAT."
     },
     {
@@ -126,12 +126,12 @@
       "skill": "verb.codes",
       "prompt": "If **CAT** is written **3 1 20**, how is **BAT** written?\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
       "choices": [
-        "2 1 19",
-        "3 1 20",
         "2 1 20",
+        "3 1 20",
+        "2 1 19",
         "2 2 20"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Each letter is its place in the alphabet. B is 2, A is 1, T is 20."
     },
     {
@@ -155,11 +155,11 @@
       "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**the elf**",
       "choices": [
         "elf",
-        "eel",
         "bee",
+        "eel",
         "hen"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Push them together: th**eel**f. The \"e\" is from the and \"el\" from elf: eel."
     },
     {
@@ -169,11 +169,11 @@
       "prompt": "Which pair of words are **opposites**?",
       "choices": [
         "tiny – small",
-        "polite – rude",
+        "quick – fast",
         "shout – yell",
-        "quick – fast"
+        "polite – rude"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Polite and rude are opposites. The other pairs mean the same."
     }
   ]

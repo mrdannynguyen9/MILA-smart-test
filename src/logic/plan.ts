@@ -30,14 +30,14 @@ export function yearName(level: number | undefined) {
 }
 
 /** First day of a month in the calendar year the child is in a given school year. */
-export function dateInYearLevel(child: Child, yearLevel: number, month: number): Date | undefined {
+export function dateInYearLevel(child: Child, yearLevel: number, month: number, day = 1): Date | undefined {
   const p = prepYear(child)
-  return p === undefined ? undefined : new Date(p + yearLevel, month - 1, 1)
+  return p === undefined ? undefined : new Date(p + yearLevel, month - 1, day)
 }
 
 /** When the child sits this program's real test (approximate: first of the month). */
 export const targetDate = (child: Child, program: Program) =>
-  program.target ? dateInYearLevel(child, program.target.yearLevel, program.target.month) : undefined
+  program.target ? dateInYearLevel(child, program.target.yearLevel, program.target.month, program.target.day) : undefined
 
 /** Suggested first day for a program (never in the past). Undefined = start now. */
 export function suggestedStart(child: Child, program: Program, today = new Date()): string | undefined {
@@ -88,3 +88,20 @@ export const fmtMonthYear = (d: Date) => d.toLocaleDateString('en-AU', { month: 
 /** "Thu, 1 Apr 2027" from "2027-04-01" (or a Date). */
 export const fmtDay = (d: string | Date) =>
   (typeof d === 'string' ? new Date(`${d}T00:00:00`) : d).toLocaleDateString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' })
+
+/** "Tuesday 15 December 2026". */
+export const fmtLongDay = (d = new Date()) => d.toLocaleDateString('en-AU', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+
+/** Kid-facing countdown to the program's real test, e.g. "about 85 days until your NAPLAN test". */
+export function countdown(child: Child, program: Program, now = new Date()): string | undefined {
+  const td = targetDate(child, program)
+  if (!td || !program.target) return undefined
+  const start = new Date(now.getFullYear(), now.getMonth(), now.getDate())
+  const days = Math.round((td.getTime() - start.getTime()) / 86400000)
+  const label = program.target.label
+  if (days < 0) return undefined
+  if (days === 0) return `your ${label} is around now. You've got this!`
+  if (days === 1) return `your ${label} is about tomorrow!`
+  if (days <= 120) return `about ${days} days until your ${label}`
+  return `about ${timeUntil(td, now)} until your ${label}`
+}

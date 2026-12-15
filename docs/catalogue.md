@@ -5,44 +5,44 @@ pick new topics, passages, words and contexts, and practise the skills with the 
 
 ## NAPLAN Year 3 Practice (`naplan-y3`)
 
-30 tests, 544 questions.
+65 tests, 1168 questions.
 
 ### Questions per skill (lowest first)
 
-- Persuasive writing (`writing.persuasive`): 2
-- Story writing (`writing.narrative`): 3
-- Complete sentences (`conv.sentences`): 4
-- Full stops, ? and ! (`conv.end-punct`): 6
-- Commas (`conv.commas`): 6
-- Speech marks (`conv.speech`): 6
-- Pronouns (`conv.pronouns`): 7
-- Past, present & future (`conv.tense`): 8
-- Joining words (`conv.conjunctions`): 8
-- Choosing the right word (`conv.word-choice`): 8
-- Apostrophes (`conv.apostrophes`): 9
-- Chance (`num.chance`): 10
-- Capital letters (`conv.capitals`): 10
-- Nouns, verbs & adjectives (`conv.word-types`): 10
-- Matching words (is/are, was/were) (`conv.agreement`): 10
-- Main idea (`read.main-idea`): 11
-- Characters & feelings (`read.character`): 13
-- Why the author wrote it (`read.purpose`): 13
-- Maps, position & turns (`num.position`): 14
-- Graphs & tables (`num.data`): 14
-- Length, mass & capacity (`num.measure`): 15
-- 2D & 3D shapes (`num.shapes`): 15
-- Fractions (`num.fractions`): 16
-- Patterns & number sentences (`num.patterns`): 16
-- Groups, sharing & times tables (`num.mult-div`): 17
-- Place value & numbers (`num.place-value`): 19
-- Money (`num.money`): 20
-- Adding & subtracting (`num.add-sub`): 21
-- Time & calendars (`num.time`): 23
-- How texts are set out (`read.structure`): 23
-- Word meanings (`read.vocab`): 26
-- Working things out (`read.inference`): 29
-- Finding information (`read.literal`): 37
-- Spelling (`conv.spelling`): 100
+- Persuasive writing (`writing.persuasive`): 4
+- Story writing (`writing.narrative`): 6
+- Complete sentences (`conv.sentences`): 14
+- Full stops, ? and ! (`conv.end-punct`): 16
+- Commas (`conv.commas`): 16
+- Speech marks (`conv.speech`): 16
+- Joining words (`conv.conjunctions`): 16
+- Choosing the right word (`conv.word-choice`): 16
+- Capital letters (`conv.capitals`): 17
+- Nouns, verbs & adjectives (`conv.word-types`): 17
+- Past, present & future (`conv.tense`): 17
+- Pronouns (`conv.pronouns`): 17
+- Apostrophes (`conv.apostrophes`): 18
+- Matching words (is/are, was/were) (`conv.agreement`): 18
+- Chance (`num.chance`): 24
+- Why the author wrote it (`read.purpose`): 26
+- Characters & feelings (`read.character`): 27
+- Main idea (`read.main-idea`): 27
+- Maps, position & turns (`num.position`): 31
+- 2D & 3D shapes (`num.shapes`): 32
+- Graphs & tables (`num.data`): 33
+- Patterns & number sentences (`num.patterns`): 35
+- Fractions (`num.fractions`): 37
+- Length, mass & capacity (`num.measure`): 37
+- Groups, sharing & times tables (`num.mult-div`): 40
+- Money (`num.money`): 41
+- Place value & numbers (`num.place-value`): 43
+- How texts are set out (`read.structure`): 43
+- Adding & subtracting (`num.add-sub`): 45
+- Time & calendars (`num.time`): 46
+- Word meanings (`read.vocab`): 57
+- Working things out (`read.inference`): 76
+- Finding information (`read.literal`): 80
+- Spelling (`conv.spelling`): 190
 
 ### Passages used
 
@@ -76,10 +76,46 @@ pick new topics, passages, words and contexts, and practise the skills with the 
 - day27: How to Play Handball (Procedure)
 - day27: Lighthouses: Lights for Ships (Information)
 - day27: Let's Get Greenvale Riding! (Persuasive text)
+- day32: Glow-worms: Lights in the Dark (Information)
+- day32: The Orange Triangles (Story)
+- day32: How Fast Are Your Reactions? (Procedure)
+- day38: Leave It as You Found It (Persuasive text)
+- day38: Hailstorm (Poem)
+- day38: A Letter from Parkes (Letter)
+- day42: Twiggy Goes Missing (Story)
+- day42: Banksias: Waiting for Fire (Information)
+- day42: Stargazing Night at Hilltop Primary (Notice)
+- day44: The Huntsman in the Bathroom (Story)
+- day44: Coral Cove Aquarium: Today's Shows (Timetable)
+- day44: The Southerly (Poem)
+- day44: Make a Shadow Clock (Procedure)
+- day44: Octopuses: Soft, Smart and Sneaky (Information)
+- day44: Switch Off for the Bogong Moths (Persuasive text)
+- day47: Melbourne's Trams: Then and Now (Information)
+- day47: The Spare Goalkeeper (Story)
+- day47: Peak Hour (Poem)
+- day50: How to Fold a Dart Plane (Procedure)
+- day50: The Wrong Suitcase (Story)
+- day50: A Skate Park for Hillview (Persuasive text)
+- day53: An Email from Sydney (Email)
+- day53: Reading with Your Fingertips (Information)
+- day53: The Night Hike (Story)
+- day59: Bayside Sports Club Holiday Clinics (Notice)
+- day59: The Story of the Paralympic Games (Information)
+- day59: Lost at the Market (Story)
+- day63: Coding Is for Everyone (Persuasive text)
+- day63: The Last Lap (Poem)
+- day63: The Caravan Park Talent Show (Story)
+- day65: The Dropped Baton (Story)
+- day65: City Explorer Bus Timetable (Timetable)
+- day65: How to Set Up a Chessboard (Procedure)
+- day65: Platform Three (Poem)
+- day65: From Running Machine to Racing Bike (Information)
+- day65: Save the Starlight Cinema (Persuasive text)
 
 ### Spelling words used
 
-action, always, babies, baking, beach, because, beginning, boxes, bright, brushes, careful, carried, cherries, clapping, coach, coat, could, cream, different, dropped, eighteen, enough, families, fearless, flight, float, footpath, foxes, fraction, fright, frightened, green, hoping, hopping, jumped, kneel, knot, ladies, laughed, loudly, lunchboxes, making, nation, night, paint, people, ponies, quietly, rainbow, reheat, roast, said, shiny, should, smiling, snowing, station, stay, stopped, stripes, sunflower, sunshine, thankful, they, thought, thumb, toast, train, unpack, wrapped
+action, afraid, always, answer, autumn, babies, baking, beach, beautiful, because, beginning, berries, boxes, breakfast, bridge, bright, brushes, careful, carried, caught, cheerful, cherries, clapping, climbed, coach, coat, could, cream, darkness, daughter, different, dinosaur, dolphin, dropped, earth, eighteen, enough, exciting, families, fearless, flight, float, footpath, foxes, fraction, fright, frightened, giraffe, green, guess, heavier, honest, hoping, hopping, hurried, important, island, journey, jumped, kneel, knives, knot, knuckle, ladies, laughed, leaves, library, loudly, lunchboxes, making, mountain, nation, night, noisy, nurse, ocean, often, ourselves, paddock, paint, people, picture, pieces, pocket, ponies, prettiest, purple, quarter, question, quietly, rainbow, reheat, return, roast, said, sandwich, scarves, scratched, shiny, should, shoulder, shouted, smiling, sneeze, snowing, station, stay, stopped, stripes, studied, suddenly, sugar, sunflower, sunshine, taught, teacher, thankful, they, thirsty, thought, thousand, through, thumb, toast, tomorrow, train, treasure, turkeys, unhappy, unpack, village, visitor, weather, wheel, winning, wonderful, worried, wrapped, writing, young
 
 ### Writing prompts used
 
@@ -88,10 +124,15 @@ action, always, babies, baking, beach, because, beginning, boxes, bright, brushe
 - day20 (narrative): The Lost Treasure Map
 - day25 (persuasive): Every School Needs a Pet
 - day29 (narrative): The Day Everything Changed Size
+- day34 (narrative): The Day the Animals Could Talk
+- day41 (persuasive): Every Kid Should Learn an Instrument
+- day48 (narrative): Lost in the Museum
+- day55 (persuasive): Our Town Needs a Bigger Playground
+- day62 (narrative): The Mysterious Invitation
 
 ### Tests
 
-day01 Numbers and Shapes · day02 Hats, Spines and Parties · day03 Spelling & Grammar: Warm-Up Words · day04 Clocks, Coins and Groups · day05 Crabs, Rain and Sandcastles · day06 The Secret Door · day07 Spelling & Grammar: Sounds and Sentences · day08 Fractions, Measuring and Maps · day09 Letters, the Moon and a Cheeky Magpie · day10 Spelling & Grammar: Speech Marks and Snappy Spelling · day11 Number Mix-Up · day12 Camp, Crocs and Coral · day13 Should Kids Have Homework? · day14 Spelling & Grammar: Word Detective · day15 Problem Solver Challenge · day16 Gardens, Blackouts and Holiday Fun · day17 Spelling & Grammar: Tricky Bits · day18 Number Detective Mix-Up · day19 Salt Lakes, Science Fairs and a Runaway Kite · day20 The Lost Treasure Map · day21 Spelling & Grammar: Champion Challenge · day22 Full Practice Test: Numeracy 1 · day23 Full Practice Test: Reading 1 · day24 Full Practice Test: Spelling & Grammar 1 · day25 Every School Needs a Pet · day26 Full Practice Test: Numeracy 2 · day27 Full Practice Test: Reading 2 · day28 Full Practice Test: Spelling & Grammar 2 · day29 The Day Everything Changed Size · day30 Final Practice Test: Numeracy
+day01 Numbers and Shapes · day02 Hats, Spines and Parties · day03 Spelling & Grammar: Warm-Up Words · day04 Clocks, Coins and Groups · day05 Crabs, Rain and Sandcastles · day06 The Secret Door · day07 Spelling & Grammar: Sounds and Sentences · day08 Fractions, Measuring and Maps · day09 Letters, the Moon and a Cheeky Magpie · day10 Spelling & Grammar: Speech Marks and Snappy Spelling · day11 Number Mix-Up · day12 Camp, Crocs and Coral · day13 Should Kids Have Homework? · day14 Spelling & Grammar: Word Detective · day15 Problem Solver Challenge · day16 Gardens, Blackouts and Holiday Fun · day17 Spelling & Grammar: Tricky Bits · day18 Number Detective Mix-Up · day19 Salt Lakes, Science Fairs and a Runaway Kite · day20 The Lost Treasure Map · day21 Spelling & Grammar: Champion Challenge · day22 Full Practice Test: Numeracy 1 · day23 Full Practice Test: Reading 1 · day24 Full Practice Test: Spelling & Grammar 1 · day25 Every School Needs a Pet · day26 Full Practice Test: Numeracy 2 · day27 Full Practice Test: Reading 2 · day28 Full Practice Test: Spelling & Grammar 2 · day29 The Day Everything Changed Size · day30 Final Practice Test: Numeracy · day31 School Fair Numbers · day32 Glow-worms, Bushwalks and Quick Hands · day33 Spelling & Grammar: Bridges, Dolphins and Giraffes · day34 The Day the Animals Could Talk · day35 Sports Day Maths · day36 Spelling & Grammar: Leaves, Berries and Commas · day37 Full Practice Test: Numeracy 3 · day38 Rock Pools, Hailstones and a Giant Dish · day39 Spelling & Grammar: Islands, Dinosaurs and Silent Letters · day40 A Day at the Beach · day41 Every Kid Should Learn an Instrument · day42 Stick Insects, Banksias and a Starry Night · day43 Down on the Farm · day44 Full Practice Test: Reading 3 · day45 Spelling & Grammar: Super Speller Showdown · day46 Shopping Day Maths · day47 Trams, Goalkeepers and Peak Hour · day48 Lost in the Museum · day49 Spelling & Grammar: Mountain Climb · day50 Paper Planes, Suitcases and Skate Parks · day51 Full Practice Test: Spelling & Grammar 3 · day52 A Day at the Zoo · day53 Harbour Views, Raised Dots and a Night Hike · day54 Spelling & Grammar: Under the Sea · day55 Our Town Needs a Bigger Playground · day56 All Aboard the Number Train · day57 Spelling & Grammar: Pirate Treasure · day58 Full Practice Test: Numeracy 4 · day59 Holiday Clinics, Champions and a Busy Market · day60 Spelling & Grammar: Down on the Farm · day61 Camping Trip Maths · day62 The Mysterious Invitation · day63 Code, a Last Lap and a Talent Show · day64 Library and Kitchen Maths · day65 Full Practice Test: Reading 4
 
 ## NAPLAN Year 3 Full Tests (`naplan-y3-full`)
 

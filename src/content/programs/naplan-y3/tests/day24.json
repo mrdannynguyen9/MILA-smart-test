@@ -28,11 +28,11 @@
       "prompt": "Which sentence uses capital letters correctly?",
       "choices": [
         "on monday, sam went to Perth.",
-        "On Monday, Sam went to Perth.",
         "On monday, Sam went to perth.",
+        "On Monday, Sam went to Perth.",
         "On Monday, sam went to Perth."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "The first word, days of the week (Monday), names of people (Sam) and places (Perth) all start with a capital letter."
     },
     {
@@ -55,10 +55,10 @@
       "choices": [
         "dont",
         "do'nt",
-        "don't",
-        "dont'"
+        "dont'",
+        "don't"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The apostrophe goes where the letter o in 'not' was taken out: don't."
     },
     {
@@ -90,12 +90,12 @@
       "skill": "conv.agreement",
       "prompt": "Choose the word that fits.\n\nThe birds ___ singing in the tree.",
       "choices": [
-        "is",
         "are",
+        "is",
         "was",
         "am"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "There is more than one bird, so we use 'are'."
     },
     {
@@ -117,11 +117,11 @@
       "prompt": "Choose the word that fits.\n\nYesterday we ___ to the zoo.",
       "choices": [
         "go",
-        "goes",
         "went",
+        "goes",
         "going"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'Yesterday' tells us it already happened, so we need the past tense: went."
     },
     {
@@ -165,11 +165,11 @@
       "prompt": "Which sentence uses commas correctly?",
       "choices": [
         "I packed a drink an apple, and a sandwich.",
-        "I packed a drink, an apple and a sandwich.",
         "I packed, a drink an apple and a sandwich.",
+        "I packed a drink, an apple and a sandwich.",
         "I packed a drink, an apple, and, a sandwich."
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "In a list, a comma goes between the things, and 'and' goes before the last one."
     },
     {
@@ -191,11 +191,11 @@
       "prompt": "Choose the correct word.\n\nThe children forgot ___ lunch boxes.",
       "choices": [
         "there",
-        "their",
+        "thier",
         "they're",
-        "thier"
+        "their"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'Their' means belonging to them. The lunch boxes belong to the children."
     },
     {
@@ -227,12 +227,12 @@
       "skill": "conv.pronouns",
       "prompt": "Choose the word that fits.\n\nMia and I went to the shop. The shopkeeper gave ___ a free apple each.",
       "choices": [
-        "we",
         "us",
+        "we",
         "our",
         "I"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The apples were given to Mia and me, so we use 'us'."
     },
     {
@@ -254,11 +254,11 @@
       "prompt": "Which sentence should end with a question mark?",
       "choices": [
         "I wonder where the cat is",
-        "Tell me where the cat is",
         "Where is the cat",
+        "Tell me where the cat is",
         "The cat is under the bed"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "'Where is the cat' asks a question. The others tell or ask someone to do something, so they end with a full stop."
     },
     {
@@ -280,11 +280,11 @@
       "prompt": "Choose the best joining word.\n\nI wanted to play outside, ___ it was raining, so I stayed in.",
       "choices": [
         "so",
-        "but",
         "or",
+        "but",
         "because"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'But' joins two ideas that go against each other: I wanted to play, but it was raining."
     },
     {
@@ -317,11 +317,11 @@
       "prompt": "Which sentence uses speech marks correctly?",
       "choices": [
         "Can I help? asked Leo.",
-        "\"Can I help?\" asked Leo.",
+        "Can I \"help?\" asked Leo.",
         "\"Can I help? asked Leo.\"",
-        "Can I \"help?\" asked Leo."
+        "\"Can I help?\" asked Leo."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Speech marks go around only the words that are spoken: \"Can I help?\""
     },
     {
@@ -371,12 +371,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Pick the word that shows the tail belongs to **one** dog.\n\nThe ___ tail was wagging.",
       "choices": [
-        "dogs",
         "dog's",
+        "dogs",
         "dogs'",
         "dog,s"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "For one owner, add an apostrophe and s: the dog's tail."
     },
     {
@@ -398,11 +398,11 @@
       "prompt": "Which of these is a complete sentence?",
       "choices": [
         "Running down the hill.",
-        "The big red bus.",
         "Ella kicked the ball into the net.",
+        "The big red bus.",
         "When the bell rang."
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "A complete sentence tells who (Ella) and what they did (kicked the ball). It makes sense on its own."
     },
     {
@@ -458,11 +458,11 @@
       "prompt": "Choose the word that fits.\n\nThere ___ lots of shells on the beach.",
       "choices": [
         "is",
-        "are",
         "was",
+        "are",
         "be"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "There are many shells (more than one), so we use 'are'."
     }
   ]

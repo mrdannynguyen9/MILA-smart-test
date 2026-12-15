@@ -1,0 +1,271 @@
+{
+  "id": "day49",
+  "programId": "naplan-y3",
+  "order": 49,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Mountain Climb",
+  "blurb": "Climb up through these words and sentences, one step at a time!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "mountain",
+      "sentence": "We climbed all the way to the top of the mountain.",
+      "answer": [
+        "mountain"
+      ],
+      "explanation": "'Mountain' has 'ou' like in 'out', and it ends in 'tain'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "my aunty lives in Darwin and visits us every Easter.",
+        "My aunty lives in Darwin and visits us every easter.",
+        "My aunty lives in Darwin and visits us every Easter.",
+        "My Aunty lives in darwin and visits us every easter."
+      ],
+      "answer": 2,
+      "explanation": "The first word, place names like Darwin and special days like Easter all need capital letters."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "shoulder",
+      "sentence": "The parrot sat on the pirate's shoulder.",
+      "answer": [
+        "shoulder"
+      ],
+      "explanation": "The 'oh' sound in 'shoulder' is spelt 'ou'. It ends in 'der'."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence needs a question mark at the end?",
+      "choices": [
+        "Where did you put my hat",
+        "Tell me where my hat is",
+        "My hat is under the bed",
+        "I wonder where my hat went"
+      ],
+      "answer": 0,
+      "explanation": "'Where did you put my hat' asks a question, so it needs a question mark. 'I wonder…' and 'Tell me…' are not questions."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "weather",
+      "sentence": "The weather was cold and windy today.",
+      "answer": [
+        "weather"
+      ],
+      "explanation": "In 'weather', the letters 'ea' make a short 'e' sound, like in 'bread'."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "We packed apples carrots, sandwiches and, juice for the hike.",
+        "We packed, apples, carrots, sandwiches and juice for the hike.",
+        "We packed apples, carrots sandwiches and juice, for the hike.",
+        "We packed apples, carrots, sandwiches and juice for the hike."
+      ],
+      "answer": 3,
+      "explanation": "In a list, a comma goes between each thing. The last two things are joined with 'and' instead."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "through",
+      "sentence": "The train went through a long, dark tunnel.",
+      "answer": [
+        "through"
+      ],
+      "explanation": "'Through' ends in 'ough', which says 'oo' in this word."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word correctly completes the sentence?\n\nThe twins share a bedroom. The ___ bedroom has bunk beds.",
+      "choices": [
+        "twins's",
+        "twins'",
+        "twin's",
+        "twins"
+      ],
+      "answer": 1,
+      "explanation": "The bedroom belongs to both twins. 'Twins' already ends in s, so the apostrophe goes after the s: twins'."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nPlease [[wisper]] in the library.",
+      "answer": [
+        "whisper"
+      ],
+      "explanation": "'Whisper' starts with 'wh', like 'what' and 'when'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"Can I help you,\" asked the shopkeeper.",
+        "\"Can I help you\"? asked the shopkeeper.",
+        "Can I help you? \"asked the shopkeeper.\"",
+        "\"Can I help you?\" asked the shopkeeper."
+      ],
+      "answer": 3,
+      "explanation": "The shopkeeper asks a question, so a question mark goes inside the speech marks, at the end of the spoken words."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "tomorrow",
+      "sentence": "We are going to the beach tomorrow.",
+      "answer": [
+        "tomorrow"
+      ],
+      "explanation": "'Tomorrow' has one 'm' and two 'r's: to-mor-row."
+    },
+    {
+      "id": "q12",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the TWO verbs (doing words) in this sentence.",
+      "sentence": "The kangaroo hopped across the field and drank from the creek.",
+      "answer": [
+        2,
+        7
+      ],
+      "explanation": "'Hopped' and 'drank' tell us what the kangaroo did, so they are verbs."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence?\n\nLast night the wind ___ our tent over.",
+      "choices": [
+        "blown",
+        "blew",
+        "blowed",
+        "blows"
+      ],
+      "answer": 1,
+      "explanation": "'Blow' is a tricky verb. When it happened in the past, we say 'blew', not 'blowed'."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "turkeys",
+      "sentence": "The turkeys gobbled loudly in the farmyard.",
+      "answer": [
+        "turkeys"
+      ],
+      "explanation": "'Turkey' ends in 'ey', so we just add 's': turkeys."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nThe pile of books ___ about to fall over.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "We are talking about ONE pile (the books are in it), so we use 'is'."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nGrandma gave Theo and ___ a jigsaw puzzle.",
+      "choices": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "answer": 2,
+      "explanation": "Take away 'Theo and'. 'Grandma gave me a puzzle' sounds right, so 'me' is correct."
+    },
+    {
+      "id": "q17",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "scratched",
+      "sentence": "The cat scratched at the back door.",
+      "answer": [
+        "scratched"
+      ],
+      "explanation": "'Scratch' ends in 'tch'. We add 'ed' because it already happened."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word best joins the two ideas?\n\nElla kept running ___ her legs were tired.",
+      "choices": [
+        "if",
+        "although",
+        "because",
+        "so"
+      ],
+      "answer": 1,
+      "explanation": "'Although' joins two ideas that don't seem to go together: her legs were tired, but she still kept running."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI [[promiss]] to feed the fish every day.",
+      "answer": [
+        "promise"
+      ],
+      "explanation": "'Promise' ends in 'ise', even though it sounds like 'iss'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is a complete sentence?",
+      "choices": [
+        "Running down the hill with a kite.",
+        "After the storm had passed.",
+        "The big red kite that Sam made.",
+        "Sam flew his kite after the storm."
+      ],
+      "answer": 3,
+      "explanation": "A complete sentence makes sense on its own. It tells us who (Sam) and what he did (flew his kite)."
+    }
+  ]
+}

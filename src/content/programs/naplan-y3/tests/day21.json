@@ -27,12 +27,12 @@
       "skill": "conv.speech",
       "prompt": "Which sentence is punctuated correctly?",
       "choices": [
-        "\"I'm ready,\" said Leo. \"Let's go!\"",
         "\"I'm ready\" said Leo, \"Let's go!\"",
+        "\"I'm ready,\" said Leo. \"Let's go!\"",
         "\"I'm ready, said Leo. Let's go!\"",
         "I'm ready,\" said Leo. \"Let's go!"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Each thing Leo says has its own speech marks. A comma goes inside the first speech marks, before 'said Leo'."
     },
     {
@@ -41,12 +41,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Which word correctly completes the sentence? The cat licked ___ paw.",
       "choices": [
-        "its",
-        "it's",
         "its'",
+        "it's",
+        "its",
         "it is"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "'Its' with no apostrophe means 'belonging to it'. 'It's' means 'it is'."
     },
     {
@@ -103,11 +103,11 @@
       "prompt": "Which word correctly completes the sentence? By the time we arrived, the movie ___ already started.",
       "choices": [
         "has",
-        "had",
+        "having",
         "have",
-        "having"
+        "had"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The movie started before we arrived, and both things are in the past, so we use 'had'."
     },
     {
@@ -128,12 +128,12 @@
       "skill": "conv.agreement",
       "prompt": "Which word correctly completes the sentence? One of my friends ___ a pet lizard.",
       "choices": [
-        "have",
         "has",
+        "have",
         "are",
         "were"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Only ONE friend has the lizard, so we use 'has'."
     },
     {
@@ -182,12 +182,12 @@
       "skill": "conv.word-choice",
       "prompt": "Which word correctly completes the sentence? ___ coming to the party on Saturday?",
       "choices": [
-        "Who's",
         "Whose",
+        "Who's",
         "Whos",
         "Who'se"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'Who's' is short for 'who is'. 'Whose' asks who owns something."
     },
     {
@@ -196,12 +196,12 @@
       "skill": "conv.commas",
       "prompt": "Which sentence uses a comma correctly?",
       "choices": [
-        "When the bell rang, the children lined up.",
-        "When the bell, rang the children lined up.",
         "When, the bell rang the children lined up.",
+        "When the bell, rang the children lined up.",
+        "When the bell rang, the children lined up.",
         "When the bell rang the children, lined up."
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The comma goes after the 'when' part of the sentence, before the main part."
     },
     {
@@ -233,12 +233,12 @@
       "skill": "conv.conjunctions",
       "prompt": "Which word correctly completes the sentence? You must swim between the flags ___ you want to stay safe.",
       "choices": [
-        "if",
+        "but",
         "unless",
         "although",
-        "but"
+        "if"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'If' tells us what you need to do to stay safe."
     },
     {
@@ -259,12 +259,12 @@
       "skill": "conv.sentences",
       "prompt": "Which of these is a complete sentence?",
       "choices": [
-        "Because the dog was barking.",
+        "The dog next door barks at the postman.",
         "The dog that lived next door.",
         "Barking at the postman every day.",
-        "The dog next door barks at the postman."
+        "Because the dog was barking."
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "A complete sentence makes sense on its own. It tells us who (the dog) and what it does (barks)."
     }
   ]

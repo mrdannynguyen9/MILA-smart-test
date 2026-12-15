@@ -1,0 +1,290 @@
+{
+  "id": "day56",
+  "programId": "naplan-y3",
+  "order": 56,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "All Aboard the Number Train",
+  "blurb": "Tickets please! Today’s maths takes a trip on the train, with timetables, maps and more.",
+  "timeLimitMin": 25,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "What number is **300 more** than **6850**?",
+      "choices": [
+        "6880",
+        "7050",
+        "7150",
+        "9850"
+      ],
+      "answer": 2,
+      "explanation": "8 hundreds and 3 more hundreds make 11 hundreds, which is 1 thousand and 1 hundred. So 6850 + 300 = 7150."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "What is **456 + 387**?",
+      "inputMode": "numeric",
+      "answer": [
+        "843"
+      ],
+      "explanation": "400 + 300 = 700, 50 + 80 = 130 and 6 + 7 = 13. Then 700 + 130 + 13 = 843."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "Here is the train timetable. How long does the train take to go from **Brookfield** to **Riverton**?",
+      "image": "<svg viewBox='0 0 320 248' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='160' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Train timetable</text><rect x='10' y='38' width='170' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Station</text><rect x='180' y='38' width='130' height='40' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='63.6' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>Time</text><rect x='10' y='78' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>Hillview</text><rect x='180' y='78' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='103.6' font-size='16' text-anchor='middle' fill='#1F2937'>9:05 am</text><rect x='10' y='118' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>Brookfield</text><rect x='180' y='118' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='143.6' font-size='16' text-anchor='middle' fill='#1F2937'>9:20 am</text><rect x='10' y='158' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>Lakeside</text><rect x='180' y='158' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='183.6' font-size='16' text-anchor='middle' fill='#1F2937'>9:48 am</text><rect x='10' y='198' width='170' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>Riverton</text><rect x='180' y='198' width='130' height='40' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='245' y='223.6' font-size='16' text-anchor='middle' fill='#1F2937'>10:15 am</text></svg>",
+      "choices": [
+        "45 minutes",
+        "55 minutes",
+        "1 hour 5 minutes",
+        "1 hour 55 minutes"
+      ],
+      "answer": 1,
+      "explanation": "The train leaves Brookfield at 9:20 and gets to Riverton at 10:15. From 9:20 to 10:00 is 40 minutes, then 15 more is 55 minutes."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "The graph shows how many people are in each train carriage. How many people are in carriages **A and D together**?",
+      "image": "<svg viewBox='0 0 400 277' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>People in each carriage</text><line x1='132.5' y1='45' x2='132.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='155' y1='45' x2='155' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><line x1='177.5' y1='45' x2='177.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='200' y1='45' x2='200' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><line x1='222.5' y1='45' x2='222.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='245' y1='45' x2='245' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><line x1='267.5' y1='45' x2='267.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='290' y1='45' x2='290' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><line x1='312.5' y1='45' x2='312.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='335' y1='45' x2='335' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><line x1='357.5' y1='45' x2='357.5' y2='229' stroke='#E5E7EB' stroke-width='1.2'/><line x1='380' y1='45' x2='380' y2='229' stroke='#C7CCD4' stroke-width='1.2'/><text x='110' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>0</text><text x='155' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>10</text><text x='200' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>20</text><text x='245' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>30</text><text x='290' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>40</text><text x='335' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>50</text><text x='380' y='249' font-size='13' text-anchor='middle' fill='#1F2937'>60</text><rect x='110' y='54' width='157.5' height='28' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><text x='100' y='73' font-size='14' text-anchor='end' fill='#1F2937' font-weight='bold'>A</text><rect x='110' y='100' width='225' height='28' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><text x='100' y='119' font-size='14' text-anchor='end' fill='#1F2937' font-weight='bold'>B</text><rect x='110' y='146' width='202.5' height='28' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><text x='100' y='165' font-size='14' text-anchor='end' fill='#1F2937' font-weight='bold'>C</text><rect x='110' y='192' width='90' height='28' fill='#F59E0B' stroke='#1F2937' stroke-width='1.5'/><text x='100' y='211' font-size='14' text-anchor='end' fill='#1F2937' font-weight='bold'>D</text><line x1='110' y1='45' x2='110' y2='229' stroke='#1F2937' stroke-width='2'/><line x1='110' y1='229' x2='380' y2='229' stroke='#1F2937' stroke-width='2'/><text x='245' y='271' font-size='14' text-anchor='middle' fill='#1F2937'>Number of people</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "Carriage A has 35 people (halfway between 30 and 40) and carriage D has 20. 35 + 20 = 55."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.shapes",
+      "prompt": "A train carriage is shaped like a **rectangular prism** (a box shape). How many **corners** (vertices) does a rectangular prism have?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "A box has 4 corners on the top and 4 corners on the bottom. 4 + 4 = 8."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Kip is at the **station** (B3). Which directions take him to the **museum**?",
+      "image": "<svg viewBox='0 0 416 292' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><text x='62' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>A</text><text x='126' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>B</text><text x='190' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>C</text><text x='254' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>D</text><text x='318' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>E</text><text x='16' y='68' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='16' y='132' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='16' y='196' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='16' y='260' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><rect x='99' y='170' width='54' height='40' rx='6' fill='#FDE68A' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>station</text><rect x='227' y='42' width='54' height='40' rx='6' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>museum</text><rect x='35' y='42' width='54' height='40' rx='6' fill='#BBF7D0' stroke='#1F2937' stroke-width='1.2'/><text x='62' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>park</text><rect x='227' y='234' width='54' height='40' rx='6' fill='#BAE6FD' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='258.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>beach</text><rect x='291' y='170' width='54' height='40' rx='6' fill='#FED7AA' stroke='#1F2937' stroke-width='1.2'/><text x='318' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>zoo</text><rect x='99' y='42' width='54' height='40' rx='6' fill='#E9D5FF' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>school</text><polygon points='386,34 377,60 395,60' fill='#1F2937'/><text x='386' y='78' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>N</text></svg>",
+      "choices": [
+        "2 squares east, then 2 squares north",
+        "2 squares west, then 2 squares north",
+        "2 squares east, then 2 squares south",
+        "3 squares east, then 2 squares north"
+      ],
+      "answer": 0,
+      "explanation": "The museum is in D1. From B3, go right (east) 2 squares to D3, then up (north) 2 squares to D1."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "num.measure",
+      "prompt": "A train has **7** carriages. Each carriage is **20 m** long. How long is the train?",
+      "suffix": "m",
+      "inputMode": "numeric",
+      "answer": [
+        "140"
+      ],
+      "explanation": "7 lots of 20 m is 20 + 20 + 20 + 20 + 20 + 20 + 20 = 140 m."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "Which spinner gives an **equal chance** of landing on **red** or **blue**?",
+      "choiceImages": [
+        "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 110 110 L 110 15 A 95 95 0 0 1 205 110 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 205 110 A 95 95 0 0 1 110 205 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 110 205 A 95 95 0 0 1 15 110 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 15 110 A 95 95 0 0 1 110 15 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><line x1='110' y1='110' x2='127' y2='79' stroke='#1F2937' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='8' fill='#1F2937'/></svg>",
+        "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 110 110 L 110 15 A 95 95 0 0 1 205 110 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 205 110 A 95 95 0 0 1 110 205 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 110 205 A 95 95 0 0 1 15 110 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 15 110 A 95 95 0 0 1 110 15 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><line x1='110' y1='110' x2='127' y2='79' stroke='#1F2937' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='8' fill='#1F2937'/></svg>",
+        "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 110 110 L 110 15 A 95 95 0 0 1 192.3 62.5 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='141' y='61.3' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 192.3 62.5 A 95 95 0 0 1 192.3 157.5 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='172' y='115' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 192.3 157.5 A 95 95 0 0 1 110 205 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='141' y='168.7' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><path d='M 110 110 L 110 205 A 95 95 0 0 1 27.7 157.5 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='79' y='168.7' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 27.7 157.5 A 95 95 0 0 1 27.7 62.5 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='48' y='115' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 27.7 62.5 A 95 95 0 0 1 110 15 Z' fill='#F5C518' stroke='#1F2937' stroke-width='2'/><text x='79' y='61.3' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>yellow</text><line x1='110' y1='110' x2='127' y2='79' stroke='#1F2937' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='8' fill='#1F2937'/></svg>",
+        "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 110 110 L 110 15 A 95 95 0 0 1 205 110 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 205 110 A 95 95 0 0 1 110 205 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='153.8' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 110 205 A 95 95 0 0 1 15 110 Z' fill='#3B6FF0' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='158.8' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>blue</text><path d='M 110 110 L 15 110 A 95 95 0 0 1 110 15 Z' fill='#E5484D' stroke='#1F2937' stroke-width='2'/><text x='66.2' y='71.2' font-size='14' text-anchor='middle' fill='white' font-weight='bold'>red</text><line x1='110' y1='110' x2='127' y2='79' stroke='#1F2937' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='8' fill='#1F2937'/></svg>"
+      ],
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Spinner B has 2 red parts and 2 blue parts, all the same size, so red and blue are equally likely."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "A train carriage has **8** rows with **5** seats in each row. **23** seats are taken. How many seats are **empty**?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "8 rows of 5 is 8 × 5 = 40 seats. Then 40 − 23 = 17 empty seats."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Tom’s chocolate bar has **5** equal pieces. He eats **2** pieces on the train. What fraction of the bar is **left**?",
+      "choices": [
+        "2/5",
+        "3/5",
+        "2/3",
+        "1/5"
+      ],
+      "answer": 1,
+      "explanation": "There were 5 pieces and he ate 2, so 3 pieces are left. That is 3 out of 5, or 3/5."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "A child’s train ticket costs **$4.60**. How much do tickets for **3 children** cost?",
+      "prefix": "$",
+      "inputMode": "numeric",
+      "answer": [
+        "13.80",
+        "13.8"
+      ],
+      "explanation": "3 lots of $4 is $12. 3 lots of 60c is $1.80. $12 + $1.80 = $13.80."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "num.patterns",
+      "prompt": "A train leaves the station every **15 minutes**. The first train leaves at **7:10 am**. Which time is **not** a time when a train leaves?",
+      "choices": [
+        "7:25 am",
+        "7:40 am",
+        "7:50 am",
+        "8:10 am"
+      ],
+      "answer": 2,
+      "explanation": "Add 15 minutes each time: 7:10, 7:25, 7:40, 7:55, 8:10. There is no train at 7:50."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "num.place-value",
+      "prompt": "What number is **6 thousands, 4 hundreds and 15 ones**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6415"
+      ],
+      "explanation": "15 ones is 1 ten and 5 ones. So the number is 6000 + 400 + 10 + 5 = 6415."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "The train trip is **342 km** long. The train has gone **158 km**. How many more kilometres does it have to go?",
+      "suffix": "km",
+      "inputMode": "numeric",
+      "answer": [
+        "184"
+      ],
+      "explanation": "342 − 158 = 184. Check: 158 + 184 = 342."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "num.time",
+      "prompt": "The train trip to the city takes **2 hours and 20 minutes**. How many **minutes** is that?",
+      "suffix": "minutes",
+      "inputMode": "numeric",
+      "answer": [
+        "140"
+      ],
+      "explanation": "Each hour is 60 minutes, so 2 hours is 120 minutes. 120 + 20 = 140 minutes."
+    },
+    {
+      "id": "q16",
+      "type": "multi",
+      "skill": "num.data",
+      "prompt": "The tally chart shows snacks sold on the train. Choose the **two** snacks that **together** sold the same number as **sandwiches**.",
+      "image": "<svg viewBox='0 0 360 310' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='180' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Snacks sold on the train</text><rect x='10' y='36' width='120' height='44' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='36' width='220' height='44' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='63' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Snack</text><text x='240' y='63' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Tally</text><rect x='10' y='80' width='120' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='80' width='220' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='107' font-size='15' text-anchor='middle' fill='#1F2937'>sandwiches</text><line x1='150' y1='89' x2='150' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='158' y1='89' x2='158' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='166' y1='89' x2='166' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='174' y1='89' x2='174' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='146' y1='111' x2='178' y2='93' stroke='#1F2937' stroke-width='2.5'/><line x1='198' y1='89' x2='198' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='206' y1='89' x2='206' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='214' y1='89' x2='214' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='222' y1='89' x2='222' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='194' y1='111' x2='226' y2='93' stroke='#1F2937' stroke-width='2.5'/><line x1='246' y1='89' x2='246' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='254' y1='89' x2='254' y2='115' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='124' width='120' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='124' width='220' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='151' font-size='15' text-anchor='middle' fill='#1F2937'>pies</text><line x1='150' y1='133' x2='150' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='158' y1='133' x2='158' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='166' y1='133' x2='166' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='174' y1='133' x2='174' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='146' y1='155' x2='178' y2='137' stroke='#1F2937' stroke-width='2.5'/><line x1='198' y1='133' x2='198' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='206' y1='133' x2='206' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='214' y1='133' x2='214' y2='159' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='168' width='120' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='168' width='220' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='195' font-size='15' text-anchor='middle' fill='#1F2937'>muffins</text><line x1='150' y1='177' x2='150' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='158' y1='177' x2='158' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='166' y1='177' x2='166' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='174' y1='177' x2='174' y2='203' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='212' width='120' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='212' width='220' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='239' font-size='15' text-anchor='middle' fill='#1F2937'>fruit</text><line x1='150' y1='221' x2='150' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='158' y1='221' x2='158' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='166' y1='221' x2='166' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='174' y1='221' x2='174' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='146' y1='243' x2='178' y2='225' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='256' width='120' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><rect x='130' y='256' width='220' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='70' y='283' font-size='15' text-anchor='middle' fill='#1F2937'>drinks</text><line x1='150' y1='265' x2='150' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='158' y1='265' x2='158' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='166' y1='265' x2='166' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='174' y1='265' x2='174' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='146' y1='287' x2='178' y2='269' stroke='#1F2937' stroke-width='2.5'/><line x1='198' y1='265' x2='198' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='206' y1='265' x2='206' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='214' y1='265' x2='214' y2='291' stroke='#1F2937' stroke-width='2.5'/><line x1='222' y1='265' x2='222' y2='291' stroke='#1F2937' stroke-width='2.5'/></svg>",
+      "choices": [
+        "pies",
+        "muffins",
+        "fruit",
+        "drinks"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Sandwiches sold 12. Pies sold 8 and muffins sold 4, and 8 + 4 = 12."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "Which shape has exactly **3** right angles (square corners)?",
+      "choiceImages": [
+        "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='30,40 170,40 170,125 30,125' fill='#C4D4FA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='30,30 115,30 175,135 30,135' fill='#C4D4FA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='30,30 120,30 170,80 170,135 30,135' fill='#C4D4FA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='40,25 40,140 170,140' fill='#C4D4FA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+      ],
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Shape C is like a rectangle with one corner cut off. It keeps 3 square corners. A has 4, B has 2 and D has 1."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Max sits on the train facing the **front**. The window is on his **left**. He turns around to face the **back** of the train. Where is the window now?",
+      "choices": [
+        "on his left",
+        "on his right",
+        "in front of him",
+        "behind him"
+      ],
+      "answer": 1,
+      "explanation": "When you turn around to face the other way, left and right swap. So the window is now on his right."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "Which of these is the **longest** distance?",
+      "choices": [
+        "950 m",
+        "1 km",
+        "1500 cm",
+        "100 m"
+      ],
+      "answer": 1,
+      "explanation": "1 km is the same as 1000 m, which is longer than 950 m. 1500 cm is only 15 m."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "Liam has a bag of lollies for the train: **4 blue**, **4 red** and **2 green**. He takes one without looking. Which two colours are **equally likely**?",
+      "choices": [
+        "blue and red",
+        "red and green",
+        "blue and green",
+        "all three colours"
+      ],
+      "answer": 0,
+      "explanation": "There are 4 blue and 4 red lollies, the same number, so blue and red are equally likely. Green has only 2."
+    }
+  ]
+}

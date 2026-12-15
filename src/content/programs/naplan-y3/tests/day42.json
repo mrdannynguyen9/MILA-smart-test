@@ -1,0 +1,261 @@
+{
+  "id": "day42",
+  "programId": "naplan-y3",
+  "order": 42,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Stick Insects, Banksias and a Starry Night",
+  "blurb": "A classroom mystery, a clever plant and a night under the stars. Look back at the texts as often as you like!",
+  "timeLimitMin": 25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Twiggy Goes Missing",
+      "kind": "Story",
+      "body": "Every morning, the first job in Room 7 was to check on Twiggy. Twiggy was the class stick insect. She lived in a tall mesh cage on the windowsill, with fresh gum leaves to eat and a spray of water every day.\n\nOn Tuesday it was Kai's turn. He lifted the lid, sprayed the leaves and looked for Twiggy. He looked again. There was no Twiggy.\n\n\"Mrs Adeyemi,\" he said in a small voice. \"I think Twiggy has escaped.\"\n\nThe whole class rushed to the window. The lid of the cage had been left slightly open. Kai's stomach dropped. He had been the last one to feed her the afternoon before.\n\n\"Don't panic,\" said Mrs Adeyemi calmly. \"Stick insects move very slowly, so she can't have gone far. But she will be hard to find. Can anyone tell me why?\"\n\nAmira put up her hand. \"Because she looks exactly like a stick!\"\n\nThe class searched everywhere: behind the books, under the beanbags and along the curtain rail. They found three pencils, a lost hat and a very old banana, but no Twiggy.\n\nAt lunchtime, Kai sat by the window, feeling miserable. He stared at the pot plant on the bench, and the twigs in the pot plant stared back. Then one of the twigs slowly lifted a leg.\n\n\"Twiggy!\" Kai cried.\n\nMrs Adeyemi smiled and gently lifted Twiggy back into her cage. Then she took a roll of sticky tape from her desk and handed it to Kai.\n\n\"I think,\" she said, \"you'd better be in charge of the lid from now on.\""
+    },
+    {
+      "id": "p2",
+      "title": "Banksias: Waiting for Fire",
+      "kind": "Information",
+      "body": "If you walk through the Australian bush, you might see a plant with fat, brush-shaped flowers in yellow, orange or red. This is a banksia.\n\n**A plant with a famous name**\nBanksias are named after Joseph Banks, a scientist who sailed to Australia with James Cook in 1770. Banks collected hundreds of plants that Europeans had never seen before, and banksias were among them. There are now more than 170 kinds of banksia, and almost all of them grow only in Australia.\n\n**Thousands of tiny flowers**\nWhat looks like one big flower is really a spike made of hundreds, or even thousands, of tiny flowers packed tightly together. The flowers are full of sweet nectar. Honeyeaters, insects and small possums visit them to feed. As they feed, they carry pollen from flower to flower, which helps the banksia make seeds.\n\n**Waiting for fire**\nWhen the flowers die, the spike slowly turns into a hard, woody cone. The seeds are locked inside small \"mouths\" on the cone. In many kinds of banksia, these mouths stay tightly shut for years. They open only after the heat of a bushfire. Then the seeds drop onto the ash-covered ground, where there is plenty of sunlight and space to grow.\n\nThis may sound strange, but it is a clever way to survive. The old plants may be burnt in the fire, but a new generation of banksias is ready to sprout."
+    },
+    {
+      "id": "p3",
+      "title": "Stargazing Night at Hilltop Primary",
+      "kind": "Notice",
+      "body": "**STARGAZING NIGHT**\n**Hilltop Primary School Oval**\n**Friday 12 March, 7:30 pm to 9:30 pm**\n\nJoin us for a night under the stars! Volunteers from the Ridgeway Astronomy Club will bring their big telescopes, so families can see planets and the craters on the Moon up close.\n\n**Program**\n7:30 pm: Sausage sizzle (sausages $3, drinks $2)\n8:00 pm: Talk: \"Our Solar System\" in the school hall\n8:30 pm: Telescope viewing on the oval\n9:15 pm: Lucky door prize draw: win a star map!\n\n**Please bring:**\n• a picnic rug or folding chair\n• warm clothes (it gets cold on the oval at night)\n• a torch covered with red cellophane\n\n**Please note:**\nWhite torchlight makes it harder for everyone's eyes to see the stars. Red light is much gentler.\nIf the sky is cloudy, the telescope viewing will be cancelled, but the talk will still go ahead.\nAll children must come with an adult.\n\nWe hope to see you there!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Where did Kai find Twiggy?",
+      "choices": [
+        "behind the books",
+        "under a beanbag",
+        "in the pot plant on the bench",
+        "along the curtain rail"
+      ],
+      "answer": 2,
+      "explanation": "Kai stared at the pot plant on the bench, and \"one of the twigs slowly lifted a leg\". It was Twiggy."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "Why did Kai's **stomach drop**?",
+      "choices": [
+        "He worried that Twiggy's escape was his fault.",
+        "He was hungry because he missed breakfast.",
+        "He was frightened of stick insects.",
+        "He was sad that he had lost his hat."
+      ],
+      "answer": 0,
+      "explanation": "Kai \"had been the last one to feed her\", so he worried he had left the lid open."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why was Twiggy so hard to see in the pot plant?",
+      "choices": [
+        "She was hiding under the soil.",
+        "The pot plant was inside a dark cupboard.",
+        "She was as tiny as an ant.",
+        "She looked just like the twigs around her."
+      ],
+      "answer": 3,
+      "explanation": "Amira said a stick insect \"looks exactly like a stick\", so Twiggy blended in with the real twigs."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Kai sat by the window, feeling [[miserable]].\" What does **miserable** mean?",
+      "choices": [
+        "very sleepy",
+        "very unhappy",
+        "very excited",
+        "very hungry"
+      ],
+      "answer": 1,
+      "explanation": "Kai thought Twiggy was lost and it might be his fault. Miserable means very unhappy."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why do you think Mrs Adeyemi gave Kai the sticky tape?",
+      "choices": [
+        "so he could fix a torn library book",
+        "so he could tape the lid shut and stop Twiggy escaping again",
+        "so he could stick Twiggy to a branch",
+        "so he could make a poster about stick insects"
+      ],
+      "answer": 1,
+      "explanation": "She said Kai should \"be in charge of the lid from now on\". The tape would keep the lid closed."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is the main idea of this text?",
+      "choices": [
+        "Joseph Banks was a famous scientist who sailed with James Cook.",
+        "Bushfires are dangerous for animals in the bush.",
+        "Small possums like to drink sweet nectar.",
+        "Banksias are Australian plants with a clever way to survive."
+      ],
+      "answer": 3,
+      "explanation": "Every part of the text is about banksias: their name, their flowers and how their seeds wait for a fire."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "read.literal",
+      "passageId": "p2",
+      "prompt": "Which animals feed on banksia flowers? Choose **three**.",
+      "choices": [
+        "honeyeaters",
+        "kangaroos",
+        "insects",
+        "lizards",
+        "small possums"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The text says, \"Honeyeaters, insects and small possums visit them to feed.\""
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "Put these in the order they happen.",
+      "items": [
+        "Honeyeaters feed on the banksia flowers.",
+        "The flower spike turns into a woody cone.",
+        "A bushfire heats the cone.",
+        "The seeds drop onto the ash-covered ground.",
+        "New banksias sprout."
+      ],
+      "explanation": "The text explains the flowers first, then the woody cone, then how fire opens the cone so the seeds fall and grow."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why does the author say waiting for a fire is **a clever way to survive**?",
+      "choices": [
+        "After a fire there is lots of sunlight and space for the new seeds to grow.",
+        "A fire makes the banksia flowers sweeter.",
+        "Animals cannot eat burnt cones.",
+        "Fire helps the old plants grow taller."
+      ],
+      "answer": 0,
+      "explanation": "The seeds fall after a fire \"where there is plenty of sunlight and space to grow\", so new plants can replace the old ones."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"A new [[generation]] of banksias is ready to sprout.\" What does **generation** mean here?",
+      "choices": [
+        "a kind of bushfire",
+        "a hard, woody cone",
+        "a group of young plants that grow after the old ones",
+        "a bird that feeds on nectar"
+      ],
+      "answer": 2,
+      "explanation": "A new generation means the young plants that come after the older ones, like children after their parents."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "How much would it cost to buy **one sausage and one drink**?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5",
+        "5.00"
+      ],
+      "explanation": "A sausage costs $3 and a drink costs $2. $3 + $2 = $5."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Why should torches be covered with red cellophane?",
+      "choices": [
+        "Red torches shine much brighter than white ones.",
+        "Red cellophane keeps the torch warm.",
+        "It makes the torch look like the planet Mars.",
+        "Red light makes it easier for everyone to see the stars."
+      ],
+      "answer": 3,
+      "explanation": "The notice says white torchlight \"makes it harder for everyone's eyes to see the stars\" and red light \"is much gentler\"."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "On the night, the sky is cloudy. Which part of the program will **not** happen?",
+      "choices": [
+        "the sausage sizzle",
+        "the telescope viewing",
+        "the talk in the school hall",
+        "the lucky door prize draw"
+      ],
+      "answer": 1,
+      "explanation": "The notice says, \"If the sky is cloudy, the telescope viewing will be cancelled.\""
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p3",
+      "prompt": "What is the main purpose of this notice?",
+      "choices": [
+        "to explain how a telescope works",
+        "to persuade people to join the astronomy club",
+        "to invite families to a stargazing night and tell them what to expect",
+        "to tell a story about a trip to the Moon"
+      ],
+      "answer": 2,
+      "explanation": "The notice gives the date, time, program and what to bring so families can come along."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "Where in the notice would you look to find out **what to take with you**?",
+      "choices": [
+        "under **Please bring:**",
+        "under **Program**",
+        "under **Please note:**",
+        "in the very first line"
+      ],
+      "answer": 0,
+      "explanation": "The things to take, such as a picnic rug and warm clothes, are listed under \"Please bring:\"."
+    }
+  ]
+}

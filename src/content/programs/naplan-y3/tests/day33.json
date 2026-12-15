@@ -1,0 +1,276 @@
+{
+  "id": "day33",
+  "programId": "naplan-y3",
+  "order": 33,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Bridges, Dolphins and Giraffes",
+  "blurb": "Silent letters, speech marks and sneaky verbs. Take your time!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "knuckle",
+      "sentence": "I bumped my knuckle on the door.",
+      "answer": [
+        "knuckle"
+      ],
+      "explanation": "'Knuckle' starts with a silent 'k' and ends with 'le'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "On monday, Aunty Rose took us to Kings Park in Perth.",
+        "On Monday, aunty Rose took us to kings park in Perth.",
+        "On Monday, Aunty Rose took us to Kings Park in Perth.",
+        "On Monday, Aunty Rose took us to Kings Park in perth."
+      ],
+      "answer": 2,
+      "explanation": "Days of the week, names of people and names of places all start with capital letters."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "climbed",
+      "sentence": "The koala climbed to the top of the gum tree.",
+      "answer": [
+        "climbed"
+      ],
+      "explanation": "'Climb' has a silent 'b' at the end. Keep the 'b' and add 'ed'."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence should end with an exclamation mark?",
+      "choices": [
+        "What time does the bus leave",
+        "Watch out for the boiling pot",
+        "My brother likes to read comics",
+        "I wonder where my hat is"
+      ],
+      "answer": 1,
+      "explanation": "'Watch out for the boiling pot' is a sudden warning said with strong feeling, so it needs an exclamation mark."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nMy favourite [[culla]] is purple.",
+      "answer": [
+        "colour"
+      ],
+      "explanation": "In Australia we spell it 'colour', with 'our' at the end."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "bridge",
+      "sentence": "We walked across the old wooden bridge.",
+      "answer": [
+        "bridge"
+      ],
+      "explanation": "After a short vowel, the 'j' sound at the end is spelt 'dge'."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "We packed sandwiches apples, water, and, a picnic rug.",
+        "We packed, sandwiches, apples, water and a picnic rug.",
+        "We packed sandwiches, apples water and a picnic rug.",
+        "We packed sandwiches, apples, water and a picnic rug."
+      ],
+      "answer": 3,
+      "explanation": "In a list, put a comma between the things. Use 'and' instead of a comma before the last one."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "hurried",
+      "sentence": "Ben hurried home before the rain started.",
+      "answer": [
+        "hurried"
+      ],
+      "explanation": "'Hurry' ends in a consonant then 'y', so change the 'y' to 'i' before adding 'ed'."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "The coats belong to many girls. Which word correctly completes the sentence?\n\nThe ___ coats were hanging on the hooks.",
+      "choices": [
+        "girls'",
+        "girl's",
+        "girls",
+        "girls's"
+      ],
+      "answer": 0,
+      "explanation": "'Girls' already ends in 's' because there are many girls, so the apostrophe goes after the 's'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"Can we stop for a drink\"? asked Priya.",
+        "\"Can we stop for a drink?,\" asked Priya.",
+        "\"Can we stop for a drink?\" asked Priya.",
+        "Can we stop for a drink? \"asked Priya.\""
+      ],
+      "answer": 2,
+      "explanation": "Priya's words, with their question mark, go inside the speech marks. Nothing else is needed before 'asked'."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "afraid",
+      "sentence": "My little sister is afraid of the dark.",
+      "answer": [
+        "afraid"
+      ],
+      "explanation": "The long 'a' sound in the middle of 'afraid' is spelt 'ai'."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Pick the TWO verbs in this sentence: __The noisy cockatoos landed on the fence and screeched.__",
+      "choices": [
+        "noisy",
+        "cockatoos",
+        "landed",
+        "screeched"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "'Landed' and 'screeched' are what the cockatoos did, so they are verbs."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence?\n\nLast weekend Grandpa ___ us a kite from the market.",
+      "choices": [
+        "brings",
+        "brought",
+        "bringed",
+        "bringing"
+      ],
+      "answer": 1,
+      "explanation": "'Bring' is a tricky verb. In the past we say 'brought', not 'bringed'."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "dolphin",
+      "sentence": "A dolphin jumped out of the waves.",
+      "answer": [
+        "dolphin"
+      ],
+      "explanation": "In 'dolphin', the 'f' sound is spelt 'ph'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nThe puppies in the pet shop window ___ asleep.",
+      "choices": [
+        "is",
+        "are",
+        "was",
+        "be"
+      ],
+      "answer": 1,
+      "explanation": "There are many puppies, so we use 'are'. Don't be tricked by 'window', which is just one thing."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nDad drove Lily and ___ to netball training.",
+      "choices": [
+        "I",
+        "we",
+        "myself",
+        "me"
+      ],
+      "answer": 3,
+      "explanation": "Take away 'Lily and': Dad drove me. So 'me' is right."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe beach was too [[bizzy]] on Sunday, so we went to the park.",
+      "answer": [
+        "busy"
+      ],
+      "explanation": "'Busy' sounds like 'bizzy' but is spelt with a 'u': b-u-s-y."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word best completes the sentence?\n\nWe are not allowed to play outside ___ we have finished our jobs.",
+      "choices": [
+        "until",
+        "because",
+        "or",
+        "so"
+      ],
+      "answer": 0,
+      "explanation": "'Until' tells us when we can go out: after the jobs are done."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "giraffe",
+      "sentence": "The giraffe stretched its long neck to reach the leaves.",
+      "answer": [
+        "giraffe"
+      ],
+      "explanation": "'Giraffe' starts with a 'g' that sounds like 'j' and ends with 'ffe'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is a complete sentence?",
+      "choices": [
+        "After we finished our swimming lesson.",
+        "The bright blue kite with a long tail.",
+        "Running along the sand towards the water.",
+        "The waves crashed loudly on the rocks."
+      ],
+      "answer": 3,
+      "explanation": "A complete sentence makes sense on its own. It tells us what (the waves) and what they did (crashed)."
+    }
+  ]
+}

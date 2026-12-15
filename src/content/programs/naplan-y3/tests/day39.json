@@ -1,0 +1,270 @@
+{
+  "id": "day39",
+  "programId": "naplan-y3",
+  "order": 39,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Islands, Dinosaurs and Silent Letters",
+  "blurb": "Some words hide letters you cannot hear. Can you catch them?",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "island",
+      "sentence": "We took a ferry to a small island.",
+      "answer": [
+        "island"
+      ],
+      "explanation": "'Island' has a silent 's'. You say 'eye-land' but write i-s-l-a-n-d."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.word-types",
+      "prompt": "Which word is an adjective in this sentence?\n\n__The excited crowd cheered loudly.__",
+      "choices": [
+        "excited",
+        "crowd",
+        "cheered",
+        "loudly"
+      ],
+      "answer": 0,
+      "explanation": "'Excited' describes the crowd, so it is an adjective. 'Loudly' tells us how they cheered."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "caught",
+      "sentence": "Mia caught the ball with one hand.",
+      "answer": [
+        "caught"
+      ],
+      "explanation": "'Caught' is the past of 'catch'. The 'or' sound is spelt 'augh'."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nTom's shoes were too ___, so they kept slipping off.",
+      "choices": [
+        "lose",
+        "lost",
+        "loose",
+        "loss"
+      ],
+      "answer": 2,
+      "explanation": "'Loose' means not tight. 'Lose' means you can't find something."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "guess",
+      "sentence": "Can you guess what is in the box?",
+      "answer": [
+        "guess"
+      ],
+      "explanation": "'Guess' has a silent 'u' after the 'g' and ends with double 's'."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "conv.end-punct",
+      "prompt": "This should be two sentences. Tap the word that should have a full stop after it.",
+      "sentence": "We fed the ducks at the lake they loved the bread.",
+      "answer": [
+        6
+      ],
+      "explanation": "The first sentence ends after 'lake'. Then a new one starts: 'They loved the bread.'"
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "beautiful",
+      "sentence": "The sunset over the sea was beautiful.",
+      "answer": [
+        "beautiful"
+      ],
+      "explanation": "'Beautiful' comes from 'beauty'. Change the 'y' to 'i' and add 'ful' with one 'l'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "Jack shouted, \"look at that huge wave!\"",
+        "Jack shouted \"Look at that huge wave\"!",
+        "Jack shouted, Look at that huge \"wave!\"",
+        "Jack shouted, \"Look at that huge wave!\""
+      ],
+      "answer": 3,
+      "explanation": "Jack's words go inside the speech marks. They start with a capital letter, and the '!' goes inside too."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nDad is cooking pancakes in the [[kichen]].",
+      "answer": [
+        "kitchen"
+      ],
+      "explanation": "After a short vowel, the 'ch' sound is often spelt 'tch': kitchen."
+    },
+    {
+      "id": "q10",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "dinosaur",
+      "sentence": "We saw a huge dinosaur skeleton at the museum.",
+      "answer": [
+        "dinosaur"
+      ],
+      "explanation": "Break it into parts: di-no-saur. The end is spelt 'saur'."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "Hurry up Sam or, we'll miss the bus.",
+        "Hurry up, Sam, or we'll miss the bus.",
+        "Hurry, up Sam or we'll miss the bus.",
+        "Hurry up Sam, or we'll, miss the bus."
+      ],
+      "answer": 1,
+      "explanation": "When you speak to someone by name, put commas around their name."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word correctly completes the sentence?\n\nWe ___ be late if we leave now.",
+      "choices": [
+        "won't",
+        "wont",
+        "will'nt",
+        "wo'nt"
+      ],
+      "answer": 0,
+      "explanation": "'Won't' is the short way of writing 'will not'."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "earth",
+      "sentence": "Plants grow in the soft brown earth.",
+      "answer": [
+        "earth"
+      ],
+      "explanation": "In 'earth', the 'er' sound is spelt 'ear'."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which word correctly completes the sentence?\n\nYesterday we ___ across the whole pool without stopping.",
+      "choices": [
+        "swum",
+        "swimmed",
+        "swim",
+        "swam"
+      ],
+      "answer": 3,
+      "explanation": "In the past we say 'swam'. 'Swum' needs a helper word, like 'have swum'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nElla and Zoe painted the poster all by ___.",
+      "choices": [
+        "theirselves",
+        "themself",
+        "themselves",
+        "herself"
+      ],
+      "answer": 2,
+      "explanation": "'Themselves' is used for more than one person. 'Theirselves' is not a real word."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe [[docter]] listened to my heartbeat.",
+      "answer": [
+        "doctor"
+      ],
+      "explanation": "'Doctor' ends in 'or', not 'er'."
+    },
+    {
+      "id": "q17",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "answer",
+      "sentence": "Put up your hand if you know the answer.",
+      "answer": [
+        "answer"
+      ],
+      "explanation": "'Answer' has a silent 'w' after the 's'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word best completes the sentence?\n\nPut on your hat ___ you will get sunburnt.",
+      "choices": [
+        "or",
+        "and",
+        "because",
+        "if"
+      ],
+      "answer": 0,
+      "explanation": "'Or' shows what will happen if you don't wear your hat."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nMy friends and I ___ going to the show tomorrow.",
+      "choices": [
+        "am",
+        "is",
+        "are",
+        "was"
+      ],
+      "answer": 2,
+      "explanation": "'My friends and I' is more than one person, so we use 'are'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which of these is NOT a complete sentence?",
+      "choices": [
+        "The ice cream melted in the sun.",
+        "Because the shop was closed.",
+        "Sam fed the chickens before school.",
+        "We waited."
+      ],
+      "answer": 1,
+      "explanation": "'Because the shop was closed' leaves you waiting to hear what happened, so it is not complete."
+    }
+  ]
+}

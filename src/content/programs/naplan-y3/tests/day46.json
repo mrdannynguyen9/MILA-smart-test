@@ -1,0 +1,271 @@
+{
+  "id": "day46",
+  "programId": "naplan-y3",
+  "order": 46,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Shopping Day Maths",
+  "blurb": "Grab a basket! Today’s maths is all about shops: prices, change, scales and shelves.",
+  "timeLimitMin": 25,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **four thousand, six hundred and nine**?",
+      "choices": [
+        "4690",
+        "4609",
+        "40609",
+        "4069"
+      ],
+      "answer": 1,
+      "explanation": "Four thousand is 4000 and six hundred and nine is 609. There are no tens, so we write 4609."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "The corner shop sold **367** newspapers last week and **248** this week. How many newspapers is that altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "615"
+      ],
+      "explanation": "300 + 200 = 500, 60 + 40 = 100 and 7 + 8 = 15. Then 500 + 100 + 15 = 615."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "The bakery opened at the time on this clock. What time is it?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2937' stroke-width='5'/><line x1='110' y1='15' x2='110' y2='25' stroke='#1F2937' stroke-width='3'/><line x1='119.9' y1='15.5' x2='119.4' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='17.1' x2='128.7' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='19.6' x2='137.8' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='148.6' y1='23.2' x2='146.6' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='27.7' x2='152.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='165.8' y1='33.1' x2='162.9' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='39.4' x2='170.2' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='46.4' x2='176.9' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='186.9' y1='54.2' x2='182.8' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='62.5' x2='183.6' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='196.8' y1='71.4' x2='192.2' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='80.6' x2='195.6' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='90.2' x2='198' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='204.5' y1='100.1' x2='199.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='205' y1='110' x2='195' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='204.5' y1='119.9' x2='199.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='129.8' x2='198' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='139.4' x2='195.6' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='196.8' y1='148.6' x2='192.2' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='157.5' x2='183.6' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='186.9' y1='165.8' x2='182.8' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='173.6' x2='176.9' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='180.6' x2='170.2' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='165.8' y1='186.9' x2='162.9' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='192.3' x2='152.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='148.6' y1='196.8' x2='146.6' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='200.4' x2='137.8' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='202.9' x2='128.7' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='119.9' y1='204.5' x2='119.4' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='205' x2='110' y2='195' stroke='#1F2937' stroke-width='3'/><line x1='100.1' y1='204.5' x2='100.6' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='202.9' x2='91.3' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='200.4' x2='82.2' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='71.4' y1='196.8' x2='73.4' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='192.3' x2='67.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='54.2' y1='186.9' x2='57.1' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='180.6' x2='49.8' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='173.6' x2='43.1' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='33.1' y1='165.8' x2='37.2' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='157.5' x2='36.4' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='23.2' y1='148.6' x2='27.8' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='139.4' x2='24.4' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='129.8' x2='22' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='15.5' y1='119.9' x2='20.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='15' y1='110' x2='25' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='15.5' y1='100.1' x2='20.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='90.2' x2='22' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='80.6' x2='24.4' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='23.2' y1='71.4' x2='27.8' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='62.5' x2='36.4' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='33.1' y1='54.2' x2='37.2' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='46.4' x2='43.1' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='39.4' x2='49.8' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='54.2' y1='33.1' x2='57.1' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='27.7' x2='67.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='71.4' y1='23.2' x2='73.4' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='19.6' x2='82.2' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='17.1' x2='91.3' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='100.1' y1='15.5' x2='100.6' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><text x='146' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='172.4' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='182' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='172.4' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><text x='146' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='110' y='189' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>6</text><text x='74' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>7</text><text x='47.6' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>8</text><text x='38' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>9</text><text x='47.6' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>10</text><text x='74' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>11</text><text x='110' y='45' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>12</text><line x1='110' y1='110' x2='157.7' y2='95' stroke='#1F2937' stroke-width='8' stroke-linecap='round'/><line x1='110' y1='110' x2='151' y2='181' stroke='#3B6FF0' stroke-width='4.5' stroke-linecap='round'/><circle cx='110' cy='110' r='7' fill='#1F2937'/></svg>",
+      "choices": [
+        "2:25",
+        "5:10",
+        "2:05",
+        "3:25"
+      ],
+      "answer": 0,
+      "explanation": "The short hand is just past 2, so the hour is 2. The long hand points to 5, which is 25 minutes past. It is 2:25."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Jun empties his wallet at the toy shop. How much money does he have?",
+      "prefix": "$",
+      "image": "<svg viewBox='0 0 456 86' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='13' width='120' height='60' rx='6' fill='#F9A8D4' stroke='#1F2937' stroke-width='2'/><rect x='18' y='21' width='104' height='44' rx='4' fill='none' stroke='white' stroke-width='1.5'/><text x='70' y='51' font-size='22' text-anchor='middle' fill='#1F2937' font-weight='bold'>$5</text><circle cx='163' cy='43' r='21' fill='#E8B931' stroke='#1F2937' stroke-width='2'/><circle cx='163' cy='43' r='17' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='163' y='48.2' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>$2</text><polygon points='255,50.8 247.2,64.2 233.8,72 218.2,72 204.8,64.2 197,50.8 197,35.2 204.8,21.8 218.2,14 233.8,14 247.2,21.8 255,35.2' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='226' cy='43' r='26' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='226' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>50c</text><circle cx='296.5' cy='43' r='28.5' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='296.5' cy='43' r='24.5' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='296.5' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>20c</text><circle cx='365.5' cy='43' r='28.5' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='365.5' cy='43' r='24.5' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='365.5' y='48.2' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>20c</text><circle cx='425' cy='43' r='19' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='425' cy='43' r='15' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='425' y='48.2' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>5c</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "7.95"
+      ],
+      "explanation": "$5 + $2 = $7. Then 50c + 20c + 20c + 5c = 95c. Altogether that is $7.95."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "At the fruit shop, apples are sold in bags of **5**. Mrs Lee buys **8** bags. How many apples does she buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "8 bags of 5 is 8 × 5 = 40 apples. Count by fives: 5, 10, 15, 20, 25, 30, 35, 40."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "A shop sign is cut into equal parts. What fraction of the sign is shaded?",
+      "image": "<svg viewBox='0 0 200 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='55' y='10' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='100' y='10' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='145' y='10' width='45' height='50' fill='white' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='60' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='55' y='60' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='100' y='60' width='45' height='50' fill='#3B6FF0' stroke='#1F2937' stroke-width='2.5'/><rect x='145' y='60' width='45' height='50' fill='white' stroke='#1F2937' stroke-width='2.5'/></svg>",
+      "choices": [
+        "2/8",
+        "6/8",
+        "8/6",
+        "6/10"
+      ],
+      "answer": 1,
+      "explanation": "There are 8 equal parts and 6 of them are shaded. That is 6 eighths, 6/8."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number goes in the box? **☐ + 37 = 82**",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "Work backwards: 82 − 37 = 45. Check: 45 + 37 = 82."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "A bag of cherries is put on the shop scale. What is its mass?",
+      "image": "<svg viewBox='0 0 260 265' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='235' width='180' height='22' rx='6' fill='#9CA3AF' stroke='#1F2937' stroke-width='2'/><circle cx='130' cy='140' r='112' fill='#E5E7EB' stroke='#1F2937' stroke-width='3'/><circle cx='130' cy='140' r='100' fill='white' stroke='#1F2937' stroke-width='2'/><line x1='59.3' y1='210.7' x2='70.6' y2='199.4' stroke='#1F2937' stroke-width='2.5'/><text x='81.9' y='193.1' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>0</text><line x1='34.9' y1='170.9' x2='43.5' y2='168.1' stroke='#1F2937' stroke-width='1.5'/><line x1='31.2' y1='124.4' x2='47' y2='126.9' stroke='#1F2937' stroke-width='2.5'/><text x='62.8' y='134.4' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>200</text><line x1='49.1' y1='81.2' x2='56.4' y2='86.5' stroke='#1F2937' stroke-width='1.5'/><line x1='84.6' y1='50.9' x2='91.9' y2='65.2' stroke='#1F2937' stroke-width='2.5'/><text x='99.1' y='84.4' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>400</text><line x1='130' y1='40' x2='130' y2='49' stroke='#1F2937' stroke-width='1.5'/><line x1='175.4' y1='50.9' x2='168.1' y2='65.2' stroke='#1F2937' stroke-width='2.5'/><text x='160.9' y='84.4' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>600</text><line x1='210.9' y1='81.2' x2='203.6' y2='86.5' stroke='#1F2937' stroke-width='1.5'/><line x1='228.8' y1='124.4' x2='213' y2='126.9' stroke='#1F2937' stroke-width='2.5'/><text x='197.2' y='134.4' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>800</text><line x1='225.1' y1='170.9' x2='216.5' y2='168.1' stroke='#1F2937' stroke-width='1.5'/><line x1='200.7' y1='210.7' x2='189.4' y2='199.4' stroke='#1F2937' stroke-width='2.5'/><text x='178.1' y='193.1' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>1000</text><text x='130' y='185' font-size='14' text-anchor='middle' fill='#1F2937'>grams</text><line x1='130' y1='140' x2='201.2' y2='88.3' stroke='#E5484D' stroke-width='4' stroke-linecap='round'/><circle cx='130' cy='140' r='7' fill='#1F2937'/></svg>",
+      "choices": [
+        "600 g",
+        "700 g",
+        "800 g",
+        "7 kg"
+      ],
+      "answer": 1,
+      "explanation": "The big numbers go up by 200 g and each small mark is 100 g. The needle is one mark past 600, so it is 700 g."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "The graph shows how many ice creams a shop sold each day. How many ice creams were sold on **Thursday and Friday together**?",
+      "image": "<svg viewBox='0 0 400 275' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Ice creams sold</text><line x1='62' y1='211.3' x2='385' y2='211.3' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='187.5' x2='385' y2='187.5' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='163.8' x2='385' y2='163.8' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='140' x2='385' y2='140' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='116.3' x2='385' y2='116.3' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='92.5' x2='385' y2='92.5' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='68.8' x2='385' y2='68.8' stroke='#C7CCD4' stroke-width='1.2'/><line x1='62' y1='45' x2='385' y2='45' stroke='#C7CCD4' stroke-width='1.2'/><text x='54' y='239.9' font-size='14' text-anchor='end' fill='#1F2937'>0</text><text x='54' y='216.2' font-size='14' text-anchor='end' fill='#1F2937'>5</text><text x='54' y='192.4' font-size='14' text-anchor='end' fill='#1F2937'>10</text><text x='54' y='168.7' font-size='14' text-anchor='end' fill='#1F2937'>15</text><text x='54' y='144.9' font-size='14' text-anchor='end' fill='#1F2937'>20</text><text x='54' y='121.2' font-size='14' text-anchor='end' fill='#1F2937'>25</text><text x='54' y='97.4' font-size='14' text-anchor='end' fill='#1F2937'>30</text><text x='54' y='73.7' font-size='14' text-anchor='end' fill='#1F2937'>35</text><text x='54' y='49.9' font-size='14' text-anchor='end' fill='#1F2937'>40</text><rect x='74.9' y='163.8' width='38.8' height='71.3' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='94.3' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Mon</text><rect x='139.5' y='140' width='38.8' height='95' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='158.9' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Tue</text><rect x='204.1' y='187.5' width='38.8' height='47.5' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='223.5' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Wed</text><rect x='268.7' y='116.3' width='38.8' height='118.8' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='288.1' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Thu</text><rect x='333.3' y='68.8' width='38.8' height='166.3' fill='#6C93F4' stroke='#1F2937' stroke-width='1.5'/><text x='352.7' y='257' font-size='14' text-anchor='middle' fill='#1F2937'>Fri</text><line x1='62' y1='235' x2='385' y2='235' stroke='#1F2937' stroke-width='2'/><line x1='62' y1='40' x2='62' y2='235' stroke='#1F2937' stroke-width='2'/><text x='18' y='140' font-size='14' text-anchor='middle' fill='#1F2937' transform='rotate(-90 18 140)'>Ice creams</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "The scale counts by 5s. Thursday is 25 and Friday is 35. 25 + 35 = 60."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "This is the shape of a price tag. How many **right angles** (square corners) does it have?",
+      "image": "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='30,30 120,30 180,140 30,140' fill='#BBF7D0' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "The two corners on the left are square corners. The two corners on the right are not. So there are 2 right angles."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "Here is a map of a supermarket. Which food is **2 squares west** of the **fruit**?",
+      "image": "<svg viewBox='0 0 416 292' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='30' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='94' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='158' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='222' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='30' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='94' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='158' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><rect x='286' y='222' width='64' height='64' fill='#F1FAF4' stroke='#9CA3AF' stroke-width='1.5'/><text x='62' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>A</text><text x='126' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>B</text><text x='190' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>C</text><text x='254' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>D</text><text x='318' y='22' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>E</text><text x='16' y='68' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='16' y='132' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='16' y='196' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='16' y='260' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><rect x='35' y='42' width='54' height='40' rx='6' fill='#FDE68A' stroke='#1F2937' stroke-width='1.2'/><text x='62' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>bread</text><rect x='99' y='42' width='54' height='40' rx='6' fill='#FED7AA' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>cereal</text><rect x='227' y='42' width='54' height='40' rx='6' fill='#C4D4FA' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='66.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>drinks</text><rect x='291' y='106' width='54' height='40' rx='6' fill='#E0F2FE' stroke='#1F2937' stroke-width='1.2'/><text x='318' y='130.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>milk</text><rect x='99' y='170' width='54' height='40' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='1.2'/><text x='126' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>eggs</text><rect x='227' y='170' width='54' height='40' rx='6' fill='#BBF7D0' stroke='#1F2937' stroke-width='1.2'/><text x='254' y='194.5' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>fruit</text><rect x='163' y='234' width='54' height='40' rx='6' fill='#BAE6FD' stroke='#1F2937' stroke-width='1.2'/><text x='190' y='251' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>frozen</text><text x='190' y='265' font-size='12.5' text-anchor='middle' fill='#1F2937' font-weight='bold'>food</text><polygon points='386,34 377,60 395,60' fill='#1F2937'/><text x='386' y='78' font-size='16' text-anchor='middle' fill='#1F2937' font-weight='bold'>N</text></svg>",
+      "choices": [
+        "eggs",
+        "milk",
+        "frozen food",
+        "bread"
+      ],
+      "answer": 0,
+      "explanation": "The fruit is in D3. West is to the left. Two squares left of D3 is B3, where the eggs are."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "num.chance",
+      "prompt": "A fruit bowl at the shop has **5 apples**, **2 pears** and **1 banana**. Ivy picks one piece of fruit without looking. Choose the **two** sentences that are **true**.",
+      "choices": [
+        "An apple is the most likely fruit.",
+        "Getting a banana is impossible.",
+        "A pear is more likely than a banana.",
+        "A pear and an apple are equally likely."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "There are more apples than anything else, so an apple is most likely. There are 2 pears and only 1 banana, so a pear is more likely than a banana."
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "skill": "num.place-value",
+      "prompt": "Put these numbers in order from **largest** to **smallest**.",
+      "items": [
+        "5310",
+        "5301",
+        "5130",
+        "5103",
+        "3510"
+      ],
+      "explanation": "3510 has only 3 thousands, so it is smallest. The rest have 5 thousands, so compare the hundreds, then the tens: 5310, 5301, 5130, 5103."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "A party shop had **500** balloons. It sold **263** balloons. How many balloons are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "237"
+      ],
+      "explanation": "500 − 263 = 237. Check by adding: 263 + 237 = 500."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Leo buys a book for **$6.80** and a pen for **$2.70**. He pays with a **$20** note. How much change should he get?",
+      "prefix": "$",
+      "inputMode": "numeric",
+      "answer": [
+        "10.50",
+        "10.5"
+      ],
+      "explanation": "$6.80 + $2.70 = $9.50. Then $20.00 − $9.50 = $10.50 change."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "The shop packs **32** eggs into small boxes. Each box holds **4** eggs. How many boxes does it fill?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Count by 4s to 32: 4, 8, 12, 16, 20, 24, 28, 32. That is 8 fours, because 8 × 4 = 32."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "num.time",
+      "prompt": "The hardware shop opens at **8:30 am** and closes at **5:30 pm**. How many hours is it open?",
+      "suffix": "hours",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "From 8:30 am to 12:30 pm is 4 hours. From 12:30 pm to 5:30 pm is 5 more hours. 4 + 5 = 9 hours."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "num.measure",
+      "prompt": "A shop has a **3 kg** sack of rice. It fills small bags with **500 g** each. How many small bags can it fill?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "1 kg is 1000 g, which is two lots of 500 g. So 3 kg fills 3 × 2 = 6 bags."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "num.fractions",
+      "prompt": "A box has **24** chocolates. **One third** of them are dark chocolate. How many chocolates are **not** dark chocolate?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "One third of 24 is 8, because 3 × 8 = 24. So 24 − 8 = 16 are not dark."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "A shop stacks cans in rows. Row 1 has **1** can, row 2 has **3** cans, row 3 has **5** cans, and the pattern keeps going. How many cans are in **row 6**?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "Each row has 2 more cans: 1, 3, 5, 7, 9, 11. Row 6 has 11 cans."
+    }
+  ]
+}

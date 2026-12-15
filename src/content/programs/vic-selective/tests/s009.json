@@ -32,11 +32,11 @@
       "prompt": "A bus has 20 people on it. At the first stop, 7 people get off and 5 people get on. How many people are on the bus now?",
       "choices": [
         "22",
-        "32",
         "18",
+        "32",
         "8"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "7 get off: 20 − 7 = 13. Then 5 get on: 13 + 5 = 18."
     },
     {
@@ -57,11 +57,11 @@
       "prompt": "Tom has 4 packets of cards with 10 cards in each. He gives 8 cards to his sister. How many cards does Tom have now?",
       "choices": [
         "48",
-        "32",
         "22",
+        "32",
         "38"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "4 packets of 10 is 40 cards. Then 40 − 8 = 32."
     },
     {
@@ -82,11 +82,11 @@
       "prompt": "Kai has 18 stickers. Ana has 6 **fewer** stickers than Kai. How many stickers do they have **altogether**?",
       "choices": [
         "24",
-        "30",
+        "12",
         "42",
-        "12"
+        "30"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Ana has 18 − 6 = 12. Together they have 18 + 12 = 30."
     },
     {
@@ -95,12 +95,12 @@
       "skill": "math.word-problems",
       "prompt": "20 children make teams of 5. Then 2 of the teams go home. How many children are left?",
       "choices": [
-        "15",
-        "2",
         "10",
+        "2",
+        "15",
         "18"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "20 children make 4 teams of 5. If 2 teams go, 2 teams are left, and 2 teams of 5 is 10."
     },
     {
@@ -121,11 +121,11 @@
       "prompt": "Leo is 9 years old. Mia is 2 years **younger** than Leo. Jack is 3 years **older** than Mia. How old is Jack?",
       "choices": [
         "12",
-        "14",
         "10",
+        "14",
         "8"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Mia is 9 − 2 = 7. Jack is 3 older than Mia: 7 + 3 = 10."
     },
     {

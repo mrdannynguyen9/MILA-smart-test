@@ -95,6 +95,8 @@ Generate geometry (clock hands, angles, bar heights) with a script, not by hand.
   (5c, 10c, 20c, 50c, $1, $2 coins; $5, $10, $20, $50, $100 notes), metric units.
 - Exactly one correct answer for `mc`. Wrong choices should be believable
   mistakes, not silly.
+- Spread the right answers across A, B, C, D (the app shows choices in the order written;
+  the checker warns when more than half of a test's answers share one position).
 - Check every answer key twice. A wrong key teaches a child the wrong thing.
 
 ## Multi-year programs (e.g. `vic-selective`)

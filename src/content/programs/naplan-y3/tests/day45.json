@@ -1,0 +1,272 @@
+{
+  "id": "day45",
+  "programId": "naplan-y3",
+  "order": 45,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Super Speller Showdown",
+  "blurb": "Big words and tricky punctuation. You are ready for this!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "breakfast",
+      "sentence": "I eat porridge for breakfast.",
+      "answer": [
+        "breakfast"
+      ],
+      "explanation": "'Breakfast' is 'break' + 'fast'. The short 'e' sound is spelt 'ea'."
+    },
+    {
+      "id": "q2",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the THREE words that need a capital letter.",
+      "sentence": "My friend chloe was born in new zealand.",
+      "answer": [
+        2,
+        6,
+        7
+      ],
+      "explanation": "Names of people (Chloe) and countries (New Zealand) start with capital letters. Both words in New Zealand need one."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "autumn",
+      "sentence": "In autumn the leaves fall off the trees.",
+      "answer": [
+        "autumn"
+      ],
+      "explanation": "'Autumn' has a silent 'n' at the end."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.word-types",
+      "prompt": "Which word is a verb in this sentence?\n\n__The tired farmer quickly locked the gate.__",
+      "choices": [
+        "tired",
+        "quickly",
+        "locked",
+        "gate"
+      ],
+      "answer": 2,
+      "explanation": "'Locked' is what the farmer did, so it is a verb."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "daughter",
+      "sentence": "The queen had one daughter and two sons.",
+      "answer": [
+        "daughter"
+      ],
+      "explanation": "In 'daughter', the 'or' sound is spelt 'augh'."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nWe drove ___ the school on our way to the beach.",
+      "choices": [
+        "past",
+        "passed",
+        "pasted",
+        "pass"
+      ],
+      "answer": 0,
+      "explanation": "'Past' means going by a place. 'Passed' is a doing word, like 'I passed the ball'."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI can't [[beleive]] it snowed in the mountains!",
+      "answer": [
+        "believe"
+      ],
+      "explanation": "In 'believe', the 'i' comes before the 'e'. A trick: never beLIEve a lie."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which is the best way to join these two sentences?\n\n__The rain stopped. We went outside to play.__",
+      "choices": [
+        "The rain stopped, so we went outside to play.",
+        "The rain stopped but we went outside to play.",
+        "The rain stopped we went outside to play.",
+        "The rain stopped because we went outside to play."
+      ],
+      "answer": 0,
+      "explanation": "We went outside because the rain stopped, so 'so' is the right joining word."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "honest",
+      "sentence": "Tom was honest and owned up to breaking the vase.",
+      "answer": [
+        "honest"
+      ],
+      "explanation": "'Honest' starts with a silent 'h'. It sounds like 'on-est'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses a comma correctly?",
+      "choices": [
+        "Yes you, can borrow my ruler.",
+        "Yes you can, borrow my ruler.",
+        "Yes, you can borrow my ruler.",
+        "Yes you can borrow, my ruler."
+      ],
+      "answer": 2,
+      "explanation": "When a sentence starts with 'Yes' or 'No', put a comma straight after it."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "journey",
+      "sentence": "The journey to Grandma's farm takes three hours.",
+      "answer": [
+        "journey"
+      ],
+      "explanation": "In 'journey', the 'er' sound is spelt 'our', and it ends with 'ey'."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "Mrs Tan asked, \"Who would like to feed the fish\"?",
+        "Mrs Tan asked, \"Who would like to feed the fish?\"",
+        "Mrs Tan asked, \"who would like to feed the fish?\"",
+        "Mrs Tan asked \"Who would like to feed the fish?"
+      ],
+      "answer": 1,
+      "explanation": "The spoken words start with a capital letter. The question mark belongs to them, so it goes inside the speech marks."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "What a wonderful surprise?",
+        "Where did you put the scissors.",
+        "How many legs does a spider have!",
+        "What a wonderful surprise!"
+      ],
+      "answer": 3,
+      "explanation": "'What a wonderful surprise' shows strong feeling, so it ends with '!'. Questions like 'Where…' and 'How many…' need '?'."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "important",
+      "sentence": "It is important to wash your hands before eating.",
+      "answer": [
+        "important"
+      ],
+      "explanation": "Say it in parts: im-por-tant. It ends in 'ant', not 'ent'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nThe box of crayons ___ on the top shelf.",
+      "choices": [
+        "is",
+        "are",
+        "were",
+        "be"
+      ],
+      "answer": 0,
+      "explanation": "There is one box, so we use 'is'. The crayons are just inside the box."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which sentence uses the verbs correctly?",
+      "choices": [
+        "Yesterday I go to the shop and bought some bread.",
+        "Yesterday I went to the shop and buy some bread.",
+        "Yesterday I went to the shop and bought some bread.",
+        "Yesterday I going to the shop and bought some bread."
+      ],
+      "answer": 2,
+      "explanation": "'Yesterday' tells us it is in the past, so both verbs are past tense: 'went' and 'bought'."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe waiter was [[carring]] three plates at once.",
+      "answer": [
+        "carrying"
+      ],
+      "explanation": "To add 'ing' to 'carry', keep the 'y': carry + ing = carrying."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nIs this water bottle yours or ___?",
+      "choices": [
+        "mine",
+        "my",
+        "me",
+        "I"
+      ],
+      "answer": 0,
+      "explanation": "'Mine' means 'belonging to me', just like 'yours' means 'belonging to you'."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "library",
+      "sentence": "I borrowed three books from the library.",
+      "answer": [
+        "library"
+      ],
+      "explanation": "Say it carefully: li-brar-y. Don't forget the first 'r'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which sentence uses an apostrophe correctly?",
+      "choices": [
+        "The childrens' paintings were on the wall.",
+        "The childrens paintings were on the wall.",
+        "The children's' paintings were on the wall.",
+        "The children's paintings were on the wall."
+      ],
+      "answer": 3,
+      "explanation": "'Children' already means more than one, so we add 's to show the paintings belong to them."
+    }
+  ]
+}

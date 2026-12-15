@@ -1,0 +1,277 @@
+{
+  "id": "day54",
+  "programId": "naplan-y3",
+  "order": 54,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Under the Sea",
+  "blurb": "Dive in and show off your spelling and grammar!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "ocean",
+      "sentence": "Whales swim in the deep ocean.",
+      "answer": [
+        "ocean"
+      ],
+      "explanation": "In 'ocean', the 'sh' sound is spelt 'ce': o-cean."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "conv.end-punct",
+      "prompt": "Pick the TWO sentences that should end with a question mark.",
+      "choices": [
+        "Have you ever seen a dolphin",
+        "I asked Mum if we could see the dolphins",
+        "Did the dolphins jump out of the water",
+        "Look at the dolphins jumping"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "'Have you…' and 'Did the dolphins…' ask questions. 'I asked Mum if…' only tells us about a question, so it ends with a full stop."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "question",
+      "sentence": "I put up my hand to ask a question.",
+      "answer": [
+        "question"
+      ],
+      "explanation": "'Question' starts with 'qu' and ends with 'tion'."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "conv.commas",
+      "prompt": "Tap the word that should have a comma after it.",
+      "sentence": "Lucas can you pass me the bucket and spade?",
+      "answer": [
+        0
+      ],
+      "explanation": "When we talk to someone by name, a comma goes after their name: Lucas, can you…"
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "suddenly",
+      "sentence": "Suddenly, a crab ran across the sand.",
+      "answer": [
+        "suddenly"
+      ],
+      "explanation": "'Sudden' has a double 'd'. Then we add 'ly': suddenly."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which sentence uses apostrophes correctly?",
+      "choices": [
+        "The crab's claws were bright orange.",
+        "The crabs claw's were bright orange.",
+        "The crab's claw's were bright orange.",
+        "The crabs' claw's were bright orange."
+      ],
+      "answer": 0,
+      "explanation": "The claws belong to the crab, so 'crab's' has an apostrophe. 'Claws' just means more than one claw, so it has none."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "worried",
+      "sentence": "Mum was worried when the storm started.",
+      "answer": [
+        "worried"
+      ],
+      "explanation": "'Worry' ends in a consonant and 'y', so we change the 'y' to 'i' and add 'ed'."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence has the speech marks in the right place?",
+      "choices": [
+        "Look, \"a starfish!\" shouted Ava.",
+        "\"Look,\" a starfish! shouted Ava.",
+        "\"Look, a starfish!\" shouted Ava.",
+        "\"Look, a starfish! shouted Ava.\""
+      ],
+      "answer": 2,
+      "explanation": "Speech marks go around only the words Ava says: Look, a starfish!"
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWe have swimming lessons every [[Wensday]].",
+      "answer": [
+        "Wednesday"
+      ],
+      "explanation": "'Wednesday' has a quiet 'd' in it: Wed-nes-day. It starts with a capital letter."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Pick the TWO nouns in this sentence: __The hungry seagull grabbed a chip from my lunch.__",
+      "choices": [
+        "hungry",
+        "seagull",
+        "grabbed",
+        "chip",
+        "my"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Nouns name things. 'Seagull' and 'chip' are things. 'Hungry' describes and 'grabbed' is a doing word. 'Lunch' is a noun too, but it is not one of the choices."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "pieces",
+      "sentence": "The vase broke into tiny pieces.",
+      "answer": [
+        "pieces"
+      ],
+      "explanation": "In 'piece', the 'ee' sound is spelt 'ie', like in 'field'. Add 's' for more than one."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "conv.tense",
+      "prompt": "Which sentence tells about the future?",
+      "choices": [
+        "We visit the aquarium every Sunday.",
+        "We will visit the aquarium on Sunday.",
+        "We visited the aquarium on Sunday.",
+        "We are visiting the aquarium now."
+      ],
+      "answer": 1,
+      "explanation": "'Will visit' tells us it hasn't happened yet. It is going to happen."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nEveryone in my class ___ going on the excursion.",
+      "choices": [
+        "are",
+        "were",
+        "am",
+        "is"
+      ],
+      "answer": 3,
+      "explanation": "'Everyone' means each person, one at a time, so we use 'is'."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "young",
+      "sentence": "The young dolphin stayed close to its mother.",
+      "answer": [
+        "young"
+      ],
+      "explanation": "In 'young', the letters 'ou' make a short 'u' sound. It ends in 'ng'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word could replace the highlighted words?\n\n[[Mum and I]] built a sandcastle.",
+      "choices": [
+        "They",
+        "Our",
+        "We",
+        "Us"
+      ],
+      "answer": 2,
+      "explanation": "'Mum and I' means me and one other person, so we use 'We'."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence?\n\nWe can't go snorkelling today ___ the water is too rough.",
+      "choices": [
+        "because",
+        "but",
+        "or",
+        "until"
+      ],
+      "answer": 0,
+      "explanation": "'Because' tells us the reason we can't go snorkelling."
+    },
+    {
+      "id": "q17",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "village",
+      "sentence": "The fishing village had small wooden houses.",
+      "answer": [
+        "village"
+      ],
+      "explanation": "'Village' has a double 'l' and ends in 'age', which says 'ij'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nThe children grabbed ___ buckets and ran to the water.",
+      "choices": [
+        "their",
+        "there",
+        "they're",
+        "thier"
+      ],
+      "answer": 0,
+      "explanation": "'Their' means 'belonging to them'. The buckets belong to the children."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThe little boat was in [[trubble]] during the storm.",
+      "answer": [
+        "trouble"
+      ],
+      "explanation": "In 'trouble', the short 'u' sound is spelt 'ou', like in 'double'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which group of words is NOT a complete sentence?",
+      "choices": [
+        "The tide came in.",
+        "Seagulls squawked overhead.",
+        "Because the tide was coming in.",
+        "We packed up and went home."
+      ],
+      "answer": 2,
+      "explanation": "'Because the tide was coming in' leaves us waiting for more, so it is not a complete sentence."
+    }
+  ]
+}

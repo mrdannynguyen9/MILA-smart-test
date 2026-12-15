@@ -35,11 +35,11 @@
       "prompt": "**Ear** is to **hear** as **eye** is to ___.",
       "choices": [
         "nose",
-        "see",
+        "cry",
         "glasses",
-        "cry"
+        "see"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "You hear with your ears. You see with your eyes."
     },
     {
@@ -48,12 +48,12 @@
       "skill": "verb.meanings",
       "prompt": "Which word means the **same** as **shout**?",
       "choices": [
-        "whisper",
-        "sing",
         "yell",
+        "sing",
+        "whisper",
         "talk"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Shout and yell both mean to call out loudly. Whisper is the opposite."
     },
     {
@@ -63,11 +63,11 @@
       "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**the mud**",
       "choices": [
         "mud",
-        "hen",
         "emu",
+        "hen",
         "the"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Push them together: th**emu**d. The \"e\" is from the and \"mu\" from mud: emu."
     },
     {
@@ -103,11 +103,11 @@
       "prompt": "Lily, Omar and Pia ran a race. Omar finished before Lily. Pia finished after Lily.\n\nWho **won** the race?",
       "choices": [
         "Lily",
-        "Omar",
+        "can't tell",
         "Pia",
-        "can't tell"
+        "Omar"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The order is Omar, Lily, Pia. Omar finished first, so he won."
     },
     {
@@ -116,12 +116,12 @@
       "skill": "verb.hidden-words",
       "prompt": "Which word can go on the **end** of all three to make new words?\n\nsnow___   foot___   basket___",
       "choices": [
-        "man",
-        "flake",
         "ball",
+        "flake",
+        "man",
         "print"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Snowball, football and basketball. \"Basketman\" and \"basketprint\" are not words."
     },
     {
@@ -159,11 +159,11 @@
       "prompt": "Jess, Kim and Liam sit on three chairs in a row. Jess sits on the left. Kim does **not** sit next to Jess.\n\nWho sits on the **right**?",
       "choices": [
         "Jess",
-        "Kim",
+        "can't tell",
         "Liam",
-        "can't tell"
+        "Kim"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Kim cannot sit in the middle, next to Jess, so Kim sits on the right and Liam in the middle."
     },
     {

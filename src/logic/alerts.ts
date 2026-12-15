@@ -75,7 +75,7 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
     // 2. Upcoming real tests
     if (!child.dob) continue
     for (const t of calendar.tests) {
-      const date = dateInYearLevel(child, t.yearLevel, t.month)
+      const date = dateInYearLevel(child, t.yearLevel, t.month, (t as { day?: number }).day)
       if (!date || date.getTime() < now) continue
       const remindFrom = new Date(date)
       remindFrom.setMonth(remindFrom.getMonth() - t.remindMonthsBefore)

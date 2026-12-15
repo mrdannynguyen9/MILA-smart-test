@@ -1,0 +1,264 @@
+{
+  "id": "day57",
+  "programId": "naplan-y3",
+  "order": 57,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Spelling & Grammar: Pirate Treasure",
+  "blurb": "Ahoy! Hunt for the right answers like a pirate hunting for gold.",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "treasure",
+      "sentence": "The pirates buried their treasure on the island.",
+      "answer": [
+        "treasure"
+      ],
+      "explanation": "In 'treasure', 'ea' makes a short 'e' sound, and the end is spelt 'sure'."
+    },
+    {
+      "id": "q2",
+      "type": "tapword",
+      "skill": "conv.capitals",
+      "prompt": "Tap the THREE words that need a capital letter.",
+      "sentence": "We sailed to fiji with captain Ross in july.",
+      "answer": [
+        3,
+        5,
+        8
+      ],
+      "explanation": "Places (Fiji), months (July) and a title with a name (Captain Ross) all start with capital letters."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "quarter",
+      "sentence": "I ate a quarter of the pizza.",
+      "answer": [
+        "quarter"
+      ],
+      "explanation": "'Quarter' starts with 'qu'. After the 'qu', the 'or' sound is spelt 'ar': quar-ter."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which is punctuated correctly?",
+      "choices": [
+        "Where is the map. I can't find it anywhere?",
+        "Where is the map? i can't find it anywhere.",
+        "Where is the map I can't find it anywhere?",
+        "Where is the map? I can't find it anywhere."
+      ],
+      "answer": 3,
+      "explanation": "The first sentence is a question, so it ends with a question mark. The second one tells us something, so it ends with a full stop."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "sneeze",
+      "sentence": "The pepper made me sneeze.",
+      "answer": [
+        "sneeze"
+      ],
+      "explanation": "'Sneeze' has 'ee' for the long 'e' sound and ends in 'ze'."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "The pirates sang danced, and laughed, all night.",
+        "The pirates sang, danced, and, laughed all night.",
+        "The pirates sang, danced and laughed all night.",
+        "The pirates, sang danced and laughed all night."
+      ],
+      "answer": 2,
+      "explanation": "In a list of things they did, a comma goes between each one, and 'and' joins the last two."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "taught",
+      "sentence": "My uncle taught me how to tie a knot.",
+      "answer": [
+        "taught"
+      ],
+      "explanation": "'Taught' has 'augh' for the 'or' sound. It means 'did teach'."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "conv.apostrophes",
+      "prompt": "Tap the word that needs an apostrophe.",
+      "sentence": "We found Mias shovel next to the old palm tree.",
+      "answer": [
+        2
+      ],
+      "explanation": "The shovel belongs to Mia, so we write Mia's with an apostrophe."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWait a [[minit]] while I find my boots.",
+      "answer": [
+        "minute"
+      ],
+      "explanation": "'Minute' ends in 'ute', even though it sounds like 'it'."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "The captain shouted, \"Raise the sails!\"",
+        "The captain shouted \"raise the sails!\"",
+        "The captain shouted, Raise the sails!\"",
+        "The captain shouted, \"Raise the sails\"!"
+      ],
+      "answer": 0,
+      "explanation": "The words the captain says go inside the speech marks, with a capital letter at the start and the ! inside."
+    },
+    {
+      "id": "q11",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "wonderful",
+      "sentence": "We had a wonderful day at the fair.",
+      "answer": [
+        "wonderful"
+      ],
+      "explanation": "'Wonder' + 'ful'. The ending 'ful' has only one 'l'."
+    },
+    {
+      "id": "q12",
+      "type": "tapword",
+      "skill": "conv.word-types",
+      "prompt": "Tap the TWO adjectives (describing words) in this sentence.",
+      "sentence": "The pirates dragged a heavy chest onto the sandy beach.",
+      "answer": [
+        4,
+        8
+      ],
+      "explanation": "'Heavy' describes the chest and 'sandy' describes the beach."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "conv.tense",
+      "inputMode": "text",
+      "prompt": "Write the past tense of the word in brackets.\n\nYesterday the old ship ___ (sink) to the bottom of the sea.",
+      "answer": [
+        "sank"
+      ],
+      "explanation": "'Sink' is a tricky verb. Today it sinks, yesterday it sank."
+    },
+    {
+      "id": "q14",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "prettiest",
+      "sentence": "That is the prettiest shell on the beach.",
+      "answer": [
+        "prettiest"
+      ],
+      "explanation": "'Pretty' ends in 'y', so we change the 'y' to 'i' before adding 'est'."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nThe parrot belongs to Sam. It is ___.",
+      "choices": [
+        "his",
+        "him",
+        "he's",
+        "he"
+      ],
+      "answer": 0,
+      "explanation": "'His' means it belongs to him."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence?\n\nYou can take the map ___ the compass, but not both.",
+      "choices": [
+        "so",
+        "because",
+        "or",
+        "and"
+      ],
+      "answer": 2,
+      "explanation": "'Or' gives a choice: one thing or the other, not both."
+    },
+    {
+      "id": "q17",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "unhappy",
+      "sentence": "The lost puppy looked cold and unhappy.",
+      "answer": [
+        "unhappy"
+      ],
+      "explanation": "Add 'un' to the start of 'happy' to mean 'not happy'. 'Happy' has a double 'p'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nWe were ___ tired to walk any further.",
+      "choices": [
+        "tow",
+        "too",
+        "to",
+        "two"
+      ],
+      "answer": 1,
+      "explanation": "'Too' with two o's means 'more than we want', like too tired or too hot."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nWalk [[strate]] ahead until you reach the big rock.",
+      "answer": [
+        "straight"
+      ],
+      "explanation": "In 'straight', the long 'a' sound is spelt 'aigh'."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "What is the best way to join these into one sentence?\n\n__The ship was old. The ship was leaky.__",
+      "choices": [
+        "The ship was old, the ship was leaky.",
+        "The ship was old and was the ship leaky.",
+        "The old ship was and leaky.",
+        "The ship was old and leaky."
+      ],
+      "answer": 3,
+      "explanation": "We don't need to say 'the ship' twice. 'Old and leaky' tells us both things in one sentence."
+    }
+  ]
+}

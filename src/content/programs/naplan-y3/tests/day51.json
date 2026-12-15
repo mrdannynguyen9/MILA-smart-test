@@ -1,0 +1,477 @@
+{
+  "id": "day51",
+  "programId": "naplan-y3",
+  "order": 51,
+  "section": "conventions",
+  "kind": "quiz",
+  "title": "Full Practice Test: Spelling & Grammar 3",
+  "blurb": "A full practice test, just like the real one. Read each question carefully and check your answers!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "picture",
+      "sentence": "I drew a picture of my dog.",
+      "answer": [
+        "picture"
+      ],
+      "explanation": "'Picture' ends in 'ture', which sounds like 'cher'."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "conv.capitals",
+      "prompt": "Which sentence uses capital letters correctly?",
+      "choices": [
+        "My friend Ana was born in brazil and speaks Portuguese.",
+        "My friend Ana was born in Brazil and speaks Portuguese.",
+        "My friend ana was born in Brazil and speaks Portuguese.",
+        "My Friend Ana was born in Brazil and speaks portuguese."
+      ],
+      "answer": 1,
+      "explanation": "Names of people (Ana), countries (Brazil) and languages (Portuguese) start with capital letters."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "pocket",
+      "sentence": "I found a coin in my pocket.",
+      "answer": [
+        "pocket"
+      ],
+      "explanation": "'Pocket' has 'ck' after the short 'o' sound, then 'et'."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "conv.end-punct",
+      "prompt": "Which punctuation mark belongs at the end of this sentence?\n\n__How many legs does a spider have__",
+      "choices": [
+        ".",
+        "!",
+        ",",
+        "?"
+      ],
+      "answer": 3,
+      "explanation": "The sentence asks a question, so it needs a question mark."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "sugar",
+      "sentence": "Mum put a spoon of sugar in her tea.",
+      "answer": [
+        "sugar"
+      ],
+      "explanation": "'Sugar' starts with 's', even though it sounds like 'sh'."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "conv.commas",
+      "prompt": "Which sentence uses commas correctly?",
+      "choices": [
+        "My bike is, red, black, and, silver.",
+        "My bike is red, black and silver.",
+        "My bike is red black, and silver.",
+        "My bike, is red, black and silver."
+      ],
+      "answer": 1,
+      "explanation": "In a list of colours, a comma goes between each one, and 'and' joins the last two."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nCan you [[pleez]] pass the salt?",
+      "answer": [
+        "please"
+      ],
+      "explanation": "'Please' has 'ea' for the long 'e' sound and ends in 'se'."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "ourselves",
+      "sentence": "We built the cubby house all by ourselves.",
+      "answer": [
+        "ourselves"
+      ],
+      "explanation": "'Our' + 'selves'. More than one 'self' becomes 'selves'."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "conv.apostrophes",
+      "prompt": "Which word correctly completes the sentence?\n\nThe ___ paintings were hung in the school hall.",
+      "choices": [
+        "children's",
+        "childrens'",
+        "childrens",
+        "children"
+      ],
+      "answer": 0,
+      "explanation": "'Children' already means more than one, so we add 's to show the paintings belong to them: children's."
+    },
+    {
+      "id": "q10",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "paddock",
+      "sentence": "The horses ran around the paddock.",
+      "answer": [
+        "paddock"
+      ],
+      "explanation": "'Paddock' has a double 'd' after the short 'a', and ends in 'ck'."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which sentence is punctuated correctly?",
+      "choices": [
+        "\"Hurry up, said Dad, or we'll miss the bus.\"",
+        "\"Hurry up\" said Dad \"or we'll miss the bus.\"",
+        "\"Hurry up,\" said Dad, \"or we'll miss the bus.\"",
+        "\"Hurry up,\" said Dad, \"Or we'll miss the bus.\""
+      ],
+      "answer": 2,
+      "explanation": "Speech marks go around each part Dad says. The second part carries on the same sentence, so 'or' has no capital."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "conv.word-types",
+      "prompt": "Pick the TWO verbs in this sentence: __The baby giggled and clapped her tiny hands.__",
+      "choices": [
+        "baby",
+        "giggled",
+        "clapped",
+        "tiny"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "'Giggled' and 'clapped' are things the baby did, so they are verbs."
+    },
+    {
+      "id": "q13",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "teacher",
+      "sentence": "Our teacher read us a funny story.",
+      "answer": [
+        "teacher"
+      ],
+      "explanation": "'Teach' + 'er'. 'Teach' has 'ea' for the long 'e' and ends in 'ch'."
+    },
+    {
+      "id": "q14",
+      "type": "tapword",
+      "skill": "conv.tense",
+      "prompt": "Tap the word that is in the wrong tense.",
+      "sentence": "Yesterday we go to the park and played on the swings.",
+      "answer": [
+        2
+      ],
+      "explanation": "'Yesterday' tells us it already happened, so it should be 'went', not 'go'."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nDad cooked a [[sosage]] on the barbecue.",
+      "answer": [
+        "sausage"
+      ],
+      "explanation": "'Sausage' starts with 'sau', even though it sounds like 'sos': sau-sage."
+    },
+    {
+      "id": "q16",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "thousand",
+      "sentence": "A thousand stars twinkled in the sky.",
+      "answer": [
+        "thousand"
+      ],
+      "explanation": "'Thou' + 'sand'. The 'ow' sound is spelt 'ou', like in 'house'."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "conv.agreement",
+      "prompt": "Which word correctly completes the sentence?\n\nEach of the girls ___ a red hat.",
+      "choices": [
+        "were",
+        "has",
+        "have",
+        "are"
+      ],
+      "answer": 1,
+      "explanation": "'Each' means one at a time, so we use 'has'."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word correctly completes the sentence?\n\nOscar hurt ___ when he fell off the trampoline.",
+      "choices": [
+        "hisself",
+        "him",
+        "he",
+        "himself"
+      ],
+      "answer": 3,
+      "explanation": "When Oscar does something to Oscar, we use 'himself'. 'Hisself' is not a real word."
+    },
+    {
+      "id": "q19",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "wheel",
+      "sentence": "The front wheel of my bike is flat.",
+      "answer": [
+        "wheel"
+      ],
+      "explanation": "'Wheel' starts with 'wh' and has 'ee' for the long 'e' sound."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "conv.conjunctions",
+      "prompt": "Which word correctly completes the sentence?\n\nI like apples, ___ my brother likes bananas.",
+      "choices": [
+        "so",
+        "if",
+        "but",
+        "because"
+      ],
+      "answer": 2,
+      "explanation": "'But' joins two different ideas: I like one thing and my brother likes another."
+    },
+    {
+      "id": "q21",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "nurse",
+      "sentence": "The nurse put a bandage on my knee.",
+      "answer": [
+        "nurse"
+      ],
+      "explanation": "'Nurse' has 'ur' for the 'er' sound and ends in 'se'."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nCould I ___ your ruler for a moment?",
+      "choices": [
+        "borrow",
+        "lend",
+        "loan",
+        "lent"
+      ],
+      "answer": 0,
+      "explanation": "You 'borrow' something from someone. They 'lend' it to you."
+    },
+    {
+      "id": "q23",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "winning",
+      "sentence": "Our team is winning the netball game.",
+      "answer": [
+        "winning"
+      ],
+      "explanation": "'Win' has a short 'i' and ends in one 'n', so we double the 'n' before adding 'ing'."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "What is the best way to join these two sentences?\n\n__I was hungry. I ate an apple.__",
+      "choices": [
+        "I was hungry, so I ate an apple.",
+        "I was hungry, I ate an apple.",
+        "I was hungry but I ate an apple.",
+        "I ate an apple, so I was hungry."
+      ],
+      "answer": 0,
+      "explanation": "'So' shows that being hungry is the reason I ate the apple."
+    },
+    {
+      "id": "q25",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nThere is [[sumthing]] under my bed!",
+      "answer": [
+        "something"
+      ],
+      "explanation": "'Something' is 'some' + 'thing'. 'Some' is spelt with an 'o'."
+    },
+    {
+      "id": "q26",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "noisy",
+      "sentence": "The classroom was very noisy at lunchtime.",
+      "answer": [
+        "noisy"
+      ],
+      "explanation": "'Noise' drops the 'e' and adds 'y': noisy."
+    },
+    {
+      "id": "q27",
+      "type": "multi",
+      "skill": "conv.end-punct",
+      "prompt": "Pick the TWO sentences that are punctuated correctly.",
+      "choices": [
+        "What time does the movie start?",
+        "I wonder what time the movie starts?",
+        "Wow, what a great movie!",
+        "Do you like popcorn."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "'What time does…' asks a question, and 'Wow…' shows surprise. 'I wonder…' is not a question, and 'Do you like…' needs a question mark."
+    },
+    {
+      "id": "q28",
+      "type": "tapword",
+      "skill": "conv.commas",
+      "prompt": "Tap the word that should have a comma after it.",
+      "sentence": "Yes I can come to your party on Sunday.",
+      "answer": [
+        0
+      ],
+      "explanation": "A comma goes after 'Yes' at the start of an answer: Yes, I can come."
+    },
+    {
+      "id": "q29",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "shouted",
+      "sentence": "We shouted for joy when our team won.",
+      "answer": [
+        "shouted"
+      ],
+      "explanation": "'Shout' has 'ou' for the 'ow' sound. Add 'ed' because it already happened."
+    },
+    {
+      "id": "q30",
+      "type": "mc",
+      "skill": "conv.speech",
+      "prompt": "Which words should go inside speech marks?\n\n__Can we have pizza tonight asked Leo.__",
+      "choices": [
+        "Can we have pizza tonight asked Leo",
+        "pizza tonight",
+        "Can we have pizza tonight",
+        "asked Leo"
+      ],
+      "answer": 2,
+      "explanation": "Speech marks go around the words Leo says. 'Asked Leo' tells us who spoke."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "conv.pronouns",
+      "prompt": "Which word could replace the highlighted words?\n\nLily gave the flowers to [[Mrs Tan]].",
+      "choices": [
+        "them",
+        "her",
+        "she",
+        "hers"
+      ],
+      "answer": 1,
+      "explanation": "'Her' takes the place of one woman after 'to'."
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "conv.spelling",
+      "inputMode": "text",
+      "prompt": "Write the correct spelling of the highlighted word.\n\nI peeled an [[oringe]] for my sister.",
+      "answer": [
+        "orange"
+      ],
+      "explanation": "'Orange' ends in 'ange': or-ange."
+    },
+    {
+      "id": "q33",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "purple",
+      "sentence": "Grapes can be green or purple.",
+      "answer": [
+        "purple"
+      ],
+      "explanation": "'Purple' has 'ur' for the 'er' sound and ends in 'le'."
+    },
+    {
+      "id": "q34",
+      "type": "mc",
+      "skill": "conv.word-choice",
+      "prompt": "Which word correctly completes the sentence?\n\nI don't know ___ to turn left or right.",
+      "choices": [
+        "weather",
+        "wether",
+        "wheather",
+        "whether"
+      ],
+      "answer": 3,
+      "explanation": "'Whether' is used when there is a choice. 'Weather' means rain, sun and wind."
+    },
+    {
+      "id": "q35",
+      "type": "spell",
+      "skill": "conv.spelling",
+      "prompt": "Listen, then type the word you hear.",
+      "word": "studied",
+      "sentence": "We studied the map before the bushwalk.",
+      "answer": [
+        "studied"
+      ],
+      "explanation": "'Study' ends in a consonant and 'y', so we change the 'y' to 'i' before adding 'ed'."
+    },
+    {
+      "id": "q36",
+      "type": "mc",
+      "skill": "conv.sentences",
+      "prompt": "Which group of words is a complete sentence?",
+      "choices": [
+        "The heavy grey clouds over the hills.",
+        "Running and jumping in the rain.",
+        "The rain fell all afternoon.",
+        "If the rain stops soon."
+      ],
+      "answer": 2,
+      "explanation": "'The rain fell all afternoon' makes sense on its own. It tells us what (the rain) and what it did (fell)."
+    }
+  ]
+}

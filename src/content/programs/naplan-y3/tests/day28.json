@@ -54,11 +54,11 @@
       "prompt": "Choose the word that fits.\n\nMy cat ___ fish for dinner.",
       "choices": [
         "like",
-        "likes",
         "liking",
+        "likes",
         "are liking"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "There is one cat, so we add s: my cat likes."
     },
     {
@@ -113,12 +113,12 @@
       "skill": "conv.pronouns",
       "prompt": "Choose the word that fits.\n\nSam lost ___ shoe at the park.",
       "choices": [
-        "his",
+        "he's",
         "he",
         "him",
-        "he's"
+        "his"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "The shoe belongs to Sam, so we use 'his'."
     },
     {
@@ -127,12 +127,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Which is the short way of writing **she will**?",
       "choices": [
-        "shell",
         "she'll",
+        "shell",
         "sh'ell",
         "she'l"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The apostrophe takes the place of the missing letters 'wi': she'll."
     },
     {
@@ -191,11 +191,11 @@
       "prompt": "Choose the correct word.\n\nI have ___ many toys in my room.",
       "choices": [
         "to",
-        "too",
         "two",
+        "too",
         "tow"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "'Too' with two o's means 'more than enough' or 'also'."
     },
     {
@@ -227,12 +227,12 @@
       "skill": "conv.conjunctions",
       "prompt": "Choose the best joining word.\n\nDo you want pasta ___ pizza for dinner?",
       "choices": [
-        "or",
+        "because",
         "but",
         "so",
-        "because"
+        "or"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "'Or' is used when there is a choice between things."
     },
     {
@@ -279,12 +279,12 @@
       "skill": "conv.end-punct",
       "prompt": "Which sentence has the correct punctuation at the end?",
       "choices": [
-        "What a huge wave that was!",
         "Can you see the boat.",
+        "What a huge wave that was!",
         "Look out for the shark?",
         "I like swimming at the beach?"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "'What a huge wave that was!' shows surprise, so it ends with an exclamation mark. Questions need a question mark."
     },
     {
@@ -316,12 +316,12 @@
       "skill": "conv.speech",
       "prompt": "Which sentence uses speech marks correctly?",
       "choices": [
-        "Mum said, \"Put your shoes on.\"",
-        "Mum said, \"Put your shoes on.",
         "Mum \"said, Put your shoes on.\"",
+        "Mum said, \"Put your shoes on.",
+        "Mum said, \"Put your shoes on.\"",
         "\"Mum said, Put your shoes on.\""
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Speech marks go at the start and end of only the words Mum says."
     },
     {
@@ -372,11 +372,11 @@
       "prompt": "Which group of words is **not** a complete sentence?",
       "choices": [
         "The baby is asleep.",
-        "Because the dog barked.",
+        "Birds fly.",
         "We ate ice cream.",
-        "Birds fly."
+        "Because the dog barked."
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "'Because the dog barked' doesn't make sense on its own. We need to know what happened because the dog barked."
     },
     {
@@ -420,12 +420,12 @@
       "skill": "conv.apostrophes",
       "prompt": "Pick the word that shows the bikes belong to **more than one** girl.\n\nThe ___ bikes were left in the rain.",
       "choices": [
-        "girl's",
-        "girls",
         "girls'",
+        "girls",
+        "girl's",
         "girls's"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "For more than one owner ending in s, put the apostrophe after the s: the girls' bikes."
     },
     {

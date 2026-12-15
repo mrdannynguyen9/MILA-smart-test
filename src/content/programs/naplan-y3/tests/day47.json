@@ -1,0 +1,260 @@
+{
+  "id": "day47",
+  "programId": "naplan-y3",
+  "order": 47,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Trams, Goalkeepers and Peak Hour",
+  "blurb": "A city trip today: old trams, a surprise goalkeeper and a busy evening poem.",
+  "timeLimitMin": 25,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Melbourne's Trams: Then and Now",
+      "kind": "Information",
+      "body": "If you walk through the middle of Melbourne, you will soon hear a bell: ding ding! It is a tram, warning people to move out of the way. Melbourne has one of the biggest tram networks in the world, with about 250 kilometres of track.\n\nTrams have been part of the city for a very long time. Most of Melbourne's early trams, more than 135 years ago, did not use electricity at all. They were cable trams. A thick steel cable ran in a slot under the road, and it never stopped moving. To go, the driver pulled a lever that made the tram grip the cable, and the tram was dragged along. To stop, the driver let go of the cable and put on the brakes.\n\nThe cables were pulled by huge steam engines inside buildings called engine houses. A few of these old brick buildings still stand in Melbourne today.\n\nSlowly, the cable trams were replaced by electric trams. Electric trams get their power from wires strung above the street. A long arm on the roof of the tram touches the wire, and electricity flows down to the motor. The last cable tram in Melbourne ran in 1940.\n\nToday's trams are very different from the early ones. Many are low-floor trams, so people in wheelchairs or with prams can roll straight on. Screens show the name of the next stop, and passengers tap a card to pay.\n\nThe old days have not been forgotten, though. On the free City Circle route, visitors can still ride older-style trams around the edge of the city."
+    },
+    {
+      "id": "p2",
+      "title": "The Spare Goalkeeper",
+      "kind": "Story",
+      "body": "Every Saturday morning, Priya sat on the bench at the Eastside Strikers soccer club with her boots tied and her water bottle full. She was the youngest player in the under-9s, and she hardly ever got a turn.\n\n\"Next week, maybe,\" Coach Dimitri always said. Priya always nodded, but her smile got a little smaller each time.\n\nThis Saturday, the Strikers were playing the Riverside Rockets, the top team in the league. Ten minutes before the end, the Strikers' goalkeeper, Oscar, slipped in the mud and twisted his ankle. He limped off with an ice pack pressed against it.\n\nCoach Dimitri looked along the bench. There was only one player left.\n\n\"Priya,\" he said. \"Have you ever played in goal?\"\n\nShe had not. But at every training session she had watched Oscar: the way he bent his knees, the way he kept his eyes on the ball and never on the players. She pulled on the big green gloves. They flopped around her fingers like empty socks.\n\nThe Rockets attacked straight away. Their striker kicked the ball hard and low towards the corner. Priya did not stop to think. She dived, and the ball smacked into her gloves and stayed there.\n\nThe crowd of parents cheered so loudly that people at the next field turned to look. Priya lay in the mud, hugging the ball, hardly believing what had happened.\n\nThe game finished in a draw, 1–1. As the team walked off, Oscar hopped over on one foot.\n\n\"Looks like I'd better get better quickly,\" he grinned, \"or I'll be the one on the bench.\""
+    },
+    {
+      "id": "p3",
+      "title": "Peak Hour",
+      "kind": "Poem",
+      "body": "At five o'clock the city sighs,\nand lights flick on in the office skies.\nThe lifts go down, the doors swing wide,\nand everyone pours out from inside.\n\nClick-clack shoes in a hurried race,\na hundred people, a hundred faces,\na cyclist's bell goes ring-ring-ring,\na busker strums on a single string.\n\nThe trams are full from front to back,\nsqueezing along their silver track.\nThe traffic lights blink red, then green,\nthe busiest road you've ever seen.\n\nBut up on the twentieth floor or so,\none window glows where the cleaners go,\nand a man with a mop and a radio\nhums to the city far below.\n\nBy eight o'clock the streets are still,\nthe footpaths empty, the air turned chill.\nThe city yawns, switches off its light,\nand settles down to sleep for the night."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p1",
+      "prompt": "What is this text mostly about?",
+      "choices": [
+        "how to drive a cable tram",
+        "why people should catch trams instead of driving cars",
+        "how Melbourne's trams have changed from long ago to today",
+        "the steam engines that were used in old factories"
+      ],
+      "answer": 2,
+      "explanation": "The text starts with the first cable trams, then electric trams, then the trams of today."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Put these in order to show how a cable tram got moving.",
+      "items": [
+        "A steam engine in the engine house pulled the cable.",
+        "The cable moved along a slot under the road.",
+        "The driver pulled a lever to grip the cable.",
+        "The tram was dragged along by the cable."
+      ],
+      "explanation": "The engine moved the cable all the time. When the driver gripped the moving cable, the tram was pulled along with it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Slowly, the cable trams were replaced by electric trams.\" What does **replaced** mean here?",
+      "choices": [
+        "fixed so they worked again",
+        "had their place taken by something new",
+        "painted a different colour",
+        "made to go much faster"
+      ],
+      "answer": 1,
+      "explanation": "Electric trams took the place of the cable trams. That is why the last cable tram ran in 1940."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why did the driver of a cable tram have to **let go** of the cable to stop?",
+      "choices": [
+        "because the cable was too hot to hold",
+        "because the brakes were attached to the cable",
+        "because the engine house turned the cable off at each stop",
+        "because the cable never stopped moving, so holding it would keep pulling the tram"
+      ],
+      "answer": 3,
+      "explanation": "The text says the cable \"never stopped moving\". While the tram held on, it would keep being dragged along."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "read.literal",
+      "passageId": "p1",
+      "prompt": "Which **two** things help passengers on the trams of today?",
+      "choices": [
+        "low floors that wheelchairs and prams can roll onto",
+        "a lever that grips a cable under the road",
+        "screens that show the name of the next stop",
+        "steam engines inside engine houses",
+        "a driver who collects coins"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The fifth paragraph says today's trams have low floors and screens showing the next stop. Levers and steam engines belong to the old cable trams."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "At the start of the story, how does Priya feel when Coach Dimitri says \"Next week, maybe\"?",
+      "choices": [
+        "disappointed, but trying not to show it",
+        "angry and ready to leave the club",
+        "glad that she does not have to play",
+        "excited, because she is sure she will play next week"
+      ],
+      "answer": 0,
+      "explanation": "Priya nods politely, but \"her smile got a little smaller each time\". She is let down but keeps it to herself."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"They flopped around her fingers like empty socks.\" What does this tell you about the gloves?",
+      "choices": [
+        "They were wet and muddy.",
+        "They were the wrong colour.",
+        "They were full of holes.",
+        "They were much too big for Priya."
+      ],
+      "answer": 3,
+      "explanation": "Empty socks are loose and floppy. The gloves were made for a bigger player like Oscar, so they hung loosely on Priya's small hands."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Priya had never played in goal before. How did she know what to do?",
+      "choices": [
+        "Coach Dimitri explained it to her just before she went on.",
+        "She had carefully watched Oscar at training.",
+        "Oscar gave her lessons on the weekend.",
+        "She had played as a goalkeeper at her old school."
+      ],
+      "answer": 1,
+      "explanation": "The story says she had watched Oscar at every training session: how he bent his knees and kept his eyes on the ball."
+    },
+    {
+      "id": "q9",
+      "type": "tapword",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "Tap the word that shows the ball hit Priya's gloves **hard**.",
+      "sentence": "She dived, and the ball smacked into her gloves and stayed there.",
+      "answer": [
+        5
+      ],
+      "explanation": "\"Smacked\" is a strong word for a hard, loud hit. The writer could have said \"went\", but \"smacked\" shows how powerful the kick was."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p2",
+      "prompt": "What does Oscar's joke at the end of the story show?",
+      "choices": [
+        "He is cross that Priya took his place.",
+        "He thinks Priya should go back to the bench.",
+        "He is impressed by Priya and happy for her.",
+        "His ankle has stopped hurting."
+      ],
+      "answer": 2,
+      "explanation": "Oscar grins and jokes that Priya might take his spot. That is a friendly way of saying she played really well."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p3",
+      "prompt": "The poet says the city **sighs** and **yawns**. Why does the poet use these words?",
+      "choices": [
+        "to show that the people in the city are bored",
+        "to make the city seem like a living thing that gets tired",
+        "to explain that the city is very noisy",
+        "to show that it is early in the morning"
+      ],
+      "answer": 1,
+      "explanation": "Sighing and yawning are things people do. Giving them to the city makes it seem alive and sleepy at the end of the day."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "read.literal",
+      "passageId": "p3",
+      "prompt": "Which **two** sounds are described in the poem?",
+      "choices": [
+        "shoes going click-clack",
+        "a car horn beeping",
+        "a cyclist's bell ringing",
+        "a train whistle blowing",
+        "a crowd cheering"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The second verse has \"Click-clack shoes\" and \"a cyclist's bell goes ring-ring-ring\"."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Who is the man on the twentieth floor?",
+      "choices": [
+        "a worker who has missed his tram home",
+        "the busker from the street below",
+        "a man who lives in the office building",
+        "a cleaner working after the office workers have gone"
+      ],
+      "answer": 3,
+      "explanation": "He has a mop, and his window is \"where the cleaners go\". He is working while everyone else heads home."
+    },
+    {
+      "id": "q14",
+      "type": "order",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "Put these in the order they happen in the poem.",
+      "items": [
+        "Lights flick on in the office buildings.",
+        "Workers pour out onto the footpaths.",
+        "Crowded trams squeeze along the track.",
+        "The streets are still and the footpaths are empty."
+      ],
+      "explanation": "The poem follows the city from five o'clock, when work finishes, to eight o'clock, when it is quiet."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p3",
+      "prompt": "What is the poem mostly about?",
+      "choices": [
+        "a busker who plays music in the street",
+        "a busy city at the end of the working day, until it goes quiet",
+        "how to catch a tram in peak hour",
+        "a cleaner who works in a tall building"
+      ],
+      "answer": 1,
+      "explanation": "Most of the poem describes the rush when work finishes, then the city getting quiet for the night."
+    }
+  ]
+}
