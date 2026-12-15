@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { useReadyData } from '../../data/AppData'
-import { content } from '../../content'
+import { content, dayLabel } from '../../content'
 import { QuizResults, WritingResults, rubricFor } from '../../components/Results'
 import type { Attempt, WritingMarking, WritingTest } from '../../types'
 import { fmtDate } from '../../logic/util'
@@ -16,7 +16,7 @@ export function AttemptDetail() {
     <div className="parent-body">
       <Link to="/parent/tests" className="small-link">◀ All tests</Link>
       <h2>
-        Day {test.order}: {test.title}
+        {dayLabel(test)}: {test.title}
       </h2>
       {a.finishedAt && <p className="muted">Finished {fmtDate(a.finishedAt)}</p>}
       {test.kind === 'quiz' ? (

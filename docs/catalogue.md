@@ -185,40 +185,40 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ## Selective Entry High School (`vic-selective`)
 
-40 tests, 432 questions. Ongoing: add blocks over time.
-By stage: y3 40. Next session number: s041.
+41 tests, 464 questions. Ongoing: add blocks over time.
+By stage: y3 41. Next session number: s041. Checkpoints: c01 (next: c02, order 1002).
 
 ### Questions per skill (lowest first)
 
 - Story writing (`writing.narrative`): 2
 - Persuasive writing (`writing.persuasive`): 2
 - How texts are set out (`read.structure`): 5
-- Money (`math.money`): 8
 - Finding information (`read.literal`): 8
-- Main idea (`read.main-idea`): 9
-- Shapes & space (`math.geometry`): 10
+- Money (`math.money`): 9
+- Main idea (`read.main-idea`): 10
 - Logic & deduction (`verb.logic`): 11
-- Letter & word codes (`verb.codes`): 12
-- Folding, turning & nets (`quant.spatial`): 12
-- Similar & opposite words (`verb.meanings`): 13
-- Letter sequences (`verb.sequences`): 13
-- Fractions (`math.fractions`): 13
-- Why the author wrote it (`read.purpose`): 13
-- Hidden & compound words (`verb.hidden-words`): 14
-- Characters & feelings (`read.character`): 14
-- Number grids & puzzles (`quant.grids`): 14
-- Balances & missing numbers (`quant.balance`): 14
-- Word analogies (`verb.analogies`): 15
-- Calculation strategies (`math.operations`): 17
-- Odd one out (`verb.odd-one-out`): 18
-- Data & chance (`math.data`): 18
-- Word meanings (`read.vocab`): 19
-- Measurement & time (`math.measurement`): 20
-- Shape patterns & matrices (`quant.patterns`): 24
-- Multi-step word problems (`math.word-problems`): 27
-- Working things out (`read.inference`): 28
-- Number sense & place value (`math.number`): 31
-- Number series (`quant.series`): 32
+- Shapes & space (`math.geometry`): 11
+- Letter & word codes (`verb.codes`): 13
+- Similar & opposite words (`verb.meanings`): 14
+- Letter sequences (`verb.sequences`): 14
+- Fractions (`math.fractions`): 14
+- Why the author wrote it (`read.purpose`): 14
+- Folding, turning & nets (`quant.spatial`): 14
+- Number grids & puzzles (`quant.grids`): 15
+- Balances & missing numbers (`quant.balance`): 15
+- Hidden & compound words (`verb.hidden-words`): 16
+- Characters & feelings (`read.character`): 16
+- Word analogies (`verb.analogies`): 17
+- Calculation strategies (`math.operations`): 18
+- Odd one out (`verb.odd-one-out`): 19
+- Data & chance (`math.data`): 19
+- Measurement & time (`math.measurement`): 21
+- Word meanings (`read.vocab`): 21
+- Shape patterns & matrices (`quant.patterns`): 27
+- Multi-step word problems (`math.word-problems`): 28
+- Working things out (`read.inference`): 30
+- Number sense & place value (`math.number`): 32
+- Number series (`quant.series`): 33
 
 ### Passages used
 
@@ -238,6 +238,8 @@ By stage: y3 40. Next session number: s041.
 - s033: The Biscuit Mystery (Story)
 - s038: A Letter from Antarctica (Letter)
 - s038: The Bowerbird and the Blue Feather (Fable)
+- c01: Theo's Turn (Story)
+- c01: The Wombat Mystery (Information)
 
 ### Writing prompts used
 
@@ -248,4 +250,4 @@ By stage: y3 40. Next session number: s041.
 
 ### Tests
 
-s001 Odd One Out · s002 Number Detective · s003 Clue Hunters · s004 What Comes Next? · s005 Word Pairs · s006 Clever Adding · s007 Shape Patterns · s008 Feelings Detectives · s009 Two-Step Stories · s010 The Tiny Door in the Tree · s011 Same or Opposite? · s012 Fair Shares · s013 Word Detectives · s014 Number Grids · s015 Hidden Words · s016 Shop and Measure · s017 Balancing Act · s018 Why Did They Write It? · s019 Shape Spotters · s020 Every Kid Should Learn to Swim · s021 Letter Patterns · s022 Graphs and Chances · s023 Poems and Myths · s024 Grid Puzzles · s025 Secret Codes · s026 Time Detectives · s027 Flip, Turn and Fold · s028 What's It Mostly About? · s029 Number Detectives · s030 The Robot Who Wanted a Friend · s031 Clue Detective · s032 Groups and Sharing · s033 Reading Between the Lines · s034 Tricky Number Trails · s035 Mix-up Day · s036 Step by Step · s037 Mix-up Day · s038 Reading Mix-Up · s039 Mix-up Day · s040 Should There Be a Four-Day School Week?
+s001 Odd One Out · s002 Number Detective · s003 Clue Hunters · s004 What Comes Next? · s005 Word Pairs · s006 Clever Adding · s007 Shape Patterns · s008 Feelings Detectives · s009 Two-Step Stories · s010 The Tiny Door in the Tree · s011 Same or Opposite? · s012 Fair Shares · s013 Word Detectives · s014 Number Grids · s015 Hidden Words · s016 Shop and Measure · s017 Balancing Act · s018 Why Did They Write It? · s019 Shape Spotters · s020 Every Kid Should Learn to Swim · s021 Letter Patterns · s022 Graphs and Chances · s023 Poems and Myths · s024 Grid Puzzles · s025 Secret Codes · s026 Time Detectives · s027 Flip, Turn and Fold · s028 What's It Mostly About? · s029 Number Detectives · s030 The Robot Who Wanted a Friend · s031 Clue Detective · s032 Groups and Sharing · s033 Reading Between the Lines · s034 Tricky Number Trails · s035 Mix-up Day · s036 Step by Step · s037 Mix-up Day · s038 Reading Mix-Up · s039 Mix-up Day · s040 Should There Be a Four-Day School Week? · c01 Checkpoint Test 1

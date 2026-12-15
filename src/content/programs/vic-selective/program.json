@@ -3,15 +3,54 @@
   "title": "Selective Entry High School",
   "shortTitle": "Selective",
   "description": "Daily 15-minute practice that builds, year by year, towards the Victorian Selective Entry High School exam in Year 8: reading, maths reasoning, verbal reasoning, number and shape puzzles, and writing.",
-  "target": { "label": "Selective Entry High School exam", "yearLevel": 8, "month": 6 },
-  "startAt": { "yearLevel": 3, "month": 4 },
+  "target": {
+    "label": "Selective Entry High School exam",
+    "yearLevel": 8,
+    "month": 6
+  },
+  "startAt": {
+    "yearLevel": 3,
+    "month": 4
+  },
   "ongoing": true,
   "sections": [
-    { "id": "verbal", "name": "Word Puzzles", "icon": "🧩", "color": "#C2410C" },
-    { "id": "maths", "name": "Maths Reasoning", "icon": "🔢", "color": "#3B6FF0", "readAloud": true },
-    { "id": "reading", "name": "Reading", "icon": "📖", "color": "#1E9E68" },
-    { "id": "quant", "name": "Number & Shape Puzzles", "icon": "🔷", "color": "#0E8A9A" },
-    { "id": "writing", "name": "Writing", "icon": "📝", "color": "#9A55D6" }
+    {
+      "id": "verbal",
+      "name": "Word Puzzles",
+      "icon": "🧩",
+      "color": "#C2410C"
+    },
+    {
+      "id": "maths",
+      "name": "Maths Reasoning",
+      "icon": "🔢",
+      "color": "#3B6FF0",
+      "readAloud": true
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "📖",
+      "color": "#1E9E68"
+    },
+    {
+      "id": "quant",
+      "name": "Number & Shape Puzzles",
+      "icon": "🔷",
+      "color": "#0E8A9A"
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "icon": "📝",
+      "color": "#9A55D6"
+    },
+    {
+      "id": "checkpoint",
+      "name": "Checkpoint Tests",
+      "icon": "🏁",
+      "color": "#B91C5C"
+    }
   ],
   "skills": {
     "verb.analogies": "Word analogies",
@@ -21,7 +60,6 @@
     "verb.hidden-words": "Hidden & compound words",
     "verb.sequences": "Letter sequences",
     "verb.logic": "Logic & deduction",
-
     "math.number": "Number sense & place value",
     "math.operations": "Calculation strategies",
     "math.word-problems": "Multi-step word problems",
@@ -30,7 +68,6 @@
     "math.money": "Money",
     "math.geometry": "Shapes & space",
     "math.data": "Data & chance",
-
     "read.literal": "Finding information",
     "read.inference": "Working things out",
     "read.vocab": "Word meanings",
@@ -38,29 +75,90 @@
     "read.main-idea": "Main idea",
     "read.purpose": "Why the author wrote it",
     "read.structure": "How texts are set out",
-
     "quant.series": "Number series",
     "quant.patterns": "Shape patterns & matrices",
     "quant.grids": "Number grids & puzzles",
     "quant.spatial": "Folding, turning & nets",
     "quant.balance": "Balances & missing numbers",
-
     "writing.narrative": "Story writing",
     "writing.persuasive": "Persuasive writing"
   },
   "writingRubric": [
-    { "id": "ideas", "name": "Ideas & imagination", "max": 5, "description": "Original, interesting ideas that fit the task." },
-    { "id": "structure", "name": "Structure", "max": 4, "description": "A clear beginning, middle and end (story) or opinion, reasons and conclusion (persuasive)." },
-    { "id": "vocabulary", "name": "Vocabulary", "max": 4, "description": "Precise, interesting words." },
-    { "id": "sentences", "name": "Sentences", "max": 4, "description": "Correct sentences with some variety." },
-    { "id": "punctuation", "name": "Punctuation & spelling", "max": 3, "description": "Capitals, full stops and correct spelling of common words." }
+    {
+      "id": "ideas",
+      "name": "Ideas & imagination",
+      "max": 5,
+      "description": "Original, interesting ideas that fit the task."
+    },
+    {
+      "id": "structure",
+      "name": "Structure",
+      "max": 4,
+      "description": "A clear beginning, middle and end (story) or opinion, reasons and conclusion (persuasive)."
+    },
+    {
+      "id": "vocabulary",
+      "name": "Vocabulary",
+      "max": 4,
+      "description": "Precise, interesting words."
+    },
+    {
+      "id": "sentences",
+      "name": "Sentences",
+      "max": 4,
+      "description": "Correct sentences with some variety."
+    },
+    {
+      "id": "punctuation",
+      "name": "Punctuation & spelling",
+      "max": 3,
+      "description": "Capitals, full stops and correct spelling of common words."
+    }
   ],
   "stages": [
-    { "id": "y3", "yearLevel": 3, "title": "Year 3: Foundations", "description": "Short daily puzzles that teach each kind of question, one step at a time." },
-    { "id": "y4", "yearLevel": 4, "title": "Year 4: Building blocks", "description": "Harder versions of every question type and longer reading." },
-    { "id": "y5", "yearLevel": 5, "title": "Year 5: Stretch", "description": "Mixed sets, more steps per question, first timed sections." },
-    { "id": "y6", "yearLevel": 6, "title": "Year 6: SEAL & scholarship ready", "description": "Practice papers in the style of SEAL and scholarship tests." },
-    { "id": "y7", "yearLevel": 7, "title": "Year 7: Exam skills", "description": "Full-length timed sections and exam strategies." },
-    { "id": "y8", "yearLevel": 8, "title": "Year 8: Exam year", "description": "Full practice exams under real conditions until the test." }
-  ]
+    {
+      "id": "y3",
+      "yearLevel": 3,
+      "title": "Year 3: Foundations",
+      "description": "Short daily puzzles that teach each kind of question, one step at a time."
+    },
+    {
+      "id": "y4",
+      "yearLevel": 4,
+      "title": "Year 4: Building blocks",
+      "description": "Harder versions of every question type and longer reading."
+    },
+    {
+      "id": "y5",
+      "yearLevel": 5,
+      "title": "Year 5: Stretch",
+      "description": "Mixed sets, more steps per question, first timed sections."
+    },
+    {
+      "id": "y6",
+      "yearLevel": 6,
+      "title": "Year 6: SEAL & scholarship ready",
+      "description": "Practice papers in the style of SEAL and scholarship tests."
+    },
+    {
+      "id": "y7",
+      "yearLevel": 7,
+      "title": "Year 7: Exam skills",
+      "description": "Full-length timed sections and exam strategies."
+    },
+    {
+      "id": "y8",
+      "yearLevel": 8,
+      "title": "Year 8: Exam year",
+      "description": "Full practice exams under real conditions until the test."
+    }
+  ],
+  "skillSections": {
+    "verb": "verbal",
+    "math": "maths",
+    "read": "reading",
+    "quant": "quant",
+    "writing": "writing"
+  },
+  "checkpointEveryDays": 28
 }

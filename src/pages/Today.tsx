@@ -76,7 +76,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
       <div className="today-card" style={{ ['--c' as string]: s.color }}>
         {title}
         <div className="day-label">
-          {p.ongoing ? `Day ${state.dayNumber}` : `Day ${state.dayNumber} of ${state.total}`}
+          {state.test.checkpoint ? '🏁 Monthly checkpoint test' : p.ongoing ? `Day ${state.dayNumber}` : `Day ${state.dayNumber} of ${state.total}`}
         </div>
         <div className="section-label">
           <span className="section-icon">{s.icon}</span> {s.name}

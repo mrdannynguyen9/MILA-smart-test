@@ -51,7 +51,7 @@ for (const pid of readdirSync(root).sort()) {
   line(`## ${program.title} (\`${pid}\`)`)
   line()
   line(`${tests.length} tests, ${questions} questions.${program.ongoing ? ' Ongoing: add blocks over time.' : ''}`)
-  if (Object.keys(byStage).length) line(`By stage: ${Object.entries(byStage).map(([s, n]) => `${s} ${n}`).join(', ')}. Next session number: s${String(tests.length ? Math.max(...tests.map((t) => t.order)) + 1 : 1).padStart(3, '0')}.`)
+  if (Object.keys(byStage).length) line(`By stage: ${Object.entries(byStage).map(([s, n]) => `${s} ${n}`).join(', ')}. Next session number: s${String(Math.max(0, ...tests.filter((t) => !t.checkpoint).map((t) => t.order)) + 1).padStart(3, '0')}. Checkpoints: ${tests.filter((t) => t.checkpoint).map((t) => t.id).join(', ') || 'none'} (next: c${String(tests.filter((t) => t.checkpoint).length + 1).padStart(2, '0')}, order ${1001 + tests.filter((t) => t.checkpoint).length}).`)
   line()
   line('### Questions per skill (lowest first)')
   line()

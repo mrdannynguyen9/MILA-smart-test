@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { content, sectionOf } from '../../content'
+import { content, sectionOf, dayLabel } from '../../content'
 import type { AnswerValue } from '../../types'
 import { QuestionView } from '../../components/QuestionView'
 import { Rich, RichParagraphs, Svg } from '../../components/Rich'
@@ -21,7 +21,7 @@ export function TestPreview() {
       <Link to="/parent/tests" className="small-link">◀ All tests</Link>
       <div className="preview-banner">👀 Preview: nothing here is saved or counted</div>
       <h2>
-        Day {test.order}: {s.icon} {test.title}
+        {dayLabel(test)}: {s.icon} {test.title}
       </h2>
       <p className="muted">
         {s.name} • {test.kind === 'quiz' ? `${test.questions.length} questions • ` : ''}about {test.timeLimitMin} minutes

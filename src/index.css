@@ -384,3 +384,10 @@ button.cal-day:disabled { color: inherit; }
 .parent-alerts li > span:nth-child(2) { flex: 1; min-width: 200px; }
 .parent-alerts li.warn { background: #fff3e0; color: #7c2d12; border: 1px solid #fed7aa; }
 .parent-alerts li.info { background: #eef4ff; color: #1e3a8a; border: 1px solid #c7d7fe; }
+
+/* Parent overview: checkpoint history */
+.checkpoints { margin: 0 0 16px; }
+.checkpoints h3 { margin: 0 0 8px; }
+.cp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.cp-table th, .cp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.cp-table th:nth-child(n+3), .cp-table td:nth-child(n+3) { text-align: right; }

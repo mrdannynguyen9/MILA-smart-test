@@ -1,7 +1,7 @@
 import type { Attempt, Child, FamilyDoc } from '../types'
 import { content } from '../content'
 import calendar from '../content/test-calendar.json'
-import { mainAttempt } from './schedule'
+import { checkpointStatus, dailyTests, mainAttempt } from './schedule'
 import { dateInYearLevel, fmtDay, fmtMonthYear } from './plan'
 import { dayKey } from './util'
 
@@ -42,11 +42,19 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
     for (const pid of child.activePrograms) {
       const program = content.programById[pid]
       if (!program?.ongoing) continue
-      const seq = content.testsByProgram[pid].filter((t) => !t.bonus)
+      const seq = dailyTests(pid)
       const remaining = seq.filter((t) => !mainAttempt(attempts, pid, t.id)).length
       const start = child.programStart?.[pid]
       const from = start && start > today ? new Date(`${start}T00:00:00`).getTime() : now
       const runsOut = from + remaining * DAY
+      // A checkpoint test falls due soon but none is written for this stage yet.
+      const cp = checkpointStatus(pid, attempts, child, now)
+      if (cp?.missing && cp.dueAt && cp.dueAt - now <= 14 * DAY)
+        out.push({
+          level: 'warn',
+          childId: child.id,
+          text: `${program.shortTitle}: ${child.name}'s next checkpoint test is due ${cp.dueAt <= now ? 'now' : `on ${fmtDay(new Date(cp.dueAt))}`}, but there isn't one written yet. Ask Claude to write the next checkpoint.`,
+        })
       if (runsOut - now > LOW_DAYS * DAY) continue
       out.push({
         level: 'warn',

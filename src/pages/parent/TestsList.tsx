@@ -39,7 +39,7 @@ export function TestsList() {
                   const key = testKey(pid, t.id)
                   return (
                     <tr key={t.id}>
-                      <td>{t.bonus ? 'Bonus' : t.order}</td>
+                      <td>{t.bonus ? 'Bonus' : t.checkpoint ? '🏁' : t.order}</td>
                       <td>
                         <span style={{ color: s.color }}>{s.icon}</span> {a ? <Link to={`/parent/attempt/${a.id}`}>{t.title}</Link> : t.title}
                         {retakes.map((r) => (

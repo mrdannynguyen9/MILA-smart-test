@@ -1,0 +1,495 @@
+{
+  "id": "c01",
+  "programId": "vic-selective",
+  "order": 1001,
+  "section": "checkpoint",
+  "kind": "quiz",
+  "stage": "y3",
+  "checkpoint": true,
+  "title": "Checkpoint Test 1",
+  "blurb": "A calm check-up on everything you've practised so far. Take your time and do your best!",
+  "timeLimitMin": 35,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Theo's Turn",
+      "kind": "Story",
+      "body": "Theo stood at the side of the stage, holding his card so tightly that the corners bent. Every other child in his class had already read a poem to the parents. Now it was his turn.\n\nHe looked out at the rows of faces. His mouth felt as dry as sand. For a moment, he thought about slipping back behind the curtain.\n\nThen he spotted Nan in the third row. She gave him a tiny thumbs-up, the same one she always gave him when he climbed the tall tree in her backyard.\n\nTheo took a deep breath and began. His voice wobbled on the first line, but by the last line it was loud and clear.\n\nThe clapping was so loud it seemed to shake the curtains. Theo bowed, then grinned all the way back to his seat."
+    },
+    {
+      "id": "p2",
+      "title": "The Wombat Mystery",
+      "kind": "Information",
+      "body": "Wombats are strong, stocky animals that dig burrows in the Australian bush. They are famous for something rather unusual: their poo comes out shaped like little cubes!\n\nFor a long time, scientists were puzzled. How could a round animal make square droppings? In 2018, a team of researchers found the answer. Inside a wombat's gut, some parts of the wall are stiff and other parts are stretchy. As the poo moves slowly along, these parts squeeze it into flat sides and corners.\n\nScientists think wombats use their droppings to send messages to other wombats, such as \"This is my patch!\" They often leave them on top of rocks and logs. A round poo might roll off, but a cube stays right where it is put.\n\nNext time you see a wombat, you will know its secret!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "bilby",
+        "emu",
+        "wombat",
+        "kangaroo"
+      ],
+      "answer": 1,
+      "explanation": "Emus are birds: they have feathers and lay eggs. Bilbies, wombats and kangaroos are furry animals with pouches."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Bird** is to **nest** as **bee** is to ___.",
+      "choices": [
+        "flower",
+        "honey",
+        "hive",
+        "sting"
+      ],
+      "answer": 2,
+      "explanation": "A nest is the home a bird lives in. A hive is the home a bee lives in."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word means the **same** as **enormous**?",
+      "choices": [
+        "tiny",
+        "gigantic",
+        "heavy",
+        "tall"
+      ],
+      "answer": 1,
+      "explanation": "Enormous means very, very big. Gigantic means the same thing. Tiny is the opposite."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "verb.hidden-words",
+      "prompt": "Type one word that makes a real word when you put it in front of each of these.\n\n___ball   ___flake   ___man",
+      "inputMode": "text",
+      "answer": [
+        "snow"
+      ],
+      "explanation": "Snowball, snowflake and snowman are all real words."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Whisper** is to **shout** as **walk** is to ___.",
+      "choices": [
+        "stroll",
+        "run",
+        "feet",
+        "talk"
+      ],
+      "answer": 1,
+      "explanation": "A shout is a much louder way of using your voice than a whisper. A run is a much faster way of moving than a walk. (A stroll is slower than a walk, the wrong way!)"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which animal is hidden across the two words? Some letters come from each word.\n\n**hot terrible**",
+      "choices": [
+        "owl",
+        "terrier",
+        "otter",
+        "hog"
+      ],
+      "answer": 2,
+      "explanation": "Join the words: h**ot ter**rible. \"ot\" from hot and \"ter\" from terrible make otter."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next?\n\n**D E G J N ?**\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "choices": [
+        "R",
+        "S",
+        "T",
+        "Q"
+      ],
+      "answer": 1,
+      "explanation": "The jumps grow by one each time: +1, +2, +3, +4. Next is +5, and 5 letters after N is S."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "verb.codes",
+      "prompt": "If **SHIP** is written **UJKR**, what word is written **DQCV**? Type the word.\n\nA B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "inputMode": "text",
+      "answer": [
+        "BOAT",
+        "B O A T"
+      ],
+      "explanation": "Each letter moves 2 steps forward (S → U). To decode, move each letter 2 steps back: D → B, Q → O, C → A, V → T."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "Which number is the same as **5 hundreds**, **3 tens** and **12 ones**?",
+      "choices": [
+        "5312",
+        "542",
+        "532",
+        "5302"
+      ],
+      "answer": 1,
+      "explanation": "12 ones is 1 ten and 2 ones. So there are 5 hundreds, 4 tens and 2 ones: 542."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Work out **82 − 19**.",
+      "inputMode": "numeric",
+      "answer": [
+        "63"
+      ],
+      "explanation": "Take away 20 to get 62. You took away 1 too many, so add 1 back: 63."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "Ben buys a sandwich for **$4.50** and a juice for **$2.30**. He pays with a **$10** note. How much change does he get?",
+      "choices": [
+        "$3.80",
+        "$6.80",
+        "$3.20",
+        "$4.20"
+      ],
+      "answer": 2,
+      "explanation": "He spends $4.50 + $2.30 = $6.80. From $10, the change is $10 − $6.80 = $3.20."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "Today is **Saturday the 3rd**. Zoe's party is on the **20th** of the same month. What day of the week is the party?",
+      "choices": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "explanation": "Two weeks after Saturday the 3rd is Saturday the 17th. Three more days: Sunday 18th, Monday 19th, Tuesday 20th."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "There are 28 children in Year 3. They make groups of 4. Each group gets 3 balls. How many balls are needed altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "explanation": "28 children in groups of 4 makes 7 groups. 7 groups × 3 balls = 21 balls."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "All **30** children in 3M voted once. How many **more** children chose cricket than soccer?",
+      "image": "<svg viewBox='0 0 340 228' xmlns='http://www.w3.org/2000/svg'><text x='170' y='22' font-family='sans-serif' font-size='18' font-weight='bold' fill='#2B2D42' text-anchor='middle'>Favourite sport in 3M</text><rect x='20' y='38' width='300' height='36' fill='#DCE7FD'/><text x='105' y='62' font-family='sans-serif' font-size='17' font-weight='bold' fill='#2B2D42' text-anchor='middle'>Sport</text><text x='255' y='62' font-family='sans-serif' font-size='17' font-weight='bold' fill='#2B2D42' text-anchor='middle'>Votes</text><text x='105' y='98' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>Footy</text><text x='255' y='98' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>9</text><rect x='20' y='110' width='300' height='36' fill='#F5F7FA'/><text x='105' y='134' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>Cricket</text><text x='255' y='135' font-family='sans-serif' font-size='20' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><text x='105' y='170' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>Netball</text><text x='255' y='170' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>6</text><rect x='20' y='182' width='300' height='36' fill='#F5F7FA'/><text x='105' y='206' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>Soccer</text><text x='255' y='206' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle'>4</text><rect x='20' y='38' width='300' height='180' fill='none' stroke='#2B2D42' stroke-width='2'/><line x1='190' y1='38' x2='190' y2='218' stroke='#2B2D42' stroke-width='1.5'/><line x1='20' y1='74' x2='320' y2='74' stroke='#2B2D42' stroke-width='1.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "The others add to 9 + 6 + 4 = 19, so cricket got 30 − 19 = 11. Then 11 − 4 = 7 more than soccer."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "A bag has 24 lollies. Ava eats **1/4** of them. Max eats **1/3** of them. How many lollies are left in the bag?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "1/4 of 24 is 6 and 1/3 of 24 is 8. They eat 6 + 8 = 14, so 24 − 14 = 10 are left."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "math.geometry",
+      "prompt": "How many **squares** can you find in this picture altogether?",
+      "image": "<svg viewBox='0 0 200 140' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='180' height='120' fill='#FCE7C8' stroke='#2B2D42' stroke-width='3'/><line x1='70' y1='10' x2='70' y2='130' stroke='#2B2D42' stroke-width='3'/><line x1='130' y1='10' x2='130' y2='130' stroke='#2B2D42' stroke-width='3'/><line x1='10' y1='70' x2='190' y2='70' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "There are 6 small squares. There are also 2 bigger squares, each made of 4 small ones. 6 + 2 = 8."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "Which words from the story show that Theo was **nervous**?",
+      "choices": [
+        "\"holding his card so tightly that the corners bent\"",
+        "\"Theo bowed\"",
+        "\"by the last line it was loud and clear\"",
+        "\"grinned all the way back to his seat\""
+      ],
+      "answer": 0,
+      "explanation": "People grip things tightly when they are nervous. The other parts are from the end, when Theo felt good."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Then he [[spotted]] Nan in the third row.\"\n\nWhat does **spotted** mean here?",
+      "choices": [
+        "painted dots on",
+        "saw",
+        "waved at",
+        "called out to"
+      ],
+      "answer": 1,
+      "explanation": "Here \"spotted\" means he saw Nan in the crowd. It has nothing to do with dots."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Why did Nan's thumbs-up **most likely** help Theo?",
+      "choices": [
+        "It told him the show was nearly over.",
+        "It reminded him that he had been brave before, with Nan cheering him on.",
+        "It showed that Nan wanted him to go back behind the curtain.",
+        "It was a sign that he had read his poem wrong."
+      ],
+      "answer": 1,
+      "explanation": "Nan gave the same thumbs-up when he climbed the tall tree. It reminded Theo he could do brave things."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "How do Theo's feelings **change** from the start to the end of the story?",
+      "choices": [
+        "He starts excited and ends bored.",
+        "He starts proud and ends embarrassed.",
+        "He starts nervous and ends proud and happy.",
+        "He feels scared the whole time."
+      ],
+      "answer": 2,
+      "explanation": "At the start his mouth is dry and he wants to hide. At the end he bows and grins, so he is proud and happy."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "\"For a long time, scientists were [[puzzled]].\"\n\nWhat does **puzzled** mean?",
+      "choices": [
+        "confused, because they could not work something out",
+        "very angry with wombats",
+        "busy doing a jigsaw",
+        "sure that they were right"
+      ],
+      "answer": 0,
+      "explanation": "The next sentence asks a question they couldn't answer. Puzzled means confused."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "What is **paragraph 2** mostly about?",
+      "choices": [
+        "where wombats dig their burrows",
+        "how a wombat's gut makes cube-shaped poo",
+        "why wombats leave poo on rocks",
+        "what wombats like to eat"
+      ],
+      "answer": 1,
+      "explanation": "Paragraph 2 explains how the stiff and stretchy parts of the gut squeeze the poo into cubes."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "Why do wombats **most likely** leave their droppings on top of rocks and logs?",
+      "choices": [
+        "to keep the rocks and logs clean",
+        "to hide them from other wombats",
+        "so other wombats will easily find the message",
+        "so the sun can dry the poo into cubes"
+      ],
+      "answer": 2,
+      "explanation": "The droppings are messages, so wombats put them up high where other wombats will find them. The cubes are made inside the gut, not by the sun."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "Why did the writer write this text?",
+      "choices": [
+        "to tell a made-up story about a wombat",
+        "to persuade people to keep wombats as pets",
+        "to give instructions for digging a burrow",
+        "to explain an amazing fact about wombats and why it happens"
+      ],
+      "answer": 3,
+      "explanation": "The text gives true facts: how wombats make cube poo and why it helps them. It is written to explain."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "Two numbers are missing. What are they?\n\n**14, ?, 30, 38, ?**",
+      "choices": [
+        "22 and 44",
+        "20 and 46",
+        "22 and 46",
+        "24 and 48"
+      ],
+      "answer": 2,
+      "explanation": "From 30 to 38 is +8, so the pattern goes up by 8: 14, 22, 30, 38, 46."
+    },
+    {
+      "id": "q26",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which shape is missing from the grid?",
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='160' height='160' fill='#FFFFFF'/><circle cx='44' cy='44' r='28' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='44' r='14' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,98.6 73.4,151.5 14.6,151.5' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='84' y='84' width='80' height='80' fill='#EEF3FF'/><text x='124' y='137' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='164' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='164' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='164' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,39.3 64.7,65.8 35.3,65.8' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,24.6 79.4,77.5 20.6,77.5' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,39.3 64.7,65.8 35.3,65.8' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='50' r='14' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The top row goes big circle, then small circle. The bottom row is orange triangles, so the missing one is a small orange triangle."
+    },
+    {
+      "id": "q27",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Look at the way the arrow points **and** its colour. What comes next?",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='46,16 70,44.5 55.6,44.5 55.6,76 36.4,76 36.4,44.5 22,44.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 46 46)'/><rect x='96' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='136,16 160,44.5 145.6,44.5 145.6,76 126.4,76 126.4,44.5 112,44.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 136 46)'/><rect x='186' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='226,16 250,44.5 235.6,44.5 235.6,76 216.4,76 216.4,44.5 202,44.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(180 226 46)'/><rect x='276' y='6' width='80' height='80' rx='10' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><polygon points='316,16 340,44.5 325.6,44.5 325.6,76 306.4,76 306.4,44.5 292,44.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 316 46)'/><rect x='366' y='6' width='80' height='80' rx='10' fill='#EEF3FF' stroke='#3B6FF0' stroke-width='2.5' stroke-dasharray='6 4'/><text x='406' y='59' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,20 74,48.5 59.6,48.5 59.6,80 40.4,80 40.4,48.5 26,48.5' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,20 74,48.5 59.6,48.5 59.6,80 40.4,80 40.4,48.5 26,48.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(0 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,20 74,48.5 59.6,48.5 59.6,80 40.4,80 40.4,48.5 26,48.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(90 50 50)'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,20 74,48.5 59.6,48.5 59.6,80 40.4,80 40.4,48.5 26,48.5' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round' transform='rotate(270 50 50)'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The arrow makes a quarter turn clockwise each time, so next it points up. The colours go red, blue, red, blue, so next is red."
+    },
+    {
+      "id": "q28",
+      "type": "input",
+      "skill": "quant.balance",
+      "prompt": "Both scales are balanced. What is one **square** worth?",
+      "image": "<svg viewBox='0 0 360 266' xmlns='http://www.w3.org/2000/svg'><polygon points='180,64 150,118 210,118' fill='#9AA3AE' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='20' y='56' width='320' height='9' rx='4' fill='#7D8590' stroke='#2B2D42' stroke-width='2'/><polygon points='50,15.1 68.9,49.1 31.1,49.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='100,15.1 118.9,49.1 81.1,49.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='150,15.1 168.9,49.1 131.1,49.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='238' y='10' width='44' height='44' rx='6' fill='#FCE7C8' stroke='#2B2D42' stroke-width='2.5'/><text x='260' y='39.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>15</text><line x1='10' y1='131' x2='350' y2='131' stroke='#C9CED6' stroke-width='2'/><polygon points='180,204 150,258 210,258' fill='#9AA3AE' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='20' y='196' width='320' height='9' rx='4' fill='#7D8590' stroke='#2B2D42' stroke-width='2'/><polygon points='50,155.1 68.9,189.1 31.1,189.1' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='84.2,158.2 115.8,158.2 115.8,189.8 84.2,189.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='134.2,158.2 165.8,158.2 165.8,189.8 134.2,189.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='238' y='150' width='44' height='44' rx='6' fill='#FCE7C8' stroke='#2B2D42' stroke-width='2.5'/><text x='260' y='179.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>21</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Three triangles make 15, so a triangle is 5. Then 5 + two squares = 21, so two squares are 16 and one square is 8."
+    },
+    {
+      "id": "q29",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "Which picture is the mirror image across the red dashed line?",
+      "image": "<svg viewBox='0 0 236 110' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='30' height='30' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='40' y='10' width='30' height='30' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='70' y='10' width='30' height='30' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='10' y='40' width='30' height='30' fill='#F28C28' stroke='#9AA3AE' stroke-width='1.5'/><rect x='40' y='40' width='30' height='30' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='70' y='40' width='30' height='30' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='10' y='70' width='30' height='30' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='40' y='70' width='30' height='30' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='70' y='70' width='30' height='30' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='10' y='10' width='90' height='90' fill='none' stroke='#2B2D42' stroke-width='3'/><line x1='118' y1='2' x2='118' y2='108' stroke='#E4572E' stroke-width='3' stroke-dasharray='8 5'/><rect x='136' y='10' width='90' height='90' rx='6' fill='#EEF3FF' stroke='#3B6FF0' stroke-width='2.5' stroke-dasharray='6 4'/><text x='181' y='69.4' font-family='sans-serif' font-size='40' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='11' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='37' width='26' height='26' fill='#F28C28' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='11' width='78' height='78' fill='none' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='11' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='37' width='26' height='26' fill='#F28C28' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='11' width='78' height='78' fill='none' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='11' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='37' width='26' height='26' fill='#F28C28' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='11' width='78' height='78' fill='none' stroke='#2B2D42' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='11' y='11' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='11' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='37' width='26' height='26' fill='#F28C28' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='37' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='63' width='26' height='26' fill='#3B6FF0' stroke='#9AA3AE' stroke-width='1.5'/><rect x='37' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='63' y='63' width='26' height='26' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='1.5'/><rect x='11' y='11' width='78' height='78' fill='none' stroke='#2B2D42' stroke-width='3'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "In a side mirror, left and right swap but top and bottom stay. The blue pair moves to the top right and the orange square to the right side."
+    },
+    {
+      "id": "q30",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "Each brick is the two bricks under it **added together**. What number goes where the **?** is?",
+      "image": "<svg viewBox='0 0 204 138' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='6' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='102' y='34.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>22</text><rect x='38' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='70' y='76.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>10</text><rect x='102' y='48' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='6' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='38' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='70' y='90' width='64' height='42' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><rect x='134' y='90' width='64' height='42' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='166' y='118.5' font-family='sans-serif' font-size='21' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The top is 22, so the middle-right brick is 22 − 10 = 12. The bottom-middle is 10 − 3 = 7. So ? is 12 − 7 = 5."
+    },
+    {
+      "id": "q31",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "This net is folded into a cube. Which face is **opposite** face **3**?",
+      "image": "<svg viewBox='0 0 168 128' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='24' y='31' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='4' y='44' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='24' y='71' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='44' y='44' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='64' y='71' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='84' y='44' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='104' y='71' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='84' y='84' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='104' y='111' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='124' y='84' width='40' height='40' fill='#FFF4E0' stroke='#2B2D42' stroke-width='2.5'/><text x='144' y='111' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text></svg>",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 4,
+      "explanation": "Fold 3 down as the bottom. Faces 2, 4, 1 and 5 fold up around it as the sides, and face 6 folds over the top. So 6 is opposite 3."
+    },
+    {
+      "id": "q32",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which box is missing from the grid?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='114.3,34.3 133.7,34.3 133.7,53.7 114.3,53.7' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='204,32.5 215.6,53.2 192.5,53.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='19.3,114.3 38.7,114.3 38.7,133.7 19.3,133.7' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='49.3,114.3 68.7,114.3 68.7,133.7 49.3,133.7' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='109,112.5 120.6,133.2 97.5,133.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='139,112.5 150.6,133.2 127.5,133.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='189' cy='124' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='219' cy='124' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='29,179.5 40.6,200.2 17.5,200.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='59,179.5 70.6,200.2 47.5,200.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,206.5 55.6,227.2 32.5,227.2' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='109' cy='191' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='139' cy='191' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='218' r='11' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='217' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='35' cy='37' r='12' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='65' cy='37' r='12' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='50' cy='64' r='12' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='24.4,39.4 45.6,39.4 45.6,60.6 24.4,60.6' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='54.4,39.4 75.6,39.4 75.6,60.6 54.4,60.6' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='35,24.4 47.6,47.1 22.4,47.1' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='65,24.4 77.6,47.1 52.4,47.1' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,51.4 62.6,74.1 37.4,74.1' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='24.4,26.4 45.6,26.4 45.6,47.6 24.4,47.6' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='54.4,26.4 75.6,26.4 75.6,47.6 54.4,47.6' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='39.4,53.4 60.6,53.4 60.6,74.6 39.4,74.6' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 3,
+      "explanation": "Each row and column has one circle, one square and one triangle, so the last box needs squares. Row 3 has 3 shapes in each box: 3 squares."
+    }
+  ]
+}

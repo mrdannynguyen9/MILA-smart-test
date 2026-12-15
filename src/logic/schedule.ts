@@ -29,13 +29,57 @@ export type TodayState =
   | { kind: 'not-started'; startsOn: string }
   | { kind: 'empty' }
 
+/** The daily sequence: everything except bonus and checkpoint tests. */
+export const dailyTests = (programId: string) => (content.testsByProgram[programId] ?? []).filter((t) => !t.bonus && !t.checkpoint)
+
+const DAY = 86400000
+
+export interface CheckpointStatus {
+  /** The checkpoint to do now (due, or already started). */
+  test?: Test
+  resume?: Attempt
+  /** When the next checkpoint falls due (ms), from the last checkpoint or the first session. */
+  dueAt?: number
+  /** Due (or due soon) but none written for the child's stage yet. */
+  missing: boolean
+}
+
+/** Monthly (every N days) checkpoint tests: mixed, timed progress checks. */
+export function checkpointStatus(programId: string, attempts: Attempt[], child?: Child, now = Date.now()): CheckpointStatus | undefined {
+  const program = content.programById[programId]
+  const every = program?.checkpointEveryDays
+  if (!every) return undefined
+  const cps = (content.testsByProgram[programId] ?? []).filter((t) => t.checkpoint)
+  for (const t of cps) {
+    const resume = inProgressAttempt(attempts, programId, t.id)
+    if (resume) return { test: t, resume, missing: false }
+  }
+  const mine = attempts.filter((a) => a.programId === programId && !a.isRetake && isFinished(a))
+  const isCp = (a: Attempt) => !!content.getTest(programId, a.testId)?.checkpoint
+  const lastCp = Math.max(0, ...mine.filter(isCp).map((a) => a.finishedAt!))
+  const firstDaily = Math.min(Infinity, ...mine.filter((a) => !isCp(a)).map((a) => a.finishedAt!))
+  const anchor = lastCp || (firstDaily < Infinity ? firstDaily : 0)
+  if (!anchor) return { missing: false }
+  const dueAt = new Date(`${dayKey(anchor + every * DAY)}T00:00:00`).getTime()
+  const level = child && yearLevelOn(child, new Date(now))
+  const next = cps.find((t) => {
+    if (mainAttempt(attempts, programId, t.id)) return false
+    const st = stageOf(program, t.stage)
+    return !st || level === undefined || st.yearLevel <= level
+  })
+  if (now < dueAt) return { dueAt, missing: !next }
+  return next ? { test: next, dueAt, missing: false } : { dueAt, missing: true }
+}
+
 /** What the Today screen should show for one program. */
 export function todayFor(programId: string, attempts: Attempt[], settings: Settings, child?: Child, now = Date.now()): TodayState {
-  const seq = (content.testsByProgram[programId] ?? []).filter((t) => !t.bonus)
+  const seq = dailyTests(programId)
   if (!seq.length) return { kind: 'empty' }
   const program = content.programById[programId]
   const start = child && startsOn(child, programId, now)
   if (start) return { kind: 'not-started', startsOn: start }
+  const cp = checkpointStatus(programId, attempts, child, now)
+  if (cp?.resume && cp.test) return { kind: 'ready', test: cp.test, resume: cp.resume, dayNumber: cp.test.order, total: seq.length }
   const total = seq.length
   const next = seq.find((t) => !mainAttempt(attempts, programId, t.id))
   const today = dayKey(now)
@@ -50,6 +94,7 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
       const t = content.getTest(programId, doneToday.testId)!
       return { kind: 'done-today', doneTest: t, doneAttempt: doneToday, dayNumber: t.order, total }
     }
+    if (cp?.test && !settings.paused) return { kind: 'ready', test: cp.test, dayNumber: cp.test.order, total }
     return program?.ongoing ? { kind: 'more-coming', total } : { kind: 'finished', total }
   }
   const resume = inProgressAttempt(attempts, programId, next.id)
@@ -66,6 +111,8 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
     const t = content.getTest(programId, doneToday.testId)!
     return { kind: 'done-today', doneTest: t, doneAttempt: doneToday, next, dayNumber: t.order, total }
   }
+  // A checkpoint test that is due takes today's place; the daily sessions carry on tomorrow.
+  if (cp?.test) return { kind: 'ready', test: cp.test, dayNumber: cp.test.order, total }
   return { kind: 'ready', test: next, dayNumber: next.order, total }
 }
 

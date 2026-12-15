@@ -185,3 +185,18 @@ Every saved result points at a program id, a test id and question ids. So:
 - **never rename or delete** a program, test or question id once it has been used;
 - **don't rewrite a used question** (an old review would show new wording next to the old
   answer). Fix mistakes by retiring it into a new block; only fix a wrong answer key in place.
+
+## Checkpoint tests (monthly progress checks)
+
+A program with `"checkpointEveryDays": 28` offers a checkpoint test every 4 weeks (counted
+from the first session, then from the last checkpoint), **in place of** that day's session.
+
+- Files `c01.json`, `c02.json` …, `"checkpoint": true`, `"section": "checkpoint"`,
+  `order` 1001, 1002 … (kept apart from the daily numbering), a `stage`, no `intro`.
+- Mixed and timed, like a real paper: equal blocks of each section, easier → harder in each.
+  Only question types already taught. Year 3: 32 questions, 35 minutes; grow each year
+  until they are full practice exams in Years 7–8.
+- The parent overview lists each checkpoint's score and the score per section
+  (`skillSections` in `program.json` maps a skill prefix such as `math` to its section).
+- Each block of daily sessions should come with the checkpoints it needs
+  (one per ~28 sessions). The banner warns when one is due and none is written.

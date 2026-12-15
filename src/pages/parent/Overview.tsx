@@ -2,8 +2,8 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { Attempt, Child, Program, Test } from '../../types'
 import { useReadyData } from '../../data/AppData'
-import { content, sectionOf } from '../../content'
-import { isFinished, mainAttempt, streak, todayFor } from '../../logic/schedule'
+import { content, sectionOf, dayLabel } from '../../content'
+import { checkpointStatus, dailyTests, isFinished, mainAttempt, streak, todayFor } from '../../logic/schedule'
 import { sectionTrend, skillStats } from '../../logic/stats'
 import { addDays, dayKey, fmtDate, testKey } from '../../logic/util'
 import { TrendChart } from '../../components/TrendChart'
@@ -23,7 +23,7 @@ export function Overview() {
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
         if (!p) return null
-        const seq = content.testsByProgram[pid].filter((t) => !t.bonus)
+        const seq = dailyTests(pid)
         const done = seq.filter((t) => mainAttempt(attempts, pid, t.id)).length
         const state = todayFor(pid, attempts, settings, child)
         const weak = skillStats(pid, attempts)
@@ -36,6 +36,7 @@ export function Overview() {
           <section key={pid} className="panel">
             <h2>{p.title}</h2>
             <PlanBox program={p} child={child} state={state} remaining={seq.length - done} />
+            <CheckpointBox program={p} child={child} attempts={attempts} />
             <div className="stat-row">
               <div className="stat">
                 <span className="stat-num">
@@ -182,7 +183,7 @@ function Calendar() {
             {pickedItems.map((x) => (
               <li key={x.attempt.id}>
                 <i className="legend-dot" style={{ background: x.color }} /> {x.icon}{' '}
-                <Link to={`/parent/attempt/${x.attempt.id}`}>Day {x.test.order}: {x.test.title}</Link>{' '}
+                <Link to={`/parent/attempt/${x.attempt.id}`}>{dayLabel(x.test)}: {x.test.title}</Link>{' '}
                 <span className="muted">
                   {x.test.kind === 'quiz'
                     ? `${x.attempt.score}/${x.attempt.maxScore}`
@@ -239,5 +240,59 @@ function PlanBox({ program, child, state, remaining }: { program: Program; child
     <ul className="plan-box">
       {lines.map((l, i) => <li key={i}>{l}</li>)}
     </ul>
+  )
+}
+
+/** Monthly checkpoint tests: each one's score, by section, and when the next is due. */
+function CheckpointBox({ program, child, attempts }: { program: Program; child: Child; attempts: Attempt[] }) {
+  const cps = content.testsByProgram[program.id].filter((t) => t.checkpoint)
+  if (!program.checkpointEveryDays) return null
+  const status = checkpointStatus(program.id, attempts, child)
+  const prefixes = program.skillSections ?? {}
+  const sections = program.sections.filter((s) => Object.values(prefixes).includes(s.id) && s.id !== 'writing')
+  const rows = cps
+    .map((t) => ({ t, a: mainAttempt(attempts, program.id, t.id) }))
+    .filter((r): r is { t: Test; a: Attempt } => !!r.a)
+    .sort((x, y) => x.a.finishedAt! - y.a.finishedAt!)
+  const bySection = (t: Test, a: Attempt, sectionId: string) => {
+    if (t.kind !== 'quiz') return undefined
+    const qs = t.questions.filter((q) => prefixes[q.skill.split('.')[0]] === sectionId)
+    if (!qs.length) return undefined
+    return Math.round((100 * qs.filter((q) => a.answers[q.id]?.correct).length) / qs.length)
+  }
+  return (
+    <div className="checkpoints">
+      <h3>🏁 Monthly checkpoint tests</h3>
+      {rows.length ? (
+        <table className="cp-table">
+          <thead>
+            <tr>
+              <th>Test</th>
+              <th>Date</th>
+              <th>Score</th>
+              {sections.map((s) => <th key={s.id} title={s.name}>{s.icon}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map(({ t, a }) => (
+              <tr key={t.id}>
+                <td><Link to={`/parent/attempt/${a.id}`}>{t.title}</Link></td>
+                <td>{fmtDate(a.finishedAt!)}</td>
+                <td><strong>{Math.round((100 * (a.score ?? 0)) / (a.maxScore || 1))}%</strong></td>
+                {sections.map((s) => {
+                  const v = bySection(t, a, s.id)
+                  return <td key={s.id} className={v === undefined ? '' : v >= 80 ? 'good-ink' : v < 50 ? 'bad-ink' : ''}>{v === undefined ? '–' : `${v}%`}</td>
+                })}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ) : (
+        <p className="muted">A mixed, timed check-up every {Math.round(program.checkpointEveryDays / 7)} weeks, in place of that day's practice. The first one comes about {Math.round(program.checkpointEveryDays / 7)} weeks after {child.name} starts.</p>
+      )}
+      {status?.test && !status.resume && <p className="muted">Next checkpoint: <strong>due now</strong> (it's on {child.name}'s Today screen).</p>}
+      {status?.resume && <p className="muted">{child.name} has started a checkpoint test.</p>}
+      {!status?.test && status?.dueAt && <p className="muted">Next checkpoint: due {fmtDay(new Date(status.dueAt))}.</p>}
+    </div>
   )
 }

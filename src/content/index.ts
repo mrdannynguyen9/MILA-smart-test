@@ -30,3 +30,6 @@ export const content = loadContent()
 
 export const sectionOf = (programId: string, sectionId: string) =>
   content.programById[programId]?.sections.find((s) => s.id === sectionId)
+
+/** "Day 12", "Bonus" or "Checkpoint". */
+export const dayLabel = (t: Test) => (t.bonus ? 'Bonus' : t.checkpoint ? '🏁 Checkpoint' : `Day ${t.order}`)

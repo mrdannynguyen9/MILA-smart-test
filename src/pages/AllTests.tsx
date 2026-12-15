@@ -1,6 +1,6 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { useReadyData } from '../data/AppData'
-import { content, sectionOf } from '../content'
+import { content, sectionOf, dayLabel } from '../content'
 import { canStart, inProgressAttempt, mainAttempt } from '../logic/schedule'
 import { stars } from '../components/Results'
 import { startsOn } from '../logic/plan'
@@ -31,7 +31,7 @@ export function AllTests() {
                 const onClick = done ? () => nav(`/review/${done.id}`) : open ? () => nav(`/do/${pid}/${t.id}`) : undefined
                 return (
                   <button key={t.id} className={`test-tile ${locked ? 'locked' : ''} ${open && !done ? 'today' : ''}`} style={{ ['--c' as string]: s.color }} disabled={locked} onClick={onClick}>
-                    <span className="tile-day">{t.bonus ? 'Bonus' : `Day ${t.order}`}</span>
+                    <span className="tile-day">{dayLabel(t)}</span>
                     <span className="tile-icon">{locked ? '🔒' : s.icon}</span>
                     <span className="tile-title">{t.title}</span>
                     <span className="tile-status">

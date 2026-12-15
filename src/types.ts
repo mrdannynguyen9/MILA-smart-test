@@ -46,6 +46,10 @@ export interface Program {
   ongoing?: boolean
   /** Stages of a multi-year program, by school year. Tests name their stage. */
   stages?: Stage[]
+  /** Checkpoint tests (tests with `checkpoint: true`) are due this many days after the last one. */
+  checkpointEveryDays?: number
+  /** Skill id prefix → section id, to split mixed (checkpoint) results by section, e.g. "math" → "maths". */
+  skillSections?: Record<string, string>
 }
 
 export interface Stage {
@@ -149,6 +153,11 @@ interface TestBase {
   blurb: string
   /** Stage id (multi-year programs). */
   stage?: string
+  /**
+   * A mixed, timed test that checks progress (e.g. monthly). Not part of the daily sequence:
+   * offered instead of the daily session when due (see Program.checkpointEveryDays).
+   */
+  checkpoint?: boolean
   /** "Learn it" card shown before the first question: how to do this kind of question. */
   intro?: { title: string; body: RichText }
   /**
