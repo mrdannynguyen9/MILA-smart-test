@@ -1,0 +1,415 @@
+{
+  "id": "e01d-quant",
+  "programId": "vic-selective-exams",
+  "order": 4,
+  "section": "quant",
+  "kind": "quiz",
+  "title": "Practice Exam 1 · Part D: Quantitative Reasoning",
+  "blurb": "This is the real exam level for Year 8, so it's fine if it feels very hard: just try your best.",
+  "timeLimitMin": 25,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**3, 7, 15, 31, 63, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "127"
+      ],
+      "explanation": "Each number is doubled and then 1 is added: 63 × 2 + 1 = 127."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Which picture is missing from the grid?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='44' r='24' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='103.6' y='23.6' width='40.8' height='40.8' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='204,21.4 227.3,61.8 180.7,61.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='23.6' y='103.6' width='40.8' height='40.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='124,101.4 147.3,141.8 100.7,141.8' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='204' cy='124' r='24' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='44,181.4 67.3,221.8 20.7,221.8' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><circle cx='124' cy='204' r='24' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='217' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='29.6' width='40.8' height='40.8' fill='#F28C28' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,27.4 73.3,67.8 26.7,67.8' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='29.6' width='40.8' height='40.8' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='29.6' width='40.8' height='40.8' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Every row and every column has one circle, one square and one triangle, and one blue, one orange and one green shape. The bottom row still needs a square, and it must be blue."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "quant.balance",
+      "prompt": "Mia thinks of a number. She multiplies it by 7, subtracts 9, then divides the result by 4. Her answer is 17.\n\nWhat number did Mia think of?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "Work backwards: 17 × 4 = 68, then 68 + 9 = 77, then 77 ÷ 7 = 11."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "quant.balance",
+      "prompt": "3 apples weigh the same as 2 pears.\n4 pears weigh the same as 3 melons.\n\nHow many apples weigh the same as **2 melons**?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "4 pears = 2 × (2 pears) = 6 apples, so 3 melons weigh the same as 6 apples and 1 melon = 2 apples. So 2 melons = 4 apples."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What are the next **two** numbers?\n\n**4, 12, 9, 27, 24, 72, ?, ?**",
+      "choices": [
+        "69, 207",
+        "216, 213",
+        "69, 66",
+        "75, 225",
+        "66, 198"
+      ],
+      "answer": 0,
+      "explanation": "The steps alternate: × 3, then − 3. So 72 − 3 = 69, then 69 × 3 = 207."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "The shape is reflected in the dashed red mirror line. What does it look like after the reflection?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='160' height='160' fill='#FFFFFF'/><rect x='20' y='20' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='20' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='60' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='100' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='100' y='100' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='140' y='100' width='40' height='40' fill='#F28C28' stroke='#2B2D42' stroke-width='2'/><rect x='140' y='140' width='40' height='40' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><line x1='20' y1='20' x2='180' y2='20' stroke='#9AA3AE' stroke-width='1'/><line x1='20' y1='20' x2='20' y2='180' stroke='#9AA3AE' stroke-width='1'/><line x1='20' y1='60' x2='180' y2='60' stroke='#9AA3AE' stroke-width='1'/><line x1='60' y1='20' x2='60' y2='180' stroke='#9AA3AE' stroke-width='1'/><line x1='20' y1='100' x2='180' y2='100' stroke='#9AA3AE' stroke-width='1'/><line x1='100' y1='20' x2='100' y2='180' stroke='#9AA3AE' stroke-width='1'/><line x1='20' y1='140' x2='180' y2='140' stroke='#9AA3AE' stroke-width='1'/><line x1='140' y1='20' x2='140' y2='180' stroke='#9AA3AE' stroke-width='1'/><line x1='20' y1='180' x2='180' y2='180' stroke='#9AA3AE' stroke-width='1'/><line x1='180' y1='20' x2='180' y2='180' stroke='#9AA3AE' stroke-width='1'/><rect x='20' y='20' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='20' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='60' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='60' y='100' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='100' y='100' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='140' y='100' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='140' y='140' width='40' height='40' fill='none' stroke='#2B2D42' stroke-width='2'/><line x1='6' y1='6' x2='194' y2='194' stroke='#E4572E' stroke-width='3' stroke-dasharray='8 5'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' fill='#FFFFFF'/><rect x='71' y='8' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='71' width='21' height='21' fill='#F28C28' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='71' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><line x1='8' y1='8' x2='92' y2='8' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='8' x2='8' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='29' x2='92' y2='29' stroke='#9AA3AE' stroke-width='1'/><line x1='29' y1='8' x2='29' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='50' x2='92' y2='50' stroke='#9AA3AE' stroke-width='1'/><line x1='50' y1='8' x2='50' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='71' x2='92' y2='71' stroke='#9AA3AE' stroke-width='1'/><line x1='71' y1='8' x2='71' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='92' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='92' y1='8' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><rect x='71' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' fill='#FFFFFF'/><rect x='71' y='71' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='8' width='21' height='21' fill='#F28C28' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='8' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><line x1='8' y1='8' x2='92' y2='8' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='8' x2='8' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='29' x2='92' y2='29' stroke='#9AA3AE' stroke-width='1'/><line x1='29' y1='8' x2='29' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='50' x2='92' y2='50' stroke='#9AA3AE' stroke-width='1'/><line x1='50' y1='8' x2='50' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='71' x2='92' y2='71' stroke='#9AA3AE' stroke-width='1'/><line x1='71' y1='8' x2='71' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='92' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='92' y1='8' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><rect x='71' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' fill='#FFFFFF'/><rect x='8' y='8' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='71' width='21' height='21' fill='#F28C28' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='71' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><line x1='8' y1='8' x2='92' y2='8' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='8' x2='8' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='29' x2='92' y2='29' stroke='#9AA3AE' stroke-width='1'/><line x1='29' y1='8' x2='29' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='50' x2='92' y2='50' stroke='#9AA3AE' stroke-width='1'/><line x1='50' y1='8' x2='50' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='71' x2='92' y2='71' stroke='#9AA3AE' stroke-width='1'/><line x1='71' y1='8' x2='71' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='92' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='92' y1='8' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><rect x='8' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' fill='#FFFFFF'/><rect x='8' y='71' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='8' width='21' height='21' fill='#F28C28' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='8' width='21' height='21' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2'/><line x1='8' y1='8' x2='92' y2='8' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='8' x2='8' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='29' x2='92' y2='29' stroke='#9AA3AE' stroke-width='1'/><line x1='29' y1='8' x2='29' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='50' x2='92' y2='50' stroke='#9AA3AE' stroke-width='1'/><line x1='50' y1='8' x2='50' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='71' x2='92' y2='71' stroke='#9AA3AE' stroke-width='1'/><line x1='71' y1='8' x2='71' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='8' y1='92' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><line x1='92' y1='8' x2='92' y2='92' stroke='#9AA3AE' stroke-width='1'/><rect x='8' y='71' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='8' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='29' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='50' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='29' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='50' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/><rect x='71' y='8' width='21' height='21' fill='none' stroke='#2B2D42' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Reflecting in this diagonal swaps each square's row and column. Squares on the mirror line stay where they are, and the orange square (row 3, column 4) moves to row 4, column 3. A and D are turns, and B is a reflection in the other diagonal."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "In every row the third number is made from the first two in the same way.\n\n**4, 6 → 26**\n**7, 3 → 23**\n**5, 9 → 37**\n**8, ? → 43**\n\nWhat is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "The rule is 2 × first + 3 × second (for example 2 × 4 + 3 × 6 = 26). So 16 + 3 × ? = 43, which gives ? = 9."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What are the next **two** numbers?\n\n**5, 40, 9, 34, 14, 28, 20, ?, ?**",
+      "choices": [
+        "22, 26",
+        "22, 27",
+        "24, 27",
+        "21, 27",
+        "22, 28"
+      ],
+      "answer": 1,
+      "explanation": "Two patterns are mixed together. 5, 9, 14, 20 goes up by 4, 5, 6, so 27 is next; 40, 34, 28 goes down by 6, so 22 is next. The order is 22, then 27."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "This net is folded to make a cube. Which number ends up **opposite** the 3?",
+      "image": "<svg viewBox='0 0 208 158' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='29' y='39' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><rect x='54' y='4' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='79' y='39' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='54' y='54' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='79' y='89' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text><rect x='104' y='54' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='129' y='89' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='104' y='104' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='129' y='139' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>5</text><rect x='154' y='104' width='50' height='50' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='179' y='139' font-family='sans-serif' font-size='28' font-weight='bold' fill='#2B2D42' text-anchor='middle'>6</text></svg>",
+      "choices": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 4,
+      "explanation": "Squares 3, 4, 5 and 6 make a Z shape, and the two ends of a Z fold onto opposite sides of the cube. So 6 is opposite 3 (in the same way 1 is opposite 4, and 2 is opposite 5)."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "quant.balance",
+      "prompt": "Each shape stands for a different whole number.\n\n**▲ + ▲ + ● = 18**\n**● + ■ = 14**\n**▲ + ■ = 11**\n\nWhat is **●**?",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 3,
+      "explanation": "● is 3 more than ▲ (compare ● + ■ = 14 with ▲ + ■ = 11). So ▲ + ▲ + ▲ + 3 = 18, which makes ▲ = 5 and ● = 8."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "This solid is built from identical cubes. Every cube sits either on the table or on top of another cube (there are no gaps), and the only hidden cubes are ones underneath cubes you can see. How many cubes are in the solid?",
+      "image": "<svg viewBox='0 0 260 230' xmlns='http://www.w3.org/2000/svg'><polygon points='120,120 142.5,133 120,146 97.5,133' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='142.5,133 165,146 142.5,159 120,146' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='165,146 187.5,159 165,172 142.5,159' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='187.5,159 210.1,172 187.5,185 165,172' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='97.5,133 120,146 97.5,159 75,146' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='120,146 142.5,159 120,172 97.5,159' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='142.5,159 165,172 142.5,185 120,172' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='165,172 187.5,185 165,198 142.5,185' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='75,146 97.5,159 75,172 52.5,159' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='97.5,159 120,172 97.5,185 75,172' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='120,172 142.5,185 120,198 97.5,185' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='142.5,185 165,198 142.5,211 120,198' fill='#F1F3F6' stroke='#9AA3AE' stroke-width='1.5'/><polygon points='120,94 142.5,107 120,120 97.5,107' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,133 120,146 120,120 97.5,107' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,133 120,146 120,120 142.5,107' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,68 142.5,81 120,94 97.5,81' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,107 120,120 120,94 97.5,81' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,107 120,120 120,94 142.5,81' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,42 142.5,55 120,68 97.5,55' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,81 120,94 120,68 97.5,55' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,81 120,94 120,68 142.5,55' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,16 142.5,29 120,42 97.5,29' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,55 120,68 120,42 97.5,29' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,55 120,68 120,42 142.5,29' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,107 120,120 97.5,133 75,120' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,146 97.5,159 97.5,133 75,120' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,146 97.5,159 97.5,133 120,120' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,107 165,120 142.5,133 120,120' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,146 142.5,159 142.5,133 120,120' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,146 142.5,159 142.5,133 165,120' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,81 120,94 97.5,107 75,94' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,120 97.5,133 97.5,107 75,94' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,120 97.5,133 97.5,107 120,94' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,81 165,94 142.5,107 120,94' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,120 142.5,133 142.5,107 120,94' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,120 142.5,133 142.5,107 165,94' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,55 120,68 97.5,81 75,68' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,94 97.5,107 97.5,81 75,68' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,94 97.5,107 97.5,81 120,68' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,55 165,68 142.5,81 120,68' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,94 142.5,107 142.5,81 120,68' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,94 142.5,107 142.5,81 165,68' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,120 97.5,133 75,146 52.5,133' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='52.5,159 75,172 75,146 52.5,133' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,159 75,172 75,146 97.5,133' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,120 142.5,133 120,146 97.5,133' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,159 120,172 120,146 97.5,133' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,159 120,172 120,146 142.5,133' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,120 187.5,133 165,146 142.5,133' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,159 165,172 165,146 142.5,133' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='187.5,159 165,172 165,146 187.5,133' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,94 97.5,107 75,120 52.5,107' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='52.5,133 75,146 75,120 52.5,107' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,133 75,146 75,120 97.5,107' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,94 142.5,107 120,120 97.5,107' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,133 120,146 120,120 97.5,107' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,133 120,146 120,120 142.5,107' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,94 187.5,107 165,120 142.5,107' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,133 165,146 165,120 142.5,107' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='187.5,133 165,146 165,120 187.5,107' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,133 120,146 97.5,159 75,146' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='75,172 97.5,185 97.5,159 75,146' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,172 97.5,185 97.5,159 120,146' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,133 165,146 142.5,159 120,146' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,172 142.5,185 142.5,159 120,146' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,172 142.5,185 142.5,159 165,146' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='187.5,133 210.1,146 187.5,159 165,146' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,172 187.5,185 187.5,159 165,146' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='210.1,172 187.5,185 187.5,159 210.1,146' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,107 165,120 142.5,133 120,120' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,146 142.5,159 142.5,133 120,120' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,146 142.5,159 142.5,133 165,120' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='120,146 142.5,159 120,172 97.5,159' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='97.5,185 120,198 120,172 97.5,159' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,185 120,198 120,172 142.5,159' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='165,146 187.5,159 165,172 142.5,159' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='142.5,185 165,198 165,172 142.5,159' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='187.5,185 165,198 165,172 187.5,159' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "17",
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Count the columns from the back: the back row has 4 + 3 + 2 + 1 = 10 cubes, the middle row 3 + 2 + 2 + 1 = 8 and the front row 2 + 1 + 1 = 4. That makes 22 cubes, including the hidden ones underneath."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**2, 5, 11, 20, 32, 47, ?**",
+      "choices": [
+        "62",
+        "64",
+        "65",
+        "68",
+        "70"
+      ],
+      "answer": 2,
+      "explanation": "The gaps are 3, 6, 9, 12, 15 (going up by 3 each time). The next gap is 18, and 47 + 18 = 65."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "quant.grids",
+      "prompt": "Which signs go in the boxes, in order, to make this true? (Remember: × and ÷ are done before + and −.)\n\n**8 ☐ 6 ☐ 4 ☐ 2 = 14**",
+      "choices": [
+        "+  ÷  ×",
+        "−  ×  +",
+        "×  ÷  +",
+        "×  ÷  ×",
+        "+  ×  ÷"
+      ],
+      "answer": 2,
+      "explanation": "8 × 6 ÷ 4 + 2 = 48 ÷ 4 + 2 = 12 + 2 = 14. Check the others: for example 8 − 6 × 4 + 2 = 8 − 24 + 2 = −14, not 14."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Look at the hand **and** the green triangle. Which picture comes next?",
+      "image": "<svg viewBox='0 0 542 92' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='72' height='72' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='46' cy='46' r='19.8' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='46' y1='46' x2='46' y2='28' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='46' cy='28' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='19,13 25.1,23.5 12.9,23.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><rect x='100' y='10' width='72' height='72' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='136' cy='46' r='19.8' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='136' y1='46' x2='148.7' y2='33.3' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='148.7' cy='33.3' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='109,67 115.1,77.5 102.9,77.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><rect x='190' y='10' width='72' height='72' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='226' cy='46' r='19.8' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='226' y1='46' x2='244' y2='46' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='244' cy='46' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='253,67 259.1,77.5 246.9,77.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><rect x='280' y='10' width='72' height='72' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='316' cy='46' r='19.8' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='316' y1='46' x2='328.7' y2='58.7' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='328.7' cy='58.7' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='343,13 349.1,23.5 336.9,23.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><rect x='370' y='10' width='72' height='72' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='406' cy='46' r='19.8' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='406' y1='46' x2='406' y2='64' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='406' cy='64' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='379,13 385.1,23.5 372.9,23.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><rect x='456' y='6' width='80' height='80' rx='10' fill='#EEF3FF' stroke='#3B6FF0' stroke-width='2.5' stroke-dasharray='6 4'/><text x='496' y='59' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='50' cy='50' r='23.1' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='50' y1='50' x2='35.2' y2='64.8' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='35.2' cy='64.8' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='83,11 89.1,21.5 76.9,21.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='50' cy='50' r='23.1' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='50' y1='50' x2='50' y2='71' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='50' cy='71' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='17,77 23.1,87.5 10.9,87.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='50' cy='50' r='23.1' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='50' y1='50' x2='35.2' y2='64.8' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='35.2' cy='64.8' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='17,77 23.1,87.5 10.9,87.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='8' y='8' width='84' height='84' rx='8' fill='#FFFFFF' stroke='#9AA3AE' stroke-width='2.5'/><circle cx='50' cy='50' r='23.1' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><line x1='50' y1='50' x2='64.8' y2='64.8' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><circle cx='64.8' cy='64.8' r='5' fill='#E4572E' stroke='#2B2D42' stroke-width='2'/><polygon points='17,77 23.1,87.5 10.9,87.5' fill='#1E9E68' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The hand turns 45° clockwise each time, so next it points down and to the left. The triangle moves one corner anticlockwise each time, from the top-left to the bottom-left corner."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "quant.balance",
+      "prompt": "Both scales balance. How many marbles would balance **1 cube and 3 cones**?",
+      "image": "<svg viewBox='0 0 360 264' xmlns='http://www.w3.org/2000/svg'><line x1='180' y1='18' x2='180' y2='108' stroke='#2B2D42' stroke-width='5'/><polygon points='180,102 156,120 204,120' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='80' y1='18' x2='280' y2='18' stroke='#2B2D42' stroke-width='5' stroke-linecap='round'/><circle cx='180' cy='18' r='6' fill='#2B2D42'/><line x1='80' y1='18' x2='14' y2='62' stroke='#9AA3AE' stroke-width='2'/><line x1='80' y1='18' x2='146' y2='62' stroke='#9AA3AE' stroke-width='2'/><path d='M 8 62 L 152 62 L 140 70 L 20 70 Z' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='42' y='39' width='22' height='22' fill='#F28C28' stroke='#2B2D42' stroke-width='2.5'/><rect x='69' y='39' width='22' height='22' fill='#F28C28' stroke='#2B2D42' stroke-width='2.5'/><polygon points='107,35 119,61 95,61' fill='#9A55D6' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='280' y1='18' x2='214' y2='62' stroke='#9AA3AE' stroke-width='2'/><line x1='280' y1='18' x2='346' y2='62' stroke='#9AA3AE' stroke-width='2'/><path d='M 208 62 L 352 62 L 340 70 L 220 70 Z' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><circle cx='226' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='244' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='262' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='280' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='298' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='316' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='334' cy='53' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><line x1='180' y1='156' x2='180' y2='246' stroke='#2B2D42' stroke-width='5'/><polygon points='180,240 156,258 204,258' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='80' y1='156' x2='280' y2='156' stroke='#2B2D42' stroke-width='5' stroke-linecap='round'/><circle cx='180' cy='156' r='6' fill='#2B2D42'/><line x1='80' y1='156' x2='14' y2='200' stroke='#9AA3AE' stroke-width='2'/><line x1='80' y1='156' x2='146' y2='200' stroke='#9AA3AE' stroke-width='2'/><path d='M 8 200 L 152 200 L 140 208 L 20 208 Z' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='69' y='177' width='22' height='22' fill='#F28C28' stroke='#2B2D42' stroke-width='2.5'/><line x1='280' y1='156' x2='214' y2='200' stroke='#9AA3AE' stroke-width='2'/><line x1='280' y1='156' x2='346' y2='200' stroke='#9AA3AE' stroke-width='2'/><path d='M 208 200 L 352 200 L 340 208 L 220 208 Z' fill='#9AA3AE' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><polygon points='262,173 274,199 250,199' fill='#9A55D6' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><circle cx='284.5' cy='191' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/><circle cx='302.5' cy='191' r='8' fill='#1E9E68' stroke='#2B2D42' stroke-width='2.5'/></svg>",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "From the second scale, a cube = a cone + 2 marbles. Put that into the first: 3 cones + 4 marbles = 7 marbles, so a cone = 1 marble and a cube = 3 marbles. 1 cube + 3 cones = 3 + 3 = 6 marbles."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "quant.grids",
+      "prompt": "In this square, the three numbers in every row, every column and both diagonals add up to the same total. What number is **X**?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='36' y='46' font-family='sans-serif' font-size='26' font-weight='bold' fill='#2B2D42' text-anchor='middle'>15</text><rect x='68' y='4' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='132' y='4' width='64' height='64' fill='#EEF3FF' stroke='#2B2D42' stroke-width='3'/><text x='164' y='46' font-family='sans-serif' font-size='26' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>X</text><rect x='4' y='68' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='68' y='68' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='100' y='110' font-family='sans-serif' font-size='26' font-weight='bold' fill='#2B2D42' text-anchor='middle'>12</text><rect x='132' y='68' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='4' y='132' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><rect x='68' y='132' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><text x='100' y='174' font-family='sans-serif' font-size='26' font-weight='bold' fill='#2B2D42' text-anchor='middle'>16</text><rect x='132' y='132' width='64' height='64' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "9",
+        "11",
+        "13",
+        "14",
+        "17"
+      ],
+      "answer": 2,
+      "explanation": "In a 3 × 3 square like this, the total is 3 × the centre, so every line adds to 36. The middle column gives the top-middle as 36 − 12 − 16 = 8, so X = 36 − 15 − 8 = 13."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "Three things change in this grid: the shape, the number of dots and the direction of the red hand (read the grid like a book, left to right and top to bottom). Which picture is missing?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><circle cx='44' cy='36' r='20' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='44' y1='36' x2='44' y2='24' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='44' cy='24' r='3.8' fill='#E4572E'/><circle cx='44' cy='69' r='4.5' fill='#2B2D42'/><rect x='107' y='19' width='34' height='34' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='124' y1='36' x2='132.5' y2='27.5' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='132.5' cy='27.5' r='3.8' fill='#E4572E'/><circle cx='117.5' cy='69' r='4.5' fill='#2B2D42'/><circle cx='130.5' cy='69' r='4.5' fill='#2B2D42'/><polygon points='214,18.7 224,36 214,53.3 194,53.3 184,36 194,18.7' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='204' y1='36' x2='216' y2='36' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='216' cy='36' r='3.8' fill='#E4572E'/><circle cx='191' cy='69' r='4.5' fill='#2B2D42'/><circle cx='204' cy='69' r='4.5' fill='#2B2D42'/><circle cx='217' cy='69' r='4.5' fill='#2B2D42'/><rect x='27' y='99' width='34' height='34' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='44' y1='116' x2='52.5' y2='124.5' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='52.5' cy='124.5' r='3.8' fill='#E4572E'/><circle cx='31' cy='149' r='4.5' fill='#2B2D42'/><circle cx='44' cy='149' r='4.5' fill='#2B2D42'/><circle cx='57' cy='149' r='4.5' fill='#2B2D42'/><polygon points='134,98.7 144,116 134,133.3 114,133.3 104,116 114,98.7' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='124' y1='116' x2='124' y2='128' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='124' cy='128' r='3.8' fill='#E4572E'/><circle cx='124' cy='149' r='4.5' fill='#2B2D42'/><circle cx='204' cy='116' r='20' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='204' y1='116' x2='195.5' y2='124.5' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='195.5' cy='124.5' r='3.8' fill='#E4572E'/><circle cx='197.5' cy='149' r='4.5' fill='#2B2D42'/><circle cx='210.5' cy='149' r='4.5' fill='#2B2D42'/><polygon points='54,178.7 64,196 54,213.3 34,213.3 24,196 34,178.7' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='44' y1='196' x2='32' y2='196' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='32' cy='196' r='3.8' fill='#E4572E'/><circle cx='37.5' cy='229' r='4.5' fill='#2B2D42'/><circle cx='50.5' cy='229' r='4.5' fill='#2B2D42'/><circle cx='124' cy='196' r='20' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='124' y1='196' x2='115.5' y2='187.5' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='115.5' cy='187.5' r='3.8' fill='#E4572E'/><circle cx='111' cy='229' r='4.5' fill='#2B2D42'/><circle cx='124' cy='229' r='4.5' fill='#2B2D42'/><circle cx='137' cy='229' r='4.5' fill='#2B2D42'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='217' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='24' width='40.8' height='40.8' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='50' y1='44.4' x2='39.8' y2='34.2' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='39.8' cy='34.2' r='4.6' fill='#E4572E'/><circle cx='50' cy='84' r='5.4' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='24' width='40.8' height='40.8' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='50' y1='44.4' x2='50' y2='30' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='50' cy='30' r='4.6' fill='#E4572E'/><circle cx='42.2' cy='84' r='5.4' fill='#2B2D42'/><circle cx='57.8' cy='84' r='5.4' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='24' width='40.8' height='40.8' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='50' y1='44.4' x2='50' y2='30' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='50' cy='30' r='4.6' fill='#E4572E'/><circle cx='50' cy='84' r='5.4' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><circle cx='50' cy='44.4' r='24' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='50' y1='44.4' x2='50' y2='30' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='50' cy='30' r='4.6' fill='#E4572E'/><circle cx='50' cy='84' r='5.4' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='29.6' y='24' width='40.8' height='40.8' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='50' y1='44.4' x2='64.4' y2='44.4' stroke='#E4572E' stroke-width='3.5' stroke-linecap='round'/><circle cx='64.4' cy='44.4' r='4.6' fill='#E4572E'/><circle cx='50' cy='84' r='5.4' fill='#2B2D42'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Each row and column has one circle, one square and one hexagon, and one, two and three dots, so the missing picture is a square with 1 dot. The hand turns 45° clockwise from each picture to the next, so after pointing up-left it points straight up."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**1, 2, 6, 15, 31, 56, ?**",
+      "choices": [
+        "87",
+        "90",
+        "92",
+        "95",
+        "97"
+      ],
+      "answer": 2,
+      "explanation": "The gaps are 1, 4, 9, 16, 25: the square numbers. The next gap is 6 × 6 = 36, and 56 + 36 = 92."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "This net is folded to make a cube. Which of these could be the cube?",
+      "image": "<svg viewBox='0 0 216 164' xmlns='http://www.w3.org/2000/svg'><rect x='56' y='4' width='52' height='52' fill='#E4572E' stroke='#2B2D42' stroke-width='3'/><rect x='4' y='56' width='52' height='52' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3'/><rect x='56' y='56' width='52' height='52' fill='#1E9E68' stroke='#2B2D42' stroke-width='3'/><rect x='108' y='56' width='52' height='52' fill='#F5C518' stroke='#2B2D42' stroke-width='3'/><rect x='160' y='56' width='52' height='52' fill='#9A55D6' stroke='#2B2D42' stroke-width='3'/><rect x='108' y='108' width='52' height='52' fill='#FF8FB1' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12 84,31 50,50 16,31' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='16,31 50,50 50,90 16,71' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,50 84,31 84,71 50,90' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12 84,31 50,50 16,31' fill='#F5C518' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='16,31 50,50 50,90 16,71' fill='#FF8FB1' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,50 84,31 84,71 50,90' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12 84,31 50,50 16,31' fill='#1E9E68' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='16,31 50,50 50,90 16,71' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,50 84,31 84,71 50,90' fill='#3B6FF0' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><polygon points='50,12 84,31 50,50 16,31' fill='#E4572E' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='16,31 50,50 50,90 16,71' fill='#9A55D6' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><polygon points='50,50 84,31 84,71 50,90' fill='#F5C518' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "When folded, red is opposite pink, green is opposite purple and blue is opposite yellow, so all four pictures show colours that can meet at a corner. But the order around the corner matters: with green on top and red on the left, blue must be on the right, as in C. A, B and D are mirror images of real corners."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "quant.balance",
+      "prompt": "Each symbol stands for a number. The totals of the top two rows and the middle column are shown. What is the total of the **bottom row**?",
+      "image": "<svg viewBox='0 0 250 230' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='34,12.2 39.8,26 54.8,27.2 43.4,37 46.8,51.7 34,43.8 21.2,51.7 24.6,37 13.2,27.2 28.2,26' fill='#F5C518' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='64' y='4' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='94,12.2 99.8,26 114.8,27.2 103.4,37 106.8,51.7 94,43.8 81.2,51.7 84.6,37 73.2,27.2 88.2,26' fill='#F5C518' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='124' y='4' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='154,13.1 174.9,34 154,54.9 133.1,34' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='4' y='64' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='34,73.1 54.9,94 34,114.9 13.1,94' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='64' y='64' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><circle cx='94' cy='94' r='16' fill='#E4572E' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='124' y='64' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><circle cx='154' cy='94' r='16' fill='#E4572E' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='4' y='124' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><circle cx='34' cy='154' r='16' fill='#E4572E' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='64' y='124' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='94,132.2 99.8,146 114.8,147.2 103.4,157 106.8,171.7 94,163.8 81.2,171.7 84.6,157 73.2,147.2 88.2,146' fill='#F5C518' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><rect x='124' y='124' width='60' height='60' fill='#FFFFFF' stroke='#2B2D42' stroke-width='3'/><polygon points='154,133.1 174.9,154 154,174.9 133.1,154' fill='#3B6FF0' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><text x='214' y='43' font-family='sans-serif' font-size='24' font-weight='bold' fill='#2B2D42' text-anchor='middle'>19</text><text x='214' y='103' font-family='sans-serif' font-size='24' font-weight='bold' fill='#2B2D42' text-anchor='middle'>17</text><text x='214' y='163' font-family='sans-serif' font-size='24' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><text x='94' y='214' font-family='sans-serif' font-size='24' font-weight='bold' fill='#2B2D42' text-anchor='middle'>20</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "The middle column gives 2 stars + 1 circle = 20 and the top row gives 2 stars + 1 diamond = 19, so a circle is 1 more than a diamond. Row 2: diamond + 2 circles = 17, so diamond = 5, circle = 6, star = 7, and the bottom row is 6 + 7 + 5 = 18."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "A square sheet of paper is folded along a diagonal (1), then folded in half again (2). A hole is punched through all the layers (3). What does the sheet look like when it is unfolded?",
+      "image": "<svg viewBox='0 0 312 110' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='20' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><line x1='10' y1='20' x2='90' y2='100' stroke='#E4572E' stroke-width='2.5' stroke-dasharray='6 4'/><path d='M 78 32 Q 80 90 28 86' fill='none' stroke='#3B6FF0' stroke-width='2.5'/><polygon points='22,86 32,80 31,92' fill='#3B6FF0'/><text x='50' y='14' font-family='sans-serif' font-size='14' font-weight='bold' fill='#2B2D42' text-anchor='middle'>1</text><line x1='98' y1='60' x2='120' y2='60' stroke='#9AA3AE' stroke-width='3'/><polygon points='120,54 128,60 120,66' fill='#9AA3AE'/><polygon points='136,20 136,100 216,100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><line x1='176' y1='54' x2='176' y2='106' stroke='#E4572E' stroke-width='2.5' stroke-dasharray='6 4'/><path d='M 148 78 Q 176 48 202 76' fill='none' stroke='#3B6FF0' stroke-width='2.5'/><polygon points='208,80 196,78 203,69' fill='#3B6FF0'/><text x='176' y='14' font-family='sans-serif' font-size='14' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><line x1='224' y1='60' x2='246' y2='60' stroke='#9AA3AE' stroke-width='3'/><polygon points='246,54 254,60 246,66' fill='#9AA3AE'/><polygon points='302,20 262,60 262,100 302,100' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5' stroke-linejoin='round'/><circle cx='271.6' cy='88' r='4.8' fill='#2B2D42'/><text x='282' y='14' font-family='sans-serif' font-size='14' font-weight='bold' fill='#2B2D42' text-anchor='middle'>3</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><circle cx='59.6' cy='78' r='4.8' fill='#2B2D42'/><circle cx='40.4' cy='78' r='4.8' fill='#2B2D42'/><circle cx='22' cy='40.4' r='4.8' fill='#2B2D42'/><circle cx='22' cy='59.6' r='4.8' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><circle cx='59.6' cy='78' r='4.8' fill='#2B2D42'/><circle cx='78' cy='59.6' r='4.8' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><circle cx='59.6' cy='78' r='4.8' fill='#2B2D42'/><circle cx='78' cy='59.6' r='4.8' fill='#2B2D42'/><circle cx='40.4' cy='78' r='4.8' fill='#2B2D42'/><circle cx='78' cy='40.4' r='4.8' fill='#2B2D42'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='80' height='80' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><circle cx='59.6' cy='78' r='4.8' fill='#2B2D42'/><circle cx='40.4' cy='78' r='4.8' fill='#2B2D42'/><circle cx='59.6' cy='22' r='4.8' fill='#2B2D42'/><circle cx='40.4' cy='22' r='4.8' fill='#2B2D42'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The punch goes through four layers, so there will be four holes. Unfolding fold 2 gives two holes along the bottom edge, mirrored in the vertical fold line. Unfolding the diagonal fold then mirrors both of those across the diagonal, onto the right-hand edge, giving four holes."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "quant.grids",
+      "prompt": "In this number wall, each brick is the sum of the two bricks directly below it. What number goes in the brick marked **?**",
+      "image": "<svg viewBox='0 0 252 156' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='114' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='36' y='139' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>4</text><rect x='66' y='114' width='60' height='36' fill='#EEF3FF' stroke='#2B2D42' stroke-width='2.5'/><text x='96' y='139' font-family='sans-serif' font-size='20' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><rect x='126' y='114' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='156' y='139' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>2</text><rect x='186' y='114' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='216' y='139' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>7</text><rect x='36' y='78' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='96' y='78' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='156' y='78' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='66' y='42' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='126' y='42' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><rect x='96' y='6' width='60' height='36' fill='#FFFFFF' stroke='#2B2D42' stroke-width='2.5'/><text x='126' y='31' font-family='sans-serif' font-size='20' font-weight='bold' fill='#2B2D42' text-anchor='middle'>59</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Call the missing number n. The second row is 4 + n, n + 2 and 9; the third row is 2n + 6 and n + 11; the top is 3n + 17 = 59. So 3n = 42 and n = 14."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "quant.patterns",
+      "prompt": "In each row, the first two pictures are combined in the same way to make the third. Which picture is missing?",
+      "image": "<svg viewBox='0 0 248 248' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='240' height='240' fill='#FFFFFF'/><rect x='18' y='18' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='18' x2='70' y2='18' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='18' x2='70' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='44' y1='18' x2='44' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='98' y='18' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='98' y1='18' x2='150' y2='18' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='150' y1='18' x2='150' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='98' y1='44' x2='150' y2='44' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='178' y='18' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='178' y1='18' x2='230' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='204' y1='18' x2='204' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='230' y1='18' x2='230' y2='70' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='178' y1='44' x2='230' y2='44' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='18' y='98' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='98' x2='18' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='70' y1='98' x2='18' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='124' x2='70' y2='124' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='98' y='98' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='98' y1='150' x2='150' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='150' y1='98' x2='98' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='124' y1='98' x2='124' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='178' y='98' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='178' y1='98' x2='178' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='178' y1='124' x2='230' y2='124' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='178' y1='150' x2='230' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='204' y1='98' x2='204' y2='150' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='18' y='178' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='178' x2='70' y2='178' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='178' x2='18' y2='230' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='178' x2='70' y2='230' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='70' y1='178' x2='18' y2='230' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='98' y='178' width='52' height='52' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='98' y1='178' x2='150' y2='178' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='98' y1='230' x2='150' y2='230' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='98' y1='178' x2='150' y2='230' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='98' y1='204' x2='150' y2='204' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><rect x='164' y='164' width='80' height='80' fill='#EEF3FF'/><text x='204' y='217' font-family='sans-serif' font-size='36' font-weight='bold' fill='#3B6FF0' text-anchor='middle'>?</text><line x1='4' y1='4' x2='244' y2='4' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='4' x2='4' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='84' x2='244' y2='84' stroke='#2B2D42' stroke-width='3'/><line x1='84' y1='4' x2='84' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='164' x2='244' y2='164' stroke='#2B2D42' stroke-width='3'/><line x1='164' y1='4' x2='164' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='4' y1='244' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/><line x1='244' y1='4' x2='244' y2='244' stroke='#2B2D42' stroke-width='3'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='18' y='18' width='64' height='64' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='18' x2='82' y2='18' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='18' x2='82' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='82' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='82' x2='82' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='50' x2='82' y2='50' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='18' y='18' width='64' height='64' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='82' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='82' x2='82' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='50' x2='82' y2='50' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='18' y='18' width='64' height='64' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='18' x2='82' y2='18' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='18' x2='82' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'><rect x='18' y='18' width='64' height='64' fill='none' stroke='#C9CFD8' stroke-width='1.5' stroke-dasharray='3 3'/><line x1='18' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='82' y1='18' x2='18' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='18' y1='82' x2='82' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/><line x1='50' y1='18' x2='50' y2='82' stroke='#2B2D42' stroke-width='4' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Lines that appear in only one of the first two pictures are kept; lines that appear in both disappear. In the bottom row the top line and the top-left to bottom-right diagonal are in both, so they go, leaving the left side, the other diagonal, the bottom and the middle line across."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "quant.series",
+      "prompt": "What number comes next?\n\n**1, 2, 3, 6, 11, 20, 37, ?**",
+      "inputMode": "numeric",
+      "answer": [
+        "68"
+      ],
+      "explanation": "From the fourth number on, each number is the sum of the three before it: 11 + 20 + 37 = 68."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "quant.spatial",
+      "prompt": "This solid is made from 10 identical cubes glued together (every cube sits on the table or on another cube). The whole outside of the solid is painted, **including the bottom**. How many square cube faces are painted?",
+      "image": "<svg viewBox='0 0 220 190' xmlns='http://www.w3.org/2000/svg'><polygon points='110,77 134.2,91 110,105 85.8,91' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,119 110,133 110,105 85.8,91' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,119 110,133 110,105 134.2,91' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,49 134.2,63 110,77 85.8,63' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,91 110,105 110,77 85.8,63' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,91 110,105 110,77 134.2,63' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,21 134.2,35 110,49 85.8,35' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,63 110,77 110,49 85.8,35' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,63 110,77 110,49 134.2,35' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,91 110,105 85.8,119 61.5,105' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='61.5,133 85.8,147 85.8,119 61.5,105' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,133 85.8,147 85.8,119 110,105' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,91 158.5,105 134.2,119 110,105' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,133 134.2,147 134.2,119 110,105' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='158.5,133 134.2,147 134.2,119 158.5,105' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,63 110,77 85.8,91 61.5,77' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='61.5,105 85.8,119 85.8,91 61.5,77' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,105 85.8,119 85.8,91 110,77' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,63 158.5,77 134.2,91 110,77' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,105 134.2,119 134.2,91 110,77' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='158.5,105 134.2,119 134.2,91 158.5,77' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='61.5,105 85.8,119 61.5,133 37.3,119' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='37.3,147 61.5,161 61.5,133 37.3,119' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,147 61.5,161 61.5,133 85.8,119' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='110,105 134.2,119 110,133 85.8,119' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='85.8,147 110,161 110,133 85.8,119' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,147 110,161 110,133 134.2,119' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='158.5,105 182.7,119 158.5,133 134.2,119' fill='#DCE6FF' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='134.2,147 158.5,161 158.5,133 134.2,119' fill='#8FA9F5' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/><polygon points='182.7,147 158.5,161 158.5,133 182.7,119' fill='#5B7FE6' stroke='#2B2D42' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "24",
+        "30",
+        "34",
+        "36",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "Count each direction. Top and bottom: 6 squares each (one per column). Looking from the front and back: 6 squares each, and from the left and right: 6 squares each. 6 × 6 = 36."
+    }
+  ]
+}

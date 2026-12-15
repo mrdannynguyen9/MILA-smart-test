@@ -1,0 +1,350 @@
+{
+  "id": "e01b-maths",
+  "programId": "vic-selective-exams",
+  "order": 2,
+  "section": "maths",
+  "kind": "quiz",
+  "title": "Practice Exam 1 · Part B: Mathematical Reasoning",
+  "blurb": "This is the real exam level for Year 8, so it is fine if it feels very hard. No calculator, and just try your best!",
+  "timeLimitMin": 30,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "Which of these numbers is the **largest**?",
+      "choices": [
+        "0.6",
+        "5/8",
+        "0.58",
+        "3/5",
+        "0.605"
+      ],
+      "answer": 1,
+      "explanation": "5/8 = 0.625, which is bigger than 0.605, 0.6 (= 3/5) and 0.58."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "math.number",
+      "prompt": "At 6 am the temperature in Ballarat was **−4 °C**. By 2 pm it had risen by **11 degrees**. By midnight it had fallen by **9 degrees** from the 2 pm temperature. What was the temperature at midnight?",
+      "choices": [
+        "−2 °C",
+        "2 °C",
+        "−6 °C",
+        "−4 °C",
+        "6 °C"
+      ],
+      "answer": 0,
+      "explanation": "At 2 pm it was −4 + 11 = 7 °C. At midnight it was 7 − 9 = −2 °C."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "A jacket is priced at **$120**. In a sale it is reduced by **25%**. On the last day of the sale, a further **10%** is taken off the sale price. What is the final price?",
+      "choices": [
+        "$78",
+        "$81",
+        "$84",
+        "$87",
+        "$90"
+      ],
+      "answer": 1,
+      "explanation": "25% off $120 leaves $90. Then 10% of $90 is $9, so the final price is $90 − $9 = $81. (It is not 35% off, because the 10% is taken from the lower price.)"
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "Mia and Leo share some money in the ratio **3 : 4**. Leo receives **$12 more** than Mia. How much money did they share altogether?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "84"
+      ],
+      "explanation": "The difference is 4 − 3 = 1 part, so 1 part is $12. Altogether there are 7 parts: 7 × $12 = $84."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "Solve for x:  **5(x − 2) = 3x + 8**",
+      "inputMode": "numeric",
+      "prefix": "x =",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Expand: 5x − 10 = 3x + 8. Subtract 3x: 2x − 10 = 8, so 2x = 18 and x = 9."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A cyclist rides **18 km** at **24 km/h**, then rides another **12 km** at **36 km/h**. How long does the whole ride take?",
+      "choices": [
+        "55 min",
+        "1 h",
+        "1 h 5 min",
+        "1 h 10 min",
+        "1 h 15 min"
+      ],
+      "answer": 2,
+      "explanation": "18 ÷ 24 = 3/4 h = 45 min, and 12 ÷ 36 = 1/3 h = 20 min. Total 45 + 20 = 65 min = 1 h 5 min."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "One lighthouse flashes every **12 seconds** and another flashes every **18 seconds**. They flash together at exactly 9:00 pm. How many **more** times will they flash together in the next 3 minutes, up to and including 9:03 pm?",
+      "inputMode": "numeric",
+      "suffix": "times",
+      "answer": [
+        "5"
+      ],
+      "explanation": "They flash together every LCM(12, 18) = 36 seconds. 3 minutes = 180 seconds, and 180 ÷ 36 = 5."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "math.fractions",
+      "prompt": "At a school, **2/5** of the students walk to school. **One third of the rest** catch the bus. The remaining **240** students are driven. How many students are at the school?",
+      "inputMode": "numeric",
+      "suffix": "students",
+      "answer": [
+        "600"
+      ],
+      "explanation": "After the walkers, 3/5 are left. The bus takes 1/3 of 3/5 = 1/5, so 3/5 − 1/5 = 2/5 are driven. 2/5 of the school is 240, so 1/5 is 120 and the school has 600."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "math.geometry",
+      "prompt": "In triangle ABC, **AB = AC** and angle BAC = **44°**. The side BC is extended to D. What is the size of angle x?",
+      "image": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg'><polygon points='135,64.36848599377777 60,250 210,250' fill='#DCE7FD' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><line x1='210' y1='250' x2='330' y2='250' stroke='#2B2D42' stroke-width='3'/><line x1='104.9' y1='160.2' x2='90.1' y2='154.2' stroke='#2B2D42' stroke-width='2.5'/><line x1='179.9' y1='154.2' x2='165.1' y2='160.2' stroke='#2B2D42' stroke-width='2.5'/><path d='M 146.2 92.2 A 30 30 0 0 1 123.8 92.2' fill='none' stroke='#2B2D42' stroke-width='2'/><text x='135' y='112.4' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>44°</text><path d='M 238 250 A 28 28 0 0 0 199.5 224' fill='none' stroke='#C2410C' stroke-width='2.5'/><text x='240' y='218' font-family='sans-serif' font-size='20' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-style='italic' font-weight='bold'>x</text><text x='135' y='50.4' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>A</text><text x='46' y='264' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>B</text><text x='210' y='272' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>C</text><text x='330' y='272' font-family='sans-serif' font-size='17' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>D</text></svg>",
+      "choices": [
+        "68°",
+        "102°",
+        "112°",
+        "124°",
+        "136°"
+      ],
+      "answer": 2,
+      "explanation": "The base angles of the isosceles triangle are (180 − 44) ÷ 2 = 68° each. Angle x is on a straight line with angle ACB, so x = 180 − 68 = 112°."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "This shape is made from a rectangle with a smaller rectangle cut from one corner. All corners are right angles. What is its **area**?",
+      "image": "<svg viewBox='0 0 380 250' xmlns='http://www.w3.org/2000/svg'><polygon points='60,210 300,210 300,110 200,110 200,30 60,30' fill='#FCE7C8' stroke='#2B2D42' stroke-width='3' stroke-linejoin='round'/><text x='180' y='228' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>12 cm</text><text x='30' y='120' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>9 cm</text><text x='130' y='16' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>7 cm</text><text x='330' y='160' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>5 cm</text></svg>",
+      "choices": [
+        "78 cm²",
+        "84 cm²",
+        "88 cm²",
+        "92 cm²",
+        "108 cm²"
+      ],
+      "answer": 2,
+      "explanation": "The full rectangle is 12 × 9 = 108 cm². The missing corner is (12 − 7) by (9 − 5), which is 5 × 4 = 20 cm². So the area is 108 − 20 = 88 cm²."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "math.measurement",
+      "prompt": "A fish tank is a rectangular prism **60 cm** long, **30 cm** wide and **40 cm** high. It is filled with water to **three-quarters** of its height. How much more water is needed to fill it to the top?",
+      "choices": [
+        "1.8 L",
+        "18 L",
+        "54 L",
+        "72 L",
+        "180 L"
+      ],
+      "answer": 1,
+      "explanation": "The empty part is 40 − 30 = 10 cm deep, so its volume is 60 × 30 × 10 = 18 000 cm³. Since 1000 cm³ = 1 L, that is 18 L."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "Two fair six-sided dice are rolled. What is the probability that the two numbers rolled **differ by exactly 2**?",
+      "choices": [
+        "1/9",
+        "5/36",
+        "1/6",
+        "2/9",
+        "1/3"
+      ],
+      "answer": 3,
+      "explanation": "The pairs are (1,3), (2,4), (3,5), (4,6) and the same pairs the other way round: 8 out of 36 outcomes. 8/36 = 2/9."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "The graph shows how many books were borrowed from a library each month from January to May. The library wanted an **average of 250 books a month** over the six months from January to June. How many books must be borrowed in June to meet this target exactly?",
+      "image": "<svg viewBox='0 0 380 290' xmlns='http://www.w3.org/2000/svg'><text x='205' y='18' font-family='sans-serif' font-size='16' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>Books borrowed each month</text><line x1='60' y1='250' x2='360' y2='250' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='250' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>0</text><line x1='60' y1='236.9' x2='360' y2='236.9' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='223.8' x2='360' y2='223.8' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='223.8' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>40</text><line x1='60' y1='210.6' x2='360' y2='210.6' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='197.5' x2='360' y2='197.5' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='197.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>80</text><line x1='60' y1='184.4' x2='360' y2='184.4' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='171.3' x2='360' y2='171.3' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='171.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>120</text><line x1='60' y1='158.1' x2='360' y2='158.1' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='145' x2='360' y2='145' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='145' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>160</text><line x1='60' y1='131.9' x2='360' y2='131.9' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='118.8' x2='360' y2='118.8' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='118.8' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>200</text><line x1='60' y1='105.6' x2='360' y2='105.6' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='92.5' x2='360' y2='92.5' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='92.5' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>240</text><line x1='60' y1='79.4' x2='360' y2='79.4' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='66.3' x2='360' y2='66.3' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='66.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>280</text><line x1='60' y1='53.1' x2='360' y2='53.1' stroke='#E3E7ED' stroke-width='1'/><line x1='60' y1='40' x2='360' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='40' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>320</text><rect x='69' y='105.6' width='32' height='144.4' fill='#3B6FF0'/><text x='85' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Jan</text><rect x='119' y='79.4' width='32' height='170.6' fill='#3B6FF0'/><text x='135' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Feb</text><rect x='169' y='92.5' width='32' height='157.5' fill='#3B6FF0'/><text x='185' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Mar</text><rect x='219' y='53.1' width='32' height='196.9' fill='#3B6FF0'/><text x='235' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Apr</text><rect x='269' y='118.8' width='32' height='131.3' fill='#3B6FF0'/><text x='285' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>May</text><text x='335' y='230' font-family='sans-serif' font-size='22' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>?</text><text x='335' y='266' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Jun</text><line x1='60' y1='34' x2='60' y2='250' stroke='#2B2D42' stroke-width='2'/><line x1='60' y1='250' x2='360' y2='250' stroke='#2B2D42' stroke-width='2'/></svg>",
+      "inputMode": "numeric",
+      "suffix": "books",
+      "answer": [
+        "280"
+      ],
+      "explanation": "Six months at an average of 250 is 1500 books. January to May is 220 + 260 + 240 + 300 + 200 = 1220, so June needs 1500 − 1220 = 280."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "math.data",
+      "prompt": "The graph shows Jo's trip away from home. What was her **fastest** speed during the trip?",
+      "image": "<svg viewBox='0 0 390 300' xmlns='http://www.w3.org/2000/svg'><line x1='60' y1='240' x2='60' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='60' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>0</text><line x1='85' y1='240' x2='85' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='110' y1='240' x2='110' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='110' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>10</text><line x1='135' y1='240' x2='135' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='160' y1='240' x2='160' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='160' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>20</text><line x1='185' y1='240' x2='185' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='210' y1='240' x2='210' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='210' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>30</text><line x1='235' y1='240' x2='235' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='260' y1='240' x2='260' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='260' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>40</text><line x1='285' y1='240' x2='285' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='310' y1='240' x2='310' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='310' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>50</text><line x1='335' y1='240' x2='335' y2='40' stroke='#E3E7ED' stroke-width='1'/><line x1='360' y1='240' x2='360' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='360' y='256' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>60</text><line x1='60' y1='240' x2='360' y2='240' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='240' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>0</text><line x1='60' y1='206.7' x2='360' y2='206.7' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='206.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>1</text><line x1='60' y1='173.3' x2='360' y2='173.3' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='173.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>2</text><line x1='60' y1='140' x2='360' y2='140' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='140' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>3</text><line x1='60' y1='106.7' x2='360' y2='106.7' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='106.7' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>4</text><line x1='60' y1='73.3' x2='360' y2='73.3' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='73.3' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>5</text><line x1='60' y1='40' x2='360' y2='40' stroke='#B8C0CC' stroke-width='1'/><text x='52' y='40' font-family='sans-serif' font-size='13' fill='#2B2D42' text-anchor='end' dominant-baseline='middle'>6</text><line x1='60' y1='34' x2='60' y2='240' stroke='#2B2D42' stroke-width='2'/><line x1='60' y1='240' x2='366' y2='240' stroke='#2B2D42' stroke-width='2'/><polyline points='60,240 135,173.3 185,173.3 235,73.3 360,40' fill='none' stroke='#C2410C' stroke-width='3.5' stroke-linejoin='round'/><text x='210' y='280' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle'>Time (minutes)</text><text x='18' y='140' font-family='sans-serif' font-size='14' fill='#2B2D42' text-anchor='middle' dominant-baseline='middle' transform='rotate(-90 18 140)'>Distance from home (km)</text></svg>",
+      "choices": [
+        "3 km/h",
+        "6 km/h",
+        "8 km/h",
+        "12 km/h",
+        "18 km/h"
+      ],
+      "answer": 4,
+      "explanation": "From 25 to 35 minutes she travelled 3 km in 10 minutes. That is 18 km in 60 minutes, or 18 km/h. The other parts are slower: 2 km in 15 min is 8 km/h, and 1 km in 25 min is 2.4 km/h."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "math.money",
+      "prompt": "A shop **increased** the price of a bike by **20%**. A month later it **reduced** the new price by **20%**. The bike now costs **$3.60 less** than it did at the start. What was the original price?",
+      "choices": [
+        "$18",
+        "$72",
+        "$86.40",
+        "$90",
+        "$100"
+      ],
+      "answer": 3,
+      "explanation": "Up 20% then down 20% gives 1.2 × 0.8 = 0.96 of the original, which is 4% less. 4% of the price is $3.60, so 1% is $0.90 and the price was $90."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "**6 workers** can paint **4 houses** in **10 days**. All workers paint at the same rate. How many days would **5 workers** take to paint **6 houses**?",
+      "inputMode": "numeric",
+      "suffix": "days",
+      "answer": [
+        "18"
+      ],
+      "explanation": "4 houses take 6 × 10 = 60 worker-days, so one house takes 15 worker-days. 6 houses take 90 worker-days, and 90 ÷ 5 workers = 18 days."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "math.operations",
+      "prompt": "In **6 years' time**, Sam will be **twice** as old as he was **9 years ago**. How old is Sam now?",
+      "inputMode": "numeric",
+      "suffix": "years old",
+      "answer": [
+        "24"
+      ],
+      "explanation": "If Sam is x now, then x + 6 = 2(x − 9) = 2x − 18, so x = 24. Check: in 6 years he is 30, and 9 years ago he was 15."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "How many whole numbers from **1 to 100** have **exactly 3 factors**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Only squares of prime numbers have exactly 3 factors (for example 9 has 1, 3, 9). These are 4, 9, 25 and 49, so there are 4."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "math.fractions",
+      "prompt": "What is the value of\n\n**(1 − 1/2) × (1 − 1/3) × (1 − 1/4) × … × (1 − 1/20)**?",
+      "choices": [
+        "1/20",
+        "1/19",
+        "1/10",
+        "1/2",
+        "19/20"
+      ],
+      "answer": 0,
+      "explanation": "This is 1/2 × 2/3 × 3/4 × … × 19/20. Each numerator cancels the denominator before it, leaving 1/20."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "math.word-problems",
+      "prompt": "A jug holds **400 mL** of cordial drink, and **15%** of the drink is syrup. How much **water** must be added so that only **12%** of the drink is syrup?",
+      "inputMode": "numeric",
+      "suffix": "mL",
+      "answer": [
+        "100"
+      ],
+      "explanation": "The syrup is 15% of 400 = 60 mL. For 60 mL to be 12% of the drink, the drink must be 60 ÷ 0.12 = 500 mL. So add 500 − 400 = 100 mL of water."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "math.geometry",
+      "prompt": "Each **interior** angle of a regular polygon is **4 times** the size of each **exterior** angle. How many sides does the polygon have?",
+      "choices": [
+        "5",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "answer": 3,
+      "explanation": "Interior + exterior = 180°, so 5 × exterior = 180° and each exterior angle is 36°. The exterior angles add to 360°, so there are 360 ÷ 36 = 10 sides."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "math.measurement",
+      "prompt": "Ella leaves home walking at **5 km/h**. **30 minutes later**, her brother leaves home on his bike at **15 km/h**, following the same path. How many minutes after **he** leaves does he catch up with her?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "15"
+      ],
+      "explanation": "Ella is 2.5 km ahead when he starts. He gains 15 − 5 = 10 km each hour, so he needs 2.5 ÷ 10 = 1/4 hour = 15 minutes."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "What is the **smallest** positive whole number that leaves a **remainder of 2** when divided by 3, by 4, by 5 and by 6, and is also **divisible by 7**?",
+      "inputMode": "numeric",
+      "answer": [
+        "182"
+      ],
+      "explanation": "Numbers leaving remainder 2 when divided by 3, 4, 5 and 6 are 2 more than a multiple of LCM = 60: 2, 62, 122, 182, … The first that is divisible by 7 is 182 = 7 × 26."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "math.number",
+      "prompt": "How many **three-digit** numbers have digits that add up to **5**? (For example, 113 is one of them.)",
+      "inputMode": "numeric",
+      "suffix": "numbers",
+      "answer": [
+        "15"
+      ],
+      "explanation": "Count by the first digit: 1 leaves 4 for the other two digits (5 ways: 04, 13, 22, 31, 40), 2 leaves 3 (4 ways), 3 leaves 2 (3 ways), 4 leaves 1 (2 ways), 5 leaves 0 (1 way). 5 + 4 + 3 + 2 + 1 = 15."
+    },
+    {
+      "id": "q25",
+      "type": "input",
+      "skill": "math.data",
+      "prompt": "Five **different** positive whole numbers have a **mean of 12** and a **median of 14**. What is the **largest** possible value of the biggest number?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "The five numbers add to 5 × 12 = 60. To make the biggest one as large as possible, make the others as small as possible: 1, 2, 14 and 15. Then the biggest is 60 − 1 − 2 − 14 − 15 = 28."
+    }
+  ]
+}

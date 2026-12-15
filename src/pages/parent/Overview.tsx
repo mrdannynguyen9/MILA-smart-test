@@ -42,7 +42,7 @@ export function Overview() {
                 <span className="stat-num">
                   {done}<small>/{seq.length}</small>
                 </span>
-                <span className="muted">{p.ongoing ? 'sessions done' : 'days done'}</span>
+                <span className="muted">{p.onDemand ? 'parts tried' : p.ongoing ? 'sessions done' : 'days done'}</span>
               </div>
               <div className="stat">
                 <span className="stat-num">🔥 {streak(attempts)}</span>
@@ -53,7 +53,7 @@ export function Overview() {
                   {state.kind === 'ready'
                     ? state.resume ? 'Started, not finished' : 'Not done yet'
                     : state.kind === 'done-today' ? '✅ Done' : state.kind === 'paused' ? '🌴 Paused' : state.kind === 'finished' ? '🏆 All done'
-                    : state.kind === 'not-started' ? '⏳ Not started' : state.kind === 'more-coming' ? '⏳ Waiting for more' : state.kind === 'wait-year' ? '🏅 Year done' : '—'}
+                    : state.kind === 'on-demand' ? (state.resume ? 'Started one' : 'Any time') : state.kind === 'not-started' ? '⏳ Not started' : state.kind === 'more-coming' ? '⏳ Waiting for more' : state.kind === 'wait-year' ? '🏅 Year done' : '—'}
                 </span>
                 <span className="muted">today</span>
               </div>
@@ -223,7 +223,10 @@ function PlanBox({ program, child, state, remaining }: { program: Program; child
         {state.opensOn ? ` and open in ${fmtMonthYear(state.opensOn)}` : ''}.
       </>,
     )
-  if (program.ongoing && state.kind !== 'not-started' && state.kind !== 'wait-year') {
+  if (program.onDemand && state.kind === 'on-demand') {
+    lines.push(<>🎯 Optional papers at the real exam level: {child.name} can try them any time from the Today screen or All tests.</>)
+    if (!remaining) lines.push(<span className="warn">⚠️ {child.name} has tried every paper written so far. Ask Claude to write the next practice exam.</span>)
+  } else if (program.ongoing && state.kind !== 'not-started' && state.kind !== 'wait-year') {
     if (state.kind === 'more-coming' || remaining === 0)
       lines.push(<span className="warn">⚠️ {child.name} has done every session written so far. Ask Claude to write the next block of {program.shortTitle} sessions.</span>)
     else if (remaining <= 14)

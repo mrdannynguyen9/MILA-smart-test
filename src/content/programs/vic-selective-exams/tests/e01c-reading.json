@@ -1,0 +1,351 @@
+{
+  "id": "e01c-reading",
+  "programId": "vic-selective-exams",
+  "order": 3,
+  "section": "reading",
+  "kind": "quiz",
+  "title": "Practice Exam 1 · Part C: Reading Comprehension",
+  "blurb": "This is the real exam level for Year 8, so it's fine if it feels very hard: just try your best.",
+  "timeLimitMin": 30,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Tuner",
+      "kind": "Story",
+      "body": "Mr Varga arrived at nine exactly, which my mother took as a good sign. \"At least someone in this house respects a timetable,\" she said, glancing at me as though I had personally made the clocks run late.\n\nHe was smaller than I had expected, with a leather case worn pale at the corners and hands that seemed too large for the rest of him. He did not look at the piano straight away. Instead he stood in the doorway of the front room for a long moment, the way people pause at the edge of cold water.\n\n\"It was my mother-in-law's,\" Mum explained. \"We only need it sounding decent. The buyer is coming on Saturday.\"\n\n\"Of course,\" said Mr Varga, and lifted the lid.\n\nFor the next hour the house was filled with a single note struck over and over, rising by hairs until it settled into itself. Mum vacuumed the hallway twice. I sat on the stairs with a book I was not reading.\n\nNana had played every evening after dinner, never from music, her rings clicking against the keys. Since the funeral the piano had become a piece of furniture: a place to put the mail. I had not told anyone that on the afternoons Mum worked late, I lifted the lid and tried to find Nana's songs by ear, one wrong note at a time.\n\nAt eleven Mr Varga called us in. He played a short run of chords, then stopped. \"All along the keyboard there is a fine line of dust between the keys,\" he said, \"except here.\" He ran one finger across the middle of the keyboard. \"Someone has been playing. Often, I think, and recently.\"\n\nMum frowned at the keys as though they had been rude to her. \"That can't be right. No one's touched it in months.\"\n\nMr Varga said nothing. He packed his tools slowly, each into its own felt pocket, and as he passed the stairs he gave me the smallest nod, the kind you give someone across a crowded room when you both know the same joke.\n\nAt the door Mum handed him an envelope. He handed back his card. \"If the sale should fall through,\" he said, \"pianos like this one prefer to stay where they are loved. They hold their tune better.\"\n\nMum laughed, briefly, and closed the door. But that evening the mail was on the hall table instead."
+    },
+    {
+      "id": "p2",
+      "title": "Godwit",
+      "kind": "Poem",
+      "body": "She is a pencil-stroke on the mudflat's page,\na grey thought the tide keeps nearly erasing.\nAll summer she has stitched the shallows,\nneedle-billed, unhurried, fattening on worms\nas if each mouthful were a coin\nsaved for a journey no one has explained to her.\n\nThen one evening the wind turns fair\nand something older than her body answers.\nShe lifts: one bird, then the whole grey sentence of them,\nand the estuary closes behind her like a book.\n\nThousands of kilometres. No landing.\nNo island offers her its shoulder;\nthe ocean is a floor with nothing under it.\nShe sleeps, they say, with half her mind,\nthe other half awake and steering\nby stars she has never been taught to read.\n\nI stand on the jetty with my small questions:\nthe bus I missed, the test I didn't study for,\nthe friend I haven't texted back.\nThey seem enormous until I measure them\nagainst a body the weight of a cupful of rain\ncrossing the widest blue on Earth\nbecause the year said go\nand she went."
+    },
+    {
+      "id": "p3",
+      "title": "The Myth of the Lone Genius",
+      "kind": "Feature article",
+      "body": "Every few years a film tells the same story. A brilliant outsider, usually working alone and late at night, has a flash of insight that changes the world. Rivals scoff; the hero is proved right; the credits roll. It is a satisfying tale. It is also, in most cases, wrong.\n\nConsider a curious pattern that historians call \"multiple discovery\". In 1858, Charles Darwin was preparing his theory of evolution by natural selection when a letter arrived from Alfred Russel Wallace, a younger naturalist working thousands of kilometres away in what is now Indonesia. Wallace had reached almost the same idea on his own. In the second half of the 1600s, the English scientist Isaac Newton and the German thinker Gottfried Leibniz each developed calculus independently, then spent years quarrelling over who came first. On 14 February 1876, Alexander Graham Bell and Elisha Gray lodged papers about the telephone at the same patent office on the same day.\n\nIf great ideas depended on one rare mind, such coincidences would be astonishing. They are not astonishing; they are common. The likelier explanation is that ideas become possible when the pieces are ready: when earlier discoveries, new tools and a community of people asking similar questions all exist at once. The genius, on this view, is less a lightning bolt than the first person to pick fruit that has finally ripened.\n\nEven the famous lone inventors were rarely alone. Thomas Edison is remembered for the electric light bulb, but his laboratory at Menlo Park employed dozens of skilled workers, and in England Joseph Swan was producing working bulbs at around the same time. Edison's real gift may have been for organising people, not for solitary brilliance.\n\nNone of this means that individuals do not matter. Darwin's years of careful evidence made his argument far more convincing than a single essay could have. Talent, persistence and luck still decide who gets there first and who explains it best. But the myth has a cost. Young people who believe that discoveries come only from rare, isolated geniuses may decide that science is not for them. They may also undervalue the patient, shared work (the checking, the arguing, the building on other people's results) that actually moves knowledge forward.\n\nPerhaps we should tell a different story: not of a lone figure in a lamplit room, but of a crowded room, full of people talking, in which one voice happens to be heard first."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "When Mum says, \"At least someone in this house respects a timetable,\" and glances at the narrator, what is she most likely doing?",
+      "choices": [
+        "Praising Mr Varga so that he will charge them less",
+        "Making a pointed remark that is partly aimed at the narrator",
+        "Worrying aloud that the tuner will not finish before Saturday",
+        "Joking to help the narrator feel more relaxed about the visit"
+      ],
+      "answer": 1,
+      "explanation": "The glance \"as though I had personally made the clocks run late\" shows the comment is a dig at the narrator. It praises Mr Varga only to criticise someone else."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "Mr Varga stands in the doorway \"the way people pause at the edge of cold water\". What does this comparison suggest about him?",
+      "choices": [
+        "He finds the front room unpleasantly cold.",
+        "He is nervous that he lacks the skill to do the job.",
+        "He is preparing himself before starting something he takes seriously.",
+        "He is waiting politely for Mum to invite him into the room."
+      ],
+      "answer": 2,
+      "explanation": "People pause at the edge of cold water to gather themselves before going in. Mr Varga is collecting himself before beginning work he treats with care and respect."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p1",
+      "prompt": "The note is described as \"rising by [[hairs]] until it settled into itself\". In this phrase, \"by hairs\" means",
+      "choices": [
+        "in very tiny amounts",
+        "roughly and unevenly",
+        "slowly but very loudly",
+        "in a tense, nervous way"
+      ],
+      "answer": 0,
+      "explanation": "A hair is extremely thin, so \"by hairs\" means by the smallest possible amounts, which is how a tuner adjusts a note until it is exactly right."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of the paragraph beginning \"Nana had played every evening after dinner\"?",
+      "choices": [
+        "To explain why the family has decided to sell the piano",
+        "To show that Mum also misses Nana but hides her grief",
+        "To describe Nana's appearance so the reader can picture her",
+        "To reveal the narrator's secret, which explains what Mr Varga later discovers"
+      ],
+      "answer": 3,
+      "explanation": "This paragraph tells the reader that the narrator has been secretly playing. That prepares us for the dust clue, so we understand what Mr Varga has found before Mum does."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "read.character",
+      "passageId": "p1",
+      "prompt": "Why does Mr Varga give the narrator \"the smallest nod\" as he passes the stairs?",
+      "choices": [
+        "He is thanking the narrator for keeping quiet while he worked.",
+        "He has guessed that the narrator is the one playing, and silently signals that he will keep it to himself.",
+        "He wants the narrator to go and tell Mum the truth.",
+        "He is signalling that the piano is now ready for the buyer."
+      ],
+      "answer": 1,
+      "explanation": "The nod is like sharing \"the same joke\" across a room: a private understanding. He has worked out that the narrator is the secret player, and he says nothing to Mum."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p1",
+      "prompt": "Mr Varga says, \"Pianos like this one prefer to stay where they are loved. They hold their tune better.\" What is he most likely trying to do?",
+      "choices": [
+        "Hint, without saying so directly, that the piano should stay with the family",
+        "Persuade Mum to book him again for regular tunings",
+        "Explain a scientific fact about how pianos keep their tune",
+        "Criticise Mum for letting the piano get dusty"
+      ],
+      "answer": 0,
+      "explanation": "Pianos cannot really \"prefer\" anything; he is gently suggesting that someone in the house loves this piano, so selling it would be a loss. He is careful not to give away the narrator's secret."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p1",
+      "prompt": "The story ends: \"But that evening the mail was on the hall table instead.\" What does this most strongly suggest?",
+      "choices": [
+        "Mum has decided to cancel the sale of the piano.",
+        "The narrator moved the mail to hide the fact that the piano had been played.",
+        "Mum is still annoyed and wants to make a point to the narrator.",
+        "Mum has quietly begun to treat the piano as an instrument again, though she has not admitted it.",
+        "The buyer asked for the piano to be kept clear and clean."
+      ],
+      "answer": 3,
+      "explanation": "Earlier the piano was just \"a place to put the mail\". Moving the mail off it shows a small change in how Mum sees it, but the story never says the sale is cancelled, so that goes too far."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "In the line \"All summer she has [[stitched]] the shallows, / needle-billed\", the bird's feeding is compared to sewing. What does this describe?",
+      "choices": [
+        "Her building a nest from mud and grass",
+        "Her flying low in short zigzags over the water",
+        "Her beak dipping in and out of the mud, again and again",
+        "The neat pattern of the feathers on her back"
+      ],
+      "answer": 2,
+      "explanation": "A needle goes in and out of cloth over and over. The godwit's long, thin beak (\"needle-billed\") probes in and out of the wet mud in the same way as she feeds."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "What is suggested by the lines \"as if each mouthful were a coin / saved for a journey no one has explained to her\"?",
+      "choices": [
+        "Food on the mudflat is scarce and valuable.",
+        "She is building up a store of energy that she will need later.",
+        "She is greedy and eats far more than she needs.",
+        "Other birds have taught her to prepare for the flight."
+      ],
+      "answer": 1,
+      "explanation": "Saving coins for a trip means putting something aside for later. Each mouthful builds up the fat (energy) she will burn on her long flight, even though she does not \"know\" why."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p2",
+      "prompt": "Several images in the first two stanzas (\"pencil-stroke\", \"page\", \"erasing\", \"sentence\", \"closes behind her like a book\") are linked by one idea. What is it?",
+      "choices": [
+        "Sewing and cloth",
+        "Money and saving",
+        "Weather and seasons",
+        "Writing and reading",
+        "Maps and travel"
+      ],
+      "answer": 3,
+      "explanation": "Pencils, pages, erasing, sentences and books all belong to writing and reading. The poet presents the bird and the flock as marks written on the mudflat, so when they leave it is like a book closing."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p2",
+      "prompt": "What does the line \"the ocean is a floor with nothing under it\" mainly convey?",
+      "choices": [
+        "There is nowhere for the bird to rest and nothing to catch her if she fails.",
+        "The ocean is calm and as flat as a floor.",
+        "The bird flies so low that she almost touches the water.",
+        "The ocean is shallow, like the mudflat she has left."
+      ],
+      "answer": 0,
+      "explanation": "A floor normally holds you up, but this one has \"nothing under it\", so it offers no support. Together with \"No landing\" and no island's \"shoulder\", it stresses the danger of a flight with nowhere to stop."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p2",
+      "prompt": "The bird steers \"by stars she has never been taught to read\". This suggests that",
+      "choices": [
+        "she is lost and cannot find her way",
+        "she follows older birds who know the way",
+        "clouds over the ocean hide the stars from her",
+        "she finds her way by instinct rather than by learning"
+      ],
+      "answer": 3,
+      "explanation": "She can \"read\" the stars without ever being taught, so the knowledge must be built in. This links to \"something older than her body answers\" in the second stanza."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p2",
+      "prompt": "In the last stanza the speaker compares their own worries with the godwit's journey. How does the speaker most likely feel?",
+      "choices": [
+        "Envious of the bird's freedom and wishing to escape their own life",
+        "Humbled, because the speaker's problems seem small beside the bird's quiet courage",
+        "Guilty that people are harming the birds' feeding grounds",
+        "Critical of the bird for taking such a foolish risk"
+      ],
+      "answer": 1,
+      "explanation": "The speaker's questions \"seem enormous until I measure them\" against the tiny bird crossing the ocean. The comparison shrinks the speaker's worries and shows admiration; nothing in the poem suggests a wish to run away."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p2",
+      "prompt": "The poem ends with the short, plain lines \"because the year said go / and she went.\" Why has the poet most likely ended this way?",
+      "choices": [
+        "To show that the bird is obeying the people who study her",
+        "To suggest that the journey is actually short and easy",
+        "To stress the bird's simple, unquestioning action, in contrast to the speaker's worrying",
+        "To hint that the bird does not survive the journey"
+      ],
+      "answer": 2,
+      "explanation": "After the rich images, the plain words sound as simple as the bird's decision: no questions, she just goes. This contrasts with the speaker standing on the jetty \"with my small questions\"."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "read.main-idea",
+      "passageId": "p3",
+      "prompt": "Which statement best sums up the writer's main argument?",
+      "choices": [
+        "Films about scientists are full of mistakes and should not be trusted.",
+        "Individual people play no real part in great discoveries.",
+        "Great discoveries usually grow out of shared knowledge and many people's work, not one lone genius.",
+        "Edison did not deserve the credit he received for the light bulb.",
+        "Multiple discovery proves that scientists often copy one another."
+      ],
+      "answer": 2,
+      "explanation": "The whole article argues that ideas arise when \"the pieces are ready\" and many people contribute. The writer says individuals still matter, so the second choice goes too far."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p3",
+      "prompt": "Why does the writer begin by describing a typical film about a brilliant outsider?",
+      "choices": [
+        "To review a particular film and recommend it to readers",
+        "To argue that films are a poor way to learn history",
+        "To show that the writer enjoys stories about scientists",
+        "To set up a familiar story that the writer is going to challenge"
+      ],
+      "answer": 3,
+      "explanation": "The paragraph describes the popular \"lone genius\" story, then says it is \"in most cases, wrong\". The rest of the article explains why, so the opening sets up the idea being argued against."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "read.vocab",
+      "passageId": "p3",
+      "prompt": "Bell and Gray \"[[lodged]] papers about the telephone at the same patent office\". In this sentence, \"lodged\" means",
+      "choices": [
+        "formally handed in",
+        "became stuck",
+        "stayed for a short time",
+        "hid away safely"
+      ],
+      "answer": 0,
+      "explanation": "To lodge a document is to officially submit it. Both men handed in their telephone papers to the patent office on the same day."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "The writer says a genius is \"less a lightning bolt than the first person to pick fruit that has finally ripened\". What does this mean?",
+      "choices": [
+        "Geniuses should work slowly and patiently, the way farmers do.",
+        "A genius is someone who takes advantage of conditions that have built up over time, rather than creating an idea from nothing.",
+        "Ideas go bad if they are not used quickly, just as fruit does.",
+        "Discoveries are sudden and dangerous, like lightning."
+      ],
+      "answer": 1,
+      "explanation": "Lightning comes from nowhere, but ripe fruit is the result of a long, slow process. The genius simply gets to an idea first once earlier discoveries and tools have made it possible."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "read.purpose",
+      "passageId": "p3",
+      "prompt": "Why does the writer include the paragraph about Thomas Edison?",
+      "choices": [
+        "To prove that Edison stole his idea from Joseph Swan",
+        "To show that even a famous \"lone inventor\" relied on many others and had a rival working on the same idea",
+        "To argue that Edison was not really intelligent",
+        "To give an example of an invention that failed because of teamwork"
+      ],
+      "answer": 1,
+      "explanation": "The paragraph opens \"Even the famous lone inventors were rarely alone\" and mentions Edison's dozens of workers and Swan's bulbs. It never says Edison stole anything, so the first choice goes beyond the text."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "read.structure",
+      "passageId": "p3",
+      "prompt": "What is the role of the paragraph beginning \"None of this means that individuals do not matter\"?",
+      "choices": [
+        "It shows that the writer has changed their mind about the lone genius.",
+        "It introduces a new topic that is not connected to the rest of the article.",
+        "It simply repeats the examples given earlier in the article.",
+        "It admits a limit to the writer's argument, then explains why the myth is still harmful."
+      ],
+      "answer": 3,
+      "explanation": "The writer concedes that talent and persistence still matter (a counterpoint), then turns with \"But the myth has a cost\" to explain the harm. This makes the argument fairer and stronger."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "read.inference",
+      "passageId": "p3",
+      "prompt": "Based on the article, which statement would the writer be most likely to agree with?",
+      "choices": [
+        "Darwin deserves no more credit than Wallace, since they had the same idea.",
+        "Most important discoveries happen by accident.",
+        "If Darwin had never lived, someone would probably still have proposed natural selection at around that time.",
+        "Students should stop learning the names of famous scientists.",
+        "Working in large teams makes people less creative."
+      ],
+      "answer": 2,
+      "explanation": "Wallace reached \"almost the same idea on his own\", which fits the writer's view that ideas appear once the pieces are ready. The writer says Darwin's careful evidence made his argument stronger, so they would not agree he deserves no more credit."
+    }
+  ]
+}

@@ -44,7 +44,7 @@ export function AllTests() {
                         : going
                           ? 'Keep going ▶'
                           : open
-                            ? 'Today ▶'
+                            ? p.onDemand ? 'Try it ▶' : 'Today ▶'
                             : ''}
                     </span>
                   </button>

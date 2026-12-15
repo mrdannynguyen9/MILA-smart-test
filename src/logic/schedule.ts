@@ -27,6 +27,8 @@ export type TodayState =
   | { kind: 'wait-year'; next: Test; opensOn?: Date; total: number }
   /** The child's start date for this program is still ahead. */
   | { kind: 'not-started'; startsOn: string }
+  /** On-demand program (e.g. practice exams): nothing due, these are there to try any time. */
+  | { kind: 'on-demand'; untried: Test[]; total: number; resume?: Attempt }
   | { kind: 'empty' }
 
 /** The daily sequence: everything except bonus and checkpoint tests. */
@@ -78,6 +80,10 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
   const program = content.programById[programId]
   const start = child && startsOn(child, programId, now)
   if (start) return { kind: 'not-started', startsOn: start }
+  if (program?.onDemand) {
+    const resume = attempts.find((a) => a.programId === programId && a.status === 'in-progress')
+    return { kind: 'on-demand', untried: seq.filter((t) => !mainAttempt(attempts, programId, t.id)), total: seq.length, resume }
+  }
   const cp = checkpointStatus(programId, attempts, child, now)
   if (cp?.resume && cp.test) return { kind: 'ready', test: cp.test, resume: cp.resume, dayNumber: cp.test.order, total: seq.length }
   const total = seq.length
@@ -123,6 +129,7 @@ export function canStart(programId: string, testId: string, attempts: Attempt[],
   if (inProgressAttempt(attempts, programId, testId)) return true
   if (test.bonus) return !mainAttempt(attempts, programId, testId)
   if (settings.retakesAllowed.includes(testKey(programId, testId))) return true
+  if (content.programById[programId]?.onDemand) return !(child && startsOn(child, programId)) && !mainAttempt(attempts, programId, testId)
   const s = todayFor(programId, attempts, settings, child)
   return s.kind === 'ready' && s.test.id === testId
 }

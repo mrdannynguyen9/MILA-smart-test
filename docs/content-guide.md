@@ -200,3 +200,33 @@ from the first session, then from the last checkpoint), **in place of** that day
   (`skillSections` in `program.json` maps a skill prefix such as `math` to its section).
 - Each block of daily sessions should come with the checkpoints it needs
   (one per ~28 sessions). The banner warns when one is due and none is written.
+
+## On-demand programs (e.g. `vic-selective-exams`)
+
+`"onDemand": true` in `program.json`: no daily sequence. Every test is always open, in any
+order, one attempt each (the parent can allow a retake). The Today screen shows an optional
+card ("Try one ▶") under the day's task, never as the day's task.
+
+### Selective Practice Exams
+
+Full papers at the real Selective Entry exam level (strong Year 8, in the exam's style; not
+official). Each exam is split into parts that can be done one at a time:
+
+| file | part | size |
+|---|---|---|
+| `eNNa-verbal` | Verbal reasoning | 25 questions, 20 min |
+| `eNNb-maths` | Mathematical reasoning | 25 questions, 30 min |
+| `eNNc-reading` | Reading comprehension | 3 passages, 21 questions, 30 min |
+| `eNNd-quant` | Quantitative reasoning | 25 questions, 25 min |
+| `eNNe-writing` | Creative writing | 25 min |
+| `eNNf-writing` | Persuasive writing | 25 min |
+
+`order` continues across exams (exam 2 = 7–12). No `stage`, no `intro`.
+Check the official selective entry page for format changes before writing each new exam.
+
+### Selective timeline (compressed)
+
+Learning finishes by the end of Year 6 (stages y3–y6, maths ahead of school in y5–y6:
+decimals, percentages, ratios, negative numbers, simple algebra). Year 7: a timed exam section
+daily, a full practice exam monthly (the checkpoints), extra work on weak skills. Year 8 to
+June: practice exams only, about one a week.

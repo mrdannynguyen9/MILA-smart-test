@@ -391,3 +391,8 @@ button.cal-day:disabled { color: inherit; }
 .cp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .cp-table th, .cp-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
 .cp-table th:nth-child(n+3), .cp-table td:nth-child(n+3) { text-align: right; }
+
+/* Today: optional practice exams card */
+.ondemand-card { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin: 16px 0; padding: 16px 20px; border: 2px dashed var(--line); border-radius: 20px; background: var(--surface); }
+.ondemand-card > div { flex: 1; min-width: 220px; }
+.ondemand-card p { margin: 4px 0 0; }

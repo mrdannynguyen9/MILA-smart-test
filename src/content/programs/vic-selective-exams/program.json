@@ -1,0 +1,116 @@
+{
+  "id": "vic-selective-exams",
+  "title": "Selective Practice Exams",
+  "shortTitle": "Practice exams",
+  "description": "Full practice papers at the real Selective Entry exam level (Year 8), in parts you can do one at a time. Always available: try one any time to see how hard the real test is. In Years 7–8 they become the main practice.",
+  "target": {
+    "label": "Selective Entry High School exam",
+    "yearLevel": 8,
+    "month": 6
+  },
+  "onDemand": true,
+  "ongoing": true,
+  "sections": [
+    {
+      "id": "verbal",
+      "name": "Word Puzzles",
+      "icon": "🧩",
+      "color": "#C2410C"
+    },
+    {
+      "id": "maths",
+      "name": "Maths Reasoning",
+      "icon": "🔢",
+      "color": "#3B6FF0",
+      "readAloud": true
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "📖",
+      "color": "#1E9E68"
+    },
+    {
+      "id": "quant",
+      "name": "Number & Shape Puzzles",
+      "icon": "🔷",
+      "color": "#0E8A9A"
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "icon": "📝",
+      "color": "#9A55D6"
+    }
+  ],
+  "skills": {
+    "verb.analogies": "Word analogies",
+    "verb.odd-one-out": "Odd one out",
+    "verb.meanings": "Similar & opposite words",
+    "verb.codes": "Letter & word codes",
+    "verb.hidden-words": "Hidden & compound words",
+    "verb.sequences": "Letter sequences",
+    "verb.logic": "Logic & deduction",
+    "math.number": "Number sense & place value",
+    "math.operations": "Calculation strategies",
+    "math.word-problems": "Multi-step word problems",
+    "math.fractions": "Fractions",
+    "math.measurement": "Measurement & time",
+    "math.money": "Money",
+    "math.geometry": "Shapes & space",
+    "math.data": "Data & chance",
+    "read.literal": "Finding information",
+    "read.inference": "Working things out",
+    "read.vocab": "Word meanings",
+    "read.character": "Characters & feelings",
+    "read.main-idea": "Main idea",
+    "read.purpose": "Why the author wrote it",
+    "read.structure": "How texts are set out",
+    "quant.series": "Number series",
+    "quant.patterns": "Shape patterns & matrices",
+    "quant.grids": "Number grids & puzzles",
+    "quant.spatial": "Folding, turning & nets",
+    "quant.balance": "Balances & missing numbers",
+    "writing.narrative": "Story writing",
+    "writing.persuasive": "Persuasive writing"
+  },
+  "writingRubric": [
+    {
+      "id": "ideas",
+      "name": "Ideas & imagination",
+      "max": 5,
+      "description": "Original, interesting ideas that fit the task."
+    },
+    {
+      "id": "structure",
+      "name": "Structure",
+      "max": 4,
+      "description": "A clear beginning, middle and end (story) or opinion, reasons and conclusion (persuasive)."
+    },
+    {
+      "id": "vocabulary",
+      "name": "Vocabulary",
+      "max": 4,
+      "description": "Precise, interesting words."
+    },
+    {
+      "id": "sentences",
+      "name": "Sentences",
+      "max": 4,
+      "description": "Correct sentences with some variety."
+    },
+    {
+      "id": "punctuation",
+      "name": "Punctuation & spelling",
+      "max": 3,
+      "description": "Capitals, full stops and correct spelling of common words."
+    }
+  ],
+  "skillSections": {
+    "verb": "verbal",
+    "math": "maths",
+    "read": "reading",
+    "quant": "quant",
+    "writing": "writing"
+  }
+}

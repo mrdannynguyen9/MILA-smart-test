@@ -46,6 +46,11 @@ export interface Program {
   ongoing?: boolean
   /** Stages of a multi-year program, by school year. Tests name their stage. */
   stages?: Stage[]
+  /**
+   * No daily sequence: every test is always available, in any order (e.g. practice exams to try
+   * whenever). Shown as an optional card on the Today screen, never as today's task.
+   */
+  onDemand?: boolean
   /** Checkpoint tests (tests with `checkpoint: true`) are due this many days after the last one. */
   checkpointEveryDays?: number
   /** Skill id prefix → section id, to split mixed (checkpoint) results by section, e.g. "math" → "maths". */

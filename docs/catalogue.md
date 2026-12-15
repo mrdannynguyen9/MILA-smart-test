@@ -251,3 +251,54 @@ By stage: y3 41. Next session number: s041. Checkpoints: c01 (next: c02, order 1
 ### Tests
 
 s001 Odd One Out · s002 Number Detective · s003 Clue Hunters · s004 What Comes Next? · s005 Word Pairs · s006 Clever Adding · s007 Shape Patterns · s008 Feelings Detectives · s009 Two-Step Stories · s010 The Tiny Door in the Tree · s011 Same or Opposite? · s012 Fair Shares · s013 Word Detectives · s014 Number Grids · s015 Hidden Words · s016 Shop and Measure · s017 Balancing Act · s018 Why Did They Write It? · s019 Shape Spotters · s020 Every Kid Should Learn to Swim · s021 Letter Patterns · s022 Graphs and Chances · s023 Poems and Myths · s024 Grid Puzzles · s025 Secret Codes · s026 Time Detectives · s027 Flip, Turn and Fold · s028 What's It Mostly About? · s029 Number Detectives · s030 The Robot Who Wanted a Friend · s031 Clue Detective · s032 Groups and Sharing · s033 Reading Between the Lines · s034 Tricky Number Trails · s035 Mix-up Day · s036 Step by Step · s037 Mix-up Day · s038 Reading Mix-Up · s039 Mix-up Day · s040 Should There Be a Four-Day School Week? · c01 Checkpoint Test 1
+
+## Selective Practice Exams (`vic-selective-exams`)
+
+6 tests, 96 questions. Ongoing: add blocks over time.
+
+### Questions per skill (lowest first)
+
+- Finding information (`read.literal`): 0
+- Story writing (`writing.narrative`): 1
+- Persuasive writing (`writing.persuasive`): 1
+- Calculation strategies (`math.operations`): 2
+- Money (`math.money`): 2
+- Shapes & space (`math.geometry`): 2
+- Characters & feelings (`read.character`): 2
+- Main idea (`read.main-idea`): 2
+- Odd one out (`verb.odd-one-out`): 3
+- Letter & word codes (`verb.codes`): 3
+- Letter sequences (`verb.sequences`): 3
+- Logic & deduction (`verb.logic`): 3
+- Multi-step word problems (`math.word-problems`): 3
+- Fractions (`math.fractions`): 3
+- How texts are set out (`read.structure`): 3
+- Word analogies (`verb.analogies`): 4
+- Hidden & compound words (`verb.hidden-words`): 4
+- Measurement & time (`math.measurement`): 4
+- Data & chance (`math.data`): 4
+- Word meanings (`read.vocab`): 4
+- Why the author wrote it (`read.purpose`): 4
+- Shape patterns & matrices (`quant.patterns`): 4
+- Number grids & puzzles (`quant.grids`): 4
+- Similar & opposite words (`verb.meanings`): 5
+- Number sense & place value (`math.number`): 5
+- Balances & missing numbers (`quant.balance`): 5
+- Working things out (`read.inference`): 6
+- Number series (`quant.series`): 6
+- Folding, turning & nets (`quant.spatial`): 6
+
+### Passages used
+
+- e01c-reading: The Tuner (Story)
+- e01c-reading: Godwit (Poem)
+- e01c-reading: The Myth of the Lone Genius (Feature article)
+
+### Writing prompts used
+
+- e01e-writing (narrative): Practice Exam 1 · Part E: Creative Writing
+- e01f-writing (persuasive): Practice Exam 1 · Part F: Persuasive Writing
+
+### Tests
+
+e01a-verbal Practice Exam 1 · Part A: Verbal Reasoning · e01b-maths Practice Exam 1 · Part B: Mathematical Reasoning · e01c-reading Practice Exam 1 · Part C: Reading Comprehension · e01d-quant Practice Exam 1 · Part D: Quantitative Reasoning · e01e-writing Practice Exam 1 · Part E: Creative Writing · e01f-writing Practice Exam 1 · Part F: Persuasive Writing

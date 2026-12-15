@@ -16,6 +16,9 @@ export function Today() {
   const days = streak(attempts)
   // Programs whose start date hasn't come yet stay hidden from the child.
   const programs = child.activePrograms.map((id) => content.programById[id]).filter((p) => p && !startsOn(child, p.id))
+  // Daily programs get today's task; on-demand ones (practice exams) are an optional card underneath.
+  const daily = programs.filter((p) => !p.onDemand)
+  const optional = programs.filter((p) => p.onDemand)
 
   // Bonus practice and retakes the parent allowed — shown under today's task.
   const extras: { test: Test; label: string }[] = []
@@ -46,12 +49,16 @@ export function Today() {
       </header>
 
       {programs.length === 0 && <p className="muted center">No tests turned on yet. Ask Mum or Dad!</p>}
-      {programs.map((p) => (
-        <ProgramCard key={p.id} programId={p.id} state={todayFor(p.id, attempts, settings, child)} showTitle={programs.length > 1} />
+      {daily.map((p) => (
+        <ProgramCard key={p.id} programId={p.id} state={todayFor(p.id, attempts, settings, child)} showTitle={daily.length > 1} />
       ))}
 
       {extras.map(({ test, label }) => (
         <ExtraCard key={test.programId + test.id} test={test} label={label} />
+      ))}
+
+      {optional.map((p) => (
+        <OnDemandCard key={p.id} programId={p.id} />
       ))}
 
       {days > 0 && (
@@ -174,5 +181,35 @@ function ExtraCard({ test, label }: { test: Test; label: string }) {
       </span>
       <span className="go">▶</span>
     </button>
+  )
+}
+
+/** Optional: practice exams to try any time. Never shown as today's task. */
+function OnDemandCard({ programId }: { programId: string }) {
+  const nav = useNavigate()
+  const { attempts, settings, child } = useReadyData()
+  const p = content.programById[programId]
+  const state = todayFor(programId, attempts, settings, child)
+  if (state.kind !== 'on-demand') return null
+  const next = state.resume ? content.getTest(programId, state.resume.testId) : state.untried[0]
+  return (
+    <div className="ondemand-card">
+      <div>
+        <strong>🎯 {p.title}</strong>
+        <p className="muted">
+          {state.resume
+            ? `You started ${next?.title}. Carry on any time.`
+            : state.untried.length
+              ? `Real exam level, just to try. ${state.untried.length} part${state.untried.length === 1 ? '' : 's'} you haven't tried yet.`
+              : "You've tried them all. New papers are coming!"}
+        </p>
+      </div>
+      {next && (
+        <button className="big-btn" onClick={() => nav(`/do/${programId}/${next.id}`)}>
+          {state.resume ? 'Keep going ▶' : 'Try one ▶'}
+        </button>
+      )}
+      <Link to="/tests" className="small-link">See all</Link>
+    </div>
   )
 }

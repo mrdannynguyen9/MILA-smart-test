@@ -42,6 +42,13 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
     for (const pid of child.activePrograms) {
       const program = content.programById[pid]
       if (!program?.ongoing) continue
+      if (program.onDemand) {
+        // Papers to try whenever: only worth a reminder once every one has been tried.
+        const untried = dailyTests(pid).filter((t) => !mainAttempt(attempts, pid, t.id)).length
+        if (!untried)
+          out.push({ level: 'info', childId: child.id, text: `${program.shortTitle}: ${child.name} has tried every paper so far. Ask Claude to write the next practice exam.` })
+        continue
+      }
       const seq = dailyTests(pid)
       const remaining = seq.filter((t) => !mainAttempt(attempts, pid, t.id)).length
       const start = child.programStart?.[pid]

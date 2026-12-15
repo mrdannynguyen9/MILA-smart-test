@@ -1,0 +1,384 @@
+{
+  "id": "e01a-verbal",
+  "programId": "vic-selective-exams",
+  "order": 1,
+  "section": "verbal",
+  "kind": "quiz",
+  "title": "Practice Exam 1 · Part A: Verbal Reasoning",
+  "blurb": "This is the real Selective exam level for Year 8, so it's fine if it feels very hard: just try your best!",
+  "timeLimitMin": 20,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word is most nearly **opposite** in meaning to [[frugal]]?",
+      "choices": [
+        "thrifty",
+        "modest",
+        "extravagant",
+        "wealthy",
+        "cautious"
+      ],
+      "answer": 2,
+      "explanation": "Frugal means careful not to waste money. Extravagant means spending far too freely, so it is the opposite; thrifty means the same as frugal."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which word can go in front of each of these to make four new words?\n\nboard · bone · ache · ground",
+      "choices": [
+        "head",
+        "fore",
+        "key",
+        "back",
+        "wish"
+      ],
+      "answer": 3,
+      "explanation": "backboard, backbone, backache, background. No other choice works with all four: head fits only two (headboard, headache), and fore, key and wish fit one each (foreground, keyboard, wishbone)."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "gale",
+        "zephyr",
+        "drizzle",
+        "squall",
+        "breeze"
+      ],
+      "answer": 2,
+      "explanation": "A gale, zephyr, squall and breeze are all kinds of wind. Drizzle is light rain."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Benevolent** is to **malevolent** as **candid** is to …",
+      "choices": [
+        "frank",
+        "deceitful",
+        "cheerful",
+        "timid",
+        "generous"
+      ],
+      "answer": 1,
+      "explanation": "Benevolent (kind) and malevolent (wishing harm) are opposites. Candid means open and honest, so its opposite is deceitful; frank means the same as candid."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word is closest in meaning to [[meticulous]]?",
+      "choices": [
+        "hasty",
+        "elaborate",
+        "nervous",
+        "thorough",
+        "ambitious"
+      ],
+      "answer": 3,
+      "explanation": "A meticulous person is extremely careful with every detail, which is being thorough. Hasty is close to the opposite."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next in this sequence?\n\nC, F, J, O, ?",
+      "choices": [
+        "S",
+        "T",
+        "U",
+        "V",
+        "W"
+      ],
+      "answer": 2,
+      "explanation": "The jumps grow by one each time: C (+3) F (+4) J (+5) O (+6) U."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "In a code, **CASTLE** is written **DZTSMD**. Using the same code, how is **BRIDGE** written?",
+      "choices": [
+        "CSJEHF",
+        "CQJCHD",
+        "AQHCFD",
+        "CQJEHD"
+      ],
+      "answer": 1,
+      "explanation": "The letters go one forward, one back, one forward, one back… (C→D, A→Z, S→T, T→S…). So B→C, R→Q, I→J, D→C, G→H, E→D: CQJCHD."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "Which pair of words has the **same relationship** as **chapter : novel**?",
+      "choices": [
+        "author : biography",
+        "scene : play",
+        "sequel : film",
+        "actor : stage",
+        "reader : library"
+      ],
+      "answer": 1,
+      "explanation": "A chapter is one part of a novel, and a scene is one part of a play. A sequel is a separate film, not a part of one."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Each sentence hides an animal across two words. Which sentence hides a **bird**?",
+      "choices": [
+        "We sat in the shade, eroded by the heat.",
+        "Read the sign at the gate.",
+        "Our crew renovated the old hall.",
+        "The tuba tested my patience.",
+        "We'll go at noon."
+      ],
+      "answer": 2,
+      "explanation": "\"crew renovated\" hides WREN, a bird. The others hide deer, gnat, bat (a flying mammal, not a bird) and goat."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Insomnia** is to **sleep** as **amnesia** is to …",
+      "choices": [
+        "dreams",
+        "speech",
+        "memory",
+        "appetite",
+        "consciousness"
+      ],
+      "answer": 2,
+      "explanation": "Insomnia is being unable to sleep. Amnesia is losing your memory."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "abridge",
+        "condense",
+        "prolong",
+        "curtail",
+        "truncate"
+      ],
+      "answer": 2,
+      "explanation": "Abridge, condense, curtail and truncate all mean to make something shorter. Prolong means to make it longer."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Which word completes all three phrases?\n\na ___ of genius · a ___ of luck · on the ___ of midnight",
+      "choices": [
+        "flash",
+        "stroke",
+        "touch",
+        "strike",
+        "bolt"
+      ],
+      "answer": 1,
+      "explanation": "A stroke of genius, a stroke of luck, on the stroke of midnight. \"Flash\" fits genius but not the other two."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Five students sit in a row of seats numbered 1 to 5 from left to right.\n\n• Priya sits in seat 3.\n• Kai sits next to Priya, but not in seat 4.\n• Leo is not at either end.\n• Mia sits somewhere to the left of Noah.\n\nWho sits directly next to Mia?",
+      "choices": [
+        "Kai",
+        "Leo",
+        "Noah",
+        "Priya"
+      ],
+      "answer": 0,
+      "explanation": "Kai must be in seat 2, so Leo (not at an end) is in seat 4. Mia and Noah take seats 1 and 5, with Mia on the left in seat 1, next to Kai."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word is closest in meaning to [[ambivalent]]?",
+      "choices": [
+        "indifferent",
+        "conflicted",
+        "hostile",
+        "ambitious",
+        "carefree"
+      ],
+      "answer": 1,
+      "explanation": "Ambivalent means having mixed feelings, pulled both ways, which is conflicted. Indifferent means not caring at all."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next in this sequence?\n\nAZ, CX, FU, JQ, ?",
+      "choices": [
+        "NL",
+        "OL",
+        "OK",
+        "PM",
+        "NM"
+      ],
+      "answer": 1,
+      "explanation": "First letters jump +2, +3, +4, +5: A C F J O. Second letters jump back 2, 3, 4, 5: Z X U Q L. So OL."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "In a code:\n\n• \"red apple pie\" is written \"lo ma ki\"\n• \"green apple tree\" is written \"su ki ra\"\n• \"red tree house\" is written \"ra pa lo\"\n\nThe code words are not always in the same order as the real words. What is the code for **pie**?",
+      "choices": [
+        "lo",
+        "ki",
+        "ma",
+        "pa",
+        "su"
+      ],
+      "answer": 2,
+      "explanation": "\"apple\" is in the first two, so it is ki. \"red\" is in the first and third, so it is lo. That leaves ma for pie."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "verb.hidden-words",
+      "prompt": "Take **one letter** out of the first word and put it anywhere in the second word, so that both make new English words. The other letters stay in order.\n\n**SWORD     HOE**\n\nWhich letter moves?",
+      "choices": [
+        "W",
+        "S",
+        "O",
+        "R",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Taking S out of SWORD leaves WORD, and adding it to HOE makes HOSE (or SHOE). No other letter works."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word can mean both \"to protest against something\" and \"a thing you can see and touch\"?",
+      "choices": [
+        "refuse",
+        "matter",
+        "article",
+        "object",
+        "subject"
+      ],
+      "answer": 3,
+      "explanation": "To object is to protest; an object is a thing. Refuse means \"say no\" or \"rubbish\", but not a thing in general."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "verb.codes",
+      "prompt": "In a code, each letter is swapped with the letter the same distance from the other end of the alphabet (A↔Z, B↔Y, C↔X, and so on).\n\nThe code word is **VMRTNZ**. What is the real word?",
+      "choices": [
+        "ENGINE",
+        "ENZYME",
+        "ENIGMA",
+        "EMBLEM"
+      ],
+      "answer": 2,
+      "explanation": "V↔E, M↔N, R↔I, T↔G, N↔M, Z↔A, which spells ENIGMA. (Each pair of letters adds to 27 in alphabet positions.)"
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "verb.odd-one-out",
+      "prompt": "Which word is the **odd one out**?",
+      "choices": [
+        "listen",
+        "silent",
+        "enlist",
+        "lintel",
+        "tinsel"
+      ],
+      "answer": 3,
+      "explanation": "listen, silent, enlist and tinsel use exactly the same six letters (anagrams). Lintel has two Ls and no S."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "verb.meanings",
+      "prompt": "Which word is most nearly **opposite** in meaning to [[ephemeral]]?",
+      "choices": [
+        "fleeting",
+        "ethereal",
+        "fragile",
+        "enduring",
+        "invisible"
+      ],
+      "answer": 3,
+      "explanation": "Ephemeral means lasting only a very short time. Enduring means lasting a long time; fleeting means the same as ephemeral."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "verb.sequences",
+      "prompt": "What comes next in this sequence?\n\nZ, B, X, E, V, H, ?",
+      "choices": [
+        "K",
+        "T",
+        "S",
+        "U",
+        "J"
+      ],
+      "answer": 1,
+      "explanation": "Two sequences take turns: Z, X, V (back 2 each time) and B, E, H (forward 3). The next letter belongs to the first sequence: V back 2 is T. K would come after that."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Amir, Bella, Chen and Dana ran a race. There were no ties.\n\n• Amir finished after Chen.\n• Bella finished after Dana, but not directly after her.\n• Chen did not finish first.\n\nWhich statement **must** be true?",
+      "choices": [
+        "Amir finished last.",
+        "Bella finished third.",
+        "Chen finished third.",
+        "Dana finished first.",
+        "Bella finished last."
+      ],
+      "answer": 3,
+      "explanation": "Only two orders fit: Dana, Chen, Amir, Bella or Dana, Chen, Bella, Amir. Dana is first in both; the other statements are not always true."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "verb.analogies",
+      "prompt": "**Prologue** is to **epilogue** as **overture** is to …",
+      "choices": [
+        "aria",
+        "prelude",
+        "interval",
+        "finale",
+        "symphony"
+      ],
+      "answer": 3,
+      "explanation": "A prologue opens a book and an epilogue closes it. An overture opens a musical work and the finale closes it. A prelude is another opening piece, and an aria is a song within an opera, not its ending."
+    },
+    {
+      "id": "q25",
+      "type": "mc",
+      "skill": "verb.logic",
+      "prompt": "Ava, Ben and Cara each own one pet: a dog, a cat or a rabbit (one each). **Exactly one** of these statements is true:\n\n1. Ava owns the dog.\n2. Ben does not own the dog.\n3. Cara does not own the rabbit.\n\nWho owns the cat?",
+      "choices": [
+        "Ava",
+        "Ben",
+        "Cara",
+        "It cannot be worked out"
+      ],
+      "answer": 2,
+      "explanation": "If 1 were true, 2 would be true too, so Ava does not own the dog. If 2 were true, someone other than Ben owns the dog, so Cara does, and then 3 is also true. So 2 is false: Ben owns the dog. Then 3 must be the true one, so Cara has the cat (and Ava the rabbit)."
+    }
+  ]
+}
