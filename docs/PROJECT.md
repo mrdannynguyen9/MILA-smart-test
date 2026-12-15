@@ -140,6 +140,8 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-16** Practice area with topic tiles (first: Money, Putting numbers in order): visual
   lessons + practice sets. Markdown result reports for Claude. This file + CLAUDE.md created.
 
+- **2026-12-16** Full Tests program: no "Tomorrow: <subject>" line after finishing (`hideTomorrow`).
+
 ## 7. Open items / next steps
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
   run out (parent banner warns). Write more practice exams (e02…) over time.

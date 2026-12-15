@@ -132,7 +132,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
         <Link className="big-btn" to={`/review/${a.id}`}>
           {state.doneTest.kind === 'quiz' ? 'Look at my answers' : waiting ? 'See my writing' : 'See my marks'}
         </Link>
-        {state.next && <p className="muted">Tomorrow: {sectionOf(programId, state.next.section)?.name}</p>}
+        {state.next && !p.hideTomorrow && <p className="muted">Tomorrow: {sectionOf(programId, state.next.section)?.name}</p>}
       </div>
     )
   }

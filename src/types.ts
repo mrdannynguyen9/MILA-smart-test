@@ -53,6 +53,8 @@ export interface Program {
    * whenever). Shown as an optional card on the Today screen, never as today's task.
    */
   onDemand?: boolean
+  /** Don't show "Tomorrow: <subject>" on the Today card once today's test is done. */
+  hideTomorrow?: boolean
   /**
    * Practice by topic: each section is a topic tile with a lesson (lessons/<sectionId>.json) and
    * practice sets (tests with that section) that can be redone any number of times.
