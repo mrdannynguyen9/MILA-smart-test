@@ -8,6 +8,7 @@ import { Review } from './pages/Review'
 import { AllTests } from './pages/AllTests'
 import { ParentArea } from './pages/parent/ParentArea'
 import { WhoIsIt } from './pages/WhoIsIt'
+import { LessonView, PracticeHome, PracticeTopic } from './pages/Practice'
 
 export default function App() {
   const { ready, child, children, settings, deviceRole } = useAppData()
@@ -27,6 +28,9 @@ export default function App() {
         <Route path="/review/:attemptId" element={<Review />} />
         <Route path="/tests" element={<AllTests />} />
         <Route path="/who" element={<WhoIsIt />} />
+        <Route path="/practice" element={<PracticeHome />} />
+        <Route path="/practice/:programId/:topicId" element={<PracticeTopic />} />
+        <Route path="/learn/:programId/:topicId" element={<LessonView />} />
         <Route path="/parent/*" element={<ParentArea />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

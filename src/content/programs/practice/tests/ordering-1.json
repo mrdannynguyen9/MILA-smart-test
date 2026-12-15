@@ -1,0 +1,173 @@
+{
+  "id": "ordering-1",
+  "programId": "practice",
+  "order": 4,
+  "section": "ordering",
+  "kind": "quiz",
+  "title": "Putting Numbers in Order · Practice 1",
+  "blurb": "Two- and three-digit numbers. Read each instruction: smallest first, or largest first?",
+  "timeLimitMin": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which number is the **largest**?",
+      "choices": [
+        "57",
+        "49",
+        "75",
+        "70"
+      ],
+      "answer": 2,
+      "explanation": "They all have 2 digits, so look at the tens first. 75 and 70 have 7 tens, the most. Then the ones: 5 is more than 0, so **75** is largest."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "order.smallest-largest",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "14",
+        "41",
+        "52",
+        "83"
+      ],
+      "explanation": "Look at the tens digits: 1, 4, 5, 8. Smallest tens first: 14, 41, 52, 83."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which number is the **smallest**?",
+      "choices": [
+        "38",
+        "83",
+        "30",
+        "33"
+      ],
+      "answer": 2,
+      "explanation": "83 has 8 tens, so it is big. 38, 30 and 33 all have 3 tens, so look at the ones: 0 is the smallest. **30** is smallest."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "order.largest-smallest",
+      "prompt": "Put these numbers in order from **largest** to **smallest**.",
+      "items": [
+        "96",
+        "69",
+        "66",
+        "19"
+      ],
+      "explanation": "Largest first! Tens: 9, 6, 6, 1. 69 and 66 both have 6 tens, and 9 ones is more than 6 ones, so 69 comes before 66."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which sign goes in the box?\n\n**47 ☐ 74**",
+      "choices": [
+        "<",
+        ">",
+        "="
+      ],
+      "answer": 0,
+      "explanation": "47 has 4 tens and 74 has 7 tens, so 47 is smaller. The open mouth faces the bigger number: 47 < 74."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "order.number-line",
+      "prompt": "Which letter shows **70** on the number line?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "Count along the big marks by tens: 0, 10, 20 … D is on the mark for 70. (C is 55, halfway between 50 and 60.)",
+      "image": "<svg viewBox='0 0 600 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='575' y2='90' stroke='#1F2A44' stroke-width='3'/><polygon points='582,90 572,83.75 572,96.25' fill='#1F2A44'/><polygon points='18,90 28,83.75 28,96.25' fill='#1F2A44'/><line x1='40' y1='78' x2='40' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='40' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>0</text><line x1='66' y1='83' x2='66' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='92' y1='78' x2='92' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='92' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>10</text><line x1='118' y1='83' x2='118' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='144' y1='78' x2='144' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='144' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>20</text><line x1='170' y1='83' x2='170' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='196' y1='78' x2='196' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='196' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>30</text><line x1='222' y1='83' x2='222' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='78' x2='248' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='248' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>40</text><line x1='274' y1='83' x2='274' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='300' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>50</text><line x1='326' y1='83' x2='326' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='352' y1='78' x2='352' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='352' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>60</text><line x1='378' y1='83' x2='378' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='404' y1='78' x2='404' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='430' y1='83' x2='430' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='456' y1='78' x2='456' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='456' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>80</text><line x1='482' y1='83' x2='482' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='508' y1='78' x2='508' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='508' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>90</text><line x1='534' y1='83' x2='534' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='560' y1='78' x2='560' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='560' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>100</text><circle cx='118' cy='90' r='8' fill='#D64545'/><text x='118' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>A</text><circle cx='248' cy='90' r='8' fill='#D64545'/><text x='248' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>B</text><circle cx='326' cy='90' r='8' fill='#D64545'/><text x='326' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>C</text><circle cx='404' cy='90' r='8' fill='#D64545'/><text x='404' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>D</text></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "order.number-line",
+      "prompt": "What number comes **between** 69 and 71?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Count on from 69: 69, **70**, 71."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "order.place-value",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "125",
+        "152",
+        "215",
+        "251"
+      ],
+      "explanation": "Hundreds first: 125 and 152 have 1 hundred, 215 and 251 have 2. Then the tens: 125 (2 tens) before 152 (5 tens), and 215 (1 ten) before 251 (5 tens)."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "order.smallest-largest",
+      "prompt": "Which list is in order from **smallest** to **largest**?",
+      "choices": [
+        "34, 43, 304, 340",
+        "43, 34, 304, 340",
+        "34, 43, 340, 304",
+        "304, 340, 34, 43"
+      ],
+      "answer": 0,
+      "explanation": "2-digit numbers come before 3-digit numbers. 34 < 43, and 304 < 340 (0 tens is less than 4 tens). So 34, 43, 304, 340."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "order.place-value",
+      "prompt": "Sam says 99 is bigger than 100 because 9 is bigger than 1. Is he right?",
+      "choices": [
+        "Yes, because 9 is bigger than 1",
+        "No, 100 has more digits, so it is bigger",
+        "Yes, because 99 has two 9s",
+        "No, they are the same size"
+      ],
+      "answer": 1,
+      "explanation": "100 has 3 digits (1 hundred). 99 has only 2 digits. More digits means bigger, so 100 > 99."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "order.problems",
+      "prompt": "Four children counted their stickers. Ava has 46, Ben has 64, Cara has 40 and Dev has 60. Put the numbers in order from **smallest** to **largest**.",
+      "items": [
+        "40",
+        "46",
+        "60",
+        "64"
+      ],
+      "explanation": "Tens first: 40 and 46 have 4 tens, 60 and 64 have 6 tens. Then the ones: 40 before 46, and 60 before 64."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "order.problems",
+      "prompt": "Mia read 132 pages, Josh read 123 pages, Kai read 213 pages and Lily read 231 pages. Who read the **most** pages?",
+      "choices": [
+        "Mia",
+        "Josh",
+        "Kai",
+        "Lily"
+      ],
+      "answer": 3,
+      "explanation": "Hundreds first: Kai and Lily have 2 hundreds. Then tens: 231 has 3 tens and 213 has 1 ten. **Lily** read the most."
+    }
+  ]
+}

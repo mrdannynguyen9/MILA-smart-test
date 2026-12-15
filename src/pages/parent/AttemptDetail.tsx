@@ -5,10 +5,11 @@ import { content, dayLabel } from '../../content'
 import { QuizResults, WritingResults, rubricFor } from '../../components/Results'
 import type { Attempt, WritingMarking, WritingTest } from '../../types'
 import { fmtDate } from '../../logic/util'
+import { attemptReport, downloadReport } from '../../logic/report'
 
 export function AttemptDetail() {
   const { attemptId } = useParams()
-  const { attempts } = useReadyData()
+  const { attempts, child } = useReadyData()
   const a = attempts.find((x) => x.id === attemptId)
   const test = a && content.getTest(a.programId, a.testId)
   if (!a || !test) return <Navigate to="/parent/tests" replace />
@@ -19,6 +20,11 @@ export function AttemptDetail() {
         {dayLabel(test)}: {test.title}
       </h2>
       {a.finishedAt && <p className="muted">Finished {fmtDate(a.finishedAt)}</p>}
+      {a.status !== 'in-progress' && (
+        <button className="mini-btn" onClick={() => downloadReport(attemptReport(child, a), `${child.name}-${test.id}`)}>
+          ⬇️ Report for Claude
+        </button>
+      )}
       {test.kind === 'quiz' ? (
         <QuizResults test={test} attempt={a} parent />
       ) : (

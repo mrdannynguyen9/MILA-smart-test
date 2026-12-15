@@ -129,6 +129,35 @@ function checkTest(file, program) {
   return t
 }
 
+function checkLesson(file, program) {
+  const where = `${program.id}/lessons/${basename(file)}`
+  let l
+  try {
+    l = JSON.parse(readFileSync(file, 'utf8'))
+  } catch (e) {
+    return err(where, `invalid JSON: ${e.message}`)
+  }
+  if (l.id !== basename(file, '.json')) err(where, 'id must match filename')
+  if (l.programId !== program.id) err(where, `programId must be "${program.id}"`)
+  if (!program.sections.some((s) => s.id === l.id)) err(where, `no topic (section) "${l.id}" in program`)
+  if (!isStr(l.title)) err(where, 'missing title')
+  if (!Array.isArray(l.slides) || !l.slides.length) return err(where, 'slides must be non-empty')
+  l.slides.forEach((sl, i) => {
+    const w = `${where} slide ${i + 1}`
+    if (!isStr(sl.title) || !isStr(sl.body)) err(w, 'needs title and body')
+    if (sl.image) checkSvg(w, sl.image)
+    const q = sl.check
+    if (!q) return
+    if (!QTYPES.includes(q.type)) return err(w, `check: unknown type "${q.type}"`)
+    if (!(q.skill in program.skills)) err(w, `check: unknown skill "${q.skill}"`)
+    if (!isStr(q.prompt) || !isStr(q.explanation)) err(w, 'check: needs prompt and explanation')
+    if (q.image) checkSvg(w, q.image)
+    if (q.type === 'mc' && (!Array.isArray(q.choices) || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.choices.length)) err(w, 'check: bad mc answer')
+    if (q.type === 'input' && (!Array.isArray(q.answer) || !q.answer.every(isStr))) err(w, 'check: input answer must be strings')
+    if (q.type === 'order' && (!Array.isArray(q.items) || q.items.length < 3)) err(w, 'check: order needs 3+ items')
+  })
+}
+
 const only = process.argv.slice(2)
 let count = 0
 const all = [] // every test in every program, for the duplicate check
@@ -138,6 +167,8 @@ for (const pid of readdirSync(root)) {
   if (!existsSync(pfile)) continue
   const program = JSON.parse(readFileSync(pfile, 'utf8'))
   if (program.id !== pid) err(pid, 'program.id must match folder name')
+  const ldir = join(root, pid, 'lessons')
+  if (existsSync(ldir)) for (const f of readdirSync(ldir).filter((f) => f.endsWith('.json'))) checkLesson(join(ldir, f), program)
   const tdir = join(root, pid, 'tests')
   if (!existsSync(tdir)) continue
   const orders = new Map()

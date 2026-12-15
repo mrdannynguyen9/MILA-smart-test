@@ -1,0 +1,48 @@
+{
+  "id": "practice",
+  "title": "Practice",
+  "shortTitle": "Practice",
+  "description": "Topics to work on when something is tricky: a short visual lesson, then practice questions on just that topic, as many times as needed. Always available.",
+  "onDemand": true,
+  "topics": true,
+  "ongoing": true,
+  "sections": [
+    {
+      "id": "money",
+      "name": "Money",
+      "icon": "💰",
+      "color": "#B7791F",
+      "readAloud": true,
+      "relatedSkills": [
+        "num.money",
+        "math.money"
+      ]
+    },
+    {
+      "id": "ordering",
+      "name": "Putting Numbers in Order",
+      "icon": "🔢",
+      "color": "#3B6FF0",
+      "readAloud": true,
+      "relatedSkills": [
+        "num.place-value",
+        "math.number",
+        "quant.series"
+      ]
+    }
+  ],
+  "skills": {
+    "money.coins": "Knowing coins and notes",
+    "money.count": "Counting money",
+    "money.make": "Making an amount",
+    "money.compare": "Comparing amounts",
+    "money.change": "Working out change",
+    "money.problems": "Money word problems",
+    "order.compare": "Comparing two numbers",
+    "order.smallest-largest": "Smallest to largest",
+    "order.largest-smallest": "Largest to smallest",
+    "order.place-value": "Using place value to order",
+    "order.number-line": "Numbers on a number line",
+    "order.problems": "Ordering in real life"
+  }
+}

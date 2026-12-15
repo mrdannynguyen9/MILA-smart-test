@@ -129,6 +129,8 @@ export function canStart(programId: string, testId: string, attempts: Attempt[],
   if (inProgressAttempt(attempts, programId, testId)) return true
   if (test.bonus) return !mainAttempt(attempts, programId, testId)
   if (settings.retakesAllowed.includes(testKey(programId, testId))) return true
+  // Practice topics can be redone as often as the child likes.
+  if (content.programById[programId]?.topics) return !(child && startsOn(child, programId))
   if (content.programById[programId]?.onDemand) return !(child && startsOn(child, programId)) && !mainAttempt(attempts, programId, testId)
   const s = todayFor(programId, attempts, settings, child)
   return s.kind === 'ready' && s.test.id === testId

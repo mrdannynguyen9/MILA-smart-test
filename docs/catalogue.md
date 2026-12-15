@@ -224,6 +224,29 @@ bedroom, believe, benches, berries, blew, boat, brain, campfire, castle, cheerfu
 
 day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Grammar Full Test 1 · day04 The Strange Footprints · day05 Numeracy Full Test 2 · day06 Reading Full Test 2 · day07 Spelling & Grammar Full Test 2 · day08 Kids Should Choose Dinner · day09 Numeracy Full Test 3 · day10 Reading Full Test 3 · day11 Spelling & Grammar Full Test 3 · day12 The Box on the Doorstep · day13 Numeracy Full Test 4 · day14 Reading Full Test 4 · day15 Spelling & Grammar Full Test 4 · day16 Playtime Should Be Longer · day17 Numeracy Full Test 5 · day18 Reading Full Test 5 · day19 Spelling & Grammar Full Test 5 · day20 The Wish That Went Wrong
 
+## Practice (`practice`)
+
+6 tests, 72 questions. Ongoing: add blocks over time.
+
+### Questions per skill (lowest first)
+
+- Comparing amounts (`money.compare`): 4
+- Largest to smallest (`order.largest-smallest`): 4
+- Making an amount (`money.make`): 5
+- Working out change (`money.change`): 5
+- Money word problems (`money.problems`): 5
+- Ordering in real life (`order.problems`): 5
+- Smallest to largest (`order.smallest-largest`): 6
+- Comparing two numbers (`order.compare`): 7
+- Using place value to order (`order.place-value`): 7
+- Numbers on a number line (`order.number-line`): 7
+- Knowing coins and notes (`money.coins`): 8
+- Counting money (`money.count`): 9
+
+### Tests
+
+money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3
+
 ## Selective Entry High School (`vic-selective`)
 
 41 tests, 464 questions. Ongoing: add blocks over time.

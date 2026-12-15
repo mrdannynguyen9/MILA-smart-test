@@ -12,6 +12,8 @@ export interface Section {
   color: string // hex, used for cards and charts
   /** Show a 🔊 button that reads question prompts aloud. */
   readAloud?: boolean
+  /** Practice topics: skills in other programs this topic helps with (marks the tile "good to practise" when weak). */
+  relatedSkills?: string[]
 }
 
 export interface RubricCriterion {
@@ -51,6 +53,11 @@ export interface Program {
    * whenever). Shown as an optional card on the Today screen, never as today's task.
    */
   onDemand?: boolean
+  /**
+   * Practice by topic: each section is a topic tile with a lesson (lessons/<sectionId>.json) and
+   * practice sets (tests with that section) that can be redone any number of times.
+   */
+  topics?: boolean
   /** Checkpoint tests (tests with `checkpoint: true`) are due this many days after the last one. */
   checkpointEveryDays?: number
   /** Skill id prefix → section id, to split mixed (checkpoint) results by section, e.g. "math" → "maths". */
@@ -191,6 +198,23 @@ export interface WritingTest extends TestBase {
 
 export type Test = QuizTest | WritingTest
 
+/** A short visual lesson for a practice topic: a few slides, some with a quick check. */
+export interface Lesson {
+  id: string // = the topic (section) id, e.g. "money"
+  programId: string
+  title: string // e.g. "Learn: Money"
+  slides: LessonSlide[]
+}
+
+export interface LessonSlide {
+  title: string
+  /** Short and visual: 1–3 sentences. RichText, paragraphs separated by blank lines. */
+  body: RichText
+  image?: string // inline SVG
+  /** Optional quick check with instant feedback (not scored). */
+  check?: Question
+}
+
 // ─────────────────────────────────────────────────────────────
 // Results
 // ─────────────────────────────────────────────────────────────
@@ -246,6 +270,8 @@ export interface Child {
   activePrograms: string[]
   /** This child's own test settings (missing on profiles made before v2: use defaults). */
   prefs?: ChildPrefs
+  /** "programId/lessonId" of practice lessons the child has finished. */
+  lessonsSeen?: string[]
   /** Date of birth, "YYYY-MM-DD": works out their school year (Victorian rules). */
   dob?: string
   /** Shift the worked-out school year, e.g. -1 if they repeated a year, +1 if they started early. */

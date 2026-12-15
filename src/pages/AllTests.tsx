@@ -17,7 +17,7 @@ export function AllTests() {
       </header>
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
-        if (!p || startsOn(child, pid)) return null
+        if (!p || p.topics || startsOn(child, pid)) return null
         return (
           <section key={pid}>
             <h2>{p.title}</h2>

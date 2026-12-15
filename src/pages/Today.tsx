@@ -18,7 +18,8 @@ export function Today() {
   const programs = child.activePrograms.map((id) => content.programById[id]).filter((p) => p && !startsOn(child, p.id))
   // Daily programs get today's task; on-demand ones (practice exams) are an optional card underneath.
   const daily = programs.filter((p) => !p.onDemand)
-  const optional = programs.filter((p) => p.onDemand)
+  const optional = programs.filter((p) => p.onDemand && !p.topics)
+  const hasPractice = programs.some((p) => p.topics)
 
   // Bonus practice and retakes the parent allowed — shown under today's task.
   const extras: { test: Test; label: string }[] = []
@@ -56,6 +57,16 @@ export function Today() {
       {extras.map(({ test, label }) => (
         <ExtraCard key={test.programId + test.id} test={test} label={label} />
       ))}
+
+      {hasPractice && (
+        <Link to="/practice" className="ondemand-card practice-card">
+          <div>
+            <strong>🧩 Practice</strong>
+            <p className="muted">Learn and practise tricky topics, like money and ordering numbers.</p>
+          </div>
+          <span className="big-btn">Open ▶</span>
+        </Link>
+      )}
 
       {optional.map((p) => (
         <OnDemandCard key={p.id} programId={p.id} />

@@ -42,6 +42,7 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
     for (const pid of child.activePrograms) {
       const program = content.programById[pid]
       if (!program?.ongoing) continue
+      if (program.topics) continue
       if (program.onDemand) {
         // Papers to try whenever: only worth a reminder once every one has been tried.
         const untried = dailyTests(pid).filter((t) => !mainAttempt(attempts, pid, t.id)).length

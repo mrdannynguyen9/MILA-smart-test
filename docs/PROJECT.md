@@ -1,0 +1,156 @@
+# SmartTest: project notes
+
+The single place that explains what SmartTest is, what has been decided and how it is built,
+so work can continue in a new conversation, on another machine or another account.
+**Keep it up to date: add to the decision log whenever something is decided or built.**
+
+Related docs: [`content-guide.md`](content-guide.md) (how tests are written and checked) and
+[`catalogue.md`](catalogue.md) (generated list of all content already written).
+
+---
+
+## 1. What it is
+
+An iPad web app (installable PWA) for a family's two children to practise for tests, one short
+session a day, with a parent area for progress, marking and settings.
+
+- **Users:** two children (the elder is in Year 2 in 2026, Year 3 in 2027) in Victoria,
+  Australia, and their parent. Each child may have their own iPad, or share one.
+- **Goal:** daily practice toward real tests: Year 3 NAPLAN (March 2027) first, then the
+  Victorian Selective Entry High School exam (June of Year 8), and more tests over the years
+  (NAPLAN Years 5/7/9, scholarships…). It is a long-term **test-practice platform**.
+- **Principle:** open the app → today's task is obvious → start. No hunting around.
+
+## 2. Where things live
+
+| What | Where |
+|---|---|
+| Code | GitHub `mrdannynguyen9/MILA-smart-test`, branch `main` |
+| Live app | `https://mila-smart-test.vercel.app` (Vercel, builds from `main`) and `https://smarttest-naplan.web.app` (Firebase Hosting, `npm run deploy`) |
+| Data | Firebase project `smarttest-naplan` (Spark, free plan): Google sign-in + Firestore (Melbourne region) |
+| Local folder | `Desktop/Code Playground/SmartTest` on the original PC |
+
+Git commits in this repo use the repo-local identity configured in `.git/config` (not the global one).
+Firebase CLI: `npx firebase-tools …` with `--project smarttest-naplan`; log in with
+`npx firebase-tools login --no-localhost` and open the link in the family's personal browser.
+
+## 3. Tech
+
+React 19 + Vite + TypeScript, react-router. No backend code: content is JSON bundled into the
+app; results are stored in Firestore under `families/{uid}` (uid = the family's Google account).
+
+```
+src/
+  content/programs/<program>/program.json   program: sections, skills, rubric, target date, stages…
+  content/programs/<program>/tests/*.json    tests (one file each)
+  content/programs/<program>/lessons/*.json  practice-topic lessons
+  content/test-calendar.json                 real test dates by school year (edit if rules change)
+  content/index.ts                           loads all of the above
+  data/store.ts, AppData.tsx                 Store interface, LocalStore (IndexedDB), app state
+  firebase/                                  config, CloudRoot (sign-in), FirebaseStore (Firestore, live sync)
+  logic/                                     schedule, plan (school years), alerts, grade, stats, report, backup…
+  pages/                                     Today, DoTest/QuizPlayer/WritingPlayer, Review, AllTests,
+                                             Practice (topics + lessons), WhoIsIt, Setup, parent/*
+scripts/check-content.mjs (+duplicates.mjs)  validates all content; fails copies of old questions
+scripts/catalogue.mjs                        writes docs/catalogue.md
+```
+
+Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on device) ·
+`npm run check-content` · `npm run catalogue` · `npm run build` · `npm run deploy` (Firebase Hosting).
+
+## 4. How it works
+
+### Children, devices, sign-in
+- One Google sign-in per family (the parent's account); kids don't have accounts. Sign in once per device.
+- Each child: name, avatar, **date of birth** → Victorian school year (Prep in the year they turn 5
+  if born by 30 April; parent can shift ±1 year), programs, start date per program, prefs
+  (pause, timer, countdown, early unlocks, retakes), lessons seen.
+- **This device**: a child's iPad (opens to that child), **shared by the kids** (asks "Who's doing
+  a test?" on open and after a 20-minute break) or a parent's device (opens the parent area, no PIN).
+- Parent area is behind a 4-digit family PIN; top shows the signed-in account (email partly hidden),
+  a child switcher and reminders.
+
+### Programs (all in `src/content/programs`)
+| Program | Type | What |
+|---|---|---|
+| `naplan-y3` | daily | 65 days up to Year 3 NAPLAN: practice days, a full test weekly from day 22, writing weekly |
+| `naplan-y3-full` | daily | 20 full-length tests (Numeracy, Reading, Spelling & Grammar, Writing in turn); for the last weeks |
+| `vic-selective` | daily, multi-year | Selective Entry training from April of Year 3; stages by school year; monthly checkpoint tests |
+| `vic-selective-exams` | on-demand | Full practice papers at real exam level, in parts; try any time |
+| `practice` | topics | Topic tiles (Money, Ordering numbers…): a visual lesson + practice sets, redo any time |
+
+- **Daily**: one test per program per day; the next opens the day after the previous is finished
+  (parent can unlock early). Today screen shows only today's task.
+- **Multi-year (stages)**: tests have a `stage`; a stage's tests open when the child reaches that
+  school year. Content is written in blocks; the parent banner warns 3 weeks before it runs out.
+- **Checkpoints**: every 28 days a mixed, timed checkpoint test replaces that day's session;
+  parent sees a checkpoint history with per-section scores.
+- **On-demand**: always open, optional card under the day's tasks.
+- **Topics**: `/practice` → tile → Learn (slides with pictures and quick checks) + Practise sets
+  (unlimited retries, best score kept). Tiles are marked "Good to practise" when related skills are weak.
+
+### Tests and results
+- Question types: mc, multi, input, tapword, order, spell (read aloud), with SVG pictures.
+- Timer counts only while the question is on screen; leaving or a flat battery doesn't lose time
+  or progress; "Stop for now" saves. No pause button (decision: follow real test conditions).
+- Review shows every question with answer, right answer, a short "why", time, skill.
+- **Writing** is done on paper. The parent photographs it, sends it to Claude with the copied
+  "marking request", and pastes Claude's reply into the parent marking form (no photo upload).
+- **Reports for Claude**: parent can download a Markdown report of one test or all results for a
+  period (Overview → "Results report for Claude"). Send the file to Claude to analyse.
+- **Backups**: Settings → Download / Restore backup (JSON of all children and results); reminder every 3 months.
+
+### Parent area
+Overview (plan, countdown to the real test, checkpoints, weak skills, calendar, charts, report download),
+Skills, Tests (preview any test, allow retakes, results), Settings (child, DOB, programs + start
+dates, device, PIN, backup, countdown toggle).
+
+## 5. Content rules (summary; full detail in content-guide.md)
+- Write everything from scratch; Australian English, money, metric.
+- Every block is written by helper agents and **checked by independent reviewers** who solve every
+  question before looking at the key; pictures are rendered and looked at.
+- `npm run check-content` must pass: it fails exact copies of any earlier question (all programs),
+  warns on near copies, reused passages/spelling words, and right answers bunched on one letter.
+- Never rename/delete used test ids; don't rewrite used questions (old reviews would change).
+- Year 3 maths: times tables 2, 3, 4, 5, 10 only.
+
+## 6. Decision log
+- **2026-12-14** React+Vite+TS app; one test a day; all tests visible but only the current one open,
+  next opens the following day; parent can unlock early. Writing on paper, marked by Claude.
+  Built for more programs later. Review page with answers, short explanations, points, time.
+- **2026-12-14** Added `naplan-y3-full` (20 full tests in sequence). Calendar legend in parent overview.
+- **2026-12-15** Firebase: project `smarttest-naplan` on the free Spark plan; no photo uploads (parent
+  enters marks, pasting Claude's reply). Two kids: per-child settings, child switcher, live sync,
+  separate iPads or a shared iPad. Repo on GitHub; Vercel deployment with sign-in via the app's own
+  domain (`/__/auth` proxy in vercel.json). New app icon; centred sign-in.
+- **2026-12-15** No pause button: tests follow real conditions (time is lost if the child walks away
+  with the test on screen; the clock stops only when the app is left or the iPad is off).
+- **2026-12-15** Multi-year platform: DOB → school year; programs with target dates, start dates,
+  stages, ongoing content blocks, parent reminders; never-repeat checks and content catalogue;
+  test calendar for rule changes; backups; checkpoints every 28 days.
+- **2026-12-15** Selective plan compressed: learning finishes by end of Year 6 (Years 5–6 teach
+  Year 7–8 maths early); Year 7 = timed sections daily + monthly full exam; Year 8 to June =
+  practice exams only. Separate on-demand Selective Practice Exams program.
+- **2026-12-15** NAPLAN Year 3 extended to 65 days (practice right up to the test, then the Full
+  Tests in the last weeks). Today tile shows the date and (optional, off by default) a countdown to
+  the "Year 3 NAPLAN test", assumed ~10 March 2027 until ACARA publishes dates.
+  Answer positions rebalanced and now checked automatically.
+- **2026-12-15** 20–25 minutes a day is kept for practice sessions (full tests build 45-minute
+  stamina). "One more?" extra-practice button deferred.
+- **2026-12-16** Practice area with topic tiles (first: Money, Putting numbers in order): visual
+  lessons + practice sets. Markdown result reports for Claude. This file + CLAUDE.md created.
+
+## 7. Open items / next steps
+- Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
+  run out (parent banner warns). Write more practice exams (e02…) over time.
+- Programs still to create when due (banner reminds): NAPLAN Year 5 (March 2029 for the elder child).
+- Update the Year 3 NAPLAN date in `naplan-y3*/program.json` and `test-calendar.json` when published.
+- Add more practice topics as weak areas show up in reports (e.g. time, fractions).
+- Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
+
+## 8. How to continue in a new conversation
+1. Open the repo folder and tell Claude: "Read docs/PROJECT.md and docs/content-guide.md".
+2. Before writing content: `npm run catalogue`, follow the content guide, use writers + reviewers,
+   `npm run check-content` must pass.
+3. After changes: `npm run build`, commit (repo-local identity), push to `main` (Vercel deploys),
+   `npm run deploy` for the Firebase copy. Add a line to the decision log above.

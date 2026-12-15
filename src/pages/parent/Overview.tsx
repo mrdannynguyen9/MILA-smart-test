@@ -7,6 +7,7 @@ import { checkpointStatus, dailyTests, isFinished, mainAttempt, streak, todayFor
 import { sectionTrend, skillStats } from '../../logic/stats'
 import { addDays, dayKey, fmtDate, testKey } from '../../logic/util'
 import { TrendChart } from '../../components/TrendChart'
+import { downloadReport, resultsReport } from '../../logic/report'
 import { fmtDay, fmtMonthYear, targetDate, timeUntil, yearLevelOn, yearName } from '../../logic/plan'
 import type { TodayState } from '../../logic/schedule'
 
@@ -14,6 +15,7 @@ export function Overview() {
   const { child, attempts, settings, saveSettings } = useReadyData()
   return (
     <div className="parent-body">
+      <ReportBar />
       {!child.dob && (
         <div className="info-box next-box">
           <strong>Add {child.name}'s date of birth</strong> in{' '}
@@ -223,7 +225,11 @@ function PlanBox({ program, child, state, remaining }: { program: Program; child
         {state.opensOn ? ` and open in ${fmtMonthYear(state.opensOn)}` : ''}.
       </>,
     )
-  if (program.onDemand && state.kind === 'on-demand') {
+  if (program.topics) {
+    lines.push(<>🧩 {program.sections.length} topics, each with a short lesson and practice sets that can be redone. {child.name} opens them from the Practice button on the Today screen.</>)
+    const seen = child.lessonsSeen?.filter((k) => k.startsWith(`${program.id}/`)).length ?? 0
+    lines.push(<>📘 Lessons finished: {seen} of {program.sections.length}.</>)
+  } else if (program.onDemand && state.kind === 'on-demand') {
     lines.push(<>🎯 Optional papers at the real exam level: {child.name} can try them any time from the Today screen or All tests.</>)
     if (!remaining) lines.push(<span className="warn">⚠️ {child.name} has tried every paper written so far. Ask Claude to write the next practice exam.</span>)
   } else if (program.ongoing && state.kind !== 'not-started' && state.kind !== 'wait-year') {
@@ -296,6 +302,29 @@ function CheckpointBox({ program, child, attempts }: { program: Program; child: 
       {status?.test && !status.resume && <p className="muted">Next checkpoint: <strong>due now</strong> (it's on {child.name}'s Today screen).</p>}
       {status?.resume && <p className="muted">{child.name} has started a checkpoint test.</p>}
       {!status?.test && status?.dueAt && <p className="muted">Next checkpoint: due {fmtDay(new Date(status.dueAt))}.</p>}
+    </div>
+  )
+}
+
+/** Download all of this child's results as one file to send to Claude. */
+function ReportBar() {
+  const { child, attempts } = useReadyData()
+  const [days, setDays] = useState(30)
+  return (
+    <div className="report-bar">
+      <span>⬇️ Results report for Claude:</span>
+      <select value={days} onChange={(e) => setDays(Number(e.target.value))}>
+        <option value={7}>last 7 days</option>
+        <option value={30}>last 30 days</option>
+        <option value={90}>last 3 months</option>
+        <option value={0}>everything</option>
+      </select>
+      <button
+        className="mini-btn"
+        onClick={() => downloadReport(resultsReport(child, attempts, days ? Date.now() - days * 86400000 : 0), `${child.name}-results`)}
+      >
+        Download
+      </button>
     </div>
   )
 }

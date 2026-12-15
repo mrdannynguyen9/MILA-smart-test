@@ -1,0 +1,172 @@
+{
+  "id": "ordering-2",
+  "programId": "practice",
+  "order": 5,
+  "section": "ordering",
+  "kind": "quiz",
+  "title": "Putting Numbers in Order · Practice 2",
+  "blurb": "Three-digit numbers, zeros and number lines. Remember: the left digit is the boss!",
+  "timeLimitMin": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which number is **bigger**: 508 or 580?",
+      "choices": [
+        "508",
+        "580",
+        "They are the same"
+      ],
+      "answer": 1,
+      "explanation": "Both have 5 hundreds. Next look at the tens: 508 has 0 tens, 580 has 8 tens. So **580** is bigger."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "order.place-value",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "207",
+        "270",
+        "702",
+        "720"
+      ],
+      "explanation": "Hundreds first: 207 and 270 have 2 hundreds, 702 and 720 have 7. Then the tens: 207 comes before 270 (0 tens before 7 tens), and 702 comes before 720 (0 tens before 2 tens)."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "order.largest-smallest",
+      "prompt": "Put these numbers in order from **largest** to **smallest**.",
+      "items": [
+        "865",
+        "856",
+        "685",
+        "658"
+      ],
+      "explanation": "Largest first! 865 and 856 have 8 hundreds; 6 tens beats 5 tens, so 865 then 856. 685 and 658 have 6 hundreds; 8 tens beats 5 tens."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "order.place-value",
+      "prompt": "Which number is the **largest**?",
+      "choices": [
+        "998",
+        "1002",
+        "989",
+        "899"
+      ],
+      "answer": 1,
+      "explanation": "Count the digits first. **1002** has 4 digits and the others have only 3, so 1002 is the largest."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which one is **true**?",
+      "choices": [
+        "406 > 460",
+        "460 < 406",
+        "406 = 460",
+        "406 < 460"
+      ],
+      "answer": 3,
+      "explanation": "406 has 0 tens and 460 has 6 tens, so 406 is smaller. The open mouth faces the bigger number: **406 < 460**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "order.number-line",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "340"
+      ],
+      "explanation": "Each small mark is 10 more: 300, 310, 320 … Count along to the arrow: it points at **340**.",
+      "image": "<svg viewBox='0 0 600 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='575' y2='90' stroke='#1F2A44' stroke-width='3'/><polygon points='582,90 572,83.75 572,96.25' fill='#1F2A44'/><polygon points='18,90 28,83.75 28,96.25' fill='#1F2A44'/><line x1='40' y1='78' x2='40' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='40' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>300</text><line x1='92' y1='83' x2='92' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='144' y1='83' x2='144' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='196' y1='83' x2='196' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='83' x2='248' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='300' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>350</text><line x1='352' y1='83' x2='352' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='404' y1='83' x2='404' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='456' y1='83' x2='456' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='508' y1='83' x2='508' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='560' y1='78' x2='560' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='560' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>400</text><line x1='248' y1='35' x2='248' y2='76' stroke='#D64545' stroke-width='4'/><polygon points='248,86 239.875,73 256.125,73' fill='#D64545'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "order.number-line",
+      "prompt": "Which number is **bigger than** 597 but **smaller than** 599?",
+      "inputMode": "numeric",
+      "answer": [
+        "598"
+      ],
+      "explanation": "Count on from 597: 597, **598**, 599."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "order.largest-smallest",
+      "prompt": "Which list goes from **largest** to **smallest**?",
+      "choices": [
+        "406, 460, 604, 640",
+        "640, 460, 604, 406",
+        "640, 604, 460, 406",
+        "604, 640, 460, 406"
+      ],
+      "answer": 2,
+      "explanation": "Largest first. 640 and 604 have 6 hundreds; 4 tens beats 0 tens, so 640 then 604. Then 460 and 406 the same way."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "order.smallest-largest",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "89",
+        "98",
+        "809",
+        "890",
+        "908"
+      ],
+      "explanation": "2-digit numbers come first: 89 then 98. Then 3-digit: 809 and 890 have 8 hundreds (0 tens before 9 tens), and 908 has 9 hundreds."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Ella says 428 is bigger than 431 because 8 is bigger than 1. What is right?",
+      "choices": [
+        "431 is bigger, because 3 tens is more than 2 tens",
+        "Ella is right",
+        "They are the same size",
+        "You can’t tell"
+      ],
+      "answer": 0,
+      "explanation": "Ella looked at the last digit. Start on the left: both have 4 hundreds, then 431 has 3 tens and 428 has 2 tens. So 431 is bigger."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "order.number-line",
+      "prompt": "Which letter is closest to **590**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "The marks go up by 100. C is on 600, and 590 is just before 600. B is at 450 and D is at 850, much further away.",
+      "image": "<svg viewBox='0 0 600 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='575' y2='90' stroke='#1F2A44' stroke-width='3'/><polygon points='582,90 572,83.75 572,96.25' fill='#1F2A44'/><polygon points='18,90 28,83.75 28,96.25' fill='#1F2A44'/><line x1='40' y1='78' x2='40' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='40' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>0</text><line x1='66' y1='83' x2='66' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='92' y1='78' x2='92' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='92' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>100</text><line x1='118' y1='83' x2='118' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='144' y1='78' x2='144' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='144' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>200</text><line x1='170' y1='83' x2='170' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='196' y1='78' x2='196' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='196' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>300</text><line x1='222' y1='83' x2='222' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='78' x2='248' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='248' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>400</text><line x1='274' y1='83' x2='274' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='300' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>500</text><line x1='326' y1='83' x2='326' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='352' y1='78' x2='352' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='352' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>600</text><line x1='378' y1='83' x2='378' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='404' y1='78' x2='404' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='404' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>700</text><line x1='430' y1='83' x2='430' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='456' y1='78' x2='456' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='456' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>800</text><line x1='482' y1='83' x2='482' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='508' y1='78' x2='508' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='508' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>900</text><line x1='534' y1='83' x2='534' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='560' y1='78' x2='560' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='560' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>1000</text><circle cx='144' cy='90' r='8' fill='#D64545'/><text x='144' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>A</text><circle cx='274' cy='90' r='8' fill='#D64545'/><text x='274' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>B</text><circle cx='352' cy='90' r='8' fill='#D64545'/><text x='352' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>C</text><circle cx='482' cy='90' r='8' fill='#D64545'/><text x='482' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>D</text></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "order.problems",
+      "prompt": "Four teams played a game. Red scored 715, Blue scored 751, Green scored 571 and Gold scored 517. Put the scores in order from **largest** to **smallest**.",
+      "items": [
+        "751",
+        "715",
+        "571",
+        "517"
+      ],
+      "explanation": "Largest first! 751 and 715 have 7 hundreds (5 tens beats 1 ten). 571 and 517 have 5 hundreds (7 tens beats 1 ten)."
+    }
+  ]
+}

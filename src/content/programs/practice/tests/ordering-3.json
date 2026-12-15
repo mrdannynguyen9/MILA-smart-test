@@ -1,0 +1,174 @@
+{
+  "id": "ordering-3",
+  "programId": "practice",
+  "order": 6,
+  "section": "ordering",
+  "kind": "quiz",
+  "title": "Putting Numbers in Order · Practice 3",
+  "blurb": "Four-digit numbers and tricky zeros, like the Year 3 NAPLAN test. Take your time!",
+  "timeLimitMin": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "order.smallest-largest",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "3067",
+        "3607",
+        "3670",
+        "3706"
+      ],
+      "explanation": "All have 3 thousands. Hundreds next: 0, 6, 6, 7. 3607 and 3670 both have 6 hundreds; 0 tens comes before 7 tens."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "order.place-value",
+      "prompt": "Which number is the **smallest**?",
+      "choices": [
+        "4099",
+        "4909",
+        "4990",
+        "4009"
+      ],
+      "answer": 3,
+      "explanation": "All have 4 thousands. 4099 and 4009 have 0 hundreds. Then tens: 4009 has 0 tens and 4099 has 9. So **4009** is smallest."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "order.largest-smallest",
+      "prompt": "Put these numbers in order from **largest** to **smallest**.",
+      "items": [
+        "6250",
+        "6205",
+        "5620",
+        "5602",
+        "2650"
+      ],
+      "explanation": "Largest first! 6250 and 6205 have 6 thousands (5 tens beats 0 tens). 5620 and 5602 have 5 thousands (2 tens beats 0 tens). 2650 has only 2 thousands."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "order.compare",
+      "prompt": "Which one is **false**?",
+      "choices": [
+        "8100 < 8010",
+        "1999 < 2001",
+        "5030 > 5003",
+        "999 < 1000"
+      ],
+      "answer": 0,
+      "explanation": "8100 has 1 hundred and 8010 has 0 hundreds, so 8100 is **bigger**. \"8100 < 8010\" says it is smaller, which is false."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "order.place-value",
+      "prompt": "I am a number between 4560 and 4570. My ones digit is 8. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "4568"
+      ],
+      "explanation": "Numbers between 4560 and 4570 are 4561, 4562 … 4569. The one ending in 8 is **4568**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "order.number-line",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "2650"
+      ],
+      "explanation": "The marks go up by 100: 2000, 2100, 2200 … The arrow is halfway between 2600 and 2700, so it is **2650**.",
+      "image": "<svg viewBox='0 0 600 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='575' y2='90' stroke='#1F2A44' stroke-width='3'/><polygon points='582,90 572,83.75 572,96.25' fill='#1F2A44'/><polygon points='18,90 28,83.75 28,96.25' fill='#1F2A44'/><line x1='40' y1='78' x2='40' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='40' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>2000</text><line x1='92' y1='83' x2='92' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='144' y1='83' x2='144' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='196' y1='83' x2='196' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='83' x2='248' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='300' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>2500</text><line x1='352' y1='83' x2='352' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='404' y1='83' x2='404' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='456' y1='83' x2='456' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='508' y1='83' x2='508' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='560' y1='78' x2='560' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='560' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>3000</text><line x1='378' y1='35' x2='378' y2='76' stroke='#D64545' stroke-width='4'/><polygon points='378,86 369.875,73 386.125,73' fill='#D64545'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "order.smallest-largest",
+      "prompt": "Which list is in order from **smallest** to **largest**?",
+      "choices": [
+        "1098, 1089, 1809, 1890",
+        "1089, 1098, 1809, 1890",
+        "1089, 1098, 1890, 1809",
+        "1809, 1089, 1098, 1890"
+      ],
+      "answer": 1,
+      "explanation": "All have 1 thousand. 1089 and 1098 have 0 hundreds (8 tens before 9 tens). 1809 and 1890 have 8 hundreds (0 tens before 9 tens)."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "order.place-value",
+      "prompt": "Put these numbers in order from **smallest** to **largest**.",
+      "items": [
+        "987",
+        "1023",
+        "1203",
+        "1230",
+        "2013"
+      ],
+      "explanation": "987 has only 3 digits, so it is smallest. Then 1 thousand: 1023 (0 hundreds), then 1203 and 1230 (0 tens before 3 tens). 2013 has 2 thousands."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "order.smallest-largest",
+      "prompt": "Which number goes in the gap so the list is in order from **smallest** to **largest**?\n\n**3485, 3529, ___, 3610**",
+      "choices": [
+        "3512",
+        "3590",
+        "3615",
+        "3499"
+      ],
+      "answer": 1,
+      "explanation": "The number must be bigger than 3529 and smaller than 3610. 3590 fits: 5 hundreds and 9 tens is more than 3529, and less than 3610."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "order.number-line",
+      "prompt": "Which number is at **C**?",
+      "choices": [
+        "4705",
+        "4570",
+        "4750",
+        "4075"
+      ],
+      "answer": 2,
+      "explanation": "The big marks go up by 100: 4000, 4100, 4200 … C is on the small mark halfway between 4700 and 4800, so it is **4750**.",
+      "image": "<svg viewBox='0 0 640 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='615' y2='90' stroke='#1F2A44' stroke-width='3'/><polygon points='622,90 612,83.75 612,96.25' fill='#1F2A44'/><polygon points='18,90 28,83.75 28,96.25' fill='#1F2A44'/><line x1='40' y1='78' x2='40' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='40' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>4000</text><line x1='68' y1='83' x2='68' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='96' y1='78' x2='96' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='124' y1='83' x2='124' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='152' y1='78' x2='152' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='180' y1='83' x2='180' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='208' y1='78' x2='208' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='236' y1='83' x2='236' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='264' y1='78' x2='264' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='292' y1='83' x2='292' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='320' y1='78' x2='320' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='320' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>4500</text><line x1='348' y1='83' x2='348' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='376' y1='78' x2='376' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='404' y1='83' x2='404' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='432' y1='78' x2='432' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='460' y1='83' x2='460' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='488' y1='78' x2='488' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='516' y1='83' x2='516' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='544' y1='78' x2='544' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='572' y1='83' x2='572' y2='97' stroke='#1F2A44' stroke-width='1.5'/><line x1='600' y1='78' x2='600' y2='102' stroke='#1F2A44' stroke-width='2.5'/><text x='600' y='126' font-size='17' text-anchor='middle' fill='#1F2A44'>5000</text><circle cx='124' cy='90' r='8' fill='#D64545'/><text x='124' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>A</text><circle cx='264' cy='90' r='8' fill='#D64545'/><text x='264' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>B</text><circle cx='460' cy='90' r='8' fill='#D64545'/><text x='460' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>C</text><circle cx='544' cy='90' r='8' fill='#D64545'/><text x='544' y='70' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>D</text></svg>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "order.problems",
+      "prompt": "Four towns: Alpine has 4083 people, Bayside has 4380, Cedar Hill has 4038 and Dunmore has 4308. Which town has the **second largest** number of people?",
+      "choices": [
+        "Alpine",
+        "Bayside",
+        "Cedar Hill",
+        "Dunmore"
+      ],
+      "answer": 3,
+      "explanation": "Largest to smallest: 4380, 4308, 4083, 4038. The second one is 4308, which is **Dunmore**."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "order.problems",
+      "prompt": "Here are the heights of four mountains in Australia. Put them in order from **largest** to **smallest**.",
+      "items": [
+        "2228 m",
+        "2209 m",
+        "2195 m",
+        "1986 m"
+      ],
+      "explanation": "1986 has 1 thousand, so it is smallest. The others have 2 thousands; 2195 has 1 hundred and the rest 2 hundreds. Then tens: 2228 (2 tens) beats 2209 (0 tens)."
+    }
+  ]
+}

@@ -1,32 +1,14 @@
-# React + TypeScript + Vite
+# SmartTest
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Daily test practice for children on iPad: Year 3 NAPLAN, Victorian Selective Entry, and topic
+practice, with a parent area for progress, marking and settings.
 
-Currently, two official plugins are available:
+- What it is, every decision and how it's built: [docs/PROJECT.md](docs/PROJECT.md)
+- How tests are written and checked: [docs/content-guide.md](docs/content-guide.md)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+npm install
+npm run dev:local      # run without signing in (data stays in this browser)
+npm run check-content  # validate all tests
+npm run build
+```
