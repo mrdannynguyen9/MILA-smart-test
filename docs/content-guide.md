@@ -177,3 +177,11 @@ reminding. The parent area shows a banner when:
 - **The curriculum changes**: new blocks follow the current Victorian Curriculum.
 - Before writing each block, and each January, check the official pages
   (nap.edu.au; vic.gov.au/selective-entry-high-schools) for changes.
+
+## Results must keep working for years
+
+Every saved result points at a program id, a test id and question ids. So:
+
+- **never rename or delete** a program, test or question id once it has been used;
+- **don't rewrite a used question** (an old review would show new wording next to the old
+  answer). Fix mistakes by retiring it into a new block; only fix a wrong answer key in place.
