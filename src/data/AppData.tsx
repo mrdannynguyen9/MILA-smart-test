@@ -17,6 +17,8 @@ interface AppDataValue {
   /** Family settings plus the current child's prefs. */
   settings: Settings | null
   attempts: Attempt[] // attempts of the current child
+  /** Every child's attempts (parent-wide views such as reminders). */
+  allAttempts: Attempt[]
   deviceRole: DeviceRole
   setDeviceRole: (r: DeviceRole) => void
   selectChild: (id: string) => void
@@ -115,6 +117,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
       family,
       settings,
       attempts: child ? allAttempts.filter((a) => a.childId === child.id) : [],
+      allAttempts,
       deviceRole,
       setDeviceRole: (r) => {
         localStorage.setItem(ROLE_KEY, r)

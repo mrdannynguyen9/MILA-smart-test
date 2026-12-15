@@ -1,0 +1,73 @@
+import type { Attempt, Child } from '../types'
+import { content } from '../content'
+import calendar from '../content/test-calendar.json'
+import { mainAttempt } from './schedule'
+import { dateInYearLevel, fmtDay, fmtMonthYear } from './plan'
+import { dayKey } from './util'
+
+export interface ParentAlert {
+  level: 'warn' | 'info'
+  text: string
+  /** Which child it is about (to switch to them). */
+  childId: string
+}
+
+const DAY = 86400000
+/** Warn this many days before practice runs out. */
+const LOW_DAYS = 21
+
+/**
+ * Reminders for the parent across all children:
+ * - an ongoing program (e.g. selective) is about to run out of sessions written so far;
+ * - a real test is coming up and has no practice program yet, or its program isn't turned on.
+ */
+export function parentAlerts(children: Child[], allAttempts: Attempt[], now = Date.now()): ParentAlert[] {
+  const out: ParentAlert[] = []
+  const today = dayKey(now)
+  for (const child of children) {
+    const attempts = allAttempts.filter((a) => a.childId === child.id)
+
+    // 1. Running low on sessions
+    for (const pid of child.activePrograms) {
+      const program = content.programById[pid]
+      if (!program?.ongoing) continue
+      const seq = content.testsByProgram[pid].filter((t) => !t.bonus)
+      const remaining = seq.filter((t) => !mainAttempt(attempts, pid, t.id)).length
+      const start = child.programStart?.[pid]
+      const from = start && start > today ? new Date(`${start}T00:00:00`).getTime() : now
+      const runsOut = from + remaining * DAY
+      if (runsOut - now > LOW_DAYS * DAY) continue
+      out.push({
+        level: 'warn',
+        childId: child.id,
+        text: remaining
+          ? `${program.shortTitle}: ${child.name} has ${remaining} session${remaining === 1 ? '' : 's'} left (until about ${fmtDay(new Date(runsOut))}). Ask Claude to write the next block.`
+          : `${program.shortTitle}: ${child.name} has done every session written so far. Ask Claude to write the next block.`,
+      })
+    }
+
+    // 2. Upcoming real tests
+    if (!child.dob) continue
+    for (const t of calendar.tests) {
+      const date = dateInYearLevel(child, t.yearLevel, t.month)
+      if (!date || date.getTime() < now) continue
+      const remindFrom = new Date(date)
+      remindFrom.setMonth(remindFrom.getMonth() - t.remindMonthsBefore)
+      if (remindFrom.getTime() > now) continue
+      const programs = t.programs.filter((p) => content.programById[p])
+      if (!programs.length)
+        out.push({
+          level: 'warn',
+          childId: child.id,
+          text: `${t.label} is in ${fmtMonthYear(date)} for ${child.name}, and there's no practice program for it yet. Ask Claude to create one.`,
+        })
+      else if (!programs.some((p) => child.activePrograms.includes(p)))
+        out.push({
+          level: 'info',
+          childId: child.id,
+          text: `${t.label} is in ${fmtMonthYear(date)} for ${child.name}. Turn on ${programs.map((p) => content.programById[p].title).join(' or ')} in Settings.`,
+        })
+    }
+  }
+  return out
+}

@@ -1,0 +1,10 @@
+{
+  "_about": "Real tests children sit, by school year (Victoria: Prep = 0) and month. If a date or year changes, edit it here: every child's plan, countdown and reminders follow. `programs` = practice programs for it; empty means none written yet. `remindMonthsBefore` = when the parent area starts reminding.",
+  "tests": [
+    { "id": "naplan-3", "label": "NAPLAN Year 3", "yearLevel": 3, "month": 3, "programs": ["naplan-y3", "naplan-y3-full"], "remindMonthsBefore": 6, "info": "https://www.nap.edu.au" },
+    { "id": "naplan-5", "label": "NAPLAN Year 5", "yearLevel": 5, "month": 3, "programs": [], "remindMonthsBefore": 9, "info": "https://www.nap.edu.au" },
+    { "id": "naplan-7", "label": "NAPLAN Year 7", "yearLevel": 7, "month": 3, "programs": [], "remindMonthsBefore": 9, "info": "https://www.nap.edu.au" },
+    { "id": "naplan-9", "label": "NAPLAN Year 9", "yearLevel": 9, "month": 3, "programs": [], "remindMonthsBefore": 9, "info": "https://www.nap.edu.au" },
+    { "id": "vic-selective", "label": "Selective Entry High School exam", "yearLevel": 8, "month": 6, "programs": ["vic-selective"], "remindMonthsBefore": 66, "info": "https://www.vic.gov.au/selective-entry-high-schools" }
+  ]
+}

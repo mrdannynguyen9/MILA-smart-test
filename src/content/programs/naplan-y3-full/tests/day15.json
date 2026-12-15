@@ -322,13 +322,13 @@
       "skill": "conv.speech",
       "prompt": "Which sentence uses speech marks correctly?",
       "choices": [
-        "\"Let's go to the park, said Dad.\"",
-        "Let's go to the park, \"said Dad.\"",
-        "\"Let's go to the park,\" said Dad.",
-        "\"Let's go\" to the park, said Dad."
+        "\"Can I feed the ducks?\" asked Ruby.",
+        "\"Can I feed the ducks? asked Ruby.\"",
+        "Can I feed the ducks?\" asked Ruby.",
+        "\"Can I feed\" the ducks? asked Ruby."
       ],
-      "answer": 2,
-      "explanation": "Speech marks go around only the words Dad says: \"Let's go to the park,\""
+      "answer": 0,
+      "explanation": "Speech marks go around only the words Ruby says, and the question mark goes inside them."
     },
     {
       "id": "q26",

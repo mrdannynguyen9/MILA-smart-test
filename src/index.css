@@ -377,3 +377,10 @@ button.cal-day:disabled { color: inherit; }
 .learn-it .start-btn { margin-top: 20px; }
 .bar-left { display: inline-flex; align-items: center; gap: 14px; justify-self: start; }
 .learn-box summary { font-weight: 700; cursor: pointer; }
+
+/* Parent area reminders: content running low, upcoming tests */
+.parent-alerts { list-style: none; margin: 4px 0 12px; padding: 0; display: grid; gap: 8px; }
+.parent-alerts li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 14px; border-radius: 12px; font-weight: 600; }
+.parent-alerts li > span:nth-child(2) { flex: 1; min-width: 200px; }
+.parent-alerts li.warn { background: #fff3e0; color: #7c2d12; border: 1px solid #fed7aa; }
+.parent-alerts li.info { background: #eef4ff; color: #1e3a8a; border: 1px solid #c7d7fe; }

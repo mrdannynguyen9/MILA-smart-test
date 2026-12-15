@@ -141,3 +141,39 @@ Ask Claude: "write the next block of selective sessions". It should continue the
 keep the same rotation of sections (word puzzles, maths reasoning, reading, number & shape
 puzzles, writing), make each block a little harder than the last, and use the stage for the
 school year the child will be in when the block is used.
+
+## Never repeating old tests
+
+`npm run check-content` compares every question against everything ever written, in every
+program (`scripts/duplicates.mjs`):
+
+- an exact copy (same wording and choices in any order, same pictures) is an **error**;
+- a near copy (about 75% the same words), a reused passage title, a reused writing prompt
+  or a spelling word used again in the same program is a **warning** — rewrite it.
+
+Never delete old tests: they are what new ones are checked against.
+
+Before writing a block, run `npm run catalogue` and read `docs/catalogue.md`: every
+skill with its question count (practise the lowest), every passage, spelling word and
+writing prompt already used.
+
+## Test calendar and reminders
+
+`src/content/test-calendar.json` lists the real tests (NAPLAN Years 3/5/7/9, Selective
+Entry) by school year and month, the practice programs for each, and when to start
+reminding. The parent area shows a banner when:
+
+- an ongoing program will run out of written sessions within 3 weeks, for any child;
+- a real test is coming up for a child and has no practice program yet, or its program
+  isn't turned on.
+
+## When the rules change
+
+- **A test moves** (different month or school year): edit `test-calendar.json` and the
+  program's `target` / `startAt`. Every child's plan and countdown follow automatically.
+- **The format changes** (sections, question kinds, timing, writing criteria): update the
+  program's `sections`, `skills` and `writingRubric`, and write new blocks in the new
+  format. Old results keep the marks they were given.
+- **The curriculum changes**: new blocks follow the current Victorian Curriculum.
+- Before writing each block, and each January, check the official pages
+  (nap.edu.au; vic.gov.au/selective-entry-high-schools) for changes.

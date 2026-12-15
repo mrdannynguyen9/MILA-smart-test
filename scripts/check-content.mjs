@@ -3,6 +3,7 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { join, basename, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { findDuplicates } from './duplicates.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content', 'programs')
 const errors = []
@@ -121,6 +122,8 @@ function checkTest(file, program) {
 
 const only = process.argv.slice(2)
 let count = 0
+const all = [] // every test in every program, for the duplicate check
+const focus = new Set()
 for (const pid of readdirSync(root)) {
   const pfile = join(root, pid, 'program.json')
   if (!existsSync(pfile)) continue
@@ -131,8 +134,14 @@ for (const pid of readdirSync(root)) {
   const orders = new Map()
   for (const f of readdirSync(tdir).filter((f) => f.endsWith('.json'))) {
     const full = join(tdir, f)
+    try {
+      all.push({ where: `${pid}/${f}`, test: JSON.parse(readFileSync(full, 'utf8')) })
+    } catch {
+      /* reported by checkTest */
+    }
     if (only.length && !only.some((o) => full.endsWith(o.replace(/\//g, '\\')) || full.endsWith(o))) continue
     const t = checkTest(full, program)
+    focus.add(`${pid}/${f}`)
     count++
     if (t && !t.bonus) {
       if (orders.has(t.order)) err(pid, `order ${t.order} used by ${orders.get(t.order)} and ${t.id}`)
@@ -140,6 +149,11 @@ for (const pid of readdirSync(root)) {
     }
   }
 }
+// Never repeat old content: compare against everything ever written, in every program.
+const dup = findDuplicates(all, only.length ? focus : undefined)
+for (const e of dup.errors) errors.push(`duplicate: ${e}`)
+for (const w of dup.warns) warn.push(`possible duplicate: ${w}`)
+
 for (const w of warn) console.log('warning:', w)
 if (errors.length) {
   for (const e of errors) console.log('ERROR:', e)
