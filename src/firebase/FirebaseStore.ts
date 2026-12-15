@@ -12,9 +12,10 @@ import {
   persistentLocalCache,
   persistentMultipleTabManager,
   setDoc,
+  writeBatch,
   type Firestore,
 } from 'firebase/firestore'
-import type { Attempt, Child, ChildPrefs, FamilySettings } from '../types'
+import type { Attempt, Child, ChildPrefs, FamilyDoc } from '../types'
 import type { Store, StoreData } from '../data/store'
 
 /**
@@ -56,7 +57,7 @@ export class FirebaseStore implements Store {
       getDocs(collection(this.db, this.base, 'attempts')),
     ])
     return {
-      family: fam.exists() ? (fam.data() as FamilySettings & Partial<ChildPrefs>) : null,
+      family: fam.exists() ? (fam.data() as FamilyDoc & Partial<ChildPrefs>) : null,
       children: kids.docs.map((d) => d.data() as Child),
       attempts: atts.docs.map((d) => d.data() as Attempt),
     }
@@ -93,8 +94,21 @@ export class FirebaseStore implements Store {
   async saveChild(c: Child) {
     this.write(setDoc(doc(this.db, this.base, 'children', c.id), c))
   }
-  async saveFamily(f: FamilySettings) {
+  async saveFamily(f: FamilyDoc) {
     this.write(setDoc(doc(this.db, this.base), f))
+  }
+  /** Restores a backup in batches (Firestore allows 500 writes per batch); needs internet. */
+  async restore(d: StoreData, onProgress?: (done: number, total: number) => void) {
+    const writes: [string[], object][] = []
+    if (d.family) writes.push([[], d.family])
+    for (const c of d.children) writes.push([['children', c.id], c])
+    for (const a of d.attempts) writes.push([['attempts', a.id], a])
+    for (let i = 0; i < writes.length; i += 400) {
+      const batch = writeBatch(this.db)
+      for (const [path, data] of writes.slice(i, i + 400)) batch.set(doc(this.db, this.base, ...path), data)
+      await batch.commit()
+      onProgress?.(Math.min(i + 400, writes.length), writes.length)
+    }
   }
   async saveAttempt(a: Attempt) {
     this.write(setDoc(doc(this.db, this.base, 'attempts', a.id), a))

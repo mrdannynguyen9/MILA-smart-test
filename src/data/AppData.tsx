@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import type { Attempt, Child, ChildPrefs, FamilySettings, Settings } from '../types'
+import type { Attempt, Child, ChildPrefs, FamilyDoc, Settings } from '../types'
 import { defaultPrefs, LocalStore, type Store, type StoreData } from './store'
 
 /** child: one child's own iPad. shared: an iPad the children take turns on. parent: a parent's phone/computer. */
@@ -13,7 +13,7 @@ interface AppDataValue {
   store: Store
   children: Child[]
   child: Child | null
-  family: FamilySettings | null
+  family: FamilyDoc | null
   /** Family settings plus the current child's prefs. */
   settings: Settings | null
   attempts: Attempt[] // attempts of the current child
@@ -23,7 +23,7 @@ interface AppDataValue {
   setDeviceRole: (r: DeviceRole) => void
   selectChild: (id: string) => void
   saveChild: (c: Child) => Promise<void>
-  saveFamily: (f: FamilySettings) => Promise<void>
+  saveFamily: (f: FamilyDoc) => Promise<void>
   /** Saves the PIN to the family and everything else to the current child. */
   saveSettings: (s: Settings) => Promise<void>
   saveAttempt: (a: Attempt) => Promise<void>
@@ -41,7 +41,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
   const [store] = useState<Store>(() => given ?? new LocalStore())
   const [ready, setReady] = useState(false)
   const [kids, setKids] = useState<Child[]>([])
-  const [family, setFamily] = useState<FamilySettings | null>(null)
+  const [family, setFamily] = useState<FamilyDoc | null>(null)
   const [legacy, setLegacy] = useState<Legacy>(null)
   const [allAttempts, setAllAttempts] = useState<Attempt[]>([])
   const [childId, setChildId] = useState<string | null>(() => localStorage.getItem(CHILD_KEY))
@@ -50,7 +50,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
   useEffect(() => {
     const apply = (d: StoreData) => {
       setKids([...d.children].sort((a, b) => a.name.localeCompare(b.name)))
-      setFamily(d.family ? { parentPin: d.family.parentPin } : null)
+      setFamily(d.family ? { parentPin: d.family.parentPin, ...(d.family.lastBackupAt ? { lastBackupAt: d.family.lastBackupAt } : {}) } : null)
       setLegacy(d.family)
       setAllAttempts(d.attempts)
       setReady(true)
@@ -70,7 +70,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
     [store],
   )
   const saveFamily = useCallback(
-    async (f: FamilySettings) => {
+    async (f: FamilyDoc) => {
       setFamily(f)
       await store.saveFamily(f)
     },
@@ -79,7 +79,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
   const saveSettings = useCallback(
     async ({ parentPin, ...prefs }: Settings) => {
       if (!child) return
-      if (family?.parentPin !== parentPin) await saveFamily({ parentPin })
+      if (family?.parentPin !== parentPin) await saveFamily({ ...family, parentPin })
       await saveChild({ ...child, prefs })
     },
     [child, family, saveChild, saveFamily],
@@ -103,7 +103,7 @@ export function AppDataProvider({ store: given, children: ui }: { store?: Store;
     if (!child || !family) return null
     const prefs: ChildPrefs = child.prefs ?? {
       ...defaultPrefs(),
-      ...Object.fromEntries(Object.entries(legacy ?? {}).filter(([k]) => k !== 'parentPin')),
+      ...Object.fromEntries(Object.entries(legacy ?? {}).filter(([k]) => k in defaultPrefs())),
     }
     return { parentPin: family.parentPin, ...prefs }
   }, [child, family, legacy])

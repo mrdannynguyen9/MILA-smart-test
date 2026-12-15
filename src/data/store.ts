@@ -1,4 +1,4 @@
-import type { Attempt, Child, ChildPrefs, FamilySettings } from '../types'
+import type { Attempt, Child, ChildPrefs, FamilyDoc } from '../types'
 
 /**
  * Where profiles, settings and attempts are kept.
@@ -7,7 +7,7 @@ import type { Attempt, Child, ChildPrefs, FamilySettings } from '../types'
  */
 export interface StoreData {
   children: Child[]
-  family: (FamilySettings & Partial<ChildPrefs>) | null
+  family: (FamilyDoc & Partial<ChildPrefs>) | null
   attempts: Attempt[]
 }
 
@@ -21,7 +21,9 @@ export interface Store {
   /** Live updates (cloud only): calls back now and whenever any device changes something. Returns unsubscribe. */
   subscribe?(onData: (d: StoreData) => void): () => void
   saveChild(child: Child): Promise<void>
-  saveFamily(family: FamilySettings): Promise<void>
+  saveFamily(family: FamilyDoc): Promise<void>
+  /** Writes everything from a backup (same ids are replaced, nothing is deleted). Waits until saved. */
+  restore(data: StoreData, onProgress?: (done: number, total: number) => void): Promise<void>
   saveAttempt(attempt: Attempt): Promise<void>
   deleteAttempt(attempt: Attempt): Promise<void>
 }
@@ -69,11 +71,25 @@ export class LocalStore implements Store {
       if (k.startsWith('child/')) children.push((await get<Child>(k))!)
       if (k.startsWith('attempt/')) attempts.push((await get<Attempt>(k))!)
     }
-    const family = (await get<FamilySettings>('settings')) ?? null
+    const family = (await get<FamilyDoc>('settings')) ?? null
     return { children, family, attempts }
   }
   saveChild = async (c: Child) => void (await put(`child/${c.id}`, c))
-  saveFamily = async (f: FamilySettings) => void (await put('settings', f))
+  saveFamily = async (f: FamilyDoc) => void (await put('settings', f))
+  async restore(d: StoreData, onProgress?: (done: number, total: number) => void) {
+    const total = d.children.length + d.attempts.length + 1
+    let done = 0
+    if (d.family) await put('settings', d.family)
+    for (const c of d.children) {
+      await put(`child/${c.id}`, c)
+      onProgress?.(++done, total)
+    }
+    for (const a of d.attempts) {
+      await put(`attempt/${a.id}`, a)
+      if (++done % 50 === 0) onProgress?.(done, total)
+    }
+    onProgress?.(total, total)
+  }
   saveAttempt = async (a: Attempt) => void (await put(`attempt/${a.id}`, a))
   deleteAttempt = async (a: Attempt) => void (await del(`attempt/${a.id}`))
 }

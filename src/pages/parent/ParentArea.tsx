@@ -14,8 +14,8 @@ const UNLOCK_KEY = 'smarttest.parentUnlocked'
 
 /** PIN-gated parent area. On a parent's own device the PIN is skipped. */
 export function ParentArea() {
-  const { settings, deviceRole, child, children, selectChild, allAttempts } = useReadyData()
-  const alerts = parentAlerts(children, allAttempts)
+  const { settings, deviceRole, child, children, selectChild, allAttempts, family } = useReadyData()
+  const alerts = parentAlerts(children, allAttempts, family)
   const nav = useNavigate()
   const [unlocked, setUnlocked] = useState(() => deviceRole === 'parent' || sessionStorage.getItem(UNLOCK_KEY) === '1')
   if (!unlocked) return <PinGate pin={settings.parentPin} onOk={() => { sessionStorage.setItem(UNLOCK_KEY, '1'); setUnlocked(true) }} />
@@ -42,10 +42,10 @@ export function ParentArea() {
         <ul className="parent-alerts" aria-label="Reminders">
           {alerts.map((a, i) => (
             <li key={i} className={a.level}>
-              <span>{a.level === 'warn' ? '⚠️' : '📅'}</span>
+              <span>{a.level === 'warn' ? '⚠️' : a.childId ? '📅' : '💾'}</span>
               <span>{a.text}</span>
-              {children.length > 1 && a.childId !== child.id && (
-                <button className="mini-btn" onClick={() => selectChild(a.childId)}>
+              {children.length > 1 && a.childId && a.childId !== child.id && (
+                <button className="mini-btn" onClick={() => selectChild(a.childId!)}>
                   Show {children.find((c) => c.id === a.childId)?.name}
                 </button>
               )}

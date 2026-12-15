@@ -1,4 +1,4 @@
-import type { Attempt, Child } from '../types'
+import type { Attempt, Child, FamilyDoc } from '../types'
 import { content } from '../content'
 import calendar from '../content/test-calendar.json'
 import { mainAttempt } from './schedule'
@@ -9,7 +9,7 @@ export interface ParentAlert {
   level: 'warn' | 'info'
   text: string
   /** Which child it is about (to switch to them). */
-  childId: string
+  childId?: string
 }
 
 const DAY = 86400000
@@ -21,8 +21,19 @@ const LOW_DAYS = 21
  * - an ongoing program (e.g. selective) is about to run out of sessions written so far;
  * - a real test is coming up and has no practice program yet, or its program isn't turned on.
  */
-export function parentAlerts(children: Child[], allAttempts: Attempt[], now = Date.now()): ParentAlert[] {
+export function parentAlerts(children: Child[], allAttempts: Attempt[], family: FamilyDoc | null, now = Date.now()): ParentAlert[] {
   const out: ParentAlert[] = []
+
+  // 0. Backup every 3 months, once there are results worth keeping.
+  const finished = allAttempts.filter((a) => a.status !== 'in-progress').length
+  const last = family?.lastBackupAt
+  if (finished >= 10 && (!last || now - last > 90 * DAY))
+    out.push({
+      level: 'info',
+      text: last
+        ? `Time for a backup: the last one was on ${fmtDay(new Date(last))}. Settings → Download backup.`
+        : `Keep your own copy of the results: Settings → Download backup.`,
+    })
   const today = dayKey(now)
   for (const child of children) {
     const attempts = allAttempts.filter((a) => a.childId === child.id)

@@ -255,5 +255,21 @@ export interface FamilySettings {
   parentPin: string // 4 digits
 }
 
+/** What is stored for the family (settings plus bookkeeping). */
+export interface FamilyDoc extends FamilySettings {
+  /** When a backup file was last downloaded. */
+  lastBackupAt?: number
+}
+
+/** A backup file: everything the family has, in one JSON file. */
+export interface BackupFile {
+  app: 'SmartTest'
+  version: 1
+  exportedAt: number
+  family: FamilyDoc | null
+  children: Child[]
+  attempts: Attempt[]
+}
+
 /** What pages see: the family settings plus the current child's prefs. */
 export interface Settings extends FamilySettings, ChildPrefs {}

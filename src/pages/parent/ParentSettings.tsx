@@ -1,6 +1,8 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useReadyData } from '../../data/AppData'
 import { content } from '../../content'
+import { downloadBackup, makeBackup, parseBackup } from '../../logic/backup'
+import { useAppData } from '../../data/AppData'
 import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName } from '../../logic/plan'
 
 export function ParentSettings() {
@@ -119,6 +121,8 @@ export function ParentSettings() {
         )}
       </section>
 
+      <BackupPanel />
+
       <section className="panel">
         <h3>Change parent PIN (whole family)</h3>
         <div className="input-row">
@@ -142,5 +146,58 @@ function Toggle({ on, label, sub, onChange }: { on: boolean; label: string; sub?
       </span>
       <span className={`switch ${on ? 'on' : ''}`} />
     </button>
+  )
+}
+
+/** Download a backup file of everything, or load one back in. */
+function BackupPanel() {
+  const { family, children, allAttempts, saveFamily, store } = useAppData()
+  const fileInput = useRef<HTMLInputElement>(null)
+  const [msg, setMsg] = useState('')
+  const [busy, setBusy] = useState(false)
+  const last = family?.lastBackupAt
+
+  function backup() {
+    downloadBackup(makeBackup(family, children, allAttempts))
+    if (family) saveFamily({ ...family, lastBackupAt: Date.now() })
+    setMsg('Backup downloaded ✓ Keep it somewhere safe, such as Google Drive or iCloud.')
+  }
+
+  async function restore(file: File | undefined) {
+    if (!file) return
+    setMsg('')
+    try {
+      const b = parseBackup(await file.text())
+      const when = new Date(b.exportedAt).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })
+      const ok = confirm(
+        `Restore the backup from ${when}?\n\n${b.children.length} ${b.children.length === 1 ? 'child' : 'children'} (${b.children.map((c) => c.name).join(', ')}) and ${b.attempts.length} results.\n\nThings in the backup replace the same things here. Nothing here is deleted.`,
+      )
+      if (!ok) return
+      setBusy(true)
+      await store.restore({ family: b.family, children: b.children, attempts: b.attempts }, (done, total) => setMsg(`Restoring… ${done} of ${total}`))
+      setMsg('Restored ✓ Reloading…')
+      setTimeout(() => location.reload(), 800)
+    } catch (e) {
+      setMsg((e as Error).message || 'That did not work. Check your internet connection and try again.')
+      setBusy(false)
+    } finally {
+      if (fileInput.current) fileInput.current.value = ''
+    }
+  }
+
+  return (
+    <section className="panel">
+      <h3>Backup</h3>
+      <p className="muted">
+        Results are saved in the cloud, but it's wise to keep your own copy every few months. The file has every child, setting and result.
+        {last ? ` Last backup: ${new Date(last).toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' })}.` : ' No backup yet.'}
+      </p>
+      <div className="input-row">
+        <button className="mini-btn" onClick={backup} disabled={busy}>⬇️ Download backup</button>
+        <button className="mini-btn" onClick={() => fileInput.current?.click()} disabled={busy}>⬆️ Restore from backup…</button>
+        <input ref={fileInput} type="file" accept="application/json,.json" hidden onChange={(e) => restore(e.target.files?.[0])} />
+      </div>
+      {msg && <p className="muted">{msg}</p>}
+    </section>
   )
 }
