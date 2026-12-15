@@ -21,9 +21,11 @@ export function AttemptDetail() {
       </h2>
       {a.finishedAt && <p className="muted">Finished {fmtDate(a.finishedAt)}</p>}
       {a.status !== 'in-progress' && (
-        <button className="mini-btn" onClick={() => downloadReport(attemptReport(child, a), `${child.name}-${test.id}`)}>
-          ⬇️ Report for Claude
-        </button>
+        <div className="attempt-actions">
+          <button className="mini-btn" onClick={() => downloadReport(attemptReport(child, a), `${child.name}-${test.id}`)}>
+            ⬇️ Report for Claude
+          </button>
+        </div>
       )}
       {test.kind === 'quiz' ? (
         <QuizResults test={test} attempt={a} parent />
