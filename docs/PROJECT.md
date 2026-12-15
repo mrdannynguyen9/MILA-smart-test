@@ -77,7 +77,7 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 | `naplan-y3-full` | daily | 20 full-length tests (Numeracy, Reading, Spelling & Grammar, Writing in turn); for the last weeks |
 | `vic-selective` | daily, multi-year | Selective Entry training from April of Year 3; stages by school year; monthly checkpoint tests |
 | `vic-selective-exams` | on-demand | Full practice papers at real exam level, in parts; try any time |
-| `practice` | topics | Topic tiles (Money, Ordering numbers…): a visual lesson + practice sets, redo any time |
+| `practice` | topics | Topic tiles (Money, Ordering, Taking away with borrowing, Measuring, Growing patterns): a visual lesson + practice sets, redo any time |
 
 - **Daily**: one test per program per day; the next opens the day after the previous is finished
   (parent can unlock early). Today screen shows only today's task.
@@ -91,6 +91,7 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 
 ### Tests and results
 - Question types: mc, multi, input, tapword, order, spell (read aloud), with SVG pictures.
+  Money answers (input with prefix "$") show two boxes: $ [dollars] . [cents].
 - Timer counts only while the question is on screen; leaving or a flat battery doesn't lose time
   or progress; "Stop for now" saves. No pause button (decision: follow real test conditions).
 - Review shows every question with answer, right answer, a short "why", time, skill.
@@ -141,6 +142,14 @@ dates, device, PIN, backup, countdown toggle).
   lessons + practice sets. Markdown result reports for Claude. This file + CLAUDE.md created.
 
 - **2026-12-16** Full Tests program: no "Tomorrow: <subject>" line after finishing (`hideTomorrow`).
+
+- **2026-12-16** First real result analysed (Numeracy Full Test 1, 22/32): he writes money as separate
+  dollars and cents ("$3. 50c", "$4 100c") and doesn't regroup 100c ↔ $1; also ordering with zeros,
+  borrowing across 0, measuring not from 0, growing patterns. Built: money answers now use two boxes
+  **$ [dollars] . [cents]** (any `input` question with prefix "$"); new practice topics Taking Away
+  with Borrowing, Measuring with a Ruler, Growing Patterns.
+
+- **2026-12-16** Parent Tests tab: each program is a collapsible section (open by default) and a filter All / Finished / Not finished.
 
 ## 7. Open items / next steps
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they

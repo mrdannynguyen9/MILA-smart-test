@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import type { AnswerValue, Question } from '../types'
 import { Rich, Svg, plain } from './Rich'
 import { canSpeak, speak } from '../logic/speech'
@@ -111,6 +111,9 @@ function Body({ q, value, set, seed, review }: { q: Question; value: AnswerValue
       )
     }
     case 'input':
+      // Money in dollars: two boxes, $ [dollars] . [cents], so the child learns how $3.50 is written.
+      if (q.prefix === '$' && q.inputMode === 'numeric')
+        return <MoneyInput value={(value as string) ?? ''} onChange={set} disabled={review} suffix={q.suffix} />
       return (
         <div className="input-row">
           {q.prefix && <span className="affix">{q.prefix}</span>}
@@ -135,6 +138,50 @@ function Body({ q, value, set, seed, review }: { q: Question; value: AnswerValue
     case 'order':
       return <OrderBody q={q} value={value as number[] | null} set={set} seed={seed} review={review} />
   }
+}
+
+/** "$ [ 3 ] . [ 50 ]": stores "3.50" ("3" if the cents box is empty; one cents digit means 0–9 cents). */
+function MoneyInput({ value, onChange, disabled, suffix }: { value: string; onChange: (v: string) => void; disabled?: boolean; suffix?: string }) {
+  const [d0, c0 = ''] = value.split('.')
+  const [dollars, setDollars] = useState(d0 ?? '')
+  const [cents, setCents] = useState(c0)
+  const update = (d: string, c: string) => {
+    setDollars(d)
+    setCents(c)
+    onChange(!d && !c ? '' : `${d || '0'}${c ? `.${c.padStart(2, '0')}` : ''}`)
+  }
+  const digits = (s: string, n: number) => s.replace(/\D/g, '').slice(0, n)
+  return (
+    <div className="money-input">
+      <span className="affix">$</span>
+      <label>
+        <input
+          className="answer-input money-dollars"
+          value={dollars}
+          disabled={disabled}
+          inputMode="numeric"
+          placeholder="0"
+          aria-label="dollars"
+          onChange={(e) => update(digits(e.target.value, 4), cents)}
+        />
+        <small>dollars</small>
+      </label>
+      <span className="money-dot">.</span>
+      <label>
+        <input
+          className="answer-input money-cents"
+          value={cents}
+          disabled={disabled}
+          inputMode="numeric"
+          placeholder="00"
+          aria-label="cents"
+          onChange={(e) => update(dollars, digits(e.target.value, 2))}
+        />
+        <small>cents</small>
+      </label>
+      {suffix && <span className="affix">{suffix}</span>}
+    </div>
+  )
 }
 
 function AnswerInput({ value, onChange, numeric, disabled }: { value: string; onChange: (v: string) => void; numeric?: boolean; disabled?: boolean }) {

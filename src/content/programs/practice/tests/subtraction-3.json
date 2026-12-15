@@ -1,0 +1,164 @@
+{
+  "id": "subtraction-3",
+  "programId": "practice",
+  "order": 9,
+  "section": "subtraction",
+  "kind": "quiz",
+  "title": "Taking Away with Borrowing · Practice 3",
+  "blurb": "Zeros in the top number, like the Year 3 NAPLAN test. No tens? Trade a hundred first, then a ten.",
+  "timeLimitMin": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "sub.zeros",
+      "prompt": "Work out **400 − 158**.",
+      "inputMode": "numeric",
+      "answer": [
+        "242"
+      ],
+      "explanation": "No ones and no tens! Trade a hundred: 4 → 3, tens 0 → 10. Trade a ten: 10 → 9, ones 0 → 10. Then 10 − 8 = 2, 9 − 5 = 4, 3 − 1 = 2. So **242**.",
+      "image": "<svg viewBox='0 0 248 290' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='64' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='87' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='122' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='145' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='180' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='203' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='87' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='87' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><rect x='65' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='145' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='145' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><rect x='123' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='203' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='203' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><rect x='181' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='24' y='206' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='224' x2='242' y2='224' stroke='#1F2A44' stroke-width='3'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "sub.zeros",
+      "prompt": "Work out **503 − 276**.",
+      "inputMode": "numeric",
+      "answer": [
+        "227"
+      ],
+      "explanation": "Ones: 3 − 6, but 0 tens. Trade a hundred: 5 → 4, 0 → 10. Trade a ten: 10 → 9, 3 → 13. Then 13 − 6 = 7, 9 − 7 = 2, 4 − 2 = 2. So **227**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sub.zeros",
+      "prompt": "In **602 − 245**, the ones need borrowing but there are **0 tens**. After all the trading, what are the top digits?",
+      "choices": [
+        "6, 9, 12",
+        "5, 9, 12",
+        "5, 10, 2",
+        "5, 0, 12"
+      ],
+      "answer": 1,
+      "explanation": "Trade 1 hundred for 10 tens: 6 → 5, 0 → 10. Then trade 1 ten for 10 ones: 10 → 9, 2 → 12. So the top reads **5, 9, 12**. (602 − 245 = 357.)"
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "sub.zeros",
+      "prompt": "Count up to work out **403 − 396**.",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Count up from 396: to 400 is **4**, then to 403 is **3** more. 4 + 3 = **7**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "sub.zeros",
+      "prompt": "Work out **700 − 326**.",
+      "inputMode": "numeric",
+      "answer": [
+        "374"
+      ],
+      "explanation": "Trade a hundred: 7 → 6, tens 0 → 10. Trade a ten: 10 → 9, ones 0 → 10. Then 10 − 6 = 4, 9 − 2 = 7, 6 − 3 = 3. So **374**.",
+      "image": "<svg viewBox='0 0 248 290' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='64' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='87' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='122' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='145' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='180' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='203' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='87' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='87' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><rect x='65' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='145' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='145' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><rect x='123' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='203' y='150' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='203' y='206' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><rect x='181' y='233' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><text x='24' y='206' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='224' x2='242' y2='224' stroke='#1F2A44' stroke-width='3'/></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "sub.zeros",
+      "prompt": "Three of these are worked out correctly. Which one has a **mistake**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "In D, the hundred was traded straight into the ones and the 0 tens were skipped, then 0 − 6 was flipped. The tens should become 10, then 9. 801 − 365 = **436**.",
+      "choiceImages": [
+        "<svg viewBox='0 0 248 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='87' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>3</text><line x1='71' y1='108' x2='103' y2='72' stroke='#D64545' stroke-width='3'/><text x='89' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>2</text><text x='87' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='87' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>1</text><text x='145' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>0</text><line x1='129' y1='108' x2='161' y2='72' stroke='#D64545' stroke-width='3'/><text x='145' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>10</text><line x1='130' y1='62' x2='160' y2='42' stroke='#D64545' stroke-width='2.5'/><text x='147' y='30' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>9</text><text x='145' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='145' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>7</text><text x='203' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>4</text><line x1='187' y1='108' x2='219' y2='72' stroke='#D64545' stroke-width='3'/><text x='203' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>14</text><text x='203' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='203' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>7</text><text x='24' y='160' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='178' x2='242' y2='178' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 248 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='87' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>5</text><line x1='71' y1='108' x2='103' y2='72' stroke='#D64545' stroke-width='3'/><text x='89' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>4</text><text x='87' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='87' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>2</text><text x='145' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>0</text><line x1='129' y1='108' x2='161' y2='72' stroke='#D64545' stroke-width='3'/><text x='145' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>10</text><line x1='130' y1='62' x2='160' y2='42' stroke='#D64545' stroke-width='2.5'/><text x='147' y='30' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>9</text><text x='145' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='145' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>5</text><text x='203' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>0</text><line x1='187' y1='108' x2='219' y2='72' stroke='#D64545' stroke-width='3'/><text x='203' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>10</text><text x='203' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='203' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>7</text><text x='24' y='160' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='178' x2='242' y2='178' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 248 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='87' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>6</text><line x1='71' y1='108' x2='103' y2='72' stroke='#D64545' stroke-width='3'/><text x='89' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>5</text><text x='87' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='87' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>4</text><text x='145' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>0</text><line x1='129' y1='108' x2='161' y2='72' stroke='#D64545' stroke-width='3'/><text x='145' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>10</text><line x1='130' y1='62' x2='160' y2='42' stroke='#D64545' stroke-width='2.5'/><text x='147' y='30' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>9</text><text x='145' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='145' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>4</text><text x='203' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>3</text><line x1='187' y1='108' x2='219' y2='72' stroke='#D64545' stroke-width='3'/><text x='203' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>13</text><text x='203' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='203' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>5</text><text x='24' y='160' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='178' x2='242' y2='178' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 248 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='87' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>8</text><line x1='71' y1='108' x2='103' y2='72' stroke='#D64545' stroke-width='3'/><text x='89' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>7</text><text x='87' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='87' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>4</text><text x='145' y='104' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='145' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='145' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>6</text><text x='203' y='104' font-size='40' text-anchor='middle' fill='#8A94A6'>1</text><line x1='187' y1='108' x2='219' y2='72' stroke='#D64545' stroke-width='3'/><text x='203' y='60' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>11</text><text x='203' y='160' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='203' y='228' font-size='40' text-anchor='middle' fill='#2F9E5B' font-weight='bold'>6</text><text x='24' y='160' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='178' x2='242' y2='178' stroke='#1F2A44' stroke-width='3'/></svg>"
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "sub.check",
+      "prompt": "Use adding back to find the missing number.\n\n**☐ − 247 = 385**",
+      "inputMode": "numeric",
+      "answer": [
+        "632"
+      ],
+      "explanation": "The missing number is the top number, so add back: 385 + 247 = **632**. Check: 632 − 247 = 385."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "sub.zeros",
+      "prompt": "Tom worked out **500 − 136** and got **436**. What did he do wrong?",
+      "choices": [
+        "He did 6 − 0 and 3 − 0 instead of borrowing",
+        "He forgot to take away the hundreds",
+        "He added instead of taking away",
+        "Nothing, 436 is right"
+      ],
+      "answer": 0,
+      "explanation": "Tom flipped the ones and tens: you can’t take 6 from 0, so you must borrow. Trade: 5 → 4, tens 10 → 9, ones 10. 10 − 6 = 4, 9 − 3 = 6, 4 − 1 = 3. The answer is **364**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "sub.zeros",
+      "prompt": "Work out **900 − 457**.",
+      "inputMode": "numeric",
+      "answer": [
+        "443"
+      ],
+      "explanation": "Trade a hundred: 9 → 8, tens 10. Trade a ten: tens 9, ones 10. Then 10 − 7 = 3, 9 − 5 = 4, 8 − 4 = 4. So **443**. Check: 443 + 457 = 900."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "sub.problems",
+      "prompt": "A farmer collected **305** eggs. He sold **148** of them. How many eggs does he have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "157"
+      ],
+      "explanation": "305 − 148. Ones: 5 − 8, but 0 tens. Trade: 3 → 2, tens 10 → 9, ones 15. 15 − 8 = 7, 9 − 4 = 5, 2 − 1 = 1. **157** eggs.",
+      "suffix": "eggs"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "sub.problems",
+      "prompt": "Mum had **$500**. She spent **$185** on a bike and **$120** on a helmet. How much money does she have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "195"
+      ],
+      "explanation": "She spent 185 + 120 = $305 altogether. Then 500 − 305: trade across the zeros, 10 − 5 = 5, 9 − 0 = 9, 4 − 3 = 1. She has **$195** left.",
+      "prefix": "$"
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "sub.problems",
+      "prompt": "A jigsaw puzzle has **1000** pieces. Sam has put in **364** pieces. How many pieces are still to go?",
+      "inputMode": "numeric",
+      "answer": [
+        "636"
+      ],
+      "explanation": "1000 − 364. Trade across all the zeros: 1000 is 9 hundreds, 9 tens and 10 ones. 10 − 4 = 6, 9 − 6 = 3, 9 − 3 = 6. **636** pieces. Check: 636 + 364 = 1000.",
+      "suffix": "pieces"
+    }
+  ]
+}

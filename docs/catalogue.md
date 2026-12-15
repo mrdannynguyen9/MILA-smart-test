@@ -226,26 +226,42 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ## Practice (`practice`)
 
-6 tests, 72 questions. Ongoing: add blocks over time.
+15 tests, 180 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
+- Taking away without borrowing (`sub.no-borrow`): 3
+- Checking by adding back (`sub.check`): 3
+- Measuring from 0 (`measure.from-zero`): 3
 - Comparing amounts (`money.compare`): 4
 - Largest to smallest (`order.largest-smallest`): 4
+- Repeating patterns (`pattern.repeating`): 4
 - Making an amount (`money.make`): 5
 - Working out change (`money.change`): 5
 - Money word problems (`money.problems`): 5
 - Ordering in real life (`order.problems`): 5
+- Borrowing from the hundreds (`sub.borrow-hundreds`): 5
+- Comparing lengths (`measure.compare`): 5
+- Measuring word problems (`measure.problems`): 5
+- Pattern tables (`pattern.table`): 5
 - Smallest to largest (`order.smallest-largest`): 6
 - Comparing two numbers (`order.compare`): 7
 - Using place value to order (`order.place-value`): 7
 - Numbers on a number line (`order.number-line`): 7
+- Taking-away word problems (`sub.problems`): 7
+- Growing shape patterns (`pattern.shapes`): 7
 - Knowing coins and notes (`money.coins`): 8
+- Finding the rule (`pattern.rule`): 8
 - Counting money (`money.count`): 9
+- Borrowing from the tens (`sub.borrow-tens`): 9
+- Taking away across a zero (`sub.zeros`): 9
+- cm, m, mL, L, g, kg (`measure.units`): 9
+- Growing number patterns (`pattern.growing`): 12
+- Measuring when it doesn't start at 0 (`measure.not-zero`): 14
 
 ### Tests
 
-money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3
+money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3
 
 ## Selective Entry High School (`vic-selective`)
 

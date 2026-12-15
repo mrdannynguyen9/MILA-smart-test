@@ -1,0 +1,170 @@
+{
+  "id": "patterns-2",
+  "programId": "practice",
+  "order": 14,
+  "section": "patterns",
+  "kind": "quiz",
+  "title": "Growing Patterns · Practice 2",
+  "blurb": "Number patterns, shape patterns and pattern tables. Check your rule on every step!",
+  "timeLimitMin": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "pattern.repeating",
+      "prompt": "Which shape comes next?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "The part that repeats is triangle, square, square, circle. After a triangle comes a **square** (D).",
+      "image": "<svg viewBox='0 0 660 95' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='51,29 72,66.8 30,66.8' fill='#2F9E5B'/><rect x='94.1' y='31.099999999999998' width='37.800000000000004' height='37.800000000000004' rx='3' fill='#3B6FF0'/><rect x='156.1' y='31.099999999999998' width='37.800000000000004' height='37.800000000000004' rx='3' fill='#3B6FF0'/><circle cx='237' cy='50' r='21' fill='#D64545'/><polygon points='299,29 320,66.8 278,66.8' fill='#2F9E5B'/><rect x='342.1' y='31.099999999999998' width='37.800000000000004' height='37.800000000000004' rx='3' fill='#3B6FF0'/><rect x='404.1' y='31.099999999999998' width='37.800000000000004' height='37.800000000000004' rx='3' fill='#3B6FF0'/><circle cx='485' cy='50' r='21' fill='#D64545'/><polygon points='547,29 568,66.8 526,66.8' fill='#2F9E5B'/><rect x='585' y='26' width='48' height='48' rx='6' fill='#fff' stroke='#8A94A6' stroke-width='2.5' stroke-dasharray='6 4'/><text x='609' y='61' font-size='32' text-anchor='middle' fill='#8A94A6' font-weight='bold'>?</text></svg>",
+      "choiceImages": [
+        "<svg viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='40,13 67,61.6 13,61.6' fill='#2F9E5B'/></svg>",
+        "<svg viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='27' fill='#D64545'/></svg>",
+        "<svg viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='40,17 47.1,34.2 65.7,35.7 51.6,47.8 55.9,65.8 40,56.2 24.1,65.8 28.4,47.8 14.3,35.7 32.9,34.2' fill='#E8890C'/></svg>",
+        "<svg viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15.7' y='15.7' width='48.6' height='48.6' rx='3' fill='#3B6FF0'/></svg>"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "pattern.growing",
+      "prompt": "What number comes next?\n\n**12, 16, 20, 24, ___**",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "The change is +4 each time. 24 + 4 = **28**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "pattern.growing",
+      "prompt": "This pattern goes **down**. What number comes next?\n\n**50, 45, 40, 35, ___**",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "Each number is 5 less than the one before. 35 − 5 = **30**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "pattern.rule",
+      "prompt": "What is the rule?\n\n**7, 11, 15, 19**",
+      "choices": [
+        "add 7",
+        "add 4",
+        "add 3",
+        "add 11"
+      ],
+      "answer": 1,
+      "explanation": "The change is 7 to 11 (+4), 11 to 15 (+4), 15 to 19 (+4). The rule is **add 4**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "pattern.shapes",
+      "prompt": "Triangles are made from sticks. How many sticks will **Step 4** need?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Count: 3, 5, 7 sticks. Each new triangle shares a side, so it needs only 2 more sticks. 7 + 2 = **9**.",
+      "suffix": "sticks",
+      "image": "<svg viewBox='0 0 454 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='66' y1='75' x2='96' y2='75' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='96' cy='75' r='5.5' fill='#D64545'/><line x1='60.5' y1='65.5' x2='75.5' y2='39.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='75.5' cy='39.5' r='5.5' fill='#D64545'/><line x1='86.5' y1='39.5' x2='101.5' y2='65.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='101.5' cy='65.5' r='5.5' fill='#D64545'/><text x='81' y='111' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Step 1</text><line x1='173' y1='75' x2='203' y2='75' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='203' cy='75' r='5.5' fill='#D64545'/><line x1='199' y1='30' x2='229' y2='30' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='229' cy='30' r='5.5' fill='#D64545'/><line x1='167.5' y1='65.5' x2='182.5' y2='39.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='182.5' cy='39.5' r='5.5' fill='#D64545'/><line x1='193.5' y1='39.5' x2='208.5' y2='65.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='208.5' cy='65.5' r='5.5' fill='#D64545'/><line x1='219.5' y1='65.5' x2='234.5' y2='39.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='234.5' cy='39.5' r='5.5' fill='#D64545'/><text x='201' y='111' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Step 2</text><line x1='306' y1='75' x2='336' y2='75' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='336' cy='75' r='5.5' fill='#D64545'/><line x1='332' y1='30' x2='362' y2='30' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='362' cy='30' r='5.5' fill='#D64545'/><line x1='358' y1='75' x2='388' y2='75' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='388' cy='75' r='5.5' fill='#D64545'/><line x1='300.5' y1='65.5' x2='315.5' y2='39.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='315.5' cy='39.5' r='5.5' fill='#D64545'/><line x1='326.5' y1='39.5' x2='341.5' y2='65.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='341.5' cy='65.5' r='5.5' fill='#D64545'/><line x1='352.5' y1='65.5' x2='367.5' y2='39.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='367.5' cy='39.5' r='5.5' fill='#D64545'/><line x1='378.5' y1='39.5' x2='393.5' y2='65.5' stroke='#D9A55B' stroke-width='7' stroke-linecap='round'/><circle cx='393.5' cy='65.5' r='5.5' fill='#D64545'/><text x='347' y='111' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Step 3</text></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "pattern.shapes",
+      "prompt": "Square tables are pushed together in a row. How many children can sit at **5 tables**?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Count the seats: 4, 6, 8. Each table adds 2 seats. 4 tables: 10, 5 tables: **12**.",
+      "suffix": "children",
+      "image": "<svg viewBox='0 0 580 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='87' cy='44' r='10' fill='#E8890C'/><circle cx='87' cy='116' r='10' fill='#E8890C'/><circle cx='50' cy='80' r='10' fill='#E8890C'/><circle cx='124' cy='80' r='10' fill='#E8890C'/><rect x='64' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><text x='87' y='155' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>1 table</text><circle cx='221' cy='44' r='10' fill='#E8890C'/><circle cx='221' cy='116' r='10' fill='#E8890C'/><circle cx='267' cy='44' r='10' fill='#E8890C'/><circle cx='267' cy='116' r='10' fill='#E8890C'/><circle cx='184' cy='80' r='10' fill='#E8890C'/><circle cx='304' cy='80' r='10' fill='#E8890C'/><rect x='198' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><rect x='244' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><text x='244' y='155' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>2 tables</text><circle cx='401' cy='44' r='10' fill='#E8890C'/><circle cx='401' cy='116' r='10' fill='#E8890C'/><circle cx='447' cy='44' r='10' fill='#E8890C'/><circle cx='447' cy='116' r='10' fill='#E8890C'/><circle cx='493' cy='44' r='10' fill='#E8890C'/><circle cx='493' cy='116' r='10' fill='#E8890C'/><circle cx='364' cy='80' r='10' fill='#E8890C'/><circle cx='530' cy='80' r='10' fill='#E8890C'/><rect x='378' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><rect x='424' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><rect x='470' y='57' width='46' height='46' rx='2' fill='#C08A4E' stroke='#8A5A2B' stroke-width='2'/><text x='447' y='155' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>3 tables</text></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "pattern.table",
+      "prompt": "Look at the table. What number goes under **Step 6**?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "The change is +3. Keep going one step at a time: 11, **14**, **17**, **20**.",
+      "image": "<svg viewBox='0 0 534 122' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='106' height='42' rx='4' fill='#7C3AED'/><text x='73' y='49' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>Step</text><rect x='130' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='160' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='194' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='224' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='258' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='288' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='322' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='352' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='386' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='416' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='450' y='20' width='60' height='42' rx='4' fill='#EFE7FF'/><text x='480' y='50' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='20' y='66' width='106' height='42' rx='4' fill='#F3EEFF'/><text x='73' y='95' font-size='18' text-anchor='middle' fill='#7C3AED' font-weight='bold'>Number</text><rect x='130' y='66' width='60' height='42' rx='4' fill='#F4F5F8'/><text x='160' y='96' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='194' y='66' width='60' height='42' rx='4' fill='#F4F5F8'/><text x='224' y='96' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><rect x='258' y='66' width='60' height='42' rx='4' fill='#F4F5F8'/><text x='288' y='96' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><rect x='322' y='66' width='60' height='42' rx='4' fill='#fff' stroke='#8A94A6' stroke-width='2' stroke-dasharray='5 4'/><text x='352' y='96' font-size='22' text-anchor='middle' fill='#8A94A6' font-weight='bold'></text><rect x='386' y='66' width='60' height='42' rx='4' fill='#fff' stroke='#8A94A6' stroke-width='2' stroke-dasharray='5 4'/><text x='416' y='96' font-size='22' text-anchor='middle' fill='#8A94A6' font-weight='bold'></text><rect x='450' y='66' width='60' height='42' rx='4' fill='#fff' stroke='#8A94A6' stroke-width='2' stroke-dasharray='5 4'/><text x='480' y='96' font-size='22' text-anchor='middle' fill='#8A94A6' font-weight='bold'>?</text></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "pattern.rule",
+      "prompt": "Step 1 has 5 sticks, Step 2 has 8 sticks, Step 3 has 11 sticks.\n\nSam says the rule is \"5 sticks for each step\". Is he right?",
+      "choices": [
+        "Yes, the rule is 5 for each step",
+        "No, the rule is add 5",
+        "No, the rule is add 3",
+        "No, the rule is 3 for each step"
+      ],
+      "answer": 2,
+      "explanation": "\"5 for each step\" works for Step 1, but Step 2 would be 10, not 8. Check the change: 5 to 8 is +3, 8 to 11 is +3. The rule is **add 3**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "pattern.growing",
+      "prompt": "This pattern goes **down**. What number comes next?\n\n**64, 60, 56, 52, ___**",
+      "inputMode": "numeric",
+      "answer": [
+        "48"
+      ],
+      "explanation": "The numbers get smaller by 4 each time. 52 − 4 = **48**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "pattern.growing",
+      "prompt": "What number is missing?\n\n**23, ___, 37, 44**",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "Look at the two numbers next to each other: 37 to 44 is +7. So 23 + 7 = **30**. Check: 30 + 7 = 37. Yes!"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "pattern.shapes",
+      "prompt": "A fence is built from posts and rails. How many posts are needed for **6 sections**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Count the posts: 1 section has 2, 2 sections have 3, 3 sections have 4. Each section adds 1 post. So 6 sections need **7** posts (one more than the sections).",
+      "suffix": "posts",
+      "image": "<svg viewBox='0 0 540 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='57' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='57' y='62' width='48' height='7' rx='2' fill='#B98550'/><polygon points='45,90 45,26 51,20 57,26 57,90' fill='#7A4E25'/><polygon points='99,90 99,26 105,20 111,26 111,90' fill='#7A4E25'/><text x='78' y='126' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>1 section</text><rect x='168' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='168' y='62' width='48' height='7' rx='2' fill='#B98550'/><rect x='222' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='222' y='62' width='48' height='7' rx='2' fill='#B98550'/><polygon points='156,90 156,26 162,20 168,26 168,90' fill='#7A4E25'/><polygon points='210,90 210,26 216,20 222,26 222,90' fill='#7A4E25'/><polygon points='264,90 264,26 270,20 276,26 276,90' fill='#7A4E25'/><text x='216' y='126' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>2 sections</text><rect x='333' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='333' y='62' width='48' height='7' rx='2' fill='#B98550'/><rect x='387' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='387' y='62' width='48' height='7' rx='2' fill='#B98550'/><rect x='441' y='38' width='48' height='7' rx='2' fill='#B98550'/><rect x='441' y='62' width='48' height='7' rx='2' fill='#B98550'/><polygon points='321,90 321,26 327,20 333,26 333,90' fill='#7A4E25'/><polygon points='375,90 375,26 381,20 387,26 387,90' fill='#7A4E25'/><polygon points='429,90 429,26 435,20 441,26 441,90' fill='#7A4E25'/><polygon points='483,90 483,26 489,20 495,26 495,90' fill='#7A4E25'/><text x='408' y='126' font-size='17' text-anchor='middle' fill='#8A94A6' font-weight='bold'>3 sections</text></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "pattern.rule",
+      "prompt": "Which pattern follows the rule **\"start at 6, add 4 each time\"**?",
+      "choices": [
+        "6, 10, 14, 18",
+        "6, 10, 12, 16",
+        "10, 14, 18, 22",
+        "6, 24, 96, 384"
+      ],
+      "answer": 0,
+      "explanation": "Start at 6, then add 4 each time: 6, 10, 14, 18. The second list adds 2 once, the third does not start at 6, and the last one multiplies by 4 instead of adding 4."
+    }
+  ]
+}

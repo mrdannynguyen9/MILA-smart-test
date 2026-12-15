@@ -29,6 +29,39 @@
         "math.number",
         "quant.series"
       ]
+    },
+    {
+      "id": "subtraction",
+      "name": "Taking Away with Borrowing",
+      "icon": "➖",
+      "color": "#C2410C",
+      "readAloud": true,
+      "relatedSkills": [
+        "num.add-sub",
+        "math.operations"
+      ]
+    },
+    {
+      "id": "measuring",
+      "name": "Measuring with a Ruler",
+      "icon": "📏",
+      "color": "#0E8A9A",
+      "readAloud": true,
+      "relatedSkills": [
+        "num.measure",
+        "math.measurement"
+      ]
+    },
+    {
+      "id": "patterns",
+      "name": "Growing Patterns",
+      "icon": "🧱",
+      "color": "#7C3AED",
+      "readAloud": true,
+      "relatedSkills": [
+        "num.patterns",
+        "quant.series"
+      ]
     }
   ],
   "skills": {
@@ -43,6 +76,22 @@
     "order.largest-smallest": "Largest to smallest",
     "order.place-value": "Using place value to order",
     "order.number-line": "Numbers on a number line",
-    "order.problems": "Ordering in real life"
+    "order.problems": "Ordering in real life",
+    "sub.no-borrow": "Taking away without borrowing",
+    "sub.borrow-tens": "Borrowing from the tens",
+    "sub.borrow-hundreds": "Borrowing from the hundreds",
+    "sub.zeros": "Taking away across a zero",
+    "sub.check": "Checking by adding back",
+    "sub.problems": "Taking-away word problems",
+    "measure.from-zero": "Measuring from 0",
+    "measure.not-zero": "Measuring when it doesn't start at 0",
+    "measure.units": "cm, m, mL, L, g, kg",
+    "measure.compare": "Comparing lengths",
+    "measure.problems": "Measuring word problems",
+    "pattern.repeating": "Repeating patterns",
+    "pattern.growing": "Growing number patterns",
+    "pattern.rule": "Finding the rule",
+    "pattern.shapes": "Growing shape patterns",
+    "pattern.table": "Pattern tables"
   }
 }
