@@ -66,7 +66,10 @@ function SignIn() {
         await signInWithRedirect(auth, provider)
         return
       }
-      if (code !== 'auth/popup-closed-by-user' && code !== 'auth/cancelled-popup-request') setError("That didn't work. Please try again.")
+      if (code === 'auth/unauthorized-domain')
+        setError(`This web address (${location.hostname}) isn't allowed to sign in yet. In Firebase: Authentication → Settings → Authorized domains → add ${location.hostname}.`)
+      else if (code !== 'auth/popup-closed-by-user' && code !== 'auth/cancelled-popup-request')
+        setError(`That didn't work. Please try again. (${code || 'unknown error'})`)
       setBusy(false)
     }
   }
