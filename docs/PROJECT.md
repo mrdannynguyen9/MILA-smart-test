@@ -185,6 +185,8 @@ dates, device, PIN, backup, countdown toggle).
 
 - **2026-12-16** "Forgot PIN?" on the PIN screen: Google asks for the family account's password again (prompt=login, popup or redirect), then the parent sets a new PIN. Tip: set the parent's phone as "Parent's device" so there is always a way in.
 
+- **2026-12-16** Decided: the start screen becomes two tiles, **📝 Daily Test** (everything built so far) and **🌱 Daily Learning** (new daily curriculum routine, in this app). Plan: [`DAILY-LEARNING-PLAN.md`](DAILY-LEARNING-PLAN.md) (not built yet; decisions pending).
+
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
@@ -193,6 +195,7 @@ dates, device, PIN, backup, countdown toggle).
 - Year 3 NAPLAN 2027 confirmed 10–22 March (target date 10 March is right).
 - New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
+- Daily Learning: see DAILY-LEARNING-PLAN.md (waiting on the parent's decisions in section 9).
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
 
 ## 8. How to continue in a new conversation
