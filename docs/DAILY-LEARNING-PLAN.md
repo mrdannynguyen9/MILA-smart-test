@@ -96,7 +96,7 @@ if accuracy falls below 60%. Wrong question types come back more often, and on l
   reading log (books, pages, minutes), quick-writes done, skills covered this term against the
   curriculum, weak skills.
 - **Settings**: which activities, reading minutes, weekdays only or every day, holiday pause.
-- **Reports for Claude** include Daily Learning (sprint trend, skills, reading log).
+- **Reports for Claude** include Daily Learning (Number Practice trend, skills, reading log).
 - **🧪 Try it** can open every activity (the project rule: every screen must be triable).
 
 ---
