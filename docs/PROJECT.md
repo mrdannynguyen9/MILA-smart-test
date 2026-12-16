@@ -75,7 +75,7 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 | Program | Type | What |
 |---|---|---|
 | `naplan-y3` | daily | 65 days up to Year 3 NAPLAN: practice days, a full test weekly from day 22, writing weekly |
-| `naplan-y3-full` | daily, ongoing | Full-length tests in real test mode (Numeracy, Reading, Spelling & Grammar, Writing in turn), one a day alongside practice; written in batches of 20 (40 so far) |
+| `naplan-y3-full` | daily, ongoing | Full-length tests in real test mode (Writing, Reading, Spelling & Grammar, Numeracy in turn: the real NAPLAN order), one a day alongside practice; written in batches of 20 (40 so far) |
 | `vic-selective` | daily, multi-year | Selective Entry training from April of Year 3; stages by school year; monthly checkpoint tests |
 | `vic-selective-exams` | on-demand | Full practice papers at real exam level, in parts; try any time |
 | `practice` | topics | Topic tiles (Money, Ordering, Taking away with borrowing, Measuring, Growing patterns): a visual lesson + practice sets, redo any time |
@@ -192,6 +192,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-16** Parent confirmed: **Quick Write stays on paper** (like the real Year 3 NAPLAN writing test, which is handwritten); the app shows the prompt, keeps a 5-minute minimum and records it as done. All other Daily Learning tasks happen in the app.
 - **2026-12-16** Answer boxes have no placeholder text (an empty box, like NAPLAN text entry; "Type your answer" was cut off in narrow boxes). Checked on nap.edu.au: Numeracy uses multiple choice, text entry and drag/hot-spot items, so typed answers stay; Daily Learning keeps more typed answers on purpose (no guessing).
 - **2026-12-16** Year 3 **Term 2** written by helper writers and checked by independent reviewers: Maths Skill of the Day sk041–sk080 (fractions 1/2, 1/3, 1/4, 1/5, 1/10 as listed in VC2M3N03; measuring length, mass, capacity; turns and right angles; 3D objects; grid maps; data investigations; chance; review), Reading rd041–rd080, Problem of the Day pd041–pd080, Spelling sp009–sp016, Quick Write prompts 41–80. Codes checked on f10.vcaa.vic.edu.au (Level 3; perimeter is not in Level 3, so not taught). New skill keys: y3.fractions, y3.measure, y3.angles, y3.objects, y3.maps, y3.chance. Question pictures may now grow to 460px tall on taller screens (was 340px) so map and scale labels stay readable on the iPad.
+- **2026-12-17** Full Tests follow the real NAPLAN sequence (nap.edu.au test window: Writing on day 1, then Reading, Conventions of Language, Numeracy; one test a day here). Only `order` changed (ids and results kept): day01–day04 stay first (already started), then each round is Writing, Reading, Spelling & Grammar, Numeracy (day04, day06, day07, day05, day08 …).
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).

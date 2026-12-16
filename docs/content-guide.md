@@ -241,6 +241,10 @@ Parts are made automatically: Spelling & Grammar → dictated `spell` questions,
 `conv.spelling` questions (proofreading), then grammar and punctuation; other sections split into
 even thirds, keeping each reading passage's questions together. Use it for every full test.
 
+`naplan-y3-full` order: the tests run in the real NAPLAN sequence, **Writing → Reading → Spelling & Grammar →
+Numeracy**, by `order` (file names stay `dayNN`; ids never change). From day04 on, each round of four is
+Writing (order 4k), then Reading, Spelling & Grammar and Numeracy; new batches must keep this pattern.
+
 ## Daily Learning: Maths Skill of the Day
 
 Program `daily-learning` (`routine: true`). One file per day, `tests/skNNN.json`, played in `order`, one a day:
