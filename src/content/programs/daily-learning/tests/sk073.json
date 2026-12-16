@@ -1,0 +1,384 @@
+{
+  "id": "sk073",
+  "programId": "daily-learning",
+  "order": 73,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P02"
+  ],
+  "title": "Chance Experiments",
+  "blurb": "Today you'll do chance experiments, record the results and see why results vary.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Do a chance experiment",
+      "body": "In an **experiment** we try something lots of times and **record** what happens with **tally marks**.\n\nSara flipped a coin **20** times. She got **11** heads and **9** tails.\n\nHeads and tails are equally likely, but the results are **close**, not exactly the same.",
+      "image": "<svg viewBox='0 0 440 217' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Coin flips</text><rect x='10' y='45' width='420' height='54' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><text x='270' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='99' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='134' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>heads</text><line x1='170' y1='109' x2='170' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='109' x2='181' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='109' x2='192' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='109' x2='203' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='139' x2='208' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='109' x2='232' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='109' x2='243' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='109' x2='254' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='265' y1='109' x2='265' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='139' x2='270' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='294' y1='109' x2='294' y2='143' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='153' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='188' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tails</text><line x1='170' y1='163' x2='170' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='163' x2='181' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='163' x2='192' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='163' x2='203' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='193' x2='208' y2='167' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='163' x2='232' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='163' x2='243' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='163' x2='254' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='265' y1='163' x2='265' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='207' stroke='#1F2A44' stroke-width='2'/></svg>"
+    },
+    {
+      "title": "Results vary",
+      "body": "If you do the experiment again, you will probably get **different** results. That is normal: chance is **unpredictable**.\n\nThe **more times** you try, the closer the results usually get to what you expect.",
+      "image": "<svg viewBox='0 0 560 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='260' height='100' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='140' y='45' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Try 1: 20 flips</text><text x='140' y='85' font-size='19' text-anchor='middle' fill='#1F2A44'>11 heads, 9 tails</text><rect x='290' y='10' width='260' height='100' rx='10' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='420' y='45' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Try 2: 20 flips</text><text x='420' y='85' font-size='19' text-anchor='middle' fill='#1F2A44'>8 heads, 12 tails</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.chance",
+        "prompt": "How many times did this spinner land on **red**?",
+        "inputMode": "numeric",
+        "answer": [
+          "13"
+        ],
+        "image": "<svg viewBox='0 0 440 217' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Spinner results</text><rect x='10' y='45' width='420' height='54' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><text x='270' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='99' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='134' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><line x1='170' y1='109' x2='170' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='109' x2='181' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='109' x2='192' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='109' x2='203' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='139' x2='208' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='109' x2='232' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='109' x2='243' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='109' x2='254' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='265' y1='109' x2='265' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='139' x2='270' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='294' y1='109' x2='294' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='305' y1='109' x2='305' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='316' y1='109' x2='316' y2='143' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='153' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='188' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='170' y1='163' x2='170' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='163' x2='181' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='163' x2='192' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='163' x2='203' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='193' x2='208' y2='167' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='163' x2='232' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='163' x2='243' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='207' stroke='#1F2A44' stroke-width='2'/></svg>",
+        "explanation": "Two groups of 5 is 10, plus 3 more: **13**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Rory flipped a coin and recorded the results. How many times did it land on **heads**?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "image": "<svg viewBox='0 0 440 217' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Coin flips</text><rect x='10' y='45' width='420' height='54' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><text x='270' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='99' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='134' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>heads</text><line x1='170' y1='109' x2='170' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='109' x2='181' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='109' x2='192' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='109' x2='203' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='139' x2='208' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='109' x2='232' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='109' x2='243' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='109' x2='254' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='265' y1='109' x2='265' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='139' x2='270' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='294' y1='109' x2='294' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='305' y1='109' x2='305' y2='143' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='153' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='188' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tails</text><line x1='170' y1='163' x2='170' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='163' x2='181' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='163' x2='192' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='163' x2='203' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='193' x2='208' y2='167' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='163' x2='232' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='163' x2='243' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='163' x2='254' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='207' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "Count the tally: 5 + 5 + 2 = **12** heads."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Look at Rory's results again. How many times did he flip the coin **altogether**?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 440 217' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Coin flips</text><rect x='10' y='45' width='420' height='54' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><text x='270' y='80' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='99' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='134' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>heads</text><line x1='170' y1='109' x2='170' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='109' x2='181' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='109' x2='192' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='109' x2='203' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='139' x2='208' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='109' x2='232' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='109' x2='243' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='109' x2='254' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='265' y1='109' x2='265' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='139' x2='270' y2='113' stroke='#1F2A44' stroke-width='3'/><line x1='294' y1='109' x2='294' y2='143' stroke='#1F2A44' stroke-width='3'/><line x1='305' y1='109' x2='305' y2='143' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='153' width='420' height='54' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='188' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tails</text><line x1='170' y1='163' x2='170' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='181' y1='163' x2='181' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='192' y1='163' x2='192' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='203' y1='163' x2='203' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='193' x2='208' y2='167' stroke='#1F2A44' stroke-width='3'/><line x1='232' y1='163' x2='232' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='243' y1='163' x2='243' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='254' y1='163' x2='254' y2='197' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='207' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "12 heads + 8 tails = **20** flips."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Ellie rolled a dice and made this graph. Which number came up **most often**?",
+      "choices": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 510 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='280' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Dice rolls</text><line x1='70' y1='260' x2='490' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='228.571' x2='490' y2='228.571' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='234.571' font-size='16' text-anchor='end' fill='#1F2A44'>1</text><line x1='70' y1='197.143' x2='490' y2='197.143' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='203.143' font-size='16' text-anchor='end' fill='#1F2A44'>2</text><line x1='70' y1='165.714' x2='490' y2='165.714' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='171.714' font-size='16' text-anchor='end' fill='#1F2A44'>3</text><line x1='70' y1='134.286' x2='490' y2='134.286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='140.286' font-size='16' text-anchor='end' fill='#1F2A44'>4</text><line x1='70' y1='102.857' x2='490' y2='102.857' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='108.857' font-size='16' text-anchor='end' fill='#1F2A44'>5</text><line x1='70' y1='71.4286' x2='490' y2='71.4286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='77.4286' font-size='16' text-anchor='end' fill='#1F2A44'>6</text><line x1='70' y1='40' x2='490' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>7</text><rect x='84' y='165.714' width='42' height='94.2857' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='105' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='154' y='102.857' width='42' height='157.143' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='175' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='224' y='197.143' width='42' height='62.8571' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='245' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='294' y='134.286' width='42' height='125.714' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='315' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='364' y='40' width='42' height='220' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='385' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='434' y='165.714' width='42' height='94.2857' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='455' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='490' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "The tallest column is for **5** (7 times)."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Ali flips a coin 10 times. Which result is **most likely**?",
+      "choices": [
+        "0 heads and 10 tails",
+        "About 5 heads and about 5 tails",
+        "10 heads and 0 tails",
+        "1 head and 9 tails"
+      ],
+      "answer": 1,
+      "explanation": "Heads and tails are equally likely, so the results will **usually** be close to half each."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Tegan spun a red and blue spinner. Red came up **7** times and blue came up **13** times. How many **more** times did blue come up than red?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 390 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Spinner results</text><line x1='70' y1='260' x2='370' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='228.571' x2='370' y2='228.571' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='234.571' font-size='16' text-anchor='end' fill='#1F2A44'>2</text><line x1='70' y1='197.143' x2='370' y2='197.143' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='203.143' font-size='16' text-anchor='end' fill='#1F2A44'>4</text><line x1='70' y1='165.714' x2='370' y2='165.714' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='171.714' font-size='16' text-anchor='end' fill='#1F2A44'>6</text><line x1='70' y1='134.286' x2='370' y2='134.286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='140.286' font-size='16' text-anchor='end' fill='#1F2A44'>8</text><line x1='70' y1='102.857' x2='370' y2='102.857' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='108.857' font-size='16' text-anchor='end' fill='#1F2A44'>10</text><line x1='70' y1='71.4286' x2='370' y2='71.4286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='77.4286' font-size='16' text-anchor='end' fill='#1F2A44'>12</text><line x1='70' y1='40' x2='370' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>14</text><rect x='100' y='150' width='90' height='110' rx='0' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='145' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><rect x='250' y='55.7143' width='90' height='204.286' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='295' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='370' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "13 − 7 = **6** more times."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Why do we use **tally marks** in an experiment?",
+      "choices": [
+        "To keep count quickly as we go",
+        "To make the spinner fair",
+        "To change the results",
+        "To choose the colour"
+      ],
+      "answer": 0,
+      "explanation": "Tally marks are a fast way to **record** each result as it happens."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "What number does this tally show?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "image": "<svg viewBox='0 0 268 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='92' y1='18' x2='92' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='103' y1='18' x2='103' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='114' y1='18' x2='114' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='125' y1='18' x2='125' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='87' y1='48' x2='130' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='154' y1='18' x2='154' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='18' x2='165' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='176' y1='18' x2='176' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='187' y1='18' x2='187' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='149' y1='48' x2='192' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='216' y1='18' x2='216' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='18' x2='227' y2='52' stroke='#1F2A44' stroke-width='3'/></svg>",
+      "explanation": "Three groups of 5 is 15, plus 2 more: **17**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Zoe and Ben each flip a coin 20 times. Zoe gets 11 heads. Ben gets 8 heads. Which is true?",
+      "choices": [
+        "One of them must have cheated",
+        "Ben's coin is broken",
+        "They both should get exactly 10",
+        "Results can be different each time, so both are fine"
+      ],
+      "answer": 3,
+      "explanation": "Chance results **vary**. Getting 11 or 8 heads out of 20 is quite normal."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A spinner with 4 equal parts was spun **40** times. Red came up 9 times, blue 11 times and green 10 times. The rest were **yellow**. How many times was it yellow?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "9 + 11 + 10 = 30. Then 40 − 30 = **10** yellows."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Kofi spun a spinner 20 times and got these results. Which spinner did he **most likely** use?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='155.44' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='44.56' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='100' cy='100' r='84' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><text x='100' y='151.8' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text></svg>"
+      ],
+      "image": "<svg viewBox='0 0 390 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 spins</text><line x1='70' y1='260' x2='370' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='186.667' x2='370' y2='186.667' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='192.667' font-size='16' text-anchor='end' fill='#1F2A44'>5</text><line x1='70' y1='113.333' x2='370' y2='113.333' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='119.333' font-size='16' text-anchor='end' fill='#1F2A44'>10</text><line x1='70' y1='40' x2='370' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>15</text><rect x='100' y='40' width='90' height='220' rx='0' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='145' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><rect x='250' y='186.667' width='90' height='73.3333' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='295' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='370' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "Red came up about 3 times as often as blue, so the spinner probably had 3 red parts and 1 blue part."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Mrs Patel's class rolled a dice 30 times. They say, \"6 is the **hardest** number to roll, because it came up the least.\" Are they right?",
+      "choices": [
+        "No, every number is equally likely; results just vary",
+        "Yes, 6 is harder to roll",
+        "Yes, 6 is impossible",
+        "No, 6 is the easiest to roll"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 510 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='280' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30 dice rolls</text><line x1='70' y1='260' x2='490' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='228.571' x2='490' y2='228.571' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='234.571' font-size='16' text-anchor='end' fill='#1F2A44'>1</text><line x1='70' y1='197.143' x2='490' y2='197.143' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='203.143' font-size='16' text-anchor='end' fill='#1F2A44'>2</text><line x1='70' y1='165.714' x2='490' y2='165.714' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='171.714' font-size='16' text-anchor='end' fill='#1F2A44'>3</text><line x1='70' y1='134.286' x2='490' y2='134.286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='140.286' font-size='16' text-anchor='end' fill='#1F2A44'>4</text><line x1='70' y1='102.857' x2='490' y2='102.857' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='108.857' font-size='16' text-anchor='end' fill='#1F2A44'>5</text><line x1='70' y1='71.4286' x2='490' y2='71.4286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='77.4286' font-size='16' text-anchor='end' fill='#1F2A44'>6</text><line x1='70' y1='40' x2='490' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>7</text><rect x='84' y='71.4286' width='42' height='188.571' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='105' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='154' y='102.857' width='42' height='157.143' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='175' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='224' y='134.286' width='42' height='125.714' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='245' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='294' y='71.4286' width='42' height='188.571' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='315' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='364' y='40' width='42' height='220' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='385' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='434' y='197.143' width='42' height='62.8571' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='455' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='490' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "On a fair dice every number has the same chance. Getting fewer 6s this time is just how chance works."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Liam rolled a dice **24** times. He recorded each **6** with a tally mark. How many times did he **not** roll a 6?",
+      "inputMode": "numeric",
+      "answer": [
+        "19"
+      ],
+      "image": "<svg viewBox='0 0 122 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/></svg>",
+      "explanation": "The tally shows 5 sixes. 24 − 5 = **19** rolls that were not 6."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "A coin was flipped 30 times. Choose the **two** results that are most believable.",
+      "choices": [
+        "14 heads, 16 tails",
+        "30 heads, 0 tails",
+        "16 heads, 14 tails",
+        "0 heads, 30 tails"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Heads and tails are equally likely, so results close to 15 each are most believable."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Hamid spun a spinner 20 times: red **12**, blue **3**, green **5**. Which colour is probably the **biggest** part of the spinner?",
+      "choices": [
+        "blue",
+        "green",
+        "red",
+        "all the parts are the same size"
+      ],
+      "answer": 2,
+      "explanation": "Red came up the most, so red is probably the biggest part."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "A spinner has 2 equal parts, red and blue. It is spun **50** times. About how many reds would you expect?",
+      "choices": [
+        "about 5",
+        "about 25",
+        "about 45",
+        "about 100"
+      ],
+      "answer": 1,
+      "explanation": "Red is half of the spinner, so expect about half of 50: about **25**. It could be a bit more or a bit less. (100 is impossible: there are only 50 spins.)"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Gabriel flipped a coin 20 times. He got **9** tails. How many heads did he get?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "20 − 9 = **11** heads."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Ivy's spinner landed on **blue 19 times** out of 20 spins. What is the best guess about her spinner?",
+      "choices": [
+        "Blue is most of the spinner",
+        "Blue is a tiny part",
+        "The spinner has no blue",
+        "All the parts are the same size"
+      ],
+      "answer": 0,
+      "explanation": "Blue came up nearly every time, so blue probably covers most of the spinner."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which is the **best** way to test whether a coin is fair?",
+      "choices": [
+        "Flip it once",
+        "Flip it 4 times",
+        "Just look at it",
+        "Flip it 100 times and record the results"
+      ],
+      "answer": 3,
+      "explanation": "The more times you try, the more you can trust the results. 100 flips is best."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Ana rolled a dice **24** times. The column for **6** is missing from her graph. How many 6s did she roll?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 510 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='280' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>24 dice rolls</text><line x1='70' y1='260' x2='490' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='228.571' x2='490' y2='228.571' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='234.571' font-size='16' text-anchor='end' fill='#1F2A44'>1</text><line x1='70' y1='197.143' x2='490' y2='197.143' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='203.143' font-size='16' text-anchor='end' fill='#1F2A44'>2</text><line x1='70' y1='165.714' x2='490' y2='165.714' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='171.714' font-size='16' text-anchor='end' fill='#1F2A44'>3</text><line x1='70' y1='134.286' x2='490' y2='134.286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='140.286' font-size='16' text-anchor='end' fill='#1F2A44'>4</text><line x1='70' y1='102.857' x2='490' y2='102.857' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='108.857' font-size='16' text-anchor='end' fill='#1F2A44'>5</text><line x1='70' y1='71.4286' x2='490' y2='71.4286' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='77.4286' font-size='16' text-anchor='end' fill='#1F2A44'>6</text><line x1='70' y1='40' x2='490' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>7</text><rect x='84' y='102.857' width='42' height='157.143' rx='0' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='105' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='154' y='165.714' width='42' height='94.2857' rx='0' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='175' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='224' y='71.4286' width='42' height='188.571' rx='0' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='245' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='294' y='134.286' width='42' height='125.714' rx='0' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='315' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='364' y='197.143' width='42' height='62.8571' rx='0' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='385' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='455' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='490' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "5 + 3 + 6 + 4 + 2 = 20. Then 24 − 20 = **4** sixes."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which tally shows **23**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "choiceImages": [
+        "<svg viewBox='0 0 400 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='92' y1='18' x2='92' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='103' y1='18' x2='103' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='114' y1='18' x2='114' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='125' y1='18' x2='125' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='87' y1='48' x2='130' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='154' y1='18' x2='154' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='18' x2='165' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='176' y1='18' x2='176' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='187' y1='18' x2='187' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='149' y1='48' x2='192' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='216' y1='18' x2='216' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='18' x2='227' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='238' y1='18' x2='238' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='249' y1='18' x2='249' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='211' y1='48' x2='254' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='278' y1='18' x2='278' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='289' y1='18' x2='289' y2='52' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 400 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='92' y1='18' x2='92' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='103' y1='18' x2='103' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='114' y1='18' x2='114' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='125' y1='18' x2='125' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='87' y1='48' x2='130' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='154' y1='18' x2='154' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='18' x2='165' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='176' y1='18' x2='176' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='187' y1='18' x2='187' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='149' y1='48' x2='192' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='216' y1='18' x2='216' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='18' x2='227' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='238' y1='18' x2='238' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='249' y1='18' x2='249' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='211' y1='48' x2='254' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='278' y1='18' x2='278' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='289' y1='18' x2='289' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='300' y1='18' x2='300' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='311' y1='18' x2='311' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='273' y1='48' x2='316' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='340' y1='18' x2='340' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='351' y1='18' x2='351' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='362' y1='18' x2='362' y2='52' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 400 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='92' y1='18' x2='92' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='103' y1='18' x2='103' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='114' y1='18' x2='114' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='125' y1='18' x2='125' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='87' y1='48' x2='130' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='154' y1='18' x2='154' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='18' x2='165' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='176' y1='18' x2='176' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='187' y1='18' x2='187' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='149' y1='48' x2='192' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='216' y1='18' x2='216' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='18' x2='227' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='238' y1='18' x2='238' y2='52' stroke='#1F2A44' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 400 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='18' x2='30' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='41' y1='18' x2='41' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='52' y1='18' x2='52' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='63' y1='18' x2='63' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='25' y1='48' x2='68' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='92' y1='18' x2='92' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='103' y1='18' x2='103' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='114' y1='18' x2='114' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='125' y1='18' x2='125' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='87' y1='48' x2='130' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='154' y1='18' x2='154' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='165' y1='18' x2='165' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='176' y1='18' x2='176' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='187' y1='18' x2='187' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='149' y1='48' x2='192' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='216' y1='18' x2='216' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='227' y1='18' x2='227' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='238' y1='18' x2='238' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='249' y1='18' x2='249' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='211' y1='48' x2='254' y2='22' stroke='#1F2A44' stroke-width='3'/><line x1='278' y1='18' x2='278' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='289' y1='18' x2='289' y2='52' stroke='#1F2A44' stroke-width='3'/><line x1='300' y1='18' x2='300' y2='52' stroke='#1F2A44' stroke-width='3'/></svg>"
+      ],
+      "explanation": "Four groups of 5 is 20, plus 3 more is **23**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Dev spun a spinner with 4 equal parts (red, blue, green, yellow) only **8** times. Red came up 4 times. He says red must be the biggest part. What is his mistake?",
+      "choices": [
+        "Red is impossible",
+        "8 spins is too few to be sure; results vary",
+        "He should only count blue",
+        "Nothing, he is right"
+      ],
+      "answer": 1,
+      "explanation": "The parts are equal, so each colour is equally likely. With only 8 spins, results can easily be uneven."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A bag has 1 red and 1 blue counter. Maya picks one, writes down the colour and puts it back. She does this **40** times. Red came up **22** times. How many times did blue come up?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "40 − 22 = **18** blues."
+    },
+    {
+      "id": "q23",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "A fair coin is flipped 10 times. Choose the **two** sentences that are true.",
+      "choices": [
+        "You might get 6 heads and 4 tails",
+        "You will always get exactly 5 heads",
+        "You might get 3 heads and 7 tails",
+        "Getting tails is impossible"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Results vary, so 6 heads or 3 heads could happen. You won't always get exactly 5."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Freya spun a spinner 40 times and got these results. Which spinner did she most likely use?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 172.7 142.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L172.7 142.0 A84 84 0 0 1 27.3 142.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L27.3 142.0 A84 84 0 0 1 100.0 16.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='148.012' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='100' y='161.04' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='51.9876' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='155.44' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 100.0 184.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='155.44' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 1 1 16.0 100.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text></svg>"
+      ],
+      "image": "<svg viewBox='0 0 390 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40 spins</text><line x1='70' y1='260' x2='370' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='205' x2='370' y2='205' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='211' font-size='16' text-anchor='end' fill='#1F2A44'>5</text><line x1='70' y1='150' x2='370' y2='150' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='156' font-size='16' text-anchor='end' fill='#1F2A44'>10</text><line x1='70' y1='95' x2='370' y2='95' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='101' font-size='16' text-anchor='end' fill='#1F2A44'>15</text><line x1='70' y1='40' x2='370' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>20</text><rect x='90' y='150' width='60' height='110' rx='0' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='120' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><rect x='190' y='150' width='60' height='110' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='220' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><rect x='290' y='40' width='60' height='220' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='320' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='370' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of times</text></svg>",
+      "explanation": "Green came up about twice as often as red or blue, so green is probably half the spinner and red and blue a quarter each."
+    }
+  ]
+}

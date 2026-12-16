@@ -5,7 +5,7 @@ pick new topics, passages, words and contexts, and practise the skills with the 
 
 ## Daily Learning (`daily-learning`)
 
-128 tests, 1440 questions. Ongoing: add blocks over time.
+256 tests, 2880 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
@@ -13,29 +13,35 @@ pick new topics, passages, words and contexts, and practise the skills with the 
 - Subtracting (`num.sub`): 0
 - Multiplying (`num.mul`): 0
 - Dividing (`num.div`): 0
-- Reading: characters, feelings and mood (`y3.read.character`): 21
 - Partitioning and regrouping numbers (`y3.partition`): 24
-- Reading: author's purpose and text type (`y3.read.purpose`): 41
+- Reading: characters, feelings and mood (`y3.read.character`): 37
 - Odd and even numbers (`y3.odd-even`): 48
 - Written adding (columns) (`y3.written-add`): 48
 - Written subtracting (columns) (`y3.written-sub`): 48
 - Adding and subtracting are opposites; missing numbers (`y3.inverse`): 48
 - Rounding and estimating (`y3.estimate`): 48
-- Dividing: sharing, grouping and facts (`y3.divide`): 48
 - Number patterns and algorithms (`y3.patterns`): 48
-- Data: tables and graphs (`y3.data`): 48
-- Reading: how the text is organised (`y3.read.structure`): 52
-- Reading: word meanings (`y3.read.vocab`): 54
-- Place value and numbers to 10 000 (`y3.place-value`): 72
-- Word problems (`y3.word-problems`): 72
-- Money (`y3.money`): 72
-- Reading: finding information (`y3.read.locate`): 75
-- Reading: working things out (inferring) (`y3.read.infer`): 77
-- Problem solving (several steps) (`y3.problem-solving`): 80
-- Spelling (`y3.spelling`): 80
-- Mental adding and subtracting (`y3.mental-add-sub`): 96
-- Multiplying: groups, arrays and facts (`y3.multiply`): 120
+- Dividing: sharing, grouping and facts (`y3.divide`): 72
+- Angles and turns (`y3.angles`): 72
+- 3D objects (`y3.objects`): 72
+- Maps and plans (`y3.maps`): 72
+- Chance (`y3.chance`): 72
+- Reading: author's purpose and text type (`y3.read.purpose`): 75
+- Place value and numbers to 10 000 (`y3.place-value`): 96
+- Word problems (`y3.word-problems`): 96
+- Money (`y3.money`): 96
+- Reading: how the text is organised (`y3.read.structure`): 98
+- Reading: word meanings (`y3.read.vocab`): 119
+- Mental adding and subtracting (`y3.mental-add-sub`): 120
 - Time: clocks and duration (`y3.time`): 120
+- Data: tables and graphs (`y3.data`): 120
+- Reading: working things out (inferring) (`y3.read.infer`): 147
+- Problem solving (several steps) (`y3.problem-solving`): 160
+- Spelling (`y3.spelling`): 160
+- Reading: finding information (`y3.read.locate`): 164
+- Multiplying: groups, arrays and facts (`y3.multiply`): 168
+- Fractions (`y3.fractions`): 192
+- Measuring: length, mass and capacity (`y3.measure`): 240
 
 ### Passages used
 
@@ -79,14 +85,54 @@ pick new topics, passages, words and contexts, and practise the skills with the 
 - rd038: Hiccups (Poem)
 - rd039: First Aid Is for Kids Too
 - rd040: Make a Rubber-Band Guitar (Procedure)
+- rd041: Low Like a Bucket (Story)
+- rd042: Cassowaries: Gardeners of the Rainforest (Information)
+- rd043: A Letter from Tasmania (Letter)
+- rd044: Every School Needs Chickens (Persuasive text)
+- rd045: Marie Curie: A Scientist Who Never Gave Up (Biography)
+- rd046: Racing the Tide (Story)
+- rd047: Saturn: The Ringed Planet (Information)
+- rd048: My Week on the Dairy Farm (Diary)
+- rd049: Why Play Just One Sport? (Persuasive text)
+- rd050: Bilby Joeys Pop Up at Sanctuary (News report)
+- rd051: Ten Points for a Camel (Story)
+- rd052: How a Rainbow Is Made (Information)
+- rd053: The Lyrebird's Concert (Poem)
+- rd054: Our School Needs a Board Game Club (Persuasive text)
+- rd055: Make a Lava Lamp in a Jar (Procedure)
+- rd056: The Pumpkin Bigger Than Me (Story)
+- rd057: Venice: A City on the Water (Information)
+- rd058: A Letter from Darwin (Letter)
+- rd059: Clouds Don't Stop the Sun (Persuasive text)
+- rd060: Ash Barty: A Champion with a Smile (Biography)
+- rd061: The Great Pancake Flip (Story)
+- rd062: Ancient Rome: A City of Builders (Information)
+- rd063: The Library at Lunchtime (Poem)
+- rd064: Sleep Is a Superpower (Persuasive text)
+- rd065: Make Your Own Playdough (Procedure)
+- rd066: Talking with Pencils (Story)
+- rd067: The Printing Press: Books for Everyone (Information)
+- rd068: A Letter from the Train Depot (Letter)
+- rd069: Every School Needs a Buddy Bench (Persuasive text)
+- rd070: Howard Florey: The Medicine Maker (Biography)
+- rd071: The Museum Sleepover (Story)
+- rd072: Teeth: The Tools in Your Mouth (Information)
+- rd073: My Paddle Steamer Diary (Diary)
+- rd074: Every Kid Should Help at Home (Persuasive text)
+- rd075: Town Says Goodbye to Favourite Postie (News report)
+- rd076: Rosa's First Word (Story)
+- rd077: The Magic of Mixing Colours (Information)
+- rd078: The Week Jack and I Fell Out (Poem)
+- rd079: Our School Should Hold a Careers Day (Persuasive text)
+- rd080: Make a Flip Book (Procedure)
 
 ### Spelling words used
 
-alone, apples, bike, bird, bone, buses, bushes, butterflies, cake, chain, cheek, clay, clean, closed, corner, cry, dancing, drain, dresses, dry, escape, explain, farm, fight, first, fly, foam, funny, garden, grabbed, hear, her, here, hiding, hurt, jellies, kite, loaf, lollies, lucky, lunches, midnight, monkeys, paid, pillow, planned, prize, riding, right, rockets, rope, running, saved, shade, shadow, shopping, short, sigh, sleep, slide, speak, sport, start, stone, sunny, swimming, team, teeth, their, there, throat, today, too, tray, tree, two, wear, where, write, yellow
+alone, apples, backpack, bike, bird, bone, brown, buses, bushes, busiest, butterflies, cage, cake, chain, cheek, circle, clay, clean, closed, clue, coin, colder, corner, count, crew, cry, cupcake, dancing, does, drain, dresses, drew, dry, easier, enjoy, escape, explain, face, farm, faster, fence, fight, first, flower, flute, fly, foam, food, football, funny, garden, giant, glue, grabbed, hear, hedge, her, here, hiding, hotter, house, huge, hurt, ice, jellies, kite, knee, knob, know, lamb, lighthouse, loaf, lollies, lucky, lunches, magic, many, midnight, monkeys, moon, numb, once, one, paid, pair, pencil, pillow, planned, plumber, point, pool, popcorn, prize, raincoat, rebuild, refill, reopen, retell, reuse, riding, right, rockets, rope, rule, running, safest, sandcastle, saved, sea, seashell, shade, shadow, shopping, short, sigh, sleep, slide, smallest, soil, south, speak, sport, starfish, start, stone, sunny, swimming, team, teeth, their, there, thinnest, throat, today, too, town, toy, tray, tree, true, two, unkind, unlucky, unsafe, unsure, unwell, waterfall, wear, week, wetter, where, whole, wider, would, wreck, wriggle, write, wrong, wrote, yellow
 
 ### Tests
 
-sk001 Hundreds, Tens and Ones · sk002 Numbers to 10 000 · sk003 Comparing and Ordering Numbers · sk004 Odd and Even Numbers · sk005 Odd and Even Answers · sk006 Partitioning Numbers · sk007 Doubles and Making Ten · sk008 Jumping Through Ten · sk009 Adding 2-Digit Numbers in Your Head · sk010 Subtracting 2-Digit Numbers in Your Head · sk011 Column Adding with Carrying · sk012 Column Adding with 3-Digit Numbers · sk013 Column Subtracting with Trading · sk014 Column Subtracting with 3-Digit Numbers · sk015 Fact Families: Adding and Subtracting Are Opposites · sk016 Finding the Missing Number · sk017 Rounding to the Nearest 10 and 100 · sk018 Is My Answer Reasonable? · sk019 Word Problems: One Step · sk020 Word Problems: Two Steps · sk021 Equal Groups and Arrays · sk022 Twos, Fives and Tens · sk023 The Threes · sk024 The Fours: Double the Twos · sk025 Dividing: Sharing and Grouping · sk026 Division Facts from Times Facts · sk027 Multiplying a 2-Digit Number (Split It) · sk028 Times and Sharing Word Problems · sk029 Number Patterns and Skip Counting · sk030 Following Steps: Number Machines and Flowcharts · sk031 O'clock, Half Past, Quarter Past and Quarter To · sk032 Telling the Time to 5 Minutes · sk033 Telling the Time to the Minute · sk034 Seconds, Minutes, Hours and Days · sk035 How Long Did It Take? · sk036 Dollars and Cents · sk037 Same Amount, Different Ways · sk038 Working Out Change · sk039 Tally Marks and Tables · sk040 Picture Graphs and Column Graphs · rd001 Nina's First Nippers Day · rd002 Platypuses: Nature's Puzzle · rd003 Counting Stars · rd004 Walk to School on Wednesdays · rd005 Make a Straw Rocket · rd006 Pepper Joins the Race · rd007 Uluru · rd008 A Letter from Broome · rd009 Every Child Should Learn to Swim · rd010 Cathy Freeman · rd011 Shooting Stars in the Backyard · rd012 Mars: The Red Planet · rd013 My Snow Trip Diary · rd014 Screens Off at Dinner · rd015 Seal Takes a Nap on Busy Beach · rd016 The Super Wake-Up Machine · rd017 Kookaburras · rd018 The Rock Pool · rd019 Our School Needs Nest Boxes · rd020 Build a Bug Hotel · rd021 The Umbrella That Flew · rd022 Why Is the Sea Salty? · rd023 The Band at Number Nine · rd024 Our School Needs a Mural · rd025 How to Make Damper · rd026 Ruby's Lucky Plate · rd027 The Bones Inside You · rd028 Thank You, Firefighters · rd029 Let Us Play in the Rain · rd030 Nellie Melba: A Voice from Melbourne · rd031 Teta's Secret Ingredient · rd032 Clouds: Water in the Sky · rd033 My Art Camp Diary · rd034 Start the Day with a Wriggle · rd035 Giant Lamington Feeds a Whole Town · rd036 The Beat Goes On · rd037 Vikings: Sailors of the North · rd038 Hiccups · rd039 First Aid Is for Kids Too · rd040 Make a Rubber-Band Guitar · pd001 Card Tricks · pd002 Mystery Numbers · pd003 Who Came Second? · pd004 Odd Street · pd005 Odd or Even? · pd006 Trays and Blocks · pd007 Shells and Fruit · pd008 Frog Jumps · pd009 Points and Pairs · pd010 Count Down · pd011 Library Week · pd012 Big Totals · pd013 Beads and Cards · pd014 The Busy Bakery · pd015 Check It! · pd016 Balance and Symbols · pd017 Round and Round · pd018 Good Guess? · pd019 All Aboard · pd020 Giant Pumpkins · pd021 Rows and Rows · pd022 Tickets and Bean Bags · pd023 Wheels and Pages · pd024 Legs, Legs, Legs · pd025 Share It Out · pd026 Mystery Numbers · pd027 Eggs and Buses · pd028 Party Time · pd029 Spot the Pattern · pd030 Number Machines · pd031 Who Came When? · pd032 Bells and Watches · pd033 Every Minute Counts · pd034 Minutes and Seconds · pd035 How Long? · pd036 Money Box · pd037 So Many Ways · pd038 Change Please · pd039 Tally Detectives · pd040 Graph Detectives · sp001 Long a: ai, ay, a_e · sp002 Long e: ee, ea, y · sp003 Long i: igh, i_e, y · sp004 Long o: oa, ow, o_e · sp005 ar, or, er, ir, ur · sp006 Adding -ing and -ed · sp007 Plurals: -s, -es, -ies · sp008 Homophones
+sk001 Hundreds, Tens and Ones · sk002 Numbers to 10 000 · sk003 Comparing and Ordering Numbers · sk004 Odd and Even Numbers · sk005 Odd and Even Answers · sk006 Partitioning Numbers · sk007 Doubles and Making Ten · sk008 Jumping Through Ten · sk009 Adding 2-Digit Numbers in Your Head · sk010 Subtracting 2-Digit Numbers in Your Head · sk011 Column Adding with Carrying · sk012 Column Adding with 3-Digit Numbers · sk013 Column Subtracting with Trading · sk014 Column Subtracting with 3-Digit Numbers · sk015 Fact Families: Adding and Subtracting Are Opposites · sk016 Finding the Missing Number · sk017 Rounding to the Nearest 10 and 100 · sk018 Is My Answer Reasonable? · sk019 Word Problems: One Step · sk020 Word Problems: Two Steps · sk021 Equal Groups and Arrays · sk022 Twos, Fives and Tens · sk023 The Threes · sk024 The Fours: Double the Twos · sk025 Dividing: Sharing and Grouping · sk026 Division Facts from Times Facts · sk027 Multiplying a 2-Digit Number (Split It) · sk028 Times and Sharing Word Problems · sk029 Number Patterns and Skip Counting · sk030 Following Steps: Number Machines and Flowcharts · sk031 O'clock, Half Past, Quarter Past and Quarter To · sk032 Telling the Time to 5 Minutes · sk033 Telling the Time to the Minute · sk034 Seconds, Minutes, Hours and Days · sk035 How Long Did It Take? · sk036 Dollars and Cents · sk037 Same Amount, Different Ways · sk038 Working Out Change · sk039 Tally Marks and Tables · sk040 Picture Graphs and Column Graphs · sk041 Equal Parts and Halves · sk042 Quarters · sk043 Thirds and Fifths · sk044 Tenths · sk045 More Than One Part · sk046 Fractions of a Group · sk047 Fractions on a Number Line · sk048 Making a Whole and Comparing · sk049 Which Unit? · sk050 Measuring with a Ruler · sk051 Metres and Centimetres · sk052 Estimating Length · sk053 Grams and Kilograms · sk054 Millilitres and Litres · sk055 Reading Scales · sk056 Comparing and Ordering · sk057 Measurement Word Problems · sk058 Estimating Mass and Capacity · sk059 Turns · sk060 Right Angles · sk061 Smaller or Bigger than a Right Angle · sk062 Faces, Edges and Vertices · sk063 Prisms, Pyramids and Curved Objects · sk064 Roll, Stack, Slide and Views · sk065 Grid Maps · sk066 Directions and Position · sk067 Plans and Map Keys · sk068 Asking Questions and Collecting Data · sk069 Showing Data Different Ways · sk070 Investigations: What Does the Data Tell Us? · sk071 Certain, Likely, Unlikely, Impossible · sk072 Coins, Dice and Spinners · sk073 Chance Experiments · sk074 Times and Division Facts · sk075 Multiplying Bigger Numbers · sk076 Sharing with Some Left Over · sk077 Numbers Beyond 10 000 · sk078 Choosing a Strategy · sk079 Adding Prices and Change from $20 and $50 · sk080 Term 2 Review: Multi-Step Problems · rd001 Nina's First Nippers Day · rd002 Platypuses: Nature's Puzzle · rd003 Counting Stars · rd004 Walk to School on Wednesdays · rd005 Make a Straw Rocket · rd006 Pepper Joins the Race · rd007 Uluru · rd008 A Letter from Broome · rd009 Every Child Should Learn to Swim · rd010 Cathy Freeman · rd011 Shooting Stars in the Backyard · rd012 Mars: The Red Planet · rd013 My Snow Trip Diary · rd014 Screens Off at Dinner · rd015 Seal Takes a Nap on Busy Beach · rd016 The Super Wake-Up Machine · rd017 Kookaburras · rd018 The Rock Pool · rd019 Our School Needs Nest Boxes · rd020 Build a Bug Hotel · rd021 The Umbrella That Flew · rd022 Why Is the Sea Salty? · rd023 The Band at Number Nine · rd024 Our School Needs a Mural · rd025 How to Make Damper · rd026 Ruby's Lucky Plate · rd027 The Bones Inside You · rd028 Thank You, Firefighters · rd029 Let Us Play in the Rain · rd030 Nellie Melba: A Voice from Melbourne · rd031 Teta's Secret Ingredient · rd032 Clouds: Water in the Sky · rd033 My Art Camp Diary · rd034 Start the Day with a Wriggle · rd035 Giant Lamington Feeds a Whole Town · rd036 The Beat Goes On · rd037 Vikings: Sailors of the North · rd038 Hiccups · rd039 First Aid Is for Kids Too · rd040 Make a Rubber-Band Guitar · rd041 Low Like a Bucket · rd042 Cassowaries: Gardeners of the Rainforest · rd043 A Letter from Tasmania · rd044 Every School Needs Chickens · rd045 Marie Curie: A Scientist Who Never Gave Up · rd046 Racing the Tide · rd047 Saturn: The Ringed Planet · rd048 My Week on the Dairy Farm · rd049 Why Play Just One Sport? · rd050 Bilby Joeys Pop Up at Sanctuary · rd051 Ten Points for a Camel · rd052 How a Rainbow Is Made · rd053 The Lyrebird's Concert · rd054 Our School Needs a Board Game Club · rd055 Make a Lava Lamp in a Jar · rd056 The Pumpkin Bigger Than Me · rd057 Venice: A City on the Water · rd058 A Letter from Darwin · rd059 Clouds Don't Stop the Sun · rd060 Ash Barty: A Champion with a Smile · rd061 The Great Pancake Flip · rd062 Ancient Rome: A City of Builders · rd063 The Library at Lunchtime · rd064 Sleep Is a Superpower · rd065 Make Your Own Playdough · rd066 Talking with Pencils · rd067 The Printing Press: Books for Everyone · rd068 A Letter from the Train Depot · rd069 Every School Needs a Buddy Bench · rd070 Howard Florey: The Medicine Maker · rd071 The Museum Sleepover · rd072 Teeth: The Tools in Your Mouth · rd073 My Paddle Steamer Diary · rd074 Every Kid Should Help at Home · rd075 Town Says Goodbye to Favourite Postie · rd076 Rosa's First Word · rd077 The Magic of Mixing Colours · rd078 The Week Jack and I Fell Out · rd079 Our School Should Hold a Careers Day · rd080 Make a Flip Book · pd001 Card Tricks · pd002 Mystery Numbers · pd003 Who Came Second? · pd004 Odd Street · pd005 Odd or Even? · pd006 Trays and Blocks · pd007 Shells and Fruit · pd008 Frog Jumps · pd009 Points and Pairs · pd010 Count Down · pd011 Library Week · pd012 Big Totals · pd013 Beads and Cards · pd014 The Busy Bakery · pd015 Check It! · pd016 Balance and Symbols · pd017 Round and Round · pd018 Good Guess? · pd019 All Aboard · pd020 Giant Pumpkins · pd021 Rows and Rows · pd022 Tickets and Bean Bags · pd023 Wheels and Pages · pd024 Legs, Legs, Legs · pd025 Share It Out · pd026 Mystery Numbers · pd027 Eggs and Buses · pd028 Party Time · pd029 Spot the Pattern · pd030 Number Machines · pd031 Who Came When? · pd032 Bells and Watches · pd033 Every Minute Counts · pd034 Minutes and Seconds · pd035 How Long? · pd036 Money Box · pd037 So Many Ways · pd038 Change Please · pd039 Tally Detectives · pd040 Graph Detectives · pd041 Half Each Time · pd042 Quarters Everywhere · pd043 Thirds and Fifths · pd044 Ten Equal Parts · pd045 More Than One Part · pd046 Part of a Group · pd047 On the Line · pd048 Make a Whole · pd049 Mixed-Up Labels · pd050 Ruler Puzzles · pd051 Metres and Centimetres · pd052 About How Far? · pd053 Weigh It Up · pd054 Jugs and Baths · pd055 Read the Scale · pd056 Which Is More? · pd057 Ribbons and Books · pd058 Good Guesses · pd059 Turn Around · pd060 Right Angles · pd061 Corners and Clocks · pd062 Cube Puzzles · pd063 Straws and Clay · pd064 Stacks and Views · pd065 Treasure Island · pd066 Left, Right, Turn · pd067 Plans from Above · pd068 Survey Time · pd069 Change the Graph · pd070 Data Detectives · pd071 Chance Choices · pd072 All the Outcomes · pd073 Experiment Results · pd074 Packs and Symbols · pd075 Big Times · pd076 Left Over · pd077 Five-Digit Puzzles · pd078 Smart Sums · pd079 Shopping Trip · pd080 Term Review Challenge · sp001 Long a: ai, ay, a_e · sp002 Long e: ee, ea, y · sp003 Long i: igh, i_e, y · sp004 Long o: oa, ow, o_e · sp005 ar, or, er, ir, ur · sp006 Adding -ing and -ed · sp007 Plurals: -s, -es, -ies · sp008 Homophones · sp009 The oo sound: oo, ew, ue, u_e · sp010 ou, ow, oi and oy · sp011 Soft c and soft g · sp012 Silent letters: kn, wr, mb · sp013 Compound words · sp014 Adding -er and -est · sp015 Prefixes un- and re- · sp016 More homophones and tricky words
 
 ## NAPLAN Year 3 Practice (`naplan-y3`)
 

@@ -1,0 +1,151 @@
+{
+  "id": "rd057",
+  "programId": "daily-learning",
+  "order": 1057,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Venice: A City on the Water",
+  "blurb": "Visit a city where the streets are made of water.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Venice: A City on the Water",
+      "kind": "Information",
+      "body": "Imagine a city where cars and buses cannot go. In the old city, canals filled with water take the place of roads, and people travel by boat or on foot. This city is real. It is Venice, in the north of Italy.\n\n**A city on islands**\n\nVenice is built on more than one hundred small islands in a lagoon. A lagoon is an area of calm, shallow sea water that is partly cut off from the open sea. Long ago, people moved to these muddy islands to stay safe from enemies on the mainland. Slowly, they turned the islands into a busy, beautiful city.\n\n**Built on wooden posts**\n\nBuilding on soft mud is tricky. To make the ground strong enough, the builders of Venice hammered huge numbers of wooden posts deep into the mud, packed tightly side by side. Then they laid stone on top, and built houses, churches and palaces on the stone. Many of these wooden posts have been holding up the city for hundreds of years. Because they are buried under water and mud, away from the air, they have not rotted away.\n\n**Getting around**\n\nCanals wind between the buildings like streets. The biggest is the Grand Canal, which curves through the middle of the city like a giant letter S. People catch water buses to school and work. Boats deliver food to shops, collect rubbish and carry goods. There are even water ambulances and fire boats! Venice is also famous for its gondolas. These are long, narrow black boats that a gondolier steers with one long oar while standing at the back.\n\nTo walk from place to place, people cross the canals on bridges. Venice has hundreds of them. Some are big and grand, and some are so small you can cross them in a few steps.\n\n**Too much water**\n\nSometimes, especially in autumn and winter, very high tides flood parts of the city. The water spills out of the canals and covers the squares and footpaths. Locals pull on tall rubber boots and walk along raised wooden walkways. To protect the city, Italy has built huge gates that can rise up from the seabed to hold back the highest tides.\n\n**A favourite place to visit**\n\nVenice is one of the most visited cities in the world. People come to ride in gondolas, admire the old buildings and watch the boats on the canals. So many visitors come that the city is looking for ways to protect it for the people who live there."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is Venice?",
+      "choices": [
+        "in the north of Italy",
+        "in the south of France",
+        "on an island near Australia",
+        "in the middle of a desert"
+      ],
+      "answer": 0,
+      "explanation": "The first paragraph says, \"It is Venice, in the north of Italy.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a **lagoon**?",
+      "choices": [
+        "a deep, rough ocean",
+        "a kind of boat",
+        "calm, shallow sea water partly cut off from the open sea",
+        "a river that runs through a city"
+      ],
+      "answer": 2,
+      "explanation": "The text explains, \"A lagoon is an area of calm, shallow sea water that is partly cut off from the open sea.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did people first move to the muddy islands?",
+      "choices": [
+        "to catch fish",
+        "to build gondolas",
+        "to find gold",
+        "to stay safe from enemies on the mainland"
+      ],
+      "answer": 3,
+      "explanation": "The text says people moved there \"to stay safe from enemies on the mainland\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why have the wooden posts under Venice lasted for hundreds of years?",
+      "choices": [
+        "They are painted every year.",
+        "They are buried under water and mud, away from the air.",
+        "They are made of stone.",
+        "They are replaced every winter."
+      ],
+      "answer": 1,
+      "explanation": "The text says, \"Because they are buried under water and mud, away from the air, they have not rotted away.\""
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** jobs are done by boats in Venice?",
+      "choices": [
+        "delivering food to shops",
+        "building bridges",
+        "collecting rubbish",
+        "digging new islands",
+        "fixing the wooden posts"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text says, \"Boats deliver food to shops, collect rubbish and carry goods.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you find out about floods in Venice?",
+      "choices": [
+        "A city on islands",
+        "Getting around",
+        "Too much water",
+        "Built on wooden posts"
+      ],
+      "answer": 2,
+      "explanation": "The section \"Too much water\" explains how very high tides flood the squares and footpaths."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "The Grand Canal curves \"like a giant letter S\". Why does the author say this?",
+      "choices": [
+        "to show the canal is shaped like a snake",
+        "to say the canal starts with S",
+        "to show the canal is very short",
+        "to help readers picture the shape of the canal"
+      ],
+      "answer": 3,
+      "explanation": "Comparing the canal to a letter S helps readers imagine how it bends through the city."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a gondolier",
+        "to give information about the city of Venice",
+        "to persuade readers not to visit Venice",
+        "to explain how to build a boat"
+      ],
+      "answer": 1,
+      "explanation": "This information text uses headings and facts to teach readers about Venice."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "rd061",
+  "programId": "daily-learning",
+  "order": 1061,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Great Pancake Flip",
+  "blurb": "Kai tries a fancy pancake flip for Mum's birthday, and it does not go as planned.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Great Pancake Flip",
+      "kind": "Story",
+      "body": "Sunday was Mum's birthday, and Kai had a plan. He would make her pancakes for breakfast, and he would flip them high in the air like the chefs on television.\n\n\"Are you sure about this?\" asked his big sister, Leilani, leaning on the kitchen bench. \"Last time you made toast, the smoke alarm sang to the whole street.\"\n\n\"That was ages ago,\" said Kai. \"I was only seven.\"\n\nDad looked after the hot stove, but Kai did everything else. He cracked two eggs, poured in the milk and whisked the flour until the batter was as smooth as paint. Dad poured the first pancake into the pan. It sizzled and bubbled, and its edges turned golden brown.\n\n\"Now,\" said Kai, gripping the handle with both hands. \"Stand back, everyone.\"\n\nHe gave the pan a mighty flick. The pancake shot up, spun once, twice, three times . . . and did not come down.\n\nEveryone looked up. The pancake was stuck flat to the ceiling, right above the fruit bowl.\n\n\"Well,\" said Dad slowly, \"that is the highest pancake I have ever seen.\"\n\nLeilani laughed so hard that she had to sit down on the floor. Kai's cheeks burned. He stared at the ceiling and wished he could disappear.\n\nJust then, Mum shuffled in wearing her fluffy dressing gown. \"Something smells delicious,\" she said, holding out a plate. \"Where is my birthday breakfast?\"\n\nNobody said a word. Nobody needed to. At that very moment, the pancake peeled itself off the ceiling and dropped down, plop, straight onto the plate in Mum's hands.\n\nMum blinked. Then she smiled the biggest smile Kai had ever seen. \"Room service!\" she cried. \"Delivered from above!\"\n\nKai made six more pancakes that morning. He flipped every one of them low and careful, only a little way above the pan. But the whole family agreed that the first one was the best. Mum named it the Birthday Sky Pancake, and she said she wanted one every year from now on."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Kai make pancakes on Sunday?",
+      "choices": [
+        "He was hungry and Dad was busy.",
+        "His sister asked him to.",
+        "He wanted to be on television.",
+        "It was Mum's birthday."
+      ],
+      "answer": 3,
+      "explanation": "The story begins: \"Sunday was Mum's birthday, and Kai had a plan.\" He made pancakes for her birthday breakfast."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Leilani talk about the smoke alarm?",
+      "choices": [
+        "She wants Kai to test the smoke alarm.",
+        "She is not sure that Kai's cooking will go well.",
+        "She thinks the toast is burning right now.",
+        "She wants to make toast instead of pancakes."
+      ],
+      "answer": 1,
+      "explanation": "Leilani asks \"Are you sure about this?\" and reminds Kai that his toast once set off the smoke alarm. She doubts his cooking."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Kai **whisked** the flour until the batter was smooth. What does **whisked** mean?",
+      "choices": [
+        "stirred it quickly",
+        "poured it slowly",
+        "cooked it in a pan",
+        "threw it in the air"
+      ],
+      "answer": 0,
+      "explanation": "To whisk is to stir or beat something quickly. That is how Kai made the batter \"as smooth as paint\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Kai feel when the pancake stuck to the ceiling?",
+      "choices": [
+        "proud",
+        "bored",
+        "embarrassed",
+        "angry"
+      ],
+      "answer": 2,
+      "explanation": "\"Kai's cheeks burned\" and he \"wished he could disappear\". These are signs that he felt embarrassed."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Kai whisked the batter.",
+        "Kai flipped the pan with a mighty flick.",
+        "Leilani laughed so hard she sat on the floor.",
+        "Mum came in holding out a plate.",
+        "The pancake dropped onto Mum's plate."
+      ],
+      "explanation": "Kai made the batter, flipped the pancake onto the ceiling, Leilani laughed, Mum came in, and then the pancake fell onto her plate."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "When Mum cries \"Room service!\", she is",
+      "choices": [
+        "complaining that breakfast is late.",
+        "asking Kai to clean the ceiling.",
+        "joking that her breakfast was delivered to her, like in a hotel.",
+        "telling everyone to go to their rooms."
+      ],
+      "answer": 2,
+      "explanation": "In a hotel, room service brings food to you. The pancake was \"delivered from above\" right onto Mum's plate, so she makes a joke."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that **sounds like** the noise the pancake made when it landed.",
+      "sentence": "At that very moment, the pancake peeled itself off the ceiling and dropped down, plop, straight onto the plate in Mum's hands.",
+      "answer": [
+        14
+      ],
+      "explanation": "\"Plop\" sounds like something soft landing. A word that copies a sound is called onomatopoeia."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Kai flip the other six pancakes \"low and careful\"?",
+      "choices": [
+        "He did not want another pancake to get stuck on the ceiling.",
+        "Dad told him that flipping was against the rules.",
+        "The pan had become too heavy for him.",
+        "Mum did not like pancakes that were flipped."
+      ],
+      "answer": 0,
+      "explanation": "After the first pancake stuck to the ceiling, Kai flipped the rest only \"a little way above the pan\" so it would not happen again."
+    }
+  ]
+}

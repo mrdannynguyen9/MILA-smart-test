@@ -1,0 +1,147 @@
+{
+  "id": "rd046",
+  "programId": "daily-learning",
+  "order": 1046,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Racing the Tide",
+  "blurb": "Mei and Jack walk out to an island that can only be reached at low tide.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Racing the Tide",
+      "kind": "Story",
+      "body": "Every summer, Mei and her little brother Jack stayed with Aunty Rose in a fibro shack by the bay. And every summer, they begged to walk out to Pelican Island.\n\nThe island was really just a hump of sand and saltbush, and you could only reach it at low tide. Twice a day, the sea pulled back and uncovered a long, shining sandbar that led straight to it. Twice a day, the sea rolled in again and swallowed the path.\n\nThis year, Aunty Rose finally said yes. She tapped the tide chart stuck to her fridge. \"Low tide is at ten o'clock. You must be back on this beach by twelve, not a minute later. The water comes in faster than you think.\"\n\nMei strapped on her watch. Jack grabbed a bucket.\n\nThe sandbar was rippled and firm under their feet. Tiny soldier crabs scurried away in blue armies. On the island they found a pelican feather as long as Jack's arm, a spiral shell and a set of bird tracks that Jack insisted belonged to a dinosaur.\n\nThey were building a sandcastle when Mei noticed something odd. The little channel they had stepped over on the way out was no longer little. Water was sliding into it from both sides, quietly, as if it had somewhere important to be.\n\nShe checked her watch. Eleven fifteen.\n\n\"Jack, we're going. Now.\"\n\n\"But my castle—\"\n\n\"The sea can have your castle.\"\n\nThey walked fast, then faster. The water was at their ankles, then at their shins, cold and tugging. Jack held the bucket high over his head as if it were full of treasure. Mei held Jack's other hand and did not let go.\n\nWhen they reached the beach, they turned around. The sandbar was gone. Where they had walked a few minutes earlier, small waves were rolling across open water, and Pelican Island looked a very long way away.\n\nAunty Rose was waiting at the water's edge with three ice creams. \"Eleven forty,\" she said, looking at her own watch. \"Good. You listened to the sea.\"\n\n\"Actually,\" said Mei, still puffing, \"I listened to the channel.\"\n\nAunty Rose smiled and handed her the biggest ice cream. \"Same thing,\" she said."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why could the children only walk to Pelican Island at low tide?",
+      "choices": [
+        "The sandbar was only uncovered at low tide.",
+        "Aunty Rose was only home at low tide.",
+        "The crabs only came out at low tide.",
+        "The island sank at high tide."
+      ],
+      "answer": 0,
+      "explanation": "Twice a day the sea \"pulled back and uncovered a long, shining sandbar that led straight to it\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The sea \"swallowed the path\". What does this mean?",
+      "choices": [
+        "The sea dried the path out.",
+        "The sea made the path longer.",
+        "The sea covered the path with water.",
+        "The sea washed the path clean."
+      ],
+      "answer": 2,
+      "explanation": "When the tide rolls in, the sandbar disappears under the water, as if the sea had swallowed it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "By what time did Aunty Rose say the children must be back?",
+      "choices": [
+        "ten o'clock",
+        "eleven fifteen",
+        "eleven forty",
+        "twelve o'clock"
+      ],
+      "answer": 3,
+      "explanation": "Aunty Rose said, \"You must be back on this beach by twelve, not a minute later.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What made Mei decide it was time to leave?",
+      "choices": [
+        "Jack was hungry.",
+        "The channel was filling up with water.",
+        "Aunty Rose called them.",
+        "Her watch said twelve o'clock."
+      ],
+      "answer": 1,
+      "explanation": "Mei noticed the channel \"was no longer little\" and water was sliding into it. She knew the tide was coming in."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How was Mei feeling when she said, \"The sea can have your castle\"?",
+      "choices": [
+        "bored and sleepy",
+        "cross with the crabs",
+        "worried and in a hurry",
+        "sad about the feather"
+      ],
+      "answer": 2,
+      "explanation": "Mei had just seen the water rising. She cared more about getting back safely than about the sandcastle."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Aunty Rose checked the tide chart.",
+        "The children found a pelican feather.",
+        "Mei noticed the channel filling with water.",
+        "The children waded back through the water.",
+        "Aunty Rose handed out ice creams."
+      ],
+      "explanation": "Aunty Rose checked the chart before they left, they explored the island, Mei saw the channel, they waded back, and Aunty Rose met them with ice creams."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Jack hold his bucket high over his head?",
+      "choices": [
+        "to keep the things he had found safe and dry",
+        "to wave to Aunty Rose",
+        "to keep the sun out of his eyes",
+        "to catch soldier crabs"
+      ],
+      "answer": 0,
+      "explanation": "His bucket held the things he found, which were like treasure to him. Holding it high kept it out of the water."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mei said she \"listened to the channel\". Why did Aunty Rose say, \"Same thing\"?",
+      "choices": [
+        "The channel and the sea had the same name.",
+        "Aunty Rose had not heard Mei properly.",
+        "The channel was making a loud noise.",
+        "The filling channel was the sea's warning, so noticing it was listening to the sea."
+      ],
+      "answer": 3,
+      "explanation": "The channel filled because the tide was coming in. By noticing it, Mei paid attention to what the sea was doing."
+    }
+  ]
+}

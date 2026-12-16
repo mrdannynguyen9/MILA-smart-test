@@ -1,0 +1,148 @@
+{
+  "id": "rd080",
+  "programId": "daily-learning",
+  "order": 1080,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Make a Flip Book",
+  "blurb": "Bring your drawings to life with a pencil, a notepad and a flick of your thumb.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make a Flip Book",
+      "kind": "Procedure",
+      "body": "Long before there were cartoons on screens, people made pictures move using flip books. A flip book is a small stack of pages with a slightly different drawing on each one. When you flip through the pages quickly, the drawings seem to join together into one moving picture.\n\n**You will need**\n\n• a small notepad, or about 20 small pieces of paper that are all the same size\n• a stapler or a large bulldog clip, if you are using loose paper\n• a dark pencil and an eraser\n• coloured pencils (if you like)\n\n**Steps**\n\n1. Choose a simple idea. A bouncing ball is a great first flip book. Later, you could try a flower growing, a stick figure waving or a rocket taking off.\n2. If you are using loose paper, stack the pages neatly. Staple or clip them together along the left-hand edge.\n3. Turn to the very last page. Draw your first picture close to the right-hand edge of the page, where it will be easy to see when you flip. Keep it small and simple.\n4. Turn back one page. You should be able to see your first drawing faintly through the paper. Trace most of it, but move one part a tiny bit. For a bouncing ball, draw the ball a little lower than before.\n5. Keep going, one page at a time, working from the back of the book to the front. Make each change small. Big changes make the movement look jerky.\n6. When every page has a drawing, add colour if you like.\n7. Hold the book by its stapled edge with one hand. With the thumb of your other hand, let the pages flick past quickly, one by one, from the back of the book to the front. That way, your drawings appear in the order you drew them. Watch your picture come to life!\n\n**Tips**\n\n• If you cannot see through the pages, hold them up against a sunny window.\n• Press firmly with your pencil so the drawings are dark and easy to see.\n• Try a surprise ending, like the ball bouncing right off the page!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a bouncing ball",
+        "to explain the history of cartoons",
+        "to teach readers how to make a flip book",
+        "to persuade readers to buy a notepad"
+      ],
+      "answer": 2,
+      "explanation": "The text has a list of things you need and numbered steps. It teaches you how to make something."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the writer suggest for a first flip book?",
+      "choices": [
+        "a rocket taking off",
+        "a bouncing ball",
+        "a stick figure waving",
+        "a flower growing"
+      ],
+      "answer": 1,
+      "explanation": "Step 1 says \"A bouncing ball is a great first flip book.\" The other ideas are for later."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do you start drawing on the **last** page and work towards the front?",
+      "choices": [
+        "so you can see the drawing underneath through the page you are drawing on",
+        "so the book is easier to staple",
+        "because the last page is the biggest",
+        "so your pencil does not get blunt"
+      ],
+      "answer": 0,
+      "explanation": "Step 4 says you \"should be able to see your first drawing faintly through the paper\". This only works if the earlier drawing is underneath."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Choose a simple idea.",
+        "Staple or clip the pages together.",
+        "Draw your first picture on the last page.",
+        "Trace the drawing on the page before and move one part a tiny bit.",
+        "Flick the pages and watch your picture move."
+      ],
+      "explanation": "This is the order of steps 1, 2, 3, 4 and 7."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Big changes make the movement look **jerky**.\" What does **jerky** mean?",
+      "choices": [
+        "moving smoothly",
+        "very colourful",
+        "moving with sudden jumps",
+        "too small to see"
+      ],
+      "answer": 2,
+      "explanation": "Jerky movement is bumpy and sudden, not smooth. Small changes between pages keep the movement smooth."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"You should be able to see your first drawing **faintly**.\" What does **faintly** mean?",
+      "choices": [
+        "very brightly",
+        "upside down",
+        "in colour",
+        "lightly, so it is not easy to see"
+      ],
+      "answer": 3,
+      "explanation": "Faintly means only a little, not clearly. You can just see the drawing through the paper."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the list \"You will need\" come before the steps?",
+      "choices": [
+        "so you can collect everything before you start",
+        "because it is the most fun part",
+        "so you know how long it will take",
+        "because the steps are not important"
+      ],
+      "answer": 0,
+      "explanation": "Instructions list the materials first, so you have everything ready before you begin."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What should you do if you cannot see through the pages?",
+      "choices": [
+        "use thicker paper",
+        "hold them up against a sunny window",
+        "draw with a coloured pencil",
+        "start again from the front"
+      ],
+      "answer": 1,
+      "explanation": "The first tip says \"hold them up against a sunny window\". The light shines through the paper."
+    }
+  ]
+}

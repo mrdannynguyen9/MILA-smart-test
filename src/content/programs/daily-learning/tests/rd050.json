@@ -1,0 +1,151 @@
+{
+  "id": "rd050",
+  "programId": "daily-learning",
+  "order": 1050,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Bilby Joeys Pop Up at Sanctuary",
+  "blurb": "A news report about three tiny bilbies and the people helping them.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Bilby Joeys Pop Up at Sanctuary",
+      "kind": "News report",
+      "body": "Staff at Red Sands Wildlife Sanctuary are celebrating after three bilby joeys were spotted outside their burrows for the first time this week.\n\nThe joeys were seen late on Monday night, hopping close behind their mothers near a burrow. Rangers believe the young bilbies left their mothers' pouches only a few weeks ago.\n\n\"We were checking the burrows with our torches when a tiny pair of ears popped up out of the dirt,\" said ranger Kirra Thompson. \"Then another, and another. We were so excited we almost forgot to take a photo!\"\n\nBilbies are small desert marsupials with long, rabbit-like ears, a long pointed nose and soft grey fur. They sleep in burrows during the day and come out at night to look for food, such as seeds, insects and bulbs. Like kangaroos, female bilbies carry their young in a pouch. A bilby's pouch opens backwards, so dirt does not get inside while the mother is digging.\n\nBilbies were once found across much of Australia. Today they live in only a few places in the wild. Foxes and feral cats hunt them, and much of the land where they lived has been turned into farms.\n\nThe sanctuary was set up six years ago. A tall fence around it keeps foxes and cats out, so bilbies and other small animals can live safely inside. The first twelve bilbies were brought in from a breeding program. Rangers now think there are more than forty living at the sanctuary.\n\n\"These joeys show that our bilbies are healthy and happy here,\" said Ms Thompson. \"Every new joey is a step towards bringing this amazing animal back from the brink.\"\n\nStudents from the local primary school have been helping too. Last year they raised money to buy special cameras that take a photo whenever an animal walks past at night.\n\n\"I want to call one of the joeys Sandy,\" said Year 3 student Jarrah Collins. \"Because they live in the sand, and because they're the best.\"\n\nThe sanctuary will hold a night tour for families next month. Visitors are asked to bring a torch with a red light, which does not disturb the animals."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is the main news in this report?",
+      "choices": [
+        "A new fence has been built.",
+        "A school has bought some cameras.",
+        "Foxes have got into the sanctuary.",
+        "Three bilby joeys have been seen for the first time."
+      ],
+      "answer": 3,
+      "explanation": "The first sentence gives the main news: \"three bilby joeys were spotted outside their burrows for the first time this week\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of this news report do?",
+      "choices": [
+        "It sums up the main news.",
+        "It tells you how the story ends.",
+        "It lists all the people in the report.",
+        "It gives the reporter's opinion."
+      ],
+      "answer": 0,
+      "explanation": "The first paragraph tells the most important facts straight away: three bilby joeys were spotted for the first time. News reports usually start this way."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What are **feral** cats?",
+      "choices": [
+        "cats that live in pet shops",
+        "very small kittens",
+        "cats that live in the wild, not as pets",
+        "cats that only eat seeds"
+      ],
+      "answer": 2,
+      "explanation": "Feral animals once came from pets or farm animals but now live wild. These cats hunt bilbies."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why does a bilby's pouch open backwards?",
+      "choices": [
+        "so the joey can see where it is going",
+        "so dirt does not get in while the mother digs",
+        "so the mother can run faster",
+        "so the joey can eat seeds"
+      ],
+      "answer": 1,
+      "explanation": "The text says the pouch \"opens backwards, so dirt does not get inside while the mother is digging\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why were the rangers checking the burrows at night?",
+      "choices": [
+        "They wanted to catch foxes.",
+        "It was too hot during the day.",
+        "Bilbies come out at night.",
+        "The cameras only work at night."
+      ],
+      "answer": 2,
+      "explanation": "The report says bilbies \"sleep in burrows during the day and come out at night\", so night is the best time to see them."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Ms Thompson talks about bringing bilbies \"back from the brink\". What does she mean?",
+      "choices": [
+        "saving them when they are close to disappearing forever",
+        "bringing them back from a holiday",
+        "moving them out of the sanctuary",
+        "teaching them to swim"
+      ],
+      "answer": 0,
+      "explanation": "The brink is the very edge. Bilbies are close to the edge of dying out, and each joey helps bring them back."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** things have caused problems for bilbies?",
+      "choices": [
+        "foxes and feral cats",
+        "red torches",
+        "land being turned into farms",
+        "cameras",
+        "school students"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The report says, \"Foxes and feral cats hunt them, and much of the land where they lived has been turned into farms.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the writer include what Jarrah Collins said?",
+      "choices": [
+        "to explain how bilbies dig",
+        "to give the date of the night tour",
+        "to warn readers about foxes",
+        "to show that local children care about the bilbies"
+      ],
+      "answer": 3,
+      "explanation": "Jarrah wants to name a joey and says bilbies are \"the best\". This shows how much local children care about the sanctuary."
+    }
+  ]
+}

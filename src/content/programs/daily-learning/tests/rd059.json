@@ -1,0 +1,148 @@
+{
+  "id": "rd059",
+  "programId": "daily-learning",
+  "order": 1059,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Clouds Don't Stop the Sun",
+  "blurb": "Read why you still need your hat when the sky is grey.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Clouds Don't Stop the Sun",
+      "kind": "Persuasive text",
+      "body": "It is a grey, cool morning. The sky is covered in clouds, and you can't even see the sun. Do you need your hat? Many people would say no. I say yes! We should protect our skin from the sun even on cloudy days, and here is why.\n\nFirst, the part of sunlight that burns us is not the warmth we feel. Sunburn is caused by ultraviolet light, or UV for short. We cannot see UV and we cannot feel it. That means a cool day can still have strong UV. You might feel comfortable, but your skin could be getting burnt without you even knowing.\n\nSecond, clouds are not a shield. Much of the sun's UV passes straight through clouds, especially thin ones. Lots of people get sunburnt on cloudy days, simply because they thought they were safe. By the time their skin turns pink and sore, it is too late.\n\nThird, Australia has some of the strongest UV in the world. Sunburn hurts, but it can also damage your skin in ways that show up many years later. Sunburn when you are a child makes skin cancer more likely when you are an adult. Protecting your skin now is one of the best presents you can give your future self.\n\nSome people say they don't want to waste time putting on sunscreen. But being sun smart only takes a minute. Remember the five S's: slip on a shirt, slop on sunscreen, slap on a hat, seek shade and slide on sunglasses. That's it!\n\nOthers ask, \"How am I supposed to know when the UV is strong if I can't see it?\" That's easy. Weather reports and weather apps tell you the UV level for each day. When it is 3 or higher, it is time to protect your skin, whether the sky is blue or grey.\n\nSo don't let a cloudy sky trick you. Check the UV, grab your hat and slop on that sunscreen. Your skin will be glad you did!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main message?",
+      "choices": [
+        "Never go outside on a cloudy day.",
+        "Clouds make the weather cooler.",
+        "Sunscreen is too expensive.",
+        "Protect your skin from the sun, even when it is cloudy."
+      ],
+      "answer": 3,
+      "explanation": "The writer says, \"We should protect our skin from the sun even on cloudy days,\" and gives reasons."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What causes sunburn, according to the text?",
+      "choices": [
+        "the warmth of the sun",
+        "ultraviolet light, or UV",
+        "grey clouds",
+        "the wind"
+      ],
+      "answer": 1,
+      "explanation": "The text says, \"Sunburn is caused by ultraviolet light, or UV for short.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The writer says \"clouds are not a **shield**\". What is a shield?",
+      "choices": [
+        "something that protects you",
+        "something that makes you warm",
+        "something you can see through",
+        "something that makes rain"
+      ],
+      "answer": 0,
+      "explanation": "A shield protects you from harm. The writer means clouds do not fully protect you from UV."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why can you get sunburnt on a cool day?",
+      "choices": [
+        "Cool days have more sunshine.",
+        "Your skin is drier on cool days.",
+        "You cannot feel UV, so it can be strong even when it is not hot.",
+        "Clouds make UV stronger."
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"We cannot see UV and we cannot feel it. That means a cool day can still have strong UV.\""
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** are part of the five S's?",
+      "choices": [
+        "stay inside all day",
+        "slap on a hat",
+        "swim in the sea",
+        "seek shade",
+        "sleep in"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The five S's are: slip on a shirt, slop on sunscreen, slap on a hat, seek shade and slide on sunglasses."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin by describing a grey, cool morning?",
+      "choices": [
+        "to help readers picture a day when they might forget to protect their skin",
+        "to tell readers what the weather will be tomorrow",
+        "to show that cloudy days are boring",
+        "to explain how clouds are made"
+      ],
+      "answer": 0,
+      "explanation": "Cool, cloudy days are when people think they don't need a hat. Starting this way makes readers think about that exact moment."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When should you protect your skin, according to the text?",
+      "choices": [
+        "only when the sky is blue",
+        "only in summer",
+        "when the UV level is 3 or higher",
+        "only when you feel hot"
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"When it is 3 or higher, it is time to protect your skin, whether the sky is blue or grey.\""
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **harm** or **hurt**.",
+      "sentence": "Sunburn hurts, but it can also damage your skin in ways that show up many years later.",
+      "answer": [
+        6
+      ],
+      "explanation": "To damage something means to harm it. Sunburn can harm your skin in ways you only see years later."
+    }
+  ]
+}

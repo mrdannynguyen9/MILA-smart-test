@@ -1,0 +1,378 @@
+{
+  "id": "sk048",
+  "programId": "daily-learning",
+  "order": 48,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03"
+  ],
+  "title": "Making a Whole and Comparing",
+  "blurb": "Today you will join fractions to make 1 whole and find which fraction is bigger.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Making a whole",
+      "body": "This bar has 3 equal parts. **1/3** is blue and **2/3** is orange.\n\nTogether they fill the bar: **1/3 + 2/3 = 3/3 = 1 whole**.\n\nWhen the top numbers add up to the bottom number, you have made **1 whole**.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='133.3' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='143.3' y='10' width='133.3' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='276.7' y='10' width='133.3' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "title": "Comparing unit fractions",
+      "body": "In this fraction wall every row is the same whole.\n\nThe **more** equal parts you cut, the **smaller** each part is. So **1/2** is the biggest and **1/10** is the smallest.\n\n1/3 is bigger than 1/4, because thirds are bigger pieces than quarters.",
+      "image": "<svg viewBox='0 0 500 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='480' height='40' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2'/><text x='250' y='36' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 whole</text><rect x='10' y='50' width='240' height='40' fill='#F28AB2' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='50' width='240' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='76' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/2</text><rect x='10' y='90' width='160' height='40' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2'/><rect x='170' y='90' width='160' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='330' y='90' width='160' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='90' y='116' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/3</text><rect x='10' y='130' width='120' height='40' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><rect x='130' y='130' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='130' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='370' y='130' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='70' y='156' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/4</text><rect x='10' y='170' width='96' height='40' fill='#F0A030' stroke='#1F2A44' stroke-width='2'/><rect x='106' y='170' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='202' y='170' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='298' y='170' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='394' y='170' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='58' y='196' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/5</text><rect x='10' y='210' width='48' height='40' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2'/><rect x='58' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='106' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='154' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='202' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='298' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='346' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='394' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='442' y='210' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='34' y='236' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/10</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.fractions",
+        "prompt": "Which is **bigger**: 1/3 or 1/5?",
+        "answer": 0,
+        "explanation": "Thirds are bigger pieces than fifths, so **1/3** is bigger.",
+        "choices": [
+          "1/3",
+          "1/5",
+          "They are the same",
+          "You can’t tell"
+        ]
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "1/4 of this bar is blue. What fraction is orange?",
+      "choices": [
+        "1/4",
+        "3/4",
+        "4/4",
+        "2/4"
+      ],
+      "answer": 1,
+      "explanation": "4 equal parts: 1 blue and 3 orange. **3/4** is orange, and 1/4 + 3/4 = 1 whole.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='100' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='110' y='10' width='100' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='100' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='310' y='10' width='100' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "2/5 of a bar is shaded. How many more **fifths** must be shaded to make 1 whole?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "A whole is 5 fifths. 5 − 2 = **3** more fifths.",
+      "suffix": "fifths"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Look at the fraction wall. Which is **bigger**: 1/2 or 1/10?",
+      "choices": [
+        "1/10",
+        "They are the same",
+        "You can’t tell",
+        "1/2"
+      ],
+      "answer": 3,
+      "explanation": "The 1/2 piece is much longer than the 1/10 piece. **1/2** is bigger.",
+      "image": "<svg viewBox='0 0 500 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='240' height='40' fill='#F28AB2' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='10' width='240' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='36' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/2</text><rect x='10' y='50' width='48' height='40' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2'/><rect x='58' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='106' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='154' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='202' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='298' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='346' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='394' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='442' y='50' width='48' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='34' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/10</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "7/10 + how many tenths = 1 whole?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "1 whole is 10 tenths. 10 − 7 = **3** tenths.",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is **smaller**: 1/3 or 1/2 of the same pizza?",
+      "choices": [
+        "1/3",
+        "1/2",
+        "They are the same",
+        "You can’t tell"
+      ],
+      "answer": 0,
+      "explanation": "Cutting into 3 makes smaller pieces than cutting into 2. **1/3** is smaller."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "2/3 of this bar is shaded. What fraction must be added to make 1 whole?",
+      "choices": [
+        "2/3",
+        "1/2",
+        "1/3",
+        "3/3"
+      ],
+      "answer": 2,
+      "explanation": "3 equal parts and 2 are shaded. 1 more third makes the whole: **1/3**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='48' height='60.8' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='61' y='29.6' width='48' height='60.8' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='109' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which fraction is the **biggest**?",
+      "choices": [
+        "1/5",
+        "1/10",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 2,
+      "explanation": "All these have 1 on top. The one cut into the **fewest** parts has the biggest pieces: **1/2**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many more fifths must be shaded to shade the whole bar?",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "4 of the 5 fifths are shaded. **1** more fifth makes 5/5, the whole bar.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "y3.fractions",
+      "prompt": "Put these in order from **biggest** to **smallest**.",
+      "items": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/5",
+        "1/10"
+      ],
+      "explanation": "More equal parts means smaller parts: 1/2 is biggest, then 1/3, 1/4, 1/5, and 1/10 is smallest."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the ones that make **1 whole**.",
+      "choices": [
+        "1/3 + 2/3",
+        "1/4 + 2/4",
+        "2/5 + 3/5",
+        "3/10 + 7/10",
+        "1/2 + 1/4"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "1/3 + 2/3 = 3/3, 2/5 + 3/5 = 5/5, 3/10 + 7/10 = 10/10. 1/4 + 2/4 is only 3/4, and 1/2 + 1/4 is 3/4."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Ari ate 1/3 of a pizza. Bec ate 1/5 of the same size pizza. Who ate more?",
+      "choices": [
+        "Ari",
+        "Bec",
+        "They ate the same",
+        "You can’t tell"
+      ],
+      "answer": 0,
+      "explanation": "A third is bigger than a fifth, so **Ari** ate more."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A pie has 4 equal slices. Nan ate 1/4 and Pop ate 2/4. How many quarters are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "1 + 2 = 3 quarters eaten. 4 − 3 = **1** quarter left.",
+      "suffix": "quarter"
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which sentence is **true**?",
+      "choices": [
+        "1/4 is bigger than 1/2",
+        "1/3 is smaller than 1/10",
+        "1/5 is bigger than 1/2",
+        "1/10 is smaller than 1/5"
+      ],
+      "answer": 3,
+      "explanation": "Tenths are smaller pieces than fifths, so **1/10 is smaller than 1/5**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What is **3/4 + 1/4**?",
+      "choices": [
+        "2 wholes",
+        "1 whole",
+        "3/4",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "3 quarters and 1 more quarter make 4 quarters: **1 whole**.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='100' height='90' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='110' y='10' width='100' height='90' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='100' height='90' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='310' y='10' width='100' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Mia has coloured 3/5 of her flag. How many more fifths must she colour to finish it?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "The whole flag is 5 fifths. 5 − 3 = **2** more fifths.",
+      "suffix": "fifths"
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Look at the fraction wall. Which is **longer**: 1/4 or 1/5?",
+      "choices": [
+        "1/4",
+        "1/5",
+        "They are the same",
+        "You can’t tell"
+      ],
+      "answer": 0,
+      "explanation": "The 1/4 piece is a little longer than the 1/5 piece. **1/4** is bigger.",
+      "image": "<svg viewBox='0 0 500 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='40' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><rect x='130' y='10' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='10' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='370' y='10' width='120' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='70' y='36' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/4</text><rect x='10' y='50' width='96' height='40' fill='#F0A030' stroke='#1F2A44' stroke-width='2'/><rect x='106' y='50' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='202' y='50' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='298' y='50' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><rect x='394' y='50' width='96' height='40' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='58' y='76' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/5</text></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Sami says 1/10 of a watermelon is more than 1/5 of the same watermelon, because 10 is more than 5. Is he right?",
+      "choices": [
+        "Yes, 10 is more than 5",
+        "Yes, tenths are the biggest pieces",
+        "No: cut into 10, each piece is smaller than when cut into 5",
+        "No, they are the same size"
+      ],
+      "answer": 2,
+      "explanation": "More pieces from the same whole means **smaller** pieces. 1/10 is less than 1/5."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A pizza is cut into fifths. Three friends each eat 1/5. How many fifths are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "3 friends eat 3 fifths. 5 − 3 = **2** fifths left.",
+      "suffix": "fifths"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which pair does **NOT** make 1 whole?",
+      "choices": [
+        "2/3 and 1/3",
+        "1/4 and 2/4",
+        "4/5 and 1/5",
+        "6/10 and 4/10"
+      ],
+      "answer": 1,
+      "explanation": "1/4 + 2/4 = 3/4, one quarter short. The others make 3/3, 5/5 and 10/10."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Two bars are the same size. One is cut into thirds and one into quarters. Which pieces are **bigger**?",
+      "choices": [
+        "the quarters",
+        "They are the same",
+        "You can’t tell",
+        "the thirds"
+      ],
+      "answer": 3,
+      "explanation": "The bar cut into fewer parts has bigger pieces. Thirds are bigger than quarters."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many halves are in **3** wholes?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Each whole is 2 halves: 2 + 2 + 2 = **6** halves.",
+      "suffix": "halves"
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the sentences that are true.",
+      "choices": [
+        "1/3 is bigger than 1/4",
+        "1/10 is bigger than 1/2",
+        "2/5 + 3/5 is 1 whole",
+        "1/5 is smaller than 1/10",
+        "4/4 is the same as 1 whole"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "1/3 > 1/4, 2/5 + 3/5 = 5/5 = 1 and 4/4 = 1. But 1/10 is smaller than 1/2, and 1/5 is bigger than 1/10."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Kim and Lee share a pizza. Kim eats 1/2 of it. Lee eats 1/4 of it. Is any pizza left?",
+      "choices": [
+        "No, it is all gone",
+        "Yes, 1/4 of the pizza",
+        "Yes, 3/4 of the pizza",
+        "Yes, 1/2 of the pizza"
+      ],
+      "answer": 1,
+      "explanation": "1/2 is 2 quarters. 2 quarters + 1 quarter = 3 quarters eaten. **1/4** is left."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A ribbon is cut into 5 equal pieces. Li uses 2 pieces and Sara uses 2 pieces. How many fifths of the ribbon are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "2 + 2 = 4 fifths used. 5 − 4 = **1** fifth left.",
+      "suffix": "fifth"
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "id": "sk079",
+  "programId": "daily-learning",
+  "order": 79,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Adding Prices and Change from $20 and $50",
+  "blurb": "Today you'll add up prices and work out the change from $20 and $50.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Adding prices",
+      "body": "A cap costs **$6.50** and a drink bottle costs **$8.20**.\n\nAdd the dollars: $6 + $8 = **$14**.\n\nAdd the cents: 50c + 20c = **70c**.\n\nTotal: **$14.70**.",
+      "image": "<svg viewBox='0 0 400 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Cap</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6.50</text><rect x='176' y='20' width='208' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='280' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Drink bottle</text><text x='280' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$8.20</text></svg>"
+    },
+    {
+      "title": "Change from $20",
+      "body": "You pay **$14.70** with a **$20** note. Count on:\n\n$14.70 → $15 is **30c**.\n\n$15 → $20 is **$5**.\n\nChange: **$5.30**.",
+      "image": "<svg viewBox='0 0 630 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='100' x2='600' y2='100' stroke='#1F2A44' stroke-width='3'/><line x1='60' y1='88' x2='60' y2='112' stroke='#1F2A44' stroke-width='3'/><text x='60' y='140' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$14.70</text><line x1='170' y1='88' x2='170' y2='112' stroke='#1F2A44' stroke-width='3'/><text x='170' y='140' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$15</text><line x1='570' y1='88' x2='570' y2='112' stroke='#1F2A44' stroke-width='3'/><text x='570' y='140' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$20</text><path d='M60 92 Q115 30 170 92' fill='none' stroke='#3DB36B' stroke-width='4'/><text x='115' y='45' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+30c</text><path d='M170 92 Q370 20 570 92' fill='none' stroke='#F0A030' stroke-width='4'/><text x='370' y='45' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+$5</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.money",
+        "prompt": "A game costs **$16**. You pay with a **$20** note. How much change?",
+        "inputMode": "numeric",
+        "prefix": "$",
+        "answer": [
+          "4.00",
+          "4"
+        ],
+        "explanation": "Count on from $16 to $20: **$4**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A pen costs **$3** and a ruler costs **$2.50**. How much do they cost together?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.50",
+        "5.5"
+      ],
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Pen</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.00</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Ruler</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.50</text></svg>",
+      "explanation": "$3 + $2 = $5, plus 50c: **$5.50**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Luca buys a pair of goggles for **$12**. He pays with a **$20** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "8.00",
+        "8"
+      ],
+      "image": "<svg viewBox='0 0 140 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='62' rx='6' fill='#F08A6C' stroke='#1F2A44' stroke-width='2'/><rect x='18' y='18' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='70' y='50' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$20</text></svg>",
+      "explanation": "Count on from $12 to $20: **$8**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A pair of shoes costs **$30**. Mum pays with a **$50** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "20.00",
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 140 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='62' rx='6' fill='#F5D76E' stroke='#1F2A44' stroke-width='2'/><rect x='18' y='18' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='70' y='50' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$50</text></svg>",
+      "explanation": "$50 − $30 = **$20**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$4.50 + $3.50** = ?",
+      "choices": [
+        "$7.00",
+        "$7.50",
+        "$8.50",
+        "$8.00"
+      ],
+      "answer": 3,
+      "explanation": "$4 + $3 = $7, and 50c + 50c = $1. $7 + $1 = **$8.00**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$20 − $15.50** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.50",
+        "4.5"
+      ],
+      "explanation": "$15.50 → $16 is 50c, $16 → $20 is $4. So **$4.50**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$10.20 + $6.30** = ?",
+      "choices": [
+        "$15.50",
+        "$16.50",
+        "$16.05",
+        "$17.50"
+      ],
+      "answer": 1,
+      "explanation": "$10 + $6 = $16, and 20c + 30c = 50c. **$16.50**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which notes make **$50**?",
+      "choices": [
+        "two $20 notes",
+        "five $5 notes",
+        "two $20 notes and one $10 note",
+        "one $20 note and one $10 note"
+      ],
+      "answer": 2,
+      "explanation": "$20 + $20 + $10 = **$50**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A cricket ball costs **$45**. Arjun pays with a **$50** note. How much change?",
+      "choices": [
+        "$15",
+        "$55",
+        "$4",
+        "$5"
+      ],
+      "answer": 3,
+      "explanation": "Count on from $45 to $50: **$5**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Kirra buys the hat and the socks. How much does she spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "18.00",
+        "18"
+      ],
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Hat</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$12.40</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Socks</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.60</text></svg>",
+      "explanation": "$12 + $5 = $17, and 40c + 60c = $1. Total **$18.00**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Kirra pays for the hat and socks with a **$20** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.00",
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Hat</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$12.40</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Socks</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.60</text></svg>",
+      "explanation": "$18 → $20 is **$2**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$50 − $27.30** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "22.70",
+        "22.7"
+      ],
+      "explanation": "$27.30 → $28 is 70c, $28 → $50 is $22. So **$22.70**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Mai buys a book for **$8.95** and pays with a **$20** note. How much change?",
+      "choices": [
+        "$11.05",
+        "$12.05",
+        "$11.15",
+        "$10.05"
+      ],
+      "answer": 0,
+      "explanation": "$8.95 → $9 is 5c, $9 → $20 is $11. Change **$11.05**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Choose the **two** pairs that cost **less than $20** together.",
+      "choices": [
+        "$12.50 + $6.80",
+        "$9.90 + $10.50",
+        "$7.25 + $12.75",
+        "$4.60 + $14.20"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "$12.50 + $6.80 = $19.30 and $4.60 + $14.20 = $18.80. The others are $20.40 and exactly $20.00."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Three juices cost **$2.50** each. Ben pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "12.50",
+        "12.5"
+      ],
+      "explanation": "3 juices: $2.50 + $2.50 + $2.50 = $7.50. $7.50 → $20 is **$12.50**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Lunch: a wrap for **$6.75** and a smoothie for **$3.40**. What is the total?",
+      "choices": [
+        "$10.15",
+        "$9.15",
+        "$10.05",
+        "$11.15"
+      ],
+      "answer": 0,
+      "explanation": "$6 + $3 = $9, and 75c + 40c = $1.15. Total **$10.15**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Dad spends **$33.60** and pays with a **$50** note. How much change?",
+      "choices": [
+        "$17.40",
+        "$16.40",
+        "$16.60",
+        "$26.40"
+      ],
+      "answer": 1,
+      "explanation": "$33.60 → $34 is 40c, $34 → $50 is $16. Change **$16.40**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Two movie tickets cost **$14.50** each. Popcorn costs **$6.20**. What is the total cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "35.20",
+        "35.2"
+      ],
+      "explanation": "$14.50 + $14.50 = $29. $29 + $6.20 = **$35.20**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "The movie tickets and popcorn cost **$35.20** altogether. They pay with a **$50** note. How much change do they get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "14.80",
+        "14.8"
+      ],
+      "explanation": "$35.20 → $36 is 80c, $36 → $50 is $14. Change **$14.80**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Jess has **$20**. She buys a frisbee for **$9.70**. Can she also buy a ball for **$10.50**?",
+      "choices": [
+        "No, she would need 20c more",
+        "Yes, with 20c left",
+        "Yes, with $1 left",
+        "No, she would need $1 more"
+      ],
+      "answer": 0,
+      "explanation": "$9.70 + $10.50 = $20.20. That is 20c more than $20."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Kane says the change from **$20** for **$13.40** is **$7.60**. What is the right change?",
+      "choices": [
+        "$7.40",
+        "$7.60",
+        "$6.40",
+        "$6.60"
+      ],
+      "answer": 3,
+      "explanation": "$13.40 → $14 is 60c, $14 → $20 is $6. Change **$6.60**. Kane counted one dollar too many."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Ollie got **$8.25** change from a **$50** note. How much did he spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "41.75"
+      ],
+      "explanation": "$50 − $8.25: $8.25 → $9 is 75c, $9 → $50 is $41. He spent **$41.75**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A shop gives **$13.50** change. Which set of coins and notes is the right change, using the **fewest** pieces?",
+      "choices": [
+        "$5 + $5 + $2 + $1 + 50c",
+        "$10 + $2 + $2 + 50c",
+        "$10 + $2 + $1 + 50c",
+        "$10 + $1 + $1 + $1 + 50c"
+      ],
+      "answer": 2,
+      "explanation": "$10 + $2 + $1 + 50c = $13.50 with only 4 pieces. $10 + $2 + $2 + 50c is $14.50."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mum spends **$18.60** at the market and **$24.90** at the bakery. She pays for both with one **$50** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.50",
+        "6.5"
+      ],
+      "explanation": "$18.60 + $24.90 = $43.50. $43.50 → $50 is **$6.50**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Hana buys **4** notebooks at **$3.25** each. She pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "7.00",
+        "7"
+      ],
+      "explanation": "4 × $3.25 = $13 (4 × $3 = $12 and 4 × 25c = $1). $20 − $13 = **$7**."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pd071",
+  "programId": "daily-learning",
+  "order": 2071,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01",
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Chance Choices",
+  "blurb": "Design spinners and think about chance.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jack is colouring a spinner with **5 equal parts**. **1** part is yellow. Each other part will be green or red. He wants landing on green to be **likely** (green covers **more than half** of the spinner) and landing on red to be **unlikely** but possible. How many parts should be green?",
+      "image": "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M80 80 L80 10 A70 70 0 0 1 146.6 58.4 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='105.5' y='50.5' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text><path d='M80 80 L146.6 58.4 A70 70 0 0 1 121.1 136.6 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='121.3' y='99' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><path d='M80 80 L121.1 136.6 A70 70 0 0 1 38.9 136.6 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='80' y='129' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><path d='M80 80 L38.9 136.6 A70 70 0 0 1 13.4 58.4 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='38.7' y='99' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><path d='M80 80 L13.4 58.4 A70 70 0 0 1 80 10 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='54.5' y='50.5' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "How many of the other 4 parts could be green? Is there still a part left for red?",
+      "explanation": "1. 4 parts are left for green and red.\n2. Green must be more than half of 5 parts: 3 or 4 parts. But if green is 4, red has no parts and landing on red is impossible.\n3. So **3** parts are green and 1 is red. Green is likely and red is unlikely. ✓"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A bag has **5 red** counters and **1 blue** counter. Ella takes out **2 counters** without looking. Which of these is **certain**?",
+      "choices": [
+        "Both counters are red.",
+        "At least one counter is red.",
+        "Both counters are blue.",
+        "One counter is blue."
+      ],
+      "answer": 1,
+      "hint": "What is the most blue counters Ella could take out?",
+      "explanation": "1. There is only 1 blue counter, so Ella can take out **at most 1** blue.\n2. So at least one of her 2 counters **must** be red. That is **certain**.\n3. Both red is likely but not certain, one blue is unlikely, and both blue is impossible."
+    }
+  ]
+}

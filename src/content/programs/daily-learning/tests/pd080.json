@@ -1,0 +1,49 @@
+{
+  "id": "pd080",
+  "programId": "daily-learning",
+  "order": 2080,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3M04",
+    "VC2M3N09",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Term Review Challenge",
+  "blurb": "Mix lots of skills to solve each problem.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Buses leave Jai's stop at **7:10** and then every **20 minutes**. The bus ride to school takes **25 minutes**. School starts at **9:00**. Jai gets to the stop at **8:25** and catches the next bus. How many minutes **early** for school is he?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "5"
+      ],
+      "hint": "List the bus times, starting at 7:10 and adding 20 minutes each time.",
+      "explanation": "1. Buses leave at 7:10, 7:30, 7:50, 8:10, **8:30** …\n2. Jai gets to the stop at 8:25, so he catches the **8:30** bus.\n3. 8:30 + 25 minutes = **8:55**. School starts at 9:00, so he is **5 minutes** early."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A bus tour leaves at **9:20**. It visits **3** places and stays **45 minutes** at each. Every drive takes **15 minutes**: to each place, and back again at the end. What time does the tour finish?",
+      "choices": [
+        "12:20",
+        "11:50",
+        "12:35",
+        "12:05"
+      ],
+      "answer": 2,
+      "hint": "How many drives are there altogether? Don't forget the drive back.",
+      "explanation": "1. Stays: 3 × 45 = **135 minutes**. Drives: to place 1, place 2, place 3, and back = 4 drives: 4 × 15 = **60 minutes**.\n2. Total: 135 + 60 = 195 minutes = **3 hours 15 minutes**.\n3. 9:20 + 3 hours = 12:20, then + 15 minutes = **12:35**."
+    }
+  ]
+}

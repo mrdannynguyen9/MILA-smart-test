@@ -1,0 +1,47 @@
+{
+  "id": "pd049",
+  "programId": "daily-learning",
+  "order": 2049,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M01",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Mixed-Up Labels",
+  "blurb": "Match units to things, and buy juice in litres.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Tom measured 5 things: a **bucket of water**, an **apple**, a **ruler**, the **walk to the beach** and a **bag of potatoes**. His labels got mixed up: **30 cm**, **3 km**, **300 g**, **3 kg**, **3 L**. Which label belongs to the **apple**?",
+      "choices": [
+        "3 kg",
+        "3 L",
+        "300 g",
+        "30 cm"
+      ],
+      "answer": 2,
+      "hint": "Which labels measure how heavy something is? Which of those things is heavier?",
+      "explanation": "1. Grams and kilograms measure mass, so the apple and the potatoes get **300 g** and **3 kg**.\n2. A bag of potatoes is much heavier than one apple.\n3. So the apple is **300 g** (and the potatoes are 3 kg)."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Juice comes in **2 L** bottles and **3 L** bottles. Mrs Rao needs **exactly 13 L** of juice for the picnic. She wants to buy as **few bottles** as she can. How many bottles does she buy?",
+      "inputMode": "numeric",
+      "suffix": "bottles",
+      "answer": [
+        "5"
+      ],
+      "hint": "Use as many 3 L bottles as you can, then check if the rest works with 2 L bottles.",
+      "explanation": "1. Try 4 bottles of 3 L: 12 L, and 1 L is left. No bottle is 1 L, so that doesn't work.\n2. Try 3 bottles of 3 L: 9 L. 13 − 9 = 4 L, which is 2 bottles of 2 L.\n3. That is 3 + 2 = **5 bottles**. Fewer 3 L bottles would need more bottles altogether."
+    }
+  ]
+}

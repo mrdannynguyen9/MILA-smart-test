@@ -1,0 +1,47 @@
+{
+  "id": "pd072",
+  "programId": "daily-learning",
+  "order": 2072,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "All the Outcomes",
+  "blurb": "List every possible outcome.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Raj tosses a coin and spins a spinner numbered **1, 2, 3, 4**. One possible outcome is \"heads and 3\". How many different outcomes are possible altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "hint": "Make a list. Start with all the outcomes that have heads.",
+      "explanation": "1. With heads: H1, H2, H3, H4. That is **4** outcomes.\n2. With tails: T1, T2, T3, T4. That is **4** more.\n3. 4 + 4 = **8** outcomes."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Nia spins both spinners and adds the two numbers. Which total is **most likely**?",
+      "image": "<svg viewBox='0 0 340 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 85 L85 13 A72 72 0 0 1 147.4 121 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='123.7' y='70.4' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><path d='M85 85 L147.4 121 A72 72 0 0 1 22.6 121 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='85' y='137.3' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><path d='M85 85 L22.6 121 A72 72 0 0 1 85 13 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='46.3' y='70.4' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='85' y1='85' x2='117.4' y2='52.6' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='85' cy='85' r='5' fill='#1F2A44'/><path d='M255 85 L255 13 A72 72 0 0 1 317.4 121 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='293.7' y='70.4' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><path d='M255 85 L317.4 121 A72 72 0 0 1 192.6 121 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='255' y='137.3' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><path d='M255 85 L192.6 121 A72 72 0 0 1 255 13 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='216.3' y='70.4' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='255' y1='85' x2='287.4' y2='52.6' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='255' cy='85' r='5' fill='#1F2A44'/></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "All totals are equally likely"
+      ],
+      "answer": 2,
+      "hint": "Make a table of every pair of numbers and its total.",
+      "explanation": "1. There are 9 pairs: 1+1=2, 1+2=3, 1+3=4, 2+1=3, 2+2=4, 2+3=5, 3+1=4, 3+2=5, 3+3=6.\n2. Count them: 2 once, 3 twice, **4 three times**, 5 twice, 6 once.\n3. **4** can happen in the most ways, so it is the most likely total."
+    }
+  ]
+}

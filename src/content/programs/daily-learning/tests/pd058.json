@@ -1,0 +1,47 @@
+{
+  "id": "pd058",
+  "programId": "daily-learning",
+  "order": 2058,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M01",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Good Guesses",
+  "blurb": "Use 1 L and 1 kg to estimate.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "One **1 L** carton of juice fills **4 cups**. **22 children** at a party each get **one cup**. How many cartons must be opened so that everyone gets a cup?",
+      "inputMode": "numeric",
+      "suffix": "cartons",
+      "answer": [
+        "6"
+      ],
+      "hint": "Count up in 4s. How many cartons give 22 cups or more?",
+      "explanation": "1. Count cups: 1 carton 4, 2 cartons 8, 3 cartons 12, 4 cartons 16, 5 cartons 20, 6 cartons 24.\n2. 5 cartons (20 cups) is not quite enough for 22 children.\n3. They need **6 cartons** (2 cups will be left over)."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "An apple weighs about **200 g**. Mum buys a **3 kg** bag of apples. She uses **4 apples** in a pie. About how many apples are **left** in the bag?",
+      "choices": [
+        "About 15 apples",
+        "About 19 apples",
+        "About 7 apples",
+        "About 11 apples"
+      ],
+      "answer": 3,
+      "hint": "How many 200 g apples make 1 kg?",
+      "explanation": "1. 5 apples × 200 g = 1000 g, so about **5 apples make 1 kg**.\n2. 3 kg is about 5 + 5 + 5 = **15 apples**.\n3. After the pie: 15 − 4 = about **11 apples**."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "rd065",
+  "programId": "daily-learning",
+  "order": 1065,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Make Your Own Playdough",
+  "blurb": "Follow the steps to make a batch of soft, squishy playdough.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make Your Own Playdough",
+      "kind": "Procedure",
+      "body": "Playdough is soft, squishy and great fun to squeeze, roll and shape. You can buy it in shops, but it is easy and cheap to make your own at home. This recipe needs boiling water, so an adult must do the hot steps.\n\n**You will need**\n\n• 2 cups of plain flour\n• half a cup of salt\n• 2 tablespoons of cream of tartar (a white powder from the baking aisle of the supermarket)\n• 2 tablespoons of vegetable oil\n• about 1 and a half cups of boiling water\n• a few drops of food colouring\n• a large bowl, a measuring jug, measuring cups and spoons, and a wooden spoon\n\n**Steps**\n\n1. Put the flour, salt and cream of tartar into the large bowl. Stir them together with the wooden spoon.\n2. Add the vegetable oil.\n3. Ask an adult to boil the kettle and pour the boiling water into the measuring jug. Add a few drops of food colouring to the water.\n4. The adult pours the coloured water into the bowl a little at a time and stirs with the wooden spoon until the mixture turns into a soft, sticky lump.\n5. Leave the dough in the bowl for a few minutes until it has cooled down. Touch it carefully with one finger first. It should feel warm, not hot.\n6. Tip the dough onto a clean bench and knead it. Push it away with the heel of your hand, fold it over and push again. Keep going for a few minutes, until the dough is smooth and no longer sticky.\n\n**Tips**\n\n• If the dough is still sticky, knead in a little more flour, one spoonful at a time.\n• To make several colours, leave the food colouring out of step 3. Then split the plain dough into balls. Make a hole in each ball, add a drop of food colouring and knead it until the colour is even.\n• Store your playdough in an airtight container or a zip-lock bag, so it does not dry out and go hard.\n\n**Remember**\n\nPlaydough is for playing, not for eating. It is very salty! Wash your hands when you have finished, and wipe the bench clean.\n\nNow roll it, squash it and make something amazing!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How much salt do you need?",
+      "choices": [
+        "2 cups",
+        "2 tablespoons",
+        "half a cup",
+        "a few drops"
+      ],
+      "answer": 2,
+      "explanation": "The \"You will need\" list says \"half a cup of salt\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why must an adult pour the water?",
+      "choices": [
+        "because the water is boiling hot and could burn you",
+        "because the jug is too heavy to lift",
+        "because adults are better at choosing colours",
+        "because children are not allowed to use a bowl"
+      ],
+      "answer": 0,
+      "explanation": "The text says the recipe \"needs boiling water, so an adult must do the hot steps\". Boiling water can burn."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Stir the flour, salt and cream of tartar together.",
+        "Add the vegetable oil.",
+        "Add food colouring to the boiling water.",
+        "Let the dough cool down until it is warm, not hot.",
+        "Knead the dough on a clean bench."
+      ],
+      "explanation": "This is the order of steps 1, 2, 3, 5 and 6."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "In step 6, what does **knead** mean?",
+      "choices": [
+        "leave something alone to cool",
+        "cut something into small pieces",
+        "need something very much",
+        "push, fold and press dough over and over"
+      ],
+      "answer": 3,
+      "explanation": "Step 6 explains how to knead: \"Push it away with the heel of your hand, fold it over and push again.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should you touch the dough with one finger first (step 5)?",
+      "choices": [
+        "to see what colour it is",
+        "to check that it is not too hot before you use your whole hands",
+        "to make a hole for the food colouring",
+        "to count how many balls to make"
+      ],
+      "answer": 1,
+      "explanation": "The dough was made with boiling water. Step 5 says it \"should feel warm, not hot\", so you test it carefully first."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What should you do if the dough is still sticky?",
+      "choices": [
+        "add more boiling water",
+        "put it in the fridge",
+        "knead in a little more flour, one spoonful at a time",
+        "add more food colouring"
+      ],
+      "answer": 2,
+      "explanation": "The first tip says: \"If the dough is still sticky, knead in a little more flour, one spoonful at a time.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Store your playdough in an **airtight** container.\" What is an **airtight** container?",
+      "choices": [
+        "one that is closed so well that no air can get in",
+        "one that is full of holes",
+        "one that floats in the air",
+        "one that is very tight to hold"
+      ],
+      "answer": 0,
+      "explanation": "Airtight means no air can get in or out. This stops the playdough from drying out and going hard."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the writer add the section \"Remember\"?",
+      "choices": [
+        "to give another step for making the dough",
+        "to list the things you need",
+        "to tell readers where to buy playdough",
+        "to warn readers not to eat the playdough and to clean up afterwards"
+      ],
+      "answer": 3,
+      "explanation": "This section says playdough \"is for playing, not for eating\" and reminds you to wash your hands and wipe the bench."
+    }
+  ]
+}

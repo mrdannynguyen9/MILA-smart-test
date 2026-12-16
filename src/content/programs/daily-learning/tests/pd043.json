@@ -1,0 +1,47 @@
+{
+  "id": "pd043",
+  "programId": "daily-learning",
+  "order": 2043,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Thirds and Fifths",
+  "blurb": "Count fifths through the week and pieces of cake.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Mia's chocolate bar is cut into **fifths**. She eats **one fifth a day**, starting on **Wednesday**. On which day does she eat the **last** piece?",
+      "image": "<svg viewBox='0 0 320 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='60' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='70' y='10' width='60' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='130' y='10' width='60' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='190' y='10' width='60' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='250' y='10' width='60' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/></svg>",
+      "choices": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "answer": 2,
+      "hint": "How many fifths make the whole bar? Count the days, starting with Wednesday.",
+      "explanation": "1. The bar is cut into fifths, so it has **5** pieces.\n2. Count 5 days starting from Wednesday: Wednesday, Thursday, Friday, Saturday, **Sunday**.\n3. She eats the last piece on **Sunday**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella has **5 cakes**, all the same size. She cuts some of them into **thirds** and the rest into **fifths**. Altogether she gets **19 pieces**. How many cakes did she cut into **fifths**?",
+      "inputMode": "numeric",
+      "suffix": "cakes",
+      "answer": [
+        "2"
+      ],
+      "hint": "Guess, check and improve. Try 1 cake in fifths and 4 in thirds. How many pieces is that?",
+      "explanation": "1. A cake in thirds gives 3 pieces; a cake in fifths gives 5 pieces.\n2. Try 1 in fifths, 4 in thirds: 5 + 12 = 17. Too few.\n3. Try 2 in fifths, 3 in thirds: 10 + 9 = **19**. Yes! So **2 cakes** were cut into fifths."
+    }
+  ]
+}

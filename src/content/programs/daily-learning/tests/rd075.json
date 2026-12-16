@@ -1,0 +1,153 @@
+{
+  "id": "rd075",
+  "programId": "daily-learning",
+  "order": 1075,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Town Says Goodbye to Favourite Postie",
+  "blurb": "A whole town turns out to thank the postie who delivered their mail for 35 years.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Town Says Goodbye to Favourite Postie",
+      "kind": "News report",
+      "body": "The streets of Wattle Creek were lined with cheering people yesterday as the town's favourite postie, Mrs Dot Henderson, delivered her very last letters.\n\nMrs Henderson, 64, has delivered the town's mail for 35 years. In that time, she has ridden her red motorbike past every letterbox in town, in rain, hail or shine.\n\n\"I've delivered birthday cards, parcels, school reports and even a set of false teeth,\" she said with a laugh. \"I'll miss every single street.\"\n\nResidents had planned a surprise for her final round. When Mrs Henderson turned into Banksia Street at 9 am, she found the footpath covered in chalk drawings and messages from local children. Families stood at their front gates holding signs that said \"Thank you, Dot!\" Some people even left cups of tea and slices of cake on top of their letterboxes.\n\nYear 3 student Tahlia Brooks, 8, gave Mrs Henderson a card signed by her whole class. \"Dot always waves and says hello to our dog, even when he barks at her,\" Tahlia said. \"She knows everybody's name.\"\n\nMrs Henderson has seen many changes during her years on the job. \"When I started, people wrote a lot more letters,\" she said. \"These days I deliver many more parcels, because people shop online. But the job is still about people. A postie notices if an older person hasn't collected their mail, or if a gate has been left open. You look out for your town.\"\n\nThe manager of the Wattle Creek Post Office, Mr Raj Kumar, said Mrs Henderson had been \"the heart of the town\" for as long as he could remember.\n\nMrs Henderson plans to spend her retirement working in her garden and visiting her grandchildren in Darwin. \"And I'll finally have time to read my own mail,\" she joked.\n\nA new postie, Mr Ben Tran, will start on Monday."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How long has Mrs Henderson delivered the town's mail?",
+      "choices": [
+        "8 years",
+        "35 years",
+        "64 years",
+        "9 years"
+      ],
+      "answer": 1,
+      "explanation": "The second paragraph says she \"has delivered the town's mail for 35 years\". She is 64 years old."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"**Residents** had planned a surprise for her final round.\" Who are **residents**?",
+      "choices": [
+        "people who work at the post office",
+        "people who are visiting the town",
+        "people who live in the town",
+        "people who ride motorbikes"
+      ],
+      "answer": 2,
+      "explanation": "Residents are the people who live in a place. The families of Wattle Creek planned the surprise."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did the town surprise Mrs Henderson? Choose **three**.",
+      "choices": [
+        "chalk drawings and messages on the footpath",
+        "a parade of motorbikes",
+        "families holding \"Thank you, Dot!\" signs",
+        "cups of tea and cake on letterboxes",
+        "a brand-new motorbike"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The fourth paragraph describes the chalk drawings, the signs at the gates and the tea and cake on the letterboxes."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mrs Henderson delivered mail \"in rain, hail or shine\". This means she worked",
+      "choices": [
+        "only on sunny days.",
+        "only in winter.",
+        "only when it was raining.",
+        "in all kinds of weather."
+      ],
+      "answer": 3,
+      "explanation": "Rain, hail and sunshine are very different kinds of weather. She delivered the mail whatever the weather was like."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of this news report do?",
+      "choices": [
+        "It tells who, what and when: the main facts of the story.",
+        "It gives the postie's opinion.",
+        "It describes the new postie.",
+        "It tells how the story ends."
+      ],
+      "answer": 0,
+      "explanation": "News reports start with the main facts. The first paragraph says who (Mrs Henderson), what (her last delivery) and when (yesterday)."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Mrs Henderson say \"the job is still about people\"?",
+      "choices": [
+        "because posties must talk to every person",
+        "because posties also look out for the people in their town",
+        "because people write lots of letters",
+        "because she wants more people to shop online"
+      ],
+      "answer": 1,
+      "explanation": "She explains that a postie notices if an older person hasn't collected their mail. Posties help keep their community safe."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why does Mrs Henderson deliver more parcels these days?",
+      "choices": [
+        "People shop online.",
+        "The post office has more motorbikes.",
+        "People write more letters.",
+        "Parcels are lighter than letters."
+      ],
+      "answer": 0,
+      "explanation": "She says, \"These days I deliver many more parcels, because people shop online.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include what Tahlia said?",
+      "choices": [
+        "to tell readers about Tahlia's dog",
+        "to explain how to write a card",
+        "to show how much the people of the town liked Dot",
+        "to introduce the new postie"
+      ],
+      "answer": 2,
+      "explanation": "Tahlia's words show that Dot was friendly and \"knows everybody's name\", so readers see how much she was loved."
+    }
+  ]
+}

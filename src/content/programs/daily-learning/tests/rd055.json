@@ -1,0 +1,151 @@
+{
+  "id": "rd055",
+  "programId": "daily-learning",
+  "order": 1055,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04"
+  ],
+  "title": "Make a Lava Lamp in a Jar",
+  "blurb": "Make glowing blobs rise and fall in a jar, and find out why it works.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make a Lava Lamp in a Jar",
+      "kind": "Procedure",
+      "body": "Have you ever seen a lava lamp, with its glowing blobs that rise and fall? You can make your own bubbly version in a jar and find out how oil and water behave.\n\n**You will need**\n\n• a tall, clear jar or plastic bottle with a lid\n• water\n• vegetable oil\n• food colouring\n• a fizzy tablet that bubbles in water (ask an adult which one to use)\n• a torch (if you like)\n• an adult helper\n\n**What to do**\n\n1. Fill the jar about one quarter full with water.\n2. Slowly pour in vegetable oil until the jar is nearly full, leaving a small gap at the top. Wait a minute and watch. The oil will float on top of the water, making two clear layers.\n3. Add about ten drops of food colouring. Watch closely. The drops will sink through the oil and then mix with the water underneath, colouring it.\n4. Ask your adult helper to break the fizzy tablet into four small pieces.\n5. Drop one piece into the jar and watch your lava lamp come to life!\n6. When the bubbling stops, add another piece to start it again.\n7. For a spooky glow, turn off the lights and shine a torch up through the bottom of the jar.\n\n**What is happening?**\n\nOil and water do not mix. Oil is lighter than the same amount of water, so it floats on top. Food colouring is mostly water, so it passes through the oil and joins the water at the bottom.\n\nWhen the tablet drops into the water, it fizzes and makes bubbles of gas. The bubbles carry blobs of coloured water up through the oil. At the top, the gas escapes into the air. Without its bubble, the blob of coloured water is heavier than the oil again, so it sinks back down. This happens over and over, making blobs that rise and fall like real lava.\n\n**Safety tips**\n\n• Fizzy tablets are not lollies. Only an adult should handle them.\n• Keep the lid off while the tablet is fizzing.\n• Never drink the mixture.\n• Wipe up spills straight away, because oil makes floors slippery.\n• When you have finished, put the lid on the jar. Do not tip the oil down the sink, because it can block the pipes. Ask an adult how to throw it away."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a volcano",
+        "to persuade readers to buy a lava lamp",
+        "to explain how to make a lava lamp and why it works",
+        "to describe different kinds of oil"
+      ],
+      "answer": 2,
+      "explanation": "The text gives a list of things you need, numbered steps to follow and a section that explains \"What is happening?\""
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Fill the jar about one quarter full with water.",
+        "Pour in vegetable oil until the jar is nearly full.",
+        "Add about ten drops of food colouring.",
+        "Break the fizzy tablet into four pieces.",
+        "Drop one piece of tablet into the jar."
+      ],
+      "explanation": "These are steps 1, 2, 3, 4 and 5 of \"What to do\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why does the oil float on top of the water?",
+      "choices": [
+        "Oil is hotter than water.",
+        "The food colouring pushes it up.",
+        "The jar is too small.",
+        "Oil is lighter than the same amount of water."
+      ],
+      "answer": 3,
+      "explanation": "The text says, \"Oil is lighter than the same amount of water, so it floats on top.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "In step 2, why should you wait a minute after pouring in the oil?",
+      "choices": [
+        "so the oil can turn a different colour",
+        "so the oil and water can settle into two clear layers",
+        "so the jar can cool down",
+        "so the tablet can start fizzing"
+      ],
+      "answer": 1,
+      "explanation": "Step 2 says to \"Wait a minute and watch. The oil will float on top of the water, making two clear layers.\" Waiting gives the layers time to separate."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "At the top, \"the gas **escapes** into the air\". What does **escapes** mean here?",
+      "choices": [
+        "gets out",
+        "turns into water",
+        "gets stuck",
+        "changes colour"
+      ],
+      "answer": 0,
+      "explanation": "The gas bubbles break at the top of the jar and get out into the air."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why are the instructions under **What to do** numbered?",
+      "choices": [
+        "to show how many tablets to use",
+        "to count the drops of food colouring",
+        "to show that some steps can be skipped",
+        "so the reader does the steps in the right order"
+      ],
+      "answer": 3,
+      "explanation": "Numbers in instructions show the order of the steps. Doing them out of order might not work."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** are safety tips from the text?",
+      "choices": [
+        "Use hot water from the tap.",
+        "Only an adult should handle the fizzy tablets.",
+        "Fill the jar right to the top.",
+        "Wipe up spills straight away.",
+        "Shake the jar as hard as you can."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The \"Safety tips\" say only an adult should handle the tablets and to wipe up spills straight away because oil is slippery."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does a blob of coloured water sink back down after reaching the top?",
+      "choices": [
+        "The torch pushes it down.",
+        "Its gas bubble has escaped, so it is heavier than the oil again.",
+        "The oil has turned into water.",
+        "Someone has put the lid on the jar."
+      ],
+      "answer": 1,
+      "explanation": "The text says, \"Without its bubble, the blob of coloured water is heavier than the oil again, so it sinks back down.\""
+    }
+  ]
+}

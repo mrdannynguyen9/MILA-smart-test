@@ -1,0 +1,360 @@
+{
+  "id": "sk046",
+  "programId": "daily-learning",
+  "order": 46,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N05"
+  ],
+  "title": "Fractions of a Group",
+  "blurb": "Today you will find a fraction of a group, like 1/4 of 12 or 2/5 of 10.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "A fraction of a group",
+      "body": "To find **1/4 of 12**, share the 12 into **4 equal groups**.\n\nEach group has **3**. One group is 1/4, so **1/4 of 12 = 3**.\n\nThe bottom number tells you how many equal groups to make.",
+      "image": "<svg viewBox='0 0 450 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='96' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='86' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><rect x='122' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='170' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='196' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='232' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='254' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='280' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='306' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='342' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='364' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='390' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='416' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "title": "More than one group",
+      "body": "To find **2/5 of 10**: share 10 into **5** equal groups. Each group has **2**.\n\nNow take **2** of the groups: 2 + 2 = **4**. So **2/5 of 10 = 4**.\n\nBottom number: how many groups. Top number: how many groups you take.",
+      "image": "<svg viewBox='0 0 430 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='96' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='118' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='180' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='202' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='264' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='286' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='312' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='348' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='370' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='396' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.fractions",
+        "prompt": "What is **1/3 of 6**?",
+        "answer": [
+          "2"
+        ],
+        "explanation": "Share 6 into 3 equal groups: 2 in each. **1/3 of 6 = 2**.",
+        "image": "<svg viewBox='0 0 262 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><rect x='96' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='118' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='180' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='202' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>",
+        "inputMode": "numeric"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **1/2 of 10**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "10 shared into 2 equal groups is 5 in each. **1/2 of 10 = 5**.",
+      "image": "<svg viewBox='0 0 334 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='148' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='86' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='112' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='138' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><rect x='174' y='12' width='148' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='196' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='222' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='248' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='274' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='300' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **1/3 of 12**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "12 shared into 3 equal groups is 4 in each. **1/3 of 12 = 4**.",
+      "image": "<svg viewBox='0 0 262 94' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='70' height='70' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><circle cx='34' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.2'/><rect x='96' y='12' width='70' height='70' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='118' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='118' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='180' y='12' width='70' height='70' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='202' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='202' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What is **1/4 of 16**?",
+      "choices": [
+        "12",
+        "4",
+        "8",
+        "64"
+      ],
+      "answer": 1,
+      "explanation": "16 shared into 4 equal groups is 4 in each (4 × 4 = 16). **1/4 of 16 = 4**.",
+      "image": "<svg viewBox='0 0 346 94' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='70' height='70' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='34' cy='60' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='60' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='96' y='12' width='70' height='70' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='118' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='118' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='180' y='12' width='70' height='70' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='202' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='202' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='264' y='12' width='70' height='70' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='286' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='312' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='286' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='312' cy='60' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **1/5 of 15**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "15 shared into 5 equal groups is 3 in each. **1/5 of 15 = 3**.",
+      "image": "<svg viewBox='0 0 560 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='96' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='86' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><rect x='122' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='170' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='196' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='232' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='254' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='280' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='306' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='342' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='364' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='390' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='416' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='452' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='474' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='500' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='526' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "To find **1/3 of 18**, you share 18 into how many equal groups?",
+      "choices": [
+        "18",
+        "6",
+        "2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "The bottom number tells how many equal groups: **3**. (Each group would have 6.)"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "30 straws are tied into 10 equal bundles. How many straws are in **1/10** of them?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "30 shared into 10 equal groups: 10 × 3 = 30, so **3** straws.",
+      "suffix": "straws"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the dots is in the **coloured** group?",
+      "choices": [
+        "1/4",
+        "1/3",
+        "1/2",
+        "3/4"
+      ],
+      "answer": 0,
+      "explanation": "There are **4** equal groups and 1 is coloured: **1/4** of the dots.",
+      "image": "<svg viewBox='0 0 450 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='34' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='86' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='122' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='144' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='170' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='196' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='232' y='12' width='96' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='254' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='280' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><circle cx='306' cy='34' r='10' fill='#D64545' stroke='#1F2A44' stroke-width='1.2'/><rect x='342' y='12' width='96' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='364' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='390' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='416' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Ahmed has 16 stickers. He puts 1/2 of them in his book. How many stickers go in the book?",
+      "choices": [
+        "4",
+        "14",
+        "8",
+        "32"
+      ],
+      "answer": 2,
+      "explanation": "Half of 16 is **8** (8 + 8 = 16)."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **3/4 of 8**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "8 in 4 equal groups is 2 in each. Take 3 groups: 2 + 2 + 2 = **6**.",
+      "image": "<svg viewBox='0 0 346 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='96' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='118' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='144' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='180' y='12' width='70' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='202' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><circle cx='228' cy='34' r='10' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.2'/><rect x='264' y='12' width='70' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='286' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='312' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **2/3 of 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "9 in 3 equal groups is 3 in each. Take 2 groups: 3 + 3 = **6**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is the same as **1/4 of 12**?",
+      "choices": [
+        "12 take away 4",
+        "12 × 4",
+        "12 shared into 4 equal groups",
+        "4 groups of 12"
+      ],
+      "answer": 2,
+      "explanation": "To find a quarter, you **share** into 4 equal groups: 12 ÷ 4 = 3."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Dad baked **20** biscuits. 1/5 of them have sprinkles. How many biscuits have sprinkles?",
+      "choices": [
+        "4",
+        "5",
+        "15",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "20 shared into 5 equal groups: 5 × 4 = 20, so **4** have sprinkles."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "There are **24** children in the class. 1/3 of them ride a bike to school. How many children ride a bike?",
+      "choices": [
+        "3",
+        "21",
+        "6",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "24 shared into 3 equal groups: 3 × 8 = 24, so **8** children."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is more: **1/2 of 10** or **1/4 of 12**?",
+      "choices": [
+        "1/4 of 12",
+        "1/2 of 10",
+        "They are the same",
+        "You can’t tell"
+      ],
+      "answer": 1,
+      "explanation": "1/2 of 10 is 5 and 1/4 of 12 is 3. So **1/2 of 10** is more."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Kofi’s book has **40** pages. Today he read 1/10 of the book. How many pages did he read?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "40 shared into 10 equal parts: 10 × 4 = 40, so **4** pages.",
+      "suffix": "pages"
+    },
+    {
+      "id": "q16",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the ones that equal **5**.",
+      "choices": [
+        "1/2 of 10",
+        "1/4 of 20",
+        "1/5 of 30",
+        "1/10 of 50",
+        "1/3 of 12"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "1/2 of 10 = 5, 1/4 of 20 = 5, 1/10 of 50 = 5. But 1/5 of 30 = 6 and 1/3 of 12 = 4."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "What is **3/4 of 20**?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "1/4 of 20 is 5. Three quarters is 5 + 5 + 5 = **15**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "A show has **25** tickets. 2/5 of the tickets have been sold. How many tickets have been sold?",
+      "choices": [
+        "10",
+        "5",
+        "2",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "1/5 of 25 is 5. So 2/5 is 5 + 5 = **10** tickets."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Hana says 1/4 of 12 is 48. What is her mistake?",
+      "choices": [
+        "She should have done 12 + 4",
+        "She shared 12 into 3 groups",
+        "She did 12 × 4 instead of sharing 12 into 4 groups",
+        "There is no mistake"
+      ],
+      "answer": 2,
+      "explanation": "A quarter is **smaller** than the whole. Share 12 into 4 equal groups: 1/4 of 12 = **3**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Jasmine had 18 grapes. She ate 1/3 of them. How many grapes are **left**?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "1/3 of 18 is 6 (3 × 6 = 18). She ate 6, so 18 − 6 = **12** are left.",
+      "suffix": "grapes"
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "1/5 of a number is **4**. What is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "The whole is 5 fifths: 4 + 4 + 4 + 4 + 4 = **20**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is **bigger**: 2/3 of 12 or 3/4 of 12?",
+      "choices": [
+        "2/3 of 12",
+        "3/4 of 12",
+        "They are the same",
+        "You can’t tell"
+      ],
+      "answer": 1,
+      "explanation": "2/3 of 12: 12 in 3 groups is 4, take 2 groups = 8. 3/4 of 12: 12 in 4 groups is 3, take 3 groups = 9. **3/4 of 12** is bigger."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "There are 12 eggs in a carton. Mum uses 3/4 of them for a cake. How many eggs are **left**?",
+      "choices": [
+        "9",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "1/4 of 12 is 3, so 3/4 is 9 eggs used. 12 − 9 = **3** eggs left."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Leah has **30** marbles. She gives 1/10 of them to Tom and 1/5 of them to Pia. How many marbles does Leah have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "explanation": "1/10 of 30 = 3 and 1/5 of 30 = 6. 30 − 3 − 6 = **21** marbles left.",
+      "suffix": "marbles"
+    }
+  ]
+}

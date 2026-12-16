@@ -1,0 +1,48 @@
+{
+  "id": "pd060",
+  "programId": "daily-learning",
+  "order": 2060,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05",
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "Right Angles",
+  "blurb": "Find right angles in shapes and count right-angle turns.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "How many **right angles** are there **inside** these two shapes altogether?",
+      "image": "<svg viewBox='0 0 320 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,190 140,190 140,100 80,40 20,100' fill='#C8E6C9' stroke='#2E7D32' stroke-width='3'/><polygon points='180,40 180,190 300,190' fill='#FFE0B2' stroke='#E65100' stroke-width='3'/><text x='80' y='222' font-size='15' text-anchor='middle' fill='#333'>Shape A</text><text x='222' y='222' font-size='15' text-anchor='middle' fill='#333'>Shape B</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "right angles",
+      "answer": [
+        "4"
+      ],
+      "hint": "Check every corner with the corner of a piece of paper. Don't forget the top point of Shape A!",
+      "explanation": "1. Shape A has 5 corners. The 2 corners at the bottom are right angles, and the top point is a right angle too. The 2 corners where the roof meets the walls are wider, so they are not right angles. So **3**.\n2. Shape B has **1** right angle, at the bottom left (the other two corners are smaller).\n3. Altogether: 3 + 1 = **4** right angles."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A dancer starts facing the **audience**. She makes **10 right-angle turns**, all clockwise. Which way is she facing at the end?",
+      "choices": [
+        "the audience",
+        "the right wall",
+        "the back wall",
+        "the left wall"
+      ],
+      "answer": 2,
+      "hint": "How many right-angle turns make a full turn back to the start?",
+      "explanation": "1. 4 right-angle turns make a **full turn**, so after 4 and after 8 turns she faces the audience again.\n2. She has 10 − 8 = **2** turns left.\n3. 2 right-angle turns make a half turn, so she faces **the back wall**."
+    }
+  ]
+}

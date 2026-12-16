@@ -1,0 +1,385 @@
+{
+  "id": "sk043",
+  "programId": "daily-learning",
+  "order": 43,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03"
+  ],
+  "title": "Thirds and Fifths",
+  "blurb": "Today you will cut shapes into 3 or 5 equal parts and name thirds and fifths.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Thirds",
+      "body": "Cut a whole into **3 equal parts**. Each part is **one third**. We write it **1/3**.\n\n**3 thirds make 1 whole.**",
+      "image": "<svg viewBox='0 0 470 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='42' width='60' height='76' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='42' width='60' height='76' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='42' width='60' height='76' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><path d='M285 85L285 17.5A67.5 67.5 0 0 1 343.5 118.8Z' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M285 85L343.5 118.8A67.5 67.5 0 0 1 226.5 118.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M285 85L226.5 118.8A67.5 67.5 0 0 1 285 17.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><text x='420' y='71' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='406.8' y1='75' x2='433.2' y2='75' stroke='#1F2A44' stroke-width='2'/><text x='420' y='103.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='220' y='192' font-size='17' text-anchor='middle' fill='#1F2A44'>1 of 3 equal parts is shaded</text></svg>"
+    },
+    {
+      "title": "Fifths",
+      "body": "Cut a whole into **5 equal parts**. Each part is **one fifth**. We write it **1/5**.\n\n**5 fifths make 1 whole.**\n\nThe bottom number always tells you how many equal parts the whole is cut into.",
+      "image": "<svg viewBox='0 0 470 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='11' y='38.2' width='39.6' height='83.6' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='50.6' y='38.2' width='39.6' height='83.6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90.2' y='38.2' width='39.6' height='83.6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='129.8' y='38.2' width='39.6' height='83.6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='169.4' y='38.2' width='39.6' height='83.6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><path d='M300 85L300 17.5A67.5 67.5 0 0 1 364.2 64.1Z' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M300 85L364.2 64.1A67.5 67.5 0 0 1 339.7 139.6Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M300 85L339.7 139.6A67.5 67.5 0 0 1 260.3 139.6Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M300 85L260.3 139.6A67.5 67.5 0 0 1 235.8 64.1Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M300 85L235.8 64.1A67.5 67.5 0 0 1 300 17.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><text x='425' y='71' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='411.8' y1='75' x2='438.2' y2='75' stroke='#1F2A44' stroke-width='2'/><text x='425' y='103.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='220' y='192' font-size='17' text-anchor='middle' fill='#1F2A44'>1 of 5 equal parts is shaded</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.fractions",
+        "prompt": "What fraction of the bar is shaded?",
+        "answer": 1,
+        "explanation": "The bar has 5 equal parts and 1 is shaded: **1/5**.",
+        "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "choices": [
+          "1/3",
+          "1/5",
+          "5/1",
+          "1/4"
+        ]
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "3/1"
+      ],
+      "answer": 1,
+      "explanation": "There are 3 equal parts and 1 is shaded: **1/3**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='61' y='29.6' width='48' height='60.8' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='109' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the circle is shaded?",
+      "choices": [
+        "1/4",
+        "5/1",
+        "1/3",
+        "1/5"
+      ],
+      "answer": 3,
+      "explanation": "Count the equal parts: there are 5, and 1 is shaded. That is **1/5**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 132.1 44.7Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L132.1 44.7A49.5 49.5 0 0 1 114.1 100Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L114.1 100A49.5 49.5 0 0 1 55.9 100Z' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L55.9 100A49.5 49.5 0 0 1 37.9 44.7Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L37.9 44.7A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many thirds make **1 whole**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "**3** thirds make 1 whole."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many fifths make **1 whole**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "**5** fifths make 1 whole."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which shape is cut into **thirds**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "Thirds are **3 equal parts**. This circle is cut into 3 parts that are all the same size.",
+      "choiceImages": [
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 127.9 84.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L127.9 84.8A49.5 49.5 0 0 1 42.1 84.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L42.1 84.8A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='72' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='43.2' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='121' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 85 109.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L85 109.5A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "This muesli bar is cut into equal pieces. What is each piece called?",
+      "choices": [
+        "a half",
+        "a quarter",
+        "a fifth",
+        "a third"
+      ],
+      "answer": 2,
+      "explanation": "There are 5 equal pieces, so each piece is **a fifth**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "In the fraction **1/5**, what does the **5** tell you?",
+      "choices": [
+        "5 parts are shaded",
+        "There are 5 wholes",
+        "The whole is cut into 5 equal parts",
+        "Each part is 5 times bigger"
+      ],
+      "answer": 2,
+      "explanation": "The bottom number tells how many **equal parts** the whole is cut into."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "15 stars are shared into 3 equal groups. How many stars are in **one third**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "15 shared into 3 equal groups is **5** in each group.",
+      "image": "<svg viewBox='0 0 496 68' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='148' height='44' rx='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2.5'/><circle cx='34' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='60' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='86' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='112' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><circle cx='138' cy='34' r='10' fill='#F0A030' stroke='#1F2A44' stroke-width='1.2'/><rect x='174' y='12' width='148' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='196' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='222' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='248' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='274' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='300' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><rect x='336' y='12' width='148' height='44' rx='14' fill='#FFFFFF' stroke='#8A94A6' stroke-width='1.8'/><circle cx='358' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='384' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='410' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='436' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/><circle cx='462' cy='34' r='10' fill='#C9D3E3' stroke='#1F2A44' stroke-width='1.2'/></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the shapes that have exactly **1/3** shaded.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "A, B and E have 3 **equal** parts with 1 shaded. C has unequal parts and D has 5 parts.",
+      "image": "<svg viewBox='0 0 650 148' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13.7' y='36.3' width='34.2' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='47.9' y='36.3' width='34.2' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='82.1' y='36.3' width='34.2' height='43.3' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><text x='65' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><path d='M195 58L195 11.2A46.8 46.8 0 0 1 235.5 81.4Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M195 58L235.5 81.4A46.8 46.8 0 0 1 154.5 81.4Z' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M195 58L154.5 81.4A46.8 46.8 0 0 1 195 11.2Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><text x='195' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><rect x='273.7' y='36.3' width='51.3' height='43.3' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='325' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='350.6' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='325' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><rect x='403.7' y='36.3' width='20.5' height='43.3' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='424.2' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='444.7' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='465.3' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='485.8' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='455' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><rect x='556.9' y='11.2' width='56.2' height='31.2' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='556.9' y='42.4' width='56.2' height='31.2' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='556.9' y='73.6' width='56.2' height='31.2' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='585' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Tia’s pizza is cut into fifths. She eats 2 fifths. How many fifths are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "A whole pizza is 5 fifths. 5 − 2 = **3** fifths are left.",
+      "suffix": "fifths"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many fifths of this bar are shaded?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "The bar has 5 equal parts and **2** are shaded.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#9B6FD6' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which shape is **NOT** cut into thirds?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "Thirds must be 3 **equal** parts. In this one the parts are different sizes.",
+      "choiceImages": [
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='43.2' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='72' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='61' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='109' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 127.9 84.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L127.9 84.8A49.5 49.5 0 0 1 42.1 84.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L42.1 84.8A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='55.3' y='10.5' width='59.4' height='33' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='55.3' y='43.5' width='59.4' height='33' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='55.3' y='76.5' width='59.4' height='33' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "9 apples are put equally into 3 bags. Each bag holds 1/3 of the apples. How many apples are in each bag?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "9 shared into 3 equal groups is **3** in each bag.",
+      "suffix": "apples"
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Ivy cut a ribbon into 5 equal pieces. What fraction of the ribbon is each piece?",
+      "choices": [
+        "5/1",
+        "1/4",
+        "5/5",
+        "1/5"
+      ],
+      "answer": 3,
+      "explanation": "5 equal pieces, so each piece is **1/5** of the ribbon."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many fifths make **2** wholes?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Each whole is 5 fifths: 5 + 5 = **10** fifths.",
+      "suffix": "fifths"
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is **bigger**: 1/3 of a cake or 1/5 of the same cake?",
+      "choices": [
+        "1/5",
+        "1/3",
+        "they are the same",
+        "you can’t tell"
+      ],
+      "answer": 1,
+      "explanation": "Cutting into 5 parts makes smaller pieces than cutting into 3. So **1/3** is bigger."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Noah cuts a long sandwich straight across into **thirds**. How many cuts does he make?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Cut 1 makes 2 pieces and cut 2 makes 3 pieces. He needs **2** cuts.",
+      "suffix": "cuts"
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Jay says this shape shows fifths. What is his mistake?",
+      "choices": [
+        "The parts are not equal",
+        "There are only 4 parts",
+        "Fifths must be circles",
+        "There is no mistake"
+      ],
+      "answer": 0,
+      "explanation": "There are 5 parts, but they are different sizes. Fifths must be **equal**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='43.2' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='56.2' y='29.6' width='14.4' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='106.6' y='29.6' width='21.6' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "20 children make 5 equal teams. Each team is 1/5 of the children. How many children are in each team?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "20 shared into 5 equal teams: 5 × 4 = 20, so **4** in each team.",
+      "suffix": "children"
+    },
+    {
+      "id": "q20",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the sentences that are true.",
+      "choices": [
+        "3 thirds make 1 whole",
+        "5 fifths make 1 whole",
+        "1/5 is bigger than 1/3",
+        "1/3 is 1 of 3 equal parts",
+        "4 fifths make 1 whole"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "3 thirds and 5 fifths each make 1 whole. 1/5 is smaller than 1/3, and 4 fifths is not quite a whole."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Grace has **30** stickers. She gives 1/5 of them to her friend. How many stickers does she give away?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Share 30 into 5 equal groups: 5 × 6 = 30, so 1/5 of 30 is **6**.",
+      "suffix": "stickers"
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Omar eats the shaded row of this chocolate block. What fraction of the block did he eat?",
+      "choices": [
+        "1/5",
+        "1/2",
+        "1/3",
+        "3/1"
+      ],
+      "answer": 2,
+      "explanation": "The block has **3** equal rows and he ate 1 row: **1/3**.",
+      "image": "<svg viewBox='0 0 260 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Lucy eats the shaded column of this chocolate block. What fraction did she eat?",
+      "choices": [
+        "1/3",
+        "1/5",
+        "1/4",
+        "1/10"
+      ],
+      "answer": 1,
+      "explanation": "The block has **5** equal columns and she ate 1 column: **1/5**.",
+      "image": "<svg viewBox='0 0 260 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='10' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='10' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='60' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='60' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='60' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='60' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='60' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='58' y='110' width='48' height='50' fill='#8B5A2B' stroke='#1F2A44' stroke-width='2.5'/><rect x='106' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='154' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='202' y='110' width='48' height='50' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Mum cuts a **15 cm** strip of paper into fifths. Ava takes 2 of the pieces. How long are Ava’s pieces altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "1/5 of 15 cm is 3 cm. Two pieces: 3 + 3 = **6 cm**.",
+      "suffix": "cm"
+    }
+  ]
+}

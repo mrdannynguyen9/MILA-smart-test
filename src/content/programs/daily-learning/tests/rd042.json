@@ -1,0 +1,148 @@
+{
+  "id": "rd042",
+  "programId": "daily-learning",
+  "order": 1042,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Cassowaries: Gardeners of the Rainforest",
+  "blurb": "Meet a giant bird that cannot fly but helps a whole rainforest grow.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Cassowaries: Gardeners of the Rainforest",
+      "kind": "Information",
+      "body": "In the steamy rainforests of far north Queensland lives a bird that can stand as tall as an adult, cannot fly and wears a helmet on its head. It is the southern cassowary.\n\n**What does a cassowary look like?**\n\nA cassowary is covered in shaggy black feathers that look more like coarse hair. Its neck is bright blue, and two red flaps of skin, called wattles, hang down from its throat. On top of its head sits a tall, hard crest called a casque. Scientists are still not completely sure what the casque is for. It may help the bird push through thick plants, or it may help it make and hear deep, booming calls.\n\nCassowaries are the heaviest birds in Australia. They cannot fly, but they can run quickly, jump and even swim.\n\n**The rainforest gardener**\n\nCassowaries eat mostly fruit that has fallen from rainforest trees. They swallow many fruits whole, seeds and all. Later, the seeds come out in the bird's droppings, often a long way from the tree where the fruit grew. Many of these seeds sprout into new trees. Because of this, the cassowary is sometimes called the gardener of the rainforest. Some rainforest plants rely on cassowaries to spread their seeds.\n\n**Dads in charge**\n\nAfter the female lays her large, bright green eggs, she walks away. The male does all the work from then on. He sits on the eggs for around seven weeks until they hatch. The chicks are striped brown and cream, which helps them hide among the leaves. Their father looks after them and guards them for many months.\n\n**Keep your distance**\n\nEach cassowary foot has three toes, and the inside toe has a long, sharp claw. A cassowary usually avoids people, but if it feels frightened, or if it has learned to expect food from humans, it can kick hard. Never go near a cassowary or offer it food.\n\n**A bird in danger**\n\nSouthern cassowaries are endangered in Australia. Much of their rainforest has been cleared, and many are hit by cars or attacked by dogs. People in Queensland are working to protect them by replanting rainforest, putting up road signs and asking drivers to slow down."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do southern cassowaries live in Australia?",
+      "choices": [
+        "in the deserts of central Australia",
+        "on islands near Tasmania",
+        "in the rainforests of far north Queensland",
+        "in the snowy mountains of Victoria"
+      ],
+      "answer": 2,
+      "explanation": "The first sentence says they live \"in the steamy rainforests of far north Queensland\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a **casque**?",
+      "choices": [
+        "a hard crest on top of the bird's head",
+        "a red flap of skin on the throat",
+        "a sharp claw on the foot",
+        "a bright green egg"
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"On top of its head sits a tall, hard crest called a casque.\""
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** things can a cassowary do?",
+      "choices": [
+        "fly",
+        "swim",
+        "climb trees",
+        "run quickly",
+        "dig burrows"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The text says cassowaries \"cannot fly, but they can run quickly, jump and even swim\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is the cassowary called **the gardener of the rainforest**?",
+      "choices": [
+        "It digs up weeds.",
+        "It waters the plants with its beak.",
+        "It eats the leaves off old trees.",
+        "It spreads seeds that grow into new trees."
+      ],
+      "answer": 3,
+      "explanation": "Cassowaries swallow fruit with the seeds inside, then drop the seeds far away, where many sprout into new trees, just like a gardener planting seeds."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you find out who looks after the chicks?",
+      "choices": [
+        "What does a cassowary look like?",
+        "Dads in charge",
+        "Keep your distance",
+        "A bird in danger"
+      ],
+      "answer": 1,
+      "explanation": "The section \"Dads in charge\" explains that the male sits on the eggs and guards the chicks."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What can you work out about cassowary fathers?",
+      "choices": [
+        "They leave the eggs straight away.",
+        "They only care for the chicks for one day.",
+        "They spend a long time caring for their young.",
+        "They lay the green eggs."
+      ],
+      "answer": 2,
+      "explanation": "The male sits on the eggs for around seven weeks and then guards the chicks for many months. That is a long time."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author include the section **Keep your distance**?",
+      "choices": [
+        "to warn readers how to stay safe near cassowaries",
+        "to explain what cassowaries eat",
+        "to describe the colour of the chicks",
+        "to tell readers where to feed cassowaries"
+      ],
+      "answer": 0,
+      "explanation": "This section explains that a cassowary can kick hard and tells readers, \"Never go near a cassowary or offer it food.\""
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **depend on** or **need**.",
+      "sentence": "Some rainforest plants rely on cassowaries to spread their seeds.",
+      "answer": [
+        3
+      ],
+      "explanation": "To rely on something means to depend on it. These plants need cassowaries to carry their seeds away."
+    }
+  ]
+}

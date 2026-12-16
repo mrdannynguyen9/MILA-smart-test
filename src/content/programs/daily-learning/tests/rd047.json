@@ -1,0 +1,151 @@
+{
+  "id": "rd047",
+  "programId": "daily-learning",
+  "order": 1047,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Saturn: The Ringed Planet",
+  "blurb": "Find out about Saturn, its amazing rings and its many moons.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Saturn: The Ringed Planet",
+      "kind": "Information",
+      "body": "If you could fly a spaceship past every planet in our solar system, which one would you most want to photograph? Many people would choose Saturn, the planet with the beautiful rings.\n\n**A giant made of gas**\n\nSaturn is the sixth planet from the Sun, and the second biggest, after Jupiter. Hundreds of Earths could fit inside it. Unlike Earth, Saturn does not have solid ground you could stand on. It is a giant ball made mostly of gas, with pale yellow and cream clouds swirling around it.\n\nEven though it is enormous, Saturn is very light for its size. Scientists like to say that if you could find a bathtub big enough, Saturn would float in it!\n\n**The famous rings**\n\nFrom far away, Saturn's rings look like solid bands. Up close, they are made of countless pieces of ice and rock. Some pieces are as small as grains of sand, and others are as big as a house, or even bigger. All of them race around the planet together. The rings are very wide, but they are also surprisingly thin.\n\nWhen the scientist Galileo looked at Saturn through his small telescope more than 400 years ago, he could not see the rings clearly. He thought the planet had strange lumps on each side, almost like ears!\n\n**Long years, short days**\n\nSaturn is so far from the Sun that it takes about 29 Earth years to travel around it once. That means one year on Saturn is as long as about 29 years on Earth. But Saturn spins very quickly. A day there lasts less than half of a day on Earth.\n\n**A family of moons**\n\nScientists have found more moons around Saturn than around any other planet, and they keep finding new ones. Its largest moon, Titan, is even bigger than the planet Mercury. Titan is wrapped in a thick orange haze, and it has lakes on its surface. But do not pack your swimmers! The lakes are not water. They are filled with methane, a chemical that is a gas here on Earth but turns to liquid in Titan's freezing cold.\n\n**Can I see it?**\n\nYes! On many nights of the year, you can see Saturn without a telescope. It looks like a bright, steady star with a creamy colour. To see the rings, though, you need a telescope. Many people say that seeing them for the first time is something they never forget."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is Saturn in our solar system?",
+      "choices": [
+        "It is the closest planet to the Sun.",
+        "It is the biggest planet.",
+        "It is the third planet from the Sun.",
+        "It is the sixth planet from the Sun."
+      ],
+      "answer": 3,
+      "explanation": "The text says, \"Saturn is the sixth planet from the Sun, and the second biggest, after Jupiter.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What are Saturn's rings made of?",
+      "choices": [
+        "solid sheets of metal",
+        "countless pieces of ice and rock",
+        "clouds of orange gas",
+        "liquid methane"
+      ],
+      "answer": 1,
+      "explanation": "The text says the rings \"are made of countless pieces of ice and rock\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Saturn is **enormous**. Which word means the same?",
+      "choices": [
+        "huge",
+        "heavy",
+        "cold",
+        "bright"
+      ],
+      "answer": 0,
+      "explanation": "Enormous means very, very big. Hundreds of Earths could fit inside Saturn."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do scientists say Saturn would float in a giant bathtub?",
+      "choices": [
+        "because Saturn is covered in water",
+        "because Saturn has rings like a rubber ring",
+        "to show that Saturn is very light for its size",
+        "because Saturn is the smallest planet"
+      ],
+      "answer": 2,
+      "explanation": "The sentence before says, \"Saturn is very light for its size.\" Things that are light for their size float."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you find out about Titan?",
+      "choices": [
+        "A giant made of gas",
+        "A family of moons",
+        "Long years, short days",
+        "Can I see it?"
+      ],
+      "answer": 1,
+      "explanation": "Titan is Saturn's largest moon, so it is described in the section \"A family of moons\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** sentences are true, according to the text?",
+      "choices": [
+        "Saturn has no solid ground to stand on.",
+        "Saturn is the biggest planet.",
+        "Titan's lakes are full of water.",
+        "A day on Saturn is shorter than a day on Earth.",
+        "You can see Saturn's rings without a telescope."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The text says Saturn \"does not have solid ground\" and a day there \"lasts less than half of a day on Earth\". Jupiter is bigger, the lakes are methane, and you need a telescope to see the rings."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Galileo think Saturn had \"lumps\" on each side?",
+      "choices": [
+        "His small telescope could not show the rings clearly.",
+        "Saturn really had lumps 400 years ago.",
+        "He was looking at Titan.",
+        "He was looking at the wrong planet."
+      ],
+      "answer": 0,
+      "explanation": "The text says that through \"his small telescope\" Galileo \"could not see the rings clearly\", so they looked like lumps."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a trip to Saturn",
+        "to persuade readers to buy a telescope",
+        "to give facts about the planet Saturn",
+        "to explain how to build a spaceship"
+      ],
+      "answer": 2,
+      "explanation": "This is an information text. It uses headings and facts to teach the reader about Saturn."
+    }
+  ]
+}

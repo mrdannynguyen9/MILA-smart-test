@@ -1,0 +1,393 @@
+{
+  "id": "sk045",
+  "programId": "daily-learning",
+  "order": 45,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03"
+  ],
+  "title": "More Than One Part",
+  "blurb": "Today you will read fractions like 3/4 and 2/3, where more than one part is counted.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "More than one part",
+      "body": "A fraction can count **more than one** equal part.\n\nThis square has **4** equal parts and **3** are shaded. So **3/4** (three quarters) is shaded.\n\n**Bottom number:** how many equal parts in the whole. **Top number:** how many parts we count.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='80' height='80' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='20' width='80' height='80' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='20' y='100' width='80' height='80' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='100' width='80' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='260' y='91' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='244.5' y1='95' x2='275.5' y2='95' stroke='#1F2A44' stroke-width='2'/><text x='260' y='129.2' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='300' y='75' font-size='17' text-anchor='start' fill='#1F2A44'>← 3 parts shaded</text><text x='300' y='135' font-size='17' text-anchor='start' fill='#1F2A44'>← 4 equal parts</text></svg>"
+    },
+    {
+      "title": "Shaded and not shaded",
+      "body": "This bar has 5 equal parts. **4/5** is shaded (four fifths).\n\n**1/5** is not shaded. 4 fifths and 1 fifth make 5 fifths: the whole bar.",
+      "image": "<svg viewBox='0 0 530 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='58' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='68' y='20' width='58' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='126' y='20' width='58' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='184' y='20' width='58' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='242' y='20' width='58' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='155' y='145' font-size='17' text-anchor='middle' fill='#1F2A44'>4 shaded, 1 not shaded</text><text x='370' y='66' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><line x1='356.8' y1='70' x2='383.2' y2='70' stroke='#1F2A44' stroke-width='2'/><text x='370' y='98.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='370' y='145' font-size='15' text-anchor='middle' fill='#1F2A44'>shaded</text><text x='470' y='66' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='456.8' y1='70' x2='483.2' y2='70' stroke='#1F2A44' stroke-width='2'/><text x='470' y='98.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='470' y='145' font-size='15' text-anchor='middle' fill='#1F2A44'>not shaded</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.fractions",
+        "prompt": "What fraction of the circle is shaded?",
+        "answer": 3,
+        "explanation": "3 equal parts, 2 shaded: **2/3** (two thirds).",
+        "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 127.9 84.8Z' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L127.9 84.8A49.5 49.5 0 0 1 42.1 84.8Z' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L42.1 84.8A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+        "choices": [
+          "1/3",
+          "3/2",
+          "2/5",
+          "2/3"
+        ]
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "1/4",
+        "3/4",
+        "4/3",
+        "3/5"
+      ],
+      "answer": 1,
+      "explanation": "4 equal parts, 3 shaded: **3/4**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='36' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='29.6' width='36' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='36' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='121' y='29.6' width='36' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the pie is shaded?",
+      "choices": [
+        "1/3",
+        "3/2",
+        "2/5",
+        "2/3"
+      ],
+      "answer": 3,
+      "explanation": "3 equal parts, 2 shaded: **2/3**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 127.9 84.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L127.9 84.8A49.5 49.5 0 0 1 42.1 84.8Z' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L42.1 84.8A49.5 49.5 0 0 1 85 10.5Z' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "4/5",
+        "1/5",
+        "5/4",
+        "4/10"
+      ],
+      "answer": 0,
+      "explanation": "5 equal parts, 4 shaded: **4/5**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "3/10",
+        "10/7",
+        "7/10",
+        "7/5"
+      ],
+      "answer": 2,
+      "explanation": "10 equal parts, 7 shaded: **7/10**.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "In the fraction **3/4**, how many equal parts is the whole cut into?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "The bottom number tells how many equal parts: **4**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "In the fraction **2/5**, how many parts are we counting?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "The top number tells how many parts we count: **2**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which picture shows **2/3** shaded?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "2/3 means 3 equal parts with **2** shaded.",
+      "choiceImages": [
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='48' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='61' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='109' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='72' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='72' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='48' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='61' y='29.6' width='48' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='109' y='29.6' width='48' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many quarters of this circle are **not** shaded?",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "3 quarters are shaded, so **1** quarter is not shaded.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M85 60L85 10.5A49.5 49.5 0 0 1 134.5 60Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L134.5 60A49.5 49.5 0 0 1 85 109.5Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L85 109.5A49.5 49.5 0 0 1 35.5 60Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M85 60L35.5 60A49.5 49.5 0 0 1 85 10.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is **not** shaded?",
+      "choices": [
+        "3/5",
+        "2/5",
+        "3/2",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "5 equal parts: 2 shaded and **3** not shaded. So **3/5** is not shaded.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='28.8' height='60.8' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='41.8' y='29.6' width='28.8' height='60.8' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.4' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='128.2' y='29.6' width='28.8' height='60.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the shapes that have exactly **3/4** shaded.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "A, B and D have 4 equal parts with 3 shaded. C has only 1 of 4 shaded. E has 3 of 5 shaded (3/5).",
+      "image": "<svg viewBox='0 0 650 148' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='18.2' y='11.2' width='46.8' height='46.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='65' y='11.2' width='46.8' height='46.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='18.2' y='58' width='46.8' height='46.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='65' y='58' width='46.8' height='46.8' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><text x='65' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><rect x='143.7' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='169.3' y='36.3' width='25.7' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='195' y='36.3' width='25.7' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='220.7' y='36.3' width='25.7' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><text x='195' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><rect x='273.7' y='36.3' width='25.7' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='299.3' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='325' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='350.6' y='36.3' width='25.7' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='325' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><path d='M455 58L455 11.2A46.8 46.8 0 0 1 501.8 58Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M455 58L501.8 58A46.8 46.8 0 0 1 455 104.8Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M455 58L455 104.8A46.8 46.8 0 0 1 408.2 58Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M455 58L408.2 58A46.8 46.8 0 0 1 455 11.2Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><text x='455' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><rect x='533.7' y='36.3' width='20.5' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='554.2' y='36.3' width='20.5' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='574.7' y='36.3' width='20.5' height='43.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='595.3' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='615.8' y='36.3' width='20.5' height='43.3' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='585' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text></svg>"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A pizza is cut into 5 equal slices. 4/5 of it has been eaten. How many slices are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "4 of the 5 slices are gone, so **1** slice is left.",
+      "suffix": "slice"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Jo ate 2 of the 3 equal pieces of her sandwich. What fraction did she eat?",
+      "choices": [
+        "1/3",
+        "3/2",
+        "2/5",
+        "2/3"
+      ],
+      "answer": 3,
+      "explanation": "The sandwich had 3 equal pieces and she ate 2: **2/3**."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which fraction means **7 of 10 equal parts**?",
+      "choices": [
+        "10/7",
+        "7/10",
+        "1/7",
+        "3/10"
+      ],
+      "answer": 1,
+      "explanation": "Equal parts go on the bottom (10) and the parts we count go on top (7): **7/10**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of these eggs are **brown**?",
+      "choices": [
+        "3/10",
+        "7/10",
+        "3/7",
+        "1/3"
+      ],
+      "answer": 0,
+      "explanation": "There are 10 eggs and **3** are brown: **3/10**.",
+      "image": "<svg viewBox='0 0 360 54' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='27' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='61' cy='27' r='13' fill='#A0612B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='129' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='163' cy='27' r='13' fill='#A0612B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='197' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='231' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='265' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><circle cx='299' cy='27' r='13' fill='#A0612B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='333' cy='27' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/></svg>"
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A garden has 5 equal beds. 3/5 of the beds have flowers. How many beds have flowers?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3/5 means 3 of the 5 beds: **3** beds have flowers.",
+      "suffix": "beds"
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "3/4",
+        "1/4",
+        "4/4",
+        "4/1"
+      ],
+      "answer": 2,
+      "explanation": "All 4 quarters are shaded. **4/4** is the whole bar: 1 whole.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='13' y='29.6' width='36' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='29.6' width='36' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='29.6' width='36' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/><rect x='121' y='29.6' width='36' height='60.8' fill='#3DB36B' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Ben shaded 2 of 5 equal parts and wrote **2/3**. What is his mistake?",
+      "choices": [
+        "The top number should be 3",
+        "The bottom number should be 5, the number of equal parts",
+        "It should be 5/2",
+        "There is no mistake"
+      ],
+      "answer": 1,
+      "explanation": "He wrote the 3 white parts on the bottom. The bottom number is **all** the equal parts: **2/5**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "The shaded parts are not next to each other. What fraction of the bar is shaded?",
+      "choices": [
+        "4/10",
+        "6/4",
+        "1/6",
+        "6/10"
+      ],
+      "answer": 3,
+      "explanation": "Count every shaded part, wherever it is: 6 of the 10 equal parts. That is **6/10**.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Lucy has 5 pencils. 2/5 of them are blue and the rest are red. How many pencils are red?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "2/5 of 5 pencils is 2 blue pencils. 5 − 2 = **3** are red.",
+      "suffix": "pencils"
+    },
+    {
+      "id": "q20",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the fractions that are the same as **1 whole**.",
+      "choices": [
+        "2/2",
+        "3/3",
+        "3/4",
+        "5/5",
+        "10/10",
+        "1/10"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "When the top and bottom numbers are the same, every part is counted: that is **1 whole**."
+    },
+    {
+      "id": "q21",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the fractions that tell how much of this square is shaded.",
+      "choices": [
+        "2/4",
+        "1/2",
+        "1/4",
+        "3/4",
+        "2/2"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "2 of 4 equal parts is **2/4**, and that is the same as **1/2**.",
+      "image": "<svg viewBox='0 0 170 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='35.5' y='10.5' width='49.5' height='49.5' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='10.5' width='49.5' height='49.5' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='35.5' y='60' width='49.5' height='49.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='85' y='60' width='49.5' height='49.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A fish tank is 7/10 full of water. How many more tenths of water will fill it?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "A full tank is 10/10. 10 − 7 = **3** more tenths.",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q23",
+      "type": "order",
+      "skill": "y3.fractions",
+      "prompt": "Put these parts of the **same** bar in order, from **smallest** to **biggest**.",
+      "items": [
+        "1/5",
+        "2/5",
+        "3/5",
+        "5/5"
+      ],
+      "explanation": "They are all fifths, so more fifths is more: 1/5, 2/5, 3/5, then 5/5 (the whole bar)."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A bag has 10 marbles. 3/10 of them are green and 5/10 are red. The rest are blue. How many marbles are blue?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "3 green + 5 red = 8. 10 − 8 = **2** blue marbles.",
+      "suffix": "marbles"
+    }
+  ]
+}

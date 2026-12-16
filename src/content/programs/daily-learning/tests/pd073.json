@@ -1,0 +1,53 @@
+{
+  "id": "pd073",
+  "programId": "daily-learning",
+  "order": 2073,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P02",
+    "VC2M3P01",
+    "VC2M3ST01",
+    "VC2M3N08"
+  ],
+  "title": "Experiment Results",
+  "blurb": "Use results to make good guesses.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zoe tossed a coin **30 times** and kept a tally. She got **4 more** heads than tails. How many **heads** did she get?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "hint": "Guess and check: if she got 15 heads, she got 15 tails. How far apart are they? Now try more heads.",
+      "explanation": "1. Guess 16 heads: tails = 30 − 16 = 14. Difference 2, too small.\n2. Guess 17 heads: tails = 30 − 17 = 13. Difference 17 − 13 = **4**. ✓\n3. Zoe got **17** heads."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ivy spun one of these spinners **40 times**. Her results: red **21**, blue **9**, green **6**, yellow **4**. (R = red, B = blue, G = green, Y = yellow.) Which spinner did she **most likely** use?",
+      "choices": [
+        "Spinner A",
+        "Spinner B",
+        "Spinner C",
+        "Spinner D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M80 80 L80 10 A70 70 0 0 1 150 80 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='110.7' y='55.6' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L150 80 A70 70 0 0 1 80 150 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='110.7' y='117' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L80 150 A70 70 0 0 1 10 80 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='49.3' y='117' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L10 80 A70 70 0 0 1 80 10 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='49.3' y='55.6' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M80 80 L80 10 A70 70 0 0 1 121.1 23.4 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L121.1 23.4 A70 70 0 0 1 146.6 58.4 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L146.6 58.4 A70 70 0 0 1 146.6 101.6 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='123.4' y='84.5' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L146.6 101.6 A70 70 0 0 1 121.1 136.6 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L121.1 136.6 A70 70 0 0 1 80 150 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L80 150 A70 70 0 0 1 38.9 136.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L38.9 136.6 A70 70 0 0 1 13.4 101.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L13.4 101.6 A70 70 0 0 1 13.4 58.4 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='36.6' y='84.6' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L13.4 58.4 A70 70 0 0 1 38.9 23.4 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L38.9 23.4 A70 70 0 0 1 80 10 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M80 80 L80 10 A70 70 0 0 1 121.1 23.4 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L121.1 23.4 A70 70 0 0 1 146.6 58.4 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L146.6 58.4 A70 70 0 0 1 146.6 101.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='123.4' y='84.5' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L146.6 101.6 A70 70 0 0 1 121.1 136.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L121.1 136.6 A70 70 0 0 1 80 150 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L80 150 A70 70 0 0 1 38.9 136.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L38.9 136.6 A70 70 0 0 1 13.4 101.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L13.4 101.6 A70 70 0 0 1 13.4 58.4 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='36.6' y='84.6' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L13.4 58.4 A70 70 0 0 1 38.9 23.4 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L38.9 23.4 A70 70 0 0 1 80 10 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text></svg>",
+        "<svg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M80 80 L80 10 A70 70 0 0 1 121.1 23.4 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><path d='M80 80 L121.1 23.4 A70 70 0 0 1 146.6 58.4 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L146.6 58.4 A70 70 0 0 1 146.6 101.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='123.4' y='84.5' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><path d='M80 80 L146.6 101.6 A70 70 0 0 1 121.1 136.6 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='115.1' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L121.1 136.6 A70 70 0 0 1 80 150 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='93.4' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>G</text><path d='M80 80 L80 150 A70 70 0 0 1 38.9 136.6 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='125.8' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text><path d='M80 80 L38.9 136.6 A70 70 0 0 1 13.4 101.6 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='110.1' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text><path d='M80 80 L13.4 101.6 A70 70 0 0 1 13.4 58.4 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='36.6' y='84.6' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text><path d='M80 80 L13.4 58.4 A70 70 0 0 1 38.9 23.4 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='44.9' y='59' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text><path d='M80 80 L38.9 23.4 A70 70 0 0 1 80 10 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='66.6' y='43.3' font-size='13' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Y</text></svg>"
+      ],
+      "hint": "Red came up about half the time. Which spinner is about half red?",
+      "explanation": "1. Red came up 21 times out of 40, about **half** of the spins. Yellow came up the fewest times.\n2. Spinner A has 4 equal parts, so the colours would come up about the same. Spinner C is mostly blue and D is mostly yellow.\n3. Spinner **B** is half red and has the smallest yellow part, so it fits the results best."
+    }
+  ]
+}

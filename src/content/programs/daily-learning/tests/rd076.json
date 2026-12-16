@@ -1,0 +1,150 @@
+{
+  "id": "rd076",
+  "programId": "daily-learning",
+  "order": 1076,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Rosa's First Word",
+  "blurb": "The whole family wants to be Baby Rosa's first word, but someone surprising wins.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Rosa's First Word",
+      "kind": "Story",
+      "body": "Baby Rosa was ten months old, and everyone in the Martinez family had the same secret hope. They each wanted to be her very first word.\n\n\"She'll say Mama first,\" said Mum, bouncing Rosa on her knee. \"Babies almost always do.\"\n\n\"No way,\" said Dad. He leaned in close to Rosa. \"Dada. Dada. Daaa-daaa.\"\n\nRosa blew a bubble.\n\nDiego, who was eight, had his own plan. Every afternoon after school, he sat with Rosa on the rug and said his name over and over. \"Di-e-go. Di-e-go.\" Rosa grabbed his nose and squealed.\n\nEven Abuela joined in. Abuela means grandma in Spanish, and she sang Rosa a little song with \"Abuela\" in every line.\n\nSoon the whole house had turned into a competition. Dad stuck a chart on the fridge with everyone's name on it. Mum said \"Mama\" so many times that it stopped sounding like a real word. Diego even tried bribing Rosa with his favourite toy dinosaur. Rosa chewed its tail and said, \"Bababa.\"\n\n\"Does that count?\" asked Diego hopefully. \"Ba is nearly Di.\"\n\n\"It does NOT count,\" said everyone at once.\n\nWeeks went by. Rosa learnt to clap, to crawl backwards and to pull every single pot out of the kitchen cupboard. But she still did not say a word.\n\nThen, one Saturday morning, the whole family was sitting at the breakfast table when Chico, their scruffy little dog, trotted into the kitchen with his lead in his mouth. Rosa's face lit up. She stretched out her arms, bounced in her high chair and shouted, as clear as a bell:\n\n\"CHICO!\"\n\nThere was a long silence. Chico wagged his tail so hard that his whole back end wiggled.\n\nThen Abuela started to laugh, and Dad started to laugh, and soon Diego was laughing so much he nearly fell off his chair. Mum wiped her eyes, walked to the fridge and rubbed out every name on the chart. At the top, in big letters, she wrote the winner: CHICO.\n\nThat night, Chico got an extra dog biscuit, and Rosa got about a hundred kisses. And Diego decided that losing to the dog was not so bad after all, as long as the dog was Chico."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How old was Baby Rosa at the start of the story?",
+      "choices": [
+        "eight years",
+        "ten weeks",
+        "one year",
+        "ten months"
+      ],
+      "answer": 3,
+      "explanation": "The first sentence says \"Baby Rosa was ten months old\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Soon the whole house had turned into a competition.\" What does this mean?",
+      "choices": [
+        "The family was playing a board game.",
+        "Everyone was trying to win by being Rosa's first word.",
+        "The family was building a new house.",
+        "Rosa was learning to race."
+      ],
+      "answer": 1,
+      "explanation": "Each person wanted to be Rosa's first word, and Dad even made a chart, so it was like a contest."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did **Diego** do to try to win? Choose **two**.",
+      "choices": [
+        "said his name over and over",
+        "sang a song to Rosa",
+        "stuck a chart on the fridge",
+        "offered Rosa his favourite toy dinosaur"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Diego said \"Di-e-go\" every afternoon and tried \"bribing Rosa with his favourite toy dinosaur\". Abuela sang and Dad made the chart."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Diego tried **bribing** Rosa with his toy dinosaur. What does **bribing** mean?",
+      "choices": [
+        "offering something so that someone will do what you want",
+        "teaching someone to read",
+        "hiding something from someone",
+        "sharing a toy fairly"
+      ],
+      "answer": 0,
+      "explanation": "Diego gave Rosa his favourite toy, hoping it would make her say his name."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did everyone say \"It does NOT count\" at once?",
+      "choices": [
+        "They could not hear Rosa.",
+        "They wanted Diego to try again.",
+        "They all wanted to win, so they would not let Diego win with \"Bababa\".",
+        "They were angry with Rosa."
+      ],
+      "answer": 2,
+      "explanation": "Everyone wanted to be the first word, so nobody would agree that \"Bababa\" was Diego's name."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Rosa shouted \"as clear as a bell\". This means she said the word",
+      "choices": [
+        "very clearly, so everyone could understand it.",
+        "very quietly.",
+        "while ringing a bell.",
+        "in Spanish."
+      ],
+      "answer": 0,
+      "explanation": "A bell makes a clear, easy-to-hear sound. Rosa said \"CHICO!\" so clearly that nobody could mistake it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the family feel when Rosa said \"CHICO!\"?",
+      "choices": [
+        "angry and upset",
+        "surprised, and then they laughed",
+        "scared of the dog",
+        "bored and sleepy"
+      ],
+      "answer": 1,
+      "explanation": "First there was \"a long silence\", because they were surprised. Then everyone started to laugh."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What do the words \"Weeks went by\" tell the reader?",
+      "choices": [
+        "that Rosa was ill for a few weeks",
+        "that the family went on a trip",
+        "that Chico ran away",
+        "that some time passed before the next important event"
+      ],
+      "answer": 3,
+      "explanation": "\"Weeks went by\" moves the story forward in time, from the competition to the Saturday when Rosa finally spoke."
+    }
+  ]
+}

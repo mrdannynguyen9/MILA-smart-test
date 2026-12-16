@@ -1,0 +1,49 @@
+{
+  "id": "pd052",
+  "programId": "daily-learning",
+  "order": 2052,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M01",
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "About How Far?",
+  "blurb": "Estimate with strides and buses.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Mia's step is about **50 cm** long. She walks **10 steps** from the door to a tree. Then she walks **6 steps** back towards the door. About how far is she from the door now?",
+      "choices": [
+        "About 3 m",
+        "About 2 m",
+        "About 8 m",
+        "About 5 m"
+      ],
+      "answer": 1,
+      "hint": "How many steps away from the door is she after walking back?",
+      "explanation": "1. She is 10 − 6 = **4 steps** from the door.\n2. 2 steps of 50 cm make **1 m**.\n3. 4 steps make **about 2 m**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A bus is about **12 m** long. **4 buses** park in a line, one behind the other, with a **2 m gap** between each bus and the next. About how far is it from the front of the first bus to the back of the last bus?",
+      "choices": [
+        "About 54 m",
+        "About 56 m",
+        "About 48 m",
+        "About 52 m"
+      ],
+      "answer": 0,
+      "hint": "Draw it! How many gaps are there between 4 buses?",
+      "explanation": "1. The buses: 4 × 12 m = **48 m**.\n2. There are only **3 gaps** between 4 buses: 3 × 2 m = **6 m**.\n3. Altogether: 48 + 6 = **54 m**."
+    }
+  ]
+}

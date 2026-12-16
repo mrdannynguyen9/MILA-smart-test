@@ -1,0 +1,384 @@
+{
+  "id": "sk049",
+  "programId": "daily-learning",
+  "order": 49,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M01"
+  ],
+  "title": "Which Unit?",
+  "blurb": "Today you will choose the right unit to measure length, mass and capacity.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Length",
+      "body": "**Length** is how long, tall or far something is.\n\n**Centimetres (cm)**: small things, like a crayon or your hand.\n\n**Metres (m)**: bigger things, like a room or a swimming pool.\n\n**Kilometres (km)**: long distances, like a car trip to another town.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='180' height='34' rx='3' fill='#F7E6A6' stroke='#B08A2E' stroke-width='1.5'/><line x1='28' y1='20' x2='28' y2='34' stroke='#1F2A44' stroke-width='1.4'/><line x1='48.5' y1='20' x2='48.5' y2='28' stroke='#1F2A44' stroke-width='1.4'/><line x1='69' y1='20' x2='69' y2='34' stroke='#1F2A44' stroke-width='1.4'/><line x1='89.5' y1='20' x2='89.5' y2='28' stroke='#1F2A44' stroke-width='1.4'/><line x1='110' y1='20' x2='110' y2='34' stroke='#1F2A44' stroke-width='1.4'/><line x1='130.5' y1='20' x2='130.5' y2='28' stroke='#1F2A44' stroke-width='1.4'/><line x1='151' y1='20' x2='151' y2='34' stroke='#1F2A44' stroke-width='1.4'/><line x1='171.5' y1='20' x2='171.5' y2='28' stroke='#1F2A44' stroke-width='1.4'/><line x1='192' y1='20' x2='192' y2='34' stroke='#1F2A44' stroke-width='1.4'/><text x='110' y='90' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>LENGTH</text><text x='250' y='50' font-size='22' text-anchor='start' fill='#5B8DEF' font-weight='bold'>cm</text><text x='310' y='50' font-size='16' text-anchor='start' fill='#1F2A44'>a crayon, your hand</text><text x='250' y='110' font-size='22' text-anchor='start' fill='#5B8DEF' font-weight='bold'>m</text><text x='310' y='110' font-size='16' text-anchor='start' fill='#1F2A44'>a room, a pool</text><text x='250' y='170' font-size='22' text-anchor='start' fill='#5B8DEF' font-weight='bold'>km</text><text x='310' y='170' font-size='16' text-anchor='start' fill='#1F2A44'>a trip to another town</text></svg>"
+    },
+    {
+      "title": "Mass and capacity",
+      "body": "**Mass** is how heavy something is: **grams (g)** for light things like a pencil, **kilograms (kg)** for heavy things like a dog or a bag of potatoes.\n\n**Capacity** is how much a container holds: **millilitres (mL)** for a little, like a spoonful, **litres (L)** for a lot, like a bucket.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='40' width='100' height='50' rx='8' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='65' r='18' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><line x1='90' y1='65' x2='100' y2='55' stroke='#D64545' stroke-width='2.5'/><path d='M45 36Q90 10 135 36Z' fill='#E8EEF8' stroke='#1F2A44' stroke-width='2'/><text x='90' y='125' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>MASS</text><text x='90' y='150' font-size='14' text-anchor='middle' fill='#1F2A44'>how heavy</text><text x='90' y='180' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>g  ·  kg</text><polygon points='347.8,44 412.2,44 408,98 352,98' fill='#9CC8F5' stroke='#1F2A44' stroke-width='0' stroke-linejoin='round'/><path d='M345 8L352 98L408 98L415 8' fill='none' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M412 23Q440 33 409 68' fill='none' stroke='#1F2A44' stroke-width='2.5'/><line x1='360' y1='75.5' x2='374' y2='75.5' stroke='#1F2A44' stroke-width='1.5'/><line x1='360' y1='53' x2='374' y2='53' stroke='#1F2A44' stroke-width='1.5'/><line x1='360' y1='30.5' x2='374' y2='30.5' stroke='#1F2A44' stroke-width='1.5'/><text x='380' y='125' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>CAPACITY</text><text x='380' y='150' font-size='14' text-anchor='middle' fill='#1F2A44'>how much it holds</text><text x='380' y='180' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>mL  ·  L</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.measure",
+        "prompt": "Which unit would you use for the milk in a big bottle from the supermarket?",
+        "answer": 2,
+        "explanation": "Milk is a liquid and a big bottle holds a lot, so we use **litres**.",
+        "choices": [
+          "kilometres",
+          "grams",
+          "litres",
+          "centimetres"
+        ]
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use to measure the length of a pencil case?",
+      "choices": [
+        "kilometres",
+        "centimetres",
+        "kilograms",
+        "litres"
+      ],
+      "answer": 1,
+      "explanation": "A pencil case is small and we want its **length**: **centimetres**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use to measure the mass of a watermelon?",
+      "choices": [
+        "millilitres",
+        "metres",
+        "centimetres",
+        "kilograms"
+      ],
+      "answer": 3,
+      "explanation": "Mass is how heavy. A watermelon is quite heavy, so **kilograms**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use to measure the water in a bathtub?",
+      "choices": [
+        "litres",
+        "millilitres",
+        "kilograms",
+        "kilometres"
+      ],
+      "answer": 0,
+      "explanation": "A bathtub holds a lot of water, so **litres**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use for the distance from Melbourne to Geelong?",
+      "choices": [
+        "centimetres",
+        "metres",
+        "kilometres",
+        "kilograms"
+      ],
+      "answer": 2,
+      "explanation": "Two cities are a long way apart, so **kilometres**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use to measure the mass of a strawberry?",
+      "choices": [
+        "kilograms",
+        "litres",
+        "grams",
+        "metres"
+      ],
+      "answer": 2,
+      "explanation": "A strawberry is very light, so **grams**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use for the medicine on a small spoon?",
+      "choices": [
+        "millilitres",
+        "litres",
+        "grams",
+        "centimetres"
+      ],
+      "answer": 0,
+      "explanation": "A spoon holds only a little liquid, so **millilitres**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use to measure how tall a classroom door is?",
+      "choices": [
+        "grams",
+        "kilometres",
+        "litres",
+        "metres"
+      ],
+      "answer": 3,
+      "explanation": "Height is a length. A door is taller than you, about 2 **metres**. Kilometres are for long trips."
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "y3.measure",
+      "prompt": "Choose **all** the units for measuring **length**.",
+      "choices": [
+        "cm",
+        "kg",
+        "m",
+        "km",
+        "mL"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "cm, m and km measure length. kg is for mass and mL is for capacity."
+    },
+    {
+      "id": "q9",
+      "type": "multi",
+      "skill": "y3.measure",
+      "prompt": "Choose **all** the units for measuring **capacity** (how much a container holds).",
+      "choices": [
+        "L",
+        "g",
+        "mL",
+        "m",
+        "kg"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Litres (L) and millilitres (mL) measure capacity."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "Jack’s dog has a mass of **20 kg**. His cat has a mass of **4 kg**. How many kilograms heavier is the dog?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "20 − 4 = **16**. The dog is 16 kg heavier.",
+      "suffix": "kg"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "A glass of juice holds about 250 ___.",
+      "choices": [
+        "L",
+        "mL",
+        "g",
+        "cm"
+      ],
+      "answer": 1,
+      "explanation": "A glass holds a small amount: about 250 **mL**. 250 L would fill a bath!"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "A netball court is about 30 ___ long.",
+      "choices": [
+        "m",
+        "cm",
+        "km",
+        "kg"
+      ],
+      "answer": 0,
+      "explanation": "A netball court is about 30 **metres** long. 30 cm is only about as long as a ruler, and 30 km is a long car trip."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "How many of these would you measure in **litres**?\n\na bath · a pencil · a fish tank · a dog · a bucket",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "A bath, a fish tank and a bucket hold lots of water, so litres: **3**. A pencil (length) and a dog (mass) are not."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "Lina walks **2 km** to netball and **2 km** home again. How far does she walk altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "2 km + 2 km = **4 km**.",
+      "suffix": "km"
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which is the best estimate for the length of a paperclip?",
+      "choices": [
+        "3 m",
+        "3 km",
+        "3 cm",
+        "30 m"
+      ],
+      "answer": 2,
+      "explanation": "A paperclip is tiny: about **3 cm**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which is the best estimate for the mass of an apple?",
+      "choices": [
+        "150 kg",
+        "150 g",
+        "15 kg",
+        "150 L"
+      ],
+      "answer": 1,
+      "explanation": "An apple is light: about **150 g**. 150 kg is heavier than two grown-ups!"
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Leo wrote: “My little brother is 1 km tall.” What is his mistake?",
+      "choices": [
+        "He should use litres",
+        "He should use kilograms",
+        "There is no mistake",
+        "km is for long distances; he should use metres"
+      ],
+      "answer": 3,
+      "explanation": "Kilometres are for long trips. A small child is about **1 m** tall."
+    },
+    {
+      "id": "q18",
+      "type": "multi",
+      "skill": "y3.measure",
+      "prompt": "Choose **all** the things you would measure in **grams**.",
+      "choices": [
+        "a slice of bread",
+        "a 10c coin",
+        "a truck",
+        "a grown-up person",
+        "a feather"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Bread, a coin and a feather are light, so grams. A truck and a person are heavy, so kilograms."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which is the best estimate of how much a bucket holds?",
+      "choices": [
+        "10 mL",
+        "10 L",
+        "1 mL",
+        "1000 L"
+      ],
+      "answer": 1,
+      "explanation": "A bucket holds about **10 litres**. 10 mL is only two teaspoons."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which is the **longest**?",
+      "choices": [
+        "100 m",
+        "100 cm",
+        "50 m",
+        "1 km"
+      ],
+      "answer": 3,
+      "explanation": "1 kilometre is 1000 metres, so **1 km** is the longest."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Pia says: “A water bottle for school holds about 600 L.” What should she have said?",
+      "choices": [
+        "600 mL",
+        "600 g",
+        "600 cm",
+        "6 km"
+      ],
+      "answer": 0,
+      "explanation": "A school water bottle holds about **600 mL**. 600 L would fill a big tank!"
+    },
+    {
+      "id": "q22",
+      "type": "order",
+      "skill": "y3.measure",
+      "prompt": "Put these in order from **shortest** to **longest**.",
+      "items": [
+        "a grain of rice",
+        "a pencil",
+        "a bed",
+        "a football field",
+        "the road from Melbourne to Sydney"
+      ],
+      "explanation": "A grain of rice is a few mm, a pencil is about 15 cm, a bed is about 2 m, a football field is over 100 m, and the road is hundreds of km."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "A jug holds **2 L** of water. How many full jugs does it take to fill a **10 L** bucket?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Count by 2s to 10: 2, 4, 6, 8, 10. That is **5** jugs.",
+      "suffix": "jugs"
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Mum’s pancake recipe says: “250 ___ of milk and 300 ___ of flour.” Which units fit?",
+      "choices": [
+        "L and kg",
+        "g and mL",
+        "mL and g",
+        "kg and L"
+      ],
+      "answer": 2,
+      "explanation": "Milk is a liquid (capacity), so **mL**. Flour is weighed (mass), so **g**. 250 L or 300 kg would be far too much."
+    }
+  ]
+}

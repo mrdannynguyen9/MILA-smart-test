@@ -1,0 +1,45 @@
+{
+  "id": "pd062",
+  "programId": "daily-learning",
+  "order": 2062,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Cube Puzzles",
+  "blurb": "Count faces you can and can't see.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Kai glues **2 cubes** together, face to face, to make a long block. How many square faces are on the **outside** of the block, counting the bottom too?",
+      "image": "<svg viewBox='0 0 300 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M60 50 L90 20 L180 20 L150 50 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M150 50 L180 20 L180 110 L150 140 Z' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><rect x='60' y='50' width='90' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><path d='M150 50 L180 20 L270 20 L240 50 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M240 50 L270 20 L270 110 L240 140 Z' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><rect x='150' y='50' width='90' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "hint": "How many faces do 2 cubes have? Which faces get hidden by the glue?",
+      "explanation": "1. One cube has 6 faces, so 2 cubes have 6 + 6 = **12** faces.\n2. Where they are glued, 1 face of each cube is hidden: **2** faces.\n3. 12 − 2 = **10** faces on the outside."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "On a dice, the dots on **opposite faces** always add up to **7**. Lily stacks **2 dice** on a table. The top face shows **2**. Three faces are hidden: the **2 faces where the dice touch** each other and the **bottom face on the table**. How many dots are on these **3 hidden faces** altogether?",
+      "image": "<svg viewBox='0 0 300 215' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M90 120 L116 94 L196 94 L170 120 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><path d='M170 120 L196 94 L196 174 L170 200 Z' fill='#EEF1F6' stroke='#1F2A44' stroke-width='2'/><rect x='90' y='120' width='80' height='80' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><path d='M90 40 L116 14 L196 14 L170 40 Z' fill='white' stroke='#1F2A44' stroke-width='2'/><path d='M170 40 L196 14 L196 94 L170 120 Z' fill='#EEF1F6' stroke='#1F2A44' stroke-width='2'/><rect x='90' y='40' width='80' height='80' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><ellipse cx='117.8' cy='32.2' rx='6' ry='4' fill='#1F2A44'/><ellipse cx='168.2' cy='21.8' rx='6' ry='4' fill='#1F2A44'/><line x1='30' y1='200' x2='270' y2='200' stroke='#A0522D' stroke-width='4'/><text x='235' y='190' font-size='14' text-anchor='middle' fill='#A0522D'>table</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "hint": "The face under the 2 is opposite it. Which two hidden faces of the bottom dice are opposite each other?",
+      "explanation": "1. The bottom face of the top dice is opposite the 2: 7 − 2 = **5** dots.\n2. On the bottom dice, the top face and the face on the table are hidden. They are opposite faces, so they add to **7**.\n3. 5 + 7 = **12** dots."
+    }
+  ]
+}

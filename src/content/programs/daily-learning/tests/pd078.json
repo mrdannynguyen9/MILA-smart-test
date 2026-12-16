@@ -1,0 +1,48 @@
+{
+  "id": "pd078",
+  "programId": "daily-learning",
+  "order": 2078,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02",
+    "VC2M3N06",
+    "VC2M3N08"
+  ],
+  "title": "Smart Sums",
+  "blurb": "Choose a quick way to add and subtract.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A school wants to raise **$1000** for a new playground. It raised **$248** in Term 1 and **$352** in Term 2. How much more does it need? Look for a quick way!",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "400"
+      ],
+      "hint": "248 is very close to 250. What can you move from 352 to make tidy numbers?",
+      "explanation": "1. Move 2 from 352 to 248: 250 + 350 = **600**.\n2. $1000 − $600 = **$400**.\n3. The school needs **$400** more."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Which **two** of these numbers have a total that is **closest to 1000**?\n\n485     523     397     601",
+      "choices": [
+        "485 and 523",
+        "397 and 523",
+        "485 and 601",
+        "397 and 601"
+      ],
+      "answer": 3,
+      "hint": "Round each number to the nearest 100 to find pairs near 1000. Then add those pairs exactly.",
+      "explanation": "1. Rounded: 500, 500, 400, 600. The pairs near 1000 are 485 + 523 and 397 + 601.\n2. Exactly: 485 + 523 = **1008** (8 away). 397 + 601 = **998** (2 away).\n3. **397 and 601** are closest."
+    }
+  ]
+}

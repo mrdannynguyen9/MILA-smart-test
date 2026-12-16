@@ -1,0 +1,48 @@
+{
+  "id": "pd056",
+  "programId": "daily-learning",
+  "order": 2056,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "Which Is More?",
+  "blurb": "Order drink bottles and heavy fruit.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four friends filled their drink bottles. Ana has **1 L**, Ben has **800 mL**, Cal has **1 L 200 mL** and Dee has **950 mL**. Who has the **second most** water?",
+      "choices": [
+        "Cal",
+        "Dee",
+        "Ana",
+        "Ben"
+      ],
+      "answer": 2,
+      "hint": "Change all of them into millilitres. How many mL is 1 L?",
+      "explanation": "1. 1 L = 1000 mL. So Ana 1000 mL, Ben 800 mL, Cal 1200 mL, Dee 950 mL.\n2. From most: Cal 1200, **Ana 1000**, Dee 950, Ben 800.\n3. **Ana** has the second most."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A **pineapple** is heavier than a **melon**. The melon is heavier than a **mango** but lighter than a **pawpaw**. The pawpaw is lighter than the pineapple. Which fruit is the **second heaviest**?",
+      "choices": [
+        "pineapple",
+        "pawpaw",
+        "melon",
+        "mango"
+      ],
+      "answer": 1,
+      "hint": "Put the fruit in a line from heaviest to lightest, one clue at a time.",
+      "explanation": "1. The pineapple is heavier than the melon and the pawpaw, so it is the **heaviest**.\n2. The pawpaw is heavier than the melon, and the melon is heavier than the mango.\n3. Order: pineapple, **pawpaw**, melon, mango. The **pawpaw** is second heaviest."
+    }
+  ]
+}

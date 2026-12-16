@@ -1,0 +1,47 @@
+{
+  "id": "pd051",
+  "programId": "daily-learning",
+  "order": 2051,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "Metres and Centimetres",
+  "blurb": "Grow a bean plant and rank long jumps.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Leo's bean plant is **45 cm** tall. It grows **10 cm** every week. After how many weeks will it **first** be taller than **1 m**?",
+      "inputMode": "numeric",
+      "suffix": "weeks",
+      "answer": [
+        "6"
+      ],
+      "hint": "How many centimetres is 1 m? Count on in tens from 45.",
+      "explanation": "1. 1 m = **100 cm**.\n2. Count on: 55, 65, 75, 85, 95 (week 5), **105** (week 6).\n3. 95 cm is still shorter than 1 m, so it is first taller after **6 weeks**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "In the long jump, Ana jumped **1 m 20 cm**, Ben jumped **98 cm** and Cy jumped **1 m 9 cm**. Dee jumped **15 cm less** than Ana. Who came **third**?",
+      "choices": [
+        "Ben",
+        "Cy",
+        "Ana",
+        "Dee"
+      ],
+      "answer": 3,
+      "hint": "Change every jump into centimetres so they are easy to compare.",
+      "explanation": "1. In centimetres: Ana 120 cm, Ben 98 cm, Cy 109 cm.\n2. Dee: 120 − 15 = **105 cm**.\n3. From longest: Ana 120, Cy 109, **Dee 105**, Ben 98. **Dee** came third."
+    }
+  ]
+}

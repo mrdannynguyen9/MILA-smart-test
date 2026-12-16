@@ -1,0 +1,150 @@
+{
+  "id": "rd064",
+  "programId": "daily-learning",
+  "order": 1064,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Sleep Is a Superpower",
+  "blurb": "Why going to bed on time might be the best superpower of all.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Sleep Is a Superpower",
+      "kind": "Persuasive text",
+      "body": "Imagine a superpower that could make you smarter, stronger, happier and healthier. You would not need a cape or a magic ring to get it. All you would need to do is go to bed on time. I believe every child should get a good night's sleep, every single night.\n\nFirstly, sleep helps your brain. While you sleep, your brain sorts through the things you learnt during the day and stores them away, a bit like a librarian putting books back on the right shelves. When you are tired, it is much harder to concentrate, remember your spelling words or solve tricky maths problems. Well-rested students learn better.\n\nSecondly, sleep helps your body grow and stay healthy. Your body does a lot of its growing and repairing while you are asleep. Sleep also helps your body fight off germs, so you are less likely to catch every cold that goes around the classroom.\n\nThirdly, sleep makes you a happier person to be around. Think about how you feel after a very late night. Do you feel grumpy? Do little things make you cranky or teary? When we get enough sleep, we are calmer, kinder and more patient with our friends and family.\n\nSome people say that staying up late is fun and that children should be allowed to choose their own bedtime. It is true that a late night can feel exciting. However, the fun does not last when you are yawning all through the next day and nodding off at your desk.\n\nExperts say that most primary school children need about nine to eleven hours of sleep each night. Here are some ways to get it: switch off screens an hour before bed, keep your bedroom dark and quiet, and go to bed at about the same time each night.\n\nSo tonight, when someone calls out \"Bedtime!\", don't groan. Smile, snuggle down and switch on your superpower."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer mainly trying to do?",
+      "choices": [
+        "explain how to build a bedroom",
+        "tell a story about a superhero",
+        "convince children to get enough sleep",
+        "describe what happens in dreams"
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"I believe every child should get a good night's sleep\" and gives reasons to convince the reader."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer compare your brain to a librarian?",
+      "choices": [
+        "Because you should read before you go to sleep.",
+        "Because while you sleep, your brain sorts and stores what you learnt.",
+        "Because libraries are quiet places to sleep.",
+        "Because librarians go to bed early."
+      ],
+      "answer": 1,
+      "explanation": "A librarian puts books back on the right shelves. In the same way, your sleeping brain \"sorts through the things you learnt\" and \"stores them away\"."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which tips does the writer give for getting enough sleep? Choose **three**.",
+      "choices": [
+        "switch off screens an hour before bed",
+        "eat a big snack in bed",
+        "keep your bedroom dark and quiet",
+        "go to bed at about the same time each night",
+        "do a hard workout just before bed"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The second-last paragraph lists the tips: switch off screens, keep your bedroom dark and quiet, and go to bed at about the same time."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"When you are tired, it is much harder to **concentrate**.\" What does **concentrate** mean?",
+      "choices": [
+        "keep your mind on what you are doing",
+        "run fast in a race",
+        "fall asleep at night",
+        "talk to your friends"
+      ],
+      "answer": 0,
+      "explanation": "To concentrate is to keep your thinking on one thing, like remembering spelling words or solving maths problems."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the writer use the words **Firstly**, **Secondly** and **Thirdly**?",
+      "choices": [
+        "to show three different times of the night",
+        "to count the hours of sleep",
+        "to show the order of a story",
+        "to start each new reason in a new paragraph"
+      ],
+      "answer": 3,
+      "explanation": "Each of these words begins a new paragraph with a new reason why sleep matters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer include the paragraph that begins \"Some people say that staying up late is fun\"?",
+      "choices": [
+        "to show that the writer has changed their mind",
+        "to explain an opposite opinion and then argue against it",
+        "to tell a funny story about a late night",
+        "to give another tip for sleeping well"
+      ],
+      "answer": 1,
+      "explanation": "The writer admits a late night \"can feel exciting\", then answers with \"However\": the fun does not last the next day."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How much sleep do most primary school children need, according to experts?",
+      "choices": [
+        "about five to six hours",
+        "about seven to eight hours",
+        "about nine to eleven hours",
+        "about thirteen to fifteen hours"
+      ],
+      "answer": 2,
+      "explanation": "The text says \"most primary school children need about nine to eleven hours of sleep each night\"."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **easily annoyed and in a bad mood**.",
+      "sentence": "Do little things make you cranky or teary?",
+      "answer": [
+        5
+      ],
+      "explanation": "Cranky means grumpy and easily annoyed. The writer says this can happen after a late night."
+    }
+  ]
+}

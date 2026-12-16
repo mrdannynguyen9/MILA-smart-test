@@ -1,0 +1,47 @@
+{
+  "id": "pd048",
+  "programId": "daily-learning",
+  "order": 2048,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Make a Whole",
+  "blurb": "Compare unit fractions and make wholes.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four friends each have a pizza, all the same size. Ana eats **1/3** of hers, Ben eats **1/5**, Cal eats **1/2** and Dee eats **1/10**. Who ate the **second most** pizza?",
+      "choices": [
+        "Cal",
+        "Ana",
+        "Ben",
+        "Dee"
+      ],
+      "answer": 1,
+      "hint": "The more pieces a pizza is cut into, the smaller each piece is.",
+      "explanation": "1. Halves are the biggest pieces, then thirds, then fifths, then tenths.\n2. From most to least: Cal (1/2), **Ana (1/3)**, Ben (1/5), Dee (1/10).\n3. **Ana** ate the second most."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zac has these fraction cards. How many **pairs** of cards add up to exactly **one whole**? (Each pair is two different cards.)",
+      "image": "<svg viewBox='0 0 406 94' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='38' y='40' font-size='22' text-anchor='middle' fill='#333'>1</text><line x1='30' y1='44' x2='46' y2='44' stroke='#333' stroke-width='1.5'/><text x='38' y='65' font-size='22' text-anchor='middle' fill='#333'>5</text><rect x='76' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='104' y='40' font-size='22' text-anchor='middle' fill='#333'>2</text><line x1='96' y1='44' x2='112' y2='44' stroke='#333' stroke-width='1.5'/><text x='104' y='65' font-size='22' text-anchor='middle' fill='#333'>5</text><rect x='142' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='170' y='40' font-size='22' text-anchor='middle' fill='#333'>3</text><line x1='162' y1='44' x2='178' y2='44' stroke='#333' stroke-width='1.5'/><text x='170' y='65' font-size='22' text-anchor='middle' fill='#333'>5</text><rect x='208' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='236' y='40' font-size='22' text-anchor='middle' fill='#333'>4</text><line x1='228' y1='44' x2='244' y2='44' stroke='#333' stroke-width='1.5'/><text x='236' y='65' font-size='22' text-anchor='middle' fill='#333'>5</text><rect x='274' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='302' y='40' font-size='22' text-anchor='middle' fill='#333'>1</text><line x1='294' y1='44' x2='310' y2='44' stroke='#333' stroke-width='1.5'/><text x='302' y='65' font-size='22' text-anchor='middle' fill='#333'>3</text><rect x='340' y='10' width='56' height='74' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='368' y='40' font-size='22' text-anchor='middle' fill='#333'>2</text><line x1='360' y1='44' x2='376' y2='44' stroke='#333' stroke-width='1.5'/><text x='368' y='65' font-size='22' text-anchor='middle' fill='#333'>3</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "pairs",
+      "answer": [
+        "3"
+      ],
+      "hint": "Take each card in turn. What does it need to make a whole?",
+      "explanation": "1. 1/5 needs 4/5 to make a whole: 1/5 + 4/5 = 1. ✔\n2. 2/5 + 3/5 = 1. ✔\n3. 1/3 + 2/3 = 1. ✔ No other cards fit, so there are **3 pairs**."
+    }
+  ]
+}

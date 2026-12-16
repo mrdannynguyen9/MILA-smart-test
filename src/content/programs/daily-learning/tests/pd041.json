@@ -1,0 +1,45 @@
+{
+  "id": "pd041",
+  "programId": "daily-learning",
+  "order": 2041,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Half Each Time",
+  "blurb": "Share things in half and work backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Max has **40 stickers**. Every day he gives away **half** of the stickers he has left. After how many days will he have just **5 stickers** left?",
+      "inputMode": "numeric",
+      "suffix": "days",
+      "answer": [
+        "3"
+      ],
+      "hint": "Make a list: how many does he have after day 1? After day 2?",
+      "explanation": "1. After day 1: half of 40 is **20**.\n2. After day 2: half of 20 is **10**.\n3. After day 3: half of 10 is **5**. So it takes **3 days**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana gave **half** of her marbles to Ben. Now Ana has **12** marbles and Ben has **30**. How many marbles did **Ben** have at the start?",
+      "inputMode": "numeric",
+      "suffix": "marbles",
+      "answer": [
+        "18"
+      ],
+      "hint": "Ana kept half and gave half away. How many did she give to Ben?",
+      "explanation": "1. Ana kept half, and she has 12 now, so the half she gave Ben was also **12**.\n2. Ben has 30 now, and 12 of them came from Ana.\n3. At the start Ben had 30 − 12 = **18** marbles."
+    }
+  ]
+}

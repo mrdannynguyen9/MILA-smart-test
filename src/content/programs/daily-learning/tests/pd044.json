@@ -1,0 +1,50 @@
+{
+  "id": "pd044",
+  "programId": "daily-learning",
+  "order": 2044,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Ten Equal Parts",
+  "blurb": "Work with tenths of a chocolate block and a fence.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A chocolate block has **10 equal pieces**. Ava eats **2 pieces**. Ben eats **3 more pieces** than Ava. What fraction of the block did they eat **altogether**?",
+      "image": "<svg viewBox='0 0 420 70' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='50' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='90' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='130' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='170' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='210' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='250' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='290' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='330' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/><rect x='370' y='10' width='40' height='50' fill='#7B4A2A' stroke='#E9C9A0' stroke-width='3'/></svg>",
+      "choices": [
+        "5/10",
+        "7/10",
+        "3/10",
+        "8/10"
+      ],
+      "answer": 1,
+      "hint": "First work out how many pieces Ben ate.",
+      "explanation": "1. Ben eats 3 more than Ava: 2 + 3 = **5 pieces**.\n2. Together they eat 2 + 5 = **7 pieces**.\n3. Each piece is one tenth, so they ate **7/10** of the block."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Kai paints a fence of **10 equal boards**. On Monday he paints **1 board**. Each day after that he paints **1 more board** than the day before. What fraction of the fence is **still not painted** at the end of **Wednesday**?",
+      "image": "<svg viewBox='0 0 360 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='10,22 25,10 40,22 40,100 10,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='44,22 59,10 74,22 74,100 44,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='78,22 93,10 108,22 108,100 78,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='112,22 127,10 142,22 142,100 112,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='146,22 161,10 176,22 176,100 146,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='180,22 195,10 210,22 210,100 180,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='214,22 229,10 244,22 244,100 214,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='248,22 263,10 278,22 278,100 248,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='282,22 297,10 312,22 312,100 282,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><polygon points='316,22 331,10 346,22 346,100 316,100' fill='#F3E3C3' stroke='#8B6B3E' stroke-width='2'/><rect x='6' y='40' width='344' height='6' fill='#8B6B3E'/><rect x='6' y='80' width='344' height='6' fill='#8B6B3E'/></svg>",
+      "choices": [
+        "6/10",
+        "3/10",
+        "7/10",
+        "4/10"
+      ],
+      "answer": 3,
+      "hint": "Make a table: how many boards does he paint on Monday, Tuesday and Wednesday?",
+      "explanation": "1. Monday 1 board, Tuesday 2 boards, Wednesday 3 boards.\n2. Painted: 1 + 2 + 3 = **6 boards**, so 10 − 6 = **4 boards** are not painted.\n3. Each board is one tenth, so **4/10** is still not painted."
+    }
+  ]
+}

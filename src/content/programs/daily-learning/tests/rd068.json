@@ -1,0 +1,152 @@
+{
+  "id": "rd068",
+  "programId": "daily-learning",
+  "order": 1068,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from the Train Depot",
+  "blurb": "Amir writes to his grandpa about a very special visit to Mum's work.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from the Train Depot",
+      "kind": "Letter",
+      "body": "Dear Grandpa,\n\nGuess where I was last Saturday? I was sitting in the driver's seat of a real train! Don't worry, it wasn't moving. It was Family Day at the train depot where Mum works, and all the workers' families were allowed to look around.\n\nYou know that Mum drives city trains, but I never really understood what that meant until now. First, she showed me the cab, which is the little room at the very front of the train where the driver sits. It was full of buttons, levers, screens and lights. Mum showed me the lever she uses to make the train speed up and slow down. There is also a horn. She let me press it once. It was SO loud that a pigeon on the roof flew off in a fright!\n\nMum told me that train drivers have to be very careful. Before every trip, they check that the train is working properly. While they drive, they watch the signals beside the track. The signals work a bit like traffic lights, and red means stop. She also has to keep to the timetable, so that people get to school and work on time. Mum says the hardest part of her job is the early starts. Some days she wakes up at four o'clock, when even the birds are still asleep!\n\nAfter that, we went into a huge shed where the trains are cleaned and repaired. A mechanic named Joe showed us a giant wheel that had been taken off a carriage. It came up to my chest! Joe said it is made of solid steel and is far too heavy to lift.\n\nBefore we left, everyone got a cap and a little badge shaped like a train. I wore the cap all the way home, and I am wearing it right now as I write this letter.\n\nWhen you visit in the holidays, could we go for a ride on Mum's train line? I could be your tour guide. I know all about signals now!\n\nLots of love,\nAmir"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Amir write this letter?",
+      "choices": [
+        "to ask Grandpa for a new cap",
+        "to tell Grandpa about visiting the place where Mum works",
+        "to complain about the loud horn",
+        "to explain how to fix a train wheel"
+      ],
+      "answer": 1,
+      "explanation": "Amir describes Family Day at \"the train depot where Mum works\" and everything he saw there."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is the **cab** of a train?",
+      "choices": [
+        "a taxi that takes people to the station",
+        "the shed where trains are cleaned",
+        "the little room at the front where the driver sits",
+        "the last carriage of the train"
+      ],
+      "answer": 2,
+      "explanation": "Amir explains that the cab is \"the little room at the very front of the train where the driver sits\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happened when Amir pressed the horn?",
+      "choices": [
+        "A pigeon flew off in a fright.",
+        "The train started to move.",
+        "Joe came running out of the shed.",
+        "Mum covered her ears."
+      ],
+      "answer": 0,
+      "explanation": "Amir writes that the horn \"was SO loud that a pigeon on the roof flew off in a fright!\""
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which jobs does Mum do as a train driver? Choose **three**.",
+      "choices": [
+        "check the train before every trip",
+        "repair wheels in the shed",
+        "watch the signals beside the track",
+        "sell tickets to passengers",
+        "keep to the timetable"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Mum checks the train before each trip, watches the signals and keeps to the timetable. The mechanic, Joe, repairs the trains."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Amir says Mum sometimes wakes up \"when even the birds are still asleep\". What does he mean?",
+      "choices": [
+        "Mum has pet birds at home.",
+        "Mum is very quiet in the morning.",
+        "The birds wake Mum up.",
+        "Mum gets up very early, before it is light."
+      ],
+      "answer": 3,
+      "explanation": "Birds usually wake up at dawn. If even the birds are asleep, it must be very early, at four o'clock."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why must train drivers keep to the timetable?",
+      "choices": [
+        "so that people can get to school and work on time",
+        "so that the trains can be cleaned",
+        "so that the signals stay red",
+        "so that they can finish work at four o'clock"
+      ],
+      "answer": 0,
+      "explanation": "Amir writes that Mum keeps to the timetable \"so that people get to school and work on time\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Amir is still wearing the cap as he writes. What does this show?",
+      "choices": [
+        "He has lost his other hats.",
+        "He is cold.",
+        "He is proud and excited about his visit.",
+        "He wants to become a mechanic."
+      ],
+      "answer": 2,
+      "explanation": "Wearing the cap \"all the way home\" and while writing shows that Amir loved the day and is proud of Mum's job."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does Amir ask Grandpa in the last part of his letter?",
+      "choices": [
+        "to send him a train badge",
+        "to go for a ride on Mum's train line in the holidays",
+        "to visit the depot on Family Day",
+        "to explain how signals work"
+      ],
+      "answer": 1,
+      "explanation": "Before signing off, Amir asks, \"could we go for a ride on Mum's train line?\""
+    }
+  ]
+}

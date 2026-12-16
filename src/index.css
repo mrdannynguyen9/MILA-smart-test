@@ -125,7 +125,8 @@ main.split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-ite
 .prompt-row { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; }
 .prompt { font-size: 1.35rem; font-weight: 600; white-space: pre-line; line-height: 1.45; }
 .svg { display: flex; justify-content: center; }
-.svg svg { width: 100%; height: auto; max-height: 340px; }
+/* Pictures grow with the screen (bigger on an iPad held upright) so small labels stay readable. */
+.svg svg { width: 100%; height: auto; max-height: max(340px, min(460px, 52vh)); }
 .q-image { margin: 8px 0 16px; }
 .choices { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
 .choices.with-images { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }

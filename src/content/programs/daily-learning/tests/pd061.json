@@ -1,0 +1,48 @@
+{
+  "id": "pd061",
+  "programId": "daily-learning",
+  "order": 2061,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05",
+    "VC2M3N03",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Corners and Clocks",
+  "blurb": "Find angles smaller than a right angle.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four pizzas are each cut from the centre into equal slices. When a pizza is cut into **4 quarters**, the tip of each slice is a **right angle**. Which pizza has slices with tips **smaller** than a right angle?",
+      "choices": [
+        "Cut into 2 halves",
+        "Cut into 3 thirds",
+        "Cut into 5 fifths",
+        "Cut into 4 quarters"
+      ],
+      "answer": 2,
+      "hint": "Which slices are thinner than a quarter of the pizza?",
+      "explanation": "1. Quarters have tips that are exactly a right angle.\n2. Halves and thirds are bigger slices than quarters, so their tips are **bigger** than a right angle.\n3. Fifths are thinner slices than quarters, so their tips are **smaller** than a right angle. The answer is **5 fifths**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At **3 o'clock** the hands of a clock make a **right angle**, like in the picture. Look at every o'clock time from **1 o'clock** to **11 o'clock** (not 12 o'clock). At how many of them do the hands make an angle **smaller** than a right angle?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='100.0' cy='100.0' r='90.0' fill='white' stroke='#1F2A44' stroke-width='3'/><text x='135' y='45.4' font-size='16' text-anchor='middle' fill='#1F2A44'>1</text><text x='160.6' y='71' font-size='16' text-anchor='middle' fill='#1F2A44'>2</text><text x='170' y='106' font-size='16' text-anchor='middle' fill='#1F2A44'>3</text><text x='160.6' y='141' font-size='16' text-anchor='middle' fill='#1F2A44'>4</text><text x='135' y='166.6' font-size='16' text-anchor='middle' fill='#1F2A44'>5</text><text x='100' y='176' font-size='16' text-anchor='middle' fill='#1F2A44'>6</text><text x='65' y='166.6' font-size='16' text-anchor='middle' fill='#1F2A44'>7</text><text x='39.4' y='141' font-size='16' text-anchor='middle' fill='#1F2A44'>8</text><text x='30' y='106' font-size='16' text-anchor='middle' fill='#1F2A44'>9</text><text x='39.4' y='71' font-size='16' text-anchor='middle' fill='#1F2A44'>10</text><text x='65' y='45.4' font-size='16' text-anchor='middle' fill='#1F2A44'>11</text><text x='100' y='36' font-size='16' text-anchor='middle' fill='#1F2A44'>12</text><path d='M100 84 L116 84 L116 100' fill='none' stroke='#D64545' stroke-width='2.5'/><line x1='100.0' y1='100.0' x2='160' y2='100' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='100.0' y1='100.0' x2='100' y2='24' stroke='#5B8DEF' stroke-width='4' stroke-linecap='round'/><circle cx='100.0' cy='100.0' r='5' fill='#1F2A44'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "At 3 o'clock the hour hand is 3 numbers away from the 12. How far away must it be for a smaller angle?",
+      "explanation": "1. At o'clock times the long hand points to 12. A right angle is a gap of **3 numbers** (3 o'clock and 9 o'clock).\n2. A smaller angle has a gap of 1 or 2 numbers: **1 and 2 o'clock** on one side, **11 and 10 o'clock** on the other.\n3. That is **4** times."
+    }
+  ]
+}

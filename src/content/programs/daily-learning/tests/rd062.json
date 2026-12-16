@@ -1,0 +1,152 @@
+{
+  "id": "rd062",
+  "programId": "daily-learning",
+  "order": 1062,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Ancient Rome: A City of Builders",
+  "blurb": "Travel back two thousand years to find out how people lived in ancient Rome.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ancient Rome: A City of Builders",
+      "kind": "Information",
+      "body": "About two thousand years ago, the city of Rome was the centre of a huge empire. The Romans ruled lands all around the Mediterranean Sea. Many of the things they built are still standing today.\n\n**Roads that went everywhere**\n\nThe Romans were famous road builders. They made their roads in layers of stones and gravel, so the roads were strong and lasted for hundreds of years. Many Roman roads were very straight. Soldiers, traders and messengers could travel quickly from one part of the empire to another. Some modern roads in Europe still follow the paths of old Roman roads.\n\n**Water for the city**\n\nA big city needs lots of clean water. The Romans built aqueducts, which were long channels that carried water from hills and springs into the towns. Each channel sloped gently downhill the whole way, so the water flowed along by itself. Where an aqueduct had to cross a valley, the Romans built tall bridges with rows of arches. Some of these bridges can still be seen today.\n\n**Bath time**\n\nMost Romans did not have a bathroom at home. Instead, they went to the public baths. The baths had hot pools, warm rooms and cold pools. People went there to wash, exercise and chat with their friends. It was a busy, noisy meeting place.\n\n**At school**\n\nNot every child went to school. Most students came from richer families. They wrote on small wooden boards covered with a thin layer of wax. To write, they scratched letters into the wax with a pointed stick called a stylus. When they had finished, they smoothed the wax flat again, and the board was ready to use once more.\n\n**Fun and games**\n\nRoman children played with dolls, balls, hoops and knucklebones, a game a bit like jacks. Many Romans also loved to watch chariot races, where teams of horses pulled small carts around a long track while huge crowds cheered."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Roman students use to write in the wax?",
+      "choices": [
+        "a quill made from a feather",
+        "a pointed stick called a stylus",
+        "a piece of chalk",
+        "a brush dipped in ink"
+      ],
+      "answer": 1,
+      "explanation": "Under \"At school\", the text says they \"scratched letters into the wax with a pointed stick called a stylus\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What are **aqueducts**?",
+      "choices": [
+        "public baths with hot pools",
+        "long, straight roads for soldiers",
+        "long channels that carried water into towns",
+        "bridges for chariot races"
+      ],
+      "answer": 2,
+      "explanation": "The text explains that aqueducts \"were long channels that carried water from hills and springs into the towns\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did each aqueduct slope gently downhill?",
+      "choices": [
+        "so the water could flow along without anyone pushing it",
+        "so it was easier for people to walk on",
+        "so the water would stay hot",
+        "so chariots could race along it"
+      ],
+      "answer": 0,
+      "explanation": "The text says the channel sloped downhill \"so the water flowed along by itself\". Water always runs downhill."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did people do at the public baths? Choose **three**.",
+      "choices": [
+        "wash",
+        "watch chariot races",
+        "exercise",
+        "go to school",
+        "chat with friends"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Under \"Bath time\", the text says people went there \"to wash, exercise and chat with their friends\". Chariot races were at a track."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you read about **knucklebones**?",
+      "choices": [
+        "Roads that went everywhere",
+        "Bath time",
+        "At school",
+        "Fun and games"
+      ],
+      "answer": 3,
+      "explanation": "Knucklebones was a game, so it is under \"Fun and games\" with the dolls, balls and hoops."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why could a wax board be used again and again?",
+      "choices": [
+        "The letters faded away by themselves.",
+        "The wax could be smoothed flat to remove the old writing.",
+        "Students wrote on the back of the board.",
+        "The teacher gave out new wax every day."
+      ],
+      "answer": 1,
+      "explanation": "The text says students \"smoothed the wax flat again, and the board was ready to use once more\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer say that some Roman roads and bridges can still be seen today?",
+      "choices": [
+        "to show how strongly the Romans built things",
+        "to tell readers which roads to drive on",
+        "to explain how the Romans had fun",
+        "to show that the Romans were bad builders"
+      ],
+      "answer": 0,
+      "explanation": "Things that still stand after two thousand years must have been built very well. This shows the Romans were skilled builders."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The city of Rome was the centre of a huge **empire**.\" What is an **empire**?",
+      "choices": [
+        "a large building in the middle of a city",
+        "a kind of chariot race",
+        "many lands ruled by one powerful city or ruler",
+        "a group of soldiers"
+      ],
+      "answer": 2,
+      "explanation": "The next sentence says \"The Romans ruled lands all around the Mediterranean Sea\". An empire is many lands ruled by one power."
+    }
+  ]
+}

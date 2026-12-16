@@ -1,0 +1,391 @@
+{
+  "id": "sk072",
+  "programId": "daily-learning",
+  "order": 72,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01"
+  ],
+  "title": "Coins, Dice and Spinners",
+  "blurb": "Today you'll list what could happen with coins, dice and spinners, and compare chances.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "What could happen?",
+      "body": "Each thing that **could** happen is called an **outcome**.\n\nA coin has **2** outcomes: heads or tails.\n\nA normal dice has **6** outcomes: 1, 2, 3, 4, 5 or 6.",
+      "image": "<svg viewBox='0 0 560 230' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='70' r='50' fill='#F2C94C' stroke='#B8860B' stroke-width='3'/><circle cx='70' cy='70' r='40' fill='none' stroke='#B8860B' stroke-width='1.5'/><circle cx='70' cy='64' r='14' fill='#E0B23A' stroke='#B8860B' stroke-width='1.5'/><path d='M47.5 95.0 Q70.0 72.5 92.5 95.0' fill='#E0B23A' stroke='#B8860B' stroke-width='1.5'/><text x='70' y='145' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>heads</text><circle cx='190' cy='70' r='50' fill='#F2C94C' stroke='#B8860B' stroke-width='3'/><circle cx='190' cy='70' r='40' fill='none' stroke='#B8860B' stroke-width='1.5'/><text x='190' y='81' font-size='30' text-anchor='middle' fill='#8A6508' font-weight='bold'>$1</text><text x='190' y='145' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tails</text><rect x='300' y='20' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='331' cy='51' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='385' y='20' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='399.26' cy='34.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='432.74' cy='67.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='470' y='20' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='484.26' cy='34.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='501' cy='51' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='517.74' cy='67.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='300' y='120' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='314.26' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='347.74' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='314.26' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='347.74' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='385' y='120' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='399.26' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='432.74' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='416' cy='151' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='399.26' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='432.74' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='470' y='120' width='62' height='62' rx='9.299999999999999' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='484.26' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='517.74' cy='134.26' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='484.26' cy='151' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='517.74' cy='151' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='484.26' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='517.74' cy='167.74' r='5.27' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>"
+    },
+    {
+      "title": "Spinners: same size or not?",
+      "body": "When all the parts of a spinner are the **same size**, every part is **equally likely**.\n\nIf one part is **bigger**, the arrow lands on it **more often**. On this spinner, red is half the circle, so red is **more likely** than blue or green.",
+      "image": "<svg viewBox='0 0 460 230' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 115 L110.0 20.0 A95 95 0 0 1 205.0 115.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 115 L205.0 115.0 A95 95 0 0 1 110.0 210.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 115 L110.0 210.0 A95 95 0 0 1 15.0 115.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 115 L15.0 115.0 A95 95 0 0 1 110.0 20.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><text x='154.336' y='76.2644' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='154.336' y='164.936' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='65.6644' y='164.936' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='65.6644' y='76.2644' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><path d='M345 115 L345.0 20.0 A95 95 0 0 1 345.0 210.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M345 115 L345.0 210.0 A95 95 0 0 1 250.0 115.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M345 115 L250.0 115.0 A95 95 0 0 1 345.0 20.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='407.7' y='120.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='300.664' y='164.936' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='300.664' y='76.2644' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.chance",
+        "prompt": "How many possible outcomes does this spinner have?",
+        "inputMode": "numeric",
+        "answer": [
+          "3"
+        ],
+        "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 190.0 156.2 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L190.0 156.2 A92.4 92.4 0 0 1 30.0 156.2 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L30.0 156.2 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='162.814' y='85.108' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><text x='110' y='176.584' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><text x='57.1863' y='85.108' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><line x1='110' y1='110' x2='143.609' y2='90.596' stroke='#1F2A44' stroke-width='4'/><polygon points='143.6,90.6 131.9,90.4 137.9,100.8' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "explanation": "It can land on A, B or C: **3** outcomes."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Dan flips a coin. How many possible outcomes are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 340 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='90' cy='75' r='55' fill='#F2C94C' stroke='#B8860B' stroke-width='3'/><circle cx='90' cy='75' r='44' fill='none' stroke='#B8860B' stroke-width='1.5'/><circle cx='90' cy='68.4' r='15.4' fill='#E0B23A' stroke='#B8860B' stroke-width='1.5'/><path d='M65.2 102.5 Q90.0 77.8 114.8 102.5' fill='#E0B23A' stroke='#B8860B' stroke-width='1.5'/><text x='90' y='160' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>heads</text><circle cx='250' cy='75' r='55' fill='#F2C94C' stroke='#B8860B' stroke-width='3'/><circle cx='250' cy='75' r='44' fill='none' stroke='#B8860B' stroke-width='1.5'/><text x='250' y='87.1' font-size='33' text-anchor='middle' fill='#8A6508' font-weight='bold'>$1</text><text x='250' y='160' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tails</text></svg>",
+      "explanation": "A coin can land on **heads** or **tails**: 2 outcomes."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A normal dice has the numbers 1 to 6. How many possible outcomes are there when you roll it?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "It can land on 1, 2, 3, 4, 5 or 6: **6** outcomes."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "Choose **all four** possible outcomes for this spinner.",
+      "choices": [
+        "red",
+        "blue",
+        "purple",
+        "yellow",
+        "green"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 202.4 110.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L202.4 110.0 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='153.122' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='153.122' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='110' y1='110' x2='82.5586' y2='82.5586' stroke='#1F2A44' stroke-width='4'/><polygon points='82.6,82.6 85.4,93.9 93.9,85.4' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "The spinner has red, blue, yellow and green parts. There is no purple."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "What number did Leo roll?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 122 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='10' width='90' height='90' rx='13.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='36.7' cy='30.7' r='7.65' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='85.3' cy='30.7' r='7.65' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='36.7' cy='79.3' r='7.65' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='85.3' cy='79.3' r='7.65' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "Count the dots: there are **4**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "How many possible outcomes does this number spinner have?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 197.9 81.4 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L197.9 81.4 A92.4 92.4 0 0 1 164.3 184.8 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L164.3 184.8 A92.4 92.4 0 0 1 55.7 184.8 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L55.7 184.8 A92.4 92.4 0 0 1 22.1 81.4 Z' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L22.1 81.4 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><text x='145.845' y='66.2629' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='167.999' y='134.445' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='110' y='176.584' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='52.0008' y='134.445' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='74.1545' y='66.2629' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='110' y1='110' x2='87.1892' y2='78.6037' stroke='#1F2A44' stroke-width='4'/><polygon points='87.2,78.6 88.2,90.2 97.9,83.2' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "It can land on 1, 2, 3, 4 or 5: **5** outcomes."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "This spinner has 4 equal parts. Which is true?",
+      "choices": [
+        "Red is more likely",
+        "Blue is more likely",
+        "Green is likely",
+        "Red and blue are equally likely"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 202.4 110.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L202.4 110.0 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='153.122' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='153.122' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='110' y1='110' x2='137.441' y2='82.5586' stroke='#1F2A44' stroke-width='4'/><polygon points='137.4,82.6 126.1,85.4 134.6,93.9' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "2 parts are red and 2 parts are blue, all the same size, so red and blue are **equally likely**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which is **not** a possible outcome when you roll a normal dice?",
+      "choices": [
+        "1",
+        "6",
+        "0",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "A normal dice shows 1 to 6. There is no **0**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which spinner is **fair**? (Every colour is equally likely.)",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='155.44' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 172.7 142.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L172.7 142.0 A84 84 0 0 1 27.3 142.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L27.3 142.0 A84 84 0 0 1 100.0 16.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='148.012' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='100' y='161.04' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='51.9876' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 100.0 16.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='44.56' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 1 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>"
+      ],
+      "explanation": "In a fair spinner every part is the same size. Spinner B has 3 equal parts."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which colour is this spinner **most likely** to land on?",
+      "choices": [
+        "blue",
+        "red",
+        "green",
+        "they are all equally likely"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><text x='170.984' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='110' y1='110' x2='82.5586' y2='137.441' stroke='#1F2A44' stroke-width='4'/><polygon points='82.6,137.4 93.9,134.6 85.4,126.1' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "Red takes up half of the spinner, more than blue or green, so red is most likely."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "This spinner has the numbers 1, 3, 5 and 7. Choose the **two** results that can **not** happen.",
+      "choices": [
+        "3",
+        "2",
+        "7",
+        "8"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 202.4 110.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L202.4 110.0 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2.5'/><text x='153.122' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='153.122' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><line x1='110' y1='110' x2='137.441' y2='137.441' stroke='#1F2A44' stroke-width='4'/><polygon points='137.4,137.4 134.6,126.1 126.1,134.6' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "There is no 2 and no 8 on the spinner, so they can't happen."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A normal dice is rolled. How many of the possible outcomes are **even** numbers?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "The even numbers on a dice are 2, 4 and 6: **3** outcomes."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Bec rolls a normal dice. Which is **more likely**: a number **bigger than 4**, or a number **smaller than 4**?",
+      "choices": [
+        "bigger than 4",
+        "they are equally likely",
+        "both are impossible",
+        "smaller than 4"
+      ],
+      "answer": 3,
+      "explanation": "Bigger than 4: 5 and 6 (2 faces). Smaller than 4: 1, 2 and 3 (3 faces). So smaller than 4 is more likely."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A normal dice is rolled. How many possible outcomes are **greater than 2**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "The numbers greater than 2 are 3, 4, 5 and 6: **4** outcomes."
+    },
+    {
+      "id": "q14",
+      "type": "order",
+      "skill": "y3.chance",
+      "prompt": "This spinner has 6 equal parts. Put the colours in order from **most likely** to **least likely**.",
+      "items": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 190.0 63.8 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L190.0 63.8 A92.4 92.4 0 0 1 190.0 156.2 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L190.0 156.2 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 30.0 156.2 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L30.0 156.2 A92.4 92.4 0 0 1 30.0 63.8 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L30.0 63.8 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='140.492' y='62.7863' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='170.984' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='140.492' y='168.414' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='79.508' y='168.414' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='49.016' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='79.508' y='62.7863' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='110' y1='110' x2='129.404' y2='76.3913' stroke='#1F2A44' stroke-width='4'/><polygon points='129.4,76.4 119.2,82.1 129.6,88.1' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "Red has 3 parts, blue has 2 parts and yellow has 1 part."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Jai flips a coin and gets **heads**. He flips it again. Which is true?",
+      "choices": [
+        "Heads and tails are still equally likely",
+        "It must be tails this time",
+        "It must be heads again",
+        "Tails is impossible"
+      ],
+      "answer": 0,
+      "explanation": "A coin doesn't remember! Every flip, heads and tails are **equally likely**."
+    },
+    {
+      "id": "q16",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "Choose the **three** spinners where **red** and **blue** are **equally likely**. (All parts are the same size.)",
+      "choices": [
+        "2 parts: 1 red, 1 blue",
+        "4 parts: 2 red, 2 blue",
+        "4 parts: 3 red, 1 blue",
+        "3 parts: 1 red, 1 blue, 1 green"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Red and blue are equally likely when they have the same number of equal parts. 3 red and 1 blue is not equal."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Ming wants a spinner where **green** is the most likely, and **red** and **blue** are equally likely. Which spinner should she pick?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='100' y='161.04' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 172.7 142.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L172.7 142.0 A84 84 0 0 1 27.3 142.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L27.3 142.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='148.012' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='100' y='161.04' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='51.9876' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 172.7 142.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L172.7 142.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='148.012' y='77.88' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='127.72' y='153.612' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='44.56' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 100.0 184.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='155.44' y='105.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>"
+      ],
+      "explanation": "Spinner D: green is half, and red and blue are each a quarter, the same size."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Two coins are flipped together. The possible outcomes are: **HH, HT, TH, TT** (H = heads, T = tails). How many of these outcomes have **at least one head**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "HH, HT and TH all have a head. Only TT has none. So **3**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Sophie's spinner has 5 equal parts numbered 1 to 5. How many of its possible outcomes are **odd** numbers?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 197.9 81.4 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L197.9 81.4 A92.4 92.4 0 0 1 164.3 184.8 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L164.3 184.8 A92.4 92.4 0 0 1 55.7 184.8 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L55.7 184.8 A92.4 92.4 0 0 1 22.1 81.4 Z' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L22.1 81.4 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><text x='145.845' y='66.2629' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='167.999' y='134.445' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='110' y='176.584' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='52.0008' y='134.445' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='74.1545' y='66.2629' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='110' y1='110' x2='87.1892' y2='78.6037' stroke='#1F2A44' stroke-width='4'/><polygon points='87.2,78.6 88.2,90.2 97.9,83.2' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "The odd numbers are 1, 3 and 5: **3** outcomes."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Two normal dice are rolled and the numbers are added. What is the **biggest** total possible?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "image": "<svg viewBox='0 0 188 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='10' width='70' height='70' rx='10.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='32.1' cy='26.1' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='69.9' cy='26.1' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='32.1' cy='45' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='69.9' cy='45' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='32.1' cy='63.9' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='69.9' cy='63.9' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><rect x='102' y='10' width='70' height='70' rx='10.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><circle cx='118.1' cy='26.1' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='155.9' cy='26.1' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='118.1' cy='45' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='155.9' cy='45' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='118.1' cy='63.9' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='155.9' cy='63.9' r='5.95' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "The biggest is 6 + 6 = **12**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Two normal dice are rolled and the numbers are added. Which total is **impossible**?",
+      "choices": [
+        "2",
+        "13",
+        "7",
+        "12"
+      ],
+      "answer": 1,
+      "explanation": "The smallest total is 1 + 1 = 2 and the biggest is 6 + 6 = 12. So **13** can't happen."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "A bag has 3 red, 3 blue and 3 green counters. Tia picks one without looking. Which is true?",
+      "choices": [
+        "Red is the most likely",
+        "Green is impossible",
+        "All three colours are equally likely",
+        "Blue is certain"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 180 242' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 40 Q20 30 40 30 L140 30 Q160 30 160 40 L170 180 Q170 200 150 200 L30 200 Q10 200 10 180 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='150' r='15' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='150' r='15' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='150' r='15' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='90' y='232' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 red, 3 blue, 3 green</text></svg>",
+      "explanation": "There are 3 of each colour, so each colour has the same chance."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Omar says, \"This spinner has 3 colours, so each colour is equally likely.\" What is his mistake?",
+      "choices": [
+        "The parts are not the same size, so red is more likely",
+        "There are really 4 colours",
+        "Blue is impossible",
+        "Omar is right"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><text x='170.984' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><line x1='110' y1='110' x2='82.5586' y2='82.5586' stroke='#1F2A44' stroke-width='4'/><polygon points='82.6,82.6 85.4,93.9 93.9,85.4' fill='#1F2A44'/><circle cx='110' cy='110' r='6' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "Red takes up half the spinner, so the arrow lands on red more often. Colours are only equally likely when their parts are the same size."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "A normal dice is rolled. Choose the **two** results that are **equally likely**.",
+      "choices": [
+        "rolling an even number",
+        "rolling a 6",
+        "rolling an odd number",
+        "rolling a number less than 3"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Even (2, 4, 6) and odd (1, 3, 5) each have 3 faces. A 6 has 1 face; less than 3 has 2 faces."
+    }
+  ]
+}

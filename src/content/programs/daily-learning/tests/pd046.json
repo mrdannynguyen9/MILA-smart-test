@@ -1,0 +1,46 @@
+{
+  "id": "pd046",
+  "programId": "daily-learning",
+  "order": 2046,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Part of a Group",
+  "blurb": "Find fractions of groups, and work backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jo picks **15 strawberries**. She eats **1/5** of them and gives **1/3** of them to Dad. How many strawberries does she have **left**?",
+      "inputMode": "numeric",
+      "suffix": "strawberries",
+      "answer": [
+        "7"
+      ],
+      "hint": "Find 1/5 of 15 and 1/3 of 15 first.",
+      "explanation": "1. 1/5 of 15: share 15 into 5 equal groups, so **3**.\n2. 1/3 of 15: share 15 into 3 equal groups, so **5**.\n3. Left: 15 − 3 − 5 = **7** strawberries."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella spent **1/4** of her money on a book. She has **$12 left**. How much money did she have at the **start**?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "16"
+      ],
+      "hint": "If she spent 1 quarter, how many quarters are left? Those quarters make $12.",
+      "explanation": "1. She spent 1 quarter, so **3 quarters** are left, and they make $12.\n2. One quarter is $12 ÷ 3 = **$4**.\n3. All 4 quarters: 4 × $4 = **$16**."
+    }
+  ]
+}

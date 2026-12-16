@@ -1,0 +1,46 @@
+{
+  "id": "pd079",
+  "programId": "daily-learning",
+  "order": 2079,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Shopping Trip",
+  "blurb": "Work out totals and change.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ben buys a cap for **$12.95** and socks for **$6.80**. He pays with a **$50** note. How much change does he get?",
+      "choices": [
+        "$31.25",
+        "$30.25",
+        "$29.75",
+        "$19.75"
+      ],
+      "answer": 1,
+      "hint": "Add the prices first. Then count up from the total to $50.",
+      "explanation": "1. $12.95 + $6.80 = **$19.75**.\n2. Count up from $19.75: + 25c makes $20, then + $30 makes $50.\n3. Change: $30 + 25c = **$30.25**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At the canteen a sandwich costs **$4.50** and a juice costs **$2.20**. Mia buys some sandwiches and some juices. She pays with a **$50** note and gets **$29.80** change. How many **sandwiches** did she buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Work out how much she spent. Then try 1, 2, 3 … sandwiches and see if the rest is a juice amount.",
+      "explanation": "1. Spent: $50 − $29.80 = **$20.20**.\n2. Try: 1 sandwich leaves $15.70, 2 leave $11.20, 3 leave $6.70. None of these is made of $2.20 juices ($2.20, $4.40, $6.60 …).\n3. 4 sandwiches = **$18**, leaving $2.20 = 1 juice. ✓ Mia bought **4** sandwiches."
+    }
+  ]
+}

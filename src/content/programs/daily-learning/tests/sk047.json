@@ -1,0 +1,390 @@
+{
+  "id": "sk047",
+  "programId": "daily-learning",
+  "order": 47,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03"
+  ],
+  "title": "Fractions on a Number Line",
+  "blurb": "Today you will find fractions like 1/4 and 3/5 on a number line.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Fractions are numbers",
+      "body": "Fractions have a place on the number line, between **0** and **1**.\n\nThis line from 0 to 1 is cut into **4 equal jumps**. Each jump is **1/4**.\n\nCount the jumps from 0: 1/4, 2/4, 3/4, and 4/4 is at **1**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='150' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='141.6' y1='120' x2='158.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='150' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='260' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='251.6' y1='120' x2='268.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='260' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='370' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='361.6' y1='120' x2='378.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='370' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>"
+    },
+    {
+      "title": "Count the jumps, not the marks",
+      "body": "To name a point, count how many **equal jumps** there are from 0 to 1. That is the bottom number.\n\nThen count the jumps from 0 to the arrow. That is the top number.\n\nHere there are 5 jumps, and the arrow is 2 jumps from 0: **2/5**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='216' y1='22' x2='216' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='216,64 208,52 224,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.fractions",
+        "prompt": "What fraction is the arrow pointing to?",
+        "answer": 1,
+        "explanation": "The line has 3 equal jumps. The arrow is 1 jump from 0: **1/3**.",
+        "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='186.7' y1='70' x2='186.7' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='333.3' y1='70' x2='333.3' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='186.7' y1='22' x2='186.7' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='186.7,64 178.7,52 194.7,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>",
+        "choices": [
+          "1/4",
+          "1/3",
+          "3/1",
+          "1/2"
+        ]
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "1/4",
+        "1/2",
+        "2/1",
+        "1/3"
+      ],
+      "answer": 1,
+      "explanation": "There are 2 equal jumps from 0 to 1. The arrow is 1 jump along: **1/2**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='260' y1='22' x2='260' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='260,64 252,52 268,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "1/3",
+        "4/1",
+        "1/2",
+        "1/4"
+      ],
+      "answer": 3,
+      "explanation": "4 equal jumps from 0 to 1. The arrow is 1 jump from 0: **1/4**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='150' y1='22' x2='150' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='150,64 142,52 158,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many equal jumps are there from 0 to 1 on this line?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Count the gaps between the marks, not the marks: **5** jumps.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "2/3",
+        "1/3",
+        "3/2",
+        "2/4"
+      ],
+      "answer": 0,
+      "explanation": "3 equal jumps from 0 to 1. The arrow is 2 jumps from 0: **2/3**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='186.7' y1='70' x2='186.7' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='333.3' y1='70' x2='333.3' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='333.3' y1='22' x2='333.3' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='333.3,64 325.3,52 341.3,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "1/3",
+        "3/5",
+        "3/10",
+        "7/10"
+      ],
+      "answer": 2,
+      "explanation": "10 equal jumps from 0 to 1. The arrow is 3 jumps from 0: **3/10**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='84' y1='70' x2='84' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='172' y1='70' x2='172' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='348' y1='70' x2='348' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='436' y1='70' x2='436' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='172' y1='22' x2='172' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='172,64 164,52 180,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A line from 0 to 1 is cut into quarters. How many jumps of 1/4 take you from 0 to 1?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "1/4, 2/4, 3/4, 4/4. That is **4** jumps, and 4/4 is 1.",
+      "suffix": "jumps"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "1/5",
+        "5/4",
+        "4/5",
+        "4/10"
+      ],
+      "answer": 2,
+      "explanation": "5 equal jumps from 0 to 1. The arrow is 4 jumps from 0: **4/5**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='392' y1='22' x2='392' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='392,64 384,52 400,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What number goes in the box at the end of the line?",
+      "choices": [
+        "1",
+        "4",
+        "5/4",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "After 3/4 comes 4/4, and **4/4 is the same as 1**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='150' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='141.6' y1='120' x2='158.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='150' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='260' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='251.6' y1='120' x2='268.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='260' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='370' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='361.6' y1='120' x2='378.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='370' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='465' y='104' width='30' height='30' fill='#FFF6E5' stroke='#D64545' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction is the arrow pointing to?",
+      "choices": [
+        "3/10",
+        "7/5",
+        "6/10",
+        "7/10"
+      ],
+      "answer": 3,
+      "explanation": "10 equal jumps. Count from 0 to the arrow: **7** jumps, so **7/10**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='84' y1='70' x2='84' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='172' y1='70' x2='172' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='348' y1='70' x2='348' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='436' y1='70' x2='436' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='348' y1='22' x2='348' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='348,64 340,52 356,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which letter is at **3/5**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "The line has 5 equal jumps. Count 3 jumps from 0 and you reach **C**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><circle cx='128' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='128' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><line x1='128' y1='54' x2='128' y2='64' stroke='#1F2A44' stroke-width='2'/><circle cx='216' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='216' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><line x1='216' y1='54' x2='216' y2='64' stroke='#1F2A44' stroke-width='2'/><circle cx='304' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='304' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><line x1='304' y1='54' x2='304' y2='64' stroke='#1F2A44' stroke-width='2'/><circle cx='392' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='392' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><line x1='392' y1='54' x2='392' y2='64' stroke='#1F2A44' stroke-width='2'/></svg>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is **closer to 1**: 1/4 or 3/4?",
+      "choices": [
+        "1/4",
+        "3/4",
+        "They are the same distance",
+        "Neither is near 1"
+      ],
+      "answer": 1,
+      "explanation": "3/4 is only 1 jump from 1, but 1/4 is 3 jumps away. **3/4** is closer.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='150' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='141.6' y1='120' x2='158.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='150' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='370' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='361.6' y1='120' x2='378.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='370' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "The line is cut into tenths. Which tenth is the same as **1/2**?",
+      "choices": [
+        "5/10",
+        "2/10",
+        "1/10",
+        "10/2"
+      ],
+      "answer": 0,
+      "explanation": "Half way from 0 to 1 is 5 jumps of 1/10. So **5/10 = 1/2**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='84' y1='70' x2='84' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='172' y1='70' x2='172' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='348' y1='70' x2='348' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='436' y1='70' x2='436' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='260' y1='22' x2='260' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='260,64 252,52 268,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Mila starts at 0 and makes 3 jumps of 1/4. How far is she from **1** now?",
+      "choices": [
+        "3/4",
+        "1/3",
+        "1/4",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "3 jumps of 1/4 takes her to 3/4. One more jump of **1/4** reaches 1.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='70' x2='260' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='150' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='141.6' y1='120' x2='158.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='150' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='260' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='251.6' y1='120' x2='268.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='260' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='370' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='361.6' y1='120' x2='378.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='370' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>"
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "A line from 0 to 1 is cut into quarters. Choose **all** the fractions that are on its marks between 0 and 1.",
+      "choices": [
+        "1/4",
+        "2/4",
+        "3/4",
+        "1/3",
+        "4/5"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Quarters make marks at **1/4, 2/4 and 3/4**. 1/3 and 4/5 belong on lines cut into thirds and fifths."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Someone labelled this line. What is wrong with it?",
+      "choices": [
+        "It should start at 1",
+        "The jumps are not equal, so 1/2 is not in the middle",
+        "1/2 should be at the end",
+        "Nothing is wrong"
+      ],
+      "answer": 1,
+      "explanation": "1/2 must be exactly halfway between 0 and 1. On this line the two jumps are different sizes.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='172' y1='70' x2='172' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='172' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='163.6' y1='120' x2='180.4' y2='120' stroke='#1F2A44' stroke-width='2'/><text x='172' y='136.2' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text></svg>"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "The arrow is at a number of **fifths**. How many fifths?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "There are 5 equal jumps. The arrow is **2** jumps from 0: 2/5.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='216' y1='22' x2='216' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='216,64 208,52 224,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A line from 0 to 1 is cut into tenths. How many marks are there, if you count the marks at 0 and 1 too?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "10 jumps need 11 marks: one at 0 and one at the end of each jump. Answer: **11**.",
+      "suffix": "marks"
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "This line goes from 0 to 2. What number is the arrow pointing to?",
+      "choices": [
+        "1/2",
+        "2 and a half",
+        "3/4",
+        "1 and a half"
+      ],
+      "answer": 3,
+      "explanation": "The arrow is past 1, halfway to 2. That is **1 and a half**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='70' x2='150' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='260' y1='66' x2='260' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='370' y1='70' x2='370' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='260' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='370' y1='22' x2='370' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='370,64 362,52 378,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which fraction is **between** 1/4 and 3/4 on a number line?",
+      "choices": [
+        "1/10",
+        "1/2",
+        "1",
+        "1/5"
+      ],
+      "answer": 1,
+      "explanation": "1/2 is in the middle of 0 and 1, so it sits between 1/4 and 3/4. 1/10 and 1/5 are before 1/4, and 1 is after 3/4."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "There are no marks on this line. Which fraction is the arrow **closest** to?",
+      "choices": [
+        "3/4",
+        "1/2",
+        "1",
+        "1/4"
+      ],
+      "answer": 3,
+      "explanation": "The arrow is about halfway between 0 and 1/2. That is about **1/4**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='150' y1='22' x2='150' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='150,64 142,52 158,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q21",
+      "type": "order",
+      "skill": "y3.fractions",
+      "prompt": "Put these numbers in order, from **smallest** to **biggest**, as they are on a number line.",
+      "items": [
+        "0",
+        "1/10",
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "explanation": "On a number line from 0 to 1: 0, then 1/10 (very close to 0), 1/4, 1/2 (the middle), 3/4, then 1."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Zoe wanted to mark **1/3**. She cut the line into 4 equal jumps and marked the first one. What is her mistake?",
+      "choices": [
+        "That mark is 1/4; for thirds the line needs 3 equal jumps",
+        "1/3 should be at the end of the line",
+        "1/3 should be before 0",
+        "There is no mistake"
+      ],
+      "answer": 0,
+      "explanation": "The bottom number tells how many equal jumps. For **1/3** the line must be cut into **3** equal jumps."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "On a line cut into fifths, the arrow is at 3/5. How many more jumps of 1/5 does it take to reach 1?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "3/5 + 2 more fifths = 5/5 = 1. So **2** more jumps.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='304' y1='22' x2='304' y2='58' stroke='#D64545' stroke-width='4'/><polygon points='304,64 296,52 312,52' fill='#D64545' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/></svg>",
+      "suffix": "jumps"
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Points A and B are on this line. How many jumps of **1/5** is it from A to B?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A is at 2/5 and B is at 4/5. From 2 jumps to 4 jumps is **2** jumps.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='26' y1='80' x2='494' y2='80' stroke='#1F2A44' stroke-width='3'/><polygon points='502,80 492,74 492,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='18,80 28,74 28,86' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><line x1='40' y1='66' x2='40' y2='94' stroke='#1F2A44' stroke-width='3'/><line x1='128' y1='70' x2='128' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='216' y1='70' x2='216' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='304' y1='70' x2='304' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='392' y1='70' x2='392' y2='90' stroke='#1F2A44' stroke-width='2.2'/><line x1='480' y1='66' x2='480' y2='94' stroke='#1F2A44' stroke-width='3'/><text x='40' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='480' y='124' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><circle cx='216' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='216' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><line x1='216' y1='54' x2='216' y2='64' stroke='#1F2A44' stroke-width='2'/><circle cx='392' cy='40' r='14' fill='#FFF6E5' stroke='#1F2A44' stroke-width='2'/><text x='392' y='46' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><line x1='392' y1='54' x2='392' y2='64' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "suffix": "jumps"
+    }
+  ]
+}

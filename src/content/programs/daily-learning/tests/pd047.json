@@ -1,0 +1,50 @@
+{
+  "id": "pd047",
+  "programId": "daily-learning",
+  "order": 2047,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "On the Line",
+  "blurb": "Jump and race along fraction number lines.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A frog jumps from **0 to 1** in **5 equal jumps**. It does **3 jumps** forward, then **1 jump back**. Where is the frog now?",
+      "image": "<svg viewBox='0 0 480 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='60' x2='440' y2='60' stroke='#333' stroke-width='3'/><line x1='40' y1='46' x2='40' y2='74' stroke='#333' stroke-width='3'/><line x1='120' y1='51' x2='120' y2='69' stroke='#333' stroke-width='2'/><line x1='200' y1='51' x2='200' y2='69' stroke='#333' stroke-width='2'/><line x1='280' y1='51' x2='280' y2='69' stroke='#333' stroke-width='2'/><line x1='360' y1='51' x2='360' y2='69' stroke='#333' stroke-width='2'/><line x1='440' y1='46' x2='440' y2='74' stroke='#333' stroke-width='3'/><text x='40' y='98' font-size='20' text-anchor='middle' fill='#333'>0</text><text x='440' y='98' font-size='20' text-anchor='middle' fill='#333'>1</text><ellipse cx='40' cy='30' rx='16' ry='12' fill='#4CAF50'/><circle cx='33' cy='19' r='5' fill='#4CAF50'/><circle cx='47' cy='19' r='5' fill='#4CAF50'/><circle cx='33' cy='19' r='2' fill='#222'/><circle cx='47' cy='19' r='2' fill='#222'/></svg>",
+      "choices": [
+        "3/5",
+        "4/5",
+        "1/5",
+        "2/5"
+      ],
+      "answer": 3,
+      "hint": "Each jump is one equal part of the line from 0 to 1. What is each part called?",
+      "explanation": "1. 5 equal jumps from 0 to 1, so each jump is **1/5**.\n2. 3 jumps forward takes the frog to **3/5**.\n3. 1 jump back: 3/5 → **2/5**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Three snails race on a track from **0 to 1**, split into **tenths**. Ali is at **7/10**. Bea is **2 tenths behind** Ali. Cy is **4 tenths ahead** of Bea. Who is in **front**, and where?",
+      "image": "<svg viewBox='0 0 480 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='60' x2='440' y2='60' stroke='#333' stroke-width='3'/><line x1='40' y1='46' x2='40' y2='74' stroke='#333' stroke-width='3'/><line x1='80' y1='51' x2='80' y2='69' stroke='#333' stroke-width='2'/><line x1='120' y1='51' x2='120' y2='69' stroke='#333' stroke-width='2'/><line x1='160' y1='51' x2='160' y2='69' stroke='#333' stroke-width='2'/><line x1='200' y1='51' x2='200' y2='69' stroke='#333' stroke-width='2'/><line x1='240' y1='51' x2='240' y2='69' stroke='#333' stroke-width='2'/><line x1='280' y1='51' x2='280' y2='69' stroke='#333' stroke-width='2'/><line x1='320' y1='51' x2='320' y2='69' stroke='#333' stroke-width='2'/><line x1='360' y1='51' x2='360' y2='69' stroke='#333' stroke-width='2'/><line x1='400' y1='51' x2='400' y2='69' stroke='#333' stroke-width='2'/><line x1='440' y1='46' x2='440' y2='74' stroke='#333' stroke-width='3'/><text x='40' y='98' font-size='20' text-anchor='middle' fill='#333'>0</text><text x='440' y='98' font-size='20' text-anchor='middle' fill='#333'>1</text></svg>",
+      "choices": [
+        "Cy, at 9/10",
+        "Ali, at 7/10",
+        "Cy, at 1/10",
+        "Bea, at 9/10"
+      ],
+      "answer": 0,
+      "hint": "Find Bea's place first, then Cy's.",
+      "explanation": "1. Bea is 2 tenths behind 7/10, so Bea is at **5/10**.\n2. Cy is 4 tenths ahead of 5/10, so Cy is at **9/10**.\n3. 9/10 is closest to 1, so **Cy is in front, at 9/10**."
+    }
+  ]
+}

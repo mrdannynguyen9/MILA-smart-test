@@ -1,0 +1,46 @@
+{
+  "id": "pd075",
+  "programId": "daily-learning",
+  "order": 2075,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Big Times",
+  "blurb": "Multiply bigger numbers to solve problems.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zoo tickets cost **$24** for an adult and **$13** for a child. Two adults and three children go to the zoo. They pay with a **$100** note. How much change do they get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "13",
+        "13.00"
+      ],
+      "hint": "Find the cost of the adult tickets and the child tickets first.",
+      "explanation": "1. Adults: 2 × $24 = **$48**. Children: 3 × $13 = **$39**.\n2. Total: $48 + $39 = **$87**.\n3. Change: $100 − $87 = **$13**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Use each card once to fill in **☐☐ × ☐** (a 2-digit number times a 1-digit number). What is the **biggest** answer you can make?",
+      "image": "<svg viewBox='0 0 220 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='39' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='80' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='109' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='150' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='179' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "371"
+      ],
+      "hint": "Should the 7 be in the tens place, or be the number you multiply by? Try both.",
+      "explanation": "1. With 7 as the 1-digit number: 53 × 7 = **371** and 35 × 7 = 245.\n2. With 7 in the tens place: 75 × 3 = 225 and 73 × 5 = **365**.\n3. The other ways (57 × 3 = 171, 37 × 5 = 185) are smaller. The biggest is **53 × 7 = 371**."
+    }
+  ]
+}

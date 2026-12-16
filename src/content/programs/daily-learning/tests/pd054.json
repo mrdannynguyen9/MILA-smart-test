@@ -1,0 +1,46 @@
+{
+  "id": "pd054",
+  "programId": "daily-learning",
+  "order": 2054,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "Jugs and Baths",
+  "blurb": "Pour drinks and fill a leaky bath.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ben has this jug of water. He fills **3 glasses** with **150 mL** each. How much water is **left** in the jug?",
+      "image": "<svg viewBox='0 0 260 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='60' y='126.0' width='120' height='144.0' fill='#9FD3F5'/><path d='M60 15 L60 270 L180 270 L180 15' fill='none' stroke='#36618E' stroke-width='3'/><path d='M180 50 C230 50 230 150 180 160' fill='none' stroke='#36618E' stroke-width='6'/><line x1='60' y1='246.0' x2='74' y2='246.0' stroke='#333' stroke-width='1.2'/><line x1='60' y1='222.0' x2='86' y2='222.0' stroke='#333' stroke-width='2'/><text x='54' y='227' font-size='13' text-anchor='end' fill='#333'>200</text><line x1='60' y1='198.0' x2='74' y2='198.0' stroke='#333' stroke-width='1.2'/><line x1='60' y1='174.0' x2='86' y2='174.0' stroke='#333' stroke-width='2'/><text x='54' y='179' font-size='13' text-anchor='end' fill='#333'>400</text><line x1='60' y1='150.0' x2='74' y2='150.0' stroke='#333' stroke-width='1.2'/><line x1='60' y1='126.0' x2='86' y2='126.0' stroke='#333' stroke-width='2'/><text x='54' y='131' font-size='13' text-anchor='end' fill='#333'>600</text><line x1='60' y1='102.0' x2='74' y2='102.0' stroke='#333' stroke-width='1.2'/><line x1='60' y1='78.0' x2='86' y2='78.0' stroke='#333' stroke-width='2'/><text x='54' y='83' font-size='13' text-anchor='end' fill='#333'>800</text><line x1='60' y1='54.0' x2='74' y2='54.0' stroke='#333' stroke-width='1.2'/><line x1='60' y1='30.0' x2='86' y2='30.0' stroke='#333' stroke-width='2'/><text x='54' y='35' font-size='13' text-anchor='end' fill='#333'>1000</text><text x='54' y='292' font-size='13' text-anchor='end' fill='#333'>mL</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "mL",
+      "answer": [
+        "150"
+      ],
+      "hint": "Read the jug first. How much water goes into the 3 glasses?",
+      "explanation": "1. The jug shows **600 mL**.\n2. 3 glasses: 150 + 150 + 150 = **450 mL**.\n3. Left: 600 − 450 = **150 mL**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bath holds **80 L**. The tap pours in **10 L** every minute, but the plug leaks out **2 L** every minute. The bath starts empty. How many minutes until it is **full**?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "10"
+      ],
+      "hint": "How much water does the bath really gain each minute?",
+      "explanation": "1. Each minute the bath gains 10 − 2 = **8 L**.\n2. Count in 8s: 8, 16, 24, 32, 40, 48, 56, 64, 72, **80**.\n3. That is **10 minutes**."
+    }
+  ]
+}

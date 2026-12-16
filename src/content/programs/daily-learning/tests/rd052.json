@@ -1,0 +1,146 @@
+{
+  "id": "rd052",
+  "programId": "daily-learning",
+  "order": 1052,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "How a Rainbow Is Made",
+  "blurb": "Find out how sunshine and raindrops work together to paint a rainbow.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "How a Rainbow Is Made",
+      "kind": "Information",
+      "body": "You are walking home after a shower of rain. The sun comes out behind you, and there, curving across the sky in front of you, is a rainbow. But where do all those colours come from?\n\n**Light is full of colours**\n\nSunlight looks white or pale yellow to us, but it is really a mixture of many colours. Usually these colours are all blended together, so we cannot see them separately. To see them, something has to split the light apart.\n\n**Raindrops do the splitting**\n\nThat is where raindrops come in. When sunlight shines into a raindrop, the light bends. Each colour bends by a slightly different amount, so the colours begin to spread out. The light then bounces off the back of the raindrop and comes out again, sorted into a fan of colours. Millions of raindrops do this at the same time, and together they make a rainbow.\n\n**The colours in order**\n\nThe colours of a rainbow always appear in the same order: red, orange, yellow, green, blue, indigo and violet. Red is on the outside of the curve, and violet is on the inside. Some people remember the order with the name ROY G BIV, made from the first letter of each colour.\n\n**How to find a rainbow**\n\nTo see a rainbow, you need two things: sunshine and drops of water in the air. The sun must be behind you, and the rain must be in front of you. Rainbows are most common in the early morning or late afternoon, when the sun is low in the sky.\n\n**Rainbow surprises**\n\nSometimes you can see a second, fainter rainbow above the first one. This is called a double rainbow. In the second rainbow, the colours are in the opposite order, with red on the inside.\n\nCan you ever reach the end of a rainbow? No! A rainbow is not an object sitting in one place. What you see depends on where you are standing, so when you move, the rainbow moves too. That means no two people ever see exactly the same rainbow.\n\n**Make your own**\n\nOn a sunny day, stand with your back to the sun and spray a fine mist from a garden hose. Look carefully, and you may see your very own rainbow. You can also spot rainbows in the spray from a waterfall or a sprinkler."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is sunlight really made of?",
+      "choices": [
+        "only yellow light",
+        "a mixture of many colours",
+        "tiny drops of rain",
+        "white clouds"
+      ],
+      "answer": 1,
+      "explanation": "The text says sunlight \"is really a mixture of many colours\"."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in order to show how a raindrop makes rainbow colours.",
+      "items": [
+        "Sunlight shines into a raindrop.",
+        "The light bends and the colours begin to spread out.",
+        "The light bounces off the back of the raindrop.",
+        "The light comes out again as a fan of colours."
+      ],
+      "explanation": "The section \"Raindrops do the splitting\" explains the steps in this order."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The second rainbow is **fainter**. What does **fainter** mean?",
+      "choices": [
+        "less bright",
+        "more colourful",
+        "much bigger",
+        "closer to the ground"
+      ],
+      "answer": 0,
+      "explanation": "Fainter means harder to see, or less bright. The second rainbow is not as strong as the first."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which colour is on the outside of the curve in a normal rainbow?",
+      "choices": [
+        "violet",
+        "green",
+        "red",
+        "blue"
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"Red is on the outside of the curve, and violet is on the inside.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Tom stands facing the sun while it rains in front of him. Why won't he see a rainbow?",
+      "choices": [
+        "It is not raining enough.",
+        "Rainbows only happen at night.",
+        "He needs a garden hose.",
+        "The sun must be behind you to see a rainbow."
+      ],
+      "answer": 3,
+      "explanation": "The text says, \"The sun must be behind you, and the rain must be in front of you.\" Tom is facing the wrong way."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why can you never reach the end of a rainbow?",
+      "choices": [
+        "The rainbow moves when you move.",
+        "The end of a rainbow is too far away to drive to.",
+        "Rainbows only last for one second.",
+        "The end is hidden under the ground."
+      ],
+      "answer": 0,
+      "explanation": "A rainbow \"is not an object sitting in one place\". It depends on where you stand, so it moves as you move."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author mention the name **ROY G BIV**?",
+      "choices": [
+        "It is the name of the scientist who found rainbows.",
+        "It gives readers an easy way to remember the order of the colours.",
+        "It is the name of a famous waterfall.",
+        "It is a word that means rainbow."
+      ],
+      "answer": 1,
+      "explanation": "The text says some people \"remember the order with the name ROY G BIV, made from the first letter of each colour\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the section **Make your own** do?",
+      "choices": [
+        "It explains why rainbows are curved.",
+        "It tells a story about a garden.",
+        "It tells readers how to make a rainbow themselves.",
+        "It lists the colours of the rainbow."
+      ],
+      "answer": 2,
+      "explanation": "This section tells readers what to do with a garden hose on a sunny day to see their own rainbow."
+    }
+  ]
+}

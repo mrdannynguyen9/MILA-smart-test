@@ -1,0 +1,151 @@
+{
+  "id": "rd066",
+  "programId": "daily-learning",
+  "order": 1066,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "Talking with Pencils",
+  "blurb": "Sophie wants to be a good buddy, but how do you make friends without the same words?",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Talking with Pencils",
+      "kind": "Story",
+      "body": "On the first day of Term 2, a new girl stood beside Ms Rossi at the front of the classroom. Her name was Linh, and she had just arrived from Vietnam. She held the straps of her backpack tightly and stared at the floor.\n\n\"Linh is still learning English,\" said Ms Rossi. \"Who would like to be her buddy?\"\n\nSophie's hand shot up before she had even thought about it. Then a worrying question popped into her head. How do you make friends with someone when you can't talk to each other?\n\nAt recess, Sophie tried. \"Do you like handball?\" she asked slowly. Linh smiled politely and shook her head. Sophie wasn't sure whether that meant no, or that Linh didn't understand. They sat on the bench in silence. Sophie felt her face go warm. This was much harder than she had expected.\n\nAfter lunch it was art. Ms Rossi handed out paper and pencils, and Linh's whole face changed. She bent over her page and began to draw. Within minutes, a cat appeared, curled up on a windowsill with its tail wrapped around its paws. Every whisker looked real.\n\n\"Wow,\" breathed Sophie. Then she had an idea. She drew a quick, wobbly dog next to Linh's cat and pointed at herself. \"My dog. Biscuit.\"\n\nLinh giggled. She pointed at the cat. \"My cat. Lucky.\" Then she drew a tiny dog chasing the cat up a tree, and both girls burst out laughing.\n\nFor the rest of the week, the two girls talked with pencils. Sophie drew her family, her bedroom and her favourite food, which was spaghetti. Linh drew her grandmother's house, a river busy with boats, and a bowl of noodles with steam curling up from it. Each time, they taught each other the words. Sophie learnt to say \"cảm ơn\", which means thank you. Linh learnt \"spaghetti\", \"whiskers\" and \"silly\".\n\nBy Friday, Linh was using new English words every day. But the girls kept a notebook between them anyway, full of drawings and words in two languages. They called it their dictionary, and Sophie thought it was the best book she had ever read."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where had Linh just come from?",
+      "choices": [
+        "Vietnam",
+        "Italy",
+        "another school in town",
+        "the art room"
+      ],
+      "answer": 0,
+      "explanation": "The first paragraph says Linh \"had just arrived from Vietnam\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Linh feel when she stood at the front of the class?",
+      "choices": [
+        "excited and bossy",
+        "nervous and shy",
+        "angry and upset",
+        "bored and sleepy"
+      ],
+      "answer": 1,
+      "explanation": "She \"held the straps of her backpack tightly and stared at the floor\". These are signs of feeling nervous and shy."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "At recess, \"Sophie felt her face go warm.\" This shows that Sophie felt",
+      "choices": [
+        "sick from the sun.",
+        "proud of herself.",
+        "awkward because talking to Linh was hard.",
+        "angry with Linh."
+      ],
+      "answer": 2,
+      "explanation": "The next sentence says \"This was much harder than she had expected.\" Sophie felt awkward and a bit embarrassed."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Linh's whole face changed\" when the paper and pencils came out. What does this tell you?",
+      "choices": [
+        "Linh was tired of school.",
+        "Linh did not like art.",
+        "Linh wanted to go home.",
+        "Linh was happy, because she loved drawing."
+      ],
+      "answer": 3,
+      "explanation": "Right after this, Linh \"bent over her page and began to draw\" a beautiful cat. Art was something she loved."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does the author mean by \"the two girls talked with pencils\"?",
+      "choices": [
+        "They wrote long letters to each other.",
+        "They shared ideas by drawing pictures.",
+        "They tapped their pencils to make a code.",
+        "They were not allowed to talk in class."
+      ],
+      "answer": 1,
+      "explanation": "The girls drew their families, homes and food to show each other things, and then learnt the words."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things did **Linh** draw? Choose **three**.",
+      "choices": [
+        "her grandmother's house",
+        "a plate of spaghetti",
+        "a river busy with boats",
+        "her bedroom",
+        "a bowl of noodles"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Linh drew \"her grandmother's house, a river busy with boats, and a bowl of noodles\". Sophie drew her bedroom and spaghetti."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does \"cảm ơn\" mean?",
+      "choices": [
+        "hello",
+        "my cat",
+        "good night",
+        "thank you"
+      ],
+      "answer": 3,
+      "explanation": "The text says Sophie learnt to say \"cảm ơn\", \"which means thank you\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of this story?",
+      "choices": [
+        "Friends can find ways to understand each other, even without the same language.",
+        "Drawing is more important than learning English.",
+        "Cats and dogs can never be friends.",
+        "It is best to play handball at recess."
+      ],
+      "answer": 0,
+      "explanation": "Sophie and Linh could not talk at first, but they became friends by drawing and teaching each other words."
+    }
+  ]
+}

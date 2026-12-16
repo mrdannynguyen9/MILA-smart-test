@@ -1,0 +1,148 @@
+{
+  "id": "rd045",
+  "programId": "daily-learning",
+  "order": 1045,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Marie Curie: A Scientist Who Never Gave Up",
+  "blurb": "Meet the scientist who won two Nobel Prizes and whose notebooks are still radioactive today.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Marie Curie: A Scientist Who Never Gave Up",
+      "kind": "Biography",
+      "body": "More than one hundred years ago, a scientist named Marie Curie made discoveries that changed the world. She did it at a time when very few women were allowed to become scientists at all.\n\n**Growing up in Poland**\n\nMarie was born in Warsaw, Poland, in 1867. Her name then was Maria Skłodowska. She was the youngest of five children, and she loved learning. Her father taught maths and science, and he showed his children how scientific equipment worked. Maria finished school at the top of her class, but there was a problem. The university in Warsaw did not accept women.\n\n**Off to Paris**\n\nMaria did not give up. She worked as a teacher for several years and saved her money. In 1891, she moved to Paris, in France, to study at a famous university there. She called herself Marie, the French form of her name. She was often cold and hungry, but she studied so hard that she came first in her class.\n\nIn Paris she met another scientist, Pierre Curie. They married in 1895 and worked side by side in an old, draughty shed that they used as a laboratory.\n\n**Amazing discoveries**\n\nMarie and Pierre discovered two new elements. Elements are the basic materials that everything is made of. Marie named the first one polonium, after her home country, Poland. The second was radium, which glowed in the dark. Marie made up a new word for the invisible energy these materials gave off: radioactivity.\n\nIn 1903, Marie and Pierre, along with another scientist, were awarded a Nobel Prize, one of the most important prizes in the world. Marie was the first woman ever to win one. Sadly, Pierre died in an accident in 1906. Marie kept working, and in 1911 she won a second Nobel Prize. She is still the only person to win Nobel Prizes in two different sciences.\n\n**Helping in the war**\n\nDuring World War One, Marie helped to set up vans with X-ray machines inside them. Doctors near the battlefields used them to see broken bones and find pieces of metal in wounded soldiers.\n\n**Remembering Marie**\n\nBack then, nobody knew that radioactivity could make people very sick. Marie died in 1934, after years of working with it. Today, doctors and scientists still use her discoveries. Her notebooks are kept in special boxes, because they are still slightly radioactive!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where was Marie Curie born?",
+      "choices": [
+        "Paris, France",
+        "Warsaw, Poland",
+        "London, England",
+        "Melbourne, Australia"
+      ],
+      "answer": 1,
+      "explanation": "The text says, \"Marie was born in Warsaw, Poland, in 1867.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Maria have to leave Poland to go to university?",
+      "choices": [
+        "She did not like the cold weather.",
+        "Her father wanted her to be a teacher.",
+        "She wanted to meet Pierre Curie.",
+        "The university in Warsaw did not accept women."
+      ],
+      "answer": 3,
+      "explanation": "Maria finished school at the top of her class, \"but there was a problem. The university in Warsaw did not accept women.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Marie and Pierre worked in a **draughty** shed. What was the shed like?",
+      "choices": [
+        "Cold air blew in through gaps.",
+        "It was full of drawings.",
+        "It was warm and cosy.",
+        "It was brand new."
+      ],
+      "answer": 0,
+      "explanation": "A draughty room lets in cold air through gaps. The shed was old, so it was probably cold inside."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Marie's life in order.",
+      "items": [
+        "Maria was born in Warsaw.",
+        "Maria moved to Paris to study.",
+        "Marie married Pierre Curie.",
+        "Marie won her first Nobel Prize.",
+        "Marie won her second Nobel Prize.",
+        "Marie helped set up X-ray vans in the war."
+      ],
+      "explanation": "She was born in 1867, moved to Paris in 1891, married in 1895, won Nobel Prizes in 1903 and 1911, and helped in World War One after that."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did **polonium** get its name?",
+      "choices": [
+        "It was named after Pierre.",
+        "It was named after the North Pole.",
+        "Marie named it after her home country, Poland.",
+        "It glowed like a polished stone."
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"Marie named the first one polonium, after her home country, Poland.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Which detail best shows that Marie was **determined**?",
+      "choices": [
+        "She had four older brothers and sisters.",
+        "She worked and saved for years so she could study.",
+        "She changed her name to Marie.",
+        "Her notebooks are kept in special boxes."
+      ],
+      "answer": 1,
+      "explanation": "Even though she could not go to university at home, she \"did not give up\". She worked and saved for years to make her dream happen."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does this biography have headings like **Off to Paris** and **Helping in the war**?",
+      "choices": [
+        "to show which parts are made up",
+        "to list the scientists she worked with",
+        "to tell the reader which words to learn",
+        "to split her life into parts so information is easy to find"
+      ],
+      "answer": 3,
+      "explanation": "Each heading tells the reader what that part of her life is about, in time order."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell about the life and work of a real scientist",
+        "to explain how to do a science experiment",
+        "to persuade readers to visit Paris",
+        "to tell a made-up story about a shed"
+      ],
+      "answer": 0,
+      "explanation": "A biography tells the true story of a real person's life. This one describes Marie Curie's life and discoveries."
+    }
+  ]
+}

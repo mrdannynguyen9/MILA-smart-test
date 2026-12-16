@@ -1,6 +1,6 @@
 # Plan: two tiles, "Daily Test" and "Daily Learning"
 
-Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Term 1 written and reviewed: Reading (40 texts), Maths Skill of the Day (40), Problem of the Day (40), Spelling (8 lists). Next: Term 2. Decisions are recorded in section 9.
+Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Terms 1 and 2 written and reviewed (2026-12-16): Reading (80 texts), Maths Skill of the Day (80), Problem of the Day (80), Spelling (16 lists), Quick Write prompts (80). Next: Term 3. Decisions are recorded in section 9.
 
 ---
 
@@ -172,9 +172,92 @@ words and homophones).
 | sp007 | Plurals: -s, -es, y → ies | VC2E3LY04 |
 | sp008 | Homophones (there/their, to/two/too, hear/here …) | VC2E3LY06 |
 
-Term 2 onwards (later blocks): fractions (N03), metric units and measuring (M01, M02), angles (M05),
-objects and shapes (SP01), maps (SP02), statistical investigations (ST03), chance (P01, P02), and
-more practice of Term 1 skills.
+### Year 3, Term 2: Maths Skill of the Day (sk041–sk080)
+
+Codes and wording checked on the VCAA site (f10.vcaa.vic.edu.au, Level 3 Mathematics, 2026-12-16). VC2M3N03 lists the
+unit fractions **1/2, 1/3, 1/4, 1/5 and 1/10** (and their multiples; combine same-denominator fractions to make a whole).
+VC2M3M01: which metric units measure everyday items, and estimating. VC2M3M02: measure and compare length, mass and
+capacity with metric units and instruments with labelled markings. VC2M3M05: angles as turns, right angle as reference.
+VC2M3SP01: make, compare and classify objects by key features. VC2M3SP02: 2D representations (maps, plans) of familiar
+places, locating landmarks. VC2M3ST03: guided statistical investigations. VC2M3P01: certain / likely / unlikely /
+impossible. VC2M3P02: repeated chance experiments and variation. (Perimeter is not in Level 3; not taught here.)
+
+| Day | Skill | Skill key | Codes |
+|---|---|---|---|
+| 41 | Equal parts and halves | y3.fractions | VC2M3N03 |
+| 42 | Quarters (halving a half) | y3.fractions | VC2M3N03 |
+| 43 | Thirds and fifths | y3.fractions | VC2M3N03 |
+| 44 | Tenths | y3.fractions | VC2M3N03 |
+| 45 | More than one part: 2/3, 3/4, 4/5, 7/10 | y3.fractions | VC2M3N03 |
+| 46 | Fractions of a group (1/4 of 12, 2/5 of 10) | y3.fractions | VC2M3N03, VC2M3N05 |
+| 47 | Fractions on a number line | y3.fractions | VC2M3N03 |
+| 48 | Making a whole (1/3 + 2/3 = 1) and comparing unit fractions | y3.fractions | VC2M3N03 |
+| 49 | Which unit? cm, m, km, g, kg, mL, L | y3.measure | VC2M3M01 |
+| 50 | Measuring length with a ruler (cm) | y3.measure | VC2M3M02 |
+| 51 | Metres and centimetres (1 m = 100 cm); comparing lengths | y3.measure | VC2M3M02 |
+| 52 | Estimating length using known lengths | y3.measure | VC2M3M01 |
+| 53 | Mass: grams and kilograms, reading scales | y3.measure | VC2M3M02 |
+| 54 | Capacity: millilitres and litres, reading jugs | y3.measure | VC2M3M02 |
+| 55 | Reading scales with labelled markings (steps of 2, 5, 10, 50, 100) | y3.measure | VC2M3M02 |
+| 56 | Comparing and ordering by length, mass and capacity | y3.measure | VC2M3M02 |
+| 57 | Measurement word problems | y3.measure | VC2M3M02, VC2M3N08 |
+| 58 | Estimating mass and capacity using benchmarks (1 kg, 1 L) | y3.measure | VC2M3M01 |
+| 59 | Turns: quarter, half, three-quarter and full; clockwise and anticlockwise | y3.angles | VC2M3M05 |
+| 60 | Right angles in shapes and around us | y3.angles | VC2M3M05 |
+| 61 | Angles smaller or bigger than a right angle | y3.angles | VC2M3M05 |
+| 62 | 3D objects: faces, edges and corners (vertices) | y3.objects | VC2M3SP01 |
+| 63 | Prisms, pyramids, cylinders, cones and spheres: sorting by features | y3.objects | VC2M3SP01 |
+| 64 | Why objects suit their uses (roll, stack, slide); views from the top, front and side | y3.objects | VC2M3SP01 |
+| 65 | Maps with a grid (B3) | y3.maps | VC2M3SP02 |
+| 66 | Following directions and describing where things are (left, right, between, next to) | y3.maps | VC2M3SP02 |
+| 67 | Plans from above (bird's-eye view) and map keys | y3.maps | VC2M3SP02 |
+| 68 | Asking a question and collecting data (surveys, categories) | y3.data | VC2M3ST01, VC2M3ST03 |
+| 69 | Showing the same data different ways (table, tally, picture graph, column graph) | y3.data | VC2M3ST02 |
+| 70 | Investigations: what does the data tell us? | y3.data | VC2M3ST03 |
+| 71 | Certain, likely, unlikely, impossible | y3.chance | VC2M3P01 |
+| 72 | Possible outcomes: coins, dice and spinners | y3.chance | VC2M3P01 |
+| 73 | Chance experiments: recording results, why results vary | y3.chance | VC2M3P02 |
+| 74 | Times facts for 3, 4, 5 and 10 mixed, with division facts | y3.multiply | VC2M3A03 |
+| 75 | Multiplying 2-digit by 1-digit numbers (bigger numbers) | y3.multiply | VC2M3N05 |
+| 76 | Sharing with some left over | y3.divide | VC2M3N05 |
+| 77 | Numbers beyond 10 000 (5-digit numbers) | y3.place-value | VC2M3N02 |
+| 78 | Choosing a strategy: mental or written adding and subtracting | y3.mental-add-sub | VC2M3N04, VC2M3A02 |
+| 79 | Money: adding amounts and change from $20 and $50 | y3.money | VC2M3N07, VC2M3N08 |
+| 80 | Term 2 review: multi-step word problems | y3.word-problems | VC2M3N08 |
+
+### Year 3, Term 2: Reading (rd041–rd080)
+
+Same format and 5-day cycle as Term 1 (rd041 = story). Texts a little longer (about 280–420 words) and with
+slightly richer vocabulary; topics new (never the same topic as a Term 1 text), spread widely (no topic area
+more than a few times in the block). Same codes.
+
+### Year 3, Term 2: Problem of the Day (pd041–pd080)
+
+Same rules as Term 1: day N uses maths from Skill of the Day 1…N (so fractions from day 41, measuring from
+49, angles from 59, objects and maps from 62, data and chance from 68), mixed with earlier skills.
+
+### Year 3, Term 2: Spelling (sp009–sp016)
+
+| List | Pattern | Codes |
+|---|---|---|
+| sp009 | The oo sound: oo, ew, ue, u_e | VC2E3LY05 |
+| sp010 | ou / ow (cloud, cow) and oi / oy (coin, boy) | VC2E3LY05 |
+| sp011 | Soft c and soft g (city, face, giant, bridge) | VC2E3LY05 |
+| sp012 | Silent letters: kn, wr, mb | VC2E3LY05 |
+| sp013 | Compound words | VC2E3LY04, VC2E3LY03 |
+| sp014 | Adding -er and -est (taller, biggest, happiest) | VC2E3LY04 |
+| sp015 | Prefixes un- and re- | VC2E3LY04 |
+| sp016 | More homophones and tricky high-frequency words | VC2E3LY06 |
+
+(VC2E3LY03: multisyllabic words; VC2E3LY04: base words, prefixes and suffixes; checked 2026-12-16.)
+
+### Quick Write prompts
+
+Prompts 41–80 added for Term 2 (one a day in order, repeating after the end), so prompts don't repeat within
+the first two terms.
+
+Later blocks (Terms 3–4): more practice of all skills, harder fractions, measurement and time, and NAPLAN-style
+mixed reviews.
 
 ---
 

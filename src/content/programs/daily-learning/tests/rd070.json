@@ -1,0 +1,148 @@
+{
+  "id": "rd070",
+  "programId": "daily-learning",
+  "order": 1070,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Howard Florey: The Medicine Maker",
+  "blurb": "Meet the scientist from Adelaide who helped turn a mould into a life-saving medicine.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Howard Florey: The Medicine Maker",
+      "kind": "Biography",
+      "body": "Today, if you have a bad infection, a doctor can give you medicine to help you get better. But less than a hundred years ago, even a small cut could become infected and make someone very sick. An Australian scientist named Howard Florey helped to change that.\n\n**Growing up in Adelaide**\n\nHoward Florey was born in Adelaide, South Australia, in 1898. He was a curious boy who loved science. He studied medicine at the University of Adelaide, and then he won a scholarship to study at Oxford University in England.\n\n**A mould that kills germs**\n\nIn 1928, a Scottish scientist named Alexander Fleming noticed something strange in his laboratory in London. A mould had grown on a dish of bacteria, and the bacteria around the mould had died. The mould made a substance that Fleming called penicillin. But Fleming could not make enough of it to use as a medicine.\n\n**Turning mould into medicine**\n\nAbout ten years later, Florey was leading a team of scientists at Oxford. They decided to find out whether penicillin could really fight infections. Growing the mould was slow and difficult work, and the team had to grow it in lots of containers. In 1940, they gave penicillin to mice with a dangerous infection, and the mice got better. Soon afterwards, they tried it on sick people, and it worked.\n\n**Saving lives**\n\nDuring World War II, factories began making penicillin in huge amounts. It saved the lives of many injured soldiers. Penicillin was one of the first antibiotics, which are medicines that kill bacteria. Since then, antibiotics have saved millions of lives around the world.\n\n**Honours**\n\nIn 1945, Florey, Fleming and Ernst Chain, a member of the Oxford team, shared the Nobel Prize in Medicine, one of the most famous science prizes in the world. Howard Florey died in 1968. Later, his face appeared on the Australian 50-dollar note. It was a way for Australians to remember the boy from Adelaide whose work helped to save millions of lives."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where was Howard Florey born?",
+      "choices": [
+        "London",
+        "Oxford",
+        "Melbourne",
+        "Adelaide"
+      ],
+      "answer": 3,
+      "explanation": "The section \"Growing up in Adelaide\" says he \"was born in Adelaide, South Australia, in 1898\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who first noticed that a mould could kill bacteria?",
+      "choices": [
+        "Alexander Fleming",
+        "Howard Florey",
+        "Ernst Chain",
+        "a doctor in Adelaide"
+      ],
+      "answer": 0,
+      "explanation": "In 1928, Alexander Fleming noticed that \"the bacteria around the mould had died\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What are **antibiotics**?",
+      "choices": [
+        "moulds that grow on bread",
+        "medicines that kill bacteria",
+        "machines used in laboratories",
+        "prizes for scientists"
+      ],
+      "answer": 1,
+      "explanation": "The text explains that antibiotics \"are medicines that kill bacteria\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Howard Florey was born in Adelaide.",
+        "Alexander Fleming noticed the mould in his laboratory.",
+        "Florey's team gave penicillin to mice.",
+        "Florey, Fleming and Chain shared the Nobel Prize.",
+        "Florey's face was printed on the 50-dollar note."
+      ],
+      "explanation": "The biography goes in time order: 1898, 1928, 1940, 1945, and then after Florey died in 1968."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Fleming had already found penicillin. Why was Florey's work so important?",
+      "choices": [
+        "Florey gave penicillin its name.",
+        "Florey grew the first mould in the world.",
+        "Florey's team showed that penicillin could be made into a medicine that worked.",
+        "Florey built the factories in World War II."
+      ],
+      "answer": 2,
+      "explanation": "Fleming \"could not make enough of it to use as a medicine\". Florey's team grew enough and showed it cured mice and then people."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How do the headings help the reader?",
+      "choices": [
+        "They show which parts are made up.",
+        "They divide Florey's life into parts so the reader can find information.",
+        "They list the words to learn.",
+        "They tell the reader which part is the funniest."
+      ],
+      "answer": 1,
+      "explanation": "Each heading names one part of the story, like \"Growing up in Adelaide\" or \"Saving lives\", so it is easy to find information."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Growing the mould was slow and difficult work.\" What does this tell you about Florey's team?",
+      "choices": [
+        "They gave up quickly.",
+        "They found the work easy.",
+        "They only worked for one day.",
+        "They kept working hard even when it was difficult."
+      ],
+      "answer": 3,
+      "explanation": "The team grew the mould in lots of containers and kept going until penicillin worked. They did not give up."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin by saying that even a small cut could once make someone very sick?",
+      "choices": [
+        "to show how important Florey's work was",
+        "to warn readers not to play outside",
+        "to explain how to clean a cut",
+        "to describe Florey's childhood"
+      ],
+      "answer": 0,
+      "explanation": "Showing how dangerous infections used to be helps the reader understand why penicillin was such a big change."
+    }
+  ]
+}

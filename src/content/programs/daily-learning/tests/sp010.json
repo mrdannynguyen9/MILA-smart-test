@@ -1,0 +1,149 @@
+{
+  "id": "sp010",
+  "programId": "daily-learning",
+  "order": 3010,
+  "section": "spelling",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY05"
+  ],
+  "title": "ou, ow, oi and oy",
+  "blurb": "Two sounds with two spellings each, like in cloud, cow, coin and boy.",
+  "timeLimitMin": 10,
+  "lesson": [
+    {
+      "title": "ou and ow",
+      "body": "The sound in **cow** is spelt two ways:\n- **ou** in the middle of a word (h**ou**se, c**ou**nt)\n- **ow** at the end of a word (c**ow**) and in some words that end in n (t**ow**n, br**ow**n)\n\nSay **ow!** as if you hurt your finger: that is the sound.",
+      "image": "<svg viewBox='0 0 270 156' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='136' rx='10' fill='#fff' stroke='#5B8DEF' stroke-width='2'/><rect x='10' y='10' width='120' height='36' rx='10' fill='#5B8DEF'/><text x='70.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>ou</text><text x='70.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>house</text><text x='70.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>count</text><text x='70.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>south</text><rect x='140' y='10' width='120' height='136' rx='10' fill='#fff' stroke='#3DB36B' stroke-width='2'/><rect x='140' y='10' width='120' height='36' rx='10' fill='#3DB36B'/><text x='200.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>ow</text><text x='200.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>town</text><text x='200.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>brown</text></svg>"
+    },
+    {
+      "title": "oi and oy",
+      "body": "The sound in **boy** is spelt two ways:\n- **oi** in the middle of a word (c**oi**n, p**oi**nt)\n- **oy** at the end of a word (t**oy**, enj**oy**)\n\nTip: at the very end of a word it is nearly always **oy**.",
+      "image": "<svg viewBox='0 0 270 156' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='136' rx='10' fill='#fff' stroke='#5B8DEF' stroke-width='2'/><rect x='10' y='10' width='120' height='36' rx='10' fill='#5B8DEF'/><text x='70.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>oi</text><text x='70.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>coin</text><text x='70.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>point</text><text x='70.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>soil</text><rect x='140' y='10' width='120' height='136' rx='10' fill='#fff' stroke='#3DB36B' stroke-width='2'/><rect x='140' y='10' width='120' height='36' rx='10' fill='#3DB36B'/><text x='200.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>oy</text><text x='200.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>toy</text><text x='200.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>enjoy</text></svg>"
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "house",
+      "sentence": "Our house has a big lemon tree out the back.",
+      "answer": [
+        "house"
+      ],
+      "explanation": "House has **ou** in the middle: h-**ou**-se."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "count",
+      "sentence": "Can you count all the ducks on the pond?",
+      "answer": [
+        "count"
+      ],
+      "explanation": "Count has **ou** in the middle, like house."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "south",
+      "sentence": "In winter, the cold wind blows from the south.",
+      "answer": [
+        "south"
+      ],
+      "explanation": "South has **ou** in the middle: s-**ou**-th."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "town",
+      "sentence": "We drove into town to buy new school shoes.",
+      "answer": [
+        "town"
+      ],
+      "explanation": "Town has **ow** before the n, like brown."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "brown",
+      "sentence": "The brown dog dug a hole in the sand.",
+      "answer": [
+        "brown"
+      ],
+      "explanation": "Brown has **ow** before the n: br-**ow**-n."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "coin",
+      "sentence": "I found a gold coin under the couch.",
+      "answer": [
+        "coin"
+      ],
+      "explanation": "Coin has **oi** in the middle: c-**oi**-n."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "point",
+      "sentence": "Please point to the map of Australia.",
+      "answer": [
+        "point"
+      ],
+      "explanation": "Point has **oi** in the middle, like coin."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "soil",
+      "sentence": "Grandpa planted the tomato seeds in rich soil.",
+      "answer": [
+        "soil"
+      ],
+      "explanation": "Soil has **oi** in the middle: s-**oi**-l."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "toy",
+      "sentence": "The baby threw her toy out of the pram.",
+      "answer": [
+        "toy"
+      ],
+      "explanation": "Toy ends with **oy**: this sound at the end is spelt oy."
+    },
+    {
+      "id": "q10",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "enjoy",
+      "sentence": "I really enjoy reading in bed at night.",
+      "answer": [
+        "enjoy"
+      ],
+      "explanation": "Enjoy ends with **oy**, like toy: en-j-**oy**."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "rd056",
+  "programId": "daily-learning",
+  "order": 1056,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Pumpkin Bigger Than Me",
+  "blurb": "Mateo grows a giant pumpkin from one tiny seed.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Pumpkin Bigger Than Me",
+      "kind": "Story",
+      "body": "In spring, Nonno gave Mateo a single flat, cream-coloured seed and a promise. \"Look after this,\" he said, \"and by autumn you will have a pumpkin bigger than you.\"\n\nMateo laughed. The seed was smaller than his thumbnail.\n\nHe planted it in the sunniest corner of Nonno's vegetable patch, in a mound of soil mixed with compost. Every afternoon after school, he watered it. After a week, two round leaves poked out of the dirt. After a month, the vine had crawled across the path. By the middle of summer, it had taken over half the garden and was trying to climb the fence.\n\nOne small yellow flower turned into a tiny green pumpkin, no bigger than a tennis ball. More little pumpkins appeared along the vine, but Nonno showed Mateo how to pick them off. \"That way, the plant puts all its energy into just one,\" he explained.\n\nThe pumpkin grew and grew. Mateo measured it every Saturday with Nonno's old tape measure and wrote the numbers on the shed wall in chalk. When the summer sun was fierce, he built it a shade out of an old beach umbrella. When it rained hard, he worried it would split. When possums came sniffing around at night, he hung up a wind chime made of old spoons to scare them away.\n\nBy March, the pumpkin was as wide as a wheelbarrow and the colour of a sunset. It was far too heavy to lift. It took Mateo, Nonno, Mum and two neighbours to roll it onto an old piece of carpet and heave it up a plank onto the back of the ute.\n\nAt the agricultural show, the pumpkins were lined up in a long row. Some were bigger than Mateo's. One was so huge that it had to be lifted in with a forklift. Mateo's heart sank.\n\nThe judge walked slowly along the row, measuring and weighing each pumpkin with a serious face. Then she stopped and pinned a ribbon on Mateo's pumpkin. It wasn't first prize. It was a green ribbon that said Best Pumpkin Grown by a Junior.\n\nMateo couldn't stop smiling. \"It is bigger than me,\" he said. \"Well, almost.\"\n\nNonno squeezed his shoulder. \"Next spring,\" he said with a wink, \"I'll give you two seeds.\"\n\nThat week, Mum made pumpkin soup, pumpkin scones and roast pumpkin. There was still enough left over to share with the whole street."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Nonno give Mateo in spring?",
+      "choices": [
+        "a tape measure",
+        "a single pumpkin seed",
+        "a tiny green pumpkin",
+        "a beach umbrella"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says, \"Nonno gave Mateo a single flat, cream-coloured seed and a promise.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mateo laugh at Nonno's promise?",
+      "choices": [
+        "He did not like pumpkin.",
+        "Nonno told a joke.",
+        "He already had a big pumpkin.",
+        "It was hard to believe such a tiny seed could grow so big."
+      ],
+      "answer": 3,
+      "explanation": "Straight after he laughs, the story says, \"The seed was smaller than his thumbnail.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The summer sun was **fierce**. What does this mean?",
+      "choices": [
+        "very strong and hot",
+        "hidden behind clouds",
+        "setting early",
+        "cool and gentle"
+      ],
+      "answer": 0,
+      "explanation": "Fierce means strong and wild. The sun was so hot that Mateo built the pumpkin a shade."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Nonno pick off the other little pumpkins?",
+      "choices": [
+        "They were going rotten.",
+        "The possums wanted them.",
+        "So the plant would put all its energy into one pumpkin.",
+        "So Mum could make soup."
+      ],
+      "answer": 2,
+      "explanation": "Nonno explained, \"That way, the plant puts all its energy into just one.\""
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mateo planted the seed in a mound of soil.",
+        "Two round leaves poked out of the dirt.",
+        "Nonno showed Mateo how to pick off the other pumpkins.",
+        "Five people rolled the pumpkin onto the ute.",
+        "The judge pinned a ribbon on Mateo's pumpkin."
+      ],
+      "explanation": "The seed was planted, sprouted after a week, the extra pumpkins were picked off as it grew, it was loaded onto the ute in March, and then it was judged at the show."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "At the show, \"Mateo's heart sank.\" How did he feel?",
+      "choices": [
+        "excited",
+        "sleepy",
+        "disappointed and worried",
+        "angry with the judge"
+      ],
+      "answer": 2,
+      "explanation": "He saw that other pumpkins were bigger than his. When your heart sinks, you suddenly feel let down."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** things did Mateo do to protect his pumpkin?",
+      "choices": [
+        "built a shade out of a beach umbrella",
+        "covered it with a blanket at night",
+        "hung up a wind chime made of spoons",
+        "put a fence around it",
+        "painted it orange"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "He built a shade from \"an old beach umbrella\" for the hot sun and hung up \"a wind chime made of old spoons\" to scare away possums."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Nonno says with a wink, \"I'll give you two seeds.\" What does he mean?",
+      "choices": [
+        "He has run out of seeds.",
+        "He is cross that Mateo did not win first prize.",
+        "He wants the pumpkin back.",
+        "He is proud of Mateo and is joking that he can grow even more next time."
+      ],
+      "answer": 3,
+      "explanation": "A wink shows Nonno is being playful. He squeezes Mateo's shoulder because he is proud, and jokes that next time Mateo can grow two giant pumpkins."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "rd051",
+  "programId": "daily-learning",
+  "order": 1051,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Ten Points for a Camel",
+  "blurb": "Priya thinks there is nothing to see on the Nullarbor, until she starts a game.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ten Points for a Camel",
+      "kind": "Story",
+      "body": "Priya had been staring out of the car window for so long that her eyes felt dry.\n\n\"There's nothing out there,\" she groaned. \"Not one single tree.\"\n\n\"That's what Nullarbor means,\" said Dad from the driver's seat. \"No trees.\"\n\nThe family was driving from Adelaide to Perth to visit Priya's cousins, and today they were crossing the Nullarbor Plain. On both sides of the road, flat red-brown earth and low grey bushes stretched all the way to the sky.\n\nNear lunchtime, they passed a yellow road sign with a picture of a camel on it. Priya's little brother Arjun pressed his nose to the window. \"Camels? Real ones?\"\n\n\"Keep your eyes open and you might see one,\" said Mum.\n\nPriya decided to turn the long drive into a game. On the back of the map, she wrote a list: road trains, eagles, emus and camels. Each spot was worth one point, except camels. Camels were worth ten, because Mum said they were so hard to find.\n\nThe road trains came first. They were huge trucks pulling two or even three long trailers, and they rumbled past so closely that the car wobbled. Arjun counted seven. Then Mum spotted a wedge-tailed eagle circling high above the road. Priya spotted two emus trotting beside a fence, their feathers bouncing like old feather dusters.\n\nBut nobody saw a camel.\n\nIn the afternoon, they stopped at a lookout. The land ended suddenly in tall cliffs, and far below, the Southern Ocean crashed against the rocks. The water was a deep, dark blue. Priya held tight to the railing. It felt like standing at the edge of the world.\n\nAt the border between South Australia and Western Australia, a man in a uniform stopped their car. \"Any fruit or vegetables?\" he asked. Mum sheepishly handed over two apples and a bag of carrots she had forgotten about. \"We keep them out to protect the farms in WA from pests and diseases,\" the man explained.\n\nAs the sun went down, everyone was tired and quiet. Then Arjun shrieked so loudly that Mum spilled her water.\n\nBeside the road, against the orange sky, a tall shape was plodding along on long, knobbly legs. One hump. A camel.\n\n\"Ten points!\" yelled Priya and Arjun together.\n\nPriya looked back at the wide plain glowing in the sunset. Maybe, she thought, there was something out there after all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the word **Nullarbor** mean, according to Dad?",
+      "choices": [
+        "red earth",
+        "long road",
+        "no trees",
+        "big cliffs"
+      ],
+      "answer": 2,
+      "explanation": "Dad says, \"That's what Nullarbor means. No trees.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why was the family driving across the Nullarbor?",
+      "choices": [
+        "to visit Priya's cousins in Perth",
+        "to look for camels",
+        "to go to a farm",
+        "to see the Southern Ocean"
+      ],
+      "answer": 0,
+      "explanation": "The story says, \"The family was driving from Adelaide to Perth to visit Priya's cousins.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Priya turn the drive into a game?",
+      "choices": [
+        "She wanted to win a prize from Mum.",
+        "She was bored with the long, empty drive.",
+        "Her teacher asked her to count animals.",
+        "She was scared of the road trains."
+      ],
+      "answer": 1,
+      "explanation": "At the start Priya groans that \"There's nothing out there\". The game gave her something to look for."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The emus' feathers were \"bouncing like old feather dusters\". What picture does this give you?",
+      "choices": [
+        "The emus were very clean.",
+        "The emus were cleaning the fence.",
+        "The feathers were loose and shaggy and jiggled as they ran.",
+        "The emus were flying."
+      ],
+      "answer": 2,
+      "explanation": "A feather duster is a bunch of loose feathers on a stick. The emus' shaggy feathers jiggled up and down the same way as they trotted."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Mum **sheepishly** handed over the apples and carrots. How did she feel?",
+      "choices": [
+        "angry",
+        "sleepy",
+        "proud",
+        "a little embarrassed"
+      ],
+      "answer": 3,
+      "explanation": "Mum had forgotten about the food. Doing something sheepishly means doing it in an embarrassed way, because you have made a small mistake."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The family passed a road sign with a camel on it.",
+        "Priya wrote a list for her game.",
+        "The family stopped at a lookout over the cliffs.",
+        "A man at the border took the fruit and vegetables.",
+        "Arjun spotted a camel."
+      ],
+      "explanation": "The sign came near lunchtime, then Priya made her game, they stopped at the lookout in the afternoon, crossed the border, and saw the camel at sunset."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did the man at the border take the fruit and vegetables?",
+      "choices": [
+        "He wanted to eat them.",
+        "They had gone bad.",
+        "Fruit is not allowed in cars.",
+        "To protect the farms in WA from pests and diseases."
+      ],
+      "answer": 3,
+      "explanation": "The man explained, \"We keep them out to protect the farms in WA from pests and diseases.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "At the end, Priya thinks \"there was something out there after all\". How has she changed?",
+      "choices": [
+        "She now sees that the Nullarbor is interesting, not empty.",
+        "She wants to go home straight away.",
+        "She has decided she does not like camels.",
+        "She is still sure there is nothing to see."
+      ],
+      "answer": 0,
+      "explanation": "At the start Priya said there was \"nothing out there\". After the road trains, eagle, emus, cliffs and camel, she changes her mind."
+    }
+  ]
+}

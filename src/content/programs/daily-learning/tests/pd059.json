@@ -1,0 +1,48 @@
+{
+  "id": "pd059",
+  "programId": "daily-learning",
+  "order": 2059,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Turn Around",
+  "blurb": "Follow turns and count quarter turns of a clock hand.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "The robot is facing the **door**. It makes a **quarter turn clockwise**, then a **half turn**, then a **quarter turn anticlockwise**. What is it facing now?",
+      "image": "<svg viewBox='0 0 380 320' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='40' width='240' height='240' fill='#FAF7F0' stroke='#555' stroke-width='3'/><rect x='130' y='34' width='60' height='12' fill='#8B5A2B'/><text x='160' y='26' font-size='16' text-anchor='middle' fill='#333'>door</text><rect x='274' y='130' width='12' height='60' fill='#9FD3F5' stroke='#36618E'/><text x='292' y='165' font-size='16' text-anchor='start' fill='#333'>window</text><rect x='120' y='262' width='80' height='16' fill='#B5651D'/><text x='160' y='304' font-size='16' text-anchor='middle' fill='#333'>bookcase</text><rect x='44' y='120' width='40' height='80' rx='4' fill='#F4B6C2' stroke='#A35D6A'/><text x='34' y='165' font-size='16' text-anchor='end' fill='#333'>bed</text><circle cx='160' cy='170' r='22' fill='#B0BEC5' stroke='#455A64' stroke-width='2'/><circle cx='152' cy='164' r='3' fill='#222'/><circle cx='168' cy='164' r='3' fill='#222'/><polygon points='160,112 150,132 170,132' fill='#D32F2F'/><line x1='160' y1='132' x2='160' y2='148' stroke='#D32F2F' stroke-width='4'/></svg>",
+      "choices": [
+        "the door",
+        "the window",
+        "the bookcase",
+        "the bed"
+      ],
+      "answer": 2,
+      "hint": "Do one turn at a time. Clockwise goes the way clock hands go.",
+      "explanation": "1. A quarter turn clockwise from the door: the **window**.\n2. A half turn from the window: the **bed**.\n3. A quarter turn anticlockwise from the bed: the **bookcase**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The minute hand of a clock makes a **full turn** every hour. School starts at **9:00** and lunch starts at **12:30**. How many **quarter turns** does the minute hand make from 9:00 to 12:30?",
+      "inputMode": "numeric",
+      "suffix": "quarter turns",
+      "answer": [
+        "14"
+      ],
+      "hint": "How many minutes does one quarter turn of the minute hand take?",
+      "explanation": "1. A full turn is 60 minutes, so a quarter turn is **15 minutes**, and 1 hour is **4 quarter turns**.\n2. 9:00 to 12:00 is 3 hours: 3 × 4 = **12 quarter turns**.\n3. 12:00 to 12:30 is 2 more quarter turns: 12 + 2 = **14**."
+    }
+  ]
+}

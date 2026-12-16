@@ -1,0 +1,43 @@
+{
+  "id": "pd076",
+  "programId": "daily-learning",
+  "order": 2076,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Left Over",
+  "blurb": "Share things out and think about what is left.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tim shares his marbles among **5** friends. Each friend gets **7**, and **3** are left over. Then he collects them all back and shares them among **4** friends instead. How many marbles are left over this time?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "hint": "First work out how many marbles Tim has.",
+      "explanation": "1. 5 × 7 = 35, plus 3 left over: 35 + 3 = **38** marbles.\n2. Share 38 among 4: 4 × 9 = 36, so each friend gets **9**.\n3. 38 − 36 = **2** marbles left over."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A coach has between **20 and 40** players. When she makes teams of **5**, there is **1** player left over. When she makes teams of **4**, there are **3** players left over. How many players are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "31"
+      ],
+      "hint": "List the numbers between 20 and 40 that are 1 more than a fives number. Then test each one with teams of 4.",
+      "explanation": "1. 1 more than a fives number: 21, 26, 31, 36.\n2. Teams of 4: 21 leaves 1, 26 leaves 2, **31 leaves 3**, 36 leaves 0.\n3. There are **31** players."
+    }
+  ]
+}

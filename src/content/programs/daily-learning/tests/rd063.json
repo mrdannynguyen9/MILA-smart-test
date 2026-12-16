@@ -1,0 +1,149 @@
+{
+  "id": "rd063",
+  "programId": "daily-learning",
+  "order": 1063,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Library at Lunchtime",
+  "blurb": "A poem about a quiet lunchtime that turns into a big adventure.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Library at Lunchtime",
+      "kind": "Poem",
+      "body": "When the lunchtime bell goes ringing\nand the playground starts to roar,\nI tiptoe past the handball games\nand through the library door.\n\nInside, the air is cool and calm,\nthe ceiling fans hum low,\nand shelves of books stand patiently,\nall waiting, row on row.\n\nThe big kids curl up with comics,\nthe little kids with rhymes,\nand someone giggles at a joke\nthey've read a hundred times.\n\nMr Nguyen, the librarian,\nlooks up and gives a wink.\n\"There's a new one on the dragon shelf,\njust right for you, I think.\"\n\nI find a beanbag by the window,\na squashy, saggy seat,\nand sink into it like a hippo\nin mud, from head to feet.\n\nThen I open up the cover\nand the library fades away.\nI'm sailing on a pirate ship\nacross a stormy bay.\n\nI'm climbing up a mountain\nwhere the snow is soft and deep.\nI'm creeping past a dragon\nwho is snoring in his sleep.\n\nI'm racing through a jungle\nwhere the parrots squawk and call.\nI'm hiding from a giant\nwho is taller than a wall.\n\nThe pages whisper as I turn them,\nswish and flutter, swish and flick.\nMy heart goes thump at every cliff,\nmy fingers turning quick.\n\nOutside, my friends are racing round\nand shrieking in the sun,\nbut I've crossed a sea and climbed a peak\nand met a dragon, all in one.\n\nThen BRRRING! The bell! I blink my eyes.\nThe beanbag. Shelves. The wall.\nI'm back inside the library,\nnot on a ship at all.\n\nI slide my bookmark in its place.\nThe book is mine this week.\nTonight I'll find that dragon\nand creep up for a peek!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where does the speaker sit to read?",
+      "choices": [
+        "at a table near the counter",
+        "on a beanbag by the window",
+        "on the floor beside the shelves",
+        "on a bench in the playground"
+      ],
+      "answer": 1,
+      "explanation": "The fifth verse says, \"I find a beanbag by the window\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "The poet says the shelves of books \"stand patiently, all waiting\". This makes the books seem",
+      "choices": [
+        "like people waiting for someone to choose them.",
+        "old and falling apart.",
+        "too heavy to lift.",
+        "noisy and busy."
+      ],
+      "answer": 0,
+      "explanation": "Books cannot really wait patiently. The poet describes them as if they were people waiting to be picked."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that **sounds like** the noise of the bell.",
+      "sentence": "Then BRRRING! The bell! I blink my eyes.",
+      "answer": [
+        1
+      ],
+      "explanation": "\"BRRRING!\" copies the sound of the bell ringing. A word like this is called onomatopoeia."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "When the speaker says \"I'm sailing on a pirate ship\", what is really happening?",
+      "choices": [
+        "The class has gone on an excursion.",
+        "The speaker is playing a game outside.",
+        "The speaker is imagining the story in the book.",
+        "The speaker is dreaming at night."
+      ],
+      "answer": 2,
+      "explanation": "Just before this, the speaker opens the book and \"the library fades away\". The adventures happen in the story the speaker is reading."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The speaker sinks into the beanbag \"like a hippo in mud\". This tells you the beanbag is",
+      "choices": [
+        "hard and bumpy.",
+        "wet and dirty.",
+        "too small to sit on.",
+        "soft, so the speaker sinks deep into it."
+      ],
+      "answer": 3,
+      "explanation": "A hippo sinks deep into soft mud. The beanbag is \"squashy\", so the speaker sinks deep into it too."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which adventures happen in the book? Choose **three**.",
+      "choices": [
+        "sailing on a pirate ship",
+        "playing in a football match",
+        "climbing a snowy mountain",
+        "creeping past a sleeping dragon",
+        "flying a rocket to the moon"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The speaker sails \"on a pirate ship\", climbs \"a mountain where the snow is soft and deep\" and creeps \"past a dragon\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker feel about lunchtime in the library?",
+      "choices": [
+        "They wish they were outside with their friends.",
+        "They love it, because reading takes them on exciting adventures.",
+        "They are bored and waiting for the bell.",
+        "They are scared of the librarian."
+      ],
+      "answer": 1,
+      "explanation": "The speaker happily chooses the library over the playground and says \"I've crossed a sea and climbed a peak and met a dragon, all in one\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is most of this poem organised?",
+      "choices": [
+        "in verses of four lines, where lines 2 and 4 rhyme",
+        "as one long paragraph with no rhymes",
+        "as a list of numbered steps",
+        "in verses where every line rhymes with the title"
+      ],
+      "answer": 0,
+      "explanation": "Most verses have four lines, and the second and fourth lines rhyme, like \"roar\" and \"door\", \"low\" and \"row\"."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "rd067",
+  "programId": "daily-learning",
+  "order": 1067,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "The Printing Press: Books for Everyone",
+  "blurb": "Find out how one clever machine helped to fill the world with books.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Printing Press: Books for Everyone",
+      "kind": "Information",
+      "body": "Look around your classroom and you will probably see dozens of books. Today, books are easy to find. But for most of history, books were rare and very expensive. That changed with an invention called the printing press.\n\n**Copying by hand**\n\nLong ago in Europe, every book had to be copied out by hand. This work was often done by monks, who wrote each word carefully with a quill pen made from a feather. Copying one large book could take many months. Because books took so long to make, only rich people, churches and universities could own them.\n\n**Printing in Asia**\n\nPeople in China and Korea were printing long before printing presses appeared in Europe. They carved words and pictures into blocks of wood, covered the blocks with ink and pressed paper onto them. The oldest printed book that shows the date it was made comes from China. It is more than a thousand years old.\n\n**Gutenberg's idea**\n\nAround the year 1450, a German man named Johannes Gutenberg built a new kind of printing press. He made small metal letters that could be moved around and arranged into words and lines. This is called movable type. After a page was printed, the letters could be taken apart and used again for the next page.\n\nThe press itself was a big wooden machine. A worker spread ink on the letters, laid a sheet of paper over them and turned a large screw to press down hard. Then the paper was lifted off, and the page was printed.\n\n**A world full of books**\n\nWith a printing press, workers could make many copies of a book in the time it once took to copy just one by hand. Books became cheaper, so many more people could buy them. More people learnt to read, and new ideas spread quickly from town to town and country to country.\n\nEvery book in your school library is part of a story that the printing press helped to start."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did monks use to copy books?",
+      "choices": [
+        "metal letters and ink",
+        "a quill pen made from a feather",
+        "carved blocks of wood",
+        "a big wooden machine"
+      ],
+      "answer": 1,
+      "explanation": "Under \"Copying by hand\", the text says monks \"wrote each word carefully with a quill pen made from a feather\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why were books so expensive before the printing press?",
+      "choices": [
+        "Paper had not been invented yet.",
+        "Only monks were allowed to read.",
+        "Each book took a very long time to copy by hand.",
+        "Books were made of gold."
+      ],
+      "answer": 2,
+      "explanation": "Copying one book \"could take many months\". Books that take so long to make cost a lot."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is **movable type**?",
+      "choices": [
+        "metal letters that could be moved around and arranged into words",
+        "a machine that moves books to the library",
+        "a kind of feather pen",
+        "a page that turns by itself"
+      ],
+      "answer": 0,
+      "explanation": "The text says Gutenberg \"made small metal letters that could be moved around and arranged into words and lines. This is called movable type.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "About when did Gutenberg build his printing press?",
+      "choices": [
+        "more than a thousand years ago",
+        "around the year 1950",
+        "last century",
+        "around the year 1450"
+      ],
+      "answer": 3,
+      "explanation": "The section \"Gutenberg's idea\" begins \"Around the year 1450\"."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** sentences are true, according to the text?",
+      "choices": [
+        "Gutenberg invented paper.",
+        "People in China and Korea printed before printing presses appeared in Europe.",
+        "Gutenberg's metal letters could be used again.",
+        "The printing press was made of plastic.",
+        "Monks used printing presses to copy books."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "The text says people in China and Korea \"were printing long before printing presses appeared in Europe\", and Gutenberg's letters \"could be taken apart and used again\"."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps for printing a page in order.",
+      "items": [
+        "A worker spread ink on the letters.",
+        "A sheet of paper was laid over the letters.",
+        "A large screw was turned to press down hard.",
+        "The printed paper was lifted off."
+      ],
+      "explanation": "The paragraph about the press describes the steps in this order: ink, paper, press, lift off."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the writer include the section \"Printing in Asia\"?",
+      "choices": [
+        "to explain how to carve wood",
+        "to show that people were printing in China and Korea long before Gutenberg",
+        "to tell readers that Gutenberg lived in China",
+        "to describe how monks copied books"
+      ],
+      "answer": 1,
+      "explanation": "This section shows that printing did not start in Europe. People in Asia were printing \"long before\" Gutenberg's press."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"For most of history, books were **rare**.\" What does **rare** mean?",
+      "choices": [
+        "hard to find, because there were not many",
+        "very large and heavy",
+        "easy to read",
+        "only a little bit cooked"
+      ],
+      "answer": 0,
+      "explanation": "The text contrasts today, when \"books are easy to find\", with the past, when they were rare: there were not many of them."
+    }
+  ]
+}

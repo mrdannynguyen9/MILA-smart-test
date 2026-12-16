@@ -1,0 +1,45 @@
+{
+  "id": "pd042",
+  "programId": "daily-learning",
+  "order": 2042,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3M03",
+    "VC2M3N08"
+  ],
+  "title": "Quarters Everywhere",
+  "blurb": "Use quarters of an hour and quarters of a pizza.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jo has a swimming lesson **3 times a week**. Each lesson lasts a **quarter of an hour**. How many minutes of lessons does she have in **2 weeks**?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "90"
+      ],
+      "hint": "How many minutes is a quarter of an hour? How many lessons are there in 2 weeks?",
+      "explanation": "1. A quarter of an hour (60 minutes) is **15 minutes**.\n2. In 2 weeks Jo has 3 + 3 = **6 lessons**.\n3. 6 × 15 = **90 minutes**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mum cuts **3 pizzas** into quarters. Ari eats **2 quarters**. Bea eats **1 more** quarter than Ari. Dad eats **a whole pizza**. Mum eats all the quarters that are left. How many quarters does Mum eat?",
+      "inputMode": "numeric",
+      "suffix": "quarters",
+      "answer": [
+        "3"
+      ],
+      "hint": "How many quarters are there in 3 pizzas? How many quarters is a whole pizza?",
+      "explanation": "1. Each pizza has 4 quarters, so 3 pizzas make 4 + 4 + 4 = **12 quarters**.\n2. Ari eats 2, Bea eats 3, and Dad's whole pizza is 4 quarters: 2 + 3 + 4 = **9**.\n3. Mum eats 12 − 9 = **3 quarters**."
+    }
+  ]
+}

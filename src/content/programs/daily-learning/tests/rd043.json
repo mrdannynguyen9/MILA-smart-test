@@ -1,0 +1,147 @@
+{
+  "id": "rd043",
+  "programId": "daily-learning",
+  "order": 1043,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from Tasmania",
+  "blurb": "Amara writes to Grandma about mountains, devils and a very windy hat.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Tasmania",
+      "kind": "Letter",
+      "body": "Dear Grandma,\n\nI am writing to you from Tasmania! We have been here for five days, and I have so much to tell you that I don't know where to start.\n\nThe trip began with a big adventure. We drove our car right inside the ferry, then sailed across Bass Strait all night. I thought I would be too excited to sleep, but the rocking of the ship sent me off like a baby. When I woke up, we were in Devonport and the sky was pink.\n\nOn our first day we drove to Cradle Mountain. The mountain has jagged peaks that look like a broken crown. We walked all the way around Dove Lake, which took us about two hours. It was freezing! Dad said Tasmania can have four seasons in one day, and he was right. We had sunshine, then wind, then a little bit of hail, then sunshine again. I was glad I packed the beanie you knitted me.\n\nYesterday we visited a wildlife sanctuary to see Tasmanian devils. They are black with a white stripe across their chest, and they are only about the size of a small dog. But when two of them argued over their dinner, they made the most terrible screeching and growling noises! The keeper told us that early settlers heard these sounds at night, and that is how the devils got their name. Many wild devils have caught a serious sickness, so they are now endangered. The sanctuary is helping to keep them safe.\n\nToday we are in Hobart. In the morning we wandered around Salamanca Market, where Mum bought honey and I bought a wooden spinning top. Then we drove up kunanyi, the mountain behind the city, which is also called Mount Wellington. At the top, the wind nearly blew my hat off, but the view was worth it. I could see the whole city, the river and the sea.\n\nTomorrow we start the long trip home. I have taken lots of photos to show you, and I am bringing you a jar of leatherwood honey, because Mum says it is the most Tasmanian honey there is.\n\nI miss you and Pickle. Please give him a scratch behind the ears for me.\n\nLots of love,\nAmara"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Amara write this letter?",
+      "choices": [
+        "to ask Grandma to come to Tasmania",
+        "to tell Grandma about her holiday in Tasmania",
+        "to explain how to look after Tasmanian devils",
+        "to thank Grandma for a jar of honey"
+      ],
+      "answer": 1,
+      "explanation": "Amara says she has \"so much to tell\" Grandma, and then describes the places she has visited in Tasmania."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Amara's family travel to Tasmania?",
+      "choices": [
+        "They flew in a plane.",
+        "They drove across a bridge.",
+        "They took a train.",
+        "They sailed overnight on a ferry with their car."
+      ],
+      "answer": 3,
+      "explanation": "Amara writes, \"We drove our car right inside the ferry, then sailed across Bass Strait all night.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Cradle Mountain has **jagged** peaks. What does **jagged** mean?",
+      "choices": [
+        "sharp and uneven",
+        "smooth and round",
+        "covered in trees",
+        "very low and flat"
+      ],
+      "answer": 0,
+      "explanation": "Jagged means having sharp, uneven points. That is why Amara says the peaks look like a broken crown."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Dad said Tasmania \"can have four seasons in one day\". What did he mean?",
+      "choices": [
+        "Tasmania has more seasons than other places.",
+        "It is always winter in Tasmania.",
+        "The weather can change a lot in a short time.",
+        "A day in Tasmania is very long."
+      ],
+      "answer": 2,
+      "explanation": "Straight after, Amara describes sunshine, wind, hail and sunshine again, all on one walk. The weather kept changing."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are wild Tasmanian devils endangered?",
+      "choices": [
+        "Many have caught a serious sickness.",
+        "They have been hit by ferries.",
+        "They have run out of honey to eat.",
+        "The weather is too cold for them."
+      ],
+      "answer": 0,
+      "explanation": "The letter says, \"Many wild devils have caught a serious sickness, so they are now endangered.\""
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the places in the order Amara visited them.",
+      "items": [
+        "Devonport",
+        "Dove Lake at Cradle Mountain",
+        "the wildlife sanctuary",
+        "Salamanca Market",
+        "the top of kunanyi"
+      ],
+      "explanation": "The ferry arrived in Devonport, then on the first day they went to Cradle Mountain, \"yesterday\" was the sanctuary, and \"today\" was the market in the morning and then the mountain."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Who is Pickle most likely to be?",
+      "choices": [
+        "Amara's little brother",
+        "a keeper at the sanctuary",
+        "Amara's teacher",
+        "a pet that lives with Grandma"
+      ],
+      "answer": 3,
+      "explanation": "Amara misses \"you and Pickle\" and asks Grandma to give him \"a scratch behind the ears\", which is something you do for a pet."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Which detail best shows that Amara thought about Grandma during the trip?",
+      "choices": [
+        "She bought a wooden spinning top.",
+        "She was bringing Grandma a jar of leatherwood honey.",
+        "She slept well on the ferry.",
+        "She nearly lost her hat on the mountain."
+      ],
+      "answer": 1,
+      "explanation": "Amara chose a special gift, the \"most Tasmanian honey there is\", to bring home for Grandma."
+    }
+  ]
+}

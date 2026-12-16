@@ -1,0 +1,150 @@
+{
+  "id": "rd069",
+  "programId": "daily-learning",
+  "order": 1069,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Every School Needs a Buddy Bench",
+  "blurb": "Could one simple bench make lunchtime happier for everyone?",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every School Needs a Buddy Bench",
+      "kind": "Persuasive text",
+      "body": "Picture a busy playground at lunchtime. Children are playing tiggy, shooting goals and swinging on the monkey bars. But over by the fence, one child is standing alone, watching. Nobody has noticed. I think every school should have a buddy bench, so that no child has to feel left out.\n\nA buddy bench is an ordinary bench, often painted in bright colours, with a sign that says \"Buddy Bench\". If you have no one to play with, you sit on it. When other children see someone on the bench, they go over and invite that person to join in.\n\nMy first reason is that a buddy bench makes asking for a friend much easier. Walking up to a group and saying \"Can I play?\" can feel scary, especially if you are new or shy. Sitting on a bench is simple. It is a quiet way of saying, \"I'd like someone to play with today.\"\n\nMy second reason is that a buddy bench teaches everyone to be kind. It reminds children to look around the playground and notice who is alone. Every time students walk over to the bench, they are practising kindness.\n\nMy third reason is that new friendships can start there. Children who meet at the bench often find out that they like the same games, books or sports. A friend you meet at the buddy bench might one day become your best friend.\n\nSome people might say that a bench will not work, because some children will feel too embarrassed to sit on it. That is a fair point. That is why teachers should explain the bench to every class, so that all students know it is a normal and friendly thing to do.\n\nA buddy bench costs very little, but it could change a lonely lunchtime into a happy one. Our school council should vote to build one this term. Let's make sure that in our playground, nobody is ever left on the outside."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want to happen?",
+      "choices": [
+        "The school should buy new monkey bars.",
+        "Children should eat lunch inside.",
+        "The school should get a buddy bench.",
+        "Teachers should paint the fence."
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"I think every school should have a buddy bench\" and asks the school council to vote to build one."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What should you do if you see someone sitting on the buddy bench?",
+      "choices": [
+        "leave them alone to rest",
+        "tell a teacher straight away",
+        "sit on a different bench",
+        "go over and invite them to join in"
+      ],
+      "answer": 3,
+      "explanation": "The second paragraph says children \"go over and invite that person to join in\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin by describing a child standing alone by the fence?",
+      "choices": [
+        "to help readers picture the problem and care about it",
+        "to explain how to play tiggy",
+        "to show that fences are dangerous",
+        "to describe the writer's best friend"
+      ],
+      "answer": 0,
+      "explanation": "Starting with a lonely child makes readers imagine how it feels to be left out, so they are more likely to agree."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for a buddy bench? Choose **three**.",
+      "choices": [
+        "It makes asking for a friend easier.",
+        "It makes the playground look nicer.",
+        "It teaches everyone to be kind.",
+        "New friendships can start there.",
+        "It gives children somewhere to eat."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The three reasons start with \"My first reason\", \"My second reason\" and \"My third reason\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"They go over and **invite** that person to join in.\" What does **invite** mean?",
+      "choices": [
+        "ask someone to come and be part of something",
+        "tell someone to go away",
+        "help someone find their lunch",
+        "show someone where the toilets are"
+      ],
+      "answer": 0,
+      "explanation": "To invite someone is to ask them to come along. Here, children ask the person on the bench to play."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people might say\" do?",
+      "choices": [
+        "It gives the writer's third reason.",
+        "It tells a story about the writer.",
+        "It shows an opposite opinion and then answers it.",
+        "It explains what a buddy bench looks like."
+      ],
+      "answer": 2,
+      "explanation": "The writer gives a reason why the bench might not work, then answers it: teachers should explain the bench to every class."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **sad because you are alone**.",
+      "sentence": "A buddy bench costs very little, but it could change a lonely lunchtime into a happy one.",
+      "answer": [
+        11
+      ],
+      "explanation": "Lonely means feeling sad because you have no one to be with. The writer wants to turn that into a happy lunchtime."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What does the writer mean by \"nobody is ever left on the outside\"?",
+      "choices": [
+        "Everyone should stay inside at lunch.",
+        "No child is left out of the games and fun.",
+        "Nobody should stand near the fence.",
+        "The bench should be kept indoors."
+      ],
+      "answer": 1,
+      "explanation": "Being \"on the outside\" means being left out. The writer wants every child to be included."
+    }
+  ]
+}

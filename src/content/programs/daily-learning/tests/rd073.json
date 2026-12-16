@@ -1,0 +1,144 @@
+{
+  "id": "rd073",
+  "programId": "daily-learning",
+  "order": 1073,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Paddle Steamer Diary",
+  "blurb": "A diary of a trip on an old paddle steamer on the Murray River.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Paddle Steamer Diary",
+      "kind": "Diary",
+      "body": "**Saturday**\n\nToday Grandma and I drove north to Echuca, an old town on the Murray River. Grandma grew up not far from here, and she says the river is in her bones. We are staying in a little cabin for three nights, and tomorrow we are going on a paddle steamer!\n\n**Sunday**\n\nThis morning we walked along the old wharf. It is built from enormous logs of red gum, and it is very tall, with more than one level. A guide told us why. After heavy rain the river can rise high, and in dry weather it drops low, so the boats needed somewhere to tie up whether the water was high or low.\n\nLong ago, in the 1800s, Echuca was one of the busiest river ports in Australia. Paddle steamers carried bales of wool, sacks of wheat and supplies up and down the river.\n\nAt eleven o'clock we climbed aboard our paddle steamer. It had a huge wheel on each side, with flat boards called paddles. On the lower deck, a man was feeding chunks of wood into a fire. The fire heats water in a boiler until it turns to steam, and the steam drives the engine that turns the wheels. It was so hot down there that sweat dripped off the end of his nose.\n\nThe captain let me pull the cord for the whistle. It gave a deep, booming WHOOO that rolled along the river, and a flock of cockatoos flew screeching out of a gum tree.\n\n**Monday**\n\nToday we visited a museum beside the wharf, full of old photos and maps. A guide told us that the old river captains had to watch out for snags. Snags are fallen trees hiding under the water, and they could rip a hole in a boat. As more and more railways were built, trains could carry the wool much faster, so most of the paddle steamers stopped working. Some of them were rescued and repaired, and now they carry visitors like us.\n\n**Tuesday**\n\nWe drove home today. I have stuck my ticket into this diary, right here. Grandma says that next time we can go on the longest trip of all. I am already counting the days."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is the old wharf at Echuca built from?",
+      "choices": [
+        "bricks and cement",
+        "huge logs of red gum",
+        "steel and iron",
+        "large blocks of stone"
+      ],
+      "answer": 1,
+      "explanation": "In the Sunday entry, the writer says the wharf \"is built from enormous logs of red gum\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was the wharf built with more than one level?",
+      "choices": [
+        "so that more people could watch the boats",
+        "so that the wool could be kept dry in the rain",
+        "so that trains could drive along the top",
+        "so that boats could tie up when the river was high and when it was low"
+      ],
+      "answer": 3,
+      "explanation": "The guide explained that the river \"can rise high\" after rain and \"drops low\" in dry weather, so boats needed somewhere to tie up \"whether the water was high or low\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What made the paddle wheels turn?",
+      "choices": [
+        "the wind blowing on the paddles",
+        "people turning a handle",
+        "steam driving the engine",
+        "the river pushing the boat along"
+      ],
+      "answer": 2,
+      "explanation": "The fire heats water \"until it turns to steam, and the steam drives the engine that turns the wheels\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the diary in order.",
+      "items": [
+        "Grandma and the writer drove to Echuca.",
+        "They walked along the old wharf.",
+        "They climbed aboard the paddle steamer.",
+        "The writer pulled the cord for the whistle.",
+        "They drove home."
+      ],
+      "explanation": "The diary goes day by day: Saturday (the drive), Sunday (the wharf, then the boat trip and the whistle) and Tuesday (home)."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The captains had to watch out for **snags**. In this diary, what are **snags**?",
+      "choices": [
+        "fallen trees hiding under the water",
+        "sausages cooked on a barbecue",
+        "holes in a boat",
+        "strong winds on the river"
+      ],
+      "answer": 0,
+      "explanation": "The writer explains: \"Snags are fallen trees hiding under the water\". Snag can also mean a sausage, but not in this diary."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the cockatoos made a **loud, high, harsh noise**.",
+      "sentence": "It gave a deep, booming WHOOO that rolled along the river, and a flock of cockatoos flew screeching out of a gum tree.",
+      "answer": [
+        17
+      ],
+      "explanation": "Screeching means making a loud, high, harsh sound. The cockatoos screeched as they flew off, frightened by the whistle."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did most of the paddle steamers stop working?",
+      "choices": [
+        "Trains could carry the wool much faster.",
+        "The river dried up for good.",
+        "Nobody wanted wool any more.",
+        "All the boats were sunk by snags."
+      ],
+      "answer": 0,
+      "explanation": "On Monday, the writer says that \"as more and more railways were built, trains could carry the wool much faster, so most of the paddle steamers stopped working\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "The writer says, \"I am already counting the days.\" How does the writer feel?",
+      "choices": [
+        "worried about going on a boat again",
+        "bored and glad to be home",
+        "excited and can't wait for the next trip",
+        "sad because Grandma is going away"
+      ],
+      "answer": 2,
+      "explanation": "Grandma says they can go on \"the longest trip of all\" next time. Counting the days means the writer can't wait for it."
+    }
+  ]
+}

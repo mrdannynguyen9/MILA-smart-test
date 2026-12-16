@@ -1,0 +1,371 @@
+{
+  "id": "sk044",
+  "programId": "daily-learning",
+  "order": 44,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03"
+  ],
+  "title": "Tenths",
+  "blurb": "Today you will cut a whole into 10 equal parts and count tenths.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Tenths",
+      "body": "Cut a whole into **10 equal parts**. Each part is **one tenth**. We write it **1/10**.\n\n**10 tenths make 1 whole.** Each of your 10 fingers is 1/10 of all your fingers.",
+      "image": "<svg viewBox='0 0 520 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='20' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='470' y='61' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><line x1='445.5' y1='65' x2='494.5' y2='65' stroke='#1F2A44' stroke-width='2'/><text x='470' y='93.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='210' y='160' font-size='18' text-anchor='middle' fill='#1F2A44'>1 of 10 equal parts is shaded: one tenth</text></svg>"
+    },
+    {
+      "title": "Counting tenths",
+      "body": "We can count tenths: one tenth, two tenths, three tenths…\n\nThis tray has 10 equal parts. **3** are shaded, so **3 tenths** are shaded. We write it **3/10**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='190' y='10' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='190' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='160' y='170' font-size='18' text-anchor='middle' fill='#1F2A44'>3 tenths are shaded</text><text x='420' y='71' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='395.5' y1='75' x2='444.5' y2='75' stroke='#1F2A44' stroke-width='2'/><text x='420' y='103.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.fractions",
+        "prompt": "How many tenths of this bar are shaded?",
+        "answer": [
+          "4"
+        ],
+        "explanation": "Count the shaded parts: **4** tenths.",
+        "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "inputMode": "numeric"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "1/5",
+        "1/10",
+        "10/1",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "There are 10 equal parts and 1 is shaded: **1/10**.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths make **1 whole**?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "**10** tenths make 1 whole."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths are shaded?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Count the shaded parts: **4** tenths.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which bar is cut into **tenths**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "Tenths are **10 equal parts**. Count the parts and check they are all the same size.",
+      "choiceImages": [
+        "<svg viewBox='0 0 200 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14.5' y='21' width='34.2' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='48.7' y='21' width='34.2' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='82.9' y='21' width='34.2' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='117.1' y='21' width='34.2' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='151.3' y='21' width='34.2' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14.5' y='21' width='8.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='23.1' y='21' width='25.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='48.7' y='21' width='8.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.2' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='74.3' y='21' width='25.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='21' width='8.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='108.5' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='125.7' y='21' width='25.6' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='151.3' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='168.4' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14.5' y='21' width='42.8' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.2' y='21' width='42.8' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='21' width='42.8' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='142.8' y='21' width='42.8' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14.5' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='31.6' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='48.7' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='65.8' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='82.9' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='117.1' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='134.2' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='151.3' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='168.4' y='21' width='17.1' height='48' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A pizza is cut into tenths. How many slices does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Tenths means **10** equal slices.",
+      "suffix": "slices"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "How do we say **1/10** in words?",
+      "choices": [
+        "one tenth",
+        "one ten",
+        "ten ones",
+        "one fifth"
+      ],
+      "answer": 0,
+      "explanation": "1/10 is said **one tenth**: 1 of 10 equal parts."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths are **not** shaded?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "7 tenths are shaded. 10 − 7 = **3** tenths are not shaded.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "20 cherries are shared equally between 10 children. Each child gets 1/10. How many cherries does each child get?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "20 shared into 10 equal groups is **2** each (10 × 2 = 20).",
+      "suffix": "cherries"
+    },
+    {
+      "id": "q9",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the shapes that have exactly **1/10** shaded.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "A, B and E have 10 **equal** parts with 1 shaded. C has only 5 parts. D has parts of different sizes.",
+      "image": "<svg viewBox='0 0 750 148' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14.7' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='26.8' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='38.8' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50.9' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='62.9' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='75' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='87.1' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='99.1' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='111.2' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='123.2' y='32.5' width='12.1' height='50.9' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><text x='75' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><rect x='164.7' y='33.9' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='188.8' y='33.9' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='212.9' y='33.9' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='237.1' y='33.9' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='261.2' y='33.9' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='164.7' y='58' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='188.8' y='58' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='212.9' y='58' width='24.1' height='24.1' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='237.1' y='58' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='261.2' y='58' width='24.1' height='24.1' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='225' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><rect x='314.7' y='32.5' width='24.1' height='50.9' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='338.8' y='32.5' width='24.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='362.9' y='32.5' width='24.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='387.1' y='32.5' width='24.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='411.2' y='32.5' width='24.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='375' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><rect x='464.7' y='32.5' width='24.1' height='50.9' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='488.8' y='32.5' width='6' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='494.9' y='32.5' width='6' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='500.9' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='512.9' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='525' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='537.1' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='549.1' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='561.2' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='573.2' y='32.5' width='12.1' height='50.9' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='525' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><path d='M675 58L675 11.2A46.8 46.8 0 0 1 702.5 20.1Z' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L702.5 20.1A46.8 46.8 0 0 1 719.5 43.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L719.5 43.5A46.8 46.8 0 0 1 719.5 72.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L719.5 72.5A46.8 46.8 0 0 1 702.5 95.9Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L702.5 95.9A46.8 46.8 0 0 1 675 104.8Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L675 104.8A46.8 46.8 0 0 1 647.5 95.9Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L647.5 95.9A46.8 46.8 0 0 1 630.5 72.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L630.5 72.5A46.8 46.8 0 0 1 630.5 43.5Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L630.5 43.5A46.8 46.8 0 0 1 647.5 20.1Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><path d='M675 58L647.5 20.1A46.8 46.8 0 0 1 675 11.2Z' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><text x='675' y='138' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths are the same as **1 half**?",
+      "choices": [
+        "2",
+        "10",
+        "5",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "Half of 10 is 5, so **5** tenths make 1 half."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths of this tray are shaded?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "The tray has 10 equal parts and **6** are shaded.",
+      "image": "<svg viewBox='0 0 320 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='10' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='190' y='10' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='70' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='70' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='190' y='70' width='60' height='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='70' width='60' height='60' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "A 1-metre stick is cut into 10 equal pieces. What fraction of the stick is each piece?",
+      "choices": [
+        "1/5",
+        "10/1",
+        "1/10",
+        "1/2"
+      ],
+      "answer": 2,
+      "explanation": "10 equal pieces, so each piece is **1/10** of the stick."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "How many tenths make **2** wholes?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "Each whole is 10 tenths: 10 + 10 = **20** tenths.",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "What fraction of the bar is shaded?",
+      "choices": [
+        "1/2",
+        "1/5",
+        "1/10",
+        "5/1"
+      ],
+      "answer": 0,
+      "explanation": "5 of the 10 tenths are shaded. 5 tenths is the same as **1/2**: half the bar.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#0E8A9A' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Nina has read 3 tenths of her book. How many more tenths must she read to finish it?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "The whole book is 10 tenths. 10 − 3 = **7** tenths to go.",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "There are **50** cars in a car park. 1/10 of them are red. How many cars are red?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Share 50 into 10 equal groups: 10 × 5 = 50, so **5** cars are red.",
+      "suffix": "cars"
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Which is **smaller**: 1/10 or 1/5 of the same cake?",
+      "choices": [
+        "1/5",
+        "they are the same",
+        "you can’t tell",
+        "1/10"
+      ],
+      "answer": 3,
+      "explanation": "Cutting into 10 pieces makes smaller pieces than cutting into 5. So **1/10** is smaller."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "A box of **100** pegs is shared into 10 equal bags. Each bag holds 1/10 of the pegs. How many pegs are in each bag?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "10 bags of 10 make 100, so each bag has **10** pegs.",
+      "suffix": "pegs"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.fractions",
+      "prompt": "Amir says “one tenth” is the same as “one ten”. What is his mistake?",
+      "choices": [
+        "There is no mistake",
+        "A tenth is a small part of a whole, but a ten is 10 whole ones",
+        "A tenth is bigger than a ten",
+        "A tenth is the same as 1/5"
+      ],
+      "answer": 1,
+      "explanation": "One tenth is 1 of 10 equal parts of **one** thing. One ten is **10** whole things."
+    },
+    {
+      "id": "q20",
+      "type": "order",
+      "skill": "y3.fractions",
+      "prompt": "Put these parts of the **same** cake in order, from **smallest** to **biggest**.",
+      "items": [
+        "1 tenth",
+        "1 fifth",
+        "1 quarter",
+        "1 half"
+      ],
+      "explanation": "The more equal parts you cut, the smaller each part: tenths are smallest, then fifths, quarters, halves."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "The two bars are the same size. The top bar is cut into fifths and the bottom bar into tenths. **2 fifths** are the same as how many **tenths**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Look below the 2 shaded fifths: each fifth lines up with 2 tenths. 2 fifths = 2 + 2 = **4** tenths.",
+      "image": "<svg viewBox='0 0 420 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='80' height='80' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='80' height='80' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='80' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='80' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='80' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='110' width='40' height='80' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.fractions",
+      "prompt": "Choose **all** the sentences that are true.",
+      "choices": [
+        "10 tenths make 1 whole",
+        "5 tenths make 1 half",
+        "1 tenth is bigger than 1 fifth",
+        "2 tenths make 1 fifth",
+        "1 tenth is 1 of 10 equal parts"
+      ],
+      "answer": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "1 tenth is the **smallest** of these parts, so it is smaller than 1 fifth. All the others are true."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "3 tenths of the bar are blue and 4 tenths are orange. How many tenths are white?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 + 4 = 7 tenths are coloured. 10 − 7 = **3** tenths are white.",
+      "image": "<svg viewBox='0 0 420 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='10' width='40' height='90' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='130' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='210' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='250' y='10' width='40' height='90' fill='#F0A030' stroke='#1F2A44' stroke-width='2.5'/><rect x='290' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='330' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='370' y='10' width='40' height='90' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "suffix": "tenths"
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.fractions",
+      "prompt": "Lily’s chocolate bar has 10 equal squares. She eats 1/2 of the bar. Her brother eats 1/5 of the bar. How many squares are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "1/2 of 10 is 5 and 1/5 of 10 is 2. 10 − 5 − 2 = **3** squares are left.",
+      "suffix": "squares"
+    }
+  ]
+}

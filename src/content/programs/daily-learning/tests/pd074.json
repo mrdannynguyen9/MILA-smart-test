@@ -1,0 +1,43 @@
+{
+  "id": "pd074",
+  "programId": "daily-learning",
+  "order": 2074,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Packs and Symbols",
+  "blurb": "Use times and division facts to solve puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lucy buys **4 sheets** of stickers with **10** stickers on each sheet. She also buys some **packets** with **3** stickers in each. She has **49** stickers altogether. How many packets did she buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "How many stickers came on the sheets? How many are left for the packets?",
+      "explanation": "1. Sheets: 4 × 10 = **40** stickers.\n2. Packets: 49 − 40 = **9** stickers.\n3. 9 ÷ 3 = **3** packets."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Each shape stands for a different number.\n\n▲ × ■ = 20\n■ × ● = 15\n▲ × ● = 12\n\nWhat number is ●?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "■ is in the first two facts. Which number is in a times fact for 20 **and** a times fact for 15?",
+      "explanation": "1. 20 and 15 are both in the fives facts, so try ■ = 5.\n2. ▲ × 5 = 20, so ▲ = **4**. 5 × ● = 15, so ● = **3**.\n3. Check: ▲ × ● = 4 × 3 = 12. ✓ So ● = **3**."
+    }
+  ]
+}

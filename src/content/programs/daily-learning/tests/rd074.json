@@ -1,0 +1,150 @@
+{
+  "id": "rd074",
+  "programId": "daily-learning",
+  "order": 1074,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Every Kid Should Help at Home",
+  "blurb": "Should children help with jobs around the house? This writer thinks so.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Kid Should Help at Home",
+      "kind": "Persuasive text",
+      "body": "Who sets the table in your house? Who feeds the dog, hangs out the washing or takes the bins out on Sunday night? In many homes, the answer is \"Mum\" or \"Dad\". I believe that every child should help with jobs at home, every week.\n\nMy first reason is that a family is a team. Parents are busy people. They go to work, buy the food, cook the meals and drive us to sport and to our friends' houses. When everybody pitches in, the work gets done faster, and the grown-ups have more time to relax and play with us. It is only fair that everyone who lives in a house helps to look after it.\n\nSecondly, doing jobs at home teaches us skills we will need for the rest of our lives. One day we will live in our own homes. We will need to know how to sort the washing, wipe a bench, sweep a floor and look after a garden. It is much easier to learn these things a little at a time while we are young than to learn them all at once when we are grown up.\n\nMy third reason is that helping makes you feel proud. When you water the vegie patch and later pick your own beans, or fold a whole basket of washing by yourself, you feel useful. Being trusted with a job shows that you are growing up and that you are responsible.\n\nSome people say that children already have enough to do, with school, homework and sport. That is true, but most jobs at home take only ten minutes. Emptying the dishwasher is quicker than one episode of a cartoon!\n\nSo here is my challenge. Tonight, before anyone asks, choose one job and do it. Ask your family if you can have a job of your own every week. You might be surprised how good it feels to be part of the team."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer trying to convince readers to believe?",
+      "choices": [
+        "Parents should do all the jobs at home.",
+        "Children should help with jobs at home every week.",
+        "Children should be paid for every job they do.",
+        "Homework is more important than jobs at home."
+      ],
+      "answer": 1,
+      "explanation": "The writer says \"I believe that every child should help with jobs at home, every week.\""
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give? Choose **three**.",
+      "choices": [
+        "A family is a team.",
+        "Children can earn lots of money.",
+        "Doing jobs teaches skills you will need later.",
+        "Helping makes you feel proud.",
+        "Jobs at home are better than going to school."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The reasons start with \"My first reason\" (a family is a team), \"Secondly\" (skills for life) and \"My third reason\" (feeling proud)."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"When everybody **pitches in**, the work gets done faster.\" What does **pitches in** mean?",
+      "choices": [
+        "throws a ball",
+        "goes to bed early",
+        "joins in and helps",
+        "stays out of the way"
+      ],
+      "answer": 2,
+      "explanation": "To pitch in is to join in and help. When everyone helps, the work gets done faster."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin with questions like \"Who sets the table in your house?\"",
+      "choices": [
+        "to find out the reader's address",
+        "to explain how to set a table",
+        "to tell a story about the writer's dog",
+        "to make readers think about who does the jobs in their own home"
+      ],
+      "answer": 3,
+      "explanation": "The questions make readers think about their own home, where the answer is often \"Mum\" or \"Dad\". This gets them ready for the writer's opinion."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people say\" do?",
+      "choices": [
+        "It gives an opposite opinion and then answers it.",
+        "It gives the writer's first reason.",
+        "It lists all the jobs in a house.",
+        "It ends the text with a challenge."
+      ],
+      "answer": 0,
+      "explanation": "It says that some people think children are busy enough, then answers: \"most jobs at home take only ten minutes\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say it is easier to learn home skills \"a little at a time while we are young\"?",
+      "choices": [
+        "because young children are taller",
+        "because learning everything at once when you are grown up would be much harder",
+        "because grown-ups never do any jobs",
+        "because washing is only done by children"
+      ],
+      "answer": 1,
+      "explanation": "The writer says it is \"much easier\" to learn a little at a time \"than to learn them all at once when we are grown up\"."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that describes someone who can be **relied on** to do a job properly.",
+      "sentence": "Being trusted with a job shows that you are growing up and that you are responsible.",
+      "answer": [
+        15
+      ],
+      "explanation": "Someone who is responsible can be relied on to do their job properly. The writer says being given a job of your own shows this."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the writer challenge readers to do tonight?",
+      "choices": [
+        "watch one episode of a cartoon",
+        "ask for more homework",
+        "choose one job and do it before anyone asks",
+        "buy a new dishwasher"
+      ],
+      "answer": 2,
+      "explanation": "The last paragraph says: \"Tonight, before anyone asks, choose one job and do it.\""
+    }
+  ]
+}

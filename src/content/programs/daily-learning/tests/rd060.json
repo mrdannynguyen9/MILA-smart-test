@@ -1,0 +1,148 @@
+{
+  "id": "rd060",
+  "programId": "daily-learning",
+  "order": 1060,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Ash Barty: A Champion with a Smile",
+  "blurb": "Meet the Australian tennis champion who also played cricket.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ash Barty: A Champion with a Smile",
+      "kind": "Biography",
+      "body": "Some sports stars are famous for winning. Ash Barty is famous for winning, and for being kind, humble and always ready with a smile.\n\n**Early days**\n\nAshleigh Barty was born in 1996 in Ipswich, Queensland. She started playing tennis when she was just four years old. Her first coach soon noticed that she had a special talent. She could hit the ball cleanly and seemed to understand the game better than children much older than her.\n\nAsh is a proud Ngarigo woman. The Ngarigo are a First Nations people from south-eastern Australia.\n\n**A young star**\n\nIn 2011, when she was only 15, Ash won the girls' title at Wimbledon in England, one of the most famous tennis tournaments in the world. Soon she was travelling the world as a professional player.\n\n**Time out for cricket**\n\nBeing away from home so much was hard. In 2014, Ash decided to take a break from tennis. She tried something completely different: cricket! She played for the Brisbane Heat in the very first season of the Women's Big Bash League. Her teammates were amazed at how quickly she learned.\n\n**Back to tennis**\n\nIn 2016, Ash returned to tennis, happier and more determined than ever. In 2019 she won the French Open, one of the four biggest tennis tournaments in the world. That same year, she became the number one women's tennis player in the world.\n\nThen, in 2021, Ash won Wimbledon. Fifty years earlier, another Aboriginal Australian, Evonne Goolagong Cawley, had won the same title. Ash had looked up to her since she was a child, and she wore a special dress to honour her.\n\nIn 2022, Ash won the Australian Open in front of a cheering home crowd in Melbourne. She was the first Australian woman to win it in more than forty years.\n\n**A surprise goodbye**\n\nOnly two months later, Ash surprised the world. She announced that she was retiring from tennis, while she was still the number one player. She said she had achieved her dreams and wanted to spend her time on other things.\n\nSince then, Ash has enjoyed a quieter life. She has got married, become a mum and written books for children. Her story shows that hard work, kindness and knowing what really matters can make you a true champion."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How old was Ash when she started playing tennis?",
+      "choices": [
+        "two",
+        "fifteen",
+        "four",
+        "ten"
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"She started playing tennis when she was just four years old.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Ash is **humble**. What does **humble** mean?",
+      "choices": [
+        "She does not boast about how good she is.",
+        "She is very tall.",
+        "She talks a lot.",
+        "She is always serious."
+      ],
+      "answer": 0,
+      "explanation": "A humble person does not show off, even when they are very successful."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Ash's life in order.",
+      "items": [
+        "Ash was born in Ipswich.",
+        "Ash won the girls' title at Wimbledon.",
+        "Ash played cricket for the Brisbane Heat.",
+        "Ash won the French Open.",
+        "Ash won the Australian Open.",
+        "Ash retired from tennis."
+      ],
+      "explanation": "She was born in 1996, won the girls' Wimbledon title in 2011, played cricket after her 2014 break, won the French Open in 2019 and the Australian Open in 2022, and retired two months later."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Ash take a break from tennis in 2014?",
+      "choices": [
+        "She had hurt her arm.",
+        "She wanted to learn golf.",
+        "She had already won every tournament.",
+        "Being away from home so much was hard."
+      ],
+      "answer": 3,
+      "explanation": "The text says, \"Being away from home so much was hard. In 2014, Ash decided to take a break from tennis.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Ash wear a special dress when she won Wimbledon in 2021?",
+      "choices": [
+        "It was the rule at Wimbledon.",
+        "To honour Evonne Goolagong Cawley, who she looked up to.",
+        "Her old dress was lost.",
+        "To show she was the number one player."
+      ],
+      "answer": 1,
+      "explanation": "Ash had looked up to Evonne Goolagong Cawley since she was a child and wore the dress \"to honour her\", fifty years after Evonne won."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was Ash's retirement such a surprise?",
+      "choices": [
+        "She had never won a big tournament.",
+        "She had only just started playing.",
+        "She was going to play cricket again.",
+        "She was still the best women's player in the world."
+      ],
+      "answer": 3,
+      "explanation": "Ash retired \"while she was still the number one player\". Most players keep going while they are at the top."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **Time out for cricket** mostly about?",
+      "choices": [
+        "Ash's break from tennis, when she played cricket",
+        "how to play cricket",
+        "Ash's win at the French Open",
+        "Ash's first coach"
+      ],
+      "answer": 0,
+      "explanation": "This section tells how Ash took a break from tennis and played for the Brisbane Heat."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer think about Ash Barty?",
+      "choices": [
+        "She should have kept playing cricket.",
+        "She retired too early.",
+        "She is a true champion because of her hard work and kindness.",
+        "She was lucky to win."
+      ],
+      "answer": 2,
+      "explanation": "The last sentence says that \"hard work, kindness and knowing what really matters can make you a true champion\", like Ash."
+    }
+  ]
+}

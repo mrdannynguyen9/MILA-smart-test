@@ -1,0 +1,147 @@
+{
+  "id": "rd048",
+  "programId": "daily-learning",
+  "order": 1048,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Week on the Dairy Farm",
+  "blurb": "Read a diary about early mornings, hungry calves and one very muddy day.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Week on the Dairy Farm",
+      "kind": "Diary",
+      "body": "**Monday**\n\nI can't believe Uncle Sam gets up at half past four every single morning! When he knocked on my door, it was still pitch black outside and I could hear the cows mooing in the paddock. I pulled on my gumboots and followed him with a torch. The cows already knew it was milking time. They walked to the dairy in a long, patient line, as if they were queuing at the canteen.\n\n**Tuesday**\n\nToday I learned how milking works. Each cow steps onto a big round platform that turns very slowly, like a merry-go-round. Uncle Sam washes the cow's udder and attaches four soft cups. A machine gently sucks out the milk, and it flows through pipes into a huge, shiny steel tank, where it is kept cold. By the time the platform has gone all the way round, the cow is finished and steps off. Uncle Sam says the cows are milked twice a day, morning and afternoon, every day of the year. Even on Christmas Day!\n\n**Wednesday**\n\nMy favourite job is feeding the calves. They are only a few weeks old, with wet pink noses and wobbly legs. They drink milk from a bucket with a rubber teat on the side. One little calf, who I have named Biscuit, sucked my fingers when the bucket was empty. It felt like a slimy vacuum cleaner!\n\n**Thursday**\n\nA huge tanker truck came to collect the milk from the tank. The driver told me the milk would go to a factory to be made into cheese, butter and the milk we buy at the shops. I had never really thought about where milk comes from before. Now I'll think of Biscuit every time I have a bowl of cereal.\n\n**Friday**\n\nIt rained all day and the paddocks turned to mud. The cows didn't seem to mind, but I slipped over and landed right in a cowpat. Uncle Sam laughed so much he had to hold onto the gate. I did not laugh. Not at first, anyway.\n\n**Saturday**\n\nLast day. I said goodbye to Biscuit, and I'm sure she looked sad. Uncle Sam says I can come back in the spring holidays, when lots more calves are born. I'm already counting the days. I might even get up at half past four without complaining. Maybe."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What time does Uncle Sam get up each morning?",
+      "choices": [
+        "six o'clock",
+        "half past four",
+        "half past six",
+        "four o'clock"
+      ],
+      "answer": 1,
+      "explanation": "The writer says, \"Uncle Sam gets up at half past four every single morning!\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "It was **pitch black** outside. What does this mean?",
+      "choices": [
+        "It was raining hard.",
+        "It was very cold.",
+        "It was nearly lunchtime.",
+        "It was completely dark."
+      ],
+      "answer": 3,
+      "explanation": "Pitch is a very dark, sticky tar. \"Pitch black\" means so dark you can hardly see anything, which is why they needed a torch."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The cows walked \"as if they were queuing at the canteen\". What does this tell you about the cows?",
+      "choices": [
+        "They knew the routine and waited their turn.",
+        "They were hungry for lunch.",
+        "They were pushing and shoving.",
+        "They did not want to be milked."
+      ],
+      "answer": 0,
+      "explanation": "People queuing at a canteen wait in a line for their turn. The cows did the same because they already knew it was milking time."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the steps of milking in order, as the diary describes them.",
+      "items": [
+        "The cow steps onto the turning platform.",
+        "Uncle Sam washes the cow's udder.",
+        "Uncle Sam attaches four soft cups.",
+        "The milk flows through pipes into a cold tank.",
+        "The cow steps off the platform."
+      ],
+      "explanation": "Tuesday's entry explains each step: on, wash, cups, milk to the tank, and off when the platform has gone all the way round."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happens to the milk after the tanker truck collects it?",
+      "choices": [
+        "It is fed to the calves.",
+        "It is poured into the paddocks.",
+        "It goes to a factory to make cheese, butter and milk for shops.",
+        "It is kept in the dairy until Christmas."
+      ],
+      "answer": 2,
+      "explanation": "The driver said the milk \"would go to a factory to be made into cheese, butter and the milk we buy at the shops\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the writer feel about falling into a cowpat?",
+      "choices": [
+        "They laughed straight away.",
+        "They were cross with Biscuit.",
+        "They did not care at all.",
+        "They were upset at first, but later saw the funny side."
+      ],
+      "answer": 3,
+      "explanation": "The writer says, \"I did not laugh. Not at first, anyway.\" This means they did laugh about it later."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why is this text split up under the days of the week?",
+      "choices": [
+        "Each part was written on a different day.",
+        "The writer was learning the days of the week.",
+        "The cows are milked on different days.",
+        "Each day was on a different farm."
+      ],
+      "answer": 0,
+      "explanation": "A diary is written day by day. Each heading shows the day that part was written."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The diary ends with the word \"Maybe.\" What does this show?",
+      "choices": [
+        "The writer is sure they will get up early happily.",
+        "The writer is not really sure they could get up at half past four without complaining.",
+        "The writer might not go back to the farm.",
+        "Uncle Sam might not let the writer come back."
+      ],
+      "answer": 1,
+      "explanation": "The writer says they \"might even\" get up early without complaining, then adds \"Maybe.\" as a joke, because getting up so early is hard."
+    }
+  ]
+}

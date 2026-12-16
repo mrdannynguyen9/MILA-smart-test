@@ -1,0 +1,144 @@
+{
+  "id": "rd071",
+  "programId": "daily-learning",
+  "order": 1071,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Museum Sleepover",
+  "blurb": "A strange sound in a dark museum leads Mia and Oscar on a midnight mystery.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Museum Sleepover",
+      "kind": "Story",
+      "body": "When the lights went out at the Riverside Museum, the dinosaur skeleton looked much bigger than it had in the afternoon. Mia lay in her sleeping bag beside her best friend, Oscar, and stared up at its long, bony neck stretching into the dark.\n\n\"Lights out means no talking,\" Ms Kim had said. But nobody could sleep. It was the Year 3 museum sleepover, the most exciting night of the whole year.\n\n\"Mia,\" whispered Oscar. \"Did you hear that?\"\n\nMia listened. From somewhere deep inside the museum came a low, rumbling sound. Grrrrrr. Then silence. Then again: Grrrrrr.\n\n\"It's probably just the air conditioning,\" Mia whispered, but her heart was thudding.\n\nThe sound came again, louder this time. A few sleeping bags began to rustle. Somebody squeaked.\n\nMia grabbed her torch. \"Let's find out what it is,\" she said, even though her knees felt like jelly. Oscar nodded bravely, and together they tiptoed between the rows of sleeping bags.\n\nThey crept past the case of shiny beetles and the stuffed wombat with its glass eyes. The rumbling grew louder. Grrrrrr. Pfffff. Grrrrrr. Pfffff.\n\n\"It's coming from the Ancient Egypt room,\" breathed Oscar. \"Where the mummy is!\"\n\nMia took a deep breath and shone her torch through the doorway. The beam slid over a golden mask, a painted coffin, and then . . . a pair of large black boots.\n\nThe boots belonged to Mr Fraser, the night guard. He was slumped in a chair with his cap tipped over his eyes and his mouth wide open. Grrrrrr, he went. Pfffff.\n\nMia and Oscar looked at each other and clapped their hands over their mouths to stop the giggles escaping. Then they tiptoed all the way back.\n\nIn the main hall, Ms Kim was sitting up with her own torch. \"Where have you two been?\" she whispered sternly.\n\n\"We solved a mystery,\" said Mia. \"The mummy snores.\"\n\nMs Kim raised one eyebrow. Then, from far away, came the sound again. Grrrrrr. Pfffff. And the whole class, who had all been pretending to be asleep, burst out laughing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where were the children sleeping?",
+      "choices": [
+        "in the Ancient Egypt room",
+        "in tents in the museum garden",
+        "beneath a dinosaur skeleton in the museum",
+        "in their classroom at school"
+      ],
+      "answer": 2,
+      "explanation": "The first paragraph says Mia lay in her sleeping bag and \"stared up at\" the dinosaur skeleton's \"long, bony neck\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Mia's \"knees felt like jelly\". This tells you that she felt",
+      "choices": [
+        "scared.",
+        "hungry.",
+        "sleepy.",
+        "cold."
+      ],
+      "answer": 0,
+      "explanation": "Wobbly knees are a sign of fear. Mia was scared, but she was brave and went to look anyway."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mia say \"It's probably just the air conditioning\"?",
+      "choices": [
+        "She knew a lot about air conditioners.",
+        "She wanted Oscar to go to sleep.",
+        "She was cross with Oscar for talking.",
+        "She was trying to calm herself and Oscar down."
+      ],
+      "answer": 3,
+      "explanation": "Even as she said it, \"her heart was thudding\". She was trying to make the scary sound seem ordinary."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Oscar heard a rumbling sound.",
+        "Mia and Oscar crept past the beetles and the wombat.",
+        "Mia shone her torch into the Ancient Egypt room.",
+        "They found Mr Fraser asleep in a chair.",
+        "Ms Kim asked where they had been."
+      ],
+      "explanation": "The children heard the sound, crept through the museum, shone the torch, found the sleeping guard and then went back to Ms Kim."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Oscar think the sound might be coming from the mummy?",
+      "choices": [
+        "The mummy had moved in the afternoon.",
+        "The sound came from the Ancient Egypt room, where the mummy was.",
+        "Ms Kim told them the mummy could talk.",
+        "He saw the mummy's boots."
+      ],
+      "answer": 1,
+      "explanation": "Oscar worked out that the sound came from \"the Ancient Egypt room\" and remembered that was \"where the mummy is\"."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows Ms Kim spoke in a **serious, strict way**.",
+      "sentence": "\"Where have you two been?\" she whispered sternly.",
+      "answer": [
+        7
+      ],
+      "explanation": "Sternly means in a strict, serious way. Ms Kim was not pleased that they had left their sleeping bags."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "When Mia says \"The mummy snores\", she is",
+      "choices": [
+        "telling the truth, because the mummy was alive.",
+        "joking, because she knows it was Mr Fraser snoring.",
+        "trying to scare Ms Kim.",
+        "talking in her sleep."
+      ],
+      "answer": 1,
+      "explanation": "Mia saw that the noise came from Mr Fraser. She makes a joke because everyone had worried it was the mummy."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "How does the author make the middle of the story feel exciting and a bit spooky?",
+      "choices": [
+        "by using lots of numbers",
+        "by giving a list of museum rules",
+        "by repeating the strange sound and making it louder as the children get closer",
+        "by describing the bus trip to the museum"
+      ],
+      "answer": 2,
+      "explanation": "The sound \"Grrrrrr\" comes again and again, getting louder, so the reader wonders what it could be."
+    }
+  ]
+}

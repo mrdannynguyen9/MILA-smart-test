@@ -1,0 +1,144 @@
+{
+  "id": "rd041",
+  "programId": "daily-learning",
+  "order": 1041,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Low Like a Bucket",
+  "blurb": "Tuan gets a surprise job in a real cricket match.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Low Like a Bucket",
+      "kind": "Story",
+      "body": "Tuan had played backyard cricket with his cousins for as long as he could remember, but he had never kept wicket in a real match. Not until Saturday morning, when Coach Leila held out a pair of enormous padded gloves.\n\n\"Our keeper has a sore wrist,\" she said. \"Would you like to give it a go?\"\n\nTuan nodded before he could change his mind. The gloves swallowed his hands right up to the wrists. When he clapped them together, they made a soft, floppy thud, like two pillows meeting.\n\nThe Banksia Park Bandicoots were fielding first. Tuan crouched behind the stumps, his knees bent and his eyes on the bowler. The first ball bounced wide. He lunged sideways, and it thumped into his gloves. Somebody on the boundary clapped. Tuan grinned so hard his cheeks hurt.\n\nThe next ball was not so kind. It skidded low, slipped under his gloves and raced away to the fence for four runs. Tuan's face felt hot. He wanted to pull the gloves off and hide them at the bottom of his kitbag.\n\nBetween overs, Coach Leila jogged over. \"Everyone misses some,\" she said. \"Watch the ball all the way, and keep your gloves low, like a bucket waiting for rain.\"\n\nTuan whispered it to himself before every ball: Low like a bucket. Low like a bucket. He stopped three more balls, then four, then six. His legs ached from crouching, but he hardly noticed.\n\nOn the very last ball of the game, the other team needed two runs to win. Their batter charged down the pitch, swung hard and missed. The ball flew straight towards Tuan. He kept his gloves low, felt the smack of the ball, and knocked the bails off before the batter could scramble back.\n\n\"Howzat!\" shouted every Bandicoot at once.\n\nThe umpire raised one finger. Out! The Bandicoots had won by one run.\n\nHis teammates crowded around him, patting his helmet and cheering. After the game, Coach Leila handed him the team's tiny trophy, a plastic cricket ball painted gold, for player of the match.\n\nThat night Tuan fell asleep with the big gloves on the end of his bed. They still looked far too big. But somehow, they felt exactly right."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Coach Leila ask Tuan to keep wicket?",
+      "choices": [
+        "He was the best batter in the team.",
+        "He asked to try it.",
+        "The usual keeper had a sore wrist.",
+        "He had kept wicket in lots of matches."
+      ],
+      "answer": 2,
+      "explanation": "Coach Leila says, \"Our keeper has a sore wrist,\" before she asks Tuan to give it a go."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The gloves **swallowed** Tuan's hands. What does this tell you?",
+      "choices": [
+        "The gloves were much too big for him.",
+        "The gloves were wet inside.",
+        "The gloves hurt his hands.",
+        "The gloves were brand new."
+      ],
+      "answer": 0,
+      "explanation": "If something swallows your hands, your hands disappear inside it. The gloves were so big that his hands were lost inside them."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Tuan feel when the ball went past him for four runs?",
+      "choices": [
+        "bored",
+        "proud",
+        "sleepy",
+        "embarrassed"
+      ],
+      "answer": 3,
+      "explanation": "His face \"felt hot\" and he wanted to hide the gloves in his kitbag. These are signs he felt embarrassed."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Coach Leila said to keep his gloves low, \"like a bucket waiting for rain\". What did she mean?",
+      "choices": [
+        "Hold the gloves upside down.",
+        "Keep the gloves down and open, ready for the ball to drop in.",
+        "Put the gloves away if it starts to rain.",
+        "Use a bucket to catch the ball."
+      ],
+      "answer": 1,
+      "explanation": "A bucket waiting for rain sits low and open. Tuan should hold his gloves the same way so the ball goes in, instead of under them."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Coach Leila handed Tuan the gloves.",
+        "A ball slipped under Tuan's gloves for four runs.",
+        "Coach Leila gave Tuan some advice.",
+        "Tuan knocked the bails off on the last ball.",
+        "Tuan was given the player of the match trophy."
+      ],
+      "explanation": "Tuan got the gloves, missed a ball, got advice between overs, made the winning stumping on the last ball, and was given the trophy after the game."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the **sound** the ball made when it landed in Tuan's gloves.",
+      "sentence": "He lunged sideways, and it thumped into his gloves.",
+      "answer": [
+        5
+      ],
+      "explanation": "\"Thumped\" describes a dull, heavy sound, like the ball landing in thick padded gloves."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did the Bandicoots win the game?",
+      "choices": [
+        "by six runs",
+        "by one run",
+        "by two runs",
+        "by four runs"
+      ],
+      "answer": 1,
+      "explanation": "The story says, \"The Bandicoots had won by one run.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "At the end, the gloves \"still looked far too big\" but \"felt exactly right\". What does this show?",
+      "choices": [
+        "Tuan's hands had grown overnight.",
+        "Tuan wanted new gloves.",
+        "Tuan now felt he belonged as the team's keeper.",
+        "Tuan never wanted to keep wicket again."
+      ],
+      "answer": 2,
+      "explanation": "The gloves had not changed size. What changed was Tuan: after a great game, he felt confident and right in the job."
+    }
+  ]
+}

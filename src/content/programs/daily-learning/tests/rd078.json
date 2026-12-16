@@ -1,0 +1,144 @@
+{
+  "id": "rd078",
+  "programId": "daily-learning",
+  "order": 1078,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Week Jack and I Fell Out",
+  "blurb": "A poem about a fight, a long sad week and one small word that fixes it.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Week Jack and I Fell Out",
+      "kind": "Poem",
+      "body": "On Monday, Jack and I fell out\nat cricket by the shed.\n\"It's MY turn now!\" I told him.\n\"You've had ten goes!\" he said.\n\nI called him something nasty.\nHe kicked the stumps down flat.\nThen he stomped off to the bubblers,\nand that, I thought, was that.\n\nOn Tuesday I ate lunch alone.\nJack sat beside the gate.\nMy cheese and lettuce sandwich\nfelt heavy as a weight.\n\nOn Wednesday it was raining,\nall grey and cold and slow.\nThe rain went drip-drip-dripping\nlike the tears I didn't show.\n\nI watched him in the classroom\nas he built a tower of blocks.\nI wished that I could catch my words\nand lock them in a box.\n\nThat night at tea, Mum asked me why\nI pushed my peas around.\nI shrugged and didn't say a word\nand stared down at the ground.\n\nOn Thursday I was bursting,\nlike a balloon about to pop.\nA sorry sat inside my throat\nand would not reach the top.\n\nOn Friday, at the bubblers,\nI saw Jack in the line.\nMy heart was thumping loudly,\nbut I said, \"The fault was mine.\n\n\"I'm sorry that I called you names,\nand sorry that I shouted.\"\nJack looked at me, then grinned and said,\n\"I'm sorry that I pouted.\"\n\nWe shook on it like grown-ups do,\nthen laughed, because it's silly,\nand raced each other to the shed,\npast Mia, Max and Billy.\n\nSo now we take turns, fair and square.\nWe count our goes out loud.\nAnd when I hit a six, it's Jack\nwho cheers loudest in the crowd.\n\n\"Sorry\" is a tiny word,\ntwo beats and nothing more,\nbut it mended a whole week of sad\nand opened up a door."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did the two friends argue about?",
+      "choices": [
+        "who would sit by the gate",
+        "whose turn it was to bat at cricket",
+        "who built the best tower",
+        "who was first in line at the bubblers"
+      ],
+      "answer": 1,
+      "explanation": "In the first verse, the speaker says \"It's MY turn now!\" and Jack says \"You've had ten goes!\" at cricket."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the poem in order.",
+      "items": [
+        "The friends argued at cricket.",
+        "The speaker ate lunch alone.",
+        "The rain went drip-drip-dripping.",
+        "The speaker said sorry at the bubblers.",
+        "The friends took turns, fair and square."
+      ],
+      "explanation": "The poem goes through the week: Monday (the fight), Tuesday (lunch alone), Wednesday (rain), Friday (sorry), and then \"now\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The rain falls \"like the tears I didn't show\". What does this comparison tell you?",
+      "choices": [
+        "The speaker was very sad, even though they did not cry.",
+        "The speaker loves rainy days.",
+        "The speaker got wet on the way to school.",
+        "The speaker was crying in front of the class."
+      ],
+      "answer": 0,
+      "explanation": "The rain is compared to tears. The speaker felt like crying but kept the sadness inside."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"A sorry sat inside my throat and would not reach the top.\" What does this mean?",
+      "choices": [
+        "The speaker had a sore throat.",
+        "The speaker did not want to say sorry.",
+        "The speaker wanted to say sorry but found it hard to get the words out.",
+        "The speaker had already said sorry."
+      ],
+      "answer": 2,
+      "explanation": "The speaker was \"bursting\" to fix things, but the word sorry felt stuck. Saying sorry can be hard."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that **sounds like** the noise of the rain.",
+      "sentence": "The rain went drip-drip-dripping",
+      "answer": [
+        3
+      ],
+      "explanation": "\"Drip-drip-dripping\" copies the sound of falling raindrops. This is called onomatopoeia."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the speaker feel from Tuesday to Thursday?",
+      "choices": [
+        "happy and excited",
+        "angry and proud",
+        "bored but calm",
+        "lonely and sorry"
+      ],
+      "answer": 3,
+      "explanation": "The speaker ate lunch alone, felt sad like the rain and wished they could take back their words."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is most of this poem organised?",
+      "choices": [
+        "as a list of cricket rules",
+        "in time order, through the days of the week",
+        "from the most important idea to the least",
+        "as questions and answers"
+      ],
+      "answer": 1,
+      "explanation": "Many verses begin with a day, \"On Monday\", \"On Tuesday\" and so on, until Friday."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of the poem?",
+      "choices": [
+        "Cricket is a dangerous game.",
+        "Rainy days make people sad.",
+        "It is best to play alone.",
+        "Saying sorry can mend a friendship."
+      ],
+      "answer": 3,
+      "explanation": "The last verse says the tiny word \"sorry\" \"mended a whole week of sad and opened up a door\"."
+    }
+  ]
+}

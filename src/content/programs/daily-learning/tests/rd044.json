@@ -1,0 +1,148 @@
+{
+  "id": "rd044",
+  "programId": "daily-learning",
+  "order": 1044,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Every School Needs Chickens",
+  "blurb": "Read why one student thinks every school should keep chickens.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every School Needs Chickens",
+      "kind": "Persuasive text",
+      "body": "Imagine walking past a little shed at recess and hearing a friendly cluck-cluck. Our school should keep its own chickens, and I believe every school should. Here is why.\n\nFirst, chickens are brilliant at cutting down waste. Every day, our school throws away a huge pile of apple cores, crusts and lettuce leaves. Chickens love scraps like these. Instead of ending up in the bin and then in a smelly tip, our leftovers could become chicken dinners. That is better for the planet and better for the chickens.\n\nSecond, chickens give back. A few healthy hens can lay plenty of eggs each week. Our canteen could use them in fresh egg sandwiches, or we could sell them to families to raise money for the school. Even chicken poo is useful! Gardeners call it manure, and it helps vegetables grow big and strong.\n\nThird, looking after chickens teaches us to be responsible. Chickens need fresh water, food and a clean coop every single day. If each class took turns being chicken keepers, we would all learn how to care for living things. Many students feel calm and happy around animals, even on a tricky day.\n\nSome people might say, \"Who will look after the chickens in the holidays?\" That is a fair question, but there is an easy answer. Families could sign up for a week each and visit the school to feed the hens and collect the eggs. Many schools already do this, and their chickens are happy and healthy.\n\nOthers might worry that chickens are noisy or smelly. Hens are actually quite quiet, and we would not need a noisy rooster, because hens lay eggs without one. A coop that is cleaned regularly does not smell.\n\nChickens cost very little to keep, they help the environment and they teach us important lessons. Let's ask our principal to build a coop next term. Our school will be cleaner, greener and a whole lot more fun, one cluck at a time!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main purpose?",
+      "choices": [
+        "to explain how chickens lay eggs",
+        "to tell a funny story about a chicken",
+        "to persuade readers that the school should keep chickens",
+        "to describe what a coop looks like"
+      ],
+      "answer": 2,
+      "explanation": "The writer says, \"Our school should keep its own chickens,\" and then gives reasons to convince the reader."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** useful things does the writer say chickens give back?",
+      "choices": [
+        "feathers for pillows",
+        "eggs",
+        "milk",
+        "manure for gardens",
+        "wool"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "In the \"Second\" paragraph the writer says hens lay eggs, and their poo, called manure, helps vegetables grow."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does **manure** mean in this text?",
+      "choices": [
+        "animal droppings that help plants grow",
+        "a kind of chicken food",
+        "a shed for chickens",
+        "a type of vegetable"
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"Gardeners call it manure, and it helps vegetables grow big and strong.\" It is talking about chicken poo."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin three paragraphs with **First**, **Second** and **Third**?",
+      "choices": [
+        "to show the order the chickens should be bought",
+        "to count the number of chickens",
+        "to show these are the most boring reasons",
+        "to set out each reason clearly, one at a time"
+      ],
+      "answer": 3,
+      "explanation": "These words show the reader where each new reason starts, so the argument is easy to follow."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer include what \"some people might say\"?",
+      "choices": [
+        "to show that chickens are a bad idea",
+        "to answer worries that readers might have",
+        "to make the text longer",
+        "to tell readers about the school holidays"
+      ],
+      "answer": 1,
+      "explanation": "By raising a worry and then giving \"an easy answer\", the writer makes the argument stronger."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why does the writer say the school would not need a rooster?",
+      "choices": [
+        "Roosters cost too much money.",
+        "Roosters are too hard to catch.",
+        "Hens lay eggs without a rooster.",
+        "Roosters do not eat scraps."
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"we would not need a noisy rooster, because hens lay eggs without one.\""
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **small leftover bits of food**.",
+      "sentence": "Chickens love scraps like these.",
+      "answer": [
+        2
+      ],
+      "explanation": "Scraps are leftover bits of food, like the apple cores, crusts and lettuce leaves in the sentence before."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How does the writer sound in the last paragraph?",
+      "choices": [
+        "hopeful and excited",
+        "angry and upset",
+        "worried and unsure",
+        "bored and tired"
+      ],
+      "answer": 0,
+      "explanation": "The writer suggests a plan for next term and finishes with \"cleaner, greener and a whole lot more fun\", which sounds hopeful and excited."
+    }
+  ]
+}

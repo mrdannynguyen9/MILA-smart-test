@@ -1,0 +1,45 @@
+{
+  "id": "pd057",
+  "programId": "daily-learning",
+  "order": 2057,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Ribbons and Books",
+  "blurb": "Solve measuring problems in more than one step.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella has a ribbon **2 m** long. She cuts off **5 pieces**, each **35 cm** long, to tie up presents. How much ribbon is **left**?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "25"
+      ],
+      "hint": "How many centimetres are in 2 m? How much do the 5 pieces use?",
+      "explanation": "1. 2 m = **200 cm**.\n2. 5 pieces: 5 × 35 = **175 cm** (5 × 30 = 150, 5 × 5 = 25).\n3. Left: 200 − 175 = **25 cm**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A box with **4 books** in it weighs **2 kg 200 g**. The same box with only **2 of the books** weighs **1 kg 200 g**. All the books weigh the same. How heavy is the **empty box**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "200"
+      ],
+      "hint": "What is different between the two weighings? That tells you what 2 books weigh.",
+      "explanation": "1. Taking out 2 books made it 1 kg lighter, so **2 books weigh 1 kg** (1000 g) and 1 book weighs **500 g**.\n2. The box with 2 books weighs 1200 g, and the 2 books are 1000 g of that.\n3. The empty box: 1200 − 1000 = **200 g**."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "rd049",
+  "programId": "daily-learning",
+  "order": 1049,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Why Play Just One Sport?",
+  "blurb": "Read why one writer thinks kids should try more than one sport.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Why Play Just One Sport?",
+      "kind": "Persuasive text",
+      "body": "Do you play the same sport all year round? Lots of children do. But I believe kids our age should play more than one sport, and here are my reasons.\n\nFirst, different sports build different skills. Swimming makes your heart and lungs strong. Basketball teaches you to bounce, pass and think quickly. Gymnastics improves your balance and flexibility, and soccer is great for footwork and teamwork. When you mix them together, you become a better all-round athlete. Many coaches say that a child who plays tennis often becomes a better footy player too, because they have learned to watch a moving ball and react fast.\n\nSecond, playing only one sport can wear out your body. If you do the same movements again and again, week after week, some muscles and joints get tired and sore. Changing sports gives those parts of your body a rest while you keep active in other ways.\n\nThird, trying new sports is simply more fun. Imagine doing the same training drills every single week for years. Even if you love your sport, you might start to feel bored. A new sport brings new friends, new challenges and the thrill of learning something from the very start.\n\nSome people say that if you want to be a champion, you need to pick one sport early and stick with it. But many famous athletes played lots of different sports when they were young. Some Australian sporting stars have even played two different sports at the top level! There is plenty of time to choose a favourite later.\n\nOthers worry that too many sports will make kids too busy. That is a fair point. You do not have to play everything at once. You could play netball in winter and cricket in summer, or try a new sport each school holidays.\n\nSo, next time sign-ups open, why not try something different? Pick up a racquet, a paddle or a frisbee. You might discover a new favourite, and your body will thank you for it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer trying to persuade readers to do?",
+      "choices": [
+        "play more than one sport",
+        "give up sport altogether",
+        "become a famous champion",
+        "only play tennis"
+      ],
+      "answer": 0,
+      "explanation": "In the first paragraph the writer says, \"kids our age should play more than one sport\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which sport does the writer say improves balance?",
+      "choices": [
+        "swimming",
+        "basketball",
+        "gymnastics",
+        "soccer"
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"Gymnastics improves your balance and flexibility.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is an **all-round athlete**?",
+      "choices": [
+        "someone who only runs in circles",
+        "someone who is good at many different skills",
+        "someone who trains all year round",
+        "someone who has won every race"
+      ],
+      "answer": 1,
+      "explanation": "All-round means good at lots of things. Mixing sports gives you many different skills."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** reasons does the writer give for playing more than one sport?",
+      "choices": [
+        "It is cheaper.",
+        "It builds different skills.",
+        "You win more trophies.",
+        "It gives parts of your body a rest.",
+        "You get less homework."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "The \"First\" reason is that different sports build different skills. The \"Second\" reason is that changing sports gives tired muscles and joints a rest."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph beginning \"Some people say\" do?",
+      "choices": [
+        "It gives the writer's first reason.",
+        "It tells a story about a champion.",
+        "It lists sports to try in summer.",
+        "It gives a different opinion and then argues against it."
+      ],
+      "answer": 3,
+      "explanation": "The writer shares what \"some people say\" about sticking with one sport, then answers with \"But many famous athletes played lots of different sports\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention that a tennis player can become a better footy player?",
+      "choices": [
+        "to show that tennis is better than footy",
+        "to say that footy players should stop playing",
+        "to show that skills from one sport can help in another",
+        "to explain the rules of tennis"
+      ],
+      "answer": 2,
+      "explanation": "Watching a moving ball and reacting fast are learned in tennis but help in footy too. This supports the writer's first reason."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **a feeling of great excitement**.",
+      "sentence": "A new sport brings new friends, new challenges and the thrill of learning something from the very start.",
+      "answer": [
+        10
+      ],
+      "explanation": "A thrill is a sudden feeling of excitement, like the one you get when you learn something new."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The writer says \"your body will thank you for it\". What does this mean?",
+      "choices": [
+        "Your body will say thank you out loud.",
+        "Trying new sports will be good for your health.",
+        "You will get a thank-you card.",
+        "Your body will feel very tired."
+      ],
+      "answer": 1,
+      "explanation": "A body cannot really say thank you. The writer means that playing different sports is good for your body."
+    }
+  ]
+}

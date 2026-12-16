@@ -1,0 +1,44 @@
+{
+  "id": "pd068",
+  "programId": "daily-learning",
+  "order": 2068,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST01",
+    "VC2M3ST03",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Survey Time",
+  "blurb": "Make sense of survey answers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ms Kaur asked her class, **\"How do you get to school?\"** Every child gave one answer. **8** walk. **3 fewer** ride a bike than walk. **3** come by bus. **Twice as many** come by car as by bus. How many children answered?",
+      "inputMode": "numeric",
+      "answer": [
+        "22"
+      ],
+      "hint": "Work out each group one at a time, then add them up.",
+      "explanation": "1. Bike: 8 − 3 = **5**. Car: 3 × 2 = **6**.\n2. Walk 8 + bike 5 + bus 3 + car 6 = **22**.\n3. **22** children answered the survey."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Class 3B did a survey. All **25** children answered two questions: \"Do you have a dog?\" and \"Do you have a cat?\" **14** have a dog. **9** have a cat. **4** of them have **both**. How many children have **no dog and no cat**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "hint": "The 4 children with both pets were counted with the dogs **and** with the cats.",
+      "explanation": "1. Dog only: 14 − 4 = **10**. Cat only: 9 − 4 = **5**.\n2. Children with a dog or a cat: 10 + 5 + 4 = **19**.\n3. No dog and no cat: 25 − 19 = **6** children."
+    }
+  ]
+}

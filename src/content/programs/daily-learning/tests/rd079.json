@@ -1,0 +1,150 @@
+{
+  "id": "rd079",
+  "programId": "daily-learning",
+  "order": 1079,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Our School Should Hold a Careers Day",
+  "blurb": "Why one day of visitors could open students' eyes to hundreds of jobs.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Our School Should Hold a Careers Day",
+      "kind": "Persuasive text",
+      "body": "What do you want to be when you grow up? Maybe you dream of being a vet, a pilot, a builder or a chef. But how much do you really know about these jobs? I think our school should hold a Careers Day, when people from our community come to talk to students about their work.\n\nFirstly, a Careers Day would help us learn about jobs we have never heard of. Most of us know what teachers, doctors and police officers do. But what about a sound engineer, a park ranger, a crane driver or a pastry chef? There are so many interesting jobs out there. If we never hear about them, how can we dream about doing them one day?\n\nSecondly, hearing from real workers would show us why our school subjects matter. A builder could explain how she uses maths to measure and cut timber. A newspaper journalist could show how he uses writing every single day. When students see how lessons are used in real jobs, they try harder in class.\n\nThirdly, a Careers Day would bring our community together. Many parents, grandparents and neighbours have amazing jobs. They could bring along their tools, their uniforms and even their work vehicles. Imagine a tow truck, a street sweeper or a tractor parked on our oval! Our visitors would get to know our school, and we would get the chance to thank the people who help keep our town running.\n\nSome people might say that primary school students are too young to think about jobs. It is true that we have many years to go before we need to choose. However, learning about jobs now is not about choosing. It is about exploring, asking questions and having fun.\n\nA Careers Day would only need one day, a few visitors and some tables in the school hall. I hope our principal will agree to hold one this year. Who knows what we might want to be by the end of it?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer trying to persuade the principal to do?",
+      "choices": [
+        "hold a Careers Day at the school",
+        "buy a tractor for the oval",
+        "let students leave school early",
+        "hire a new maths teacher"
+      ],
+      "answer": 0,
+      "explanation": "The writer says \"I think our school should hold a Careers Day\" and hopes \"our principal will agree to hold one this year\"."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which jobs does the writer give as examples of jobs students may **never have heard of**? Choose **three**.",
+      "choices": [
+        "teacher",
+        "sound engineer",
+        "park ranger",
+        "police officer",
+        "crane driver"
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "The writer says most students already know teachers, doctors and police officers, \"But what about a sound engineer, a park ranger, a crane driver or a pastry chef?\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention a builder who uses maths?",
+      "choices": [
+        "to show that builders are good at school",
+        "to show that school subjects are used in real jobs",
+        "to explain how to cut timber",
+        "to say that maths is the most important subject"
+      ],
+      "answer": 1,
+      "explanation": "This example supports the second reason: hearing from workers \"would show us why our school subjects matter\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"People from our **community**\". What is a **community**?",
+      "choices": [
+        "a building where people work",
+        "a kind of school subject",
+        "the people who live and work in an area",
+        "a group of teachers"
+      ],
+      "answer": 2,
+      "explanation": "The writer lists \"parents, grandparents and neighbours\". A community is the people who live and work around you."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people might say\" do?",
+      "choices": [
+        "It gives the writer's first reason.",
+        "It describes the school hall.",
+        "It lists the visitors who will come.",
+        "It answers people who think students are too young to learn about jobs."
+      ],
+      "answer": 3,
+      "explanation": "The writer admits \"we have many years to go\", then argues that learning about jobs now is about exploring, not choosing."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"It is about **exploring**, asking questions and having fun.\" What does **exploring** mean here?",
+      "choices": [
+        "finding out about new things",
+        "travelling to a far-away country",
+        "choosing a job for life",
+        "staying in one place"
+      ],
+      "answer": 0,
+      "explanation": "Exploring means looking around and discovering new things. Here, it means finding out about different jobs."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What could visitors bring to Careers Day, according to the writer?",
+      "choices": [
+        "food and drinks for everyone",
+        "their tools, uniforms and work vehicles",
+        "books about their jobs",
+        "photos of their families"
+      ],
+      "answer": 1,
+      "explanation": "The third reason says visitors \"could bring along their tools, their uniforms and even their work vehicles\"."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the writer thinks a Careers Day would be **easy** to organise.",
+      "sentence": "A Careers Day would only need one day, a few visitors and some tables in the school hall.",
+      "answer": [
+        4
+      ],
+      "explanation": "\"Only\" shows that not much is needed: just one day, a few visitors and some tables."
+    }
+  ]
+}

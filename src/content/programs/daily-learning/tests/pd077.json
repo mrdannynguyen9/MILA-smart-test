@@ -1,0 +1,46 @@
+{
+  "id": "pd077",
+  "programId": "daily-learning",
+  "order": 2077,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Five-Digit Puzzles",
+  "blurb": "Crack clues about big numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "I am a 5-digit number made with the digits **1, 2, 3, 4 and 5**, each used once. My ten thousands digit is the biggest digit. My ones digit is the smallest. My hundreds digit is 3. My tens digit is bigger than my thousands digit. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "52341",
+        "52 341"
+      ],
+      "hint": "Fill in the places you know for sure first: ten thousands, ones and hundreds.",
+      "explanation": "1. Ten thousands = **5**, ones = **1**, hundreds = **3**: 5 _ 3 _ 1.\n2. 2 and 4 are left. The tens digit is bigger, so tens = **4** and thousands = **2**.\n3. The number is **52 341**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Use all five cards once to make the 5-digit number that is **closest to 50 000**.",
+      "image": "<svg viewBox='0 0 360 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='39' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><rect x='80' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='109' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='150' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='179' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='220' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='249' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='290' y='10' width='58' height='76' rx='8' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='319' y='62' font-size='36' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "48620",
+        "48 620"
+      ],
+      "hint": "You can't make 50 000. Try the biggest number that starts with 4 and the smallest that starts with 6.",
+      "explanation": "1. You can't make 50 000. The biggest number starting with 4 is **48 620**. Count on to 50 000: 48 620 → 49 000 is 380, then 49 000 → 50 000 is 1000, so it is **1380** away.\n2. The smallest number starting with 6 is **60 248**. It is more than **10 000** away.\n3. 48 620 is much closer, so the answer is **48 620**."
+    }
+  ]
+}

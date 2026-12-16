@@ -1,0 +1,148 @@
+{
+  "id": "rd054",
+  "programId": "daily-learning",
+  "order": 1054,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Our School Needs a Board Game Club",
+  "blurb": "Read why one student thinks a board game club would be good for everyone.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Our School Needs a Board Game Club",
+      "kind": "Persuasive text",
+      "body": "Picture this: it is lunchtime, and a group of friends is huddled around a table, laughing, groaning and cheering as the dice roll. That is what a board game club would look like, and our school needs one.\n\nBoard games are great for our brains. When you play a game like Snakes and Ladders, you count spaces and add up the dice. Card games help you remember which cards have already been played. Strategy games such as draughts make you plan ahead and think about what your opponent might do next. These are the same skills we use in maths and problem solving, but they feel like fun instead of work.\n\nBoard games also teach us how to get along with others. You have to take turns, follow the rules and wait patiently. You also learn how to lose without sulking and how to win without boasting. These skills help us in the playground and in the classroom too.\n\nNot everyone enjoys running around at lunchtime. Some students like quieter activities, and on some days it is simply too hot or too windy to be outside. A board game club would give everyone a place to go where they can have fun and make new friends. You do not need to be fast or strong to win a board game.\n\nSome people might say that board games are old-fashioned now that we have tablets and video games. But board games bring people face to face. You can see your friends' faces when they roll a six or slide down a snake. You can hear them laugh. A screen cannot give you that.\n\nOthers might think a club would cost too much. It would not. Lots of families have games at home that they no longer use, and they could donate them. All we need is a room, a few tables and a teacher who is willing to help.\n\nSo let's roll the dice and give it a go! Sign the petition at the office this week, and let's start a board game club next term. Your move!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main aim?",
+      "choices": [
+        "to explain the rules of Snakes and Ladders",
+        "to convince readers to start a board game club",
+        "to tell readers to stop playing video games",
+        "to sell old board games"
+      ],
+      "answer": 1,
+      "explanation": "The writer says \"our school needs one\" and ends by asking readers to sign the petition to start a club."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the writer say you do when you play Snakes and Ladders?",
+      "choices": [
+        "remember which cards were played",
+        "plan many moves ahead",
+        "run around the playground",
+        "count spaces and add up the dice"
+      ],
+      "answer": 3,
+      "explanation": "The text says, \"When you play a game like Snakes and Ladders, you count spaces and add up the dice.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is an **opponent**?",
+      "choices": [
+        "the person you are playing against",
+        "the person who wrote the rules",
+        "a piece on the game board",
+        "a teacher who helps"
+      ],
+      "answer": 0,
+      "explanation": "In a game like draughts, your opponent is the other player. You try to work out what they might do next."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** things does the writer say board games teach us about getting along?",
+      "choices": [
+        "taking turns",
+        "running fast",
+        "losing without sulking",
+        "using a tablet",
+        "shouting loudly"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The third paragraph says, \"You have to take turns\" and \"You also learn how to lose without sulking.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph beginning \"Some people might say\" do?",
+      "choices": [
+        "It gives the date the club will start.",
+        "It explains how to play draughts.",
+        "It gives a different opinion and then argues back.",
+        "It lists games families could donate."
+      ],
+      "answer": 2,
+      "explanation": "The writer shares the idea that board games are \"old-fashioned\", then argues back that they \"bring people face to face\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention days that are too hot or too windy?",
+      "choices": [
+        "to show that a board game club would give students somewhere indoors to go",
+        "to complain about the weather",
+        "to explain why sport is cancelled",
+        "to show that board games are played outside"
+      ],
+      "answer": 0,
+      "explanation": "On those days it is hard to be outside, so a club gives students \"a place to go where they can have fun\"."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **bragging** or **showing off**.",
+      "sentence": "You also learn how to lose without sulking and how to win without boasting.",
+      "answer": [
+        13
+      ],
+      "explanation": "Boasting means bragging about how well you did. Good players win without showing off."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The text ends with \"Your move!\" Why is this a clever ending?",
+      "choices": [
+        "It tells readers to move to a new room.",
+        "It means the reader has lost the game.",
+        "It explains how pieces move on a board.",
+        "It sounds like a game, and it means it is now the reader's turn to act."
+      ],
+      "answer": 3,
+      "explanation": "In a board game, \"Your move!\" means it is your turn. Here it also tells the reader it is their turn to act and sign the petition."
+    }
+  ]
+}

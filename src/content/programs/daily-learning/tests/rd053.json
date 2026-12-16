@@ -1,0 +1,148 @@
+{
+  "id": "rd053",
+  "programId": "daily-learning",
+  "order": 1053,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Lyrebird's Concert",
+  "blurb": "A poem about a plain brown bird with the most surprising voice in the bush.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Lyrebird's Concert",
+      "kind": "Poem",
+      "body": "Deep in the fern gully, cool, green and still,\nwhere mist hangs like cobwebs along the damp hill,\na brown bird is scratching through leaves on the ground,\nthen hops on a mound and looks slowly around.\n\nHe's plain as a sparrow and dull as a stick,\nbut wait just a moment: he's got a great trick.\nHe fans out his tail into silvery lace\nand tips it right over his back and his face.\n\nAnd then the show starts. He throws open his beak,\nand out comes a kookaburra's chuckling shriek,\na whipbird's sharp crack and a magpie's sweet tune,\na currawong calling to wake up the moon.\n\nThe rosellas go ting and the thornbills go peep,\nthe black cockatoos give a long, wailing weep.\nI search all the branches for birds I can't see,\nbut nobody's there but the lyrebird and me.\n\nHe's borrowed the voices of all of his friends,\nhe mixes and stitches their starts and their ends.\nAnd then, in the middle, a sound that is new:\na click and a whirr, like a camera would do!\n\nHe's copied the bushwalkers' gadgets and things,\ntheir beeps and their buzzes, their pings and their rings.\nHe's copied a chainsaw that roared in the hills,\nand car alarms wailing their whoops and their trills.\n\nHe sings for the females who hide in the ferns,\nand shows off each sound of the forest he learns.\nThe more he can copy, the longer his song,\nthe more they will listen and follow along.\n\nYou'll find him on ten cents, his tail in the air,\nin pockets and purses and money jars everywhere.\nBut nothing compares to the real thing, I find,\na bird with the sounds of the bush in his mind.\n\nSo if you go walking where tall gum trees grow\nand hear twenty birds singing all in a row,\ncreep quietly closer and peek through the leaves:\nit might be one bird with a song up his sleeves!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is the lyrebird at the start of the poem?",
+      "choices": [
+        "on a beach",
+        "in a city park",
+        "in a fern gully",
+        "on a farm fence"
+      ],
+      "answer": 2,
+      "explanation": "The first line says, \"Deep in the fern gully, cool, green and still\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The lyrebird is \"dull as a stick\". What does this tell you about how he looks?",
+      "choices": [
+        "He is plain and not brightly coloured.",
+        "He is thin like a stick.",
+        "He is boring to listen to.",
+        "He cannot move."
+      ],
+      "answer": 0,
+      "explanation": "The line before says he is \"plain as a sparrow\". Dull here means not bright, so he is a plain brown bird."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the speaker search the branches?",
+      "choices": [
+        "to find the lyrebird's nest",
+        "to look for the camera",
+        "to pick some leaves",
+        "because they think lots of different birds are singing"
+      ],
+      "answer": 3,
+      "explanation": "The lyrebird copies so many birds that the speaker looks for them all, but \"nobody's there but the lyrebird and me\"."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Tap the word that rhymes with **beak**.",
+      "sentence": "and out comes a kookaburra's chuckling shriek,",
+      "answer": [
+        6
+      ],
+      "explanation": "Beak and shriek end with the same sound, -eak. In this poem, each pair of lines rhymes."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** sounds made by people's machines does the lyrebird copy?",
+      "choices": [
+        "a camera",
+        "a whipbird",
+        "a chainsaw",
+        "a magpie",
+        "a thunderstorm"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The poem says he makes \"a click and a whirr, like a camera would do\" and that he has \"copied a chainsaw\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the lyrebird sing such a long song full of copied sounds?",
+      "choices": [
+        "to scare away the bushwalkers",
+        "to impress the females",
+        "to call the rain",
+        "to wake up the moon"
+      ],
+      "answer": 1,
+      "explanation": "The poem says, \"He sings for the females who hide in the ferns, and shows off each sound of the forest he learns.\" The more he can copy, \"the more they will listen\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The last line says \"a song up his sleeves\". This plays on the saying \"a trick up your sleeve\". What does it mean here?",
+      "choices": [
+        "The bird is wearing a jumper.",
+        "The bird is hiding from the speaker.",
+        "The bird has a surprise ready to share.",
+        "The bird has stopped singing."
+      ],
+      "answer": 2,
+      "explanation": "Having something \"up your sleeve\" means having a hidden surprise. The lyrebird's surprise is his amazing copied song."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker feel about the lyrebird?",
+      "choices": [
+        "bored by its plain feathers",
+        "amazed by what it can do",
+        "scared of its loud noises",
+        "annoyed that it copies others"
+      ],
+      "answer": 1,
+      "explanation": "The speaker describes his \"great trick\", says \"nothing compares to the real thing\" and tells readers to creep closer to see him. They are amazed."
+    }
+  ]
+}

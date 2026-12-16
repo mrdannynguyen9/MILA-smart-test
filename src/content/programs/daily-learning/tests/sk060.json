@@ -1,0 +1,392 @@
+{
+  "id": "sk060",
+  "programId": "daily-learning",
+  "order": 60,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05"
+  ],
+  "title": "Right Angles",
+  "blurb": "Today you'll find right angles (square corners) in shapes and all around you.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "What is a right angle?",
+      "body": "Where two straight lines meet, they make an **angle**.\n\nA **right angle** is a **square corner**, like the corner of a book. It is a **quarter turn**.\n\nWe often mark a right angle with a little square.",
+      "image": "<svg viewBox='0 0 380 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='150' x2='160' y2='150' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><line x1='40' y1='150' x2='40' y2='30' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><polyline points='56,150 56,134 40,134' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><circle cx='40' cy='150' r='4' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><text x='100' y='190' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>a right angle</text><rect x='220' y='40' width='130' height='110' rx='2' fill='#7FB3E6' stroke='#1F2A44' stroke-width='3'/><text x='285' y='100' font-size='18' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>BOOK</text><polyline points='220,134 236,134 236,150' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><text x='285' y='190' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>a square corner</text></svg>"
+    },
+    {
+      "title": "Right angles in shapes",
+      "body": "A **square** and a **rectangle** each have **4** right angles.\n\nThis triangle has **1** right angle.\n\nTo check a corner, hold the corner of a piece of paper in it. If it fits exactly, it is a right angle.",
+      "image": "<svg viewBox='0 0 560 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='35,20 145,20 145,130 35,130' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/><polyline points='35,34 49,34 49,20' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='131,20 131,34 145,34' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='145,116 131,116 131,130' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='49,130 49,116 35,116' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><text x='90' y='172' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>square: 4</text><polygon points='205,37.9 345,37.9 345,112.1 205,112.1' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/><polyline points='205,51.9 219,51.9 219,37.9' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='331,37.9 331,51.9 345,51.9' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='345,98.1 331,98.1 331,112.1' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='219,112.1 219,98.1 205,98.1' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><text x='275' y='172' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>rectangle: 4</text><polygon points='390,23.7 390,126.3 530,126.3' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/><polyline points='390,112.3 404,112.3 404,126.3' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><text x='460' y='172' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>triangle: 1</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.angles",
+        "prompt": "A right angle is the same as which turn?",
+        "choices": [
+          "a quarter turn",
+          "a half turn",
+          "a full turn",
+          "a three-quarter turn"
+        ],
+        "answer": 0,
+        "explanation": "A right angle is a **quarter turn**, like the minute hand going from 12 to 3.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which of these is a **right angle**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='95' x2='125' y2='95' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><line x1='40' y1='95' x2='100.1' y2='34.9' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='40' cy='95' r='4' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='75' y1='95' x2='135' y2='95' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><line x1='75' y1='95' x2='32.6' y2='52.6' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='75' cy='95' r='4' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='95' x2='125' y2='95' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><line x1='40' y1='95' x2='40' y2='10' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='40' cy='95' r='4' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='95' x2='125' y2='95' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><line x1='40' y1='95' x2='82.5' y2='21.4' stroke='#1F2A44' stroke-width='4' stroke-linecap='round'/><circle cx='40' cy='95' r='4' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>"
+      ],
+      "explanation": "A right angle is a **square corner**. Picture C is the square corner."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles does this square have?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='38,18 162,18 162,142 38,142' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "explanation": "Every corner of a square is a square corner: **4** right angles."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles make a **full turn**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "A right angle is a quarter turn, and **4** quarter turns make a full turn."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which of these has a **right angle** corner?",
+      "choices": [
+        "the tip of a slice of pizza",
+        "the corner of a book",
+        "the edge of a round plate",
+        "the point of a sharp pencil"
+      ],
+      "answer": 1,
+      "explanation": "A book has **square corners**. A pizza tip and a pencil point are sharper; a plate is round."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which could you use to **check** if a corner is a right angle?",
+      "choices": [
+        "a piece of string",
+        "a round lid",
+        "a ball",
+        "the corner of a piece of paper"
+      ],
+      "answer": 3,
+      "explanation": "Paper has square corners. If the corner of the paper fits exactly, it is a **right angle**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "At which time do the clock hands make a **right angle**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='70' r='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='3.5'/><line x1='70' y1='13' x2='70' y2='21' stroke='#1F2A44' stroke-width='2.4'/><line x1='76' y1='13.3' x2='75.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='14.2' x2='81' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='15.8' x2='86.4' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='93.2' y1='17.9' x2='91.6' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='20.6' x2='94.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='103.5' y1='23.9' x2='101.2' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='27.6' x2='105.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='31.9' x2='109.4' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='116.1' y1='36.5' x2='112.9' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='41.5' x2='112.4' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='122.1' y1='46.8' x2='118.4' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='52.4' x2='120.4' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='58.1' x2='121.8' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='126.7' y1='64' x2='122.7' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='127' y1='70' x2='119' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='126.7' y1='76' x2='122.7' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='81.9' x2='121.8' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='87.6' x2='120.4' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='122.1' y1='93.2' x2='118.4' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='98.5' x2='112.4' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='116.1' y1='103.5' x2='112.9' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='108.1' x2='109.4' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='112.4' x2='105.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='103.5' y1='116.1' x2='101.2' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='119.4' x2='94.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='93.2' y1='122.1' x2='91.6' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='124.2' x2='86.4' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='125.8' x2='81' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='76' y1='126.7' x2='75.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='70' y1='127' x2='70' y2='119' stroke='#1F2A44' stroke-width='2.4'/><line x1='64' y1='126.7' x2='64.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='125.8' x2='59' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='124.2' x2='53.6' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='46.8' y1='122.1' x2='48.4' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='119.4' x2='45.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='36.5' y1='116.1' x2='38.8' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='112.4' x2='34.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='108.1' x2='30.6' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='23.9' y1='103.5' x2='27.1' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='98.5' x2='27.6' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='17.9' y1='93.2' x2='21.6' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='87.6' x2='19.6' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='81.9' x2='18.2' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='13.3' y1='76' x2='17.3' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='13' y1='70' x2='21' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='13.3' y1='64' x2='17.3' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='58.1' x2='18.2' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='52.4' x2='19.6' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.9' y1='46.8' x2='21.6' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='41.5' x2='27.6' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='23.9' y1='36.5' x2='27.1' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='31.9' x2='30.6' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='27.6' x2='34.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='36.5' y1='23.9' x2='38.8' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='20.6' x2='45.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='46.8' y1='17.9' x2='48.4' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='15.8' x2='53.6' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='14.2' x2='59' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='64' y1='13.3' x2='64.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><text x='88' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='101.2' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='106' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='101.2' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='88' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='70' y='112' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='52' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='38.8' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='34' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='38.8' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='52' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='70' y='40' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='70' y1='70' x2='100' y2='70' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='70' y1='70' x2='70' y2='23.2' stroke='#1F2A44' stroke-width='3.5' stroke-linecap='round'/><circle cx='70' cy='70' r='5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='70' r='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='3.5'/><line x1='70' y1='13' x2='70' y2='21' stroke='#1F2A44' stroke-width='2.4'/><line x1='76' y1='13.3' x2='75.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='14.2' x2='81' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='15.8' x2='86.4' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='93.2' y1='17.9' x2='91.6' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='20.6' x2='94.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='103.5' y1='23.9' x2='101.2' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='27.6' x2='105.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='31.9' x2='109.4' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='116.1' y1='36.5' x2='112.9' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='41.5' x2='112.4' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='122.1' y1='46.8' x2='118.4' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='52.4' x2='120.4' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='58.1' x2='121.8' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='126.7' y1='64' x2='122.7' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='127' y1='70' x2='119' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='126.7' y1='76' x2='122.7' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='81.9' x2='121.8' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='87.6' x2='120.4' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='122.1' y1='93.2' x2='118.4' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='98.5' x2='112.4' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='116.1' y1='103.5' x2='112.9' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='108.1' x2='109.4' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='112.4' x2='105.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='103.5' y1='116.1' x2='101.2' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='119.4' x2='94.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='93.2' y1='122.1' x2='91.6' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='124.2' x2='86.4' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='125.8' x2='81' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='76' y1='126.7' x2='75.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='70' y1='127' x2='70' y2='119' stroke='#1F2A44' stroke-width='2.4'/><line x1='64' y1='126.7' x2='64.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='125.8' x2='59' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='124.2' x2='53.6' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='46.8' y1='122.1' x2='48.4' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='119.4' x2='45.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='36.5' y1='116.1' x2='38.8' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='112.4' x2='34.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='108.1' x2='30.6' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='23.9' y1='103.5' x2='27.1' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='98.5' x2='27.6' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='17.9' y1='93.2' x2='21.6' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='87.6' x2='19.6' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='81.9' x2='18.2' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='13.3' y1='76' x2='17.3' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='13' y1='70' x2='21' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='13.3' y1='64' x2='17.3' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='58.1' x2='18.2' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='52.4' x2='19.6' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.9' y1='46.8' x2='21.6' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='41.5' x2='27.6' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='23.9' y1='36.5' x2='27.1' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='31.9' x2='30.6' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='27.6' x2='34.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='36.5' y1='23.9' x2='38.8' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='20.6' x2='45.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='46.8' y1='17.9' x2='48.4' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='15.8' x2='53.6' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='14.2' x2='59' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='64' y1='13.3' x2='64.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><text x='88' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='101.2' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='106' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='101.2' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='88' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='70' y='112' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='52' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='38.8' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='34' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='38.8' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='52' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='70' y='40' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='70' y1='70' x2='70' y2='100' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='70' y1='70' x2='70' y2='23.2' stroke='#1F2A44' stroke-width='3.5' stroke-linecap='round'/><circle cx='70' cy='70' r='5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='70' r='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='3.5'/><line x1='70' y1='13' x2='70' y2='21' stroke='#1F2A44' stroke-width='2.4'/><line x1='76' y1='13.3' x2='75.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='14.2' x2='81' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='15.8' x2='86.4' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='93.2' y1='17.9' x2='91.6' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='20.6' x2='94.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='103.5' y1='23.9' x2='101.2' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='27.6' x2='105.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='31.9' x2='109.4' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='116.1' y1='36.5' x2='112.9' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='41.5' x2='112.4' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='122.1' y1='46.8' x2='118.4' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='52.4' x2='120.4' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='58.1' x2='121.8' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='126.7' y1='64' x2='122.7' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='127' y1='70' x2='119' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='126.7' y1='76' x2='122.7' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='81.9' x2='121.8' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='87.6' x2='120.4' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='122.1' y1='93.2' x2='118.4' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='98.5' x2='112.4' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='116.1' y1='103.5' x2='112.9' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='108.1' x2='109.4' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='112.4' x2='105.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='103.5' y1='116.1' x2='101.2' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='119.4' x2='94.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='93.2' y1='122.1' x2='91.6' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='124.2' x2='86.4' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='125.8' x2='81' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='76' y1='126.7' x2='75.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='70' y1='127' x2='70' y2='119' stroke='#1F2A44' stroke-width='2.4'/><line x1='64' y1='126.7' x2='64.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='125.8' x2='59' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='124.2' x2='53.6' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='46.8' y1='122.1' x2='48.4' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='119.4' x2='45.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='36.5' y1='116.1' x2='38.8' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='112.4' x2='34.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='108.1' x2='30.6' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='23.9' y1='103.5' x2='27.1' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='98.5' x2='27.6' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='17.9' y1='93.2' x2='21.6' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='87.6' x2='19.6' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='81.9' x2='18.2' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='13.3' y1='76' x2='17.3' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='13' y1='70' x2='21' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='13.3' y1='64' x2='17.3' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='58.1' x2='18.2' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='52.4' x2='19.6' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.9' y1='46.8' x2='21.6' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='41.5' x2='27.6' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='23.9' y1='36.5' x2='27.1' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='31.9' x2='30.6' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='27.6' x2='34.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='36.5' y1='23.9' x2='38.8' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='20.6' x2='45.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='46.8' y1='17.9' x2='48.4' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='15.8' x2='53.6' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='14.2' x2='59' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='64' y1='13.3' x2='64.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><text x='88' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='101.2' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='106' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='101.2' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='88' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='70' y='112' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='52' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='38.8' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='34' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='38.8' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='52' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='70' y='40' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='70' y1='70' x2='85' y2='44' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='70' y1='70' x2='70' y2='23.2' stroke='#1F2A44' stroke-width='3.5' stroke-linecap='round'/><circle cx='70' cy='70' r='5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='70' r='60' fill='#FFFFFF' stroke='#1F2A44' stroke-width='3.5'/><line x1='70' y1='13' x2='70' y2='21' stroke='#1F2A44' stroke-width='2.4'/><line x1='76' y1='13.3' x2='75.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='14.2' x2='81' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='15.8' x2='86.4' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='93.2' y1='17.9' x2='91.6' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='20.6' x2='94.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='103.5' y1='23.9' x2='101.2' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='27.6' x2='105.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='31.9' x2='109.4' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='116.1' y1='36.5' x2='112.9' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='41.5' x2='112.4' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='122.1' y1='46.8' x2='118.4' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='52.4' x2='120.4' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='58.1' x2='121.8' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='126.7' y1='64' x2='122.7' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='127' y1='70' x2='119' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='126.7' y1='76' x2='122.7' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='125.8' y1='81.9' x2='121.8' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='124.2' y1='87.6' x2='120.4' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='122.1' y1='93.2' x2='118.4' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='119.4' y1='98.5' x2='112.4' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='116.1' y1='103.5' x2='112.9' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='112.4' y1='108.1' x2='109.4' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='108.1' y1='112.4' x2='105.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='103.5' y1='116.1' x2='101.2' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='98.5' y1='119.4' x2='94.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='93.2' y1='122.1' x2='91.6' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='87.6' y1='124.2' x2='86.4' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='81.9' y1='125.8' x2='81' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='76' y1='126.7' x2='75.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='70' y1='127' x2='70' y2='119' stroke='#1F2A44' stroke-width='2.4'/><line x1='64' y1='126.7' x2='64.5' y2='122.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='125.8' x2='59' y2='121.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='124.2' x2='53.6' y2='120.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='46.8' y1='122.1' x2='48.4' y2='118.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='119.4' x2='45.5' y2='112.4' stroke='#1F2A44' stroke-width='2.4'/><line x1='36.5' y1='116.1' x2='38.8' y2='112.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='112.4' x2='34.5' y2='109.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='108.1' x2='30.6' y2='105.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='23.9' y1='103.5' x2='27.1' y2='101.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='98.5' x2='27.6' y2='94.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='17.9' y1='93.2' x2='21.6' y2='91.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='87.6' x2='19.6' y2='86.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='81.9' x2='18.2' y2='81' stroke='#1F2A44' stroke-width='1.1'/><line x1='13.3' y1='76' x2='17.3' y2='75.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='13' y1='70' x2='21' y2='70' stroke='#1F2A44' stroke-width='2.4'/><line x1='13.3' y1='64' x2='17.3' y2='64.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='14.2' y1='58.1' x2='18.2' y2='59' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.8' y1='52.4' x2='19.6' y2='53.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.9' y1='46.8' x2='21.6' y2='48.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='20.6' y1='41.5' x2='27.6' y2='45.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='23.9' y1='36.5' x2='27.1' y2='38.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='27.6' y1='31.9' x2='30.6' y2='34.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.9' y1='27.6' x2='34.5' y2='30.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='36.5' y1='23.9' x2='38.8' y2='27.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='41.5' y1='20.6' x2='45.5' y2='27.6' stroke='#1F2A44' stroke-width='2.4'/><line x1='46.8' y1='17.9' x2='48.4' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='52.4' y1='15.8' x2='53.6' y2='19.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='58.1' y1='14.2' x2='59' y2='18.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='64' y1='13.3' x2='64.5' y2='17.3' stroke='#1F2A44' stroke-width='1.1'/><text x='88' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='101.2' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='106' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='101.2' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='88' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='70' y='112' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='52' y='107.2' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='38.8' y='94' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='34' y='76' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='38.8' y='58' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='52' y='44.8' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='70' y='40' font-size='12' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='70' y1='70' x2='85' y2='96' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='70' y1='70' x2='70' y2='23.2' stroke='#1F2A44' stroke-width='3.5' stroke-linecap='round'/><circle cx='70' cy='70' r='5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>"
+      ],
+      "explanation": "At **3:00** the minute hand points to 12 and the hour hand points to 3: a square corner."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.angles",
+      "prompt": "Choose **all** the shapes that always have **4 right angles**.",
+      "choices": [
+        "a square",
+        "a rectangle",
+        "a triangle",
+        "a circle",
+        "a pentagon"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Squares and rectangles have 4 square corners. A triangle has only 3 corners, a circle has none and a pentagon can't have 4 right angles."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "What does the little red square in the corner of this shape mean?",
+      "choices": [
+        "It is a tiny square shape",
+        "It is the sharpest corner",
+        "That corner is a right angle",
+        "It shows where to cut"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,21.3 18,148.8 222,148.8 94.5,21.3' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/><polyline points='32,21.3 32,35.3 18,35.3' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/><polyline points='18,134.8 32,134.8 32,148.8' fill='none' stroke='#D64545' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "explanation": "A little square drawn in a corner tells you that corner is a **right angle**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles does this shape have?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "image": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,21.3 222,21.3 222,97.8 171,148.8 18,148.8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "explanation": "The corners at the top left, top right and bottom left are square corners: **3**. The two corners by the cut are bigger."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles does this house shape have?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='24.8,79.5 100,18 175.2,79.5 175.2,182 24.8,182' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "explanation": "Only the two corners at the **bottom** are square corners: **2** right angles."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which capital letter has a **right angle**?",
+      "choices": [
+        "O",
+        "C",
+        "S",
+        "L"
+      ],
+      "answer": 3,
+      "explanation": "The letter **L** is made of two straight lines that meet in a square corner."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles does this shape have?",
+      "inputMode": "numeric",
+      "answer": [
+        "0"
+      ],
+      "image": "<svg viewBox='0 0 220 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='198.9,95 154.5,172 65.5,172 21.1,95 65.5,18 154.5,18' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "explanation": "All of the corners of this hexagon are bigger than a square corner. It has **0** right angles."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which triangle has **exactly one** right angle?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='21.5,18 118.5,18 70,102' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,24 18,96 122,96' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,47 122,47 70,73' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='19.6,18 120.4,18 53.2,102' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "explanation": "Triangle B has one square corner (bottom left). The other triangles have no square corners."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.angles",
+      "prompt": "Choose **all** the things in a classroom that usually have **right angle** corners.",
+      "choices": [
+        "a door",
+        "a whiteboard",
+        "a clock face",
+        "a window pane",
+        "a ball"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Doors, whiteboards and window panes are rectangles, with square corners. A clock face and a ball are round."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "The minute hand turns clockwise from **12** to **9**. How many right angles has it turned through?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='#FFFFFF' stroke='#1F2A44' stroke-width='3.5'/><line x1='110' y1='13' x2='110' y2='21' stroke='#1F2A44' stroke-width='2.4'/><line x1='120.1' y1='13.5' x2='119.7' y2='17.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='130.2' y1='15.1' x2='129.3' y2='19' stroke='#1F2A44' stroke-width='1.1'/><line x1='140' y1='17.7' x2='138.7' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='149.5' y1='21.4' x2='147.8' y2='25' stroke='#1F2A44' stroke-width='1.1'/><line x1='158.5' y1='26' x2='154.5' y2='32.9' stroke='#1F2A44' stroke-width='2.4'/><line x1='167' y1='31.5' x2='164.7' y2='34.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='174.9' y1='37.9' x2='172.2' y2='40.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='182.1' y1='45.1' x2='179.1' y2='47.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='188.5' y1='53' x2='185.2' y2='55.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='194' y1='61.5' x2='187.1' y2='65.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='198.6' y1='70.5' x2='195' y2='72.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='202.3' y1='80' x2='198.4' y2='81.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='204.9' y1='89.8' x2='201' y2='90.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='206.5' y1='99.9' x2='202.5' y2='100.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='207' y1='110' x2='199' y2='110' stroke='#1F2A44' stroke-width='2.4'/><line x1='206.5' y1='120.1' x2='202.5' y2='119.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='204.9' y1='130.2' x2='201' y2='129.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='202.3' y1='140' x2='198.4' y2='138.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='198.6' y1='149.5' x2='195' y2='147.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='194' y1='158.5' x2='187.1' y2='154.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='188.5' y1='167' x2='185.2' y2='164.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='182.1' y1='174.9' x2='179.1' y2='172.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='174.9' y1='182.1' x2='172.2' y2='179.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='167' y1='188.5' x2='164.7' y2='185.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='158.5' y1='194' x2='154.5' y2='187.1' stroke='#1F2A44' stroke-width='2.4'/><line x1='149.5' y1='198.6' x2='147.8' y2='195' stroke='#1F2A44' stroke-width='1.1'/><line x1='140' y1='202.3' x2='138.7' y2='198.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='130.2' y1='204.9' x2='129.3' y2='201' stroke='#1F2A44' stroke-width='1.1'/><line x1='120.1' y1='206.5' x2='119.7' y2='202.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='110' y1='207' x2='110' y2='199' stroke='#1F2A44' stroke-width='2.4'/><line x1='99.9' y1='206.5' x2='100.3' y2='202.5' stroke='#1F2A44' stroke-width='1.1'/><line x1='89.8' y1='204.9' x2='90.7' y2='201' stroke='#1F2A44' stroke-width='1.1'/><line x1='80' y1='202.3' x2='81.3' y2='198.4' stroke='#1F2A44' stroke-width='1.1'/><line x1='70.5' y1='198.6' x2='72.2' y2='195' stroke='#1F2A44' stroke-width='1.1'/><line x1='61.5' y1='194' x2='65.5' y2='187.1' stroke='#1F2A44' stroke-width='2.4'/><line x1='53' y1='188.5' x2='55.3' y2='185.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='45.1' y1='182.1' x2='47.8' y2='179.1' stroke='#1F2A44' stroke-width='1.1'/><line x1='37.9' y1='174.9' x2='40.9' y2='172.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='31.5' y1='167' x2='34.8' y2='164.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='26' y1='158.5' x2='32.9' y2='154.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='21.4' y1='149.5' x2='25' y2='147.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.7' y1='140' x2='21.6' y2='138.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.1' y1='130.2' x2='19' y2='129.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='13.5' y1='120.1' x2='17.5' y2='119.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='13' y1='110' x2='21' y2='110' stroke='#1F2A44' stroke-width='2.4'/><line x1='13.5' y1='99.9' x2='17.5' y2='100.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='15.1' y1='89.8' x2='19' y2='90.7' stroke='#1F2A44' stroke-width='1.1'/><line x1='17.7' y1='80' x2='21.6' y2='81.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='21.4' y1='70.5' x2='25' y2='72.2' stroke='#1F2A44' stroke-width='1.1'/><line x1='26' y1='61.5' x2='32.9' y2='65.5' stroke='#1F2A44' stroke-width='2.4'/><line x1='31.5' y1='53' x2='34.8' y2='55.3' stroke='#1F2A44' stroke-width='1.1'/><line x1='37.9' y1='45.1' x2='40.9' y2='47.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='45.1' y1='37.9' x2='47.8' y2='40.9' stroke='#1F2A44' stroke-width='1.1'/><line x1='53' y1='31.5' x2='55.3' y2='34.8' stroke='#1F2A44' stroke-width='1.1'/><line x1='61.5' y1='26' x2='65.5' y2='32.9' stroke='#1F2A44' stroke-width='2.4'/><line x1='70.5' y1='21.4' x2='72.2' y2='25' stroke='#1F2A44' stroke-width='1.1'/><line x1='80' y1='17.7' x2='81.3' y2='21.6' stroke='#1F2A44' stroke-width='1.1'/><line x1='89.8' y1='15.1' x2='90.7' y2='19' stroke='#1F2A44' stroke-width='1.1'/><line x1='99.9' y1='13.5' x2='100.3' y2='17.5' stroke='#1F2A44' stroke-width='1.1'/><text x='148' y='50.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='175.8' y='78' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='186' y='116' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='175.8' y='154' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='148' y='181.8' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='110' y='192' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='72' y='181.8' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='44.2' y='154' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='34' y='116' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='44.2' y='78' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='72' y='50.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='110' y='40' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><path d='M110 68 A42 42 0 1 1 68 110' fill='none' stroke='#D64545' stroke-width='3'/><polygon points='68,107 75.2,120 60.9,120' fill='#D64545' stroke='#D64545' stroke-width='1' stroke-linejoin='round'/><line x1='110' y1='110' x2='140.4' y2='149.7' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><line x1='110' y1='110' x2='32' y2='110' stroke='#1F2A44' stroke-width='3.5' stroke-linecap='round'/><circle cx='110' cy='110' r='5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "12 to 3 is one right angle, 3 to 6 is two, 6 to 9 is **3** right angles."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many right angles make a **half turn**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A right angle is a quarter turn. Two quarter turns make a half turn, so **2**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "Two straight lines cross like a plus sign. How many right angles are made where they cross?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='110' y1='20' x2='110' y2='200' stroke='#1F2A44' stroke-width='5' stroke-linecap='round'/><line x1='20' y1='110' x2='200' y2='110' stroke='#1F2A44' stroke-width='5' stroke-linecap='round'/></svg>",
+      "explanation": "There is a square corner in each of the **4** spaces around the middle."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Omar says this square has **no** right angles because it is tilted. What is wrong?",
+      "choices": [
+        "A tilted square still has 4 right angles",
+        "Nothing: Omar is right",
+        "It has 2 right angles",
+        "It has 1 right angle"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70.2,18 182,70.2 129.8,182 18,129.8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "explanation": "Turning a shape does not change its corners. It is still a square with **4 right angles**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which shape has **exactly two** right angles?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "choiceImages": [
+        "<svg viewBox='0 0 150 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,24.8 132,24.8 132,85.2 18,85.2' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 150 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='21.6,18 21.6,92 128.4,92' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 150 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='44.8,24.8 132,24.8 105.2,85.2 18,85.2' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 150 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='18,22.9 89.2,22.9 132,87.1 18,87.1' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "explanation": "Shape D has square corners only on its **left side**: 2 right angles. The rectangle has 4, the triangle 1, and the slanted shape 0."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "At which of these times do the clock hands make a **right angle**?",
+      "choices": [
+        "6:00",
+        "9:00",
+        "12:00",
+        "1:00"
+      ],
+      "answer": 1,
+      "explanation": "At **9:00** the minute hand points to 12 and the hour hand to 9: a quarter turn apart."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Lily folds a paper circle in half, then in half again. What kind of corner does the folded point make?",
+      "choices": [
+        "a half turn",
+        "a full turn",
+        "a right angle",
+        "bigger than a right angle"
+      ],
+      "answer": 2,
+      "explanation": "Folding the circle in half and in half again makes a quarter of the circle. Its point is a **right angle** (a quarter turn)."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "A line splits this rectangle into **two** smaller rectangles. How many right angles do the two small rectangles have **altogether**?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "image": "<svg viewBox='0 0 260 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='220' height='120' fill='#DCEBFA' stroke='#1F2A44' stroke-width='3'/><line x1='130' y1='20' x2='130' y2='140' stroke='#1F2A44' stroke-width='3'/></svg>",
+      "explanation": "Each small rectangle has 4 right angles. 4 + 4 = **8**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which of these is **true**?",
+      "choices": [
+        "Every triangle has a right angle",
+        "A circle has 4 right angles",
+        "A rectangle has 2 right angles",
+        "Every square has 4 right angles"
+      ],
+      "answer": 3,
+      "explanation": "**Every square has 4 right angles.** Many triangles have none, a circle has no corners and a rectangle has 4."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "A robot turns **one right angle** clockwise each time it beeps. It beeps **6** times. How many **half turns** has it made?",
+      "inputMode": "numeric",
+      "suffix": "half turns",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Two right angles make a half turn. 6 right angles = **3** half turns."
+    }
+  ]
+}

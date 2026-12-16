@@ -1,0 +1,150 @@
+{
+  "id": "rd058",
+  "programId": "daily-learning",
+  "order": 1058,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from Darwin",
+  "blurb": "Zara writes to her friend about storms, mangoes and life in the tropics.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Darwin",
+      "kind": "Letter",
+      "body": "Dear Lachie,\n\nI'm sorry it has taken me so long to write. Life in Darwin has been very busy, and very, very wet!\n\nWhen we moved here in October, everyone kept talking about \"the build-up\". I had no idea what they meant. Now I know. The build-up is the hot, sticky time before the rain arrives. Every day the air felt heavier, like a warm, wet towel wrapped around you. Clouds piled up in the sky each afternoon, but no rain came. People got grumpy. Even our dog, Noodle, just lay on the cool bathroom tiles and sighed.\n\nThen, in December, the wet season really began. Darwin only has two seasons, the wet and the dry, instead of four like Melbourne. In the wet, there are storms nearly every afternoon. First the sky goes dark purple. Then the wind whooshes through the palm trees, and suddenly the rain comes down so hard that you can't hear yourself talk. The thunder is so loud it rattles our windows. The best part is that after the storm, everything feels cooler and smells fresh and green.\n\nYou wouldn't believe how fast the plants grow here. Our neighbour's mango tree is enormous. In November it was so loaded with mangoes that she gave us a whole bucketful. I ate three in one afternoon and got juice all the way up to my elbows.\n\nThere are some new rules I have to remember. At school we must wear a hat and drink lots of water. We can't swim in creeks or rivers, or even at the beach, because of crocodiles and box jellyfish. Instead, we go to the public pool, which is great. Mum says that in the dry season, from about May, we can go camping and see the waterfalls.\n\nI miss you, and I miss kicking the footy in the park with you. But you would love it here. Maybe you could visit in the dry season, when it's sunny nearly every day and there are markets on the beach at sunset.\n\nWrite back soon and tell me everything. Is it cold in Melbourne? I can't even remember what wearing a jumper feels like!\n\nYour friend,\nZara"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Zara write this letter?",
+      "choices": [
+        "to ask Lachie to send her a jumper",
+        "to complain about her new school",
+        "to tell her friend about her new life in Darwin",
+        "to explain how mangoes grow"
+      ],
+      "answer": 2,
+      "explanation": "Zara tells Lachie about the weather, the mangoes and the new rules in Darwin, where she now lives."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is **the build-up**?",
+      "choices": [
+        "the hot, sticky time before the rain arrives",
+        "a big storm",
+        "a tall building in Darwin",
+        "the time when mangoes are picked"
+      ],
+      "answer": 0,
+      "explanation": "Zara explains, \"The build-up is the hot, sticky time before the rain arrives.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The air felt \"like a warm, wet towel wrapped around you\". What does this tell you?",
+      "choices": [
+        "Zara had just had a swim.",
+        "It was raining all day.",
+        "Zara was cold.",
+        "The air was hot and damp."
+      ],
+      "answer": 3,
+      "explanation": "A warm, wet towel feels hot, damp and heavy. That is what the air felt like during the build-up."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many seasons does Darwin have, according to Zara?",
+      "choices": [
+        "one",
+        "two",
+        "three",
+        "four"
+      ],
+      "answer": 1,
+      "explanation": "Zara writes, \"Darwin only has two seasons, the wet and the dry.\""
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these parts of an afternoon storm in order, as Zara describes them.",
+      "items": [
+        "The sky goes dark purple.",
+        "The wind whooshes through the palm trees.",
+        "The rain comes down very hard.",
+        "Everything feels cooler and smells fresh."
+      ],
+      "explanation": "Zara describes the sky first, then the wind, then the heavy rain, and says that after the storm everything feels cooler."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** things stop Zara from swimming in creeks or at the beach?",
+      "choices": [
+        "sharks",
+        "crocodiles",
+        "big waves",
+        "box jellyfish",
+        "cold water"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Zara writes that they can't swim there \"because of crocodiles and box jellyfish\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Zara think Lachie should visit in the dry season?",
+      "choices": [
+        "The mangoes are ready then.",
+        "It is sunny and there are fun things to do outdoors.",
+        "The storms are biggest then.",
+        "Lachie likes the build-up."
+      ],
+      "answer": 1,
+      "explanation": "She says in the dry season it is \"sunny nearly every day\", there are markets on the beach and they can go camping."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Zara says, \"I can't even remember what wearing a jumper feels like!\" What does this show?",
+      "choices": [
+        "She lost her jumper when she moved.",
+        "She does not like jumpers.",
+        "Jumpers are not allowed at her school.",
+        "It has been hot in Darwin for a long time."
+      ],
+      "answer": 3,
+      "explanation": "Zara is joking that it has been so hot for so long in Darwin that she has not needed a jumper at all."
+    }
+  ]
+}

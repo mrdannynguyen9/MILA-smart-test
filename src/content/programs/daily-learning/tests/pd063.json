@@ -1,0 +1,51 @@
+{
+  "id": "pd063",
+  "programId": "daily-learning",
+  "order": 2063,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Straws and Clay",
+  "blurb": "Use faces, edges and corners to name objects.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "I am a 3D object. I have **5 faces**. Exactly **2** of my faces are triangles. What am I?",
+      "image": "<svg viewBox='0 0 570 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M25 55 L45 35 L105 35 L85 55 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M85 55 L105 35 L105 95 L85 115 Z' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><rect x='25' y='55' width='60' height='60' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>cube</text><path d='M150 120 L220 120 L245 100 L195 35 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='220' y1='120' x2='195' y2='35' stroke='#1F2A44' stroke-width='2'/><path d='M150 120 L175 100 L245 100' fill='none' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='175' y1='100' x2='195' y2='35' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='197' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>square pyramid</text><path d='M290 120 L320 60 L350 120 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><path d='M320 60 L370 40 L400 100 L350 120 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M290 120 L340 100 L400 100' fill='none' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='340' y1='100' x2='370' y2='40' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='345' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>triangular prism</text><path d='M445 120 L525 120 L490 35 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M525 120 L540 95 L490 35' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><line x1='445' y1='120' x2='540' y2='95' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='493' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>triangular pyramid</text></svg>",
+      "choices": [
+        "square pyramid",
+        "triangular prism",
+        "triangular pyramid",
+        "cube"
+      ],
+      "answer": 1,
+      "hint": "Count the faces of each object, then count how many are triangles.",
+      "explanation": "1. A cube has 6 faces and a triangular pyramid has 4 faces, so they don't fit.\n2. A square pyramid has 5 faces, but **4** of them are triangles.\n3. A triangular prism has 5 faces: **2 triangles** and 3 rectangles. It is the **triangular prism**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Zara makes models of **2 different** 3D objects. She uses straws for the **edges** and clay balls for the **corners**. Altogether she uses **21 straws** and **14 clay balls**. Which two objects did she make?",
+      "image": "<svg viewBox='0 0 570 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M25 55 L45 35 L105 35 L85 55 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M85 55 L105 35 L105 95 L85 115 Z' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><rect x='25' y='55' width='60' height='60' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>cube</text><path d='M150 120 L220 120 L245 100 L195 35 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='220' y1='120' x2='195' y2='35' stroke='#1F2A44' stroke-width='2'/><path d='M150 120 L175 100 L245 100' fill='none' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='175' y1='100' x2='195' y2='35' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='197' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>square pyramid</text><path d='M290 120 L320 60 L350 120 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><path d='M320 60 L370 40 L400 100 L350 120 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M290 120 L340 100 L400 100' fill='none' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><line x1='340' y1='100' x2='370' y2='40' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='345' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>triangular prism</text><path d='M445 120 L525 120 L490 35 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><path d='M525 120 L540 95 L490 35' fill='#9DBBF5' stroke='#1F2A44' stroke-width='2'/><line x1='445' y1='120' x2='540' y2='95' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='4 3'/><text x='493' y='165' font-size='16' text-anchor='middle' fill='#1F2A44'>triangular pyramid</text></svg>",
+      "choices": [
+        "cube and square pyramid",
+        "cube and triangular pyramid",
+        "cube and triangular prism",
+        "square pyramid and triangular prism"
+      ],
+      "answer": 2,
+      "hint": "Make a table of edges and corners for each object, then try the pairs.",
+      "explanation": "1. Cube: 12 edges, 8 corners. Square pyramid: 8 edges, 5 corners. Triangular prism: 9 edges, 6 corners. Triangular pyramid: 6 edges, 4 corners.\n2. Cube + triangular prism: 12 + 9 = **21** straws and 8 + 6 = **14** balls. ✓\n3. The other pairs don't make 21 and 14. She made a **cube and a triangular prism**."
+    }
+  ]
+}
