@@ -8,7 +8,7 @@ export function Skills() {
     <div className="parent-body">
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
-        if (!p) return null
+        if (!p || p.routine) return null
         const stats = skillStats(pid, attempts)
         return (
           <section key={pid} className="panel">

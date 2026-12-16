@@ -138,7 +138,8 @@ export function canStart(programId: string, testId: string, attempts: Attempt[],
 
 /** Consecutive days (ending today or yesterday) with at least one finished test. */
 export function streak(attempts: Attempt[], now = Date.now()) {
-  const days = new Set(attempts.filter(isFinished).map((a) => dayKey(a.finishedAt!)))
+  // Tests only: Daily Learning has its own streak.
+  const days = new Set(attempts.filter((a) => isFinished(a) && !a.learning).map((a) => dayKey(a.finishedAt!)))
   let d = dayKey(now)
   if (!days.has(d)) d = addDays(d, -1)
   let n = 0

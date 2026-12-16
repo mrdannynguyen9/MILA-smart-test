@@ -1,6 +1,6 @@
 # Plan: two tiles, "Daily Test" and "Daily Learning"
 
-Status: **plan only, nothing built yet** (2026-12-16). Decisions marked ❓ need the parent's answer.
+Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Next: Skill of the Day, Problem of the Day, Spelling. Decisions are recorded in section 9.
 
 ---
 
@@ -106,14 +106,7 @@ if accuracy falls below 60%. Wrong question types come back more often, and on l
 
 ## 6. Timing around NAPLAN
 
-The elder child currently does NAPLAN practice plus a full test each day (about an hour).
-❓ Options:
-1. **Lite until NAPLAN, full after** (recommended): from now until 10 March only Number Practice (10 min) +
-   10 minutes of My book reading (about 20 minutes); the full routine from mid-March.
-2. Full routine now (about 2 hours a day in total with the tests).
-3. Start Daily Learning only after NAPLAN.
-
----
+Not handled by the app (decision 4): the parent chooses each day.
 
 ## 7. How it's built (for the record)
 
@@ -143,11 +136,17 @@ The elder child currently does NAPLAN practice plus a full test each day (about 
 
 ---
 
-## 9. Decisions needed (❓)
+## 9. Decisions (2026-12-16)
 
-1. Practice topics: move to Daily Learning (recommended) or keep in Daily Test?
-2. Which activities, and how long for reading (default 15 min)? (Maths decided: Number Practice 10 min + Skill of the Day 24 questions (~20 min) + Problem 5 min.)
-3. Every day or weekdays only?
-4. Around NAPLAN: lite now (recommended), full now, or start after NAPLAN?
-5. Quick Write on paper (recommended, matches Year 3 NAPLAN) or typed on the iPad?
-6. Which activities count for the streak (suggest Number Practice + Reading)?
+1. Practice topics move under **Daily Learning** ("Learn & practise").
+2. All six activities, in the order Reading → Number Practice → Skill of the Day → Problem of the Day →
+   Spelling → Quick Write. Reading 15 min; maths about 35 min (Number Practice 10, Skill of the Day 24
+   questions, Problem of the Day 5). The parent can switch activities off per child.
+3. **Every day.**
+4. **Daily Test and Daily Learning are completely separate.** No lite version, no automatic switching or
+   scheduling between them: the parent decides each day which one the child does (e.g. Tests only in the
+   last month before NAPLAN). Both tiles are always available when turned on.
+5. Quick Write **on paper**.
+6. Streak counts **Reading + Number Practice**.
+7. Daily Learning is practice, not a test: answers get instant ✓/✗ feedback and the right answer.
+   Inputs still look like the real test (one box, same keypad).

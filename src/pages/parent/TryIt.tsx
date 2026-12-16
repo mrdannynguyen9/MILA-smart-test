@@ -3,12 +3,18 @@ import { content, sectionOf } from '../../content'
 import { isRealMode } from '../../logic/layout'
 import { useTryout } from '../../tryout'
 import type { Test } from '../../types'
+import { ACTIVITIES } from '../../logic/learning'
 
 /** Samples, built from the programs themselves so new programs and topics appear automatically. */
 function samplesFor(programId: string) {
   const p = content.programById[programId]
   const tests = content.testsByProgram[programId].filter((t) => !t.bonus)
   const out: { label: string; path: string; test?: Test; note?: string }[] = []
+  if (p.routine) {
+    out.push({ label: '🌱 The whole day', path: '/daily-learning', note: 'Today’s tasks in order, as the children see them' })
+    for (const a of ACTIVITIES.filter((x) => x.ready)) out.push({ label: `${a.icon} ${a.name}`, path: `/dl/${a.id}`, note: `${a.minutes} · ${a.blurb}` })
+    return out
+  }
   for (const s of p.sections) {
     if (p.topics) {
       if (content.getLesson(programId, s.id)) out.push({ label: `${s.icon} ${s.name}: lesson`, path: `/learn/${programId}/${s.id}`, note: 'Learn slides' })

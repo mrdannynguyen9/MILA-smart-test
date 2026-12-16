@@ -2,7 +2,10 @@ import { useEffect } from 'react'
 import { BrowserRouter, Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
 import { useAppData, WHO_KEY } from './data/AppData'
 import { Setup } from './pages/Setup'
-import { Today } from './pages/Today'
+import { TestToday, Today } from './pages/Today'
+import { LearningToday } from './pages/learning/LearningToday'
+import { LearningReview } from './pages/learning/LearningReview'
+import { DoLearning } from './pages/learning/DoLearning'
 import { DoTest } from './pages/DoTest'
 import { Review } from './pages/Review'
 import { AllTests } from './pages/AllTests'
@@ -26,6 +29,10 @@ export default function App() {
       <Routes>
         <Route path="/" element={deviceRole === 'parent' ? <Navigate to="/parent" replace /> : askWho ? <Navigate to="/who" replace /> : <Today />} />
         <Route path="/today" element={<Today />} />
+        <Route path="/daily-test" element={<TestToday showHome />} />
+        <Route path="/daily-learning" element={<LearningToday showHome />} />
+        <Route path="/dl/:activity" element={<DoLearning />} />
+        <Route path="/dl-review/:id" element={<LearningReview />} />
         <Route path="/do/:programId/:testId" element={<DoTest />} />
         <Route path="/review/:attemptId" element={<Review />} />
         <Route path="/tests" element={<AllTests />} />

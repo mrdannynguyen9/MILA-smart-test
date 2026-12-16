@@ -13,11 +13,11 @@ export function AllTests() {
     <div className="page all-tests">
       <header className="top-bar">
         <span className="hello">My tests</span>
-        <Link to="/" className="small-link">◀ Today</Link>
+        <Link to="/daily-test" className="small-link">◀ Daily Test</Link>
       </header>
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
-        if (!p || p.topics || startsOn(child, pid)) return null
+        if (!p || p.topics || p.routine || startsOn(child, pid)) return null
         return (
           <section key={pid}>
             <h2>{p.title}</h2>

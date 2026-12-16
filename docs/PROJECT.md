@@ -186,6 +186,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-16** "Forgot PIN?" on the PIN screen: Google asks for the family account's password again (prompt=login, popup or redirect), then the parent sets a new PIN. Tip: set the parent's phone as "Parent's device" so there is always a way in.
 
 - **2026-12-16** Decided: the start screen becomes two tiles, **📝 Daily Test** (everything built so far) and **🌱 Daily Learning** (new daily curriculum routine, in this app). Plan: [`DAILY-LEARNING-PLAN.md`](DAILY-LEARNING-PLAN.md) (not built yet; decisions pending).
+- **2026-12-16** Built Daily Learning phases 1–2. Home = two tiles (📝 Daily Test, 🌱 Daily Learning; one on → opens directly). Program `daily-learning` (`area: learning`, `routine: true`); Practice topics moved to the Learning side. Daily Test and Daily Learning are fully separate: no lite version or automatic switching; the parent decides each day. The day is a checklist done in order (Reading → Number Practice → Quick Write; Skill/Problem/Spelling show "Coming soon"), with a progress bar, one START for the next task, and a review screen after every task. Records are saved as attempts (`programId: daily-learning`, `testId: <activity>:<date>`, `learning` field) so they sync and back up like tests. 🔢 Number Practice is generated (`src/logic/numbers.ts`, levels 1–8 by school year, 2-min sprint + 8-min mixed + − × ÷ with column sums, missing numbers and word problems, instant ✓/✗; every question saved; mistakes come back on later days; level moves up after 2 days ≥90%, down under 60%). 📖 Reading = My book (timer, then pages + one sentence); ✏️ Quick Write on paper with 40 prompts + weekly sentence skill (`quickwrite.json`). Reading and Quick Write can't be finished before the timer ends. Parent: Overview panel with week stats and a day-by-day review (tap a day → every task's details, every Number Practice mistake), Settings panel (tasks on/off, reading minutes, number level), Try it (whole day + each task), and the results report includes Daily Learning. Learning streak = Reading + Number Practice.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
@@ -195,7 +196,7 @@ dates, device, PIN, backup, countdown toggle).
 - Year 3 NAPLAN 2027 confirmed 10–22 March (target date 10 March is right).
 - New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
-- Daily Learning: see DAILY-LEARNING-PLAN.md (waiting on the parent's decisions in section 9).
+- Daily Learning next: Maths Skill of the Day (lessons + 24 questions, Year 3 Term 1), Problem of the Day, Spelling (weekly lists), Read & answer texts. See DAILY-LEARNING-PLAN.md.
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
 
 ## 8. How to continue in a new conversation

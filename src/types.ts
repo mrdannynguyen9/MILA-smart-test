@@ -53,6 +53,10 @@ export interface Program {
    * whenever). Shown as an optional card on the Today screen, never as today's task.
    */
   onDemand?: boolean
+  /** Which home tile the program belongs to: "test" (📝 Daily Test, default) or "learning" (🌱 Daily Learning). */
+  area?: 'test' | 'learning'
+  /** The Daily Learning routine: a checklist of short activities each day instead of tests. */
+  routine?: boolean
   /** Don't show "Tomorrow: <subject>" on the Today card once today's test is done. */
   hideTomorrow?: boolean
   /** Every quiz in this program runs in real test mode (see TestBase.realMode). */
@@ -264,6 +268,8 @@ export interface Attempt {
   answers: Record<string, AnswerRecord>
   /** Index into test.questions of the question on screen. */
   currentIndex: number
+  /** Daily Learning activities (testId "<activity>:<YYYY-MM-DD>"). */
+  learning?: LearningRecord
   /** Real test mode: question ids flagged to come back to. */
   flags?: string[]
   /** Real test mode: the part the child is on (earlier parts are locked). */
@@ -284,6 +290,8 @@ export interface Child {
   activePrograms: string[]
   /** This child's own test settings (missing on profiles made before v2: use defaults). */
   prefs?: ChildPrefs
+  /** Daily Learning: which activities are on, and where the child is up to. */
+  learning?: LearningState
   /** "programId/lessonId" of practice lessons the child has finished. */
   lessonsSeen?: string[]
   /** Date of birth, "YYYY-MM-DD": works out their school year (Victorian rules). */
@@ -329,3 +337,62 @@ export interface BackupFile {
 
 /** What pages see: the family settings plus the current child's prefs. */
 export interface Settings extends FamilySettings, ChildPrefs {}
+
+// ─────────────────────────────────────────────────────────────
+// Daily Learning
+// ─────────────────────────────────────────────────────────────
+
+export type LearningActivity = 'reading' | 'numbers' | 'skill' | 'problem' | 'spelling' | 'quickwrite'
+
+/** What one Daily Learning activity recorded. */
+export interface LearningRecord {
+  activity: LearningActivity
+  minutes?: number
+  /** Reading: "My book" log. */
+  book?: { title: string; pages?: number; note?: string }
+  /** Number Practice: right answers in the 2-minute sprint, level, and results per operation. */
+  sprint?: number
+  level?: number
+  byOp?: Record<string, { right: number; total: number }>
+  /** Quick Write: the prompt (and the weekly sentence skill). */
+  prompt?: string
+  skillTip?: string
+  /** Number Practice: every question, for the review. */
+  items?: LearningItem[]
+}
+
+/** One answered Number Practice question. */
+export interface LearningItem {
+  phase: 'sprint' | 'practice'
+  op: NumberItem['op']
+  /** As shown, e.g. "512 − 238" or the word problem. */
+  text: string
+  answer: number
+  given: string
+  correct: boolean
+  ms: number
+}
+
+/** A Number Practice question kept for review on a later day. */
+export interface NumberItem {
+  op: '+' | '-' | '×' | '÷'
+  a: number
+  b: number
+  form: 'fact' | 'column' | 'missing' | 'words'
+}
+
+export interface LearningState {
+  /** Activities switched off by the parent (all on by default). */
+  off?: LearningActivity[]
+  /** Reading time in minutes (default 15). */
+  readingMinutes?: number
+  /** Number Practice level (1–8) and best sprint score. */
+  numberLevel?: number
+  /** Sessions in a row at 90%+ (2 → level up). */
+  numberUpStreak?: number
+  sprintBest?: number
+  /** Recent mistakes, mixed back in on later days. */
+  mistakes?: (NumberItem & { at: number })[]
+  /** Last book title (offered again next time). */
+  lastBook?: string
+}

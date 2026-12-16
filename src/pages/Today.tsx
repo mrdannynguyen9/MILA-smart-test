@@ -5,21 +5,94 @@ import { canStart, inProgressAttempt, mainAttempt, streak, todayFor, type TodayS
 import type { Test } from '../types'
 import { testKey } from '../logic/util'
 import { countdown, fmtLongDay, startsOn, yearName } from '../logic/plan'
+import { activitiesFor, doneToday, learningStreak } from '../logic/learning'
+import { LearningToday } from './learning/LearningToday'
 
 function greeting() {
   const h = new Date().getHours()
   return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'
 }
 
+/** Programs turned on for the child and already started, split by home tile. */
+function areas(child: ReturnType<typeof useReadyData>['child']) {
+  const programs = child.activePrograms.map((id) => content.programById[id]).filter((p) => p && !startsOn(child, p.id))
+  return { test: programs.filter((p) => p.area !== 'learning'), learning: programs.filter((p) => p.area === 'learning') }
+}
+
+/**
+ * Home: two tiles, 📝 Daily Test and 🌱 Daily Learning. With only one of them turned on,
+ * it opens that one directly.
+ */
 export function Today() {
   const { child, children, attempts, settings, deviceRole } = useReadyData()
+  const { test, learning } = areas(child)
+  const hasRoutine = learning.some((p) => p.routine)
+  if (!hasRoutine) return <TestToday />
+  if (!test.length) return <LearningToday />
+
+  // Daily Test progress: daily programs done today.
+  const daily = test.filter((p) => !p.onDemand)
+  const states = daily.map((p) => todayFor(p.id, attempts, settings, child))
+  const testDone = states.filter((s) => s.kind === 'done-today').length
+  const testTotal = testDone + states.filter((s) => s.kind === 'ready').length
+  // Daily Learning progress.
+  const tasks = activitiesFor(child).filter((a) => a.ready)
+  const learnDone = tasks.filter((t) => doneToday(attempts, t.id)).length
+  const lStreak = learningStreak(attempts)
+
+  return (
+    <div className="page today home">
+      <header className="top-bar">
+        <span className="hello">
+          <span className="avatar-big">{child.avatar}</span> {greeting()}, {child.name}!
+        </span>
+        <span className="top-links">
+          {children.length > 1 &&
+            (deviceRole === 'shared' ? (
+              <Link to="/who" className="switch-btn">🔄 Switch child</Link>
+            ) : (
+              <Link to="/who" className="small-link">Not {child.name}?</Link>
+            ))}
+          <Link to="/parent" className="icon-btn" aria-label="Parent area">👤</Link>
+        </span>
+      </header>
+      <p className="muted center">{fmtLongDay()}</p>
+      <div className="home-tiles">
+        {test.length > 0 && (
+          <Link to="/daily-test" className={`home-tile ${testTotal && testDone >= testTotal ? 'all-done' : ''}`}>
+            <span className="home-icon">📝</span>
+            <strong>Daily Test</strong>
+            <span className="home-status">
+              {testTotal === 0 ? 'Nothing today' : testDone >= testTotal ? 'All done today ✓' : `${testTotal - testDone} to do today`}
+            </span>
+          </Link>
+        )}
+        {hasRoutine && (
+          <Link to="/daily-learning" className={`home-tile learn ${tasks.length && learnDone >= tasks.length ? 'all-done' : ''}`}>
+            <span className="home-icon">🌱</span>
+            <strong>Daily Learning</strong>
+            <span className="home-status">
+              {learnDone >= tasks.length ? 'All done today ✓' : `${learnDone} of ${tasks.length} done`}
+              {lStreak > 0 && ` · 🔥 ${lStreak}`}
+            </span>
+          </Link>
+        )}
+      </div>
+    </div>
+  )
+}
+
+/** 📝 Daily Test: today's tests (what the home screen showed before the tiles). */
+export function TestToday({ showHome }: { showHome?: boolean }) {
+  const { child, children, attempts, settings, deviceRole } = useReadyData()
   const days = streak(attempts)
-  // Programs whose start date hasn't come yet stay hidden from the child.
-  const programs = child.activePrograms.map((id) => content.programById[id]).filter((p) => p && !startsOn(child, p.id))
+  // Programs whose start date hasn't come yet stay hidden from the child; Daily Learning programs live on their own page.
+  const { test: programs, learning } = areas(child)
   // Daily programs get today's task; on-demand ones (practice exams) are an optional card underneath.
   const daily = programs.filter((p) => !p.onDemand)
   const optional = programs.filter((p) => p.onDemand && !p.topics)
-  const hasPractice = programs.some((p) => p.topics)
+  // Practice topics sit in Daily Learning; without the Daily Learning routine they stay here.
+  const hasPractice = !learning.some((p) => p.routine) && learning.some((p) => p.topics)
 
   // Bonus practice and retakes the parent allowed — shown under today's task.
   const extras: { test: Test; label: string }[] = []
@@ -34,11 +107,15 @@ export function Today() {
   return (
     <div className="page today">
       <header className="top-bar">
-        <span className="hello">
-          <span className="avatar-big">{child.avatar}</span> {greeting()}, {child.name}!
-        </span>
+        {showHome ? (
+          <Link to="/" className="small-link">◀ Home</Link>
+        ) : (
+          <span className="hello">
+            <span className="avatar-big">{child.avatar}</span> {greeting()}, {child.name}!
+          </span>
+        )}
         <span className="top-links">
-          {children.length > 1 &&
+          {children.length > 1 && !showHome &&
             (deviceRole === 'shared' ? (
               <Link to="/who" className="switch-btn">🔄 Switch child</Link>
             ) : (

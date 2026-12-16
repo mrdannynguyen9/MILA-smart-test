@@ -1,5 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
+import { LearningToday } from './pages/learning/LearningToday'
+import { LearningReview } from './pages/learning/LearningReview'
+import { DoLearning } from './pages/learning/DoLearning'
 import { AppDataContext, useAppData, type AppDataValue } from './data/AppData'
 import { defaultPrefs } from './data/store'
 import { content } from './content'
@@ -86,6 +89,9 @@ function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
           <Route path="/review/:attemptId" element={<Review />} />
           <Route path="/learn/:programId/:topicId" element={<LessonView />} />
           <Route path="/practice/:programId/:topicId" element={<PracticeTopic />} />
+          <Route path="/daily-learning" element={<LearningToday />} />
+          <Route path="/dl/:activity" element={<DoLearning />} />
+          <Route path="/dl-review/:id" element={<LearningReview />} />
           {/* Anywhere else (Today, All tests, Stop for now, Done) ends the tryout. */}
           <Route path="*" element={<ExitNow onExit={onExit} />} />
         </Routes>

@@ -116,6 +116,8 @@ export function resultsReport(child: Child, attempts: Attempt[], since = 0) {
   const done = attempts
     .filter((a) => a.status !== 'in-progress' && (a.finishedAt ?? 0) >= since)
     .sort((x, y) => (y.finishedAt ?? 0) - (x.finishedAt ?? 0))
+  const learning = done.filter((a) => a.learning)
+  done.splice(0, done.length, ...done.filter((a) => !a.learning))
   const out = header(child, 'results report')
   out.push(`Period: ${since ? `${day(since)} to ${day(Date.now())}` : 'all results'} · ${done.length} tests`, '')
 
@@ -134,6 +136,29 @@ export function resultsReport(child: Child, attempts: Attempt[], since = 0) {
   const quick = done.reduce((n, a) => n + Object.values(a.answers).filter((r) => !r.correct && r.timeMs < 6000 && r.value !== null).length, 0)
   out.push('', `Wrong answers given in under 6 seconds ("quick guesses"): ${quick}`, '', '## Every test (newest first)', '')
   for (const a of done) out.push(attemptSection(a, content.programById[a.programId]?.skills ?? {}), '')
+  if (learning.length) out.push(learningSection(learning))
+  return out.join('\n')
+}
+
+/** Daily Learning, day by day, with every Number Practice mistake. */
+function learningSection(recs: Attempt[]) {
+  const out = ['## Daily Learning (newest first)', '']
+  const days = [...new Set(recs.map((a) => dayKey(a.finishedAt!)))]
+  for (const d of days) {
+    out.push(`### ${d}`, '')
+    for (const a of recs.filter((x) => dayKey(x.finishedAt!) === d)) {
+      const r = a.learning!
+      if (r.activity === 'reading') out.push(`- Reading: "${r.book?.title}", ${r.minutes} min${r.book?.pages ? `, ${r.book.pages} pages` : ''}. Child wrote: "${r.book?.note ?? ''}"`)
+      else if (r.activity === 'quickwrite') out.push(`- Quick Write (on paper, ${r.minutes} min): "${r.prompt}"`)
+      else if (r.activity === 'numbers') {
+        const p = r.items?.filter((i) => i.phase === 'practice') ?? []
+        const ops = Object.entries(r.byOp ?? {}).map(([op, s]) => `${op} ${s.right}/${s.total}`).join(', ')
+        out.push(`- Number Practice (level ${r.level}): sprint ${r.sprint} right in 2 min; practice ${p.filter((i) => i.correct).length}/${p.length}; by operation: ${ops}`)
+        for (const i of r.items?.filter((x) => !x.correct) ?? []) out.push(`  - ✗ ${i.text} → answered ${i.given}, correct ${i.answer} (${fmtDuration(i.ms)})`)
+      }
+    }
+    out.push('')
+  }
   return out.join('\n')
 }
 

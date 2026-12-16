@@ -4,6 +4,7 @@ import { content } from '../../content'
 import { downloadBackup, makeBackup, parseBackup } from '../../logic/backup'
 import { useAppData } from '../../data/AppData'
 import { maskEmail } from '../../logic/util'
+import { LearningSettings } from './LearningSettings'
 import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName, startsOn } from '../../logic/plan'
 
 export function ParentSettings() {
@@ -51,7 +52,7 @@ export function ParentSettings() {
       <section className="panel">
         <h3>Programs</h3>
         <p className="muted">
-          Turned-on programs show on {child.name}'s Today screen. Each one adds a test to every day, so most families turn on one at a time.
+          📝 programs go in {child.name}'s Daily Test, 🌱 ones in Daily Learning. Each test program adds a test to every day, so most families turn on one at a time.
           Results are kept when you switch.
         </p>
         {content.programs.map((p) => {
@@ -59,7 +60,7 @@ export function ParentSettings() {
           const count = content.testsByProgram[p.id].length
           return (
             <div key={p.id}>
-              <Toggle on={on} label={p.title} sub={`${p.description} (${count} ${p.ongoing ? 'sessions so far, more added over time' : 'tests'})`} onChange={() => toggleProgram(p.id)} />
+              <Toggle on={on} label={`${p.area === 'learning' ? '🌱' : '📝'} ${p.title}`} sub={p.routine ? `${p.description} (a set of tasks every day, no tests)` : `${p.description} (${count} ${p.ongoing ? 'sessions so far, more added over time' : 'tests'})`} onChange={() => toggleProgram(p.id)} />
               {on && (startsOn(child, p.id) || editingStart.includes(p.id) ? (
                 <label className="start-row">
                   <span>Starts on</span>
@@ -79,6 +80,8 @@ export function ParentSettings() {
           )
         })}
       </section>
+
+      {child.activePrograms.some((id) => content.programById[id]?.routine) && <LearningSettings />}
 
       <section className="panel">
         <h3>Child</h3>
@@ -153,7 +156,7 @@ export function ParentSettings() {
   )
 }
 
-function Toggle({ on, label, sub, onChange }: { on: boolean; label: string; sub?: string; onChange: (v: boolean) => void }) {
+export function Toggle({ on, label, sub, onChange }: { on: boolean; label: string; sub?: string; onChange: (v: boolean) => void }) {
   return (
     <button className="toggle-row" onClick={() => onChange(!on)} aria-pressed={on}>
       <span>

@@ -15,7 +15,7 @@ export function TestsList() {
   const [filter, setFilter] = useState<'all' | 'done' | 'todo'>('all')
   // A test counts as finished once any attempt at it is finished (retakes and practice included).
   const finished = (pid: string, tid: string) => attempts.some((x) => x.programId === pid && x.testId === tid && isFinished(x))
-  const programs = child.activePrograms.filter((pid) => content.programById[pid])
+  const programs = child.activePrograms.filter((pid) => content.programById[pid] && !content.programById[pid].routine)
   const all = programs.flatMap((pid) => content.testsByProgram[pid].map((t) => ({ pid, t })))
   const doneCount = all.filter(({ pid, t }) => finished(pid, t.id)).length
   return (

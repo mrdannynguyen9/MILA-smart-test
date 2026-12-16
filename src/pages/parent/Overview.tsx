@@ -10,6 +10,7 @@ import { TrendChart } from '../../components/TrendChart'
 import { downloadReport, resultsReport } from '../../logic/report'
 import { fmtDay, fmtMonthYear, targetDate, timeUntil, yearLevelOn, yearName } from '../../logic/plan'
 import type { TodayState } from '../../logic/schedule'
+import { LearningOverview } from './LearningOverview'
 
 export function Overview() {
   const { child, attempts, settings, saveSettings } = useReadyData()
@@ -25,6 +26,7 @@ export function Overview() {
       {child.activePrograms.map((pid) => {
         const p = content.programById[pid]
         if (!p) return null
+        if (p.routine) return <LearningOverview key={pid} />
         const seq = dailyTests(pid)
         const done = seq.filter((t) => mainAttempt(attempts, pid, t.id)).length
         const state = todayFor(pid, attempts, settings, child)
