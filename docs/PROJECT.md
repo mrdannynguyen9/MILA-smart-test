@@ -181,6 +181,8 @@ dates, device, PIN, backup, countdown toggle).
   start in every quiz, the child can tap to hide it, and it always shows in the last 5 minutes (as NAPLAN); the parent
   "Show the timer" setting was removed. Writing (paper) keeps its on-screen countdown.
 
+- **2026-12-16** Settings: "Starts on" only shows for programs that start in the future (e.g. Selective); others show a small "Start later…" link.
+
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they

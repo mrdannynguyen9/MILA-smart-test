@@ -4,13 +4,15 @@ import { content } from '../../content'
 import { downloadBackup, makeBackup, parseBackup } from '../../logic/backup'
 import { useAppData } from '../../data/AppData'
 import { maskEmail } from '../../logic/util'
-import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName } from '../../logic/plan'
+import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName, startsOn } from '../../logic/plan'
 
 export function ParentSettings() {
   const { child, settings, saveChild, saveSettings, deviceRole, setDeviceRole, store } = useReadyData()
   const [name, setName] = useState(child.name)
   const [pin, setPin] = useState('')
   const [pinSaved, setPinSaved] = useState(false)
+  // "Starts on" only shows for programs starting in the future, or after tapping "Start later…".
+  const [editingStart, setEditingStart] = useState<string[]>([])
 
   const toggleProgram = (id: string) => {
     const on = child.activePrograms.includes(id)
@@ -58,13 +60,21 @@ export function ParentSettings() {
           return (
             <div key={p.id}>
               <Toggle on={on} label={p.title} sub={`${p.description} (${count} ${p.ongoing ? 'sessions so far, more added over time' : 'tests'})`} onChange={() => toggleProgram(p.id)} />
-              {on && (
+              {on && (startsOn(child, p.id) || editingStart.includes(p.id) ? (
                 <label className="start-row">
                   <span>Starts on</span>
                   <input type="date" value={child.programStart?.[p.id] ?? ''} onChange={(e) => setStart(p.id, e.target.value)} />
-                  <small className="muted">{child.programStart?.[p.id] ? `Shows on ${child.name}'s Today screen from ${fmtDay(child.programStart[p.id])}.` : 'Started.'}</small>
+                  <small className="muted">
+                    {startsOn(child, p.id)
+                      ? `Hidden from ${child.name}'s Today screen until ${fmtDay(child.programStart![p.id])}.`
+                      : `Pick a future date to hide it from ${child.name}'s Today screen until then.`}
+                  </small>
                 </label>
-              )}
+              ) : (
+                <button className="small-link start-later" onClick={() => setEditingStart([...editingStart, p.id])}>
+                  Start later…
+                </button>
+              ))}
             </div>
           )
         })}
