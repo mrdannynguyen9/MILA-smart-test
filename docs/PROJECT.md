@@ -196,6 +196,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-17** Report (Year 2, Reading): every "put these events in order" question wrong (ordered by the exciting event, from memory, and a procedure started from the last step). Added Practice topic **🔀 Putting Events in Order** (`sequencing`): 10-slide lesson (order = when it happened, go back to the text and number events, time words, before/after traps, instruction steps, diaries and life stories, read it back) + 4 sets of 12 questions with 3 short texts each (sets 3–4 include texts told out of order). Writer + independent reviewer. New `relatedTypes` on a topic: its "Good to practise" badge counts only reading `order` questions (under 70% with 3+ answered). Report fix: a typed "$5" in a "$" box showed as "$$5".
 - **2026-12-17** Plan written for the younger child (Prep in 2027): [`PREP-LEARNING-PLAN.md`](PREP-LEARNING-PLAN.md). His own profile; a daily Prep routine (Sound of the Day, Little Reader, Magic Words, Number Practice Prep levels, Maths Fun, Letter Writing on paper), all read aloud and tap-based, following the Foundation level (codes checked on the VCAA site) and his school's phonics order; parent tracking of sounds/words known and the same report export. Decisions A–E open; nothing built yet.
 - **2026-12-17** Parent: no SmartTest during Prep; the younger child starts in **Year 1 (2028)**. Prep plan put on hold (kept as a base for the Year 1 plan).
+- **2026-12-17** Changed: the younger child **starts in Prep (2027)** after all, with a **no-recording** design (letter sounds taught through key words and whole words the iPad voice says well; build-the-word and read-the-word instead of the app sounding out). Decision B settled; A, C, D, E open.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
@@ -204,7 +205,7 @@ dates, device, PIN, backup, countdown toggle).
 - Programs still to create when due (banner reminds): NAPLAN Year 5 (March 2029 for the elder child).
 - Year 3 NAPLAN 2027 confirmed 10–22 March (target date 10 March is right).
 - New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
-- Younger child: starts SmartTest in Year 1 (2028). Before then, turn PREP-LEARNING-PLAN.md into a Year 1 plan (Level 1) and decide.
+- Prep Daily Learning for the younger child (Prep 2027): answer decisions A, C, D, E in PREP-LEARNING-PLAN.md, then build before Prep starts (late January 2027).
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
 - Daily Learning next: Year 3 Term 3 blocks (sk081+, rd081+, pd081+, sp017+, Quick Write prompts 81+). See DAILY-LEARNING-PLAN.md.
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
