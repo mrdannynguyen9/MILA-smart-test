@@ -74,7 +74,7 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 | Program | Type | What |
 |---|---|---|
 | `naplan-y3` | daily | 65 days up to Year 3 NAPLAN: practice days, a full test weekly from day 22, writing weekly |
-| `naplan-y3-full` | daily | 20 full-length tests (Numeracy, Reading, Spelling & Grammar, Writing in turn); for the last weeks |
+| `naplan-y3-full` | daily, ongoing | Full-length tests in real test mode (Numeracy, Reading, Spelling & Grammar, Writing in turn), one a day alongside practice; written in batches of 20 (40 so far) |
 | `vic-selective` | daily, multi-year | Selective Entry training from April of Year 3; stages by school year; monthly checkpoint tests |
 | `vic-selective-exams` | on-demand | Full practice papers at real exam level, in parts; try any time |
 | `practice` | topics | Topic tiles (Money, Ordering, Taking away with borrowing, Measuring, Growing patterns): a visual lesson + practice sets, redo any time |
@@ -167,7 +167,13 @@ dates, device, PIN, backup, countdown toggle).
   Rule: Try it must always run the real screens; when a new kind of test or screen is added, check it appears there
   (`src/tryout.tsx`, `src/pages/parent/TryIt.tsx`). Today's "All done" card now shows the score as a percentage too.
 
+- **2026-12-16** The child does the daily practice AND a full test each day, so `naplan-y3-full` is now
+  `ongoing` and gets batches of 20: **batch 2 = days 21–40** written and reviewed (Numeracy/Reading/
+  Spelling & Grammar Full Tests 6–10 + 5 writing tasks). About 63 more were needed to reach 10 March at one a day:
+  next batches are days 41–60 and 61–80 (banner warns ~3 weeks ahead).
+
 ## 7. Open items / next steps
+- Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
   run out (parent banner warns). Write more practice exams (e02…) over time.
 - Programs still to create when due (banner reminds): NAPLAN Year 5 (March 2029 for the elder child).

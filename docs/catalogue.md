@@ -136,44 +136,44 @@ day01 Numbers and Shapes · day02 Hats, Spines and Parties · day03 Spelling & G
 
 ## NAPLAN Year 3 Full Tests (`naplan-y3-full`)
 
-20 tests, 500 questions.
+40 tests, 1000 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
-- Persuasive writing (`writing.persuasive`): 2
-- Story writing (`writing.narrative`): 3
-- Full stops, ? and ! (`conv.end-punct`): 5
-- Commas (`conv.commas`): 5
-- Speech marks (`conv.speech`): 5
-- Past, present & future (`conv.tense`): 5
-- Matching words (is/are, was/were) (`conv.agreement`): 5
-- Pronouns (`conv.pronouns`): 5
-- Joining words (`conv.conjunctions`): 5
-- Choosing the right word (`conv.word-choice`): 5
-- Complete sentences (`conv.sentences`): 5
-- Capital letters (`conv.capitals`): 7
-- Chance (`num.chance`): 8
-- Nouns, verbs & adjectives (`conv.word-types`): 9
-- Maps, position & turns (`num.position`): 10
-- Characters & feelings (`read.character`): 10
-- Main idea (`read.main-idea`): 10
-- Apostrophes (`conv.apostrophes`): 10
-- 2D & 3D shapes (`num.shapes`): 12
-- Why the author wrote it (`read.purpose`): 12
-- Fractions (`num.fractions`): 13
-- Length, mass & capacity (`num.measure`): 13
-- Graphs & tables (`num.data`): 13
-- Place value & numbers (`num.place-value`): 15
-- Adding & subtracting (`num.add-sub`): 15
-- Groups, sharing & times tables (`num.mult-div`): 15
-- Money (`num.money`): 15
-- Patterns & number sentences (`num.patterns`): 15
-- Time & calendars (`num.time`): 16
-- How texts are set out (`read.structure`): 19
-- Word meanings (`read.vocab`): 29
-- Working things out (`read.inference`): 33
-- Finding information (`read.literal`): 47
-- Spelling (`conv.spelling`): 109
+- Persuasive writing (`writing.persuasive`): 4
+- Story writing (`writing.narrative`): 6
+- Full stops, ? and ! (`conv.end-punct`): 10
+- Speech marks (`conv.speech`): 10
+- Past, present & future (`conv.tense`): 10
+- Pronouns (`conv.pronouns`): 10
+- Joining words (`conv.conjunctions`): 10
+- Choosing the right word (`conv.word-choice`): 10
+- Complete sentences (`conv.sentences`): 10
+- Commas (`conv.commas`): 11
+- Matching words (is/are, was/were) (`conv.agreement`): 11
+- Capital letters (`conv.capitals`): 15
+- Chance (`num.chance`): 18
+- Main idea (`read.main-idea`): 18
+- Nouns, verbs & adjectives (`conv.word-types`): 19
+- Maps, position & turns (`num.position`): 20
+- Apostrophes (`conv.apostrophes`): 20
+- 2D & 3D shapes (`num.shapes`): 22
+- Characters & feelings (`read.character`): 22
+- Length, mass & capacity (`num.measure`): 23
+- Why the author wrote it (`read.purpose`): 23
+- Fractions (`num.fractions`): 28
+- Graphs & tables (`num.data`): 28
+- Place value & numbers (`num.place-value`): 30
+- Adding & subtracting (`num.add-sub`): 30
+- Groups, sharing & times tables (`num.mult-div`): 30
+- Money (`num.money`): 30
+- Patterns & number sentences (`num.patterns`): 30
+- Time & calendars (`num.time`): 31
+- How texts are set out (`read.structure`): 37
+- Word meanings (`read.vocab`): 56
+- Working things out (`read.inference`): 68
+- Finding information (`read.literal`): 96
+- Spelling (`conv.spelling`): 214
 
 ### Passages used
 
@@ -207,10 +207,40 @@ day01 Numbers and Shapes · day02 Hats, Spines and Parties · day03 Spelling & G
 - day18: A Letter from Nonna (Letter)
 - day18: Robots at Work (Information)
 - day18: Free Dress Fridays (Persuasive text)
+- day22: The Seagull and the Chips (Story)
+- day22: Possum Spotting Night Walk (Poster)
+- day22: Dragonflies (Information)
+- day22: Cicada Summer (Poem)
+- day22: Make a Rain Cloud in a Jar (Procedure)
+- day22: Keep Your Cat Inside at Night (Persuasive text)
+- day26: The Dust Storm (Story)
+- day26: Sparks Science Centre: Today's Shows (Timetable)
+- day26: Wombats: Champion Diggers (Information)
+- day26: An Email from Uncle Ben (Email)
+- day26: Make a Floating Compass (Procedure)
+- day26: Every Drop Counts (Persuasive text)
+- day30: The Tomato Thief (Story)
+- day30: Lightning and Thunder (Information)
+- day30: Say No to Balloon Releases (Persuasive text)
+- day30: Which Bin? (Notice)
+- day30: Dandelion (Poem)
+- day30: My Silkworm Diary (Diary)
+- day34: Seventy Floors Up (Story)
+- day34: Harbourside Food Festival (Timetable)
+- day34: Before the Fridge (Information)
+- day34: Saturday Footy (Poem)
+- day34: Send a Real Letter (Persuasive text)
+- day34: Fanny Durack: Swimming Pioneer (Biography)
+- day38: Live on Air (Story)
+- day38: Rainbow Fruit Kebabs (Procedure)
+- day38: Hello from Tokyo! (Email)
+- day38: The Lift (Poem)
+- day38: The Great Wall of China (Information)
+- day38: Two Languages Are Better Than One (Persuasive text)
 
 ### Spelling words used
 
-bedroom, believe, benches, berries, blew, boat, brain, campfire, castle, cheerful, chopped, cities, climb, cloud, collection, comb, crowd, daisies, darkness, digging, direction, disappear, dishes, dislike, dream, field, flour, friend, glasses, homework, honest, hugged, kindness, knife, knock, light, lotion, machine, meat, might, misplaced, mouth, neighbour, parties, plate, playground, potion, puppies, queen, seeds, sharp, shell, sitting, skipped, smiled, smoke, soap, special, spinning, spoon, tightly, tonight, toothbrush, torches, unlock, untidy, useful, whistle, window, wrist
+addition, alphabet, bathtub, bean, bedroom, believe, benches, berries, biscuit, blanket, blew, boat, brain, bravely, bunnies, campfire, castle, chatting, cheerful, cheese, chew, chopped, cities, cliff, climb, cloud, collection, comb, cough, crowd, crumb, daisies, darkness, delight, digging, direction, disappear, dishes, dislike, division, dream, dripping, drum, excellent, fairies, feather, field, fireworks, flew, flour, forgetting, found, friend, frog, gentle, glasses, goat, goldfish, graph, grew, ground, handful, high, hobbies, homework, honest, hopeless, hugged, invention, jogging, joyful, kindness, knife, knight, knit, knock, light, lotion, loud, machine, matches, measure, meat, mention, might, misplaced, mixture, motion, mouth, neighbour, north, parties, plate, playground, potion, pouch, puppies, queen, replay, road, rubbed, safely, seal, seeds, sharp, shell, shirt, sign, sitting, skies, skipped, slowly, smiled, smoke, snail, soap, special, spinning, spoon, stories, storm, sunburn, surprise, tightly, tonight, toothbrush, torches, turtle, unfair, unlock, untidy, upstairs, useful, whale, whistle, window, wishes, wrap, wrist, zipped
 
 ### Writing prompts used
 
@@ -219,10 +249,15 @@ bedroom, believe, benches, berries, blew, boat, brain, campfire, castle, cheerfu
 - day12 (narrative): The Box on the Doorstep
 - day16 (persuasive): Playtime Should Be Longer
 - day20 (narrative): The Wish That Went Wrong
+- day24 (narrative): The Mystery Egg
+- day28 (persuasive): Kids Should Help Make the School Rules
+- day32 (narrative): The Magic Paintbrush
+- day36 (persuasive): Screens Off at Dinner Time
+- day40 (narrative): An Unexpected Visitor
 
 ### Tests
 
-day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Grammar Full Test 1 · day04 The Strange Footprints · day05 Numeracy Full Test 2 · day06 Reading Full Test 2 · day07 Spelling & Grammar Full Test 2 · day08 Kids Should Choose Dinner · day09 Numeracy Full Test 3 · day10 Reading Full Test 3 · day11 Spelling & Grammar Full Test 3 · day12 The Box on the Doorstep · day13 Numeracy Full Test 4 · day14 Reading Full Test 4 · day15 Spelling & Grammar Full Test 4 · day16 Playtime Should Be Longer · day17 Numeracy Full Test 5 · day18 Reading Full Test 5 · day19 Spelling & Grammar Full Test 5 · day20 The Wish That Went Wrong
+day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Grammar Full Test 1 · day04 The Strange Footprints · day05 Numeracy Full Test 2 · day06 Reading Full Test 2 · day07 Spelling & Grammar Full Test 2 · day08 Kids Should Choose Dinner · day09 Numeracy Full Test 3 · day10 Reading Full Test 3 · day11 Spelling & Grammar Full Test 3 · day12 The Box on the Doorstep · day13 Numeracy Full Test 4 · day14 Reading Full Test 4 · day15 Spelling & Grammar Full Test 4 · day16 Playtime Should Be Longer · day17 Numeracy Full Test 5 · day18 Reading Full Test 5 · day19 Spelling & Grammar Full Test 5 · day20 The Wish That Went Wrong · day21 Numeracy Full Test 6 · day22 Reading Full Test 6 · day23 Spelling & Grammar Full Test 6 · day24 The Mystery Egg · day25 Numeracy Full Test 7 · day26 Reading Full Test 7 · day27 Spelling & Grammar Full Test 7 · day28 Kids Should Help Make the School Rules · day29 Numeracy Full Test 8 · day30 Reading Full Test 8 · day31 Spelling & Grammar Full Test 8 · day32 The Magic Paintbrush · day33 Numeracy Full Test 9 · day34 Reading Full Test 9 · day35 Spelling & Grammar Full Test 9 · day36 Screens Off at Dinner Time · day37 Numeracy Full Test 10 · day38 Reading Full Test 10 · day39 Spelling & Grammar Full Test 10 · day40 An Unexpected Visitor
 
 ## Practice (`practice`)
 

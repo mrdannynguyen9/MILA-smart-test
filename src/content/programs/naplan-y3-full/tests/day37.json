@@ -1,0 +1,438 @@
+{
+  "id": "day37",
+  "programId": "naplan-y3-full",
+  "order": 37,
+  "section": "numeracy",
+  "kind": "quiz",
+  "title": "Numeracy Full Test 10",
+  "blurb": "A full maths test about a school concert, a toy shop and a cricket match. You can do it!",
+  "timeLimitMin": 45,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **one thousand and fifty**?",
+      "choices": [
+        "1500",
+        "10050",
+        "1005",
+        "1050"
+      ],
+      "answer": 3,
+      "explanation": "One thousand is 1000 and fifty is 50. 1000 + 50 = 1050."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "The toy shop sold **25** teddy bears on Monday and **30** teddy bears on Tuesday. How many teddy bears did it sell on those two days?",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "25 + 30 = 55 teddy bears."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "num.shapes",
+      "prompt": "The tickets for the school concert are cut in this shape. How many **sides** does the ticket have?",
+      "choices": [
+        "6",
+        "7",
+        "8",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Count the straight sides all the way around. There are 8, so the ticket is an octagon.",
+      "image": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='260.9,125.6 195.9,168.9 104.1,168.9 39.1,125.6 39.1,64.4 104.1,21.1 195.9,21.1 260.9,64.4' fill='#FBCFE8' stroke='#1F2937' stroke-width='3' stroke-linejoin='round'/><text x='150' y='90' font-size='22' text-anchor='middle' fill='#1F2937' font-weight='bold'>CONCERT</text><text x='150' y='116' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Admit one</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "The cricket match starts at the time on this clock. What time is it?",
+      "choices": [
+        "half past 12",
+        "11 o'clock",
+        "half past 6",
+        "half past 11"
+      ],
+      "answer": 3,
+      "explanation": "The long hand points to 6, so it is half past. The short hand is between 11 and 12, so it is half past 11.",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2937' stroke-width='5'/><line x1='110' y1='15' x2='110' y2='25' stroke='#1F2937' stroke-width='3'/><line x1='119.9' y1='15.5' x2='119.4' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='17.1' x2='128.7' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='19.6' x2='137.8' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='148.6' y1='23.2' x2='146.6' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='27.7' x2='152.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='165.8' y1='33.1' x2='162.9' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='39.4' x2='170.2' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='46.4' x2='176.9' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='186.9' y1='54.2' x2='182.8' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='62.5' x2='183.6' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='196.8' y1='71.4' x2='192.2' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='80.6' x2='195.6' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='90.2' x2='198' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='204.5' y1='100.1' x2='199.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='205' y1='110' x2='195' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='204.5' y1='119.9' x2='199.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='129.8' x2='198' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='139.4' x2='195.6' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='196.8' y1='148.6' x2='192.2' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='157.5' x2='183.6' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='186.9' y1='165.8' x2='182.8' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='173.6' x2='176.9' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='180.6' x2='170.2' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='165.8' y1='186.9' x2='162.9' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='192.3' x2='152.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='148.6' y1='196.8' x2='146.6' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='200.4' x2='137.8' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='202.9' x2='128.7' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='119.9' y1='204.5' x2='119.4' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='205' x2='110' y2='195' stroke='#1F2937' stroke-width='3'/><line x1='100.1' y1='204.5' x2='100.6' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='202.9' x2='91.3' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='200.4' x2='82.2' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='71.4' y1='196.8' x2='73.4' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='192.3' x2='67.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='54.2' y1='186.9' x2='57.1' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='180.6' x2='49.8' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='173.6' x2='43.1' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='33.1' y1='165.8' x2='37.2' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='157.5' x2='36.4' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='23.2' y1='148.6' x2='27.8' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='139.4' x2='24.4' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='129.8' x2='22' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='15.5' y1='119.9' x2='20.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='15' y1='110' x2='25' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='15.5' y1='100.1' x2='20.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='90.2' x2='22' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='80.6' x2='24.4' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='23.2' y1='71.4' x2='27.8' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='62.5' x2='36.4' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='33.1' y1='54.2' x2='37.2' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='46.4' x2='43.1' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='39.4' x2='49.8' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='54.2' y1='33.1' x2='57.1' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='27.7' x2='67.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='71.4' y1='23.2' x2='73.4' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='19.6' x2='82.2' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='17.1' x2='91.3' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='100.1' y1='15.5' x2='100.6' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><text x='146' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='172.4' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='182' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='172.4' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><text x='146' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='110' y='189' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>6</text><text x='74' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>7</text><text x='47.6' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>8</text><text x='38' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>9</text><text x='47.6' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>10</text><text x='74' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>11</text><text x='110' y='45' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>12</text><line x1='110' y1='110' x2='99.6' y2='71.4' stroke='#1F2937' stroke-width='8' stroke-linecap='round'/><line x1='110' y1='110' x2='110' y2='168' stroke='#3B6FF0' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1F2937'/></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Zoe takes this money to the toy shop. How much money does she have?",
+      "inputMode": "numeric",
+      "answer": [
+        "7.90",
+        "7.9"
+      ],
+      "explanation": "$5 + $2 = $7. Then 50c + 20c + 20c = 90c. So she has $7.90.",
+      "prefix": "$",
+      "image": "<svg viewBox='0 0 371 86' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='13' width='110' height='60' rx='5' fill='#F4B6D2' stroke='#1F2937' stroke-width='2'/><circle cx='92' cy='43' r='14' fill='white' opacity='0.6'/><text x='45' y='50' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>$5</text><circle cx='150.5' cy='43' r='20.5' fill='#E8B53A' stroke='#1F2937' stroke-width='2'/><circle cx='150.5' cy='43' r='16.5' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='150.5' y='47.6' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>$2</text><polygon points='238,50.8 230.2,64.2 216.8,72 201.2,72 187.8,64.2 180,50.8 180,35.2 187.8,21.8 201.2,14 216.8,14 230.2,21.8 238,35.2' fill='#CBD5E1' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><circle cx='209' cy='43' r='24' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='209' y='48.3' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>50c</text><circle cx='273' cy='43' r='26' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='273' cy='43' r='22' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='273' y='48.3' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>20c</text><circle cx='335' cy='43' r='26' fill='#CBD5E1' stroke='#1F2937' stroke-width='2'/><circle cx='335' cy='43' r='22' fill='none' stroke='#ffffff' stroke-width='1.2'/><text x='335' y='48.3' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>20c</text></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What is the missing number? **4, 8, 12, __, 20**",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "The numbers go up by 4 each time. 12 + 4 = 16."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "num.data",
+      "prompt": "The tally chart shows which instrument each child played at the school concert. Which instrument was played by **4** children?",
+      "choices": [
+        "Recorder",
+        "Violin",
+        "Piano",
+        "Drums"
+      ],
+      "answer": 3,
+      "explanation": "The drums row has 4 tally marks. Recorder has 7, violin has 9 and piano has 5.",
+      "image": "<svg viewBox='0 0 360 266' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='180' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Instruments at the concert</text><rect x='10' y='36' width='340' height='44' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='75' y='63' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Instrument</text><text x='240' y='63' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Tally</text><line x1='140' y1='36' x2='140' y2='256' stroke='#1F2937' stroke-width='1.5'/><rect x='10' y='80' width='340' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='75' y='107' font-size='15' text-anchor='middle' fill='#1F2937'>Recorder</text><line x1='155' y1='89' x2='155' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='163' y1='89' x2='163' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='171' y1='89' x2='171' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='179' y1='89' x2='179' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='151' y1='111' x2='185' y2='93' stroke='#1F2937' stroke-width='2.5'/><line x1='201' y1='89' x2='201' y2='115' stroke='#1F2937' stroke-width='2.5'/><line x1='209' y1='89' x2='209' y2='115' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='124' width='340' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='75' y='151' font-size='15' text-anchor='middle' fill='#1F2937'>Drums</text><line x1='155' y1='133' x2='155' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='163' y1='133' x2='163' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='171' y1='133' x2='171' y2='159' stroke='#1F2937' stroke-width='2.5'/><line x1='179' y1='133' x2='179' y2='159' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='168' width='340' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='75' y='195' font-size='15' text-anchor='middle' fill='#1F2937'>Violin</text><line x1='155' y1='177' x2='155' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='163' y1='177' x2='163' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='171' y1='177' x2='171' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='179' y1='177' x2='179' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='151' y1='199' x2='185' y2='181' stroke='#1F2937' stroke-width='2.5'/><line x1='201' y1='177' x2='201' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='209' y1='177' x2='209' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='217' y1='177' x2='217' y2='203' stroke='#1F2937' stroke-width='2.5'/><line x1='225' y1='177' x2='225' y2='203' stroke='#1F2937' stroke-width='2.5'/><rect x='10' y='212' width='340' height='44' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='75' y='239' font-size='15' text-anchor='middle' fill='#1F2937'>Piano</text><line x1='155' y1='221' x2='155' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='163' y1='221' x2='163' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='171' y1='221' x2='171' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='179' y1='221' x2='179' y2='247' stroke='#1F2937' stroke-width='2.5'/><line x1='151' y1='243' x2='185' y2='225' stroke='#1F2937' stroke-width='2.5'/><line x1='140' y1='36' x2='140' y2='256' stroke='#1F2937' stroke-width='1.5'/></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "Each box at the toy shop holds the same number of toy cars. How many toy cars are there altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "There are 5 boxes with 4 cars in each. 5 × 4 = 20 cars.",
+      "image": "<svg viewBox='0 0 545 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='15' width='95' height='95' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='2'/><rect x='24' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='32' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='32' cy='49' r='4.5' fill='#1F2937'/><circle cx='50' cy='49' r='4.5' fill='#1F2937'/><rect x='68' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='76' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='76' cy='49' r='4.5' fill='#1F2937'/><circle cx='94' cy='49' r='4.5' fill='#1F2937'/><rect x='24' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='32' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='32' cy='91' r='4.5' fill='#1F2937'/><circle cx='50' cy='91' r='4.5' fill='#1F2937'/><rect x='68' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='76' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='76' cy='91' r='4.5' fill='#1F2937'/><circle cx='94' cy='91' r='4.5' fill='#1F2937'/><rect x='120' y='15' width='95' height='95' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='2'/><rect x='129' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='137' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='137' cy='49' r='4.5' fill='#1F2937'/><circle cx='155' cy='49' r='4.5' fill='#1F2937'/><rect x='173' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='181' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='181' cy='49' r='4.5' fill='#1F2937'/><circle cx='199' cy='49' r='4.5' fill='#1F2937'/><rect x='129' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='137' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='137' cy='91' r='4.5' fill='#1F2937'/><circle cx='155' cy='91' r='4.5' fill='#1F2937'/><rect x='173' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='181' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='181' cy='91' r='4.5' fill='#1F2937'/><circle cx='199' cy='91' r='4.5' fill='#1F2937'/><rect x='225' y='15' width='95' height='95' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='2'/><rect x='234' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='242' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='242' cy='49' r='4.5' fill='#1F2937'/><circle cx='260' cy='49' r='4.5' fill='#1F2937'/><rect x='278' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='286' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='286' cy='49' r='4.5' fill='#1F2937'/><circle cx='304' cy='49' r='4.5' fill='#1F2937'/><rect x='234' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='242' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='242' cy='91' r='4.5' fill='#1F2937'/><circle cx='260' cy='91' r='4.5' fill='#1F2937'/><rect x='278' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='286' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='286' cy='91' r='4.5' fill='#1F2937'/><circle cx='304' cy='91' r='4.5' fill='#1F2937'/><rect x='330' y='15' width='95' height='95' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='2'/><rect x='339' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='347' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='347' cy='49' r='4.5' fill='#1F2937'/><circle cx='365' cy='49' r='4.5' fill='#1F2937'/><rect x='383' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='391' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='391' cy='49' r='4.5' fill='#1F2937'/><circle cx='409' cy='49' r='4.5' fill='#1F2937'/><rect x='339' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='347' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='347' cy='91' r='4.5' fill='#1F2937'/><circle cx='365' cy='91' r='4.5' fill='#1F2937'/><rect x='383' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='391' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='391' cy='91' r='4.5' fill='#1F2937'/><circle cx='409' cy='91' r='4.5' fill='#1F2937'/><rect x='435' y='15' width='95' height='95' rx='6' fill='#FEF3C7' stroke='#1F2937' stroke-width='2'/><rect x='444' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='452' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='452' cy='49' r='4.5' fill='#1F2937'/><circle cx='470' cy='49' r='4.5' fill='#1F2937'/><rect x='488' y='34' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='496' y='27' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='496' cy='49' r='4.5' fill='#1F2937'/><circle cx='514' cy='49' r='4.5' fill='#1F2937'/><rect x='444' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='452' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='452' cy='91' r='4.5' fill='#1F2937'/><circle cx='470' cy='91' r='4.5' fill='#1F2937'/><rect x='488' y='76' width='34' height='14' rx='4' fill='#EF4444' stroke='#1F2937' stroke-width='1.5'/><rect x='496' y='69' width='18' height='8' rx='3' fill='#FCA5A5' stroke='#1F2937' stroke-width='1.5'/><circle cx='496' cy='91' r='4.5' fill='#1F2937'/><circle cx='514' cy='91' r='4.5' fill='#1F2937'/></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "This square card for the concert is cut into 4 equal triangles. What fraction of the card is **purple**?",
+      "choices": [
+        "one quarter",
+        "one half",
+        "two thirds",
+        "one third"
+      ],
+      "answer": 1,
+      "explanation": "2 of the 4 equal parts are purple. Two quarters is the same as one half.",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,20 200,20 110,110' fill='#A78BFA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='200,20 200,200 110,110' fill='white' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='200,200 20,200 110,110' fill='#A78BFA' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/><polygon points='20,200 20,20 110,110' fill='white' stroke='#1F2937' stroke-width='2.5' stroke-linejoin='round'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "Which is the best estimate for the **length** of a **cricket bat**?",
+      "choices": [
+        "1 m",
+        "1 cm",
+        "10 m",
+        "100 m"
+      ],
+      "answer": 0,
+      "explanation": "A cricket bat is about as long as a metre ruler. It is much longer than your finger and much shorter than a classroom. About 1 metre makes sense."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "Every prize in the toy shop lucky dip is a **toy car** or a **yo-yo**. Ella takes one prize. How likely is it that she gets a **teddy bear**?",
+      "choices": [
+        "certain",
+        "impossible",
+        "likely",
+        "unlikely"
+      ],
+      "answer": 1,
+      "explanation": "There are no teddy bears in the lucky dip, so getting one is impossible."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "num.place-value",
+      "prompt": "What number is **10 more** than 596?",
+      "inputMode": "numeric",
+      "answer": [
+        "606"
+      ],
+      "explanation": "596 + 10: 9 tens and 1 more ten make 10 tens, which is another hundred. So it is 606."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "What is 56 + 38?",
+      "inputMode": "numeric",
+      "answer": [
+        "94"
+      ],
+      "explanation": "56 + 40 = 96. We added 2 too many, so 96 − 2 = 94."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "num.time",
+      "prompt": "What time does this clock show?",
+      "choices": [
+        "2:35",
+        "3:35",
+        "7:10",
+        "2:07"
+      ],
+      "answer": 0,
+      "explanation": "The short hand is past 2 but not yet at 3. The long hand points to 7, which is 35 minutes. So it is 2:35.",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2937' stroke-width='5'/><line x1='110' y1='15' x2='110' y2='25' stroke='#1F2937' stroke-width='3'/><line x1='119.9' y1='15.5' x2='119.4' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='17.1' x2='128.7' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='19.6' x2='137.8' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='148.6' y1='23.2' x2='146.6' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='27.7' x2='152.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='165.8' y1='33.1' x2='162.9' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='39.4' x2='170.2' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='46.4' x2='176.9' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='186.9' y1='54.2' x2='182.8' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='62.5' x2='183.6' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='196.8' y1='71.4' x2='192.2' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='80.6' x2='195.6' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='90.2' x2='198' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='204.5' y1='100.1' x2='199.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='205' y1='110' x2='195' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='204.5' y1='119.9' x2='199.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='202.9' y1='129.8' x2='198' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='200.4' y1='139.4' x2='195.6' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='196.8' y1='148.6' x2='192.2' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='192.3' y1='157.5' x2='183.6' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='186.9' y1='165.8' x2='182.8' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='180.6' y1='173.6' x2='176.9' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='173.6' y1='180.6' x2='170.2' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='165.8' y1='186.9' x2='162.9' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='157.5' y1='192.3' x2='152.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='148.6' y1='196.8' x2='146.6' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='139.4' y1='200.4' x2='137.8' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='129.8' y1='202.9' x2='128.7' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='119.9' y1='204.5' x2='119.4' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='110' y1='205' x2='110' y2='195' stroke='#1F2937' stroke-width='3'/><line x1='100.1' y1='204.5' x2='100.6' y2='199.5' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='202.9' x2='91.3' y2='198' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='200.4' x2='82.2' y2='195.6' stroke='#1F2937' stroke-width='1.2'/><line x1='71.4' y1='196.8' x2='73.4' y2='192.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='192.3' x2='67.5' y2='183.6' stroke='#1F2937' stroke-width='3'/><line x1='54.2' y1='186.9' x2='57.1' y2='182.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='180.6' x2='49.8' y2='176.9' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='173.6' x2='43.1' y2='170.2' stroke='#1F2937' stroke-width='1.2'/><line x1='33.1' y1='165.8' x2='37.2' y2='162.9' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='157.5' x2='36.4' y2='152.5' stroke='#1F2937' stroke-width='3'/><line x1='23.2' y1='148.6' x2='27.8' y2='146.6' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='139.4' x2='24.4' y2='137.8' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='129.8' x2='22' y2='128.7' stroke='#1F2937' stroke-width='1.2'/><line x1='15.5' y1='119.9' x2='20.5' y2='119.4' stroke='#1F2937' stroke-width='1.2'/><line x1='15' y1='110' x2='25' y2='110' stroke='#1F2937' stroke-width='3'/><line x1='15.5' y1='100.1' x2='20.5' y2='100.6' stroke='#1F2937' stroke-width='1.2'/><line x1='17.1' y1='90.2' x2='22' y2='91.3' stroke='#1F2937' stroke-width='1.2'/><line x1='19.6' y1='80.6' x2='24.4' y2='82.2' stroke='#1F2937' stroke-width='1.2'/><line x1='23.2' y1='71.4' x2='27.8' y2='73.4' stroke='#1F2937' stroke-width='1.2'/><line x1='27.7' y1='62.5' x2='36.4' y2='67.5' stroke='#1F2937' stroke-width='3'/><line x1='33.1' y1='54.2' x2='37.2' y2='57.1' stroke='#1F2937' stroke-width='1.2'/><line x1='39.4' y1='46.4' x2='43.1' y2='49.8' stroke='#1F2937' stroke-width='1.2'/><line x1='46.4' y1='39.4' x2='49.8' y2='43.1' stroke='#1F2937' stroke-width='1.2'/><line x1='54.2' y1='33.1' x2='57.1' y2='37.2' stroke='#1F2937' stroke-width='1.2'/><line x1='62.5' y1='27.7' x2='67.5' y2='36.4' stroke='#1F2937' stroke-width='3'/><line x1='71.4' y1='23.2' x2='73.4' y2='27.8' stroke='#1F2937' stroke-width='1.2'/><line x1='80.6' y1='19.6' x2='82.2' y2='24.4' stroke='#1F2937' stroke-width='1.2'/><line x1='90.2' y1='17.1' x2='91.3' y2='22' stroke='#1F2937' stroke-width='1.2'/><line x1='100.1' y1='15.5' x2='100.6' y2='20.5' stroke='#1F2937' stroke-width='1.2'/><text x='146' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><text x='172.4' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><text x='182' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><text x='172.4' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><text x='146' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='110' y='189' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>6</text><text x='74' y='179.4' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>7</text><text x='47.6' y='153' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>8</text><text x='38' y='117' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>9</text><text x='47.6' y='81' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>10</text><text x='74' y='54.6' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>11</text><text x='110' y='45' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>12</text><line x1='110' y1='110' x2='149.1' y2='101.3' stroke='#1F2937' stroke-width='8' stroke-linecap='round'/><line x1='110' y1='110' x2='81' y2='160.2' stroke='#3B6FF0' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1F2937'/></svg>"
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "num.shapes",
+      "prompt": "Choose the **two** shapes that always have exactly **4 sides**.",
+      "choices": [
+        "square",
+        "triangle",
+        "rectangle",
+        "pentagon",
+        "circle"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "A square and a rectangle both have 4 sides. A triangle has 3, a pentagon has 5 and a circle has no straight sides."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "This graph shows the runs each batter scored in a cricket match. How many **more** runs did **Kai** score than **Sam**?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Kai scored 14 runs and Sam scored 6. 14 − 6 = 8.",
+      "image": "<svg viewBox='0 0 400 280' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Runs scored</text><line x1='66' y1='240' x2='385' y2='240' stroke='#1F2937' stroke-width='2'/><text x='58' y='245' font-size='14' text-anchor='end' fill='#1F2937'>0</text><line x1='66' y1='215.625' x2='385' y2='215.625' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='220.6' font-size='14' text-anchor='end' fill='#1F2937'>2</text><line x1='66' y1='191.25' x2='385' y2='191.25' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='196.3' font-size='14' text-anchor='end' fill='#1F2937'>4</text><line x1='66' y1='166.875' x2='385' y2='166.875' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='171.9' font-size='14' text-anchor='end' fill='#1F2937'>6</text><line x1='66' y1='142.5' x2='385' y2='142.5' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='147.5' font-size='14' text-anchor='end' fill='#1F2937'>8</text><line x1='66' y1='118.125' x2='385' y2='118.125' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='123.1' font-size='14' text-anchor='end' fill='#1F2937'>10</text><line x1='66' y1='93.75' x2='385' y2='93.75' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='98.8' font-size='14' text-anchor='end' fill='#1F2937'>12</text><line x1='66' y1='69.375' x2='385' y2='69.375' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='74.4' font-size='14' text-anchor='end' fill='#1F2937'>14</text><line x1='66' y1='45' x2='385' y2='45' stroke='#E5E7EB' stroke-width='1.2'/><text x='58' y='50' font-size='14' text-anchor='end' fill='#1F2937'>16</text><line x1='66' y1='40' x2='66' y2='240' stroke='#1F2937' stroke-width='2'/><rect x='82' y='93.8' width='47.9' height='146.3' fill='#3B6FF0' stroke='#1F2937' stroke-width='1.5'/><text x='105.9' y='262' font-size='14' text-anchor='middle' fill='#1F2937'>Ali</text><rect x='161.7' y='166.9' width='47.9' height='73.1' fill='#3B6FF0' stroke='#1F2937' stroke-width='1.5'/><text x='185.6' y='262' font-size='14' text-anchor='middle' fill='#1F2937'>Sam</text><rect x='241.5' y='69.4' width='47.9' height='170.6' fill='#3B6FF0' stroke='#1F2937' stroke-width='1.5'/><text x='265.4' y='262' font-size='14' text-anchor='middle' fill='#1F2937'>Kai</text><rect x='321.2' y='118.1' width='47.9' height='121.9' fill='#3B6FF0' stroke='#1F2937' stroke-width='1.5'/><text x='345.1' y='262' font-size='14' text-anchor='middle' fill='#1F2937'>Jo</text></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "The chairs in the concert hall are in rows of **10**. There are **7** full rows. How many chairs is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "7 rows of 10 is 7 × 10 = 70 chairs."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "A yo-yo at the toy shop costs **$3.45**. Mia buys **2** yo-yos. How much does she pay?",
+      "inputMode": "numeric",
+      "answer": [
+        "6.90",
+        "6.9"
+      ],
+      "explanation": "$3 + $3 = $6, and 45c + 45c = 90c. So 2 yo-yos cost $6.90.",
+      "prefix": "$"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "Four friends each have a cake. The cakes are all the same size. Ana eats **one quarter** of her cake, Ben eats **one third**, Cal eats **one half** and Dee eats **one fifth**. Who eats the **most** cake?",
+      "choices": [
+        "Ana",
+        "Ben",
+        "Cal",
+        "Dee"
+      ],
+      "answer": 2,
+      "explanation": "Cutting a cake into fewer parts makes bigger pieces. Half a cake is more than a third, a quarter or a fifth, so Cal eats the most."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "What number goes in the box?  **☐ × 5 = 45**",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "9 groups of 5 make 45, so 9 × 5 = 45."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "This plan shows where people sit at the school concert. Who is sitting in **Row B, Seat 4**?",
+      "choices": [
+        "Joe",
+        "Mae",
+        "Leo",
+        "Sam"
+      ],
+      "answer": 1,
+      "explanation": "Go down to Row B, then across to Seat 4. Mae is sitting there.",
+      "image": "<svg viewBox='0 0 380 284' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='60' y='10' width='310' height='36' rx='6' fill='#C4B5FD' stroke='#1F2937' stroke-width='2'/><text x='215' y='34' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>STAGE</text><text x='91' y='64' font-size='12' text-anchor='middle' fill='#1F2937' font-weight='bold'>Seat 1</text><text x='153' y='64' font-size='12' text-anchor='middle' fill='#1F2937' font-weight='bold'>Seat 2</text><text x='215' y='64' font-size='12' text-anchor='middle' fill='#1F2937' font-weight='bold'>Seat 3</text><text x='277' y='64' font-size='12' text-anchor='middle' fill='#1F2937' font-weight='bold'>Seat 4</text><text x='339' y='64' font-size='12' text-anchor='middle' fill='#1F2937' font-weight='bold'>Seat 5</text><text x='26' y='97' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Row A</text><rect x='64' y='70' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='126' y='70' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='153' y='97' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Ivy</text><rect x='188' y='70' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='250' y='70' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='312' y='70' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='339' y='97' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Raj</text><text x='26' y='149' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Row B</text><rect x='64' y='122' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='91' y='149' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Ted</text><rect x='126' y='122' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='188' y='122' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='250' y='122' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='277' y='149' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Mae</text><rect x='312' y='122' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='339' y='149' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Leo</text><text x='26' y='201' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Row C</text><rect x='64' y='174' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='126' y='174' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='188' y='174' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='215' y='201' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Ana</text><rect x='250' y='174' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='277' y='201' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Joe</text><rect x='312' y='174' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><text x='26' y='253' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>Row D</text><rect x='64' y='226' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='126' y='226' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='153' y='253' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Kit</text><rect x='188' y='226' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/><rect x='250' y='226' width='54' height='44' rx='8' fill='#FDE68A' stroke='#1F2937' stroke-width='1.5'/><text x='277' y='253' font-size='14' text-anchor='middle' fill='#1F2937' font-weight='bold'>Sam</text><rect x='312' y='226' width='54' height='44' rx='8' fill='#F3F4F6' stroke='#1F2937' stroke-width='1.5'/></svg>"
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "num.measure",
+      "prompt": "A box of toy blocks is put on the scale. How heavy is the box?",
+      "choices": [
+        "3 and a half kg",
+        "3 kg",
+        "4 kg",
+        "35 kg"
+      ],
+      "answer": 0,
+      "explanation": "The red pointer is halfway between 3 and 4. So the box weighs 3 and a half kilograms.",
+      "image": "<svg viewBox='0 0 300 270' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='240' width='220' height='20' rx='4' fill='#9CA3AF' stroke='#1F2937' stroke-width='2'/><rect x='60' y='20' width='180' height='14' rx='4' fill='#9CA3AF' stroke='#1F2937' stroke-width='2'/><circle cx='150' cy='150' r='110' fill='white' stroke='#1F2937' stroke-width='4'/><line x1='150' y1='43' x2='150' y2='60' stroke='#1F2937' stroke-width='3'/><text x='150' y='85' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>0</text><line x1='161.2' y1='43.6' x2='160.7' y2='48.6' stroke='#1F2937' stroke-width='1'/><line x1='172.2' y1='45.3' x2='171.2' y2='50.2' stroke='#1F2937' stroke-width='1'/><line x1='183.1' y1='48.2' x2='181.5' y2='53' stroke='#1F2937' stroke-width='1'/><line x1='193.5' y1='52.3' x2='191.5' y2='56.8' stroke='#1F2937' stroke-width='1'/><line x1='203.5' y1='57.3' x2='198' y2='66.9' stroke='#1F2937' stroke-width='2'/><line x1='212.9' y1='63.4' x2='210' y2='67.5' stroke='#1F2937' stroke-width='1'/><line x1='221.6' y1='70.5' x2='218.3' y2='74.2' stroke='#1F2937' stroke-width='1'/><line x1='229.5' y1='78.4' x2='225.8' y2='81.7' stroke='#1F2937' stroke-width='1'/><line x1='236.6' y1='87.1' x2='232.5' y2='90' stroke='#1F2937' stroke-width='1'/><line x1='242.7' y1='96.5' x2='227.9' y2='105' stroke='#1F2937' stroke-width='3'/><text x='212.4' y='121' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><line x1='247.7' y1='106.5' x2='243.2' y2='108.5' stroke='#1F2937' stroke-width='1'/><line x1='251.8' y1='116.9' x2='247' y2='118.5' stroke='#1F2937' stroke-width='1'/><line x1='254.7' y1='127.8' x2='249.8' y2='128.8' stroke='#1F2937' stroke-width='1'/><line x1='256.4' y1='138.8' x2='251.4' y2='139.3' stroke='#1F2937' stroke-width='1'/><line x1='257' y1='150' x2='246' y2='150' stroke='#1F2937' stroke-width='2'/><line x1='256.4' y1='161.2' x2='251.4' y2='160.7' stroke='#1F2937' stroke-width='1'/><line x1='254.7' y1='172.2' x2='249.8' y2='171.2' stroke='#1F2937' stroke-width='1'/><line x1='251.8' y1='183.1' x2='247' y2='181.5' stroke='#1F2937' stroke-width='1'/><line x1='247.7' y1='193.5' x2='243.2' y2='191.5' stroke='#1F2937' stroke-width='1'/><line x1='242.7' y1='203.5' x2='227.9' y2='195' stroke='#1F2937' stroke-width='3'/><text x='212.4' y='193' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>2</text><line x1='236.6' y1='212.9' x2='232.5' y2='210' stroke='#1F2937' stroke-width='1'/><line x1='229.5' y1='221.6' x2='225.8' y2='218.3' stroke='#1F2937' stroke-width='1'/><line x1='221.6' y1='229.5' x2='218.3' y2='225.8' stroke='#1F2937' stroke-width='1'/><line x1='212.9' y1='236.6' x2='210' y2='232.5' stroke='#1F2937' stroke-width='1'/><line x1='203.5' y1='242.7' x2='198' y2='233.1' stroke='#1F2937' stroke-width='2'/><line x1='193.5' y1='247.7' x2='191.5' y2='243.2' stroke='#1F2937' stroke-width='1'/><line x1='183.1' y1='251.8' x2='181.5' y2='247' stroke='#1F2937' stroke-width='1'/><line x1='172.2' y1='254.7' x2='171.2' y2='249.8' stroke='#1F2937' stroke-width='1'/><line x1='161.2' y1='256.4' x2='160.7' y2='251.4' stroke='#1F2937' stroke-width='1'/><line x1='150' y1='257' x2='150' y2='240' stroke='#1F2937' stroke-width='3'/><text x='150' y='229' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>3</text><line x1='138.8' y1='256.4' x2='139.3' y2='251.4' stroke='#1F2937' stroke-width='1'/><line x1='127.8' y1='254.7' x2='128.8' y2='249.8' stroke='#1F2937' stroke-width='1'/><line x1='116.9' y1='251.8' x2='118.5' y2='247' stroke='#1F2937' stroke-width='1'/><line x1='106.5' y1='247.7' x2='108.5' y2='243.2' stroke='#1F2937' stroke-width='1'/><line x1='96.5' y1='242.7' x2='102' y2='233.1' stroke='#1F2937' stroke-width='2'/><line x1='87.1' y1='236.6' x2='90' y2='232.5' stroke='#1F2937' stroke-width='1'/><line x1='78.4' y1='229.5' x2='81.7' y2='225.8' stroke='#1F2937' stroke-width='1'/><line x1='70.5' y1='221.6' x2='74.2' y2='218.3' stroke='#1F2937' stroke-width='1'/><line x1='63.4' y1='212.9' x2='67.5' y2='210' stroke='#1F2937' stroke-width='1'/><line x1='57.3' y1='203.5' x2='72.1' y2='195' stroke='#1F2937' stroke-width='3'/><text x='87.6' y='193' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>4</text><line x1='52.3' y1='193.5' x2='56.8' y2='191.5' stroke='#1F2937' stroke-width='1'/><line x1='48.2' y1='183.1' x2='53' y2='181.5' stroke='#1F2937' stroke-width='1'/><line x1='45.3' y1='172.2' x2='50.2' y2='171.2' stroke='#1F2937' stroke-width='1'/><line x1='43.6' y1='161.2' x2='48.6' y2='160.7' stroke='#1F2937' stroke-width='1'/><line x1='43' y1='150' x2='54' y2='150' stroke='#1F2937' stroke-width='2'/><line x1='43.6' y1='138.8' x2='48.6' y2='139.3' stroke='#1F2937' stroke-width='1'/><line x1='45.3' y1='127.8' x2='50.2' y2='128.8' stroke='#1F2937' stroke-width='1'/><line x1='48.2' y1='116.9' x2='53' y2='118.5' stroke='#1F2937' stroke-width='1'/><line x1='52.3' y1='106.5' x2='56.8' y2='108.5' stroke='#1F2937' stroke-width='1'/><line x1='57.3' y1='96.5' x2='72.1' y2='105' stroke='#1F2937' stroke-width='3'/><text x='87.6' y='121' font-size='20' text-anchor='middle' fill='#1F2937' font-weight='bold'>5</text><text x='150' y='195' font-size='16' text-anchor='middle' fill='#1F2937'>kg</text><line x1='150' y1='150' x2='101' y2='234.9' stroke='#DC2626' stroke-width='4' stroke-linecap='round'/><circle cx='150' cy='150' r='7' fill='#1F2937'/></svg>"
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "num.position",
+      "prompt": "The cricket bowler is facing **north**. He makes a **quarter turn anticlockwise**. Which way is he facing now?",
+      "choices": [
+        "west",
+        "east",
+        "south",
+        "north"
+      ],
+      "answer": 0,
+      "explanation": "Anticlockwise is the opposite way to a clock's hands. A quarter turn anticlockwise from north faces west."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "num.place-value",
+      "prompt": "Which number is **between** 2950 and 3010?",
+      "choices": [
+        "2905",
+        "3100",
+        "2999",
+        "3011"
+      ],
+      "answer": 2,
+      "explanation": "2999 is more than 2950 and less than 3010. The others are too small or too big."
+    },
+    {
+      "id": "q25",
+      "type": "input",
+      "skill": "num.time",
+      "prompt": "Here is the program for the school concert. How many minutes does the **Band** play for?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "explanation": "The band starts at 6:45 and the play starts at 7:10. From 6:45 to 7:00 is 15 minutes, and 7:00 to 7:10 is 10 more. 15 + 10 = 25.",
+      "suffix": "minutes",
+      "image": "<svg viewBox='0 0 340 274' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Concert program</text><rect x='10' y='36' width='170' height='38' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='61' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Item</text><rect x='180' y='36' width='150' height='38' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='61' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Starts</text><rect x='10' y='74' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='99' font-size='15' text-anchor='middle' fill='#1F2937'>Choir</text><rect x='180' y='74' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='99' font-size='15' text-anchor='middle' fill='#1F2937'>6:00 pm</text><rect x='10' y='112' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='137' font-size='15' text-anchor='middle' fill='#1F2937'>Dance</text><rect x='180' y='112' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='137' font-size='15' text-anchor='middle' fill='#1F2937'>6:20 pm</text><rect x='10' y='150' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='175' font-size='15' text-anchor='middle' fill='#1F2937'>Band</text><rect x='180' y='150' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='175' font-size='15' text-anchor='middle' fill='#1F2937'>6:45 pm</text><rect x='10' y='188' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='213' font-size='15' text-anchor='middle' fill='#1F2937'>Play</text><rect x='180' y='188' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='213' font-size='15' text-anchor='middle' fill='#1F2937'>7:10 pm</text><rect x='10' y='226' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='251' font-size='15' text-anchor='middle' fill='#1F2937'>Finish</text><rect x='180' y='226' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='251' font-size='15' text-anchor='middle' fill='#1F2937'>7:40 pm</text></svg>"
+    },
+    {
+      "id": "q26",
+      "type": "input",
+      "skill": "num.add-sub",
+      "prompt": "At a cricket match, **463** people sat in the stand and **278** people sat on the grass. How many people were there altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "741"
+      ],
+      "explanation": "463 + 278 = 741. Add the hundreds 400 + 200 = 600, then 63 + 78 = 141. 600 + 141 = 741."
+    },
+    {
+      "id": "q27",
+      "type": "input",
+      "skill": "num.mult-div",
+      "prompt": "There are **3** concert shows. In each show **4** classes sing, and each class sings **2** songs. How many songs are sung altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "Each show has 4 × 2 = 8 songs. 3 shows have 3 × 8 = 24 songs."
+    },
+    {
+      "id": "q28",
+      "type": "input",
+      "skill": "num.money",
+      "prompt": "Here is the price list at the toy shop. Max buys a **puzzle** and a **ball**. He pays with a **$20** note. How much change does he get?",
+      "inputMode": "numeric",
+      "answer": [
+        "8.95"
+      ],
+      "explanation": "$6.25 + $4.80 = $11.05. $20.00 − $11.05 = $8.95.",
+      "prefix": "$",
+      "image": "<svg viewBox='0 0 300 206' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='8' width='280' height='188' rx='10' fill='#FDE68A' stroke='#1F2937' stroke-width='2'/><text x='150' y='36' font-size='18' text-anchor='middle' fill='#1F2937' font-weight='bold'>Toy Shop Prices</text><line x1='25' y1='48' x2='275' y2='48' stroke='#1F2937' stroke-width='1.5'/><text x='30' y='76' font-size='16' fill='#1F2937'>Teddy bear</text><text x='270' y='76' font-size='16' text-anchor='end' fill='#1F2937' font-weight='bold'>$12.50</text><text x='30' y='112' font-size='16' fill='#1F2937'>Ball</text><text x='270' y='112' font-size='16' text-anchor='end' fill='#1F2937' font-weight='bold'>$4.80</text><text x='30' y='148' font-size='16' fill='#1F2937'>Kite</text><text x='270' y='148' font-size='16' text-anchor='end' fill='#1F2937' font-weight='bold'>$9.95</text><text x='30' y='184' font-size='16' fill='#1F2937'>Puzzle</text><text x='270' y='184' font-size='16' text-anchor='end' fill='#1F2937' font-weight='bold'>$6.25</text></svg>"
+    },
+    {
+      "id": "q29",
+      "type": "mc",
+      "skill": "num.fractions",
+      "prompt": "The line from 0 to 1 is split into 4 equal parts. Which letter shows **three quarters**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "4 equal parts are quarters. Count 3 parts from 0 to reach three quarters. That is C.",
+      "image": "<svg viewBox='0 0 420 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='70' x2='380' y2='70' stroke='#1F2937' stroke-width='3'/><line x1='40' y1='56' x2='40' y2='84' stroke='#1F2937' stroke-width='3'/><line x1='125' y1='56' x2='125' y2='84' stroke='#1F2937' stroke-width='2'/><line x1='210' y1='56' x2='210' y2='84' stroke='#1F2937' stroke-width='2'/><line x1='295' y1='56' x2='295' y2='84' stroke='#1F2937' stroke-width='2'/><line x1='380' y1='56' x2='380' y2='84' stroke='#1F2937' stroke-width='3'/><text x='40' y='108' font-size='18' text-anchor='middle' fill='#1F2937' font-weight='bold'>0</text><text x='380' y='108' font-size='18' text-anchor='middle' fill='#1F2937' font-weight='bold'>1</text><circle cx='125' cy='36' r='14' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='125' y='41' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>A</text><line x1='125' y1='50' x2='125' y2='55' stroke='#1F2937' stroke-width='2'/><circle cx='210' cy='36' r='14' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='210' y='41' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>B</text><line x1='210' y1='50' x2='210' y2='55' stroke='#1F2937' stroke-width='2'/><circle cx='295' cy='36' r='14' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='295' y='41' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>C</text><line x1='295' y1='50' x2='295' y2='55' stroke='#1F2937' stroke-width='2'/><circle cx='380' cy='36' r='14' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='380' y='41' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>D</text><line x1='380' y1='50' x2='380' y2='55' stroke='#1F2937' stroke-width='2'/></svg>"
+    },
+    {
+      "id": "q30",
+      "type": "mc",
+      "skill": "num.chance",
+      "prompt": "This spinner is used in a game at the concert. Which **two** colours are **equally likely**?",
+      "choices": [
+        "red and blue",
+        "blue and yellow",
+        "yellow and green",
+        "red and green"
+      ],
+      "answer": 1,
+      "explanation": "Blue has 2 parts and yellow has 2 parts, so they are equally likely. Red has 3 parts and green has 1.",
+      "image": "<svg viewBox='0 0 220 225' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 110 115 L 110 20 A 95 95 0 0 1 177.2 47.8 Z' fill='#F87171' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='133.7' y='62.7' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>red</text><path d='M 110 115 L 177.2 47.8 A 95 95 0 0 1 205 115 Z' fill='#60A5FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='167.3' y='96.3' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>blue</text><path d='M 110 115 L 205 115 A 95 95 0 0 1 177.2 182.2 Z' fill='#FDE047' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='167.3' y='143.7' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>yellow</text><path d='M 110 115 L 177.2 182.2 A 95 95 0 0 1 110 210 Z' fill='#F87171' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='133.7' y='177.3' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>red</text><path d='M 110 115 L 110 210 A 95 95 0 0 1 42.8 182.2 Z' fill='#4ADE80' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='86.3' y='177.3' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>green</text><path d='M 110 115 L 42.8 182.2 A 95 95 0 0 1 15 115 Z' fill='#60A5FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='52.7' y='143.7' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>blue</text><path d='M 110 115 L 15 115 A 95 95 0 0 1 42.8 47.8 Z' fill='#F87171' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='52.7' y='96.3' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>red</text><path d='M 110 115 L 42.8 47.8 A 95 95 0 0 1 110 20 Z' fill='#FDE047' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><text x='86.3' y='62.7' font-size='13' text-anchor='middle' fill='#1F2937' font-weight='bold'>yellow</text><line x1='110' y1='115' x2='140' y2='70' stroke='#1F2937' stroke-width='4' stroke-linecap='round'/><circle cx='110' cy='115' r='7' fill='#1F2937'/></svg>"
+    },
+    {
+      "id": "q31",
+      "type": "input",
+      "skill": "num.data",
+      "prompt": "The scoreboard shows the runs a cricket team scored in each over. How many runs did the team score in the **5** overs altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "4 + 7 + 2 + 9 + 6 = 28 runs.",
+      "image": "<svg viewBox='0 0 340 274' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='24' font-size='17' text-anchor='middle' fill='#1F2937' font-weight='bold'>Runs in each over</text><rect x='10' y='36' width='170' height='38' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='61' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Over</text><rect x='180' y='36' width='150' height='38' fill='#DCE6FD' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='61' font-size='15' text-anchor='middle' fill='#1F2937' font-weight='bold'>Runs</text><rect x='10' y='74' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='99' font-size='15' text-anchor='middle' fill='#1F2937'>1</text><rect x='180' y='74' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='99' font-size='15' text-anchor='middle' fill='#1F2937'>4</text><rect x='10' y='112' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='137' font-size='15' text-anchor='middle' fill='#1F2937'>2</text><rect x='180' y='112' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='137' font-size='15' text-anchor='middle' fill='#1F2937'>7</text><rect x='10' y='150' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='175' font-size='15' text-anchor='middle' fill='#1F2937'>3</text><rect x='180' y='150' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='175' font-size='15' text-anchor='middle' fill='#1F2937'>2</text><rect x='10' y='188' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='213' font-size='15' text-anchor='middle' fill='#1F2937'>4</text><rect x='180' y='188' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='213' font-size='15' text-anchor='middle' fill='#1F2937'>9</text><rect x='10' y='226' width='170' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='95' y='251' font-size='15' text-anchor='middle' fill='#1F2937'>5</text><rect x='180' y='226' width='150' height='38' fill='white' stroke='#1F2937' stroke-width='1.5'/><text x='255' y='251' font-size='15' text-anchor='middle' fill='#1F2937'>6</text></svg>"
+    },
+    {
+      "id": "q32",
+      "type": "input",
+      "skill": "num.patterns",
+      "prompt": "At the school concert, Row 1 has **6** seats. Each row has **2 more** seats than the row in front of it. How many seats are in **Row 8**?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "The rows have 6, 8, 10, 12, 14, 16, 18, 20 seats. So Row 8 has 20 seats."
+    }
+  ]
+}
