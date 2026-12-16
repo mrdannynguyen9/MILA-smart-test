@@ -1,0 +1,148 @@
+{
+  "id": "rd029",
+  "programId": "daily-learning",
+  "order": 1029,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Let Us Play in the Rain",
+  "blurb": "Should children be allowed outside at lunchtime when it is raining? One writer thinks so.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Let Us Play in the Rain",
+      "kind": "Persuasive text",
+      "body": "At many schools, when it rains, students have to stay inside at lunchtime. We sit in classrooms playing the same old board games while the rain drums on the windows. I believe that, unless there is thunder and lightning, students should be allowed to play outside in light rain.\n\nFirst, rain is fun. Splashing through puddles, watching water race down the drains and feeling raindrops on your face are some of the best parts of being a kid. Many children in Norway and Sweden play outside in almost every kind of weather. People there have a saying: there is no bad weather, only the wrong clothes.\n\nSecond, children need to move. After sitting at our desks all morning, our bodies need running, jumping and climbing. When we are stuck inside at lunchtime, we come back to class wriggly and grumpy. A run in the rain would help us settle down and learn.\n\nThird, playing in the rain teaches us to be sensible. We would learn to choose the right clothes, to walk carefully on slippery paths and to look after our own things. These are skills we will need all our lives.\n\nSome people say children will catch colds if they get wet. However, colds are caused by germs, not by rain. In fact, germs spread more easily when lots of people are crowded together indoors. Others worry about wet uniforms. Every student could keep a raincoat and a spare pair of socks in their school bag, and the school could put a boot rack by each classroom door.\n\nRain is not something to hide from. It is part of nature, and it can be part of play too. So let's pull on our raincoats, open the doors and let the puddle jumping begin!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want schools to do?",
+      "choices": [
+        "build a roof over the playground",
+        "stop all outdoor play",
+        "let students play outside in light rain",
+        "buy more board games"
+      ],
+      "answer": 2,
+      "explanation": "The writer says students \"should be allowed to play outside in light rain\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When does the writer agree that students should stay inside?",
+      "choices": [
+        "whenever it rains",
+        "when there is thunder and lightning",
+        "on Monday mornings",
+        "when it is cold"
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says \"unless there is thunder and lightning\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Students come back to class [[wriggly]] and grumpy. What does **wriggly** mean?",
+      "choices": [
+        "very sleepy",
+        "soaking wet",
+        "covered in mud",
+        "unable to sit still"
+      ],
+      "answer": 3,
+      "explanation": "The writer says children need to move after sitting all morning, so when they can't, they wriggle and can't keep still."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention children in Norway and Sweden?",
+      "choices": [
+        "to show that children in other countries happily play outside in bad weather",
+        "to tell readers where to go on holiday",
+        "to explain why it rains so much there",
+        "to show that those children don't go to school"
+      ],
+      "answer": 0,
+      "explanation": "The writer uses these countries as an example to make the argument stronger: if they can do it, so can we."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph starting 'Some people say' do?",
+      "choices": [
+        "It gives the writer's first reason.",
+        "It describes what rain looks like.",
+        "It answers the worries of people who disagree.",
+        "It tells a story about a rainy day."
+      ],
+      "answer": 2,
+      "explanation": "It lists worries (catching colds, wet uniforms) and then explains why they are not a big problem."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** ideas does the writer give for dealing with wet uniforms?",
+      "choices": [
+        "Wear swimmers to school.",
+        "Dry clothes in the staffroom.",
+        "Keep a raincoat and spare socks in your school bag.",
+        "Put a boot rack by each classroom door.",
+        "Stay home on rainy days."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The writer suggests that \"Every student could keep a raincoat and a spare pair of socks\" and the school \"could put a boot rack by each classroom door\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Which sentence from the text is an **opinion**?",
+      "choices": [
+        "Colds are caused by germs.",
+        "Rain is fun.",
+        "Some schools keep students inside when it rains.",
+        "Norway and Sweden are countries."
+      ],
+      "answer": 1,
+      "explanation": "\"Rain is fun\" is what the writer thinks and feels. Not everyone would agree, so it is an opinion."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the writer does **not** mean heavy, stormy rain.",
+      "sentence": "I believe that, unless there is thunder and lightning, students should be allowed to play outside in light rain.",
+      "answer": [
+        17
+      ],
+      "explanation": "Light rain is gentle rain. The writer only wants students outside when the rain is not heavy or stormy."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "rd028",
+  "programId": "daily-learning",
+  "order": 1028,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Thank You, Firefighters",
+  "blurb": "Read a thank-you letter written after a class visit to a fire station.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Thank You, Firefighters",
+      "kind": "Letter",
+      "body": "Dear Firefighters at Wattlebrook Fire Station,\n\nThank you for letting our Year 3 class visit your station last Friday. I am writing on behalf of everyone in 3B, because we all agree it was the best excursion we have ever been on.\n\nMy favourite part was when Firefighter Amira put on all her gear for us. I could not believe how much there was: heavy boots, a thick yellow jacket and trousers, a helmet, gloves and an air tank on her back. She said the whole lot weighs nearly as much as a Year 3 student! When she put on her mask, her breathing sounded loud and strange, and Tom hid behind our teacher. Firefighter Amira explained that firefighters can look scary in their masks, but children should never hide from them in a fire. That is something I will always remember.\n\nWe also loved climbing into the big red fire truck. My friend Kai sat in the driver's seat and pretended to sound the siren. I was amazed by how many hoses, ladders and tools fit into all the little cupboards on the sides.\n\nWhen we got back to school, our class practised making home fire escape plans. I talked to my family that night, and now we have a meeting place: the letterbox at the front of our house. Dad also checked our smoke alarms, and one of them needed a new battery!\n\nI used to think firefighters only put out fires. Now I know you also rescue people from car crashes, help in floods and storms, and teach people how to stay safe. I think you have one of the most important jobs in our community.\n\nWhen I grow up, I might want to be a firefighter too. Do you have to be very strong? Is it hard to wake up in the middle of the night?\n\nThank you again for a wonderful morning.\n\nYours sincerely,\n\nIsabella\nYear 3B, Wattlebrook Primary School"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Isabella write this letter?",
+      "choices": [
+        "to ask the firefighters to put out a fire",
+        "to invite the firefighters to a party",
+        "to thank the firefighters for the class visit",
+        "to complain about the excursion"
+      ],
+      "answer": 2,
+      "explanation": "The letter begins \"Thank you for letting our Year 3 class visit your station\" and ends with another thank you."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is the meeting place in Isabella's family fire plan?",
+      "choices": [
+        "the fire station",
+        "the letterbox at the front of the house",
+        "the back fence",
+        "the school gate"
+      ],
+      "answer": 1,
+      "explanation": "Isabella writes \"now we have a meeting place: the letterbox at the front of our house\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Firefighter Amira tell the children never to hide from firefighters in a fire?",
+      "choices": [
+        "Firefighters do not like hide-and-seek.",
+        "Hiding makes a fire bigger.",
+        "Her mask was broken.",
+        "Children might be scared of the mask and hide, so firefighters could not find them."
+      ],
+      "answer": 3,
+      "explanation": "Tom hid when he heard the mask. Amira wanted children to know that the scary-looking person in the mask is there to help."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Tom feel when Firefighter Amira put on her mask?",
+      "choices": [
+        "scared",
+        "bored",
+        "angry",
+        "proud"
+      ],
+      "answer": 0,
+      "explanation": "The letter says Tom \"hid behind our teacher\" when he heard the loud, strange breathing."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** jobs do firefighters do, besides putting out fires?",
+      "choices": [
+        "build new houses",
+        "deliver letters",
+        "help in floods and storms",
+        "rescue people from car crashes",
+        "fix broken cars"
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Isabella writes that firefighters \"also rescue people from car crashes, help in floods and storms\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Where in the letter can you find who wrote it?",
+      "choices": [
+        "in the first line",
+        "in the paragraph about the truck",
+        "at the end, after 'Yours sincerely'",
+        "in the title"
+      ],
+      "answer": 2,
+      "explanation": "A letter usually ends with a sign-off such as \"Yours sincerely\" and then the writer's name."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Isabella is writing [[on behalf of]] everyone in 3B. What does this mean?",
+      "choices": [
+        "She is writing against the class.",
+        "She is writing for the whole class.",
+        "She is writing without telling the class.",
+        "She is standing behind the class."
+      ],
+      "answer": 1,
+      "explanation": "She says \"we all agree\", so she is speaking for everyone in her class."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Isabella's dad check the smoke alarms?",
+      "choices": [
+        "The firefighters came to their house.",
+        "He wanted to become a firefighter.",
+        "Isabella's teacher rang him.",
+        "The visit got the family thinking about fire safety at home."
+      ],
+      "answer": 3,
+      "explanation": "After the visit, Isabella talked to her family about a fire plan, and that is when Dad checked the alarms."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "rd011",
+  "programId": "daily-learning",
+  "order": 1011,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Shooting Stars in the Backyard",
+  "blurb": "Read about a late night watching the sky.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Shooting Stars in the Backyard",
+      "kind": "Story",
+      "body": "Mei had never stayed up past midnight. But tonight was special. The radio said there would be a meteor shower, with dozens of shooting stars every hour, and Mum had said they could watch it from the backyard.\n\nBy nine o'clock, Mei and her little brother Arlo had dragged their sleeping bags onto the lawn. Mum brought a thermos of hot chocolate and a torch covered in red cellophane.\n\n\"Why is it red?\" asked Arlo.\n\n\"Red light doesn't dazzle your eyes,\" Mum explained. \"After a while in the dark, your eyes get better at seeing faint things. A bright white torch would spoil that.\"\n\nThey lay on their backs and waited. And waited. A plane blinked across the sky. A possum thumped along the fence. Arlo yawned so widely that Mei could see his back teeth.\n\n\"This is boring,\" he grumbled. \"The stars aren't even shooting.\"\n\n\"Be patient,\" said Mei, although she was starting to wonder too.\n\nThen... zip! A thin silver line flashed across the sky and vanished.\n\n\"Did you see that?\" Mei gasped, sitting up so fast that her hot chocolate sloshed.\n\n\"I missed it!\" wailed Arlo.\n\nZip! Another one. Then two more, close together. Arlo squealed so loudly that next door's dog started barking. Mei counted out loud: five, six, seven...\n\nMum told them that shooting stars aren't really stars at all. They are tiny bits of space dust, many no bigger than a grain of sand. They burn up as they zoom into the air high above Earth.\n\n\"So we're watching sand burn?\" said Arlo. \"That's even cooler.\"\n\nBy midnight, Mei had counted twenty-three. Arlo had fallen asleep with his mouth open, one hand still pointing at the sky.\n\nMei snuggled down into her sleeping bag. She decided not to wake him. She would tell him about number twenty-three in the morning, the brightest one of all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why was Mum's torch covered in red cellophane?",
+      "choices": [
+        "Red is Mum's favourite colour.",
+        "Red light does not dazzle your eyes in the dark.",
+        "It made the torch brighter.",
+        "It kept the mosquitoes away."
+      ],
+      "answer": 1,
+      "explanation": "Mum explains, \"Red light doesn't dazzle your eyes.\" A white torch would spoil their night vision."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Arlo feel before the first shooting star?",
+      "choices": [
+        "bored",
+        "scared",
+        "proud",
+        "angry"
+      ],
+      "answer": 0,
+      "explanation": "Arlo yawned and grumbled, \"This is boring.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"A thin silver line flashed across the sky and [[vanished]].\" What does **vanished** mean?",
+      "choices": [
+        "got bigger",
+        "disappeared",
+        "fell to the ground",
+        "made a loud bang"
+      ],
+      "answer": 1,
+      "explanation": "Vanished means disappeared. The shooting star was there for a moment and then it was gone."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author use the word \"Zip!\" in the story?",
+      "choices": [
+        "to show that Arlo is zipping up his sleeping bag",
+        "to tell us the name of a star",
+        "to make us hear how fast the shooting stars are",
+        "to show that Mum is cross"
+      ],
+      "answer": 2,
+      "explanation": "\"Zip!\" is a sound word. It helps readers imagine the quick, sudden flash of each shooting star."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What are shooting stars really?",
+      "choices": [
+        "stars falling down to Earth",
+        "planes flying very high",
+        "lights from fireworks",
+        "tiny bits of space dust burning up"
+      ],
+      "answer": 3,
+      "explanation": "Mum says they \"aren't really stars at all\" but \"tiny bits of space dust\" that burn up high above Earth."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Mei and Arlo dragged their sleeping bags onto the lawn.",
+        "Arlo said, \"This is boring.\"",
+        "Mei's hot chocolate sloshed.",
+        "Arlo fell asleep."
+      ],
+      "explanation": "First they set up on the lawn, then Arlo got bored, then the first shooting star made Mei sit up and slosh her drink, and by midnight Arlo was asleep."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mei says \"Be patient,\" but \"she was starting to wonder too\". What was Mei starting to wonder?",
+      "choices": [
+        "why the torch was red",
+        "where the possum lived",
+        "how to make hot chocolate",
+        "whether any shooting stars would come at all"
+      ],
+      "answer": 3,
+      "explanation": "They had waited and waited, and Arlo said \"The stars aren't even shooting.\" Mei was beginning to worry that there would be none."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "What does the end of the story show about Mei?",
+      "choices": [
+        "She is kind and lets her brother sleep.",
+        "She is cross that Arlo fell asleep.",
+        "She wants to go inside to watch TV.",
+        "She did not see any shooting stars."
+      ],
+      "answer": 0,
+      "explanation": "Mei \"decided not to wake him\" and plans to tell him about the brightest star in the morning. That is thoughtful and kind."
+    }
+  ]
+}

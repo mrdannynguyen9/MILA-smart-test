@@ -1,0 +1,146 @@
+{
+  "id": "rd010",
+  "programId": "daily-learning",
+  "order": 1010,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Cathy Freeman",
+  "blurb": "Read the life story of one of Australia's greatest runners.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Cathy Freeman: Running for Gold",
+      "kind": "Biography",
+      "body": "Cathy Freeman is one of Australia's most famous runners. She is an Aboriginal Australian, and she inspired millions of people with her speed and her courage.\n\n**Early life**\n\nCathy was born in 1973 in Mackay, Queensland. From a young age, she loved to run, and her family encouraged her to train hard. She raced at school carnivals and in local competitions, and she was often the fastest girl on the track.\n\n**A gold medal at sixteen**\n\nIn 1990, when she was just sixteen years old, Cathy was part of a relay team that won a gold medal at the Commonwealth Games. Four years later, at the 1994 Commonwealth Games, she won two gold medals on her own. After one race, she ran a lap of honour carrying both the Aboriginal flag and the Australian flag. She wanted to show that she was proud of both.\n\n**Becoming the best in the world**\n\nCathy's best race was the 400 metres, one lap of the track. She won a silver medal in this race at the 1996 Olympic Games. Then she became world champion in 1997, and again in 1999. In 1998 she was named Australian of the Year.\n\n**The Sydney Olympics**\n\nIn 2000, the Olympic Games came to Sydney. At the opening ceremony, Cathy was chosen to light the giant cauldron that holds the Olympic flame. Later in the Games, she lined up for the final of the 400 metres. More than 100,000 people packed into the stadium, and millions more watched on television. The whole country hoped she would win. Cathy ran hard all the way to the finish line and won the gold medal.\n\n**After running**\n\nCathy stopped racing in 2003. Later, she started a foundation that helps Aboriginal and Torres Strait Islander children in remote communities to go to school and do well. Today she is still remembered as one of Australia's greatest sporting heroes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where was Cathy Freeman born?",
+      "choices": [
+        "Sydney, New South Wales",
+        "Darwin, Northern Territory",
+        "Mackay, Queensland",
+        "Perth, Western Australia"
+      ],
+      "answer": 2,
+      "explanation": "Under \"Early life\", the text says she \"was born in 1973 in Mackay, Queensland\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How old was Cathy when she first won a gold medal at the Commonwealth Games?",
+      "choices": [
+        "14",
+        "16",
+        "18",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "The heading \"A gold medal at sixteen\" and the text tell us she was \"just sixteen years old\"."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Cathy's life in order.",
+      "items": [
+        "She won a relay gold medal at the Commonwealth Games.",
+        "She carried two flags on a lap of honour.",
+        "She lit the Olympic flame in Sydney.",
+        "She started a foundation to help children go to school."
+      ],
+      "explanation": "The relay gold was in 1990, the two flags in 1994, the Olympic flame in 2000, and the foundation came after she stopped racing in 2003."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...to light the giant [[cauldron]] that holds the Olympic flame.\" What is a **cauldron** here?",
+      "choices": [
+        "a huge bowl that holds a fire",
+        "a type of running track",
+        "a gold medal",
+        "a big crowd of people"
+      ],
+      "answer": 0,
+      "explanation": "The sentence says the cauldron \"holds the Olympic flame\". It is a huge bowl or pot that the fire burns in."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Cathy carry both the Aboriginal flag and the Australian flag?",
+      "choices": [
+        "because her team-mates were too tired",
+        "because it was the rule for winners",
+        "to wave to her family in the crowd",
+        "to show she was proud of being Aboriginal and Australian"
+      ],
+      "answer": 3,
+      "explanation": "The text says \"She wanted to show that she was proud of both.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was the 400 metres final in Sydney such a big moment?",
+      "choices": [
+        "It was the first race Cathy had ever run.",
+        "The race was at home in Australia, and the whole country hoped she would win.",
+        "Nobody was watching the race.",
+        "Cathy was running in a relay team."
+      ],
+      "answer": 1,
+      "explanation": "The Games were in Sydney, more than 100,000 people were in the stadium, and \"the whole country hoped she would win\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What kind of text is this?",
+      "choices": [
+        "a biography: the true story of a real person's life",
+        "a made-up story about a runner",
+        "instructions for running a race",
+        "a poem about the Olympics"
+      ],
+      "answer": 0,
+      "explanation": "It tells the true events of Cathy Freeman's life in time order, from her birth to today. That is a biography."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the author use headings such as \"Early life\" and \"After running\"?",
+      "choices": [
+        "to list the medals she won",
+        "to tell readers how to train",
+        "to split Cathy's life into parts that are easy to follow",
+        "to show where the photos would go"
+      ],
+      "answer": 2,
+      "explanation": "Each heading starts a new part of Cathy's life, in order. This helps the reader find each part quickly."
+    }
+  ]
+}

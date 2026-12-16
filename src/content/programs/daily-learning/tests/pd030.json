@@ -1,0 +1,44 @@
+{
+  "id": "pd030",
+  "programId": "daily-learning",
+  "order": 2030,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3A01",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Number Machines",
+  "blurb": "Run the machines forwards and backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lola feeds a number into a robot. The robot multiplies it by **4**, then takes away **3**. Out pops **25**. What number did Lola feed in?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "hint": "Work backwards from 25. What is the opposite of taking away 3?",
+      "explanation": "1. Undo \"take away 3\": 25 + 3 = **28**.\n2. Undo \"multiply by 4\": 28 ÷ 4 = **7**.\n3. Check: 7 × 4 = 28, 28 − 3 = 25. ✓ Lola fed in **7**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Machine A **adds 6**. Machine B **doubles** a number. Max puts a number into A, then puts the answer into B. Out comes **30**. Now he puts the **same starting number** into B first, then A. What comes out this time?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "hint": "First work backwards to find Max's starting number.",
+      "explanation": "1. Undo B: half of 30 is 15. Undo A: 15 − 6 = **9**. Max started with 9.\n2. Now B first: double 9 = 18.\n3. Then A: 18 + 6 = **24**."
+    }
+  ]
+}

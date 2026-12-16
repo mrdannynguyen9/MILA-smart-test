@@ -26,12 +26,6 @@ export function LearningSettings() {
         />
       ))}
       <label className="field">
-        <span>Reading time</span>
-        <select value={l.readingMinutes ?? 15} onChange={(e) => set({ readingMinutes: Number(e.target.value) })}>
-          {[10, 15, 20, 25, 30].map((m) => <option key={m} value={m}>{m} minutes</option>)}
-        </select>
-      </label>
-      <label className="field">
         <span>Number Practice level</span>
         <select value={level} onChange={(e) => set({ numberLevel: Number(e.target.value), numberUpStreak: 0 })}>
           {Array.from({ length: MAX_LEVEL }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n}: {LEVEL_NAMES[n]}</option>)}

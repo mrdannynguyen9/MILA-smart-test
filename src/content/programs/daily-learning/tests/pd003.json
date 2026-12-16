@@ -1,0 +1,46 @@
+{
+  "id": "pd003",
+  "programId": "daily-learning",
+  "order": 2003,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Who Came Second?",
+  "blurb": "Compare the big numbers to solve the puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four friends played a computer game. The highest score wins. Who came **second**?",
+      "image": "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='65.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Name</text><rect x='120' y='10' width='110' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='175.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Score</text><rect x='10' y='40' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='65.0' y='60' font-size='15' text-anchor='middle' fill='#333'>Ari</text><rect x='120' y='40' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='175.0' y='60' font-size='15' text-anchor='middle' fill='#333'>1250</text><rect x='10' y='70' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='65.0' y='90' font-size='15' text-anchor='middle' fill='#333'>Bella</text><rect x='120' y='70' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='175.0' y='90' font-size='15' text-anchor='middle' fill='#333'>1520</text><rect x='10' y='100' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='65.0' y='120' font-size='15' text-anchor='middle' fill='#333'>Cal</text><rect x='120' y='100' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='175.0' y='120' font-size='15' text-anchor='middle' fill='#333'>1205</text><rect x='10' y='130' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='65.0' y='150' font-size='15' text-anchor='middle' fill='#333'>Dev</text><rect x='120' y='130' width='110' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='175.0' y='150' font-size='15' text-anchor='middle' fill='#333'>1502</text></svg>",
+      "choices": [
+        "Ari",
+        "Bella",
+        "Cal",
+        "Dev"
+      ],
+      "answer": 3,
+      "hint": "The thousands are the same for everyone. Compare the hundreds next, then the tens.",
+      "explanation": "1. All the scores have 1 thousand, so compare the hundreds: Bella and Dev have 5 hundreds, the others have 2.\n2. Bella 1520 has 2 tens and Dev 1502 has 0 tens, so Bella is first.\n3. **Dev** (1502) came second."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Sophie's secret number is bigger than 3400 and smaller than 3500. Its tens digit is 9. Its ones digit is the same as its thousands digit. What is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "3493"
+      ],
+      "hint": "Between 3400 and 3500: what must the thousands and hundreds digits be?",
+      "explanation": "1. Every number between 3400 and 3500 starts with **3** thousands and **4** hundreds.\n2. The tens digit is **9**.\n3. The ones digit is the same as the thousands digit, **3**. The number is **3493**."
+    }
+  ]
+}

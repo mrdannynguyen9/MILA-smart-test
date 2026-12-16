@@ -1,0 +1,44 @@
+{
+  "id": "pd012",
+  "programId": "daily-learning",
+  "order": 2012,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Big Totals",
+  "blurb": "Add 3-digit numbers and find the biggest sum.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The zoo had 368 visitors on Saturday. On Sunday it had 175 **more** visitors than on Saturday. How many visitors came over the two days?",
+      "inputMode": "numeric",
+      "answer": [
+        "911"
+      ],
+      "hint": "First find Sunday's number. Then add both days.",
+      "explanation": "1. Sunday: 368 + 175 = **543**.\n2. Both days: 368 + 543 = **911**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Use each of the digits 1, 2, 3, 4, 5 and 6 once to make **two** 3-digit numbers. What is the **biggest** total you can get when you add them?",
+      "image": "<svg viewBox='0 0 368 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>1</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>2</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>3</text><rect x='190' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='214' y='54' font-size='32' text-anchor='middle' fill='#333'>4</text><rect x='250' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='274' y='54' font-size='32' text-anchor='middle' fill='#333'>5</text><rect x='310' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='334' y='54' font-size='32' text-anchor='middle' fill='#333'>6</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "1173"
+      ],
+      "hint": "The hundreds are worth the most. Which digits should go in the two hundreds places?",
+      "explanation": "1. Put the biggest digits in the hundreds: 6 and 5. Then 4 and 3 in the tens, 2 and 1 in the ones.\n2. For example 642 + 531.\n3. 642 + 531 = **1173**."
+    }
+  ]
+}

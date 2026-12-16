@@ -1,0 +1,147 @@
+{
+  "id": "rd039",
+  "programId": "daily-learning",
+  "order": 1039,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "First Aid Is for Kids Too",
+  "blurb": "Should children learn first aid at school? Read why one writer says yes.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "First Aid Is for Kids Too",
+      "body": "Imagine you are at home with your grandpa when he suddenly falls and cannot get up. Would you know what to do? Many adults learn first aid, but most children never do. I believe every primary school student should learn simple first aid at school.\n\nFirstly, children are often the first people on the scene. Kids are at home, at the park and in the playground, often when no adult is nearby. A child who stays calm and knows what to do could make a big difference until help arrives.\n\nSecondly, the most important skills are simple enough for children to learn. Children can learn to check for danger, call Triple Zero (000) and tell the operator their address clearly. They can also learn to cool a burn under cool running water for twenty minutes, and to press firmly on a cut to slow the bleeding. Skills like these can even help to save a life.\n\nThirdly, learning first aid makes children feel more confident. Instead of panicking when someone is hurt, they would have a plan. Knowing what to do turns a frightened bystander into a helper.\n\nSome people say that first aid is too serious for young children. However, lessons can be short, friendly and full of practice, like pretending to call 000 on a toy phone. Others say first aid is a job for doctors and ambulance officers. That is true, but someone has to call them, and the minutes before they arrive really matter.\n\nWe teach children to read, to swim and to cross the road safely. First aid belongs on that list too. Let's make sure every child in our school knows how to be a helper when it counts."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main opinion?",
+      "choices": [
+        "Only doctors should learn first aid.",
+        "Every primary school student should learn simple first aid at school.",
+        "Children should stay away from people who are hurt.",
+        "Every school should have its own ambulance."
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says \"I believe every primary school student should learn simple first aid at school.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin by asking you to imagine your grandpa falling?",
+      "choices": [
+        "to tell a true story about the writer's grandpa",
+        "to explain why older people fall over",
+        "to remind readers to visit their grandparents",
+        "to make readers picture an emergency and wonder what they would do"
+      ],
+      "answer": 3,
+      "explanation": "The writer says \"Imagine\" and then asks \"Would you know what to do?\" This makes readers think about the problem before the reasons are given."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "First aid \"turns a frightened [[bystander]] into a helper\". What is a **bystander**?",
+      "choices": [
+        "someone who is nearby when something happens",
+        "a doctor at a hospital",
+        "a person who has been hurt",
+        "a person who drives an ambulance"
+      ],
+      "answer": 0,
+      "explanation": "A bystander is someone who is standing by when something happens. The writer says first aid turns that person into a helper."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer think a child who knows first aid could make a big difference?",
+      "choices": [
+        "The child could drive the hurt person to hospital.",
+        "The child could do a doctor's job.",
+        "Often no adult is nearby, so the child could help until help arrives.",
+        "The child could stop anyone from ever getting hurt."
+      ],
+      "answer": 2,
+      "explanation": "The first reason says children are often around \"when no adult is nearby\" and could make a difference \"until help arrives\"."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** skills does the writer say children can learn?",
+      "choices": [
+        "call Triple Zero (000)",
+        "give people medicine",
+        "cool a burn under cool running water",
+        "stitch up a cut",
+        "drive an ambulance"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The second reason says children can learn to \"call Triple Zero (000)\" and \"cool a burn under cool running water\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph starting 'Some people say' do?",
+      "choices": [
+        "It gives the writer's first reason.",
+        "It tells a story about an accident.",
+        "It lists the skills children can learn.",
+        "It answers the worries of people who might disagree."
+      ],
+      "answer": 3,
+      "explanation": "It gives two worries (first aid is too serious, and it is a job for doctors) and then explains why they are not good reasons to say no."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "For how long does the text say to cool a burn under running water?",
+      "choices": [
+        "five minutes",
+        "twenty minutes",
+        "one hour",
+        "until the ambulance arrives"
+      ],
+      "answer": 1,
+      "explanation": "The text says to \"cool a burn under cool running water for twenty minutes\"."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells how a child might act if someone was hurt and the child did **not** know first aid.",
+      "sentence": "Instead of panicking when someone is hurt, they would have a plan.",
+      "answer": [
+        2
+      ],
+      "explanation": "Children who know first aid would have a plan \"instead of panicking\". Without first aid, a child might panic."
+    }
+  ]
+}

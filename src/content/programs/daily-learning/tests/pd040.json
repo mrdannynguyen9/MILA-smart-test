@@ -1,0 +1,48 @@
+{
+  "id": "pd040",
+  "programId": "daily-learning",
+  "order": 2040,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST02",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Graph Detectives",
+  "blurb": "Use graphs to find missing numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The library wants **40 books** borrowed by the end of Friday. The picture graph shows Monday to Thursday. How many books must be borrowed on **Friday** to reach 40?",
+      "image": "<svg viewBox='0 0 380 270' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='190' y='24' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Library books borrowed</text><text x='20' y='62' font-size='17' text-anchor='start' fill='#1F2A44'>Mon</text><rect x='70' y='40' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='76' y1='40' x2='76' y2='70' stroke='#1F2A44' stroke-width='1.5'/><rect x='106' y='40' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='112' y1='40' x2='112' y2='70' stroke='#1F2A44' stroke-width='1.5'/><rect x='142' y='40' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='148' y1='40' x2='148' y2='70' stroke='#1F2A44' stroke-width='1.5'/><text x='20' y='104' font-size='17' text-anchor='start' fill='#1F2A44'>Tue</text><rect x='70' y='82' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='76' y1='82' x2='76' y2='112' stroke='#1F2A44' stroke-width='1.5'/><rect x='106' y='82' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='112' y1='82' x2='112' y2='112' stroke='#1F2A44' stroke-width='1.5'/><rect x='142' y='82' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='148' y1='82' x2='148' y2='112' stroke='#1F2A44' stroke-width='1.5'/><rect x='178' y='82' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='184' y1='82' x2='184' y2='112' stroke='#1F2A44' stroke-width='1.5'/><rect x='214' y='82' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='220' y1='82' x2='220' y2='112' stroke='#1F2A44' stroke-width='1.5'/><text x='20' y='146' font-size='17' text-anchor='start' fill='#1F2A44'>Wed</text><rect x='70' y='124' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='76' y1='124' x2='76' y2='154' stroke='#1F2A44' stroke-width='1.5'/><rect x='106' y='124' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='112' y1='124' x2='112' y2='154' stroke='#1F2A44' stroke-width='1.5'/><text x='20' y='188' font-size='17' text-anchor='start' fill='#1F2A44'>Thu</text><rect x='70' y='166' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='76' y1='166' x2='76' y2='196' stroke='#1F2A44' stroke-width='1.5'/><rect x='106' y='166' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='112' y1='166' x2='112' y2='196' stroke='#1F2A44' stroke-width='1.5'/><rect x='142' y='166' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='148' y1='166' x2='148' y2='196' stroke='#1F2A44' stroke-width='1.5'/><rect x='178' y='166' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='184' y1='166' x2='184' y2='196' stroke='#1F2A44' stroke-width='1.5'/><rect x='60' y='218' width='260' height='42' rx='8' fill='#FFF4D6' stroke='#1F2A44' stroke-width='1.5'/><rect x='80' y='224' width='26' height='30' rx='3' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><line x1='86' y1='224' x2='86' y2='254' stroke='#1F2A44' stroke-width='1.5'/><text x='120' y='245' font-size='17' text-anchor='start' fill='#1F2A44' font-weight='bold'>= 2 books</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "hint": "Each picture stands for 2 books. Find the total for Monday to Thursday first.",
+      "explanation": "1. Mon 3 × 2 = 6, Tue 5 × 2 = 10, Wed 2 × 2 = 4, Thu 4 × 2 = 8.\n2. Total so far: 6 + 10 + 4 + 8 = **28 books**.\n3. 40 − 28 = **12 books** on Friday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four classes collected **60 cans** altogether. The column for **3D** has been rubbed out. Which class collected the **same** number of cans as 3D?",
+      "image": "<svg viewBox='0 0 370 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200' y='20' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cans collected</text><line x1='60' y1='230.0' x2='350' y2='230.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='236.0' font-size='15' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='194.0' x2='350' y2='194.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='200.0' font-size='15' text-anchor='end' fill='#1F2A44'>5</text><line x1='60' y1='158.0' x2='350' y2='158.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='164.0' font-size='15' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='122.0' x2='350' y2='122.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='128.0' font-size='15' text-anchor='end' fill='#1F2A44'>15</text><line x1='60' y1='86.0' x2='350' y2='86.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='92.0' font-size='15' text-anchor='end' fill='#1F2A44'>20</text><line x1='60' y1='50.0' x2='350' y2='50.0' stroke='#D5DBE3' stroke-width='1'/><text x='50' y='56.0' font-size='15' text-anchor='end' fill='#1F2A44'>25</text><line x1='60' y1='50' x2='60' y2='230' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='230' x2='350' y2='230' stroke='#1F2A44' stroke-width='2'/><rect x='78' y='122.0' width='44' height='108.0' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='100' y='252' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3A</text><rect x='150' y='86.0' width='44' height='144.0' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='172' y='252' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3B</text><rect x='222' y='158.0' width='44' height='72.0' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='244' y='252' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3C</text><text x='316' y='190' font-size='34' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><text x='316' y='252' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3D</text><text x='60' y='44' font-size='14' text-anchor='middle' fill='#1F2A44'>Cans</text></svg>",
+      "choices": [
+        "3A",
+        "3B",
+        "3C",
+        "None of them"
+      ],
+      "answer": 0,
+      "hint": "Read the three columns you can see and add them up. How many cans are missing from 60?",
+      "explanation": "1. 3A 15, 3B 20, 3C 10. Together: 15 + 20 + 10 = **45**.\n2. 3D collected 60 − 45 = **15 cans**.\n3. 3A also collected 15, so the answer is **3A**."
+    }
+  ]
+}

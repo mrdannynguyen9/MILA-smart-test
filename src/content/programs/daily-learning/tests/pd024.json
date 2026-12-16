@@ -1,0 +1,42 @@
+{
+  "id": "pd024",
+  "programId": "daily-learning",
+  "order": 2024,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Legs, Legs, Legs",
+  "blurb": "Count legs with your fours facts.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A café has **6 chairs** with 4 legs each and **2 stools** with 3 legs each. How many legs is that altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "hint": "Count the chair legs and the stool legs separately.",
+      "explanation": "1. Chairs: 6 × 4 = **24 legs**.\n2. Stools: 2 × 3 = **6 legs**.\n3. 24 + 6 = **30 legs**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Farmer Jo has some chooks and some sheep. Altogether there are **9 animals** and **26 legs**. How many **sheep** are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Chooks have 2 legs and sheep have 4. Guess the number of sheep, then count all the legs.",
+      "explanation": "1. Try 3 sheep and 6 chooks: 12 + 12 = 24 legs. Too few.\n2. Try 4 sheep and 5 chooks: 16 + 10 = 26 legs. ✓\n3. There are **4 sheep**."
+    }
+  ]
+}

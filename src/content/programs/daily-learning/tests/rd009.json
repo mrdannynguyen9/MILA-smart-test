@@ -1,0 +1,150 @@
+{
+  "id": "rd009",
+  "programId": "daily-learning",
+  "order": 1009,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Every Child Should Learn to Swim",
+  "blurb": "Read why Hamza thinks swimming is a skill for life.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Child Should Learn to Swim",
+      "kind": "Persuasive text",
+      "body": "Australia is a country of beaches, rivers, lakes and backyard pools. Most of us live not far from the water. That is why I believe every child in Australia should learn to swim, and the sooner the better.\n\nThe most important reason is safety. Water can be dangerous, even for adults. A child who can swim, float and call for help is much more likely to stay safe if they fall into deep water. Swimming lessons also teach children to swim between the flags at the beach and to never swim alone.\n\nMy second reason is that swimming is great exercise. It makes your heart and lungs strong, and it works the muscles of your whole body. Because the water holds you up, it is gentle on your joints, so people of all ages can swim, from babies to great-grandparents.\n\nThird, swimming opens the door to lots of other fun. If you can swim, you can try snorkelling, surfing, sailing or water polo. You can join your friends at a pool party without feeling left out.\n\nSome people say swimming lessons cost too much. That can be true. But many councils and schools run cheaper lessons, and some programs are free. Others say their children are scared of the water. A good teacher starts slowly, in shallow water, and turns fear into confidence step by step.\n\nI learned to swim when I was five. At first, I would not even put my face in the water. Now I swim laps every Saturday morning, and I love it. If I can learn, anyone can.\n\nLearning to swim is a gift that lasts a whole lifetime. Let's make sure every child in Australia gets it.\n\nBy Hamza, Year 4"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is Hamza trying to persuade readers to believe?",
+      "choices": [
+        "Swimming pools should be free.",
+        "Every child should learn to swim.",
+        "Children should never go to the beach.",
+        "Water polo is the best sport."
+      ],
+      "answer": 1,
+      "explanation": "In the first paragraph, Hamza says \"I believe every child in Australia should learn to swim\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does Hamza say is the **most important** reason?",
+      "choices": [
+        "safety",
+        "exercise",
+        "having fun at parties",
+        "saving money"
+      ],
+      "answer": 0,
+      "explanation": "The second paragraph begins, \"The most important reason is safety.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...it is gentle on your [[joints]]\". What are **joints**?",
+      "choices": [
+        "the walls of a swimming pool",
+        "groups of people who swim together",
+        "the muscles in your heart",
+        "places in the body where bones meet, like knees and elbows"
+      ],
+      "answer": 3,
+      "explanation": "Joints are where two bones meet, such as knees, elbows and hips. The water holds you up, so they do not get jolted."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Hamza says swimming \"opens the door to lots of other fun\". He means that swimming",
+      "choices": [
+        "helps you open heavy doors",
+        "is only fun inside a building",
+        "lets you try many other activities",
+        "is better than all other sports"
+      ],
+      "answer": 2,
+      "explanation": "Right after this, he lists snorkelling, surfing, sailing and water polo. Being able to swim lets you try all of these."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Hamza start by listing beaches, rivers, lakes and backyard pools?",
+      "choices": [
+        "to show that water is all around us in Australia",
+        "to tell readers where to go on holiday",
+        "to explain how pools are built",
+        "to show that rivers are better than beaches"
+      ],
+      "answer": 0,
+      "explanation": "He wants readers to see that water is everywhere in Australia, so being able to swim really matters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people say\" do?",
+      "choices": [
+        "It gives his most important reason.",
+        "It tells a story about his family.",
+        "It lists water sports.",
+        "It answers reasons people might give against his idea."
+      ],
+      "answer": 3,
+      "explanation": "Hamza tells us what some people say (lessons cost too much, children are scared) and then answers each one."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Hamza tell readers about learning to swim when he was five?",
+      "choices": [
+        "to show that five is too young to swim",
+        "to show that even a scared child can learn",
+        "to brag that he is the best swimmer",
+        "to explain the rules of water polo"
+      ],
+      "answer": 1,
+      "explanation": "At first he would not put his face in the water, but now he loves swimming. He says, \"If I can learn, anyone can.\""
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which water activities does Hamza say swimmers can try? Choose **two**.",
+      "choices": [
+        "snorkelling",
+        "fishing",
+        "sailing",
+        "diving off cliffs"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "He writes, \"you can try snorkelling, surfing, sailing or water polo\". Fishing and diving off cliffs are not in his list."
+    }
+  ]
+}

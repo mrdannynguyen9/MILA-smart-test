@@ -1,0 +1,46 @@
+{
+  "id": "pd009",
+  "programId": "daily-learning",
+  "order": 2009,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Points and Pairs",
+  "blurb": "Add 2-digit numbers in your head to win.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In a quiz, Jess scored 34 points in round 1. In round 2 she scored 25 **more** than in round 1. How many points did she score altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "93"
+      ],
+      "hint": "First work out her round 2 score. Then add both rounds.",
+      "explanation": "1. Round 2: 34 + 25 = **59**.\n2. Both rounds: 34 + 59. Add 30 to get 89, then 4 more: **93**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Which two of these numbers add to **81**?\n\n27   35   46   18",
+      "choices": [
+        "27 and 46",
+        "35 and 46",
+        "46 and 18",
+        "27 and 35"
+      ],
+      "answer": 1,
+      "hint": "Look at the ones first: which two ones digits add to make something ending in 1?",
+      "explanation": "1. 81 ends in 1, so the ones digits must add to a number ending in 1. Only 5 + 6 = 11 does that, so try 35 and 46.\n2. Check: 35 + 46 = 35 + 40 + 6 = **81**. ✓"
+    }
+  ]
+}

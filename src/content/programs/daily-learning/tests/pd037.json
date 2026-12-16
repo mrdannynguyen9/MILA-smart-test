@@ -1,0 +1,42 @@
+{
+  "id": "pd037",
+  "programId": "daily-learning",
+  "order": 2037,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "So Many Ways",
+  "blurb": "Make the same amount with different coins.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "How many different ways can you make exactly **50c** using only **10c** and **20c** coins? A way can use just one kind of coin or both kinds. Swapping the order of the same coins is not a new way.",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "Make a list. Start with no 20c coins, then one, then two.",
+      "explanation": "1. No 20c coins: five 10c coins.\n2. One 20c coin: 20c + three 10c coins. Two 20c coins: 20c + 20c + 10c.\n3. Three 20c coins is 60c, too much. So there are **3 ways**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mia has **7 coins**. They are all **50c** and **20c** coins, and together they make exactly **$2**. How many **20c** coins does she have?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "hint": "Guess how many 50c coins she has, fill up to 7 coins with 20c coins, and check the total.",
+      "explanation": "1. Try one 50c and six 20c: 50c + $1.20 = $1.70. Too little.\n2. Try two 50c and five 20c: $1 + $1 = $2. ✓\n3. Mia has **5** 20c coins."
+    }
+  ]
+}

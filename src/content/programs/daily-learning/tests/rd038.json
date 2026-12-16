@@ -1,0 +1,148 @@
+{
+  "id": "rd038",
+  "programId": "daily-learning",
+  "order": 1038,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Hiccups",
+  "blurb": "A funny poem about hiccups that just will not go away.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Hiccups",
+      "kind": "Poem",
+      "body": "It started in the middle of my breakfast with a HIC,\na jump inside my chest just like a joey's tiny kick.\nI thought that it would go away. I thought that it would stop.\nInstead my body bounced along: HIC! hiccup! HIC! and HOP!\n\nMy sister said, \"Just hold your breath and count up slow to ten.\"\nI held it till my cheeks went pink, then HIC! it came again.\nMy brother said, \"Drink water from the far side of the cup.\"\nI bent right over, took a sip and spilled it going up.\n\nI soaked my shirt, I soaked my socks, the floor was like a lake,\nand then, of course, another HIC! made both my shoulders shake.\nDad said, \"A spoon of sugar.\" Mum said, \"Stand upon your head.\"\nMy grandma said, \"Just think about a purple sheep instead.\"\n\nI tried them all. I tried them twice. I tried them on one leg.\nI tried them in the bathtub and I tried them with an egg.\nAt school my teacher told me hiccups start inside a muscle\nbeneath your lungs that jumps and twitches in a sudden tussle.\n\n\"There's nothing there to worry you. It's just a little trick.\nSit down and breathe out nice and slow, and soon you'll lose the HIC.\"\nSo I sat still and breathed out slow, and listened for the sound.\nI waited and I waited, but no HIC was to be found.\n\nThe hiccups had gone quiet, as if they'd tiptoed out the door.\n\"Hooray!\" I shouted, jumping up and dancing round the floor.\nI laughed and laughed and gulped down air, and then, from deep inside,\nthere came a tiny, cheeky HIC! \"Oh no, not again!\" I cried."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When did the hiccups start?",
+      "choices": [
+        "at school",
+        "in the middle of breakfast",
+        "in the bathtub",
+        "at bedtime"
+      ],
+      "answer": 1,
+      "explanation": "The first line says \"It started in the middle of my breakfast with a HIC\"."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** cures did the speaker try?",
+      "choices": [
+        "holding their breath and counting to ten",
+        "having someone shout \"Boo!\"",
+        "eating a lemon",
+        "drinking from the far side of a cup",
+        "drinking warm milk"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The sister said to hold your breath and count to ten, and the brother said to drink from the far side of the cup."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the poet write **HIC!** in capital letters?",
+      "choices": [
+        "because HIC is a name",
+        "because it starts a new sentence",
+        "to show the speaker is whispering",
+        "to show the hiccup is a sudden, loud sound"
+      ],
+      "answer": 3,
+      "explanation": "Capital letters make a word look loud and sudden, just like a hiccup. HIC also copies the sound, which is called onomatopoeia."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Tap the word that rhymes with **lake**.",
+      "sentence": "and then, of course, another HIC! made both my shoulders shake.",
+      "answer": [
+        10
+      ],
+      "explanation": "Lake and shake end with the same sound, -ake. The poem rhymes at the end of each pair of lines."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The hiccups went quiet 'as if they'd tiptoed out the door'. What does the poet mean?",
+      "choices": [
+        "The hiccups walked out of the house.",
+        "Somebody shut the door on the hiccups.",
+        "The hiccups stopped quietly, without any noise or fuss.",
+        "The speaker tiptoed to the door."
+      ],
+      "answer": 2,
+      "explanation": "When you tiptoe, you move without a sound. The hiccups disappeared just as quietly, and the speaker had to wait and listen to be sure."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the teacher say makes hiccups happen?",
+      "choices": [
+        "a muscle under your lungs that suddenly jumps",
+        "a bubble stuck in your throat",
+        "a tiny kangaroo inside you",
+        "a sign that you are sick"
+      ],
+      "answer": 0,
+      "explanation": "The teacher says \"hiccups start inside a muscle beneath your lungs that jumps and twitches\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker feel at the very end of the poem?",
+      "choices": [
+        "proud of stopping the hiccups",
+        "disappointed that the hiccups have come back",
+        "relieved that the hiccups have gone",
+        "sleepy after a long day"
+      ],
+      "answer": 1,
+      "explanation": "The speaker was happy for a moment, but then another HIC came and they cried \"Oh no, not again!\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is this poem mostly meant to do?",
+      "choices": [
+        "teach readers exactly how to cure hiccups",
+        "persuade readers to visit a doctor",
+        "explain how lungs work",
+        "make readers laugh about a common problem"
+      ],
+      "answer": 3,
+      "explanation": "The silly cures, like thinking of a purple sheep, and the ending where the hiccups come back are there to make readers laugh."
+    }
+  ]
+}

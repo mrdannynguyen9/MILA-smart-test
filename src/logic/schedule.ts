@@ -122,6 +122,51 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
   return { kind: 'ready', test: next, dayNumber: next.order, total }
 }
 
+// ─── Daily Learning: each activity (test section) runs its own sequence, one a day ───
+
+const learningTests = (programId: string, section: string) =>
+  (content.testsByProgram[programId] ?? []).filter((t) => t.section === section && !t.bonus).sort((a, b) => a.order - b.order)
+
+export type SectionState =
+  | { kind: 'ready'; test: Test; resume?: Attempt }
+  | { kind: 'done-today'; doneTest: Test; doneAttempt: Attempt }
+  | { kind: 'none' }
+
+/** Today's item of one Daily Learning activity (Reading, Skill of the Day, Problem of the Day). */
+export function sectionToday(programId: string, section: string, attempts: Attempt[], now = Date.now()): SectionState {
+  const seq = learningTests(programId, section)
+  const ids = new Set(seq.map((t) => t.id))
+  const today = dayKey(now)
+  const doneToday = attempts
+    .filter((a) => a.programId === programId && ids.has(a.testId) && !a.isRetake && isFinished(a) && dayKey(a.finishedAt!) === today)
+    .sort((a, b) => b.finishedAt! - a.finishedAt!)[0]
+  if (doneToday) return { kind: 'done-today', doneTest: seq.find((t) => t.id === doneToday.testId)!, doneAttempt: doneToday }
+  const next = seq.find((t) => !mainAttempt(attempts, programId, t.id))
+  if (!next) return { kind: 'none' }
+  return { kind: 'ready', test: next, resume: inProgressAttempt(attempts, programId, next.id) }
+}
+
+export type SpellingState =
+  | { kind: 'ready'; list: Test; step: number; earlier: Attempt[] }
+  | { kind: 'done-today'; doneAttempt: Attempt; list?: Test }
+  | { kind: 'none' }
+
+/**
+ * Spelling: one list over 5 sessions, one a day: 0 learn, 1–3 practise, 4 quiz (the list's own test).
+ * Worked out from what has been saved, so it follows the child across iPads.
+ */
+export function spellingToday(programId: string, attempts: Attempt[], now = Date.now()): SpellingState {
+  const lists = learningTests(programId, 'spelling')
+  const ids = new Set(lists.map((t) => t.id))
+  const mine = attempts.filter((a) => a.programId === programId && isFinished(a) && !a.isRetake && (ids.has(a.testId) || a.learning?.activity === 'spelling'))
+  const today = mine.filter((a) => dayKey(a.finishedAt!) === dayKey(now)).sort((a, b) => b.finishedAt! - a.finishedAt!)[0]
+  if (today) return { kind: 'done-today', doneAttempt: today, list: lists.find((t) => t.id === (today.learning?.list ?? today.testId)) }
+  const list = lists.find((t) => !mainAttempt(attempts, programId, t.id))
+  if (!list) return { kind: 'none' }
+  const earlier = mine.filter((a) => a.learning?.list === list.id)
+  return { kind: 'ready', list, step: Math.min(4, earlier.length), earlier }
+}
+
 /** Can the child open this test now (to do it)? */
 export function canStart(programId: string, testId: string, attempts: Attempt[], settings: Settings, child?: Child) {
   const test = content.getTest(programId, testId)
@@ -132,8 +177,16 @@ export function canStart(programId: string, testId: string, attempts: Attempt[],
   // Practice topics can be redone as often as the child likes.
   if (content.programById[programId]?.topics) return !(child && startsOn(child, programId))
   if (content.programById[programId]?.onDemand) return !(child && startsOn(child, programId)) && !mainAttempt(attempts, programId, testId)
-  // Daily Learning isn't paused by "Daily tests are on".
-  const s = todayFor(programId, attempts, content.programById[programId]?.routine ? { ...settings, paused: false } : settings, child)
+  // Daily Learning: each activity has its own sequence (and isn't paused by "Daily tests are on").
+  if (content.programById[programId]?.routine) {
+    if (test.section === 'spelling') {
+      const sp = spellingToday(programId, attempts)
+      return sp.kind === 'ready' && sp.step === 4 && sp.list.id === testId
+    }
+    const st = sectionToday(programId, test.section, attempts)
+    return st.kind === 'ready' && st.test.id === testId
+  }
+  const s = todayFor(programId, attempts, settings, child)
   return s.kind === 'ready' && s.test.id === testId
 }
 

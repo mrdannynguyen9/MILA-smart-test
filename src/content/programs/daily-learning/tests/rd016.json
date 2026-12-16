@@ -1,0 +1,145 @@
+{
+  "id": "rd016",
+  "programId": "daily-learning",
+  "order": 1016,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "The Super Wake-Up Machine",
+  "blurb": "Read about a girl who invents a very noisy alarm.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Super Wake-Up Machine",
+      "kind": "Story",
+      "body": "Priya was always late. She was late for breakfast, late for the school bus and late for swimming lessons. Every morning her alarm clock rang, and every morning Priya rolled over and pulled the pillow over her head.\n\n\"You need to go to bed earlier,\" said Grandad.\n\n\"I need a louder alarm,\" said Priya. So on Saturday, she set to work on an invention: the Super Wake-Up Machine.\n\nAll afternoon, her bedroom floor was covered in bits and pieces. She used a marble, a cardboard tube, a row of dominoes, her brother's toy truck, a piece of string, a wooden spoon and Mum's biggest saucepan lid.\n\nThis is how the contraption worked. When the alarm rang, the rattly old clock would shake, and the marble on top would roll off into the cardboard tube. The marble would zoom down the tube and knock over the dominoes. The last domino would bump the truck, and the truck would roll down a ramp, pulling the string tight. The string would yank the wooden spoon, and the spoon would whack the saucepan lid. CLANG!\n\nPriya tested it three times. The first time, the marble rolled under the bed. The second time, the dominoes fell the wrong way. The third time... CLANG! It worked perfectly.\n\nThat night, Priya set the alarm for seven o'clock and went to sleep smiling.\n\nAt two o'clock in the morning, the whole house woke up. CLANG! CLANG-CLANG!\n\nMum ran in with a torch. Dad ran in with a cricket bat. Grandad ran in with his glasses on upside down. There, sitting on top of the clock, was Mango the cat. She had jumped up to sniff the marble, and that was all it took. Now she was patting the swinging spoon with her paw.\n\nThe next morning, Priya was so tired that she slept straight through her seven o'clock alarm. She was late for breakfast all over again.\n\nGrandad passed her the toast and smiled. \"Maybe,\" he said, \"you could try going to bed earlier.\"\n\nPriya yawned. \"Maybe,\" she said, \"you're right.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Priya build the Super Wake-Up Machine?",
+      "choices": [
+        "She kept sleeping through her alarm and was always late.",
+        "She wanted to scare the cat.",
+        "Her teacher asked her to make an invention.",
+        "Her alarm clock was broken."
+      ],
+      "answer": 0,
+      "explanation": "The story begins \"Priya was always late\" and says she rolled over every time her alarm rang. She wanted \"a louder alarm\"."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the parts of the machine in the order they work.",
+      "items": [
+        "The marble rolls into the cardboard tube.",
+        "The dominoes fall over.",
+        "The truck rolls down the ramp.",
+        "The spoon whacks the saucepan lid."
+      ],
+      "explanation": "The marble knocks over the dominoes, the last domino bumps the truck, the truck pulls the string, and the string makes the spoon whack the lid."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"This is how the [[contraption]] worked.\" What is a **contraption**?",
+      "choices": [
+        "a song",
+        "a machine made of lots of odd parts",
+        "a kind of breakfast",
+        "a bedroom"
+      ],
+      "answer": 1,
+      "explanation": "A contraption is a machine, often a strange one made from many parts. Priya's machine used a marble, dominoes, a truck, string, a spoon and a lid."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "What does testing the machine three times show about Priya?",
+      "choices": [
+        "She is lazy.",
+        "She is scared of loud noises.",
+        "She does not give up easily.",
+        "She does not care about her invention."
+      ],
+      "answer": 2,
+      "explanation": "The first two tests went wrong, but she kept trying until \"It worked perfectly.\" That shows she keeps going."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What set off the machine at two o'clock in the morning?",
+      "choices": [
+        "The alarm clock rang too early.",
+        "Mango the cat moved the marble.",
+        "Grandad tripped over the string.",
+        "Dad dropped his cricket bat."
+      ],
+      "answer": 1,
+      "explanation": "Mango was on top of the clock. She \"jumped up to sniff the marble, and that was all it took\". The marble rolled and started the machine."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Grandad ran in \"with his glasses on upside down\". This shows that he",
+      "choices": [
+        "was playing a joke",
+        "could not see the cat",
+        "always wears his glasses that way",
+        "got up in a big hurry"
+      ],
+      "answer": 3,
+      "explanation": "Woken by the CLANG in the middle of the night, he rushed in so fast that he put his glasses on the wrong way."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Priya sleep through her alarm the next morning?",
+      "choices": [
+        "She was very tired after being woken up in the night.",
+        "Mango turned off the alarm.",
+        "The alarm was set for the wrong day.",
+        "Grandad took the clock away."
+      ],
+      "answer": 0,
+      "explanation": "The whole house was woken at two o'clock, so Priya lost sleep. The story says she \"was so tired\" in the morning."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What lesson does the end of the story suggest?",
+      "choices": [
+        "Cats make good alarm clocks.",
+        "Inventions never work.",
+        "Breakfast is the most important meal.",
+        "Sometimes the simple answer is the best one."
+      ],
+      "answer": 3,
+      "explanation": "Grandad's simple idea at the start, going to bed earlier, is what Priya agrees with at the end: \"Maybe you're right.\""
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "pd019",
+  "programId": "daily-learning",
+  "order": 2019,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08",
+    "VC2M3N04"
+  ],
+  "title": "All Aboard",
+  "blurb": "Follow the story one step at a time.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Three friends collected cans for recycling. Ari collected 145. Bea collected 30 **fewer** than Ari. Cy collected 52 **more** than Bea. How many cans did Cy collect?",
+      "inputMode": "numeric",
+      "answer": [
+        "167"
+      ],
+      "hint": "You need Bea's number before you can find Cy's.",
+      "explanation": "1. Bea: 145 − 30 = **115**.\n2. Cy: 115 + 52 = **167**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A train leaves the city with 238 people on it. The table shows who gets off and on. How many people are on the train after Stop 2?",
+      "image": "<svg viewBox='0 0 290 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='90' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='55.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Stop</text><rect x='100' y='10' width='90' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='145.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Get off</text><rect x='190' y='10' width='90' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='235.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Get on</text><rect x='10' y='40' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='55.0' y='60' font-size='15' text-anchor='middle' fill='#333'>Stop 1</text><rect x='100' y='40' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='145.0' y='60' font-size='15' text-anchor='middle' fill='#333'>46</text><rect x='190' y='40' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='235.0' y='60' font-size='15' text-anchor='middle' fill='#333'>75</text><rect x='10' y='70' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='55.0' y='90' font-size='15' text-anchor='middle' fill='#333'>Stop 2</text><rect x='100' y='70' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='145.0' y='90' font-size='15' text-anchor='middle' fill='#333'>120</text><rect x='190' y='70' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='235.0' y='90' font-size='15' text-anchor='middle' fill='#333'>0</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "147"
+      ],
+      "hint": "Go one stop at a time. At Stop 1, take away first, then add.",
+      "explanation": "1. Stop 1: 238 − 46 = **192**, then 192 + 75 = **267**.\n2. Stop 2: 267 − 120 = **147**."
+    }
+  ]
+}

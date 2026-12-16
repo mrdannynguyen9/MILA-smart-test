@@ -149,7 +149,14 @@ function learningSection(recs: Attempt[]) {
     for (const a of recs.filter((x) => dayKey(x.finishedAt!) === d)) {
       const r = a.learning!
       if (r.activity === 'reading') out.push(`- Reading: "${r.book?.title}", ${r.minutes} min${r.book?.pages ? `, ${r.book.pages} pages` : ''}. Child wrote: "${r.book?.note ?? ''}"`)
-      else if (r.activity === 'quickwrite') out.push(`- Quick Write (on paper, ${r.minutes} min): "${r.prompt}"`)
+      else if (r.activity === 'problem') {
+        const t = content.getTest(a.programId, a.testId)
+        out.push(`- Problem of the Day "${t?.title}": ${a.score}/${a.maxScore} right first time; hints used on ${r.hints?.length ?? 0}`)
+        if (t?.kind === 'quiz') for (const q of t.questions) out.push(`  - ${a.answers[q.id]?.correct ? '✓' : '✗'} ${plain(q.prompt)} → answered ${givenAnswerText(q, a.answers[q.id]?.value ?? null) || '—'}, correct ${correctAnswerText(q)}${(r.tries?.[q.id] ?? 1) > 1 ? ` (${r.tries![q.id]} tries)` : ''}`)
+      } else if (r.activity === 'spelling') {
+        out.push(`- Spelling ${r.list} session ${(r.step ?? 0) + 1}/5: ${r.words?.filter((w) => w.correct).length}/${r.words?.length} right`)
+        for (const w of r.words?.filter((x) => !x.correct) ?? []) out.push(`  - ✗ ${w.word} → typed "${w.given}"`)
+      } else if (r.activity === 'quickwrite') out.push(`- Quick Write (on paper, ${r.minutes} min): "${r.prompt}"`)
       else if (r.activity === 'numbers') {
         const p = r.items?.filter((i) => i.phase === 'practice') ?? []
         const ops = Object.entries(r.byOp ?? {}).map(([op, s]) => `${op} ${s.right}/${s.total}`).join(', ')

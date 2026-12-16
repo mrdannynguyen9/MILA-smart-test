@@ -1,0 +1,145 @@
+{
+  "id": "rd001",
+  "programId": "daily-learning",
+  "order": 1001,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "Nina's First Nippers Day",
+  "blurb": "Read about a nervous girl's first morning at the surf club.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Nina's First Nippers Day",
+      "kind": "Story",
+      "body": "Nina stood at the edge of the sand and tugged at the strap of her pink cap. Thirty other kids in the same bright caps were running down to the water, laughing and splashing. Nina's tummy felt like it was full of jumping crickets.\n\n\"Are you sure you don't want to go home?\" Dad asked.\n\nNina shook her head. She had begged for weeks to join Nippers, the surf club for kids. She just hadn't expected the waves to look so big.\n\nThe coach, a tall woman named Kirra, blew her whistle. \"Under-eights, over here! We're starting with beach flags.\"\n\nNina knew beach flags. You lay on your tummy facing away from the flags. When the whistle blew, you jumped up, spun around and raced to grab one. There was always one flag fewer than the number of children.\n\nOn the first whistle, Nina was so slow that every flag was gone before she got there. On the second, she slipped in the soft sand. But on the third try, she pushed up like a spring and dived. Her fingers closed around a yellow flag.\n\n\"Nice dive!\" called Kirra.\n\nNext came wading. The group held hands and walked into the shallow water. A small wave slapped Nina's knees, then her waist. It was cold and salty, and it made her gasp. Then she noticed something. The boy next to her, Tom, was gripping her hand so tightly that it hurt.\n\n\"I don't like the waves,\" Tom whispered.\n\n\"Me neither,\" said Nina. \"Let's jump them together. One, two, three!\"\n\nThey jumped. The wave rolled under them, and they landed with a splash, giggling.\n\nBy the end of the morning, Nina's cap was crooked, her hair was full of sand, and her legs felt like jelly. Dad was waiting with a towel.\n\n\"Well?\" he asked. \"Same time next Sunday?\"\n\nNina grinned. \"Can we come earlier?\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What colour was Nina's cap?",
+      "choices": [
+        "yellow",
+        "pink",
+        "red",
+        "blue"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says Nina \"tugged at the strap of her pink cap\". Yellow was the colour of the flag she grabbed."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "\"Nina's tummy felt like it was full of jumping crickets.\" This tells us Nina felt",
+      "choices": [
+        "hungry",
+        "sleepy",
+        "nervous",
+        "angry"
+      ],
+      "answer": 2,
+      "explanation": "A jumpy, fluttery tummy is how we feel when we are nervous. The waves looked big and it was her first day."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Nina slipped in the soft sand.",
+        "Nina grabbed a yellow flag.",
+        "The group walked into the shallow water.",
+        "Dad was waiting with a towel."
+      ],
+      "explanation": "Nina slipped on her second try at beach flags, grabbed a flag on the third, then the group went wading, and at the end of the morning Dad was waiting with a towel."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was Tom gripping Nina's hand so tightly?",
+      "choices": [
+        "He was scared of the waves.",
+        "He wanted to pull her under the water.",
+        "He was trying to win a race.",
+        "He had hurt his hand on the sand."
+      ],
+      "answer": 0,
+      "explanation": "Tom whispered, \"I don't like the waves.\" He held on tightly because he was scared."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"It was cold and salty, and it made her [[gasp]].\" What does **gasp** mean here?",
+      "choices": [
+        "cry loudly",
+        "laugh quietly",
+        "sneeze",
+        "breathe in suddenly with surprise"
+      ],
+      "answer": 3,
+      "explanation": "To gasp is to take a quick, sudden breath. The cold water surprised Nina when it reached her waist."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "What does the way Nina helps Tom show about her?",
+      "choices": [
+        "She wants to show off to the coach.",
+        "She is kind and brave, even though she is scared too.",
+        "She is not scared of anything.",
+        "She does not like Tom."
+      ],
+      "answer": 1,
+      "explanation": "Nina says \"Me neither\", so she is scared too, but she still helps Tom jump the waves. That is kind and brave."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Nina ask, \"Can we come earlier?\" at the end?",
+      "choices": [
+        "She was late this time.",
+        "She wants to go home quickly.",
+        "She loved Nippers and wants more time there.",
+        "She did not like the coach."
+      ],
+      "answer": 2,
+      "explanation": "Nina grins when Dad asks about next Sunday. Asking to come earlier shows she enjoyed it so much that she wants even more time."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is this story mostly about?",
+      "choices": [
+        "how to win a race at beach flags",
+        "a boy who is afraid of sand",
+        "a dad who teaches his daughter to swim",
+        "a girl who is nervous at first but ends up loving Nippers"
+      ],
+      "answer": 3,
+      "explanation": "At the start Nina is nervous of the big waves. By the end she is grinning and wants to come back earlier."
+    }
+  ]
+}

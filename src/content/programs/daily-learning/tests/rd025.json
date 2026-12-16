@@ -1,0 +1,144 @@
+{
+  "id": "rd025",
+  "programId": "daily-learning",
+  "order": 1025,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04"
+  ],
+  "title": "How to Make Damper",
+  "blurb": "Learn to bake a simple Aussie bread that travellers cooked long ago.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "How to Make Damper",
+      "kind": "Procedure",
+      "body": "Damper is a simple bread that Australian stockmen and travellers cooked long ago. They carried flour with them on their journeys and baked the bread in the hot coals of their campfires. You can make damper in an oven at home. It is quick, easy and delicious with butter and honey or jam.\n\n**You will need**\n\n• 3 cups of self-raising flour\n• a pinch of salt\n• a cup and a half of milk\n• a large bowl\n• a butter knife\n• a baking tray lined with baking paper\n• an adult to help with the oven\n\n**Steps**\n\n1. Ask an adult to turn the oven on to 200 degrees Celsius.\n2. Wash your hands with soap and dry them.\n3. Put the flour and the salt into the bowl.\n4. Make a hole in the middle of the flour, like a little well.\n5. Pour in most of the milk. Keep a little in the cup in case you need it later.\n6. Stir with the butter knife until the mixture forms a soft, sticky dough. If it is too dry, add the rest of the milk.\n7. Sprinkle some flour on a clean bench. Tip the dough out and press it gently into a round loaf, about the size of a small plate. Don't squash it too hard, or your damper will be heavy.\n8. Put the loaf on the tray. Use the knife to cut a cross on the top.\n9. Ask your adult to put the tray in the oven. Bake for about 25 minutes.\n10. The damper is ready when it is golden brown. Ask your adult to take it out and tap the bottom. It should sound hollow.\n\n**Tips**\n\n• Let the damper cool for a few minutes before you cut it. The steam inside can burn you.\n• For a savoury damper, mix some grated cheese into the flour."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about stockmen",
+        "to tell the reader how to make damper",
+        "to persuade people to go camping",
+        "to describe many kinds of bread"
+      ],
+      "answer": 1,
+      "explanation": "The text has a list of things you need and numbered steps. It is a procedure that teaches you how to make something."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How long should the damper bake in the oven?",
+      "choices": [
+        "about 5 minutes",
+        "about 200 minutes",
+        "about 25 minutes",
+        "about 2 hours"
+      ],
+      "answer": 2,
+      "explanation": "Step 9 says \"Bake for about 25 minutes.\" (200 is the oven temperature, not the time.)"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why are the steps numbered?",
+      "choices": [
+        "so you do them in the right order",
+        "to show how many cups of flour you need",
+        "to show which steps are the most important",
+        "so you can skip the hard ones"
+      ],
+      "answer": 0,
+      "explanation": "In a procedure, numbers show the order to do things in, from step 1 to step 10."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Put the flour and salt into the bowl.",
+        "Pour in most of the milk.",
+        "Press the dough into a round loaf.",
+        "Cut a cross on the top.",
+        "Bake for about 25 minutes."
+      ],
+      "explanation": "These are steps 3, 5, 7, 8 and 9 of the procedure."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should you keep a little milk in the cup at step 5?",
+      "choices": [
+        "to drink while the damper bakes",
+        "to pour on top of the tray",
+        "because milk makes damper heavy",
+        "in case the dough is too dry"
+      ],
+      "answer": 3,
+      "explanation": "Step 6 says \"If it is too dry, add the rest of the milk.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does [[savoury]] mean in the tips?",
+      "choices": [
+        "very sweet",
+        "tasty and salty, not sweet",
+        "burnt on the outside",
+        "soft and gooey"
+      ],
+      "answer": 1,
+      "explanation": "A savoury damper has cheese in it. Savoury food is salty or tasty rather than sweet."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did stockmen long ago bake damper in the coals of their campfires?",
+      "choices": [
+        "Coals make the bread sweeter.",
+        "They did not have any flour.",
+        "They were travelling and had no kitchen oven.",
+        "Ovens had not been invented yet."
+      ],
+      "answer": 2,
+      "explanation": "The text says they carried flour \"on their journeys\". Out in the bush they cooked on campfires instead of in a kitchen."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you **how** to press the dough.",
+      "sentence": "Tip the dough out and press it gently into a round loaf, about the size of a small plate.",
+      "answer": [
+        7
+      ],
+      "explanation": "Gently means softly. The next sentence warns that squashing the dough too hard makes the damper heavy."
+    }
+  ]
+}

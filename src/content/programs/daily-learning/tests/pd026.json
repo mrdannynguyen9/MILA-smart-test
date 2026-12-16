@@ -1,0 +1,44 @@
+{
+  "id": "pd026",
+  "programId": "daily-learning",
+  "order": 2026,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3A01",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Mystery Numbers",
+  "blurb": "Work backwards and use clues to find mystery numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ava thinks of a number. She divides it by **4**, then adds **3**. Her answer is **8**. What number did Ava think of?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "hint": "Start at 8 and work backwards. Undo each step, last step first.",
+      "explanation": "1. Undo \"add 3\": 8 − 3 = **5**.\n2. Undo \"divide by 4\": 5 × 4 = **20**.\n3. Check: 20 ÷ 4 = 5, and 5 + 3 = 8. ✓ Ava's number is **20**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "I am a number between **20 and 30**. I can be split into equal groups of **3** with none left over. I can also be split into equal groups of **4** with none left over. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "hint": "List the fours facts between 20 and 30. Which one is also in the threes?",
+      "explanation": "1. Fours between 20 and 30: 24, 28 (20 is not between).\n2. Threes between 20 and 30: 21, 24, 27.\n3. The only number in both lists is **24**."
+    }
+  ]
+}

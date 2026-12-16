@@ -1,0 +1,151 @@
+{
+  "id": "rd024",
+  "programId": "daily-learning",
+  "order": 1024,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Our School Needs a Mural",
+  "blurb": "Read one student's plan to turn a boring grey wall into a work of art.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Our School Needs a Mural",
+      "kind": "Persuasive text",
+      "body": "The long brick wall beside our basketball court is grey, cracked and dull. Every day, hundreds of students walk past it without even looking. I believe our school should turn that boring wall into a bright, colourful mural painted by the students themselves.\n\nFirstly, a mural would make our school a happier place. Colours and pictures can lift people's moods. Imagine arriving on a cold Monday morning and seeing a giant painted ocean full of whales and sea dragons, or a rainforest bursting with parrots. It would be impossible not to smile.\n\nSecondly, painting a mural would teach us many skills. We would need to plan the design, measure the wall, mix colours and share the work fairly. Every class could paint one section, from the Preps with their handprints to the Year 6s with the tricky details. Working together on something so big would make us feel like one team.\n\nThirdly, a mural would show visitors who we are. Students at our school come from more than twenty different countries. The mural could include patterns, animals and stories from all of our families. When parents and visitors walk through the gate, they would see straight away that everyone belongs here.\n\nSome people might say that a mural would cost too much. However, the paint shop on Main Street has already offered to donate the paint, and many parents are artists who could help for free. Others might worry that the wall would get messy. A coat of special clear paint on top would protect the mural from rain and scribbles for many years.\n\nOur grey wall has been boring for far too long. Let's hand students the brushes and let our school's true colours shine. Please say yes to a student mural!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want to happen?",
+      "choices": [
+        "The school should knock down the grey wall.",
+        "The basketball court should be made bigger.",
+        "A famous artist should paint the wall.",
+        "Students should paint a mural on a school wall."
+      ],
+      "answer": 3,
+      "explanation": "The first paragraph says \"our school should turn that boring wall into a bright, colourful mural painted by the students themselves\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the writer use the words **Firstly**, **Secondly** and **Thirdly**?",
+      "choices": [
+        "to show which class paints first",
+        "to show where each new reason begins",
+        "to count the colours of paint",
+        "to tell what happened first in a story"
+      ],
+      "answer": 1,
+      "explanation": "Each of these words starts a paragraph with a new reason for the mural."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** reasons does the writer give for painting a mural?",
+      "choices": [
+        "It would earn money for the school.",
+        "It would stop the wall from falling down.",
+        "It would make the school a happier place.",
+        "It would show visitors who the students are.",
+        "It would make the court bigger."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The first reason is about making the school happier. The third reason is that it \"would show visitors who we are\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The paint shop has offered to [[donate]] the paint. What does **donate** mean?",
+      "choices": [
+        "sell it cheaply",
+        "mix it",
+        "give it for free",
+        "lend it for a day"
+      ],
+      "answer": 2,
+      "explanation": "Donate means to give something as a gift. The writer is showing that the mural would not cost too much."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer describe a giant painted ocean and a rainforest full of parrots?",
+      "choices": [
+        "to help readers picture how bright the wall could look",
+        "to tell readers the mural is already finished",
+        "to explain how oceans and rainforests are different",
+        "to show that the school is near a beach"
+      ],
+      "answer": 0,
+      "explanation": "The writer says \"Imagine...\" so readers can see the colourful wall in their minds and want it too."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How does the writer answer people who worry the wall would get messy?",
+      "choices": [
+        "Students would wash it every week.",
+        "A teacher would guard the wall.",
+        "The mural would be painted indoors.",
+        "Clear paint on top would protect the mural."
+      ],
+      "answer": 3,
+      "explanation": "The text says \"A coat of special clear paint on top would protect the mural from rain and scribbles\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Which sentence is the writer's **opinion**, not a fact?",
+      "choices": [
+        "The wall is beside the basketball court.",
+        "It would be impossible not to smile.",
+        "The wall is made of bricks.",
+        "The paint shop has offered to donate the paint."
+      ],
+      "answer": 1,
+      "explanation": "Nobody can prove that everyone would smile. It is what the writer thinks. The other sentences are facts from the text."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The writer calls the wall **dull**. What does **dull** mean here?",
+      "choices": [
+        "sharp",
+        "very tall",
+        "plain and boring",
+        "noisy"
+      ],
+      "answer": 2,
+      "explanation": "The writer says the wall is \"grey, cracked and dull\" and calls it \"boring\", so dull means plain and boring."
+    }
+  ]
+}

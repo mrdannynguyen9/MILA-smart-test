@@ -112,6 +112,8 @@ export function summaryOf(a: Attempt) {
   }
   if (r.activity === 'reading') return `“${r.book?.title}” · ${r.minutes} min${r.book?.pages ? ` · ${r.book.pages} pages` : ''}`
   if (r.activity === 'quickwrite') return `${r.minutes} min on paper`
+  if (r.activity === 'problem') return `${a.score}/${a.maxScore} right first time${r.hints?.length ? ` · 💡 ${r.hints.length} hint${r.hints.length > 1 ? 's' : ''}` : ''}`
+  if (r.activity === 'spelling') return `${content.getTest(a.programId, r.list ?? '')?.title ?? ''} · ${r.step === 0 ? 'learn' : `practise ${r.step}`} · ${r.words?.filter((w) => w.correct).length}/${r.words?.length} right`
   return ''
 }
 

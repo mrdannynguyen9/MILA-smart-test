@@ -50,6 +50,15 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
           out.push({ level: 'info', childId: child.id, text: `${program.shortTitle}: ${child.name} has tried every paper so far. Ask Claude to write the next practice exam.` })
         continue
       }
+      if (program.routine) {
+        // Daily Learning: each written activity runs out on its own (spelling: 5 sessions per list).
+        for (const [section, name, per] of [['reading', 'Reading texts', 1], ['skill', 'Maths Skill of the Day lessons', 1], ['problem', 'Problems of the Day', 1], ['spelling', 'Spelling lists', 5]] as const) {
+          const left = (content.testsByProgram[pid] ?? []).filter((t) => t.section === section && !mainAttempt(attempts, pid, t.id)).length
+          if (left * per <= LOW_DAYS)
+            out.push({ level: 'warn', childId: child.id, text: `Daily Learning: ${child.name} has ${left ? `${left} ${name} left` : `done all the ${name} written so far`}. Ask Claude to write the next block.` })
+        }
+        continue
+      }
       const seq = dailyTests(pid)
       const remaining = seq.filter((t) => !mainAttempt(attempts, pid, t.id)).length
       const start = child.programStart?.[pid]
@@ -68,8 +77,8 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
         level: 'warn',
         childId: child.id,
         text: remaining
-          ? `${program.shortTitle}: ${child.name} has ${remaining} ${program.routine ? 'Skill of the Day lesson' : 'session'}${remaining === 1 ? '' : 's'} left (until about ${fmtDay(new Date(runsOut))}). Ask Claude to write the next block.`
-          : `${program.shortTitle}: ${child.name} has done every ${program.routine ? 'Skill of the Day lesson' : 'session'} written so far. Ask Claude to write the next block.`,
+          ? `${program.shortTitle}: ${child.name} has ${remaining} session${remaining === 1 ? '' : 's'} left (until about ${fmtDay(new Date(runsOut))}). Ask Claude to write the next block.`
+          : `${program.shortTitle}: ${child.name} has done every session written so far. Ask Claude to write the next block.`,
       })
     }
 

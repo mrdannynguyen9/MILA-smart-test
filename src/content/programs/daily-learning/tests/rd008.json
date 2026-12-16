@@ -1,0 +1,146 @@
+{
+  "id": "rd008",
+  "programId": "daily-learning",
+  "order": 1008,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from Broome",
+  "blurb": "Read Lily's letter to Grandma about her holiday in the north-west.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Broome",
+      "kind": "Letter",
+      "body": "Dear Grandma,\n\nGreetings from Broome! We arrived on Saturday after a very long flight. It is warm and sunny every day, even though it is winter back home in Melbourne. Mum says it is the dry season here, which means blue skies and almost no rain.\n\nOn Monday we rode camels along Cable Beach. My camel was called Clyde. He was very tall, and he grumbled and groaned whenever he had to stand up. Camels lift their back legs first, so when Clyde stood up, I tipped forward and nearly slid off! After that, I held on very tightly. We rode along the sand as the sun went down, and the sea turned pink and gold.\n\nYesterday was the best day of all. We went to see the Staircase to the Moon. It only happens on a few nights a month in the dry season, when the full moon rises over the bay while the tide is very low. We sat on a picnic rug with hundreds of other people and waited. Then a huge orange moon slid up over the edge of the water. Its light shone on the wet mudflats and made bright stripes that looked exactly like steps climbing up to the moon. Everyone went quiet. Then a little boy near us called out, \"Can I climb it?\" and everybody laughed.\n\nTomorrow we are going to Gantheaume Point to look for dinosaur footprints in the rocks. Dad says we can only see them when the tide is very low, so we have to get up at six o'clock. I don't mind one bit. How often do you get to stand where a dinosaur once stood?\n\nI miss you and Biscuit. Please give him a scratch behind the ears for me. I'll bring you back a shell from Cable Beach.\n\nLove,\n\nLily\n\nP.S. Clyde the camel sends you a grumble!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did Lily write this letter?",
+      "choices": [
+        "to ask Grandma for a present",
+        "to explain how to ride a camel",
+        "to tell Grandma about her holiday",
+        "to invite Grandma to a party"
+      ],
+      "answer": 2,
+      "explanation": "Lily writes about the camels, the Staircase to the Moon and the dinosaur footprints. She is sharing her holiday news with Grandma."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Lily do on Monday?",
+      "choices": [
+        "She rode a camel on Cable Beach.",
+        "She saw the Staircase to the Moon.",
+        "She looked for dinosaur footprints.",
+        "She flew to Broome."
+      ],
+      "answer": 0,
+      "explanation": "The second paragraph begins, \"On Monday we rode camels along Cable Beach.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...he [[grumbled]] and groaned whenever he had to stand up.\" What does **grumbled** mean?",
+      "choices": [
+        "ran very fast",
+        "sang a happy song",
+        "fell fast asleep",
+        "made low, unhappy noises"
+      ],
+      "answer": 3,
+      "explanation": "To grumble is to make low, complaining sounds. Clyde did not like standing up."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When can people see the Staircase to the Moon?",
+      "choices": [
+        "every night of the year",
+        "when the full moon rises and the tide is very low",
+        "only at lunchtime",
+        "when it is raining"
+      ],
+      "answer": 1,
+      "explanation": "Lily says it happens \"when the full moon rises over the bay while the tide is very low\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did everybody laugh when the little boy asked, \"Can I climb it?\"",
+      "choices": [
+        "The boy was too short to climb.",
+        "The steps were painted orange.",
+        "The staircase was only moonlight shining on the mud, not real steps.",
+        "The boy was standing on a camel."
+      ],
+      "answer": 2,
+      "explanation": "The \"staircase\" is made of moonlight shining on the wet mudflats. It only looks like steps, so nobody could climb it."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why doesn't Lily mind getting up at six o'clock?",
+      "choices": [
+        "She likes to watch the sunrise.",
+        "She has to feed Clyde the camel.",
+        "She wants to fly home early.",
+        "She is excited to see dinosaur footprints."
+      ],
+      "answer": 3,
+      "explanation": "Lily asks, \"How often do you get to stand where a dinosaur once stood?\" She thinks the footprints are worth an early start."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Who is Biscuit most likely to be?",
+      "choices": [
+        "a pet who lives with Grandma",
+        "Lily's little brother",
+        "a camel at Cable Beach",
+        "a boy Lily met at the beach"
+      ],
+      "answer": 0,
+      "explanation": "Lily asks Grandma to \"give him a scratch behind the ears\". That is something you do for a pet, and Biscuit is with Grandma."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the things Lily writes about in the order they happen.",
+      "items": [
+        "Lily flew to Broome.",
+        "Lily rode Clyde the camel.",
+        "Lily saw the Staircase to the Moon.",
+        "Lily looks for dinosaur footprints."
+      ],
+      "explanation": "She arrived on Saturday, rode the camels on Monday, saw the Staircase \"yesterday\", and is going to look for footprints \"tomorrow\"."
+    }
+  ]
+}

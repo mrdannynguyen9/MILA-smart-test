@@ -1,0 +1,146 @@
+{
+  "id": "rd005",
+  "programId": "daily-learning",
+  "order": 1005,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Make a Straw Rocket",
+  "blurb": "Follow the steps to make a paper rocket you launch with your breath.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make a Straw Rocket",
+      "kind": "Procedure",
+      "body": "Real rockets use powerful engines to blast into space. This little rocket uses something much simpler: your breath! It takes about fifteen minutes to make.\n\n**You will need:**\n\na sheet of paper, a drinking straw, a pencil that is a little fatter than the straw, sticky tape, scissors and coloured pencils\n\n**Steps:**\n\n1. Cut a rectangle of paper about 12 centimetres long and 8 centimetres wide.\n\n2. Decorate one side of the paper with coloured pencils. You could add windows, stripes or a name for your rocket.\n\n3. Roll the paper tightly around the pencil to make a tube, with the decorated side facing out. Tape the edge down so it does not unroll.\n\n4. Slide the tube along until a little of it hangs over the end of the pencil. Pinch this end closed, fold it over and tape it down firmly. This is the nose of your rocket. It must be sealed so that no air can escape.\n\n5. Slide the pencil out of the tube.\n\n6. Cut out three small paper triangles for fins. Tape them around the open end of the tube.\n\n7. Slide the rocket onto the straw. Point it away from people, take a deep breath and blow hard into the straw.\n\n**Why does it work?**\n\nWhen you blow, the air rushes along the straw and into the rocket. The air cannot get out through the sealed nose, so it pushes the rocket forwards and off the straw.\n\n**Try this:** Make a second rocket that is longer or shorter than the first. Which one flies further? Measure each flight with a tape measure to find out.\n\n**Safety tip:** Never point your rocket at anyone's face."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Decorate one side of the paper.",
+        "Roll the paper around the pencil.",
+        "Fold and tape the nose closed.",
+        "Tape on three paper fins."
+      ],
+      "explanation": "Steps 2, 3, 4 and 6 tell you to decorate, roll the tube, seal the nose and then add the fins."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What should you do straight after rolling the paper around the pencil?",
+      "choices": [
+        "Cut out the fins.",
+        "Blow into the straw.",
+        "Tape the edge down.",
+        "Slide the pencil out."
+      ],
+      "answer": 2,
+      "explanation": "Step 3 says to roll the paper, then \"Tape the edge down so it does not unroll.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"It must be [[sealed]] so that no air can escape.\" What does **sealed** mean?",
+      "choices": [
+        "closed up tightly",
+        "coloured in",
+        "cut into a point",
+        "very long"
+      ],
+      "answer": 0,
+      "explanation": "Sealed means closed so that nothing can get in or out. The nose is pinched, folded and taped shut."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What would most likely happen if you forgot to tape the nose closed?",
+      "choices": [
+        "The rocket would fly twice as far.",
+        "The rocket would change colour.",
+        "The straw would break.",
+        "The air would rush straight out and the rocket would not fly far."
+      ],
+      "answer": 3,
+      "explanation": "\"Why does it work?\" explains that the air cannot get out through the sealed nose, so it pushes the rocket. With an open nose, the air would escape."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do you need a pencil that is **a little fatter** than the straw?",
+      "choices": [
+        "so you can draw thicker lines",
+        "so the paper tube is wide enough to slide onto the straw",
+        "so the rocket is heavier",
+        "so the fins are bigger"
+      ],
+      "answer": 1,
+      "explanation": "The tube is rolled around the pencil, so it is the same width as the pencil. In step 7 the rocket must slide onto the straw, so the tube has to be a little wider."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell the reader how to make something",
+        "to tell a story about astronauts",
+        "to describe real rocket engines",
+        "to persuade people to buy rockets"
+      ],
+      "answer": 0,
+      "explanation": "It has a list of things you need and numbered steps. It is a procedure: it tells you how to make a straw rocket."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why are the steps numbered?",
+      "choices": [
+        "to show how many rockets to make",
+        "to show how far the rocket flies",
+        "to count the pieces of tape",
+        "to show the order to do them in"
+      ],
+      "answer": 3,
+      "explanation": "Numbers show which step comes first, second and so on. The steps only work in that order."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the \"Try this\" part for?",
+      "choices": [
+        "to list the things you need",
+        "to warn you about danger",
+        "to give you an extra experiment to do",
+        "to explain why the rocket works"
+      ],
+      "answer": 2,
+      "explanation": "\"Try this\" suggests making a longer or shorter rocket and measuring which one flies further. It is an extra test you can do."
+    }
+  ]
+}

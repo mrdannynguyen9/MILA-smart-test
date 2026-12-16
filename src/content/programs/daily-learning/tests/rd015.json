@@ -1,0 +1,146 @@
+{
+  "id": "rd015",
+  "programId": "daily-learning",
+  "order": 1015,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Seal Takes a Nap on Busy Beach",
+  "blurb": "Read a news report about a surprise visitor at the beach.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Seal Takes a Nap on Busy Beach",
+      "kind": "News report",
+      "body": "**SEAL TAKES A NAP ON BUSY BEACH**\n\nSwimmers at Shelly Bay got a surprise on Sunday morning when a large fur seal hauled itself out of the water and fell asleep in the middle of the beach.\n\nThe seal arrived at about 9 am, just as the beach was filling up with families. It flopped onto the warm sand near the lifesaving flags, rolled onto its back and closed its eyes.\n\nNine-year-old Ruby Chen was building a sandcastle nearby. \"At first I thought it was a big black rock,\" she said. \"Then the rock sneezed!\"\n\nLifeguards quickly set up a rope fence around the seal and asked people to stay well back. Wildlife officers arrived soon after to check that the animal was healthy.\n\n\"This is a young Australian fur seal, and it looks fit and well,\" said wildlife officer Sam Taylor. \"Seals often come out of the water to rest and warm up in the sun. It's perfectly normal. The best thing people can do is leave it alone.\"\n\nMr Taylor said that people should stay at least 30 metres away from a seal on the beach. Dogs should be kept on a lead and even further back. \"Seals look sleepy, but they can move quickly and they may bite if they feel frightened,\" he said.\n\nFor most of the day, the seal snoozed, scratched itself with a flipper and sometimes lifted its head to look around. A small crowd watched from behind the rope, taking photos and whispering.\n\nAt about 5 pm, the seal shuffled back down the sand and slid into the waves. Some of the watchers clapped as it swam away.\n\n\"I hope it comes back next weekend,\" said Ruby. \"I'll make it a sandcastle of its own.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where and when did the seal come onto the beach?",
+      "choices": [
+        "at Shelly Bay on Sunday morning",
+        "at Shelly Bay on Saturday night",
+        "at a swimming pool on Sunday",
+        "at a zoo on Monday morning"
+      ],
+      "answer": 0,
+      "explanation": "The first paragraph says it happened at Shelly Bay \"on Sunday morning\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of the report do?",
+      "choices": [
+        "It tells how the story ends.",
+        "It gives the rules about dogs.",
+        "It tells the main facts of what happened.",
+        "It describes Ruby's sandcastle."
+      ],
+      "answer": 2,
+      "explanation": "News reports start with the main facts: who (a fur seal), what (it fell asleep on the beach), where (Shelly Bay) and when (Sunday morning)."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Ruby think the seal was a rock at first?",
+      "choices": [
+        "It was covered in sand and shells.",
+        "It was big, dark and lying very still.",
+        "It was hiding under the water.",
+        "Her eyes were closed."
+      ],
+      "answer": 1,
+      "explanation": "Ruby said she \"thought it was a big black rock\". A sleeping seal lying still on the sand could look like a rock until it moved."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How far away does Mr Taylor say people should stay from a seal on the beach?",
+      "choices": [
+        "at least 3 metres",
+        "at least 10 metres",
+        "at least 30 metres",
+        "at least 300 metres"
+      ],
+      "answer": 2,
+      "explanation": "The report says \"people should stay at least 30 metres away from a seal on the beach\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the lifeguards set up a rope fence?",
+      "choices": [
+        "to stop the seal swimming away",
+        "to make a place for a sandcastle contest",
+        "to mark where the flags were",
+        "to keep people and the seal safe from each other"
+      ],
+      "answer": 3,
+      "explanation": "Mr Taylor said seals \"may bite if they feel frightened\", and people needed to stay well back. The rope kept everyone at a safe distance."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"At about 5 pm, the seal [[shuffled]] back down the sand...\" What does **shuffled** mean?",
+      "choices": [
+        "moved along slowly and clumsily",
+        "jumped high in the air",
+        "ran very fast",
+        "stood perfectly still"
+      ],
+      "answer": 0,
+      "explanation": "To shuffle is to move slowly without lifting up properly. Seals move awkwardly on land."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The seal fell asleep on the sand.",
+        "Lifeguards set up a rope fence.",
+        "Wildlife officers checked the seal.",
+        "The seal swam away."
+      ],
+      "explanation": "The seal arrived and fell asleep at about 9 am, lifeguards put up the rope, wildlife officers arrived \"soon after\", and at about 5 pm it swam away."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this news report?",
+      "choices": [
+        "to persuade people to buy a pet seal",
+        "to tell readers about something that happened and what to do if they see a seal",
+        "to tell a made-up story about a talking seal",
+        "to explain how to build a sandcastle"
+      ],
+      "answer": 1,
+      "explanation": "It reports a real-life event with facts, times and quotes, and it gives advice about staying away from seals."
+    }
+  ]
+}

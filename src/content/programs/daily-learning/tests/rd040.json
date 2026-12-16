@@ -1,0 +1,151 @@
+{
+  "id": "rd040",
+  "programId": "daily-learning",
+  "order": 1040,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04"
+  ],
+  "title": "Make a Rubber-Band Guitar",
+  "blurb": "Build your own guitar from a tissue box and find out how sounds are made.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make a Rubber-Band Guitar",
+      "kind": "Procedure",
+      "body": "You don't need a music shop to make music. With a few things from around the house, you can build your own guitar and find out how sounds are made.\n\n**You will need**\n\n• an empty tissue box with an open hole in the top\n• 5 rubber bands of different thicknesses\n• 2 pencils\n• a ruler or a long flat stick\n• sticky tape\n• textas or stickers for decorating (if you like)\n\n**What to do**\n\n1. Pull out any plastic around the hole in the tissue box.\n2. Decorate your box with textas or stickers. Do this first, before the rubber bands get in the way.\n3. Stretch the rubber bands around the box the long way, so they go across the hole. Space them out evenly, with the thinnest band on one side and the thickest band on the other.\n4. Slide one pencil under all the bands at one end of the hole. Slide the other pencil under the bands at the other end. The pencils lift the bands up so they can move freely.\n5. Tape the ruler to one end of the box so it sticks out like the neck of a real guitar.\n6. Pluck each band with your finger and listen.\n\n**What is happening?**\n\nWhen you pluck a rubber band, it moves back and forth very quickly. This is called vibrating. The vibrations shake the air, and the air carries the sound to your ears. The box helps to make the sound louder.\n\nListen carefully and you will notice that each band makes a different note. Thick bands vibrate more slowly and make low sounds. Thin bands vibrate faster and make high sounds.\n\n**Try this**\n\nMove the two pencils closer together and pluck the bands again. What happens to the sound? Then find a friend with a homemade shaker and play a song together!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a famous guitar player",
+        "to persuade people to buy a real guitar",
+        "to describe what a music shop sells",
+        "to show the reader how to make a simple guitar"
+      ],
+      "answer": 3,
+      "explanation": "The text lists what you need and gives numbered steps, so it teaches you how to make something."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why should you decorate the box at step 2, before adding the rubber bands?",
+      "choices": [
+        "The rubber bands would get in the way later.",
+        "The textas need time to dry overnight.",
+        "Decorations make the sound louder.",
+        "The pencils cover the stickers."
+      ],
+      "answer": 0,
+      "explanation": "Step 2 says \"Do this first, before the rubber bands get in the way.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **What is happening?** for?",
+      "choices": [
+        "It lists the things you need.",
+        "It explains the science of how the guitar makes sounds.",
+        "It tells you the first step.",
+        "It gives the answer to the Try this question."
+      ],
+      "answer": 1,
+      "explanation": "This section explains vibrating and why thick and thin bands make different sounds."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Pull out the plastic around the hole.",
+        "Decorate the box.",
+        "Stretch the rubber bands around the box.",
+        "Slide the pencils under the bands.",
+        "Pluck each band and listen."
+      ],
+      "explanation": "These are steps 1, 2, 3, 4 and 6 of the instructions."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does [[vibrating]] mean in this text?",
+      "choices": [
+        "stretching a long way",
+        "breaking into pieces",
+        "moving back and forth very quickly",
+        "staying perfectly still"
+      ],
+      "answer": 2,
+      "explanation": "The text says a plucked band \"moves back and forth very quickly. This is called vibrating.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do the pencils need to lift the rubber bands up?",
+      "choices": [
+        "so the box does not fall over",
+        "so you can write on the bands",
+        "so the bands stay cold",
+        "so the bands can vibrate without rubbing on the box"
+      ],
+      "answer": 3,
+      "explanation": "Step 4 says the pencils lift the bands \"so they can move freely\". A band pressed against the box could not vibrate properly."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** sentences about the sounds are true, according to the text?",
+      "choices": [
+        "Thick bands make low sounds.",
+        "Thin bands make high sounds.",
+        "The box makes the sound quieter.",
+        "All the bands make the same note.",
+        "Thin bands make low sounds."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The text says \"Thick bands vibrate more slowly and make low sounds. Thin bands vibrate faster and make high sounds.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mia plucks one band on her guitar and it makes the highest sound of all. Which band is it most likely to be?",
+      "choices": [
+        "the thinnest band",
+        "the thickest band",
+        "a band that is not stretched at all",
+        "the band that is taped to the ruler"
+      ],
+      "answer": 0,
+      "explanation": "Thin bands vibrate faster and make high sounds, so the highest sound most likely comes from the thinnest band."
+    }
+  ]
+}

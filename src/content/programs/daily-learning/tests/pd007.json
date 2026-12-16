@@ -1,0 +1,42 @@
+{
+  "id": "pd007",
+  "programId": "daily-learning",
+  "order": 2007,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Shells and Fruit",
+  "blurb": "Your doubles and near doubles will help today.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Twins Ana and Leo have the same number of shells. Together they have 16. Then Mum gives Leo 1 more shell. How many shells does Leo have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "hint": "Which double makes 16?",
+      "explanation": "1. The same number twice makes 16, and 8 + 8 = 16. So each twin had **8**.\n2. Leo gets 1 more: 8 + 1 = **9**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A fruit bowl has 15 apples and oranges. There is 1 more apple than oranges. How many **apples** are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "hint": "Think of a near double: which two numbers next to each other add to 15?",
+      "explanation": "1. 1 more apple than oranges means the numbers are next to each other.\n2. 7 + 8 = 15 (a near double of 7 + 7).\n3. There are more apples, so there are **8** apples and 7 oranges."
+    }
+  ]
+}

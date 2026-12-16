@@ -1,0 +1,148 @@
+{
+  "id": "sp005",
+  "programId": "daily-learning",
+  "order": 3005,
+  "section": "spelling",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY05"
+  ],
+  "title": "ar, or, er, ir, ur",
+  "blurb": "Letters with r after them make new sounds: ar, or, er, ir and ur.",
+  "timeLimitMin": 10,
+  "lesson": [
+    {
+      "title": "Bossy r",
+      "body": "When **r** comes after a vowel, it changes the sound.\n\n- **ar** says \"ah\" (f**ar**m)\n- **or** says \"aw\" (sh**or**t)\n- **er**, **ir** and **ur** all make the same sound (h**er**, b**ir**d, h**ur**t)",
+      "image": "<svg viewBox='0 0 400 196' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#5B8DEF' stroke-width='2'/><rect x='10' y='10' width='120' height='36' rx='10' fill='#5B8DEF'/><text x='70.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>ar</text><text x='70.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>garden</text><text x='70.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>start</text><text x='70.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>farm</text><rect x='140' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#3DB36B' stroke-width='2'/><rect x='140' y='10' width='120' height='36' rx='10' fill='#3DB36B'/><text x='200.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>or</text><text x='200.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>short</text><text x='200.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>corner</text><text x='200.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>sport</text><rect x='270' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#F0A030' stroke-width='2'/><rect x='270' y='10' width='120' height='36' rx='10' fill='#F0A030'/><text x='330.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>er ir ur</text><text x='330.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>her</text><text x='330.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>bird</text><text x='330.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>first</text><text x='330.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44'>hurt</text></svg>"
+    },
+    {
+      "title": "er, ir or ur?",
+      "body": "**er**, **ir** and **ur** sound the same, so you have to learn which word uses which.\n\nMake a picture in your head: a **bird** with a **first** prize, or **her** hand that **hurt**.\n\nSay the word, then Look, Say, Cover, Write and Check."
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "garden",
+      "sentence": "We planted carrots in the garden.",
+      "answer": [
+        "garden"
+      ],
+      "explanation": "Garden starts with g + **ar**: gar-den."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "start",
+      "sentence": "The race will start when the whistle blows.",
+      "answer": [
+        "start"
+      ],
+      "explanation": "Start has **ar** in the middle: st-ar-t."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "farm",
+      "sentence": "We saw cows and sheep on the farm.",
+      "answer": [
+        "farm"
+      ],
+      "explanation": "Farm has **ar**: f-ar-m."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "short",
+      "sentence": "My little sister has short hair.",
+      "answer": [
+        "short"
+      ],
+      "explanation": "Short has **or**: sh-or-t."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "corner",
+      "sentence": "The shop is on the corner of our street.",
+      "answer": [
+        "corner"
+      ],
+      "explanation": "Corner starts with c + **or**, and ends with **er**: cor-ner."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "sport",
+      "sentence": "My favourite sport is soccer.",
+      "answer": [
+        "sport"
+      ],
+      "explanation": "Sport has **or**: sp-or-t."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "her",
+      "sentence": "Mia lost her hat at the park.",
+      "answer": [
+        "her"
+      ],
+      "explanation": "Her is h + **er**."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "bird",
+      "sentence": "A bird built a nest in our tree.",
+      "answer": [
+        "bird"
+      ],
+      "explanation": "Bird has **ir**: b-ir-d."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "first",
+      "sentence": "Sam came first in the running race.",
+      "answer": [
+        "first"
+      ],
+      "explanation": "First has **ir**: f-ir-st."
+    },
+    {
+      "id": "q10",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "hurt",
+      "sentence": "I hurt my knee when I fell over.",
+      "answer": [
+        "hurt"
+      ],
+      "explanation": "Hurt has **ur**: h-ur-t."
+    }
+  ]
+}

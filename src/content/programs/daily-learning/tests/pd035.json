@@ -1,0 +1,49 @@
+{
+  "id": "pd035",
+  "programId": "daily-learning",
+  "order": 2035,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "How Long?",
+  "blurb": "Work out start and finish times.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A movie **finished at 5:10**. It went for **1 hour 30 minutes**. What time did it start?",
+      "choices": [
+        "3:40",
+        "4:40",
+        "3:10",
+        "6:40"
+      ],
+      "answer": 0,
+      "hint": "Work backwards: go back 1 hour first, then back 30 more minutes.",
+      "explanation": "1. Go back 1 hour from 5:10: **4:10**.\n2. Go back 30 more minutes from 4:10: **3:40**.\n3. The movie started at **3:40**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Jai's swimming lesson starts at **4:15** and lasts **30 minutes**. Then he has a shower for **10 minutes** and walks home in **25 minutes**. What time does he get home?",
+      "choices": [
+        "5:10",
+        "5:30",
+        "5:20",
+        "5:05"
+      ],
+      "answer": 2,
+      "hint": "Take it one step at a time. When does the lesson end?",
+      "explanation": "1. The lesson ends at 4:15 + 30 minutes = **4:45**.\n2. The shower ends at 4:45 + 10 minutes = **4:55**.\n3. The walk: 4:55 + 5 minutes = 5:00, then 20 more minutes = **5:20**."
+    }
+  ]
+}

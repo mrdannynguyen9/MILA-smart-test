@@ -1,0 +1,46 @@
+{
+  "id": "pd034",
+  "programId": "daily-learning",
+  "order": 2034,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Minutes and Seconds",
+  "blurb": "Change between seconds, minutes and hours.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Lily practises piano for **20 minutes** every day for **one week**. How long does she practise altogether?",
+      "choices": [
+        "2 hours",
+        "1 hour 40 minutes",
+        "1 hour 20 minutes",
+        "2 hours 20 minutes"
+      ],
+      "answer": 3,
+      "hint": "How many days are in a week? How many minutes make an hour?",
+      "explanation": "1. A week has 7 days: 7 × 20 minutes = **140 minutes**.\n2. 60 minutes = 1 hour, so 140 = 60 + 60 + 20.\n3. That is **2 hours 20 minutes**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A leaky tap drips once every **5 seconds**. How many times does it drip in **2 minutes**?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "hint": "How many seconds are in one minute? How many drips is that?",
+      "explanation": "1. 1 minute = 60 seconds.\n2. Count by 5s to 60: that is 12 fives, so **12 drips** each minute.\n3. In 2 minutes: 12 + 12 = **24 drips**."
+    }
+  ]
+}

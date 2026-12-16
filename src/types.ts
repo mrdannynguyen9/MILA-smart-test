@@ -93,6 +93,8 @@ interface QuestionBase {
   passageId?: string
   /** Short kid-friendly explanation shown in the review. */
   explanation: string
+  /** Problem of the Day: a nudge shown when the child taps 💡 Hint (the explanation is the worked answer). */
+  hint?: RichText
 }
 
 /** Pick one. `answer` is the index into choices. */
@@ -360,6 +362,13 @@ export interface LearningRecord {
   sprint?: number
   level?: number
   byOp?: Record<string, { right: number; total: number }>
+  /** Spelling: which list, which session (0 learn, 1–3 practise), and each word tried. */
+  list?: string
+  step?: number
+  words?: { word: string; given: string; correct: boolean }[]
+  /** Problem of the Day: problems where the hint was used, and wrong tries. */
+  hints?: string[]
+  tries?: Record<string, number>
   /** Quick Write: the prompt (and the weekly sentence skill). */
   prompt?: string
   skillTip?: string

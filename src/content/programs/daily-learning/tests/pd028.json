@@ -1,0 +1,43 @@
+{
+  "id": "pd028",
+  "programId": "daily-learning",
+  "order": 2028,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Party Time",
+  "blurb": "Times and sharing at a party and a marble swap.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mrs Lee wants **5 cupcakes** for each of the **8 children** at a party. Cupcakes come in boxes of **10**. How many boxes does she need to buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "How many cupcakes does she need altogether?",
+      "explanation": "1. 8 children × 5 cupcakes = **40 cupcakes**.\n2. Boxes of 10: 10, 20, 30, 40. That is 4 boxes.\n3. She buys **4 boxes**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tom and Priya share **30 marbles**. Tom gets **twice as many** as Priya. How many marbles does **Tom** get?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "hint": "Guess Priya's marbles, double it for Tom, and check if they add up to 30.",
+      "explanation": "1. Try Priya 8: Tom gets 16. 8 + 16 = 24. Too few.\n2. Try Priya 10: Tom gets 20. 10 + 20 = 30. ✓\n3. Tom gets **20 marbles**."
+    }
+  ]
+}

@@ -250,3 +250,22 @@ f10.vcaa.vic.edu.au), `"timeLimitMin": 25`, a `lesson` of 1–3 slides (same for
 **24 questions**, easy → harder, all with a `y3.*` skill key from the program. The checker enforces these.
 The term-by-term sequence (which skill on which day) is in `docs/DAILY-LEARNING-PLAN.md`; keep numbering on
 from the last block. The parent banner warns 3 weeks before the written days run out.
+
+## Daily Learning: Reading, Problem of the Day, Spelling
+
+Same program (`daily-learning`), each activity its own sequence, one a day (see `sectionToday` /
+`spellingToday` in `src/logic/schedule.ts`). `order` ranges keep them apart: skills 1+, reading 1001+,
+problems 2001+, spelling 3001+. All have `yearLevel` and Victorian Curriculum 2.0 `curriculum` codes.
+
+- **Reading** `rdNNN.json` (`section: reading`): 1 passage (250–400 words, text type rotating story →
+  information → poem/letter/diary → persuasive → instructions/biography/news) + 8 questions with `passageId`,
+  15 minutes, played in the normal question player (text beside questions), review after. Texts are written for
+  SmartTest — reading happens in the app, no outside books.
+- **Problem of the Day** `pdNNN.json` (`section: problem`): exactly 2 `mc`/`input` problems, each with a `hint`
+  (a nudge) and the worked answer as `explanation` (numbered steps). Day N uses only maths from Skill of the
+  Day 1…N. Played in its own screen: 💡 hint, a second try if wrong, then the worked answer.
+- **Spelling** `spNNN.json` (`section: spelling`): a lesson on the pattern + exactly 10 `spell` questions.
+  One list = 5 sessions: learn (Look, Say, Cover, Write, Check), practise ×3 (5 words, mistakes first), quiz
+  (the list itself in the normal player). Don't put the target word in a prompt.
+
+The checker enforces these shapes; the parent banner warns when any of them is about to run out.

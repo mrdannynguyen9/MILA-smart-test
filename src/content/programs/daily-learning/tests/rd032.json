@@ -1,0 +1,151 @@
+{
+  "id": "rd032",
+  "programId": "daily-learning",
+  "order": 1032,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Clouds: Water in the Sky",
+  "blurb": "Discover how clouds are made and how to tell different clouds apart.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Clouds: Water in the Sky",
+      "kind": "Information",
+      "body": "Look up on almost any day and you will see clouds drifting across the sky. Some look like puffs of cotton wool, and some look like wispy feathers. But what are clouds made of, and how do they get up there?\n\n**How a cloud forms**\n\nThe air around us holds water that we cannot see, called water vapour. When the sun warms the ground, warm air rises into the sky, taking the water vapour with it. High up, the air is much colder. The cold turns the water vapour back into tiny drops of water. Each drop forms around a speck of dust, smoke or sea salt floating in the air. Billions of these tiny drops crowd together, and a cloud is born.\n\n**Three kinds of clouds**\n\nCumulus clouds are white and puffy, with flat bottoms. They often float by on sunny days. But if they keep growing taller and darker, a thunderstorm may be on the way.\n\nStratus clouds are flat grey sheets that can cover the whole sky like a blanket. They often bring dull days and light drizzle.\n\nCirrus clouds are thin and wispy, and they float very high up. It is so cold up there that they are made of tiny pieces of ice.\n\n**From cloud to rain**\n\nInside a cloud, the tiny drops bump into each other and join together. Slowly they grow bigger and heavier. When they become too heavy to float, they fall to the ground as rain. If the air is cold enough, they may fall as snow instead.\n\n**Clouds on the ground**\n\nHave you ever walked through fog on a cold morning? Then you have walked through a cloud! Fog is simply a cloud that has formed close to the ground."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does each tiny drop of water in a cloud form around?",
+      "choices": [
+        "a piece of hail",
+        "a big raindrop",
+        "a speck of dust, smoke or sea salt",
+        "a puff of cotton wool"
+      ],
+      "answer": 2,
+      "explanation": "The section \"How a cloud forms\" says \"Each drop forms around a speck of dust, smoke or sea salt\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Cirrus clouds are thin and [[wispy]]. What does **wispy** mean?",
+      "choices": [
+        "dark and heavy",
+        "made of fine, light strands",
+        "round and puffy",
+        "wet and dripping"
+      ],
+      "answer": 1,
+      "explanation": "At the start, the author says some clouds \"look like wispy feathers\". Wispy things are thin and light, like strands of hair."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** sentences about stratus clouds are true?",
+      "choices": [
+        "They are made of tiny pieces of ice.",
+        "They float very high up.",
+        "They are white and puffy.",
+        "They can bring light drizzle.",
+        "They are flat grey sheets."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "The text says stratus clouds are \"flat grey sheets\" that \"often bring dull days and light drizzle\". The other sentences describe cirrus and cumulus clouds."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would help you find out how rain falls from a cloud?",
+      "choices": [
+        "How a cloud forms",
+        "Three kinds of clouds",
+        "Clouds on the ground",
+        "From cloud to rain"
+      ],
+      "answer": 3,
+      "explanation": "That section explains how drops join together and fall as rain."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "You see cumulus clouds growing taller and darker. What might happen next?",
+      "choices": [
+        "A thunderstorm might come.",
+        "Fog will form.",
+        "The sky will clear.",
+        "Cirrus clouds will appear."
+      ],
+      "answer": 0,
+      "explanation": "The text says if cumulus clouds \"keep growing taller and darker, a thunderstorm may be on the way\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why are cirrus clouds made of ice instead of water drops?",
+      "choices": [
+        "They form over the sea.",
+        "They are very thick.",
+        "They are so high up that it is very cold.",
+        "They form close to the ground."
+      ],
+      "answer": 2,
+      "explanation": "The text says cirrus clouds float very high and \"It is so cold up there that they are made of tiny pieces of ice.\""
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these in the order they happen.",
+      "items": [
+        "Warm air rises, taking water vapour with it.",
+        "High up, the cold turns the water vapour into tiny drops.",
+        "Billions of tiny drops crowd together and make a cloud.",
+        "The drops bump into each other and grow heavier.",
+        "The drops fall as rain."
+      ],
+      "explanation": "The text explains how a cloud forms first (warm air rises, the cold makes tiny drops, the drops crowd together), then how the drops join together and fall as rain."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author ask 'Have you ever walked through fog on a cold morning?'",
+      "choices": [
+        "to find out how many readers like fog",
+        "to link the topic to something readers may have done",
+        "to warn readers not to go out in fog",
+        "to start a story about a foggy day"
+      ],
+      "answer": 1,
+      "explanation": "The question makes readers think of their own foggy mornings, then surprises them: they have walked through a cloud!"
+    }
+  ]
+}

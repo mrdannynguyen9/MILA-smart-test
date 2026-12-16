@@ -1,0 +1,43 @@
+{
+  "id": "pd027",
+  "programId": "daily-learning",
+  "order": 2027,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Eggs and Buses",
+  "blurb": "Multiply bigger numbers to solve two puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Farmer Aisha fills **4 cartons** with eggs. Each carton holds **12 eggs**. She also has **7 eggs** that didn't fit. How many eggs did she collect?",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "hint": "How many eggs are in the full cartons?",
+      "explanation": "1. 4 × 12: split 12 into 10 and 2. 4 × 10 = 40 and 4 × 2 = 8, so **48 eggs**.\n2. Add the extra eggs: 48 + 7 = 55.\n3. She collected **55 eggs**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Two buses take Year 3 to the zoo. Each bus has **13 rows** of seats with **4 seats** in each row. **97 people** get on the buses. How many seats are **empty**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "hint": "Find the number of seats on one bus first.",
+      "explanation": "1. One bus: 13 × 4. 10 × 4 = 40 and 3 × 4 = 12, so **52 seats**.\n2. Two buses: 52 + 52 = **104 seats**.\n3. Empty seats: 104 − 97 = **7**."
+    }
+  ]
+}

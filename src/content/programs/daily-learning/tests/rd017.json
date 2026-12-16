@@ -1,0 +1,149 @@
+{
+  "id": "rd017",
+  "programId": "daily-learning",
+  "order": 1017,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Kookaburras",
+  "blurb": "Find out why kookaburras laugh and how they live.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Kookaburras: The Laughing Birds",
+      "kind": "Information",
+      "body": "Koo-koo-koo-kaa-kaa-kaa! If you have ever heard something like loud laughter coming from the trees early in the morning, you have probably heard a kookaburra.\n\n**What do kookaburras look like?**\n\nThe laughing kookaburra is about 40 centimetres long from its beak to the tip of its tail. It has a big head, a long, strong beak and brown and cream feathers, with a dark stripe through each eye. It is the largest kind of kingfisher in the world.\n\n**Where do they live?**\n\nLaughing kookaburras live in eastern Australia, and people have also taken them to Tasmania and the south-west of Western Australia. They like open forests, parks and backyards with tall trees. In northern Australia there is another kind, the blue-winged kookaburra.\n\n**Why do they laugh?**\n\nKookaburras do not laugh because something is funny. Their call tells other kookaburras, \"This is our territory. Keep out!\" Often the whole family laughs together, especially at dawn and dusk.\n\n**What do they eat?**\n\nEven though they are kingfishers, kookaburras do not eat much fish. They eat insects, worms, lizards, frogs, mice and even snakes. A kookaburra sits very still on a branch, watching the ground below. When it spots something moving, it swoops down and grabs it with its strong beak. It may bash bigger prey against a branch before swallowing it whole.\n\n**Family life**\n\nKookaburras live in family groups. They nest in tree hollows, or in holes they dig into termite nests in trees. Young kookaburras often stay with their parents for a few years and help to feed and guard the new chicks.\n\n**A word of warning**\n\nSome kookaburras become so tame that they swoop down and snatch sausages from barbecue plates! But it is best not to feed them, because the food we eat is not good for them."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why do kookaburras laugh?",
+      "choices": [
+        "because something funny happened",
+        "to call their food",
+        "to tell other kookaburras to keep out of their area",
+        "because they are hungry"
+      ],
+      "answer": 2,
+      "explanation": "Under \"Why do they laugh?\", the text says their call means \"This is our territory. Keep out!\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"This is our [[territory]].\" What is a **territory**?",
+      "choices": [
+        "a kind of nest",
+        "an area an animal treats as its own",
+        "a loud song",
+        "a group of chicks"
+      ],
+      "answer": 1,
+      "explanation": "A territory is an area an animal claims and defends. The kookaburras are telling others to \"Keep out!\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does a kookaburra sit very still on a branch while it hunts?",
+      "choices": [
+        "so the animals below do not notice it",
+        "because it is asleep",
+        "because its legs are tired",
+        "so it can laugh more loudly"
+      ],
+      "answer": 0,
+      "explanation": "It watches the ground and swoops when \"it spots something moving\". Staying still means its prey does not see it coming."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **flies quickly down through the air**.",
+      "sentence": "When it spots something moving, it swoops down and grabs it with its strong beak.",
+      "answer": [
+        6
+      ],
+      "explanation": "To swoop is to fly down fast. The kookaburra swoops from the branch to grab its food."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these do kookaburras eat? Choose **three**.",
+      "choices": [
+        "lizards",
+        "grass seeds",
+        "worms",
+        "snakes",
+        "fruit"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Under \"What do they eat?\", the text lists insects, worms, lizards, frogs, mice and even snakes. Seeds and fruit are not in the list."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would help you find out **where kookaburras nest**?",
+      "choices": [
+        "What do they eat?",
+        "Why do they laugh?",
+        "Where do they live?",
+        "Family life"
+      ],
+      "answer": 3,
+      "explanation": "The part headed \"Family life\" says they nest in tree hollows or in termite nests in trees."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the text begin with \"Koo-koo-koo-kaa-kaa-kaa!\"?",
+      "choices": [
+        "to teach the reader to count",
+        "to catch the reader's interest with the sound of the bird",
+        "to show that the author is laughing",
+        "to list the bird's names"
+      ],
+      "answer": 1,
+      "explanation": "Starting with the bird's call grabs the reader's attention and helps them hear what a kookaburra sounds like."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why might it surprise people that kookaburras do not eat much fish?",
+      "choices": [
+        "They live next to the sea.",
+        "They have no beak.",
+        "They belong to the kingfisher family.",
+        "They only eat at night."
+      ],
+      "answer": 2,
+      "explanation": "The text says \"Even though they are kingfishers, kookaburras do not eat much fish.\" People might expect a kingfisher to eat fish."
+    }
+  ]
+}

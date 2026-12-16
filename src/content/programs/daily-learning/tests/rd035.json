@@ -1,0 +1,147 @@
+{
+  "id": "rd035",
+  "programId": "daily-learning",
+  "order": 1035,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Giant Lamington Feeds a Whole Town",
+  "blurb": "Read a news report about a very big cake for a very big birthday.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Giant Lamington Feeds a Whole Town",
+      "kind": "News report",
+      "body": "Bellbird Creek celebrated its 150th birthday on Saturday with a giant lamington, baked by the town's bakery and shared with more than 1000 people in the main street.\n\nThe enormous cake was three metres long and two metres wide. It took baker Sione Taufa and his team of six helpers three days to make it.\n\n\"We baked forty trays of sponge cake and joined them together like a jigsaw puzzle,\" Mr Taufa said. \"Then we poured on sixty litres of chocolate icing and threw on coconut by the bucketful. My arms are still sore!\"\n\nA lamington is a square of sponge cake coated in chocolate icing and rolled in coconut. Mr Taufa said it was the perfect cake for the celebration because \"it's a true Aussie favourite, just like our town\".\n\nTwelve volunteers from the local footy club carried the lamington out of the bakery on a long wooden table. The crowd cheered and clapped as it was set down in front of the town hall.\n\nMayor Grace Okafor cut the first piece at 11 o'clock. \"Bellbird Creek started as a tiny village with one shop and a post office,\" she told the crowd. \"Today we have two schools, a hospital and the best bakery in the state.\"\n\nEight-year-old Ava said her piece was \"the most chocolatey cake I've ever eaten\". Her little brother, aged five, had coconut all over his face.\n\nEvery piece was gone by lunchtime. People paid a gold coin for each slice, and the money raised will go towards a new playground in the town park.\n\nBakery staff say they will not be making another giant lamington any time soon. \"Next birthday,\" laughed Mr Taufa, \"we're making cupcakes.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did Bellbird Creek make a giant lamington?",
+      "choices": [
+        "to celebrate the town's 150th birthday",
+        "to raise money for the footy club",
+        "to celebrate the baker's birthday",
+        "to win a baking competition"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence says the town \"celebrated its 150th birthday on Saturday with a giant lamington\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of this news report tell the reader?",
+      "choices": [
+        "how the story ends",
+        "the reporter's favourite cake",
+        "what happened, where, when and who was involved",
+        "the recipe for lamingtons"
+      ],
+      "answer": 2,
+      "explanation": "News reports start with the main facts: a giant lamington (what), Bellbird Creek (where), on Saturday (when) and the bakery and townspeople (who)."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The [[enormous]] cake was three metres long. What does **enormous** mean?",
+      "choices": [
+        "very tasty",
+        "very old",
+        "very sticky",
+        "very, very big"
+      ],
+      "answer": 3,
+      "explanation": "A cake three metres long and two metres wide is huge. Enormous means very, very big."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who carried the lamington out of the bakery?",
+      "choices": [
+        "the mayor and the baker",
+        "twelve volunteers from the local footy club",
+        "six bakery helpers",
+        "children from the two schools"
+      ],
+      "answer": 1,
+      "explanation": "The report says \"Twelve volunteers from the local footy club carried the lamington out of the bakery\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mr Taufa say 'My arms are still sore!'?",
+      "choices": [
+        "Making the giant cake was hard physical work.",
+        "He hurt himself carrying the table.",
+        "He clapped too hard at the party.",
+        "He played footy on the weekend."
+      ],
+      "answer": 0,
+      "explanation": "He had just described baking forty trays, pouring sixty litres of icing and throwing coconut \"by the bucketful\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include the words of people who were there, like Ava?",
+      "choices": [
+        "to prove the cake was three metres long",
+        "to give the recipe for the cake",
+        "to show how people felt about the event",
+        "to tell readers what to do next"
+      ],
+      "answer": 2,
+      "explanation": "Quotes such as \"the most chocolatey cake I've ever eaten\" let readers hear how people enjoyed the day."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The bakers baked forty trays of sponge cake.",
+        "The bakers poured on the chocolate icing.",
+        "Volunteers carried the lamington to the town hall.",
+        "The mayor cut the first piece.",
+        "Every piece was gone."
+      ],
+      "explanation": "The cake was baked and iced first, then carried out, then cut by the mayor at 11 o'clock, and it was all eaten by lunchtime."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Mr Taufa joke that they will make cupcakes next time?",
+      "choices": [
+        "Nobody liked the lamington.",
+        "Cupcakes are an Aussie favourite.",
+        "The town will be smaller next time.",
+        "The giant lamington was a huge amount of work."
+      ],
+      "answer": 3,
+      "explanation": "It took seven people three days and left his arms sore. Cupcakes would be much easier to make."
+    }
+  ]
+}

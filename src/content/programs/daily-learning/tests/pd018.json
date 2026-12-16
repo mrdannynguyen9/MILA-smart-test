@@ -1,0 +1,46 @@
+{
+  "id": "pd018",
+  "programId": "daily-learning",
+  "order": 2018,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Good Guess?",
+  "blurb": "Estimate to spot answers that make sense.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four children worked out 396 + 418. Only one answer is reasonable. Whose is it?",
+      "choices": [
+        "Ben: 614",
+        "Cara: 1014",
+        "Dan: 814",
+        "Eve: 414"
+      ],
+      "answer": 2,
+      "hint": "Round both numbers to the nearest hundred. About how big should the answer be?",
+      "explanation": "1. 396 is about 400 and 418 is about 400.\n2. 400 + 400 = 800, so the answer should be close to 800.\n3. 614 and 414 are too small and 1014 is too big. **Dan's** 814 is the only one close to 800 (and 396 + 418 = 814)."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Liam estimated 487 + 326 by rounding each number to the nearest **100**. Mia estimated it by rounding each number to the nearest **10**. How far apart are their two estimates?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "hint": "Work out Liam's estimate and Mia's estimate separately. Then find the difference.",
+      "explanation": "1. Liam: 500 + 300 = **800**.\n2. Mia: 490 + 330 = **820**.\n3. 820 − 800 = **20**."
+    }
+  ]
+}

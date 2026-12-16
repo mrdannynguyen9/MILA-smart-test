@@ -1,0 +1,151 @@
+{
+  "id": "rd037",
+  "programId": "daily-learning",
+  "order": 1037,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Vikings: Sailors of the North",
+  "blurb": "Find out who the Vikings really were, and whether they wore horned helmets.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Vikings: Sailors of the North",
+      "kind": "Information",
+      "body": "About 1200 years ago, people from the cold northern lands that are now Norway, Sweden and Denmark set out across the sea in wooden ships. We call these people the Vikings.\n\n**Farmers and traders**\n\nMany people think of Vikings as fierce raiders, and some of them were. Vikings did attack towns and steal treasure. But most Vikings spent their days farming, fishing, building and making things. They grew crops, kept animals and made beautiful jewellery from silver. They were also great traders. They swapped furs and walrus tusks for silver, silk and spices from faraway lands.\n\n**Amazing longships**\n\nThe Vikings were brilliant boat builders. Their longships were long and narrow, with a big square sail and rows of oars. Because the ships did not sit deep in the water, they could sail up shallow rivers and pull right up onto beaches. The front and back of a longship were the same shape, so the crew could row either way without turning the ship around.\n\n**Finding the way**\n\nThe Vikings did not have maps like ours. They found their way by watching the sun and the stars, and by looking out for birds and land. Even so, they sailed a very long way. A Viking explorer named Leif Erikson reached North America about 1000 years ago, almost 500 years before Christopher Columbus.\n\n**What about the horns?**\n\nIn cartoons and costumes, Vikings often wear helmets with horns. But there is no proof that real Vikings ever did. The few Viking helmets that have been found are simple, rounded caps. Horns would have been heavy and awkward in a fight. The idea of horned helmets came from artists and costume makers hundreds of years after the Vikings lived.\n\n**Viking words**\n\nSome English words come from the Vikings' language, such as \"sky\", \"egg\" and \"knife\". So the next time you eat a boiled egg, you can thank the Vikings for the word!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where did the Vikings come from?",
+      "choices": [
+        "the lands that are now England and France",
+        "the lands that are now Norway, Sweden and Denmark",
+        "North America",
+        "faraway lands with silk and spices"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says they came from \"the cold northern lands that are now Norway, Sweden and Denmark\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What is the main idea of the section **Farmers and traders**?",
+      "choices": [
+        "All Vikings were fierce raiders.",
+        "Vikings only ate fish.",
+        "Vikings did not like silver.",
+        "Most Vikings were not raiders; they farmed, made things and traded."
+      ],
+      "answer": 3,
+      "explanation": "The section says \"some\" were raiders, \"But most Vikings spent their days farming, fishing, building and making things.\""
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** facts about longships are in the text?",
+      "choices": [
+        "The front and back were the same shape.",
+        "They could sail up shallow rivers.",
+        "They were made of iron.",
+        "They were short and wide.",
+        "They had no sails."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The section \"Amazing longships\" says they \"could sail up shallow rivers\" and \"The front and back of a longship were the same shape\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was it useful that longships could pull right up onto beaches?",
+      "choices": [
+        "The ships could be used as houses.",
+        "The Vikings could go fishing from the sand.",
+        "The Vikings could land in many places, even where there was no harbour.",
+        "The ships would not need sails."
+      ],
+      "answer": 2,
+      "explanation": "A ship that can land on a beach does not need a deep harbour, so the Vikings could come ashore almost anywhere."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Horns would have been heavy and [[awkward]] in a fight. What does **awkward** mean?",
+      "choices": [
+        "clumsy and hard to manage",
+        "sharp and dangerous",
+        "shiny and bright",
+        "useful and helpful"
+      ],
+      "answer": 0,
+      "explanation": "Horns would get in the way and be hard to move around with, so they would be awkward."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who reached North America about 1000 years ago?",
+      "choices": [
+        "Christopher Columbus",
+        "Leif Erikson",
+        "a Viking king",
+        "a costume maker"
+      ],
+      "answer": 1,
+      "explanation": "The section \"Finding the way\" says \"A Viking explorer named Leif Erikson reached North America about 1000 years ago\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which section would tell you whether Vikings really wore horned helmets?",
+      "choices": [
+        "Farmers and traders",
+        "Amazing longships",
+        "Finding the way",
+        "What about the horns?"
+      ],
+      "answer": 3,
+      "explanation": "That section explains that there is no proof that Vikings wore horns."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author include the section about horned helmets?",
+      "choices": [
+        "to explain how to make a Viking costume",
+        "to show that Vikings loved animals",
+        "to correct a wrong idea that many people have about Vikings",
+        "to persuade readers to wear helmets"
+      ],
+      "answer": 2,
+      "explanation": "Many people picture Vikings with horns, but the author explains this idea was made up long after the Vikings lived."
+    }
+  ]
+}

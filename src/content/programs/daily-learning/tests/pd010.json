@@ -1,0 +1,43 @@
+{
+  "id": "pd010",
+  "programId": "daily-learning",
+  "order": 2010,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Count Down",
+  "blurb": "Take away in your head to finish the puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ruby's book has 85 pages. She read 23 pages on Monday and 31 pages on Tuesday. How many pages does she have **left** to read?",
+      "inputMode": "numeric",
+      "answer": [
+        "31"
+      ],
+      "hint": "Take away Monday's pages first, then Tuesday's.",
+      "explanation": "1. After Monday: 85 − 23 = **62**.\n2. After Tuesday: 62 − 31 = **31** pages left."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Here is a counting-back pattern:\n\n97, 85, 73, 61, …\n\nWhat is the first number in the pattern that is **less than 20**?",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "hint": "How much does the pattern go down each time?",
+      "explanation": "1. Each number is 12 less than the one before (97 − 12 = 85).\n2. Keep going: 61, 49, 37, 25, **13**.\n3. 13 is the first number below 20."
+    }
+  ]
+}

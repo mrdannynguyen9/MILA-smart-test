@@ -1,0 +1,152 @@
+{
+  "id": "rd014",
+  "programId": "daily-learning",
+  "order": 1014,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Screens Off at Dinner",
+  "blurb": "Read why one writer thinks the dinner table should be screen-free.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Screens Off at Dinner",
+      "kind": "Persuasive text",
+      "body": "When was the last time your whole family sat down to dinner without a single screen? In many homes, phones buzz on the table, tablets lean against the salt shaker and the TV chatters in the background. I believe every family should have one simple rule: screens off at dinner.\n\nThe first reason is that dinner is the best time to talk. Families are busy. Grown-ups work, children go to school and sport, and some days we hardly see each other. Dinner might be the only time everyone is in one place. If we are all staring at screens, we miss our chance to share funny stories, talk about our day and help each other with problems.\n\nThe second reason is that we eat better without screens. When we watch a show while we eat, we often gobble our food without even tasting it. We may not notice when we are full. When we put screens away, we can enjoy the flavours of the meal that someone worked hard to cook.\n\nThird, it is good manners. Imagine you are telling your family about the goal you scored, and everyone is looking at their phones. You would feel as if nobody cared. Looking at each other while we talk shows that we are listening.\n\nSome people say they need to check their messages. But almost any message can wait for half an hour. Others say a quiet dinner would be boring. It doesn't have to be! Families can play word games, ask each other silly questions or plan the weekend.\n\nHere is an easy way to start. Put a basket near the table. Before dinner, everyone, grown-ups too, drops their phone or tablet in the basket. Then turn off the TV and pass the vegies.\n\nTry it for one week. I think you will be surprised by how much you have to say to each other."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want families to do?",
+      "choices": [
+        "watch TV together every night",
+        "buy a new tablet",
+        "eat dinner in different rooms",
+        "turn off screens during dinner"
+      ],
+      "answer": 3,
+      "explanation": "The first paragraph ends, \"I believe every family should have one simple rule: screens off at dinner.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin with a question: \"When was the last time your whole family sat down to dinner without a single screen?\"",
+      "choices": [
+        "to make readers stop and think about their own family",
+        "because the writer does not know the answer",
+        "to start a quiz",
+        "to ask for a dinner invitation"
+      ],
+      "answer": 0,
+      "explanation": "A question at the start makes readers think about their own home. It draws them into the argument."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...we often [[gobble]] our food without even tasting it.\" What does **gobble** mean?",
+      "choices": [
+        "cook slowly",
+        "eat very quickly",
+        "throw away",
+        "share with others"
+      ],
+      "answer": 1,
+      "explanation": "To gobble is to eat fast. That is why we do not taste the food or notice when we are full."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for screens off at dinner? Choose **three**.",
+      "choices": [
+        "Dinner is the best time to talk.",
+        "Screens break easily near food.",
+        "We eat better without screens.",
+        "It is good manners.",
+        "Screens use too much electricity."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The reasons start with \"The first reason\", \"The second reason\" and \"Third\": talking, eating better and good manners."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer ask readers to imagine telling the family about a goal while everyone looks at their phones?",
+      "choices": [
+        "to explain the rules of soccer",
+        "to show that phones can play sport",
+        "to help readers feel how it is when nobody listens",
+        "to prove the writer scored a goal"
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"You would feel as if nobody cared.\" Imagining it helps readers feel why looking at each other matters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the writer suggest families do with their phones and tablets?",
+      "choices": [
+        "give them away",
+        "put them in a basket before dinner",
+        "hide them under the table",
+        "leave them in the car"
+      ],
+      "answer": 1,
+      "explanation": "The writer says to \"Put a basket near the table\" so everyone can drop their phone or tablet in it before dinner."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say \"everyone, grown-ups too\"?",
+      "choices": [
+        "Grown-ups do not use phones.",
+        "Only grown-ups eat dinner.",
+        "Children are not allowed to have phones.",
+        "The rule is fairer and works better if adults follow it as well."
+      ],
+      "answer": 3,
+      "explanation": "Adults often have phones at the table too. If everyone follows the rule, the whole family can talk together."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people say\" do?",
+      "choices": [
+        "It answers ideas that people might use to disagree.",
+        "It gives the most important reason.",
+        "It lists foods for dinner.",
+        "It tells a story about the writer's family."
+      ],
+      "answer": 0,
+      "explanation": "It gives two things people might say (checking messages, a boring dinner) and answers each one."
+    }
+  ]
+}

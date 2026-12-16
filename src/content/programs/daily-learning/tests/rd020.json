@@ -1,0 +1,146 @@
+{
+  "id": "rd020",
+  "programId": "daily-learning",
+  "order": 1020,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Build a Bug Hotel",
+  "blurb": "Follow the steps to make a home for tiny garden creatures.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Build a Bug Hotel",
+      "kind": "Procedure",
+      "body": "A bug hotel is a cosy home for tiny garden creatures. Beetles, ladybirds, spiders and native bees can shelter inside it. In return, they help your garden. Ladybirds eat pests that damage plants, and bees carry pollen from flower to flower so that plants can make seeds and fruit.\n\n**You will need:**\n\na large plastic drink bottle, scissors, string, and natural materials such as short hollow sticks, pine cones, pieces of bark, dry leaves and straw. You will also need a grown-up to help.\n\n**Steps:**\n\n1. Ask a grown-up to cut the top and the bottom off the bottle. This leaves you with a tube.\n\n2. Collect your materials. Look for dry, natural things lying on the ground. Never pull bark off a living tree.\n\n3. Break or cut the hollow sticks so that they are a little shorter than the tube.\n\n4. Pack the materials into the tube. Put the hollow sticks in one part, then fill the gaps with pine cones, bark, leaves and straw. Pack everything so tightly that nothing falls out when you tip the tube.\n\n5. Tie a piece of string around the tube near each end. Join the strings at the top to make a hanger.\n\n6. Hang your bug hotel on a fence or a low branch, in a sheltered spot out of strong wind and rain. A place that gets some morning sun is best. Tilt it slightly downwards so that any rain can drain out.\n\n**Check on your guests**\n\nLook at your hotel every few days. You might see a spider web across the front or a tiny bee crawling into a stick. Watch quietly, and never poke the creatures inside.\n\n**Tip:** Bug hotels work best close to flowers, because many of your visitors will need food as well as a home."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about a beetle",
+        "to tell the reader how to make a bug hotel",
+        "to persuade people to kill garden pests",
+        "to describe a hotel for people"
+      ],
+      "answer": 1,
+      "explanation": "It lists what you need and gives numbered steps. It is a procedure that explains how to make a bug hotel."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How do ladybirds help a garden?",
+      "choices": [
+        "They carry pollen from flower to flower.",
+        "They dig holes for the roots.",
+        "They eat pests that damage plants.",
+        "They build webs to catch rain."
+      ],
+      "answer": 2,
+      "explanation": "The first paragraph says \"Ladybirds eat pests that damage plants\". It is the bees that carry pollen."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Cut the top and bottom off the bottle.",
+        "Collect dry, natural materials.",
+        "Pack the materials tightly into the tube.",
+        "Hang the bug hotel in a sheltered spot."
+      ],
+      "explanation": "Steps 1, 2, 4 and 6 tell you to cut the bottle, collect materials, pack the tube and then hang it up."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the text say you should **never** do when collecting materials?",
+      "choices": [
+        "pull bark off a living tree",
+        "pick up pine cones",
+        "use dry leaves",
+        "collect short hollow sticks"
+      ],
+      "answer": 0,
+      "explanation": "Step 2 says \"Never pull bark off a living tree.\" Bark from the ground is fine to use."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...in a [[sheltered]] spot out of strong wind and rain.\" What does **sheltered** mean?",
+      "choices": [
+        "very sunny",
+        "protected from bad weather",
+        "high up in the sky",
+        "wet and muddy"
+      ],
+      "answer": 1,
+      "explanation": "Sheltered means protected. The sentence says the spot should be \"out of strong wind and rain\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should the bug hotel be tilted slightly downwards?",
+      "choices": [
+        "so the bugs can slide out",
+        "so it is easier to see the bees",
+        "so the string does not break",
+        "so rain runs out and the inside stays dry"
+      ],
+      "answer": 3,
+      "explanation": "Step 6 says to tilt it \"so that any rain can drain out\". Water could fill the tube and make the materials soggy."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is a grown-up needed for step 1?",
+      "choices": [
+        "Grown-ups know where bugs live.",
+        "Cutting a plastic bottle can be hard and the edges can be sharp.",
+        "Bottles are too heavy for children to lift.",
+        "Only grown-ups are allowed to use string."
+      ],
+      "answer": 1,
+      "explanation": "Step 1 is the only cutting job with a hard plastic bottle. A grown-up can do it safely."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the \"You will need\" part for?",
+      "choices": [
+        "to list everything you should gather before you start",
+        "to tell you where to hang the hotel",
+        "to explain why bugs help the garden",
+        "to show what bugs might visit"
+      ],
+      "answer": 0,
+      "explanation": "It lists the bottle, scissors, string and natural materials, so you can collect them before you begin the steps."
+    }
+  ]
+}

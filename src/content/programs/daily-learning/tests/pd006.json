@@ -1,0 +1,42 @@
+{
+  "id": "pd006",
+  "programId": "daily-learning",
+  "order": 2006,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Trays and Blocks",
+  "blurb": "Split numbers in clever ways to solve these.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A farm collected 146 eggs. Eggs go in trays that hold exactly 10. How many trays can be **filled**?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "hint": "How many tens are there in 146 altogether? Don't forget the hundred is made of tens too.",
+      "explanation": "1. 146 is 1 hundred, 4 tens and 6 ones.\n2. 1 hundred = 10 tens, so 146 = **14 tens** and 6 ones.\n3. That fills **14** trays, with 6 eggs left over."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Kim makes 243 with blocks. She can only use tens blocks and ones blocks, and she wants to use as **few** blocks as she can. How many blocks does she use altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "hint": "Use as many tens as you can. How many tens are in 243?",
+      "explanation": "1. Tens are bigger, so use as many as possible: 243 = **24 tens** and **3 ones**.\n2. 24 tens blocks + 3 ones blocks = **27** blocks."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "pd036",
+  "programId": "daily-learning",
+  "order": 2036,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Money Box",
+  "blurb": "Count coins and track down a mystery amount.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jess empties her money box. She finds **three $2 coins**, **four 50c coins** and **five 10c coins**. How much money is that altogether?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "8.50",
+        "8.5"
+      ],
+      "hint": "Count each kind of coin by itself first, then add the amounts.",
+      "explanation": "1. Three $2 coins = **$6**.\n2. Four 50c coins = **$2**. Five 10c coins = **50c**.\n3. $6 + $2 + 50c = **$8.50**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Tom has exactly **4 coins** worth **$1.10** altogether. None of them is a 5c coin. Which coins does he have?",
+      "choices": [
+        "50c, 50c, 20c, 10c",
+        "50c, 20c, 20c, 10c",
+        "50c, 50c, 10c",
+        "50c, 20c, 20c, 20c"
+      ],
+      "answer": 3,
+      "hint": "Add up each group. Check the total **and** the number of coins.",
+      "explanation": "1. 50c, 50c, 20c, 10c = $1.30, and 50c, 20c, 20c, 10c = $1.00. Wrong totals.\n2. 50c, 50c, 10c = $1.10, but that is only 3 coins.\n3. 50c + 20c + 20c + 20c = $1.10 with 4 coins. ✓"
+    }
+  ]
+}

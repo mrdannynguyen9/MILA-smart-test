@@ -1,0 +1,149 @@
+{
+  "id": "rd002",
+  "programId": "daily-learning",
+  "order": 1002,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Platypuses: Nature's Puzzle",
+  "blurb": "Find out about one of the strangest animals in the world.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Platypuses: Nature's Puzzle",
+      "kind": "Information",
+      "body": "When scientists in England first saw a platypus skin more than two hundred years ago, some of them thought it was a joke. They wondered if someone had sewn a duck's bill onto the body of a furry animal. But the platypus is real, and it is one of the most unusual animals in the world.\n\n**Where platypuses live**\n\nPlatypuses live in rivers, creeks and lakes in eastern Australia, including Tasmania. They dig burrows in the banks, with the entrance just above the water. Platypuses are shy. They mostly feed at night and around dawn and dusk, so many people have never seen one in the wild.\n\n**A body built for water**\n\nA platypus has thick, waterproof fur that keeps it warm in cold water. Its front feet are webbed for paddling, and its flat tail is a bit like a beaver's. The tail also stores fat, which the platypus can use when food is hard to find.\n\n**Hunting with its eyes shut**\n\nWhen a platypus dives, it closes its eyes, ears and nostrils. So how does it find food? Its soft, rubbery bill can sense the tiny electric signals made by moving animals. The platypus sweeps its bill from side to side along the bottom of the river, finding worms, shrimps and insect larvae. It stores them in its cheeks and eats them at the surface.\n\n**An egg-laying mammal**\n\nLike the echidna, the platypus is a mammal that lays eggs. The mother usually lays one or two eggs in her burrow. When the babies hatch, she feeds them milk. Male platypuses also have a sharp spur on each back leg that can deliver venom, so a platypus should never be picked up.\n\n**Looking after platypuses**\n\nPlatypuses need clean water and healthy riverbanks. Rubbish such as fishing line and plastic rings can get caught around their bodies. Keeping our waterways clean helps these amazing animals survive."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do platypuses dig their burrows?",
+      "choices": [
+        "in the banks of rivers, creeks and lakes",
+        "under big rocks in the desert",
+        "at the bottom of the river",
+        "high up in hollow trees"
+      ],
+      "answer": 0,
+      "explanation": "The text says they \"dig burrows in the banks, with the entrance just above the water\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did some scientists think the first platypus skin was a joke?",
+      "choices": [
+        "It was much too small to be real.",
+        "It was painted bright colours.",
+        "It looked like parts of different animals joined together.",
+        "It came from a toy shop."
+      ],
+      "answer": 2,
+      "explanation": "They wondered if someone had sewn a duck's bill onto a furry animal. It looked like two animals put together."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does a platypus close when it dives? Choose **three**.",
+      "choices": [
+        "its eyes",
+        "its ears",
+        "its bill",
+        "its nostrils",
+        "its feet"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Under \"Hunting with its eyes shut\", the text says it \"closes its eyes, ears and nostrils\". Its bill stays busy finding food."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...a sharp spur on each back leg that can deliver [[venom]]\". What is **venom**?",
+      "choices": [
+        "a kind of fur",
+        "a loud warning call",
+        "a poison an animal can put into another animal",
+        "a sticky food"
+      ],
+      "answer": 2,
+      "explanation": "Venom is a poison. That is why the text says \"a platypus should never be picked up\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you look to find out **what a platypus eats**?",
+      "choices": [
+        "Where platypuses live",
+        "An egg-laying mammal",
+        "Looking after platypuses",
+        "Hunting with its eyes shut"
+      ],
+      "answer": 3,
+      "explanation": "The part headed \"Hunting with its eyes shut\" tells us it finds worms, shrimps and insect larvae."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author write this text?",
+      "choices": [
+        "to tell a funny story about a platypus",
+        "to give facts about platypuses",
+        "to sell platypus toys",
+        "to explain how to catch a platypus"
+      ],
+      "answer": 1,
+      "explanation": "The text is full of facts, with headings about where platypuses live, how they hunt and how they have babies. It is an information text."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why have many people never seen a platypus in the wild?",
+      "choices": [
+        "They live only in zoos.",
+        "They are shy and come out mostly when it is dark or nearly dark.",
+        "They are too small to see.",
+        "They live only in England."
+      ],
+      "answer": 1,
+      "explanation": "The text says platypuses are shy and \"mostly feed at night and around dawn and dusk\", when few people are watching."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **able to keep water out**.",
+      "sentence": "A platypus has thick, waterproof fur that keeps it warm in cold water.",
+      "answer": [
+        4
+      ],
+      "explanation": "Waterproof means water cannot get through. The platypus's fur keeps the cold water away from its skin."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "pd017",
+  "programId": "daily-learning",
+  "order": 2017,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06",
+    "VC2M3N01",
+    "VC2M3N08"
+  ],
+  "title": "Round and Round",
+  "blurb": "Use rounding clues to find the secret numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Max's secret number rounds to **60** (nearest 10). It is odd. Its ones digit is bigger than 7. What is Max's number?",
+      "inputMode": "numeric",
+      "answer": [
+        "59"
+      ],
+      "hint": "Which numbers round to 60? List them, then cross some out.",
+      "explanation": "1. Numbers that round to 60 are 55 up to 64.\n2. The odd ones are 55, 57, 59, 61 and 63.\n3. Only **59** has a ones digit bigger than 7."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A number rounds to **460** (nearest 10) and to **500** (nearest 100). What is the **smallest** number it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "455"
+      ],
+      "hint": "Which numbers round to 460? Do they all round to 500 as well?",
+      "explanation": "1. Numbers that round to 460 are 455 up to 464.\n2. All of them round to 500 (nearest 100), because they are 450 or more.\n3. The smallest is **455**."
+    }
+  ]
+}

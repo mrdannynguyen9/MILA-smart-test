@@ -1,0 +1,144 @@
+{
+  "id": "rd003",
+  "programId": "daily-learning",
+  "order": 1003,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Counting Stars",
+  "blurb": "Read a poem about a starry night on Grandpa's farm.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Counting Stars",
+      "kind": "Poem",
+      "body": "Out at Grandpa's farm at night\nthere isn't any city light.\nThe paddocks hush, the gum trees sigh,\nand we lie down to watch the sky.\n\nAt first I only count to three,\nthree silver sparks above the tree.\nI blink, and then there's ten, then more,\nlike glitter spilled across the floor.\n\nA misty band of milky white\nis brushed across the dark tonight.\n\"The Milky Way,\" says Grandpa. \"Look!\nToo many stars for any book.\"\n\nHe shows me where the Southern Cross\nhangs like a kite the wind has tossed:\nfour shining stars, and one more small,\nthe faintest little one of all.\n\nA shooting star! It zips and flies,\na streak of silver down the skies.\n\"Quick, make a wish!\" I squeeze my eyes.\nI wish for... no, that's a surprise!\n\nThe crickets chirp in grass nearby,\na mopoke hoots its lonely cry,\nthe dog next door gives one small \"Woof!\"\nand possums scamper on the roof.\n\nThe air smells sweet of hay and dust,\nthe old gate creaks with spots of rust,\nand far away, beyond the hill,\na car hums once, then all is still.\n\nI try to count them, one by one,\nbut every time I've just begun,\nanother twinkles into view,\nand then another. Then a few!\n\nMy eyelids droop. My counting slows.\nThere's dew on all my chilly toes.\nThen Grandpa wraps the blanket round\nand lifts me gently off the ground.\n\nIn bed, I hear the old house creak.\nI'll count again some other week.\nFor out beyond the roof and shed,\nthe stars keep watch above my bed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is the speaker in this poem?",
+      "choices": [
+        "at Grandpa's farm",
+        "in a city park",
+        "at the beach",
+        "on a school camp"
+      ],
+      "answer": 0,
+      "explanation": "The first line says \"Out at Grandpa's farm at night\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why can the speaker see so many stars?",
+      "choices": [
+        "Grandpa has a big telescope.",
+        "It is the middle of the day.",
+        "There are no city lights at the farm.",
+        "The moon is very bright."
+      ],
+      "answer": 2,
+      "explanation": "The poem says \"there isn't any city light\". Without bright lights, many more stars can be seen."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The stars are \"like glitter spilled across the floor\". This helps us picture stars that are",
+      "choices": [
+        "big and round like balls",
+        "tiny, sparkly and scattered everywhere",
+        "falling down onto the ground",
+        "all in one straight line"
+      ],
+      "answer": 1,
+      "explanation": "Spilled glitter is made of tiny sparkly bits spread all over. That is how the stars look as more and more appear."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many stars in the Southern Cross does the speaker describe?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Grandpa shows \"four shining stars, and one more small\". Four and one more makes 5."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that **sounds like the noise it describes**.",
+      "sentence": "The crickets chirp in grass nearby,",
+      "answer": [
+        2
+      ],
+      "explanation": "\"Chirp\" sounds like the noise a cricket makes. Words like this are called onomatopoeia."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the speaker never finish counting the stars?",
+      "choices": [
+        "Grandpa tells them to stop.",
+        "Clouds cover the sky.",
+        "The speaker cannot count past ten.",
+        "More stars keep appearing."
+      ],
+      "answer": 3,
+      "explanation": "The poem says \"another twinkles into view, and then another. Then a few!\" New stars keep appearing, so the counting can never end."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker most likely feel at the end of the poem?",
+      "choices": [
+        "sleepy and happy",
+        "scared of the dark",
+        "cross with Grandpa",
+        "bored and grumpy"
+      ],
+      "answer": 0,
+      "explanation": "The speaker's \"eyelids droop\" and they want to \"count again some other week\". They are tired but enjoyed the night."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is this poem set out?",
+      "choices": [
+        "as one long paragraph",
+        "as a list of numbered steps",
+        "with headings and facts",
+        "in verses of four lines, with lines that rhyme"
+      ],
+      "answer": 3,
+      "explanation": "Each verse has four lines, and the lines rhyme, like \"night\" and \"light\", \"three\" and \"tree\"."
+    }
+  ]
+}

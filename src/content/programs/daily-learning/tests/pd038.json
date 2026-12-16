@@ -1,0 +1,47 @@
+{
+  "id": "pd038",
+  "programId": "daily-learning",
+  "order": 2038,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Change Please",
+  "blurb": "Work out change, forwards and backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lucy buys a book for **$7.50** and a pen for **$1.50**. She pays with a **$10** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.00",
+        "1"
+      ],
+      "hint": "How much do the book and the pen cost together?",
+      "explanation": "1. $7.50 + $1.50: the two 50c parts make $1, so the total is **$9**.\n2. $10 − $9 = $1.\n3. Lucy gets **$1** change."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Sam buys **3 ice blocks** that all cost the same. He pays with a **$5** note and gets **$1.40** change. How much does **one** ice block cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.20",
+        "1.2"
+      ],
+      "hint": "Work backwards: how much did all 3 ice blocks cost?",
+      "explanation": "1. The 3 ice blocks cost $5 − $1.40 = **$3.60**.\n2. Share $3.60 into 3: $3 ÷ 3 = $1 and 60c ÷ 3 = 20c.\n3. One ice block costs **$1.20**. Check: $1.20 + $1.20 + $1.20 = $3.60. ✓"
+    }
+  ]
+}

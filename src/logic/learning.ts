@@ -1,6 +1,6 @@
 import type { Attempt, Child, LearningActivity, LearningRecord, Settings } from '../types'
 import { content } from '../content'
-import { todayFor, type TodayState } from './schedule'
+import { sectionToday, spellingToday } from './schedule'
 import { addDays, dayKey, uid } from './util'
 
 export const LEARNING_PROGRAM = 'daily-learning'
@@ -17,11 +17,11 @@ export interface ActivityInfo {
 
 /** The routine, in the order the child does it (decided 2026-12-16). */
 export const ACTIVITIES: ActivityInfo[] = [
-  { id: 'reading', name: 'Reading', icon: '📖', minutes: '15 min', ready: true, blurb: 'Read your own book, then tell us about it.' },
+  { id: 'reading', name: 'Reading', icon: '📖', minutes: '15 min', ready: true, blurb: 'Read today’s text and answer 8 questions.' },
   { id: 'numbers', name: 'Number Practice', icon: '🔢', minutes: '10 min', ready: true, blurb: 'A 2-minute sprint, then mixed + − × ÷.' },
   { id: 'skill', name: 'Maths Skill of the Day', icon: '🧮', minutes: '20 min', ready: true, blurb: 'A short lesson and 24 questions.' },
-  { id: 'problem', name: 'Problem of the Day', icon: '🧩', minutes: '5 min', ready: false, blurb: 'A puzzle that needs thinking.' },
-  { id: 'spelling', name: 'Spelling', icon: '🔤', minutes: '5 min', ready: false, blurb: 'This week’s spelling words.' },
+  { id: 'problem', name: 'Problem of the Day', icon: '🧩', minutes: '5 min', ready: true, blurb: 'Two puzzles that need thinking. There’s a hint if you’re stuck.' },
+  { id: 'spelling', name: 'Spelling', icon: '🔤', minutes: '5 min', ready: true, blurb: 'This week’s spelling words.' },
   { id: 'quickwrite', name: 'Quick Write', icon: '✏️', minutes: '5 min', ready: true, blurb: 'Write on paper for 5 minutes.' },
 ]
 
@@ -40,17 +40,29 @@ const isLearning = (a: Attempt) => a.programId === LEARNING_PROGRAM && a.status 
 export const recordsOf = (attempts: Attempt[], activity?: LearningActivity) =>
   attempts.filter((a) => isLearning(a) && (!activity || activityOf(a) === activity)).sort((x, y) => (y.finishedAt ?? 0) - (x.finishedAt ?? 0))
 
-/** Today's Skill of the Day (the next one in order, one a day). Not paused by "Daily tests are on". */
-export const skillToday = (child: Child, attempts: Attempt[], settings: Settings): TodayState =>
-  todayFor(LEARNING_PROGRAM, attempts, { ...settings, paused: false }, child)
+const STEP_NAMES = ['Learn the words', 'Practise', 'Practise', 'Practise', 'Quiz']
+
+/** What today's item of an activity is (title shown on the checklist), and whether there is one. */
+export function todayItem(attempts: Attempt[], id: LearningActivity): { available: boolean; title?: string } {
+  if (id === 'reading' || id === 'skill' || id === 'problem') {
+    const s = sectionToday(LEARNING_PROGRAM, id, attempts)
+    return s.kind === 'none' ? { available: false } : { available: true, title: s.kind === 'ready' ? s.test.title : s.doneTest.title }
+  }
+  if (id === 'spelling') {
+    const s = spellingToday(LEARNING_PROGRAM, attempts)
+    if (s.kind === 'none') return { available: false }
+    if (s.kind === 'done-today') return { available: true, title: s.list?.title }
+    return { available: true, title: `${s.list.title} · ${STEP_NAMES[s.step]}${s.step >= 1 && s.step <= 3 ? ` ${s.step} of 3` : ''}` }
+  }
+  return { available: true }
+}
 
 /**
- * Today's tasks: the activities that are on and built. Skill of the Day only counts while there is
- * one to do or one was done today (not when every written skill is finished).
+ * Today's tasks: the activities that are on and built. Written-content activities only count while there is
+ * one to do or one was done today (not when everything written so far is finished).
  */
-export function tasksToday(child: Child, attempts: Attempt[], settings: Settings) {
-  const s = skillToday(child, attempts, settings)
-  return activitiesFor(child).filter((a) => a.ready && (a.id !== 'skill' || s.kind === 'ready' || s.kind === 'done-today'))
+export function tasksToday(child: Child, attempts: Attempt[], _settings?: Settings) {
+  return activitiesFor(child).filter((a) => a.ready && todayItem(attempts, a.id).available)
 }
 
 export const doneToday = (attempts: Attempt[], activity: LearningActivity, now = Date.now()) =>

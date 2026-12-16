@@ -1,0 +1,150 @@
+{
+  "id": "rd018",
+  "programId": "daily-learning",
+  "order": 1018,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Rock Pool",
+  "blurb": "Read a poem about the tiny world in a rock pool.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Rock Pool",
+      "kind": "Poem",
+      "body": "When the tide slides out and the rocks lie bare,\nthere's a secret world for me down there.\nI tiptoe over the slippery stone\nto a rock pool shining all alone.\n\nThe water's as clear as a window pane,\nas still as a puddle after rain.\nI kneel down low on the bumpy shelf,\nand I hold my breath and I hide myself.\n\nA crab peeps out from a crack in the rock,\nthen scuttles sideways, click-clack, click-clock,\nits claws held up like a boxer would,\nas if to say, \"Keep back! Be good!\"\n\nAnemones sway like jelly flowers,\nred and green, and they'll sway for hours,\nbut when a shrimp brushes by, I see\nthem shut up tight, as quick can be.\n\nA sea star rests on the sandy floor,\nfive orange arms and not one more,\nand a tiny fish, as quick as light,\nflicks its tail and is gone from sight.\n\nThe periwinkles graze on the slimy green,\nthe slowest lawnmowers ever seen.\nThe seaweed waves like a mermaid's hair,\nand bubbles pop, plip-plop, here and there.\n\nA seagull cries as it circles high.\nThe crab ducks down as its shadow slips by.\nI freeze like a statue, as still as stone,\ntill the gull flies off and we're left alone.\n\nThen I hear a hiss and a rushing roar:\nthe tide has turned and it's coming for more.\nThe waves creep back with a foamy grin.\n\"Time to go!\" calls Mum. \"The sea's coming in!\"\n\nI put back the rock that I lifted to see,\nthe way it was when it waited for me.\nGoodbye, little crab, little fish, little star.\nI'll come back tomorrow. Stay just as you are."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When can the speaker visit the rock pool?",
+      "choices": [
+        "when the tide has gone out",
+        "when the tide is coming in",
+        "only at night",
+        "when it is raining"
+      ],
+      "answer": 0,
+      "explanation": "The first line says \"When the tide slides out and the rocks lie bare\". At the end, Mum says it is time to go because the sea is coming in."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The crab holds its claws \"like a boxer would\". This makes the crab seem",
+      "choices": [
+        "sleepy",
+        "friendly and cuddly",
+        "ready to fight",
+        "lost"
+      ],
+      "answer": 2,
+      "explanation": "A boxer holds up their fists to fight. The crab seems to say \"Keep back!\""
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Which of these are **sound words** from the poem? Choose **two**.",
+      "choices": [
+        "click-clack",
+        "slippery",
+        "plip-plop",
+        "orange"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "\"Click-clack\" and \"plip-plop\" sound like the noises they describe. \"Slippery\" and \"orange\" describe how things feel and look."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Who are \"the slowest lawnmowers ever seen\"?",
+      "choices": [
+        "the crabs cutting the seaweed",
+        "the seagulls flying above",
+        "the waves rolling in",
+        "the periwinkles eating the green weed"
+      ],
+      "answer": 3,
+      "explanation": "The periwinkles \"graze on the slimy green\". Like a lawnmower cutting grass, they slowly munch the weed."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What do the anemones do when a shrimp brushes by?",
+      "choices": [
+        "They shut up tight.",
+        "They swim away.",
+        "They change colour.",
+        "They grow bigger."
+      ],
+      "answer": 0,
+      "explanation": "The poem says that when a shrimp brushes by, the anemones \"shut up tight\". (In a real rock pool, just look: don't touch!)"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the crab duck down when the seagull's shadow flies over?",
+      "choices": [
+        "It wants to sleep.",
+        "It is hiding from the seagull, which might eat it.",
+        "It is looking for the sea star.",
+        "It is scared of the shrimp."
+      ],
+      "answer": 1,
+      "explanation": "Seagulls hunt small sea creatures. The crab hides as soon as the gull's shadow passes."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker feel about the creatures in the rock pool?",
+      "choices": [
+        "They are bored by them.",
+        "They are frightened of them.",
+        "They care about them and enjoy watching them.",
+        "They want to take them home."
+      ],
+      "answer": 2,
+      "explanation": "The speaker watches quietly, puts the rock back and says \"Goodbye, little crab\" and \"I'll come back tomorrow.\" They care about the creatures."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the speaker put back the rock at the end?",
+      "choices": [
+        "because Mum wanted to take it home",
+        "to leave the creatures' home just as it was",
+        "to make the pool deeper",
+        "to stop the tide coming in"
+      ],
+      "answer": 1,
+      "explanation": "The speaker puts the rock back \"the way it was\", so the creatures still have their home and can \"stay just as you are\"."
+    }
+  ]
+}

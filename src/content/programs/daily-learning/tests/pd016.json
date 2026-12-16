@@ -1,0 +1,43 @@
+{
+  "id": "pd016",
+  "programId": "daily-learning",
+  "order": 2016,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01",
+    "VC2M3N08"
+  ],
+  "title": "Balance and Symbols",
+  "blurb": "Find the hidden numbers that make it balance.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The scales balance, so both sides are worth the same. What number goes in the box?",
+      "image": "<svg viewBox='0 0 340 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='170,150 150,180 190,180' fill='#888'/><line x1='40' y1='150' x2='300' y2='150' stroke='#555' stroke-width='5'/><rect x='40' y='110' width='110' height='40' rx='6' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='2'/><rect x='190' y='110' width='110' height='40' rx='6' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='2'/><text x='95' y='137' font-size='20' text-anchor='middle' fill='#333'>☐ + 27</text><text x='245' y='137' font-size='20' text-anchor='middle' fill='#333'>50 + 14</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "37"
+      ],
+      "hint": "Work out the right side first. Then think: what plus 27 makes that?",
+      "explanation": "1. Right side: 50 + 14 = **64**.\n2. ☐ + 27 = 64, so ☐ = 64 − 27 = **37**.\n3. Check: 37 + 27 = 64. ✓"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "★ + ★ = 36\n★ + ● = 50\n\nWhat number is ●?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "hint": "Find ★ first. Which double makes 36?",
+      "explanation": "1. ★ + ★ = 36, and 18 + 18 = 36, so ★ = **18**.\n2. 18 + ● = 50, so ● = 50 − 18 = **32**.\n3. Check: 18 + 32 = 50. ✓"
+    }
+  ]
+}

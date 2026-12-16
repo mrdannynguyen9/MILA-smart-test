@@ -1,0 +1,146 @@
+{
+  "id": "rd026",
+  "programId": "daily-learning",
+  "order": 1026,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "Ruby's Lucky Plate",
+  "blurb": "Travel back to the Victorian goldfields with a girl who finds something shiny.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ruby's Lucky Plate",
+      "kind": "Story",
+      "body": "In the winter of 1853, Ruby Pascoe lived in a canvas tent on the Victorian goldfields. The tent leaked when it rained, the ground was a sea of mud, and at night Ruby could hear hundreds of other diggers coughing and snoring in their tents all around.\n\nRuby's family had sailed from England for three long months to get there. \"We'll find gold and buy a farm with a real house,\" Pa had promised. But they had been digging for half a year and had found nothing but rocks and clay. The flour bag was nearly empty. Ruby's boots had holes in both toes.\n\nEvery morning, Pa climbed down into his deep shaft, while Ma rocked the cradle, a wooden box that washed the dirt away from any gold. Ruby's job was to carry buckets of water up from the creek. It was cold, heavy work, and her arms ached.\n\nOne grey afternoon, Ruby knelt by the creek to rinse the tin dinner plates. As she swished the last plate in the water, something winked at her from the gravel. She held her breath. She scooped up a handful of sand and shook it gently in the plate, the way she had seen the old diggers do. The sand washed away. Left behind, in the middle of the plate, was a lump of yellow metal as big as her thumbnail.\n\nRuby did not scream. She did not run. She closed her hand tightly around the lump and walked very carefully back to the tent.\n\n\"Pa,\" she whispered. \"Look.\"\n\nPa stared. He turned the little nugget over and over in his rough fingers. Then he laughed, a big booming laugh that Ruby had not heard for months.\n\nThat night, the Pascoe family ate hot stew with fresh bread. Ruby's new boots sat by the fire, still smelling of leather. And the next morning, Pa did not climb down into the shaft. He carried his shovel to the creek instead, whistling all the way."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where did Ruby's family live?",
+      "choices": [
+        "in a farmhouse",
+        "on a sailing ship",
+        "in a canvas tent on the goldfields",
+        "in a city house in England"
+      ],
+      "answer": 2,
+      "explanation": "The first sentence says Ruby \"lived in a canvas tent on the Victorian goldfields\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why had Ruby's family come to Victoria?",
+      "choices": [
+        "to find gold and buy a farm",
+        "to visit their cousins",
+        "to sail around the world",
+        "to open a bakery"
+      ],
+      "answer": 0,
+      "explanation": "Pa had promised, \"We'll find gold and buy a farm with a real house.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Which clue shows the family was poor before Ruby's find?",
+      "choices": [
+        "Pa laughed a big booming laugh.",
+        "The flour bag was nearly empty and her boots had holes.",
+        "Ma rocked the cradle every morning.",
+        "Ruby rinsed the tin plates in the creek."
+      ],
+      "answer": 1,
+      "explanation": "Running out of food and wearing boots with holes are signs that the family had very little money."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Something [[winked]] at Ruby from the gravel. What does **winked** mean here?",
+      "choices": [
+        "closed one eye",
+        "made a tiny noise",
+        "swam away like a fish",
+        "flashed or sparkled for a moment"
+      ],
+      "answer": 3,
+      "explanation": "Gold is shiny. The \"something\" was the gold catching the light, like a quick flash."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why did Ruby not scream or run when she found the gold?",
+      "choices": [
+        "She did not care about gold.",
+        "She was too tired from carrying water.",
+        "She wanted to keep the gold safe and secret.",
+        "She thought it was just a stone."
+      ],
+      "answer": 2,
+      "explanation": "She \"closed her hand tightly\" and \"walked very carefully\" and then \"whispered\" to Pa, so she was being careful not to let others know."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Ruby carried buckets of water from the creek.",
+        "Ruby rinsed the tin plates in the creek.",
+        "Ruby found a lump of gold in her plate.",
+        "Pa laughed a big booming laugh.",
+        "Pa carried his shovel to the creek."
+      ],
+      "explanation": "Ruby carried water every day, then one afternoon found gold while rinsing plates, showed Pa, and the next morning Pa went to the creek."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Pa take his shovel to the creek the next morning?",
+      "choices": [
+        "He thought there might be more gold in the creek.",
+        "He wanted to wash the dinner plates.",
+        "He was going to fill his shaft with water.",
+        "He wanted to bury the nugget."
+      ],
+      "answer": 0,
+      "explanation": "Ruby had found gold in the creek gravel, so Pa decided to dig there instead of in his shaft."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Which word best describes the mood at the end of the story?",
+      "choices": [
+        "gloomy",
+        "hopeful",
+        "frightening",
+        "angry"
+      ],
+      "answer": 1,
+      "explanation": "The family has food and new boots, and Pa is \"whistling all the way\" to look for more gold. Things are looking up."
+    }
+  ]
+}

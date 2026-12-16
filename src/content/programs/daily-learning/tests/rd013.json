@@ -1,0 +1,146 @@
+{
+  "id": "rd013",
+  "programId": "daily-learning",
+  "order": 1013,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Snow Trip Diary",
+  "blurb": "Read a diary about a first trip to the snow.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Snow Trip Diary",
+      "kind": "Diary",
+      "body": "**Friday**\n\nWe left Melbourne straight after breakfast and drove for about three hours. As the road wound up the mountain, the trees changed. Dad pointed out the snow gums, with twisty trunks striped in red, green and grey. Then I saw it: snow! It was everywhere, like someone had iced the whole mountain. I pressed my nose against the window until it went numb.\n\n**Saturday**\n\nToday I had my first ski lesson. Our instructor, Sophie, taught us to \"make a pizza\" to slow down. That means pointing the front tips of your skis together in a wedge shape. I fell over seven times, but Sophie said falling is part of learning. By the end, I could stop without crashing into anyone. Well, almost anyone. Sorry, Dad!\n\n**Sunday**\n\nMy cousin Jarrah and I built a snowman as tall as me. I took off my gloves to pat his face smooth. Big mistake! My fingers went so cold that they hurt. Mum made us hot pumpkin soup, and I held the bowl until my fingers came back to life. In the afternoon we went tobogganing down a gentle slope. Jarrah went so fast that she ended up in a snowdrift with only her boots sticking out.\n\n**Monday**\n\nA blizzard blew in overnight. The wind howled, and snow whipped past the windows so thickly that we couldn't even see the car. We weren't allowed outside all day. At first I was really disappointed. But then we played board games, made a blanket cubby and drank hot chocolate. It turned out to be one of the cosiest days ever.\n\n**Tuesday**\n\nThe storm had gone, and the sky was bright blue. On our last run, I skied all the way down the beginners' slope without falling once! I didn't want to leave. In the car, I watched the snow gums disappear behind us. I'm already counting the days until next winter."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did the family get to the snow?",
+      "choices": [
+        "They caught a train.",
+        "They flew in a plane.",
+        "They drove from Melbourne.",
+        "They rode a bus from Sydney."
+      ],
+      "answer": 2,
+      "explanation": "The Friday entry says, \"We left Melbourne straight after breakfast and drove for about three hours.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does Sophie mean when she says \"make a pizza\"?",
+      "choices": [
+        "stop for lunch",
+        "point the tips of your skis together in a wedge",
+        "lie down in the snow",
+        "build a round snowman"
+      ],
+      "answer": 1,
+      "explanation": "The diary explains, \"That means pointing the front tips of your skis together in a wedge shape.\" It looks like a slice of pizza."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say \"Big mistake!\" on Sunday?",
+      "choices": [
+        "Without gloves, their fingers got painfully cold.",
+        "The snowman fell over.",
+        "Jarrah threw a snowball at them.",
+        "The soup was too hot."
+      ],
+      "answer": 0,
+      "explanation": "Right after taking off their gloves, the writer says their fingers \"went so cold that they hurt\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"A [[blizzard]] blew in overnight.\" What is a **blizzard**?",
+      "choices": [
+        "a light shower of rain",
+        "a sunny, still morning",
+        "a storm with strong wind and lots of snow",
+        "a kind of sled"
+      ],
+      "answer": 2,
+      "explanation": "The diary describes the wind howling and snow whipping past so thickly that they couldn't see the car. That is a blizzard."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the writer's feelings change on Monday?",
+      "choices": [
+        "from happy to angry",
+        "from scared to bored",
+        "from excited to sad",
+        "from disappointed to cosy and happy"
+      ],
+      "answer": 3,
+      "explanation": "The writer says \"At first I was really disappointed\", but after games and a cubby it was \"one of the cosiest days ever\"."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The writer saw snow gums from the car.",
+        "The writer fell over seven times.",
+        "Jarrah ended up in a snowdrift.",
+        "The family made a blanket cubby."
+      ],
+      "explanation": "Snow gums on Friday, the ski lesson on Saturday, tobogganing on Sunday and the cubby during Monday's blizzard."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is this diary organised?",
+      "choices": [
+        "into numbered steps",
+        "into entries for each day, in time order",
+        "into reasons and an ending",
+        "into questions and answers"
+      ],
+      "answer": 1,
+      "explanation": "Each part has the name of a day as a heading, from Friday to Tuesday. A diary tells what happened each day in order."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I'm already counting the days until next winter.\" This tells us the writer",
+      "choices": [
+        "wants to go back to the snow",
+        "is learning to count",
+        "does not like winter",
+        "is glad the trip is over"
+      ],
+      "answer": 0,
+      "explanation": "Counting the days until something means you are looking forward to it. The writer can't wait to go back."
+    }
+  ]
+}

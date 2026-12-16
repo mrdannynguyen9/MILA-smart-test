@@ -1,0 +1,152 @@
+{
+  "id": "rd019",
+  "programId": "daily-learning",
+  "order": 1019,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Our School Needs Nest Boxes",
+  "blurb": "Read why one student wants to build homes for wildlife.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Our School Needs Nest Boxes",
+      "kind": "Persuasive text",
+      "body": "Have you ever wondered where a possum sleeps during the day? Many Australian animals, such as possums, gliders, parrots, owls and some bats, make their homes in tree hollows. But hollows are getting harder to find. That is why I think our school should build nest boxes and put them up in our school grounds.\n\nTree hollows take a very long time to form. A gum tree is often more than a hundred years old before it has hollows big enough for animals to live in. When old trees are cut down to make room for houses and roads, their hollows are lost, and the animals that lived in them have nowhere to go.\n\nNest boxes can help. A nest box is a wooden box with a small entrance hole, fixed high up in a tree. It works just like a hollow. Different animals need different sizes. A small box with a tiny hole suits a sugar glider, while a bigger box suits a possum or a rosella.\n\nBuilding nest boxes would also be a great way to learn. We could measure and cut the wood in maths, find out about local animals in science, and keep a record of which animals move in. We could even put a small camera in one box so the whole school could watch.\n\nSome people might say that nest boxes cost too much. However, a simple box can be made from leftover pieces of timber, and local families or hardware shops might donate them. Others may worry that the boxes need looking after. That is true, but a teacher checking them once a year would be enough.\n\nOur school has lots of tall trees, but not one of them has a hollow. Let's give our local wildlife a place to call home. Please ask your teacher to support the Nest Box Project!\n\nBy Oliver, Year 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does Oliver want his school to do?",
+      "choices": [
+        "cut down the old trees",
+        "buy a pet possum",
+        "plant a vegie garden",
+        "build nest boxes and put them up in the school grounds"
+      ],
+      "answer": 3,
+      "explanation": "At the end of the first paragraph, Oliver says \"our school should build nest boxes and put them up in our school grounds\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a tree **hollow**?",
+      "choices": [
+        "an empty space inside a tree where animals can live",
+        "a tree with no leaves",
+        "a small young tree",
+        "a branch that has fallen off"
+      ],
+      "answer": 0,
+      "explanation": "Oliver says animals \"make their homes in tree hollows\". A hollow is an empty space inside a trunk or branch."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are tree hollows getting harder to find?",
+      "choices": [
+        "Animals fill them up with leaves.",
+        "Rain washes them away.",
+        "Old trees are cut down for houses and roads.",
+        "Young trees grow hollows too quickly."
+      ],
+      "answer": 2,
+      "explanation": "The second paragraph says \"When old trees are cut down to make room for houses and roads, their hollows are lost\"."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which animals does Oliver say use tree hollows? Choose **three**.",
+      "choices": [
+        "possums",
+        "kangaroos",
+        "parrots",
+        "owls",
+        "snakes"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The first paragraph lists \"possums, gliders, parrots, owls and some bats\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Oliver say that a nest box \"works just like a hollow\"?",
+      "choices": [
+        "It is made of a real tree.",
+        "It gives animals a safe, enclosed place high in a tree.",
+        "It takes a hundred years to make.",
+        "It has no entrance hole."
+      ],
+      "answer": 1,
+      "explanation": "A nest box is a wooden box with a small hole, fixed high in a tree. Animals can shelter inside it the same way they would in a hollow."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Oliver mention putting a camera in one box?",
+      "choices": [
+        "to catch people who damage the boxes",
+        "because cameras are cheap",
+        "to take photos of the teachers",
+        "to make the idea sound exciting for the whole school"
+      ],
+      "answer": 3,
+      "explanation": "He wants everyone to support his idea. Being able to watch animals in a box would make students keen on the project."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people might say\" do?",
+      "choices": [
+        "It answers worries that people might have about the idea.",
+        "It explains how hollows form.",
+        "It lists animals that use hollows.",
+        "It tells readers what sizes to make."
+      ],
+      "answer": 0,
+      "explanation": "It gives two worries (cost and looking after the boxes) and answers each one with \"However\" and \"That is true, but\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Who is Oliver mainly writing to?",
+      "choices": [
+        "builders who cut down trees",
+        "people who sell hardware",
+        "the students at his school",
+        "possums and gliders"
+      ],
+      "answer": 2,
+      "explanation": "He asks readers to \"ask your teacher to support the Nest Box Project\", so he is writing to students at his school."
+    }
+  ]
+}

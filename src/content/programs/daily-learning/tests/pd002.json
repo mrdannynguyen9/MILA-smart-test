@@ -1,0 +1,43 @@
+{
+  "id": "pd002",
+  "programId": "daily-learning",
+  "order": 2002,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Mystery Numbers",
+  "blurb": "Use the clues to find the hidden numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "I am a 4-digit number.\n- My thousands digit is 3.\n- My hundreds digit is one more than my thousands digit.\n- I have no tens.\n- My ones digit is the same as my thousands digit.\n\nWhat number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "3403"
+      ],
+      "hint": "Draw four boxes: thousands, hundreds, tens, ones. Fill in one clue at a time.",
+      "explanation": "1. Thousands: **3**.\n2. Hundreds: one more than 3 is **4**.\n3. No tens, so the tens digit is **0**. Ones: the same as the thousands, **3**.\n4. The number is **3403**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lena uses all four cards to make the **smallest** 4-digit number she can. A number can't start with 0. What number does she make?",
+      "image": "<svg viewBox='0 0 248 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>6</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>0</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>2</text><rect x='190' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='214' y='54' font-size='32' text-anchor='middle' fill='#333'>9</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "2069"
+      ],
+      "hint": "0 is the smallest digit, but it can't go first. Which card goes first, then?",
+      "explanation": "1. 0 can't go in the thousands place, so the smallest card that can is **2**.\n2. Now use the smallest of the rest in the hundreds place: **0**.\n3. Then **6** in the tens and **9** in the ones: **2069**."
+    }
+  ]
+}

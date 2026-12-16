@@ -1,0 +1,44 @@
+{
+  "id": "pd011",
+  "programId": "daily-learning",
+  "order": 2011,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Library Week",
+  "blurb": "Line up the columns and carry to solve these.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The table shows how many books were borrowed from the library. How many books were borrowed altogether?",
+      "image": "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='130' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='75.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Day</text><rect x='140' y='10' width='90' height='30' fill='#DCE8FB' stroke='#5B7DB1' stroke-width='1.5'/><text x='185.0' y='30' font-size='15' text-anchor='middle' fill='#333' font-weight='bold'>Books</text><rect x='10' y='40' width='130' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='75.0' y='60' font-size='15' text-anchor='middle' fill='#333'>Monday</text><rect x='140' y='40' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='185.0' y='60' font-size='15' text-anchor='middle' fill='#333'>38</text><rect x='10' y='70' width='130' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='75.0' y='90' font-size='15' text-anchor='middle' fill='#333'>Tuesday</text><rect x='140' y='70' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='185.0' y='90' font-size='15' text-anchor='middle' fill='#333'>47</text><rect x='10' y='100' width='130' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='75.0' y='120' font-size='15' text-anchor='middle' fill='#333'>Wednesday</text><rect x='140' y='100' width='90' height='30' fill='#FFFFFF' stroke='#5B7DB1' stroke-width='1.5'/><text x='185.0' y='120' font-size='15' text-anchor='middle' fill='#333'>29</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "114"
+      ],
+      "hint": "Add two days first, then add the third.",
+      "explanation": "1. Monday + Tuesday: 38 + 47 = **85** (8 + 7 = 15, carry the 1).\n2. Add Wednesday: 85 + 29 = **114** (5 + 9 = 14, carry the 1; 8 + 2 + 1 = 11 tens)."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Some digits are missing from this sum. What digit goes in the box in the **first** number?",
+      "image": "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='40' font-size='30' text-anchor='middle' fill='#333'>4</text><rect x='92' y='14' width='28' height='32' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><rect x='56' y='54' width='28' height='32' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='106' y='80' font-size='30' text-anchor='middle' fill='#333'>6</text><text x='30' y='80' font-size='30' text-anchor='middle' fill='#333'>+</text><line x1='16' y1='92' x2='124' y2='92' stroke='#333' stroke-width='2'/><text x='70' y='128' font-size='30' text-anchor='middle' fill='#333'>8</text><text x='106' y='128' font-size='30' text-anchor='middle' fill='#333'>2</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "hint": "Start with the ones column. What number plus 6 ends in 2?",
+      "explanation": "1. Ones column: ☐ + 6 must end in 2. 6 + 6 = 12, so the box is **6**, and you carry 1.\n2. Tens column: 4 + 1 (carried) + ☐ = 8, so the other box is 3.\n3. Check: 46 + 36 = 82. ✓"
+    }
+  ]
+}

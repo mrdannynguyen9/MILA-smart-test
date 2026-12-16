@@ -1,0 +1,143 @@
+{
+  "id": "rd021",
+  "programId": "daily-learning",
+  "order": 1021,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "The Umbrella That Flew",
+  "blurb": "A windy afternoon turns into a very surprising ride.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Umbrella That Flew",
+      "kind": "Story",
+      "body": "Mei had a yellow umbrella with a handle shaped like a duck's head. Her grandmother had bought it at a market in Hong Kong a long time ago, and she gave it to Mei on her eighth birthday. \"This umbrella is very old and very wise,\" Grandma said with a wink. \"Hold on tight when the wind blows.\"\n\nMei thought Grandma was joking.\n\nOn Tuesday afternoon, dark clouds rolled in over the bay. Mei walked home from school with her umbrella open above her head. Rain drummed on the yellow cloth. Then a huge gust of wind roared up the street. The umbrella tugged. It jerked. And suddenly Mei's school shoes were not touching the footpath any more.\n\n\"Whoa!\" she shouted.\n\nUp she floated, past the bus stop, past the fish and chip shop, past the top of the old church. Below her, cars looked like toy boxes and people looked like ants with tiny umbrellas of their own. Mei's heart thumped, but she remembered Grandma's words and held the duck handle with both hands.\n\nThe umbrella drifted out over the bay. Seagulls flapped beside her, squawking crossly, as if she had taken their spot in the sky. Far below, a small boy on the pier was waving his arms. His kite had snapped its string and was sailing away across the water.\n\nMei leaned to the left. The umbrella tilted, just like a bike when you turn a corner. She leaned again, stretched out one hand and grabbed the kite's tail.\n\nSlowly, the wind softened. The umbrella sank, gently, gently, until Mei landed on the pier with a soft bump. She handed the kite to the boy, whose mouth was hanging open.\n\n\"Thanks,\" he whispered. \"How did you do that?\"\n\nMei looked at her umbrella. The duck's painted eye seemed to twinkle.\n\n\"Wise old umbrella,\" she said, and she walked home with it tightly closed."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who gave Mei the yellow umbrella?",
+      "choices": [
+        "her grandmother",
+        "her mother",
+        "the boy on the pier",
+        "a shopkeeper in Hong Kong"
+      ],
+      "answer": 0,
+      "explanation": "The story says her grandmother bought it at a market and gave it to Mei on her eighth birthday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Grandma gave a **wink** when she said the umbrella was wise. What does the wink suggest?",
+      "choices": [
+        "Grandma had something in her eye.",
+        "Grandma wanted the umbrella back.",
+        "Grandma knew something special about the umbrella.",
+        "Grandma did not like the umbrella."
+      ],
+      "answer": 2,
+      "explanation": "A wink can mean \"I know a secret\". Later the umbrella really does fly, so Grandma knew it was special."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Grandma gave Mei the umbrella.",
+        "A gust of wind lifted Mei off the footpath.",
+        "Mei floated out over the bay.",
+        "Mei grabbed the kite's tail.",
+        "Mei landed on the pier."
+      ],
+      "explanation": "Mei got the umbrella on her birthday, the wind lifted her, she drifted over the bay, caught the kite, then landed on the pier."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The umbrella tugged. It [[jerked]].\" What does **jerked** mean?",
+      "choices": [
+        "moved slowly and smoothly",
+        "broke into pieces",
+        "made a loud bang",
+        "moved with a sudden, sharp pull"
+      ],
+      "answer": 3,
+      "explanation": "Jerked means pulled suddenly. The next thing that happens is Mei being lifted off her feet."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Mei feel when she first floated up into the sky?",
+      "choices": [
+        "bored and sleepy",
+        "frightened, but brave enough to hold on",
+        "angry with Grandma",
+        "sad to miss the bus"
+      ],
+      "answer": 1,
+      "explanation": "Her \"heart thumped\", which shows fear, but she \"held the duck handle with both hands\", which shows she stayed brave."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the seagulls squawk crossly?",
+      "choices": [
+        "They seemed annoyed that Mei was in their part of the sky.",
+        "They wanted to eat the kite.",
+        "They were calling to the boy on the pier.",
+        "They were scared of the rain."
+      ],
+      "answer": 0,
+      "explanation": "The story says they squawked \"as if she had taken their spot in the sky\"."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows how **small** the people looked from up high.",
+      "sentence": "Below her, cars looked like toy boxes and people looked like ants with tiny umbrellas of their own.",
+      "answer": [
+        11
+      ],
+      "explanation": "The people looked like ants. Ants are tiny, so this shows how high up Mei was."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mei walk home with her umbrella tightly closed?",
+      "choices": [
+        "The umbrella was broken.",
+        "The boy asked her to close it.",
+        "She did not want to be carried into the sky again.",
+        "Grandma had told her to keep it closed."
+      ],
+      "answer": 2,
+      "explanation": "Mei now knew the umbrella could fly in the wind, so she kept it closed to stay on the ground."
+    }
+  ]
+}

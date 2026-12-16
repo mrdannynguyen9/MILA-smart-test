@@ -518,3 +518,18 @@ button.timer { border: none; font: inherit; font-weight: 700; color: inherit; cu
 .learn-rec { background: var(--surface); border-radius: 10px; padding: 8px 12px; margin: 6px 0; }
 .learn-rec summary { cursor: pointer; }
 .learn-rec .results { margin-top: 8px; }
+
+/* Problem of the Day, Spelling */
+.problem-card { border: 4px solid transparent; }
+.problem-card.right { border-color: var(--good); }
+.problem-card.wrong { border-color: var(--bad); }
+.problem-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 16px; }
+.hint-box { background: #fff7d6; }
+.worked-box { background: var(--good-bg); }
+.worked-box h3 { margin: 4px 0; }
+.review-q { background: var(--surface); border-radius: 16px; padding: 12px 16px; margin: 10px 0; border-left: 6px solid var(--line); }
+.review-q.ok { border-left-color: var(--good); }
+.review-q.bad { border-left-color: var(--bad); }
+.spell-card .input-row { margin-top: 14px; }
+.spell-word { font-size: 3.2rem; font-weight: 800; letter-spacing: 0.06em; margin: 12px 0; }
+.spell-word.small { font-size: 1.4rem; display: inline; }

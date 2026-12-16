@@ -1,0 +1,43 @@
+{
+  "id": "pd033",
+  "programId": "daily-learning",
+  "order": 2033,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M04",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Every Minute Counts",
+  "blurb": "Read times to the minute in two puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella's train leaves at **8:00**. Her clock now shows **7:48**. The walk to the station takes **9 minutes**. If she leaves right now, how many minutes **before** the train leaves will she get there?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "How many minutes is it from 7:48 until 8:00?",
+      "explanation": "1. From 7:48 to 8:00 is **12 minutes** (48 + 12 = 60).\n2. The walk takes 9 of those minutes.\n3. 12 − 9 = 3. She gets there **3 minutes** early."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "On a digital clock, the digits of **3:12** add up to 6, because 3 + 1 + 2 = 6. From 3:00 to 3:59, how many different times have digits that add up to **6**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "The 3 is always there, so the two minute digits must add up to 3. Make a list.",
+      "explanation": "1. The minute digits must add up to 3.\n2. List them: 3:03, 3:12, 3:21, 3:30. (The first minute digit can't be more than 5.)\n3. There are **4 times**."
+    }
+  ]
+}

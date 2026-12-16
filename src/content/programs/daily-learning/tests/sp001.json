@@ -1,0 +1,148 @@
+{
+  "id": "sp001",
+  "programId": "daily-learning",
+  "order": 3001,
+  "section": "spelling",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY05"
+  ],
+  "title": "Long a: ai, ay, a_e",
+  "blurb": "Three ways to spell the long a sound, like in rain, play and cake.",
+  "timeLimitMin": 10,
+  "lesson": [
+    {
+      "title": "Three ways to spell long a",
+      "body": "The long **a** sound says its own name, like in **rain**.\n\nIt is often spelt:\n- **ai** in the middle of a word (ch**ai**n)\n- **ay** at the end of a word (tr**ay**)\n- **a_e**: a, then a letter, then a silent **e** (c**a**k**e**)",
+      "image": "<svg viewBox='0 0 400 196' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#5B8DEF' stroke-width='2'/><rect x='10' y='10' width='120' height='36' rx='10' fill='#5B8DEF'/><text x='70.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>ai</text><text x='70.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>chain</text><text x='70.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>drain</text><text x='70.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>paid</text><text x='70.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44'>explain</text><rect x='140' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#3DB36B' stroke-width='2'/><rect x='140' y='10' width='120' height='36' rx='10' fill='#3DB36B'/><text x='200.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>ay</text><text x='200.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>today</text><text x='200.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>tray</text><text x='200.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>clay</text><rect x='270' y='10' width='120' height='176' rx='10' fill='#fff' stroke='#F0A030' stroke-width='2'/><rect x='270' y='10' width='120' height='36' rx='10' fill='#F0A030'/><text x='330.0' y='35' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>a_e</text><text x='330.0' y='74' font-size='17' text-anchor='middle' fill='#1F2A44'>cake</text><text x='330.0' y='104' font-size='17' text-anchor='middle' fill='#1F2A44'>shade</text><text x='330.0' y='134' font-size='17' text-anchor='middle' fill='#1F2A44'>escape</text></svg>"
+    },
+    {
+      "title": "Look, Say, Cover, Write, Check",
+      "body": "For each word:\n1. **Look** at it and find the long a.\n2. **Say** it slowly.\n3. **Cover** it.\n4. **Write** it.\n5. **Check** it letter by letter.\n\nTip: if long a is at the very end of a word, it is usually **ay**."
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "chain",
+      "sentence": "My bike chain fell off on the hill.",
+      "answer": [
+        "chain"
+      ],
+      "explanation": "Chain has **ai** in the middle for the long a sound."
+    },
+    {
+      "id": "q2",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "drain",
+      "sentence": "The water ran down the drain in the street.",
+      "answer": [
+        "drain"
+      ],
+      "explanation": "Drain has **ai** in the middle, like chain."
+    },
+    {
+      "id": "q3",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "paid",
+      "sentence": "Dad paid for the bread at the bakery.",
+      "answer": [
+        "paid"
+      ],
+      "explanation": "Paid has **ai** in the middle for the long a sound."
+    },
+    {
+      "id": "q4",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "explain",
+      "sentence": "Can you explain how the game works?",
+      "answer": [
+        "explain"
+      ],
+      "explanation": "Explain ends with **ain**: ex + pl + **ai** + n."
+    },
+    {
+      "id": "q5",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "today",
+      "sentence": "We have sport at school today.",
+      "answer": [
+        "today"
+      ],
+      "explanation": "Today ends with **ay**, because long a at the end of a word is usually ay."
+    },
+    {
+      "id": "q6",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "tray",
+      "sentence": "Mum carried the cups on a tray.",
+      "answer": [
+        "tray"
+      ],
+      "explanation": "Tray ends with **ay**: the long a comes at the end."
+    },
+    {
+      "id": "q7",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "clay",
+      "sentence": "I made a little pot out of clay.",
+      "answer": [
+        "clay"
+      ],
+      "explanation": "Clay ends with **ay**: long a at the end of a word."
+    },
+    {
+      "id": "q8",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "cake",
+      "sentence": "We had chocolate cake at the party.",
+      "answer": [
+        "cake"
+      ],
+      "explanation": "Cake is **a_e**: c-a-k, then a silent e makes the a say its name."
+    },
+    {
+      "id": "q9",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "shade",
+      "sentence": "The dog slept in the shade of a big tree.",
+      "answer": [
+        "shade"
+      ],
+      "explanation": "Shade is **a_e**: sh-a-d and a silent e at the end."
+    },
+    {
+      "id": "q10",
+      "type": "spell",
+      "skill": "y3.spelling",
+      "prompt": "Spell the word you hear.",
+      "word": "escape",
+      "sentence": "The puppy tried to escape under the fence.",
+      "answer": [
+        "escape"
+      ],
+      "explanation": "Escape ends in **ape**, an **a_e** pattern: es-c-a-p-e."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "rd007",
+  "programId": "daily-learning",
+  "order": 1007,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Uluru",
+  "blurb": "Learn about a famous rock in the middle of Australia.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Uluru: The Heart of the Desert",
+      "kind": "Information",
+      "body": "In the middle of Australia, a giant rock rises out of the flat red desert. Its name is Uluru, and it is one of the most famous landmarks in the country.\n\n**Where is Uluru?**\n\nUluru is in the south of the Northern Territory, a long way from any big city. It is part of Uluru-Kata Tjuta National Park. Not far away is Kata Tjuta, a group of huge, rounded rocks.\n\n**How big is it?**\n\nUluru is more than 300 metres tall, which is taller than most city skyscrapers. The walking track around its base is about 10 kilometres long, and it takes a few hours to walk all the way around.\n\n**The traditional owners**\n\nThe Anangu are the traditional owners of Uluru. Aboriginal people have lived in this area for many thousands of years. Uluru is a sacred place for Anangu. Its caves and rock walls hold paintings and stories that are very important to them. In 1985, the land was handed back to its traditional owners. Today, Anangu and the park rangers look after the park together.\n\n**Why visitors don't climb Uluru**\n\nFor many years, visitors climbed to the top of Uluru. Anangu asked people not to, because the climb follows a sacred path and it is also very dangerous. In 2019, the climb closed for good. Visitors now walk around the base instead.\n\n**A rock that changes colour**\n\nUluru gets its red colour from iron in the rock. The iron has rusted, a bit like an old nail left out in the rain. During the day, Uluru often looks orange-brown. At sunrise and sunset, it can glow bright red and orange, and crowds gather to watch. After rain, water pours down its sides and parts of the rock look dark and silvery."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which part of Australia is Uluru in?",
+      "choices": [
+        "Tasmania",
+        "Victoria",
+        "the Northern Territory",
+        "New South Wales"
+      ],
+      "answer": 2,
+      "explanation": "The text says \"Uluru is in the south of the Northern Territory\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who are the traditional owners of Uluru?",
+      "choices": [
+        "the Anangu",
+        "the park rangers",
+        "the visitors",
+        "the people of the nearest city"
+      ],
+      "answer": 0,
+      "explanation": "Under \"The traditional owners\", the text says \"The Anangu are the traditional owners of Uluru.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...one of the most famous [[landmarks]] in the country.\" What is a **landmark**?",
+      "choices": [
+        "a map of the desert",
+        "a type of desert animal",
+        "a sign that shows the speed limit",
+        "a well-known place or thing that is easy to recognise"
+      ],
+      "answer": 3,
+      "explanation": "A landmark is a famous place or thing that people know and can easily spot, like Uluru rising out of the flat desert."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What gives Uluru its red colour?",
+      "choices": [
+        "red paint from long ago",
+        "iron in the rock that has rusted",
+        "the red sun shining on it all day",
+        "red flowers growing on it"
+      ],
+      "answer": 1,
+      "explanation": "Under \"A rock that changes colour\", the text says the red comes from iron in the rock that \"has rusted\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would help you find out **how long the walk around Uluru is**?",
+      "choices": [
+        "Where is Uluru?",
+        "How big is it?",
+        "The traditional owners",
+        "A rock that changes colour"
+      ],
+      "answer": 1,
+      "explanation": "The part headed \"How big is it?\" says the walking track around the base is about 10 kilometres long."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do crowds gather to watch Uluru at sunset?",
+      "choices": [
+        "to watch people climb to the top",
+        "to see the rain pour down",
+        "to look for iron nails",
+        "to see it glow bright red and orange"
+      ],
+      "answer": 3,
+      "explanation": "The text says that at sunrise and sunset Uluru \"can glow bright red and orange\". People come to see the colours."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What can visitors do at Uluru today? Choose **two**.",
+      "choices": [
+        "walk around the base",
+        "climb to the top",
+        "watch it change colour at sunset",
+        "take paintings from the caves"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Visitors \"walk around the base instead\" and crowds gather to watch the colours at sunset. The climb closed in 2019."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the climb close in 2019?",
+      "choices": [
+        "Anangu asked people not to climb a sacred path, and it was dangerous.",
+        "The rock had become too hot to touch.",
+        "Too much rain fell that year.",
+        "The walking track was too long."
+      ],
+      "answer": 0,
+      "explanation": "The text says Anangu asked people not to climb \"because the climb follows a sacred path and it is also very dangerous\"."
+    }
+  ]
+}

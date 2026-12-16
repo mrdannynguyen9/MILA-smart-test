@@ -1,0 +1,151 @@
+{
+  "id": "rd027",
+  "programId": "daily-learning",
+  "order": 1027,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "The Bones Inside You",
+  "blurb": "Find out what your skeleton does and how to keep it strong.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Bones Inside You",
+      "kind": "Information",
+      "body": "Stand up, wriggle your fingers and touch your toes. You could not do any of that without your skeleton, the frame of bones inside your body.\n\n**How many bones?**\n\nA grown-up's skeleton has 206 bones. A newborn baby has more, about 300! Many of a baby's bones are small pieces that slowly join together as the child grows. More than half of all your bones are in your hands and feet.\n\n**Big and small**\n\nThe biggest bone in your body is your thigh bone, which runs from your hip to your knee. The smallest bone is deep inside your ear. It is about the size of a grain of rice, and it helps you hear.\n\n**Bones have jobs**\n\nYour skeleton holds you up, like the frame of a tent. Without it, you would flop like a jellyfish. Bones also protect the soft parts inside you. Your skull is a hard helmet around your brain, and your ribs make a cage around your heart and lungs. Muscles pull on your bones to help you move.\n\n**Bones are alive**\n\nBones might look like dry sticks, but they are alive and growing. They are made of living cells. If you break a bone, it can mend itself. A doctor may put a plaster cast on it to keep it still while it heals. In the middle of some bones is a soft, jelly-like part called marrow. Marrow makes new blood for your body.\n\n**Keeping bones strong**\n\nBones need calcium to grow strong. You can find calcium in milk, cheese, yoghurt and some green vegetables. Running, jumping and skipping make your bones stronger too. So the next time you play hopscotch, remember: you are building a better skeleton!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many bones are in a grown-up's skeleton?",
+      "choices": [
+        "206",
+        "300",
+        "106",
+        "26"
+      ],
+      "answer": 0,
+      "explanation": "The section \"How many bones?\" says \"A grown-up's skeleton has 206 bones.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does a baby have more bones than a grown-up?",
+      "choices": [
+        "Grown-ups lose bones when they fall over.",
+        "Some of a baby's small bones join together as it grows.",
+        "Babies need extra bones for crawling.",
+        "Grown-ups' bones stop being alive."
+      ],
+      "answer": 1,
+      "explanation": "The text says many of a baby's bones \"slowly join together as the child grows\", so there are fewer by the time you are grown up."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Your skeleton holds you up, like the [[frame]] of a tent. What is a **frame**?",
+      "choices": [
+        "the cloth on the outside",
+        "the door at the front",
+        "the strong parts that hold something in shape",
+        "the bag you carry it in"
+      ],
+      "answer": 2,
+      "explanation": "A tent frame is the poles that hold it up. Your bones hold your body up in the same way."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** body parts does the text say are protected by bones?",
+      "choices": [
+        "the skin",
+        "the toenails",
+        "the tongue",
+        "the brain",
+        "the heart"
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "The skull is \"a hard helmet around your brain\" and the ribs \"make a cage around your heart and lungs\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Under which heading would you find out how to keep your bones healthy?",
+      "choices": [
+        "Big and small",
+        "How many bones?",
+        "Bones have jobs",
+        "Keeping bones strong"
+      ],
+      "answer": 3,
+      "explanation": "That section tells you about calcium and about running, jumping and skipping."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The author says that without a skeleton, \"you would flop like a jellyfish\". What does this mean?",
+      "choices": [
+        "You would be floppy, with nothing to hold you up.",
+        "You would be able to swim well.",
+        "You would sting people.",
+        "You would turn see-through."
+      ],
+      "answer": 0,
+      "explanation": "A jellyfish has no bones and is soft and floppy. The author is showing how bones hold us up."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does bone marrow do?",
+      "choices": [
+        "It helps you hear.",
+        "It makes new blood.",
+        "It joins broken bones together.",
+        "It covers the outside of bones."
+      ],
+      "answer": 1,
+      "explanation": "The section \"Bones are alive\" says \"Marrow makes new blood for your body.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author end the text by talking about hopscotch?",
+      "choices": [
+        "to teach the rules of hopscotch",
+        "to warn that hopscotch can break bones",
+        "to show that playing and moving help to build strong bones",
+        "to start a story about playtime"
+      ],
+      "answer": 2,
+      "explanation": "The last section says jumping and skipping make bones stronger, so playing hopscotch helps build \"a better skeleton\"."
+    }
+  ]
+}

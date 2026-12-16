@@ -1,0 +1,143 @@
+{
+  "id": "rd031",
+  "programId": "daily-learning",
+  "order": 1031,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "Teta's Secret Ingredient",
+  "blurb": "Layla bakes bread with her grandmother and learns a secret.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Teta's Secret Ingredient",
+      "kind": "Story",
+      "body": "The Maple Street party was on Saturday, and every family was bringing a plate of food to share. Layla wanted to bring something special.\n\n\"Teta,\" she said to her grandmother, \"can we make your za'atar bread? Everybody loves it.\"\n\nTeta smiled. \"Yes, habibti. But you must use my secret ingredient.\"\n\n\"What is it?\" Layla asked.\n\n\"You'll find out,\" said Teta, tying an apron around Layla's waist.\n\nThey mixed flour, water, yeast, salt and a little sugar in Teta's big blue bowl. Layla kneaded the dough, pushing and folding until her arms were tired and the dough felt as smooth as a pillow. Then Teta covered the bowl with a tea towel and put it on the sunny windowsill.\n\n\"Now what?\" said Layla.\n\n\"Now we wait.\"\n\nLayla waited for one minute. She peeked under the tea towel. The dough looked exactly the same. She waited two more minutes and peeked again. Nothing.\n\n\"Teta, I think it's broken,\" she groaned. \"Can't we just cook it now?\"\n\n\"Patience,\" said Teta, and she handed Layla a pencil and some paper. \"While we wait, make a sign for our plate.\"\n\nLayla drew a picture of the bread and wrote its name in big green letters. Then she helped Teta mix the za'atar, a blend of dried thyme, sesame seeds and sumac, with golden olive oil. The kitchen smelled like summer.\n\nWhen Layla finally lifted the tea towel, she gasped. The dough had puffed up to twice its size, soft and round like a cloud. They rolled it flat, spread the za'atar on top and baked it until it was golden.\n\nAt the street party, the plate of za'atar bread was empty in ten minutes. Mr Kowalski from number twelve asked for the recipe.\n\n\"It's easy,\" said Layla. \"Flour, water, yeast, salt, a little sugar and the secret ingredient.\"\n\n\"What's that?\" asked Mr Kowalski.\n\nLayla grinned at Teta. \"Patience,\" she said."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was every family bringing to the street party?",
+      "choices": [
+        "a sign for the street",
+        "a plate of food to share",
+        "a chair to sit on",
+        "a present for Teta"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says \"every family was bringing a plate of food to share\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Layla [[kneaded]] the dough. What does **kneaded** mean?",
+      "choices": [
+        "cooked it in the oven",
+        "cut it into pieces",
+        "covered it with a towel",
+        "pushed and folded it with her hands"
+      ],
+      "answer": 3,
+      "explanation": "The story explains that Layla kneaded the dough by \"pushing and folding\" it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why did Layla keep peeking under the tea towel?",
+      "choices": [
+        "She was impatient for the dough to be ready.",
+        "She was checking whether the dough was cold.",
+        "She wanted to eat the raw dough.",
+        "Teta asked her to keep watching it."
+      ],
+      "answer": 0,
+      "explanation": "She peeked after only one minute, then again, and groaned \"Can't we just cook it now?\" She did not want to wait."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Teta give Layla a pencil and some paper?",
+      "choices": [
+        "so she could write down the recipe",
+        "so she could do her homework",
+        "to give her something to do while the dough rose",
+        "to draw a map of the street"
+      ],
+      "answer": 2,
+      "explanation": "Teta said, \"While we wait, make a sign for our plate.\" It kept Layla busy during the waiting time."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Layla and Teta mixed the flour, water and yeast.",
+        "Layla kneaded the dough.",
+        "Layla made a sign for the plate.",
+        "The dough puffed up to twice its size.",
+        "The plate of bread was empty at the party."
+      ],
+      "explanation": "They mixed, Layla kneaded, she made a sign while waiting, the dough rose, and then the bread was eaten at the party."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows Layla was surprised when she saw the dough.",
+      "sentence": "When Layla finally lifted the tea towel, she gasped.",
+      "answer": [
+        8
+      ],
+      "explanation": "When you gasp, you suddenly breathe in because you are surprised. The dough had grown to twice its size."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What was Teta's secret ingredient?",
+      "choices": [
+        "a little sugar",
+        "patience, or waiting for the dough to rise",
+        "za'atar",
+        "golden olive oil"
+      ],
+      "answer": 1,
+      "explanation": "Teta said \"Patience\" when Layla wanted to rush, and at the end Layla tells Mr Kowalski the secret ingredient is \"Patience\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How do you know the people at the party liked the bread?",
+      "choices": [
+        "Layla made a sign with big green letters.",
+        "The kitchen smelled like summer.",
+        "Teta tied an apron around Layla.",
+        "The plate was empty in ten minutes, and Mr Kowalski asked for the recipe."
+      ],
+      "answer": 3,
+      "explanation": "People only ask for a recipe, and eat a plateful that quickly, when they really like the food."
+    }
+  ]
+}

@@ -36,12 +36,13 @@ function checkTest(file, program) {
   if (!Number.isInteger(t.order) || t.order < 1) err(where, 'order must be a positive integer')
   if (!program.sections.some((s) => s.id === t.section)) err(where, `unknown section "${t.section}"`)
   for (const k of ['title', 'blurb']) if (!isStr(t[k])) err(where, `missing ${k}`)
+  if (t.hint !== undefined) err(where, 'hint goes on a question, not the test')
   if (!(t.timeLimitMin > 0)) err(where, 'timeLimitMin must be > 0')
   if (t.stage !== undefined && !(program.stages ?? []).some((s) => s.id === t.stage)) err(where, `unknown stage "${t.stage}"`)
   if (program.stages && !t.bonus && !t.stage) err(where, 'this program has stages: every test needs a "stage"')
   if (t.intro !== undefined && (!isStr(t.intro?.title) || !isStr(t.intro?.body))) err(where, 'intro needs a title and body')
-  if (t.curriculum !== undefined && (!Array.isArray(t.curriculum) || !t.curriculum.every((c) => /^VC2M[0-9F]+[A-Z]+\d\d$/.test(c))))
-    err(where, 'curriculum must be a list of Victorian Curriculum 2.0 codes like VC2M3N04')
+  if (t.curriculum !== undefined && (!Array.isArray(t.curriculum) || !t.curriculum.every((c) => /^VC2[ME][0-9F]+[A-Z]+\d\d$/.test(c))))
+    err(where, 'curriculum must be a list of Victorian Curriculum 2.0 codes like VC2M3N04 or VC2E3LY05')
   if (t.lesson !== undefined) checkSlides(where, t.lesson, program)
   // Daily Learning Skill of the Day: lesson + 24 questions, tagged with the curriculum.
   if (program.routine && t.section === 'skill') {
@@ -49,6 +50,28 @@ function checkTest(file, program) {
     if (!t.curriculum?.length) err(where, 'Skill of the Day needs curriculum codes')
     if (!Number.isInteger(t.yearLevel)) err(where, 'Skill of the Day needs yearLevel')
     if (t.questions?.length !== 24) err(where, `Skill of the Day needs 24 questions (has ${t.questions?.length})`)
+  }
+  if (program.routine && t.section === 'problem') {
+    if (!t.curriculum?.length) err(where, 'Problem of the Day needs curriculum codes')
+    if (!Number.isInteger(t.yearLevel)) err(where, 'Problem of the Day needs yearLevel')
+    if (t.questions?.length !== 2) err(where, `Problem of the Day needs 2 problems (has ${t.questions?.length})`)
+    for (const q of t.questions ?? []) if (!isStr(q.hint)) err(where, `${q.id}: Problem of the Day needs a hint`)
+    for (const q of t.questions ?? []) if (!['mc', 'input'].includes(q.type)) err(where, `${q.id}: Problem of the Day uses mc or input questions`)
+  }
+  if (program.routine && t.section === 'reading') {
+    if (!t.curriculum?.length) err(where, 'Reading needs curriculum codes')
+    if (!Number.isInteger(t.yearLevel)) err(where, 'Reading needs yearLevel')
+    if (t.passages?.length !== 1) err(where, 'Reading needs exactly 1 passage')
+    if (t.questions?.length !== 8) err(where, `Reading needs 8 questions (has ${t.questions?.length})`)
+    for (const q of t.questions ?? []) if (q.passageId !== t.passages?.[0]?.id) err(where, `${q.id}: needs passageId of the passage`)
+    const words = (t.passages?.[0]?.body ?? '').split(/\s+/).filter(Boolean).length
+    if (words < 220 || words > 450) warn.push(`${where}: passage has ${words} words (aim for 250–400)`)
+  }
+  if (program.routine && t.section === 'spelling') {
+    if (!t.curriculum?.length) err(where, 'Spelling list needs curriculum codes')
+    if (!Number.isInteger(t.yearLevel)) err(where, 'Spelling list needs yearLevel')
+    if (!Array.isArray(t.lesson) || !t.lesson.length) err(where, 'Spelling list needs a lesson about its pattern')
+    if (t.questions?.length !== 10 || !t.questions.every((q) => q.type === 'spell')) err(where, 'Spelling list needs exactly 10 spell questions')
   }
 
   if (t.kind === 'writing') {

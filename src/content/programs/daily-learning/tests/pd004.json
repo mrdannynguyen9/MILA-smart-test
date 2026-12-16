@@ -1,0 +1,43 @@
+{
+  "id": "pd004",
+  "programId": "daily-learning",
+  "order": 2004,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01",
+    "VC2M3N08"
+  ],
+  "title": "Odd Street",
+  "blurb": "Odd and even numbers hide in today's puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tom's locker number is between 20 and 30. It is an odd number. Its ones digit is bigger than 7. What is Tom's locker number?",
+      "inputMode": "numeric",
+      "answer": [
+        "29"
+      ],
+      "hint": "Write down the numbers from 21 to 29. Which ones are odd?",
+      "explanation": "1. The odd numbers between 20 and 30 are 21, 23, 25, 27 and 29.\n2. The only one with a ones digit bigger than 7 is **29**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "On Odd Street, the houses are numbered 1, 3, 5, 7, 9 and so on. Ella lives in the **10th** house. What is her house number?",
+      "image": "<svg viewBox='0 0 420 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='96' width='420' height='24' fill='#BBBBBB'/><rect x='12' y='50' width='52' height='46' fill='#F6D7A7' stroke='#A0703A' stroke-width='2'/><polygon points='8,50 38,24 68,50' fill='#D05A4A' stroke='#8A3328' stroke-width='2'/><rect x='30' y='72' width='16' height='24' fill='#8A5A2B'/><text x='38' y='66' font-size='14' text-anchor='middle' fill='#333'>1</text><rect x='80' y='50' width='52' height='46' fill='#F6D7A7' stroke='#A0703A' stroke-width='2'/><polygon points='76,50 106,24 136,50' fill='#D05A4A' stroke='#8A3328' stroke-width='2'/><rect x='98' y='72' width='16' height='24' fill='#8A5A2B'/><text x='106' y='66' font-size='14' text-anchor='middle' fill='#333'>3</text><rect x='148' y='50' width='52' height='46' fill='#F6D7A7' stroke='#A0703A' stroke-width='2'/><polygon points='144,50 174,24 204,50' fill='#D05A4A' stroke='#8A3328' stroke-width='2'/><rect x='166' y='72' width='16' height='24' fill='#8A5A2B'/><text x='174' y='66' font-size='14' text-anchor='middle' fill='#333'>5</text><rect x='216' y='50' width='52' height='46' fill='#F6D7A7' stroke='#A0703A' stroke-width='2'/><polygon points='212,50 242,24 272,50' fill='#D05A4A' stroke='#8A3328' stroke-width='2'/><rect x='234' y='72' width='16' height='24' fill='#8A5A2B'/><text x='242' y='66' font-size='14' text-anchor='middle' fill='#333'>7</text><rect x='284' y='50' width='52' height='46' fill='#F6D7A7' stroke='#A0703A' stroke-width='2'/><polygon points='280,50 310,24 340,50' fill='#D05A4A' stroke='#8A3328' stroke-width='2'/><rect x='302' y='72' width='16' height='24' fill='#8A5A2B'/><text x='310' y='66' font-size='14' text-anchor='middle' fill='#333'>9</text><text x='378' y='70' font-size='28' text-anchor='middle' fill='#555'>…</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "19"
+      ],
+      "hint": "Keep counting on in odd numbers and keep track of which house you are up to.",
+      "explanation": "1. The odd numbers go up by 2: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19.\n2. Count them: the 10th one is **19**."
+    }
+  ]
+}

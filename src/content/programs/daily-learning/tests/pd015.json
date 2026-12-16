@@ -1,0 +1,46 @@
+{
+  "id": "pd015",
+  "programId": "daily-learning",
+  "order": 2015,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Check It!",
+  "blurb": "Use adding and subtracting to check each other.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella worked out 403 − 167 and got 246. Check her answer by adding. If she is wrong, what is the right answer?",
+      "inputMode": "numeric",
+      "answer": [
+        "236"
+      ],
+      "hint": "If 403 − 167 = 246, then 246 + 167 should make 403. Does it?",
+      "explanation": "1. Check: 246 + 167 = 413. That's not 403, so Ella is wrong.\n2. 413 is 10 too big, so the answer should be 10 less: **236**.\n3. Check: 236 + 167 = 403. ✓"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Three numbers make a fact family. Two of them are **58** and **134**. What could the third number be?",
+      "choices": [
+        "76 only",
+        "192 only",
+        "76 or 192",
+        "86 or 192"
+      ],
+      "answer": 2,
+      "hint": "The missing number might be the biggest number in the family, or it might not be. Try both.",
+      "explanation": "1. If 134 is the biggest: 134 − 58 = **76**, and 58 + 76 = 134. ✓\n2. If the missing number is the biggest: 58 + 134 = **192**. ✓\n3. So it could be **76 or 192**."
+    }
+  ]
+}

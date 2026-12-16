@@ -1,0 +1,45 @@
+{
+  "id": "pd031",
+  "programId": "daily-learning",
+  "order": 2031,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Who Came When?",
+  "blurb": "Put times in order and count the ferries.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four friends met at the park. **Kai** came at half past 2. **Lily** came at quarter to 3. **Sam** came at quarter past 2. **Ned** came at 3 o'clock. Who arrived **second**?",
+      "choices": [
+        "Sam",
+        "Kai",
+        "Lily",
+        "Ned"
+      ],
+      "answer": 1,
+      "hint": "Write each time in numbers, like 2:30, then put them in order from earliest.",
+      "explanation": "1. Sam 2:15, Kai 2:30, Lily 2:45, Ned 3:00.\n2. In order: Sam first, then Kai.\n3. **Kai** arrived second."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A ferry leaves the wharf at **7 o'clock**, then every quarter of an hour after that: quarter past 7, half past 7, quarter to 8, and so on. How many ferries leave from 7 o'clock up to and including **9 o'clock**?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "hint": "How many ferries leave in one hour? Don't forget the very last one.",
+      "explanation": "1. From 7 o'clock to quarter to 8: 7:00, 7:15, 7:30, 7:45 = **4 ferries**.\n2. From 8 o'clock to quarter to 9: another **4 ferries**.\n3. Plus the 9 o'clock ferry: 4 + 4 + 1 = **9 ferries**."
+    }
+  ]
+}

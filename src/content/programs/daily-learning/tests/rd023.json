@@ -1,0 +1,148 @@
+{
+  "id": "rd023",
+  "programId": "daily-learning",
+  "order": 1023,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Band at Number Nine",
+  "blurb": "A noisy poem about a Saturday band practice that wakes up a whole street.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Band at Number Nine",
+      "kind": "Poem",
+      "body": "On Saturday at ten o'clock, when all the street is still,\na sound comes out of Number Nine and rolls on down the hill.\nIt starts with Mr Lee, who plays his big brass tuba: OOM!\nIt shakes the pictures on our walls and rattles every room.\n\nThen Lily on the trumpet gives a bright and brassy TOOT,\nand Grandpa Joe joins in upon his soft and silver flute.\nThe drummer is a teenager whose drumming's just begun:\nhe goes BA-DOOM, BA-DOOM, CRASH-BOOM! and thinks it's lots of fun.\n\nThe cat next door goes up a tree. The dog begins to howl.\nMrs Green across the road puts on her grumpy scowl.\nShe stomps up to her gate and calls, \"That noise is far too loud!\"\nBut by the time the chorus comes, she's swaying with the crowd.\n\nFor something happens in our street when Number Nine begins:\nthe postie dances on his bike, a toddler claps and grins,\nthe man who washes cars all day goes swish and swash in time,\nand even magpies on the wire are warbling out in rhyme.\n\nThe tuba goes OOM-PAH, OOM-PAH. The trumpet climbs up high.\nThe flute is like a little bird that flutters through the sky.\nThe drums go thump inside my chest like thunder far away,\nI tap my feet and hum along. I want the band to stay!\n\nAt twelve o'clock the music stops. The street is still once more.\nMrs Green says, \"Thank goodness!\" and she shuts her garden door.\nBut later, as I pass her house, I hear a little tune:\nshe's humming like a tuba, and she's grinning like the moon."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which instrument does Mr Lee play?",
+      "choices": [
+        "the trumpet",
+        "the flute",
+        "the drums",
+        "the tuba"
+      ],
+      "answer": 3,
+      "explanation": "The first verse says \"It starts with Mr Lee, who plays his big brass tuba\"."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Which **two** words from the poem copy the sound an instrument makes?",
+      "choices": [
+        "brassy",
+        "silver",
+        "OOM",
+        "grumpy",
+        "TOOT"
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "OOM is the sound of the tuba and TOOT is the sound of the trumpet. Words that copy sounds are called onomatopoeia."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does Mrs Green feel when the band first starts playing?",
+      "choices": [
+        "annoyed",
+        "proud",
+        "sleepy",
+        "scared"
+      ],
+      "answer": 0,
+      "explanation": "She \"puts on her grumpy scowl\", stomps to her gate and says the noise is \"far too loud\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How do Mrs Green's feelings change during the poem?",
+      "choices": [
+        "She starts off happy but gets angrier and angrier.",
+        "She stays grumpy all the way through.",
+        "She starts off grumpy but ends up enjoying the music.",
+        "She joins the band and plays the flute."
+      ],
+      "answer": 2,
+      "explanation": "At first she scowls, but soon she is \"swaying with the crowd\", and at the end she is humming and grinning."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"The flute is like a little bird that flutters through the sky.\" Why does the poet compare the flute to a bird?",
+      "choices": [
+        "The flute is covered in feathers.",
+        "The flute makes light, high sounds, like a bird.",
+        "Grandpa Joe is very small.",
+        "A bird flew away with the flute."
+      ],
+      "answer": 1,
+      "explanation": "Birds sing high, light notes and flutter quickly. The poet is describing how the flute sounds."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Tap the word that rhymes with **howl**.",
+      "sentence": "Mrs Green across the road puts on her grumpy scowl.",
+      "answer": [
+        9
+      ],
+      "explanation": "Scowl and howl end with the same sound, -owl. The poem rhymes at the end of each pair of lines."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is the poem organised?",
+      "choices": [
+        "It lists the instruments from smallest to biggest.",
+        "Each verse is about a different street.",
+        "It goes backwards from twelve o'clock to ten o'clock.",
+        "It follows the band practice from when it starts to when it stops."
+      ],
+      "answer": 3,
+      "explanation": "The first verse begins \"at ten o'clock\" when the music starts, and the last verse begins \"At twelve o'clock the music stops\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of the poem?",
+      "choices": [
+        "Music can bring a whole street together.",
+        "The tuba is the best instrument.",
+        "Bands should never practise on Saturdays.",
+        "Cats are scared of trumpets."
+      ],
+      "answer": 0,
+      "explanation": "When the band plays, the postie, the toddler, the car washer, the magpies and even grumpy Mrs Green join in."
+    }
+  ]
+}

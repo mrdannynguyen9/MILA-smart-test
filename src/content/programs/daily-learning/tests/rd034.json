@@ -1,0 +1,151 @@
+{
+  "id": "rd034",
+  "programId": "daily-learning",
+  "order": 1034,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Start the Day with a Wriggle",
+  "blurb": "Should every school day begin with ten minutes of moving? Read one writer's view.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Start the Day with a Wriggle",
+      "kind": "Persuasive text",
+      "body": "Picture this: it is nine o'clock on a cold winter morning. Our class is sitting at our desks, yawning, slumping and staring at the clock. Our bodies have arrived at school, but our brains are still in bed! I believe every school day should start with ten minutes of movement before lessons begin.\n\nFirstly, moving our bodies wakes up our brains. When we dance, stretch or jog, our hearts beat faster and pump more blood around our bodies, including to our brains. Many teachers say students listen better and think more clearly after they have been active.\n\nSecondly, many children do not get enough exercise. Health experts say children should be active for at least one hour every day. Some children travel to school by car and then sit for most of the day. Ten minutes every morning adds up to fifty minutes over a school week. That is almost one extra hour of exercise for every student, every week.\n\nThirdly, it would be fun! Each class could take turns choosing the activity: a dance to a favourite song, a game of Simon Says, some yoga stretches or a quick run around the oval. Starting the day with a laugh puts everyone in a good mood.\n\nSome people might say that ten minutes of moving means ten minutes less learning. But if students are more awake, they will learn more in the time that is left. Others might worry about getting hot and sweaty. On hot days, the activities could be gentle, such as stretching or balance games.\n\nOur bodies are made to move, not to sit still all day. Let's swap those morning yawns for star jumps. Ten minutes is all it takes!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main opinion?",
+      "choices": [
+        "School should start later in the morning.",
+        "Children should walk to school every day.",
+        "Lunchtime should be ten minutes longer.",
+        "Every school day should start with ten minutes of movement."
+      ],
+      "answer": 3,
+      "explanation": "The writer says \"I believe every school day should start with ten minutes of movement before lessons begin.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How long do health experts say children should be active every day?",
+      "choices": [
+        "ten minutes",
+        "at least one hour",
+        "fifty minutes",
+        "all day long"
+      ],
+      "answer": 1,
+      "explanation": "The second reason says children \"should be active for at least one hour every day\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer say 'Ten minutes every morning adds up to fifty minutes over a school week'?",
+      "choices": [
+        "to show that a small amount of time each day adds up to a lot",
+        "to complain that the school week is too long",
+        "to show that fifty minutes is too much exercise",
+        "to teach readers how to tell the time"
+      ],
+      "answer": 0,
+      "explanation": "Ten minutes sounds small, but five lots of ten minutes is fifty minutes. The writer uses this to make the idea sound worthwhile."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The class is yawning, [[slumping]] and staring. What does **slumping** mean?",
+      "choices": [
+        "jumping up and down",
+        "talking loudly",
+        "sitting in a droopy, tired way",
+        "writing quickly"
+      ],
+      "answer": 2,
+      "explanation": "The class is tired and their \"brains are still in bed\", so they are sagging down in their chairs."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the job of the first paragraph?",
+      "choices": [
+        "to give the last reason",
+        "to answer people who disagree",
+        "to list the activities",
+        "to set the scene and give the writer's opinion"
+      ],
+      "answer": 3,
+      "explanation": "It paints a picture of a sleepy class, then states the opinion: \"I believe every school day should start with ten minutes of movement\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** activities does the writer suggest?",
+      "choices": [
+        "yoga stretches",
+        "swimming laps",
+        "a spelling quiz",
+        "a game of cricket",
+        "a game of Simon Says"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "The third reason lists a dance, a game of Simon Says, yoga stretches or a quick run around the oval."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does the writer mean by 'our brains are still in bed'?",
+      "choices": [
+        "We left our brains at home.",
+        "We still feel sleepy and can't think clearly.",
+        "We are still lying in bed.",
+        "We are dreaming about our beds."
+      ],
+      "answer": 1,
+      "explanation": "Brains can't really stay in bed. The writer means the students are at school but still feel half asleep."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How does the writer answer people who worry about getting hot and sweaty?",
+      "choices": [
+        "On hot days the activities could be gentle.",
+        "Students could have a shower afterwards.",
+        "The movement could happen indoors with fans.",
+        "Students could bring spare clothes."
+      ],
+      "answer": 0,
+      "explanation": "The text says \"On hot days, the activities could be gentle, such as stretching or balance games.\""
+    }
+  ]
+}

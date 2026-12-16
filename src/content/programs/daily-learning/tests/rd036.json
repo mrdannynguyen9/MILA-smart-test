@@ -1,0 +1,143 @@
+{
+  "id": "rd036",
+  "programId": "daily-learning",
+  "order": 1036,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "The Beat Goes On",
+  "blurb": "Ollie can't play the recorder, but he finds another way to help on concert night.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Beat Goes On",
+      "kind": "Story",
+      "body": "Everyone in 3K was learning the recorder for the end-of-term concert. Everyone except Ollie.\n\nIt wasn't that he didn't try. He tried every day. But whenever Ollie blew into his recorder, it made a sound like a startled seagull. SQUEEEAK! The whole class would giggle, and Ollie's cheeks would burn red.\n\nOne lunchtime, Mr Abebe found Ollie sitting alone, tapping two pencils on an upside-down rubbish bin. Tap-tap-TAP, tap-tap-TAP. The rhythm was steady and strong, like a clock that could dance.\n\nMr Abebe listened for a long moment. Then he said, \"Ollie, how would you like a new job in the concert?\"\n\nThe next day, a big blue bucket and two wooden drumsticks were waiting next to Ollie's chair. \"Every band needs someone to keep the beat,\" said Mr Abebe. \"Your job is to hold everyone together.\"\n\nOn concert night, the school hall was packed. Ollie's knees shook as 3K walked onto the stage. Mr Abebe pressed play, and a backing track boomed from the speakers. The recorders began their song.\n\nHalfway through, the lights flickered. The speakers crackled, then fell silent. The hall went dim. A few recorders stopped. Someone in the audience said, \"Oh no.\"\n\nOllie looked at the worried faces around him. Then he lifted his drumsticks and began. Boom-tap-tap, boom-tap-tap. Steady. Strong. Just like at lunchtime.\n\nOne recorder joined in. Then another. Soon the whole class was playing again, following Ollie's beat through the half-dark. When the last note ended, there was a moment of silence. Then the audience leapt to their feet, clapping and cheering.\n\nAfter the concert, Priya, who had giggled loudest at the seagull squeak, ran up to him. \"That was amazing,\" she said. \"You saved the whole song.\"\n\nOllie grinned. His cheeks were red again, but this time he didn't mind at all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was the problem with Ollie's recorder playing?",
+      "choices": [
+        "He forgot all the notes.",
+        "His recorder was broken.",
+        "He played much too quietly.",
+        "It made a squeaky sound like a seagull."
+      ],
+      "answer": 3,
+      "explanation": "The story says his recorder \"made a sound like a startled seagull. SQUEEEAK!\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Ollie feel when the class giggled at his recorder?",
+      "choices": [
+        "proud",
+        "embarrassed",
+        "angry",
+        "sleepy"
+      ],
+      "answer": 1,
+      "explanation": "His \"cheeks would burn red\". People often go red in the face when they are embarrassed."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The recorder sounded like a [[startled]] seagull. What does **startled** mean?",
+      "choices": [
+        "very hungry",
+        "sleepy and slow",
+        "suddenly frightened or surprised",
+        "happy and calm"
+      ],
+      "answer": 2,
+      "explanation": "A startled bird gives a sudden, sharp squawk. That is how the recorder sounded."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mr Abebe give Ollie a bucket drum?",
+      "choices": [
+        "He heard that Ollie was good at keeping a steady rhythm.",
+        "He wanted Ollie to stop playing music.",
+        "Ollie asked for a drum for his birthday.",
+        "The recorders had all been lost."
+      ],
+      "answer": 0,
+      "explanation": "Mr Abebe \"listened for a long moment\" to Ollie's \"steady and strong\" rhythm on the bin, then offered him a new job."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Ollie tapped pencils on a bin at lunchtime.",
+        "Mr Abebe gave Ollie a bucket and drumsticks.",
+        "The speakers went silent.",
+        "Ollie began to drum.",
+        "The audience clapped and cheered."
+      ],
+      "explanation": "Mr Abebe heard Ollie at lunchtime, gave him the drum, and on concert night the speakers stopped, Ollie drummed, and the audience cheered."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was the class able to keep playing after the speakers stopped?",
+      "choices": [
+        "The lights came back on.",
+        "The backing track started again.",
+        "Mr Abebe sang the song.",
+        "They could follow Ollie's beat."
+      ],
+      "answer": 3,
+      "explanation": "The story says the whole class was \"following Ollie's beat through the half-dark\"."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the audience got up very quickly and excitedly.",
+      "sentence": "Then the audience leapt to their feet, clapping and cheering.",
+      "answer": [
+        3
+      ],
+      "explanation": "Leapt means jumped. The audience jumped up because they were so excited."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of this story?",
+      "choices": [
+        "Recorders are too hard to play.",
+        "Everyone has their own special talent.",
+        "Concerts should be held in the daytime.",
+        "You should never laugh at a concert."
+      ],
+      "answer": 1,
+      "explanation": "Ollie was not good at the recorder, but his talent for rhythm saved the song."
+    }
+  ]
+}

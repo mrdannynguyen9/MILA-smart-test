@@ -1,0 +1,147 @@
+{
+  "id": "rd030",
+  "programId": "daily-learning",
+  "order": 1030,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Nellie Melba: A Voice from Melbourne",
+  "blurb": "Meet the Australian singer who became famous around the world, and even had a dessert named after her.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Nellie Melba: A Voice from Melbourne",
+      "kind": "Biography",
+      "body": "Long before radio, television or the internet, one Australian woman became famous all around the world for her voice. Her name was Nellie Melba.\n\n**Early life**\n\nNellie was born Helen Porter Mitchell in Richmond, Melbourne, in 1861. Her family loved music, and Helen was singing and playing the piano when she was still very young.\n\n**Off to Europe**\n\nIn 1886, when she was in her twenties, Helen sailed to Europe to learn to sing opera. An opera is a play where the story is sung instead of spoken. Her singing teacher in Paris was very impressed by her voice. Helen took a stage name, \"Melba\", after her home city of Melbourne.\n\n**A world star**\n\nNellie Melba sang in the great opera houses of London, Paris and New York. Kings and queens came to hear her. She also made many recordings, so people could listen to her voice on gramophones in their own homes.\n\n**A dessert with her name**\n\nA famous chef in London made a new dessert in her honour: peaches and vanilla ice cream with raspberry sauce. He called it Peach Melba. Thin, crunchy Melba toast is named after her too.\n\n**Coming home**\n\nMelba always loved Australia. She came home to sing many times and helped young Australian singers. During World War I, she raised a great deal of money to help people affected by the war.\n\nShe said goodbye to her audiences so many times that Australians still use a saying about her. When someone keeps saying they are leaving but never goes, people say they have had \"more farewells than Nellie Melba\".\n\nMelba died in 1931. Today her face is on the Australian 100-dollar note, so her story travels all over the country in people's wallets."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was Nellie Melba's real name?",
+      "choices": [
+        "Nellie Mitchell",
+        "Helen Melba",
+        "Helen Porter Mitchell",
+        "Nellie Porter"
+      ],
+      "answer": 2,
+      "explanation": "The section \"Early life\" says \"Nellie was born Helen Porter Mitchell\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Where did the name **Melba** come from?",
+      "choices": [
+        "It was her mother's name.",
+        "It came from Melbourne, her home city.",
+        "It came from a dessert.",
+        "It was her teacher's name."
+      ],
+      "answer": 1,
+      "explanation": "The text says she took the stage name \"Melba\", \"after her home city of Melbourne\". The dessert was named after her later."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is an **opera**, according to the text?",
+      "choices": [
+        "a play where the story is sung",
+        "a kind of musical instrument",
+        "a large theatre building",
+        "a song played on the radio"
+      ],
+      "answer": 0,
+      "explanation": "The text explains: \"An opera is a play where the story is sung instead of spoken.\""
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Melba's life in order.",
+      "items": [
+        "Helen was born in Melbourne.",
+        "She sailed to Europe to learn opera.",
+        "She sang in opera houses in London, Paris and New York.",
+        "She raised money during World War I.",
+        "Her face was put on the 100-dollar note."
+      ],
+      "explanation": "The biography tells her life in time order, from her birth in 1861 to how she is remembered today."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is this biography organised?",
+      "choices": [
+        "from her most famous song to her least famous",
+        "as a list of questions and answers",
+        "as a diary written by Melba",
+        "in time order, from her birth to today"
+      ],
+      "answer": 3,
+      "explanation": "It starts with her birth in 1861, then her trip to Europe, her fame, her return home, her death in 1931 and how she is remembered today."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is in a Peach Melba?",
+      "choices": [
+        "peaches, toast and honey",
+        "peach jam on crunchy toast",
+        "peaches, vanilla ice cream and raspberry sauce",
+        "raspberries, cream and sponge cake"
+      ],
+      "answer": 2,
+      "explanation": "The section \"A dessert with her name\" lists peaches, vanilla ice cream and raspberry sauce."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does **farewells** mean in \"more farewells than Nellie Melba\"?",
+      "choices": [
+        "concerts",
+        "goodbyes",
+        "presents",
+        "long trips"
+      ],
+      "answer": 1,
+      "explanation": "The text says she \"said goodbye to her audiences so many times\", so farewells are goodbyes."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author mention the 100-dollar note at the end?",
+      "choices": [
+        "to show that Australians still remember and honour Melba today",
+        "to tell how much opera tickets cost",
+        "to explain how Melba became rich",
+        "to teach readers about saving money"
+      ],
+      "answer": 0,
+      "explanation": "Putting her face on money is a way of honouring her, and it shows she is still remembered long after 1931."
+    }
+  ]
+}

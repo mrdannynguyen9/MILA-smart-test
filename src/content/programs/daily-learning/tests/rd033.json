@@ -1,0 +1,146 @@
+{
+  "id": "rd033",
+  "programId": "daily-learning",
+  "order": 1033,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Art Camp Diary",
+  "blurb": "Read a week of diary entries from a school holiday art camp.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Art Camp Diary",
+      "kind": "Diary",
+      "body": "**Monday**\n\nToday was the first day of Holiday Art Camp at the community centre. There are twelve kids, and our teacher is an artist called Marco. He has paint on his glasses, paint on his shoes and even a bit of paint in his beard.\n\nWe made coil pots out of clay. You roll the clay into long snakes, then wind them round and round on top of each other. Then you smooth the inside with your thumb. My pot leaned to one side, as if it was tired. Marco said that gives it character. The pots have to dry for days and days before they go into the kiln, which is a special oven that makes clay hard.\n\n**Tuesday**\n\nPrinting day! We cut shapes into halves of potatoes, dipped them in paint and stamped them onto paper. I made a pattern of blue and yellow stars. My friend Zara cut a fish shape, but when she printed it, the fish was facing the wrong way. Marco explained that prints always come out backwards, like your face in a mirror. Now I want to print my name, but I will have to carve the letters back to front. That will be tricky!\n\n**Thursday**\n\nWe painted outside in the park with watercolours. I was painting the big fig tree when a gust of wind flipped my paper over and dropped it face down on the grass. When I picked it up, it had a smudgy green patch with bits of grass stuck to it. I nearly cried. But Marco said, \"Accidents can be the start of something new.\" I turned the patch into a bush with a little bird hiding in it. Now it's my favourite painting.\n\n**Friday**\n\nToday was the exhibition. We hung our work on the walls, and our families came to look. Mum and Nan walked around slowly, as if they were in a real gallery. My pot was on a table, still drying and still leaning. Nan said it was her favourite thing in the whole room.\n\nI didn't want camp to end. Marco gave everyone a sketchbook and said, \"Artists draw every day.\" So that's what I'm going to do."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What kind of text is this?",
+      "choices": [
+        "a letter",
+        "a news report",
+        "a diary",
+        "a set of instructions"
+      ],
+      "answer": 2,
+      "explanation": "It is written by one person about their own days, with a heading for each day, like a diary."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is a kiln?",
+      "choices": [
+        "a tool for cutting potatoes",
+        "a special oven that makes clay hard",
+        "a pot with a lean",
+        "a book for drawing in"
+      ],
+      "answer": 1,
+      "explanation": "The Monday entry says the kiln \"is a special oven that makes clay hard\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Marco said the leaning pot had [[character]]. What does **character** mean here?",
+      "choices": [
+        "a person in a story",
+        "a crack that will make it break",
+        "a letter of the alphabet",
+        "something special that makes it interesting"
+      ],
+      "answer": 3,
+      "explanation": "Marco was being kind. The lean makes the pot different from all the others, which makes it interesting."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why would the writer have to carve the letters of their name back to front?",
+      "choices": [
+        "Prints come out backwards, so the letters would then print the right way round.",
+        "Marco said it looks more artistic.",
+        "Potatoes can only be cut backwards.",
+        "The writer wanted the name to look like a fish."
+      ],
+      "answer": 0,
+      "explanation": "Marco explained that \"prints always come out backwards\", like Zara's fish. Carving backwards makes the print come out correctly."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the writer feel when the wind blew the painting onto the grass?",
+      "choices": [
+        "proud",
+        "excited",
+        "upset",
+        "bored"
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"I nearly cried.\""
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these camp activities in order.",
+      "items": [
+        "making coil pots",
+        "printing with potatoes",
+        "painting in the park",
+        "the exhibition for families"
+      ],
+      "explanation": "The diary goes day by day: pots on Monday, printing on Tuesday, painting on Thursday and the exhibition on Friday."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What did Marco mean by 'Accidents can be the start of something new'?",
+      "choices": [
+        "You should always be careful in the wind.",
+        "A mistake can give you an idea for something even better.",
+        "Paintings should be thrown away if they get dirty.",
+        "Accidents happen on new days."
+      ],
+      "answer": 1,
+      "explanation": "The writer turned the smudge into a bush with a bird, and it became their favourite painting."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the writer feel about art at the end of the diary?",
+      "choices": [
+        "glad camp is over",
+        "worried about the leaning pot",
+        "cross with Marco",
+        "keen to keep drawing every day"
+      ],
+      "answer": 3,
+      "explanation": "The writer \"didn't want camp to end\" and plans to draw every day, like Marco said."
+    }
+  ]
+}

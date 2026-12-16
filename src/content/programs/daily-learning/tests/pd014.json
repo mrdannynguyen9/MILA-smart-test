@@ -1,0 +1,42 @@
+{
+  "id": "pd014",
+  "programId": "daily-learning",
+  "order": 2014,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "The Busy Bakery",
+  "blurb": "Subtract big numbers and work backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A jar had 500 jellybeans. On Friday the class ate 136. On Saturday they ate 208. How many jellybeans are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "156"
+      ],
+      "hint": "Take away Friday's jellybeans first. Watch out for the zeros in 500!",
+      "explanation": "1. 500 − 136 = **364** (trade across the zeros).\n2. 364 − 208 = **156**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bakery sold 245 bread rolls in the morning. At lunch it baked 120 more. In the afternoon it sold 168. At closing time 307 rolls were left. How many rolls did the bakery have at the start of the day?",
+      "inputMode": "numeric",
+      "answer": [
+        "600"
+      ],
+      "hint": "Work backwards from closing time. Undo each step in the opposite way.",
+      "explanation": "1. Undo the afternoon sales: 307 + 168 = **475**.\n2. Undo the lunch baking: 475 − 120 = **355**.\n3. Undo the morning sales: 355 + 245 = **600** rolls."
+    }
+  ]
+}

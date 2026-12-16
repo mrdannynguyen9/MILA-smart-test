@@ -1,0 +1,152 @@
+{
+  "id": "rd004",
+  "programId": "daily-learning",
+  "order": 1004,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Walk to School on Wednesdays",
+  "blurb": "Read why one student wants families to leave the car at home.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Walk to School on Wednesdays",
+      "kind": "Persuasive text",
+      "body": "Every morning, the street outside our school is jammed with cars. Engines rumble, horns beep and children squeeze between bumpers to reach the gate. I think there is a better way. Our school should have Walk to School Wednesdays, when as many families as possible walk, ride or scoot instead of driving.\n\nFirst, walking is good for our bodies. Children should be active for at least an hour every day. A walk to school and back could be a big part of that hour, and it is much more fun than sitting in a car.\n\nSecond, fewer cars would make our school safer. When the road is crowded, drivers are rushed and it is hard to see small children. If even half of our families left the car at home one day a week, the crossing would be calmer and safer for everyone.\n\nThird, walking is better for the air we breathe. Cars give off fumes that make the air dirty. Every car that stays in the driveway means cleaner air around our classrooms and playground.\n\nSome people say they live too far away to walk. That is a fair point, but there is an easy answer. Families could park a few streets away and walk the last part together. Others say they are too busy in the mornings. However, many children who walk say they arrive at school wide awake and ready to learn.\n\nWalking to school also gives us time to talk with our families, notice the birds in the trees and say hello to our neighbours. You can't do that through a car window!\n\nSo let's give it a try. Put on your sneakers, grab your hat and join us next Wednesday. Our legs, our lungs and our school will thank us.\n\nBy Amira, Year 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does Amira want to happen?",
+      "choices": [
+        "The school builds a bigger car park.",
+        "Children stay home on Wednesdays.",
+        "Buses take every child to school.",
+        "Families walk, ride or scoot to school on Wednesdays."
+      ],
+      "answer": 3,
+      "explanation": "In the first paragraph Amira says the school should have \"Walk to School Wednesdays\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...the street outside our school is [[jammed]] with cars.\" What does **jammed** mean here?",
+      "choices": [
+        "so full that it is hard to move",
+        "painted with stripes",
+        "quiet and empty",
+        "closed for repairs"
+      ],
+      "answer": 0,
+      "explanation": "Jammed means packed tightly. The children have to \"squeeze between bumpers\", so the street is very full."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does Amira give for walking? Choose **three**.",
+      "choices": [
+        "It is good for our bodies.",
+        "It saves families money on petrol.",
+        "Fewer cars make the school safer.",
+        "It makes the air cleaner.",
+        "Children get to school earlier."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Her three reasons start with \"First\", \"Second\" and \"Third\": walking is good for our bodies, fewer cars are safer, and the air is cleaner."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why do three paragraphs start with **First**, **Second** and **Third**?",
+      "choices": [
+        "to show the order to walk to school",
+        "to show that each paragraph gives a new reason",
+        "to count the cars in the street",
+        "to show which class Amira is in"
+      ],
+      "answer": 1,
+      "explanation": "Each of these words starts a new reason. They help the reader follow Amira's argument one reason at a time."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does Amira suggest for families who live too far away to walk?",
+      "choices": [
+        "Leave home an hour earlier.",
+        "Catch a taxi instead.",
+        "Park a few streets away and walk the last part.",
+        "Stay home on Wednesdays."
+      ],
+      "answer": 2,
+      "explanation": "She says families \"could park a few streets away and walk the last part together\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "When Amira writes \"That is a fair point\", she means",
+      "choices": [
+        "the idea is unfair and silly",
+        "she has run out of reasons",
+        "the idea is sensible, and she will answer it",
+        "she wants to win a prize"
+      ],
+      "answer": 2,
+      "explanation": "A fair point is a sensible thing to say. Amira agrees it makes sense, then gives \"an easy answer\" to it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Amira write, \"You can't do that through a car window!\"?",
+      "choices": [
+        "to show that walking lets you enjoy things you miss in a car",
+        "to warn people not to open car windows",
+        "to explain how to talk to neighbours",
+        "to say that cars have small windows"
+      ],
+      "answer": 0,
+      "explanation": "Just before this, she lists talking with family, noticing birds and saying hello to neighbours. You miss those things when you are in a car."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Who is Amira mainly writing to?",
+      "choices": [
+        "people who sell cars",
+        "the families at her school",
+        "children in another country",
+        "doctors and nurses"
+      ],
+      "answer": 1,
+      "explanation": "She writes \"Our school should have...\" and asks readers to \"join us next Wednesday\". She wants families at her school to take part."
+    }
+  ]
+}

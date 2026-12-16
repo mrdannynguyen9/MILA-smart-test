@@ -1,0 +1,44 @@
+{
+  "id": "pd001",
+  "programId": "daily-learning",
+  "order": 2001,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Card Tricks",
+  "blurb": "Move the digit cards around to crack today's puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Nina has these three digit cards. She uses all three to make the **biggest** 3-digit number she can. What number does she make?",
+      "image": "<svg viewBox='0 0 188 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>5</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>1</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>9</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "951"
+      ],
+      "hint": "Which card should go in the hundreds place to make the number as big as possible?",
+      "explanation": "1. The hundreds place is worth the most, so put the biggest card, **9**, there.\n2. Put the next biggest, **5**, in the tens place.\n3. The **1** goes in the ones place: **951**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Omar has these three cards. A number can't start with 0. How many different 3-digit numbers can he make using all three cards?",
+      "image": "<svg viewBox='0 0 188 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>3</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>0</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>8</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Make a list. Start with every number that has 3 in the hundreds place, then 8.",
+      "explanation": "1. With 3 first: **308** and **380**.\n2. With 8 first: **803** and **830**.\n3. 0 can't go first, so that's all: **4** numbers."
+    }
+  ]
+}

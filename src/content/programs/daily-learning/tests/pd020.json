@@ -1,0 +1,43 @@
+{
+  "id": "pd020",
+  "programId": "daily-learning",
+  "order": 2020,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08",
+    "VC2M3N04"
+  ],
+  "title": "Giant Pumpkins",
+  "blurb": "Two steps (or more) to the answer!",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tara's book has 312 pages. Nick's book has 95 **fewer** pages than Tara's. How many pages do the two books have altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "529"
+      ],
+      "hint": "First find how many pages Nick's book has.",
+      "explanation": "1. Nick's book: 312 − 95 = **217** pages.\n2. Both books: 312 + 217 = **529** pages."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Three giant pumpkins are at the show.\n- The red and blue pumpkins together weigh 135 kg.\n- The blue and green pumpkins together weigh 160 kg.\n- The green pumpkin weighs 88 kg.\n\nHow heavy is the **red** pumpkin?",
+      "inputMode": "numeric",
+      "suffix": "kg",
+      "answer": [
+        "63"
+      ],
+      "hint": "Start with what you know for sure: the green pumpkin. Which clue uses it?",
+      "explanation": "1. Blue + green = 160, so blue = 160 − 88 = **72** kg.\n2. Red + blue = 135, so red = 135 − 72 = **63** kg.\n3. Check: 63 + 72 = 135. ✓"
+    }
+  ]
+}

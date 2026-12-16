@@ -1,0 +1,145 @@
+{
+  "id": "rd006",
+  "programId": "daily-learning",
+  "order": 1006,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA11"
+  ],
+  "title": "Pepper Joins the Race",
+  "blurb": "Read about a farm dog who turns up at the school sports carnival.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Pepper Joins the Race",
+      "kind": "Story",
+      "body": "It was the day of the Wattle Creek Primary sports carnival, and Jack had one goal: to win the Year 3 sprint. He had been practising every afternoon on the dirt track behind the farmhouse, with Pepper, his kelpie, racing beside him.\n\nKelpies are working dogs. On the farm, Pepper helped Dad round up the sheep. She would crouch low, watch with her sharp brown eyes, then dart left and right until every sheep was in a tidy bunch.\n\nThat morning, Jack gave Pepper a pat goodbye and climbed into Mum's ute. Neither of them noticed a small black-and-tan shape leap into the back.\n\nAt the oval, coloured flags flapped and parents cheered from the hill. When it was time for the Year 3 sprint, Jack crouched at the starting line. His heart thumped.\n\n\"On your marks... get set... GO!\"\n\nJack burst forward. He was level with the leaders when a streak of black and tan came racing up the track from the wrong direction. Pepper!\n\nThe runners shrieked and scattered. But Pepper did what kelpies do. She crouched low, then darted left and right, left and right, until all eight runners were squashed into a tidy bunch in the middle of the track.\n\nNobody moved. Nobody finished. The whole crowd burst out laughing.\n\nJack's face went red. \"Pepper! That'll do!\" he called, which was what Dad always said on the farm. Pepper trotted straight to his side and sat, her tail sweeping the grass.\n\nMr Nguyen, the sports teacher, wiped his eyes. \"Well,\" he chuckled, \"I've never seen that before. Shall we run it again?\"\n\nThe second time, Pepper sat beside Mum on the hill, watching every step. Jack didn't win. He came third. But when the results were read out at the end of the day, Mr Nguyen added one more.\n\n\"And a special ribbon,\" he announced, \"for the best rounding-up of the day... Pepper!\"\n\nJack decided it was the best carnival ever."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was Jack's goal at the carnival?",
+      "choices": [
+        "to win a ribbon for Pepper",
+        "to win the Year 3 sprint",
+        "to beat Mr Nguyen in a race",
+        "to cheer from the hill"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says Jack \"had one goal: to win the Year 3 sprint\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How did Pepper most likely get to the carnival?",
+      "choices": [
+        "Dad drove her there in his truck.",
+        "Jack carried her in his arms.",
+        "She jumped into the back of Mum's ute.",
+        "Mr Nguyen brought her to school."
+      ],
+      "answer": 2,
+      "explanation": "Nobody noticed \"a small black-and-tan shape leap into the back\" of the ute. Pepper is black and tan, so it was her."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The runners shrieked and [[scattered]].\" What does **scattered** mean?",
+      "choices": [
+        "ran off in different directions",
+        "stood very still",
+        "fell asleep",
+        "joined hands"
+      ],
+      "answer": 0,
+      "explanation": "To scatter is to spread out in all directions. The runners rushed away from the dog."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Pepper push the runners into a bunch?",
+      "choices": [
+        "She wanted to win the race herself.",
+        "Mr Nguyen told her to.",
+        "She was scared of the crowd.",
+        "It is what she does with sheep on the farm."
+      ],
+      "answer": 3,
+      "explanation": "The story says \"Pepper did what kelpies do\". On the farm she darts left and right to round the sheep into a tidy bunch."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "\"Jack's face went red.\" How was Jack feeling?",
+      "choices": [
+        "embarrassed",
+        "proud",
+        "sleepy",
+        "bored"
+      ],
+      "answer": 0,
+      "explanation": "A red face often shows someone is embarrassed. Everyone was laughing at his dog in the middle of the race."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the story in order.",
+      "items": [
+        "Jack climbed into Mum's ute.",
+        "Pepper rounded up the runners.",
+        "The race was run again.",
+        "Pepper was given a special ribbon."
+      ],
+      "explanation": "Jack left in the ute, Pepper rounded up the runners in the first race, the race was run again, and at the end of the day Pepper got her ribbon."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Jack call out \"That'll do!\"?",
+      "choices": [
+        "He wanted the race to end early.",
+        "He was talking to Mr Nguyen.",
+        "Pepper knew those words from Dad meant stop.",
+        "He was telling the runners to sit down."
+      ],
+      "answer": 2,
+      "explanation": "The story says it \"was what Dad always said on the farm\". Pepper knew the words, so she stopped and came to Jack."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why did Jack think it was the best carnival ever, even though he did not win?",
+      "choices": [
+        "He came first in the second race.",
+        "Pepper made everyone laugh and won a special ribbon.",
+        "Pepper stayed home on the farm.",
+        "Mr Nguyen gave Jack a prize."
+      ],
+      "answer": 1,
+      "explanation": "Jack came third, but the crowd laughed and Mr Nguyen gave Pepper a special ribbon. That made the day special."
+    }
+  ]
+}

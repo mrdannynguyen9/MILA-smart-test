@@ -1,0 +1,44 @@
+{
+  "id": "pd029",
+  "programId": "daily-learning",
+  "order": 2029,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Spot the Pattern",
+  "blurb": "Find the rule and keep the pattern going.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zoe makes a pattern with tiles. Step 1 uses **4 tiles**, step 2 uses **7 tiles** and step 3 uses **10 tiles**. If the pattern keeps going, how many tiles will step **6** use?",
+      "image": "<svg viewBox='0 0 430 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='37' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='59' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='37' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><text x='48.0' y='25' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 1</text><text x='48.0' y='115' font-size='15' text-anchor='middle' fill='#1F2A44'>4 tiles</text><rect x='116' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='138' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='160' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='182' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='204' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='138' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><rect x='182' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><text x='171.0' y='25' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 2</text><text x='171.0' y='115' font-size='15' text-anchor='middle' fill='#1F2A44'>7 tiles</text><rect x='261' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='283' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='305' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='327' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='349' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='371' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='393' y='40' width='22' height='22' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='283' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><rect x='327' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><rect x='371' y='62' width='22' height='22' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><text x='338.0' y='25' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 3</text><text x='338.0' y='115' font-size='15' text-anchor='middle' fill='#1F2A44'>10 tiles</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "19"
+      ],
+      "hint": "How many tiles are added each time?",
+      "explanation": "1. Each step adds **3 tiles**: 4, 7, 10.\n2. Keep going: step 4 = 13, step 5 = 16, step 6 = 19.\n3. Step 6 uses **19 tiles**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jack counts by **3s** from 0: 3, 6, 9 … Ruby counts by **4s** from 0: 4, 8, 12 … They both say **12**. What is the **next** number they both say?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "hint": "Keep both lists going past 12 and look for a number that is in both.",
+      "explanation": "1. Jack: 15, 18, 21, 24, 27 …\n2. Ruby: 16, 20, 24, 28 …\n3. The next number in both lists is **24**."
+    }
+  ]
+}

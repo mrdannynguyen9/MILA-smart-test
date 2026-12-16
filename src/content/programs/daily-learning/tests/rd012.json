@@ -1,0 +1,150 @@
+{
+  "id": "rd012",
+  "programId": "daily-learning",
+  "order": 1012,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Mars: The Red Planet",
+  "blurb": "Find out about our dusty red neighbour in space.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mars: The Red Planet",
+      "kind": "Information",
+      "body": "On a clear night, you can sometimes see a reddish dot of light in the sky. That dot is not a star. It is the planet Mars.\n\n**Our neighbour in space**\n\nMars is the fourth planet from the Sun. Earth is the third, so Mars is one of our closest neighbours. Even so, it is very far away. A spacecraft takes around seven months to get there. Mars is also smaller than Earth. It is only about half as wide.\n\n**Why is Mars red?**\n\nThe ground on Mars is covered in dust and rocks that contain iron. Over a very long time, the iron has rusted, just like an old bike left out in the rain. Strong winds blow the red dust around, and sometimes dust storms cover the whole planet.\n\n**A cold, dry world**\n\nMars is much colder than Earth, because it is further from the Sun and its air is very thin. The air is not the kind that people can breathe. There are no flowing rivers on Mars today, but there is ice. Scientists think rivers and lakes flowed there long, long ago, because they can see dried-up river valleys.\n\n**A giant volcano**\n\nMars has the biggest volcano in our solar system. It is called Olympus Mons, and it is about two and a half times as tall as Mount Everest, the highest mountain on Earth.\n\n**Days, years and moons**\n\nA day on Mars is only a little longer than a day on Earth. But a year on Mars, the time it takes to travel once around the Sun, is almost two Earth years. Mars has two small moons, called Phobos and Deimos.\n\n**Robot explorers**\n\nNo person has ever been to Mars, but robot rovers have. They drive slowly across the ground, taking photographs and testing rocks and soil. Scientists hope that one day astronauts will visit too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which planet from the Sun is Mars?",
+      "choices": [
+        "the second",
+        "the third",
+        "the fourth",
+        "the fifth"
+      ],
+      "answer": 2,
+      "explanation": "Under \"Our neighbour in space\", the text says \"Mars is the fourth planet from the Sun.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What can sometimes cover the whole of Mars?",
+      "choices": [
+        "flowing rivers",
+        "thick green forests",
+        "deep oceans",
+        "dust storms"
+      ],
+      "answer": 3,
+      "explanation": "Under \"Why is Mars red?\", the text says \"sometimes dust storms cover the whole planet\". There are no flowing rivers on Mars today."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"...robot [[rovers]] have.\" What are **rovers** in this text?",
+      "choices": [
+        "machines that drive around exploring",
+        "astronauts in space suits",
+        "small moons",
+        "dust storms"
+      ],
+      "answer": 0,
+      "explanation": "The next sentence says \"They drive slowly across the ground, taking photographs and testing rocks\". Rovers are exploring machines."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would help you find out **how long a year on Mars is**?",
+      "choices": [
+        "A giant volcano",
+        "Days, years and moons",
+        "Why is Mars red?",
+        "Robot explorers"
+      ],
+      "answer": 1,
+      "explanation": "The part headed \"Days, years and moons\" says a year on Mars is almost two Earth years."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these are true about Mars? Choose **two**.",
+      "choices": [
+        "It is smaller than Earth.",
+        "People have walked on it.",
+        "It has two moons.",
+        "It has flowing rivers today."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text says Mars is \"about half as wide\" as Earth and \"has two small moons\". No person has been there, and there are no flowing rivers today."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author compare the rust on Mars to \"an old bike left out in the rain\"?",
+      "choices": [
+        "to tell readers to look after their bikes",
+        "to show that bikes are used on Mars",
+        "to help readers understand by using something they know",
+        "to make the text funny"
+      ],
+      "answer": 2,
+      "explanation": "Most children have seen a rusty bike. Comparing Mars to it helps readers picture how iron turns red."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Mars is cold because \"its air is very [[thin]]\". **Thin** air means air that",
+      "choices": [
+        "has very little gas in it",
+        "is very wet",
+        "smells bad",
+        "moves very fast"
+      ],
+      "answer": 0,
+      "explanation": "Thin air has much less gas in it than the air on Earth. It cannot hold in the warmth, and people could not breathe it."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why might it be hard for astronauts to visit Mars?",
+      "choices": [
+        "Mars is too close to the Sun.",
+        "Mars has no ground to land on.",
+        "Robots are already living there.",
+        "The trip takes months, and Mars is cold with air people cannot breathe."
+      ],
+      "answer": 3,
+      "explanation": "A spacecraft takes \"around seven months\" to get there, Mars is \"much colder than Earth\", and the air \"is not the kind that people can breathe\"."
+    }
+  ]
+}

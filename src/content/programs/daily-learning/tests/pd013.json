@@ -1,0 +1,43 @@
+{
+  "id": "pd013",
+  "programId": "daily-learning",
+  "order": 2013,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Beads and Cards",
+  "blurb": "Trade tens to subtract and solve.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Grace has 92 beads. She uses 37 beads for a necklace and 28 beads for a bracelet. How many beads are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "hint": "Take away the necklace beads first. Then take away the bracelet beads.",
+      "explanation": "1. 92 − 37 = **55** (trade a ten: 12 − 7 = 5, 8 − 3 = 5).\n2. 55 − 28 = **27** (trade a ten: 15 − 8 = 7, 4 − 2 = 2)."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Use each card once to make two 2-digit numbers. Take the smaller number away from the bigger one. What is the **smallest** answer you can get?",
+      "image": "<svg viewBox='0 0 248 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>3</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>5</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>7</text><rect x='190' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='214' y='54' font-size='32' text-anchor='middle' fill='#333'>9</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "hint": "Make the tens digits close together. Then give the bigger number a small ones digit and the smaller number a big ones digit.",
+      "explanation": "1. The tens digits can't be next-door numbers (they are all odd), so make them 2 apart, like 7 and 5.\n2. Give the bigger number the smallest ones digit left (3) and the smaller number the biggest (9): 73 and 59.\n3. 73 − 59 = **14**. Other tries are bigger (for example 57 − 39 = 18, 93 − 75 = 18)."
+    }
+  ]
+}

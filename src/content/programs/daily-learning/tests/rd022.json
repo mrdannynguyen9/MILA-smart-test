@@ -1,0 +1,150 @@
+{
+  "id": "rd022",
+  "programId": "daily-learning",
+  "order": 1022,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Why Is the Sea Salty?",
+  "blurb": "Follow the long journey of salt from the rocks to the sea.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Why Is the Sea Salty?",
+      "kind": "Information",
+      "body": "If you have ever swallowed a mouthful of sea water at the beach, you know it tastes very salty. But the water in rivers and most lakes does not taste salty at all. So why is the sea so different?\n\n**Salt from rocks**\n\nThe story of salty seas begins on land. When rain falls, it washes over rocks and soil. Very slowly, the rain wears tiny pieces off the rocks. Some of these pieces are salts and other minerals, so small that you cannot see them. The rainwater carries them into creeks, and the creeks flow into rivers.\n\n**Rivers carry salt to the sea**\n\nRiver water does have some salt in it, but only a tiny amount, so it tastes fresh. The rivers keep flowing until they reach the sea. There, they pour in their water and their small load of salt.\n\n**The sun leaves the salt behind**\n\nEvery day, the sun warms the top of the sea. Some of the water slowly turns into water vapour, an invisible gas, and rises into the air. This is called evaporation. The water floats away, but the salt cannot go with it. The salt stays behind in the sea.\n\nLater, the water vapour forms clouds and falls as rain. The rain washes over more rocks, and the whole journey starts again. This has been happening for millions of years, so a great deal of salt has built up in the oceans.\n\n**Salty facts**\n\n• Most of the salt in the sea is the same kind of salt that people sprinkle on their food.\n• Salty sea water has to get colder than fresh water before it turns into ice.\n• Never drink sea water, even if you are very thirsty. It would make you even thirstier!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author write this text?",
+      "choices": [
+        "to explain why the sea is salty",
+        "to persuade people to swim in the sea",
+        "to tell a story about a day at the beach",
+        "to teach people how to make salt"
+      ],
+      "answer": 0,
+      "explanation": "The text asks \"why is the sea so different?\" and then explains where the salt comes from."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where does the salt in the sea first come from?",
+      "choices": [
+        "fish in the sea",
+        "clouds in the sky",
+        "rocks on land",
+        "sand on the beach"
+      ],
+      "answer": 2,
+      "explanation": "The section \"Salt from rocks\" says rain wears tiny pieces of salt off rocks on land."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the steps of the salt's journey in order.",
+      "items": [
+        "Rain washes tiny pieces off rocks.",
+        "Creeks carry the salt into rivers.",
+        "Rivers pour the salt into the sea.",
+        "The sun makes some sea water evaporate, leaving the salt behind."
+      ],
+      "explanation": "The headings follow the journey: from rocks, to rivers, to the sea, where the sun leaves the salt behind."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does [[evaporation]] mean in this text?",
+      "choices": [
+        "water freezing into ice",
+        "rain falling from clouds",
+        "salt sinking to the bottom of the sea",
+        "water slowly turning into vapour and rising into the air"
+      ],
+      "answer": 3,
+      "explanation": "The text says some of the water \"turns into water vapour ... and rises into the air. This is called evaporation.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does river water taste fresh, even though it has some salt in it?",
+      "choices": [
+        "The sun takes all the salt out of rivers.",
+        "It has only a tiny amount of salt.",
+        "Fish eat the salt in rivers.",
+        "River water comes from the sea."
+      ],
+      "answer": 1,
+      "explanation": "The text says river water has salt in it, \"but only a tiny amount, so it tastes fresh\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the job of headings such as **Rivers carry salt to the sea**?",
+      "choices": [
+        "They tell the reader what each part is about.",
+        "They show what the characters say.",
+        "They give the answers to the questions.",
+        "They list hard words to look up."
+      ],
+      "answer": 0,
+      "explanation": "Each heading sums up the part under it, so readers can find information quickly."
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **two** facts are in the text?",
+      "choices": [
+        "Fish make the salt in the sea.",
+        "Most sea salt is the same kind that people put on food.",
+        "The sea is getting less salty every year.",
+        "Sea water is safe to drink if you are thirsty.",
+        "Sea water has to get colder than fresh water before it freezes."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Both facts are in the \"Salty facts\" list. The text says never to drink sea water."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why has so much salt built up in the oceans?",
+      "choices": [
+        "People have tipped salt into the sea.",
+        "Rivers are saltier than the sea.",
+        "Salt has been carried to the sea for millions of years, and it cannot evaporate away.",
+        "Salty rain falls on the ocean."
+      ],
+      "answer": 2,
+      "explanation": "Rivers keep bringing salt, the water evaporates but \"the salt cannot go with it\", and this has gone on \"for millions of years\"."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pd005",
+  "programId": "daily-learning",
+  "order": 2005,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01",
+    "VC2M3N08"
+  ],
+  "title": "Odd or Even?",
+  "blurb": "Use the odd and even rules instead of adding.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Jack adds two odd numbers. Zoe adds an odd number and an even number. Whose answer will be **odd**?",
+      "choices": [
+        "Jack's",
+        "Zoe's",
+        "Both answers",
+        "Neither answer"
+      ],
+      "answer": 1,
+      "hint": "Try small numbers: 3 + 5 for Jack, and 3 + 4 for Zoe.",
+      "explanation": "1. odd + odd = even (3 + 5 = 8), so Jack's answer is even.\n2. odd + even = odd (3 + 4 = 7), so **Zoe's** answer is odd."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Sara picks **three** of these cards and adds them. Her answer is even. Which card did she **not** pick?",
+      "image": "<svg viewBox='0 0 248 84' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='34' y='54' font-size='32' text-anchor='middle' fill='#333'>24</text><rect x='70' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='94' y='54' font-size='32' text-anchor='middle' fill='#333'>38</text><rect x='130' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='154' y='54' font-size='32' text-anchor='middle' fill='#333'>57</text><rect x='190' y='10' width='48' height='64' rx='6' fill='#FFF4D6' stroke='#C9A227' stroke-width='2'/><text x='214' y='54' font-size='32' text-anchor='middle' fill='#333'>16</text></svg>",
+      "choices": [
+        "24",
+        "38",
+        "57",
+        "16"
+      ],
+      "answer": 2,
+      "hint": "Which card is the odd one? What happens to the answer if it is in the sum?",
+      "explanation": "1. 24, 38 and 16 are even. **57** is odd.\n2. If 57 is picked, the sum is odd + even + even, which is odd.\n3. The answer was even, so she left out **57** (24 + 38 + 16 = 78, which is even)."
+    }
+  ]
+}
