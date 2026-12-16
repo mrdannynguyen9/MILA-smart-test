@@ -1,0 +1,350 @@
+{
+  "id": "sk020",
+  "programId": "daily-learning",
+  "order": 20,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Word Problems: Two Steps",
+  "blurb": "Today's stories need two steps: work out the first part, then use that answer.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Two steps",
+      "body": "Jess has **25** stickers. She buys **18** more, then gives **10** to her sister. How many does she have now?\n\n**Step 1:** 25 + 18 = 43\n\n**Step 2:** 43 − 10 = **33** stickers\n\nUse the answer from step 1 in step 2.",
+      "image": "<svg viewBox='0 0 560 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='46' rx='10' fill='#E8F0FE' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='40' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start: 25 stickers</text><rect x='10' y='66' width='540' height='46' rx='10' fill='#E6F6EC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='96' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 1: 25 + 18 = 43</text><rect x='10' y='122' width='540' height='46' rx='10' fill='#FFF3DC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='152' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 2: 43 − 10 = 33</text><rect x='10' y='178' width='540' height='46' rx='10' fill='#FDE8E8' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='208' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer: 33 stickers</text></svg>"
+    },
+    {
+      "title": "Money in two steps",
+      "body": "Max has **$20**. He buys a drink for **$3** and a sandwich for **$8**. How much change does he get?\n\n**Step 1:** what he spends: $3 + $8 = $11\n\n**Step 2:** what is left: $20 − $11 = **$9**",
+      "image": "<svg viewBox='0 0 560 188' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='46' rx='10' fill='#E8F0FE' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='40' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Has: $20</text><rect x='10' y='66' width='540' height='46' rx='10' fill='#E6F6EC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='96' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 1, spend: $3 + $8 = $11</text><rect x='10' y='122' width='540' height='46' rx='10' fill='#FFF3DC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='152' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 2, change: $20 − $11 = $9</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.word-problems",
+        "prompt": "**12** kids are on a bus. **7** get on, then **5** get off. How many kids are on the bus now?",
+        "inputMode": "numeric",
+        "answer": [
+          "14"
+        ],
+        "explanation": "Step 1: 12 + 7 = 19. Step 2: 19 − 5 = **14** kids."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "There are **15** ducks on a pond. **8** more ducks arrive, then **6** fly away. How many ducks are on the pond now?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "Step 1: 15 + 8 = 23. Step 2: 23 − 6 = **17** ducks.",
+      "suffix": "ducks"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Sara has **20** apples. She eats **3** and gives **5** to friends. How many apples does she have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Step 1: 20 − 3 = 17. Step 2: 17 − 5 = **12** apples.",
+      "suffix": "apples"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Tim has **10** marbles. He wins **6** more, then loses **4**. How many marbles does he have now?",
+      "choices": [
+        "20",
+        "12",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "Step 1: 10 + 6 = 16. Step 2: 16 − 4 = **12** marbles."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Three Year 3 classes have **24**, **26** and **25** students. How many students is that altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "75"
+      ],
+      "explanation": "Step 1: 24 + 26 = 50. Step 2: 50 + 25 = **75** students.",
+      "suffix": "students"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Lena has **$15**. She buys a pen for **$4** and a ruler for **$2**. How much money does she have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Step 1: $4 + $2 = $6 spent. Step 2: $15 − $6 = **$9**.",
+      "prefix": "$"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "\"There are **30** kids at a party. **12** go home, then **7** more arrive.\" Which two steps find how many kids are at the party?",
+      "choices": [
+        "30 + 12, then take away 7",
+        "30 − 12, then take away 7",
+        "12 + 7, then add 30",
+        "30 − 12, then add 7"
+      ],
+      "answer": 3,
+      "explanation": "Going home takes away, arriving adds: 30 − 12 = 18, then 18 + 7 = **25** kids."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bakery made **40** pies. It sold **18** in the morning and **12** in the afternoon. How many pies are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Step 1: 18 + 12 = 30 sold. Step 2: 40 − 30 = **10** pies.",
+      "suffix": "pies"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A car park has **26** cars. **9** cars drive out and **13** cars drive in. How many cars are in the car park now?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "Step 1: 26 − 9 = 17. Step 2: 17 + 13 = **30** cars.",
+      "suffix": "cars"
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Omar has **14** cards. Jack has **5 more** cards than Omar. How many cards do they have **together**?",
+      "inputMode": "numeric",
+      "answer": [
+        "33"
+      ],
+      "explanation": "Step 1: Jack has 14 + 5 = 19. Step 2: together 14 + 19 = **33** cards.",
+      "suffix": "cards"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Chloe has **$50**. She buys shoes for **$32** and socks for **$7**. How much change does she get?",
+      "choices": [
+        "$11",
+        "$89",
+        "$18",
+        "$25"
+      ],
+      "answer": 0,
+      "explanation": "Step 1: $32 + $7 = $39. Step 2: $50 − $39 = **$11**. ($18 is what you get if you forget the socks.)"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A train has **120** people. At the first stop **35** get off and **48** get on. How many people are on the train now?",
+      "inputMode": "numeric",
+      "answer": [
+        "133"
+      ],
+      "explanation": "Step 1: 120 − 35 = 85. Step 2: 85 + 48 = **133** people.",
+      "suffix": "people"
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "\"Ali has **60** beads. He uses **15** for a bracelet and **20** for a necklace.\" Choose **all** the ways to find how many beads are left.",
+      "choices": [
+        "60 − 15 − 20",
+        "60 + 15 + 20",
+        "60 − 35",
+        "60 − 20 − 15",
+        "35 − 60"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Take away both amounts in any order (60 − 15 − 20 or 60 − 20 − 15), or add them first (15 + 20 = 35) and do 60 − 35. All give **25**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Holly picked **27** strawberries and Kiri picked **19**. They ate **10** of them. How many strawberries are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "Step 1: 27 + 19 = 46. Step 2: 46 − 10 = **36** strawberries.",
+      "suffix": "strawberries"
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Year 3 has **56** kids. **28** go to swimming and **19** go to choir. The rest go to art. How many go to art?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Step 1: 28 + 19 = 47. Step 2: 56 − 47 = **9** kids.",
+      "suffix": "kids",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='480' height='50' rx='6' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='53' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>56 kids</text><rect x='20.0' y='80' width='240.0' height='50' rx='6' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><text x='140.0' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>28 swim</text><rect x='260.0' y='80' width='162.9' height='50' rx='6' fill='#F0A030' stroke='#1F2A44' stroke-width='2'/><text x='341.4' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>19 choir</text><rect x='422.9' y='80' width='77.1' height='50' rx='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='461.4' y='113' font-size='22' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>"
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ella's tower has **45** blocks. Max's tower has **12 fewer** blocks. How many blocks are in **both** towers?",
+      "choices": [
+        "33",
+        "57",
+        "78",
+        "102"
+      ],
+      "answer": 2,
+      "explanation": "Step 1: Max has 45 − 12 = 33. Step 2: 45 + 33 = **78** blocks. (33 is only Max's tower.)"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A shop had **200** eggs. It sold **64** on Monday and **75** on Tuesday. How many eggs are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "61"
+      ],
+      "explanation": "Step 1: 64 + 75 = 139 sold. Step 2: 200 − 139 = **61** eggs.",
+      "suffix": "eggs"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Sam had some money. He spent **$12**, then got **$5** pocket money. Now he has **$20**. How much money did he have at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "Work backwards: take away the $5 he got (20 − 5 = 15), then put back the $12 he spent (15 + 12 = **$27**).",
+      "prefix": "$"
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "\"Nina has **35** stickers. She gets **20** more, then gives **15** away.\" Her brother wrote **35 + 20 + 15 = 70**. What is the mistake?",
+      "choices": [
+        "He should have done 35 − 20 − 15 = 0",
+        "The answer is 75",
+        "The 15 should be taken away: 35 + 20 − 15 = 40",
+        "There is no mistake"
+      ],
+      "answer": 2,
+      "explanation": "Giving away means take away, so the 15 is subtracted: 35 + 20 = 55, 55 − 15 = **40**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A cinema has **180** seats. **95** adults and **47** children are sitting down. How many seats are empty?",
+      "inputMode": "numeric",
+      "answer": [
+        "38"
+      ],
+      "explanation": "Step 1: 95 + 47 = 142 people. Step 2: 180 − 142 = **38** empty seats.",
+      "suffix": "seats"
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Pool tickets cost **$15** for an adult and **$8** for a child. Mum buys **1** adult ticket and **2** child tickets. How much does she pay?",
+      "inputMode": "numeric",
+      "answer": [
+        "31"
+      ],
+      "explanation": "Step 1: two child tickets: $8 + $8 = $16. Step 2: $15 + $16 = **$31**.",
+      "prefix": "$"
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which problem needs **two** steps?",
+      "choices": [
+        "There are 40 kids. 13 wear hats and 9 wear caps. How many wear neither?",
+        "Lucy has 18 pens and buys 7 more. How many does she have now?",
+        "A ribbon is 90 cm long. 25 cm is cut off. How long is it now?",
+        "Jo is 9 and her dad is 38. How much older is Dad?"
+      ],
+      "answer": 0,
+      "explanation": "First add the hats and caps (13 + 9 = 22), then take that from 40 to get **18**. The others need only one step."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Tilly has 3 boxes of pencils with **24**, **24** and **30** pencils. She gives **16** pencils away. How many pencils does she have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "62"
+      ],
+      "explanation": "Step 1: 24 + 24 + 30 = 78. Step 2: 78 − 16 = **62** pencils.",
+      "suffix": "pencils"
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ravi has **45** stamps. Grace has **18 more** than Ravi. Leo has **10 fewer** than Grace. How many stamps does Leo have?",
+      "inputMode": "numeric",
+      "answer": [
+        "53"
+      ],
+      "explanation": "Step 1: Grace has 45 + 18 = 63. Step 2: Leo has 63 − 10 = **53** stamps.",
+      "suffix": "stamps"
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Jade has **$20**. She wants a book for **$9.50** and a puzzle for **$11**. Does she have enough money?",
+      "choices": [
+        "Yes, she has 50c left over",
+        "Yes, she has exactly enough",
+        "No, she needs $1.50 more",
+        "No, she needs 50c more"
+      ],
+      "answer": 3,
+      "explanation": "Step 1: $9.50 + $11 = $20.50. Step 2: that is 50c more than $20, so she needs **50c more**."
+    }
+  ]
+}

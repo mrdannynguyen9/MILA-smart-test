@@ -1,6 +1,6 @@
 # Plan: two tiles, "Daily Test" and "Daily Learning"
 
-Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Next: Skill of the Day, Problem of the Day, Spelling. Decisions are recorded in section 9.
+Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Maths Skill of the Day Year 3 Term 1 (40 days) written and reviewed. Next: Problem of the Day, Spelling. Decisions are recorded in section 9.
 
 ---
 
@@ -80,6 +80,60 @@ if accuracy falls below 60%. Wrong question types come back more often, and on l
   poetry and persuasive texts.
 - Everything moves up automatically at the start of each school year (from the child's date of
   birth), and works for both children at their own year level.
+
+---
+
+### Year 3, Term 1: Maths Skill of the Day (sk001–sk040)
+
+Codes and wording checked on the VCAA site (f10.vcaa.vic.edu.au, Level 3 Mathematics, 2026-12-16).
+One skill a day, in this order. Each file: `src/content/programs/daily-learning/tests/skNNN.json`.
+
+| Day | Skill | Skill key | Codes |
+|---|---|---|---|
+| 1 | Hundreds, tens and ones (numbers to 1000) | y3.place-value | VC2M3N02 |
+| 2 | Reading and writing numbers to 10 000 | y3.place-value | VC2M3N02 |
+| 3 | Comparing and ordering numbers to 10 000 | y3.place-value | VC2M3N02 |
+| 4 | Odd and even numbers | y3.odd-even | VC2M3N01 |
+| 5 | Adding and subtracting odd and even numbers (what the answer will be) | y3.odd-even | VC2M3N01 |
+| 6 | Partitioning numbers in different ways (352 = 3 hundreds 5 tens 2 ones = 35 tens 2 ones) | y3.partition | VC2M3N04 |
+| 7 | Addition facts to 20: doubles, near doubles, make ten | y3.mental-add-sub | VC2M3A02 |
+| 8 | Bridging through 10 and jumping on a number line | y3.mental-add-sub | VC2M3A02 |
+| 9 | Adding 2-digit numbers in your head (split and jump) | y3.mental-add-sub | VC2M3N04, VC2M3A02 |
+| 10 | Subtracting 2-digit numbers in your head (count back, count on) | y3.mental-add-sub | VC2M3N04, VC2M3A02 |
+| 11 | Column adding: 2-digit numbers with carrying | y3.written-add | VC2M3N04 |
+| 12 | Column adding: 3-digit numbers with carrying | y3.written-add | VC2M3N04 |
+| 13 | Column subtracting: 2-digit numbers with trading | y3.written-sub | VC2M3N04 |
+| 14 | Column subtracting: 3-digit numbers, including trading across zero | y3.written-sub | VC2M3N04 |
+| 15 | Adding and subtracting are opposites: fact families and checking | y3.inverse | VC2M3A01 |
+| 16 | Finding the missing number (☐) | y3.inverse | VC2M3A01 |
+| 17 | Rounding to the nearest 10 and 100 | y3.estimate | VC2M3N06 |
+| 18 | Estimating to check an answer is reasonable | y3.estimate | VC2M3N06 |
+| 19 | One-step adding and subtracting word problems | y3.word-problems | VC2M3N08 |
+| 20 | Two-step word problems | y3.word-problems | VC2M3N08 |
+| 21 | Equal groups and arrays | y3.multiply | VC2M3N05 |
+| 22 | Twos, fives and tens facts | y3.multiply | VC2M3A03 |
+| 23 | Threes facts | y3.multiply | VC2M3A03 |
+| 24 | Fours facts (double the twos) | y3.multiply | VC2M3A03 |
+| 25 | Dividing: sharing and grouping | y3.divide | VC2M3N05 |
+| 26 | Division facts from times facts | y3.divide | VC2M3A03 |
+| 27 | Multiplying a 2-digit number by a 1-digit number (split it) | y3.multiply | VC2M3N05 |
+| 28 | Times and sharing word problems | y3.word-problems | VC2M3N08 |
+| 29 | Number patterns and skip counting | y3.patterns | VC2M3N09 |
+| 30 | Following steps (flowcharts and number machines) | y3.patterns | VC2M3N09 |
+| 31 | O'clock, half past, quarter past and quarter to | y3.time | VC2M3M04 |
+| 32 | Telling the time to 5 minutes | y3.time | VC2M3M04 |
+| 33 | Telling the time to the minute (analog and digital) | y3.time | VC2M3M04 |
+| 34 | Seconds, minutes, hours and days | y3.time | VC2M3M03 |
+| 35 | How long did it take? (duration) | y3.time | VC2M3M03 |
+| 36 | Dollars and cents: coins and notes | y3.money | VC2M3N07 |
+| 37 | Making the same amount in different ways | y3.money | VC2M3N07 |
+| 38 | Working out change | y3.money | VC2M3N07, VC2M3N08 |
+| 39 | Tally marks and frequency tables | y3.data | VC2M3ST01 |
+| 40 | Picture graphs and column graphs | y3.data | VC2M3ST02 |
+
+Term 2 onwards (later blocks): fractions (N03), metric units and measuring (M01, M02), angles (M05),
+objects and shapes (SP01), maps (SP02), statistical investigations (ST03), chance (P01, P02), and
+more practice of Term 1 skills.
 
 ---
 

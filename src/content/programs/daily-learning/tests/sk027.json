@@ -1,0 +1,338 @@
+{
+  "id": "sk027",
+  "programId": "daily-learning",
+  "order": 27,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05"
+  ],
+  "title": "Multiplying a 2-Digit Number (Split It)",
+  "blurb": "Today you will multiply bigger numbers by splitting them into tens and ones.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Split into tens and ones",
+      "body": "To work out **23 × 3**, split 23 into **20** and **3**.\n\nMultiply each part: **20 × 3 = 60** and **3 × 3 = 9**.\n\nAdd the parts: 60 + 9 = **69**. So 23 × 3 = 69.",
+      "image": "<svg viewBox='0 0 460 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='38' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>20</text><text x='365' y='38' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>3</text><text x='30' y='119' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='60' y='50' width='220' height='120' rx='6' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><rect x='290' y='50' width='150' height='120' rx='6' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='170' y='102' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 × 3</text><text x='170' y='138' font-size='24' text-anchor='middle' fill='#3DB36B' font-weight='bold'>= 60</text><text x='365' y='102' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 × 3</text><text x='365' y='138' font-size='24' text-anchor='middle' fill='#F0A030' font-weight='bold'>= 9</text></svg>"
+    },
+    {
+      "title": "Another one",
+      "body": "**14 × 5**: split 14 into 10 and 4.\n\n10 × 5 = **50**. 4 × 5 = **20**. Add them: 50 + 20 = **70**.\n\nTip: multiplying tens is easy. 20 × 3 is just 2 tens × 3 = 6 tens = 60.",
+      "image": "<svg viewBox='0 0 460 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='38' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>10</text><text x='365' y='38' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>4</text><text x='30' y='119' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='60' y='50' width='220' height='120' rx='6' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><rect x='290' y='50' width='150' height='120' rx='6' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='170' y='102' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 × 5</text><text x='170' y='138' font-size='24' text-anchor='middle' fill='#3DB36B' font-weight='bold'>= 50</text><text x='365' y='102' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4 × 5</text><text x='365' y='138' font-size='24' text-anchor='middle' fill='#F0A030' font-weight='bold'>= 20</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.multiply",
+        "prompt": "Split it: 12 × 2 = 10 × 2 + 2 × 2. What is 12 × 2?",
+        "choices": [
+          "24",
+          "22",
+          "14",
+          "20"
+        ],
+        "answer": 0,
+        "explanation": "10 × 2 = 20 and 2 × 2 = 4. 20 + 4 = **24**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Use the picture to work out **21 × 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "63"
+      ],
+      "image": "<svg viewBox='0 0 460 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='38' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>20</text><text x='365' y='38' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>1</text><text x='30' y='119' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='60' y='50' width='220' height='120' rx='6' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><rect x='290' y='50' width='150' height='120' rx='6' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='170' y='119' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 × 3</text><text x='365' y='119' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 × 3</text></svg>",
+      "explanation": "20 × 3 = 60 and 1 × 3 = 3. 60 + 3 = **63**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "10 × 4 = 40 and 3 × 4 = 12. So what is **13 × 4**?",
+      "inputMode": "numeric",
+      "answer": [
+        "52"
+      ],
+      "explanation": "Add the two parts: 40 + 12 = **52**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which split helps you work out **32 × 2**?",
+      "choices": [
+        "3 × 2 + 2 × 2",
+        "30 × 2 + 2 × 2",
+        "30 + 2 × 2",
+        "32 + 2"
+      ],
+      "answer": 1,
+      "explanation": "Split 32 into 30 and 2, then multiply **both** parts by 2: 60 + 4 = 64."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **12 × 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "10 × 3 = 30 and 2 × 3 = 6. 30 + 6 = **36**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **41 × 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "82"
+      ],
+      "explanation": "40 × 2 = 80 and 1 × 2 = 2. 80 + 2 = **82**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Each box has 14 blocks. How many blocks are there in the 2 boxes?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "suffix": "blocks",
+      "image": "<svg viewBox='0 0 184 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='10' width='62' height='130' rx='10' fill='#F4F6FA' stroke='#B8BFCC' stroke-width='2'/><rect x='32' y='22' width='11' height='100' rx='2' fill='#3DB36B' stroke='#1F7A45' stroke-width='1.2'/><rect x='48' y='22' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='48' y='38' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='48' y='54' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='48' y='70' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='102' y='10' width='62' height='130' rx='10' fill='#F4F6FA' stroke='#B8BFCC' stroke-width='2'/><rect x='114' y='22' width='11' height='100' rx='2' fill='#3DB36B' stroke='#1F7A45' stroke-width='1.2'/><rect x='130' y='22' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='130' y='38' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='130' y='54' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/><rect x='130' y='70' width='11' height='11' rx='2' fill='#F0A030' stroke='#B36F10' stroke-width='1.2'/></svg>",
+      "explanation": "2 lots of 1 ten is 2 tens (20). 2 lots of 4 ones is 8 ones. 20 + 8 = **28**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "What is **22 × 4**?",
+      "choices": [
+        "86",
+        "48",
+        "84",
+        "88"
+      ],
+      "answer": 3,
+      "explanation": "20 × 4 = 80 and 2 × 4 = 8. 80 + 8 = **88**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **11 × 5**.",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "10 × 5 = 50 and 1 × 5 = 5. 50 + 5 = **55**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **16 × 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "48"
+      ],
+      "explanation": "10 × 3 = 30 and 6 × 3 = 18. 30 + 18 = **48**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **25 × 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "20 × 2 = 40 and 5 × 2 = 10. 40 + 10 = **50**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **15 × 4**.",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "10 × 4 = 40 and 5 × 4 = 20. 40 + 20 = **60**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Use the picture. What is **34 × 3**?",
+      "choices": [
+        "102",
+        "912",
+        "92",
+        "112"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 460 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='170' y='38' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>30</text><text x='365' y='38' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>4</text><text x='30' y='119' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='60' y='50' width='220' height='120' rx='6' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><rect x='290' y='50' width='150' height='120' rx='6' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='170' y='119' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30 × 3</text><text x='365' y='119' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4 × 3</text></svg>",
+      "explanation": "30 × 3 = 90 and 4 × 3 = 12. 90 + 12 = **102**. (912 comes from writing 9 and 12 side by side.)"
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **18 × 5**.",
+      "inputMode": "numeric",
+      "answer": [
+        "90"
+      ],
+      "explanation": "10 × 5 = 50 and 8 × 5 = 40. 50 + 40 = **90**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **27 × 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "81"
+      ],
+      "explanation": "20 × 3 = 60 and 7 × 3 = 21. 60 + 21 = **81**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "Choose **all three** that are the same as **24 × 4**.",
+      "choices": [
+        "20 × 4 + 4 × 4",
+        "24 + 24 + 24 + 24",
+        "20 × 4 + 4",
+        "double 24, then double again",
+        "2 × 4 + 4 × 4"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "24 × 4 = 96. Splitting (80 + 16), adding four 24s, and doubling twice (48, 96) all give 96."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **43 × 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "86"
+      ],
+      "explanation": "40 × 2 = 80 and 3 × 2 = 6. 80 + 6 = **86**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A bus has 35 seats. How many seats are there on 3 buses?",
+      "inputMode": "numeric",
+      "answer": [
+        "105"
+      ],
+      "suffix": "seats",
+      "explanation": "30 × 3 = 90 and 5 × 3 = 15. 90 + 15 = **105** seats."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Lily wrote **26 × 3 = 20 × 3 + 6 = 66**. What is her mistake?",
+      "choices": [
+        "She should have added 3, not multiplied",
+        "Nothing, Lily is right",
+        "She forgot to multiply the 6 by 3; it is 78",
+        "She should split 26 into 2 and 6"
+      ],
+      "answer": 2,
+      "explanation": "Both parts must be multiplied: 20 × 3 = 60 and 6 × 3 = 18. 60 + 18 = **78**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Pencils come in packs of 12. Mr Okafor buys 5 packs. How many pencils is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "suffix": "pencils",
+      "explanation": "10 × 5 = 50 and 2 × 5 = 10. 50 + 10 = **60** pencils."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **48 × 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "96"
+      ],
+      "explanation": "40 × 2 = 80 and 8 × 2 = 16. 80 + 16 = **96**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Work out **19 × 4**.",
+      "inputMode": "numeric",
+      "answer": [
+        "76"
+      ],
+      "explanation": "10 × 4 = 40 and 9 × 4 = 36. 40 + 36 = **76**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which has the **biggest** answer?",
+      "choices": [
+        "23 × 4",
+        "45 × 2",
+        "31 × 3",
+        "17 × 5"
+      ],
+      "answer": 2,
+      "explanation": "31 × 3 = 93, 23 × 4 = 92, 45 × 2 = 90 and 17 × 5 = 85. The biggest is **31 × 3**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "What number goes in the box?  36 × 4 = 30 × 4 + ☐ × 4",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Split 36 into 30 and **6**. Then 36 × 4 = 30 × 4 + 6 × 4."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Ming buys 3 T-shirts that cost $14 each. She pays with a $50 note. How much change does she get?",
+      "inputMode": "numeric",
+      "answer": [
+        "8",
+        "8.00"
+      ],
+      "prefix": "$",
+      "explanation": "3 × $14 = $42 (30 + 12). Then $50 − $42 = **$8**."
+    }
+  ]
+}

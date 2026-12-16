@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { useReadyData } from '../../data/AppData'
 import type { Attempt } from '../../types'
-import { ACTIVITIES, activitiesFor, learningStreak, recordsOf } from '../../logic/learning'
+import { ACTIVITIES, activitiesFor, activityOf, learningStreak, recordsOf } from '../../logic/learning'
+import { skillStats } from '../../logic/stats'
+import { content } from '../../content'
 import { LEVEL_NAMES, startLevel } from '../../logic/numbers'
 import { addDays, dayKey } from '../../logic/util'
 import { LearningRecordView } from '../learning/LearningReview'
@@ -20,7 +22,7 @@ export function LearningOverview() {
   const [open, setOpen] = useState<string | null>(null)
   const days = Array.from({ length: shown }, (_, i) => addDays(today, -i))
   const week = days.slice(0, 7)
-  const fullDays = week.filter((d) => tasks.every((t) => byDay.get(d)?.some((a) => a.learning!.activity === t.id))).length
+  const fullDays = week.filter((d) => tasks.every((t) => byDay.get(d)?.some((a) => activityOf(a) === t.id))).length
   const nums = recordsOf(attempts, 'numbers').slice(0, 10).reverse()
   const books = [...new Set(recordsOf(attempts, 'reading').map((a) => a.learning!.book?.title).filter(Boolean))]
   const level = child.learning?.numberLevel ?? startLevel(child)
@@ -53,13 +55,14 @@ export function LearningOverview() {
         </p>
       )}
       {books.length > 0 && <p className="muted">📚 Books: {books.slice(0, 6).join(', ')}</p>}
+      <SkillList />
 
       <h3>Day by day</h3>
       <p className="muted">Tap a day to review what {child.name} did.</p>
       <div className="learn-days">
         {days.map((d) => {
           const recs = byDay.get(d) ?? []
-          const done = tasks.filter((t) => recs.some((a) => a.learning!.activity === t.id))
+          const done = tasks.filter((t) => recs.some((a) => activityOf(a) === t.id))
           const status = done.length === tasks.length ? 'full' : done.length ? 'part' : 'none'
           return (
             <div key={d} className={`learn-day ${status}`}>
@@ -67,7 +70,7 @@ export function LearningOverview() {
                 <span className="learn-day-date">{d === today ? 'Today' : fmtDay(d)}</span>
                 <span className="learn-day-icons">
                   {tasks.map((t) => (
-                    <span key={t.id} title={t.name} className={recs.some((a) => a.learning!.activity === t.id) ? 'on' : 'off'}>{t.icon}</span>
+                    <span key={t.id} title={t.name} className={recs.some((a) => activityOf(a) === t.id) ? 'on' : 'off'}>{t.icon}</span>
                   ))}
                 </span>
                 <span className="muted">{status === 'full' ? '✅ All done' : status === 'part' ? `${done.length} of ${tasks.length}` : 'Not done'}</span>
@@ -77,9 +80,9 @@ export function LearningOverview() {
                 <div className="learn-day-body">
                   {recs
                     .slice()
-                    .sort((x, y) => ACTIVITIES.findIndex((a) => a.id === x.learning!.activity) - ACTIVITIES.findIndex((a) => a.id === y.learning!.activity))
+                    .sort((x, y) => ACTIVITIES.findIndex((a) => a.id === activityOf(x)) - ACTIVITIES.findIndex((a) => a.id === activityOf(y)))
                     .map((a) => {
-                      const info = ACTIVITIES.find((x) => x.id === a.learning!.activity)
+                      const info = ACTIVITIES.find((x) => x.id === activityOf(a))
                       return (
                         <details key={a.id} className="learn-rec">
                           <summary>
@@ -101,7 +104,8 @@ export function LearningOverview() {
 }
 
 export function summaryOf(a: Attempt) {
-  const r = a.learning!
+  if (!a.learning) return `${content.getTest(a.programId, a.testId)?.title ?? ''} · ${a.score}/${a.maxScore} right`
+  const r = a.learning
   if (r.activity === 'numbers') {
     const p = r.items?.filter((i) => i.phase === 'practice') ?? []
     return `⚡ ${r.sprint ?? 0} sprint · ${p.filter((i) => i.correct).length}/${p.length} practice · level ${r.level}`
@@ -109,4 +113,25 @@ export function summaryOf(a: Attempt) {
   if (r.activity === 'reading') return `“${r.book?.title}” · ${r.minutes} min${r.book?.pages ? ` · ${r.book.pages} pages` : ''}`
   if (r.activity === 'quickwrite') return `${r.minutes} min on paper`
   return ''
+}
+
+/** 🧮 Skill of the Day: how each maths skill is going, lowest first. */
+function SkillList() {
+  const { attempts } = useReadyData()
+  const stats = skillStats('daily-learning', attempts).filter((s) => s.total).sort((a, b) => a.pct - b.pct)
+  const skills = (content.testsByProgram['daily-learning'] ?? []).filter((t) => t.section === 'skill')
+  const done = skills.filter((t) => attempts.some((a) => a.programId === 'daily-learning' && a.testId === t.id && a.status !== 'in-progress')).length
+  if (!skills.length) return null
+  return (
+    <div className="info-box">
+      <strong>🧮 Maths Skill of the Day:</strong> {done} of {skills.length} skills done
+      {stats.length > 0 && (
+        <div className="skill-chips">
+          {stats.map((s) => (
+            <span key={s.skill} className={`chip ${s.pct >= 85 ? 'good' : s.pct < 60 ? 'bad' : ''}`}>{s.label} {s.pct}%</span>
+          ))}
+        </div>
+      )}
+    </div>
+  )
 }

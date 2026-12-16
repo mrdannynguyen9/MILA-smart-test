@@ -92,7 +92,7 @@ export function todayFor(programId: string, attempts: Attempt[], settings: Setti
 
   // Did he already finish a test in this program today?
   const doneToday = attempts
-    .filter((a) => a.programId === programId && !a.isRetake && isFinished(a) && dayKey(a.finishedAt!) === today)
+    .filter((a) => a.programId === programId && !a.isRetake && !a.learning && isFinished(a) && dayKey(a.finishedAt!) === today)
     .sort((a, b) => b.finishedAt! - a.finishedAt!)[0]
 
   if (!next) {
@@ -132,7 +132,8 @@ export function canStart(programId: string, testId: string, attempts: Attempt[],
   // Practice topics can be redone as often as the child likes.
   if (content.programById[programId]?.topics) return !(child && startsOn(child, programId))
   if (content.programById[programId]?.onDemand) return !(child && startsOn(child, programId)) && !mainAttempt(attempts, programId, testId)
-  const s = todayFor(programId, attempts, settings, child)
+  // Daily Learning isn't paused by "Daily tests are on".
+  const s = todayFor(programId, attempts, content.programById[programId]?.routine ? { ...settings, paused: false } : settings, child)
   return s.kind === 'ready' && s.test.id === testId
 }
 

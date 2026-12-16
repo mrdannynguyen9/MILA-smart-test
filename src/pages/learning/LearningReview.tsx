@@ -1,8 +1,9 @@
 import { useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useReadyData } from '../../data/AppData'
+import { content } from '../../content'
 import type { Attempt } from '../../types'
-import { ACTIVITIES, activitiesFor, doneToday } from '../../logic/learning'
+import { ACTIVITIES, activityOf, doneToday, tasksToday } from '../../logic/learning'
 import { LEVEL_NAMES } from '../../logic/numbers'
 import { fmtDuration } from '../../logic/util'
 
@@ -10,7 +11,19 @@ const OPS: Record<string, string> = { '+': 'Adding', '-': 'Taking away', '×': '
 
 /** What one Daily Learning activity recorded: used by the child's review and the parent area. */
 export function LearningRecordView({ attempt, parent }: { attempt: Attempt; parent?: boolean }) {
-  const r = attempt.learning!
+  if (!attempt.learning) {
+    // Skill of the Day is a question set: its full review is the normal test review.
+    const t = content.getTest(attempt.programId, attempt.testId)
+    return (
+      <div className="results">
+        <p>
+          <strong>{t?.title}</strong> · {attempt.score}/{attempt.maxScore} right{' '}
+          <Link className="small-link" to={parent ? `/parent/attempt/${attempt.id}` : `/review/${attempt.id}`}>See every question ▶</Link>
+        </p>
+      </div>
+    )
+  }
+  const r = attempt.learning
   const [filter, setFilter] = useState<'all' | 'wrong'>('wrong')
   const info = ACTIVITIES.find((a) => a.id === r.activity)
   const when = new Date(attempt.finishedAt!).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })
@@ -91,11 +104,11 @@ export function LearningRecordView({ attempt, parent }: { attempt: Attempt; pare
 export function LearningReview() {
   const { id } = useParams()
   const nav = useNavigate()
-  const { attempts, child } = useReadyData()
+  const { attempts, child, settings } = useReadyData()
   const a = attempts.find((x) => x.id === id && x.learning)
   if (!a) return <Navigate to="/daily-learning" replace />
-  const info = ACTIVITIES.find((x) => x.id === a.learning!.activity)
-  const next = activitiesFor(child).filter((t) => t.ready).find((t) => !doneToday(attempts, t.id))
+  const info = ACTIVITIES.find((x) => x.id === activityOf(a))
+  const next = tasksToday(child, attempts, settings).find((t) => !doneToday(attempts, t.id))
   return (
     <div className="page review learn-act">
       <header className="top-bar">

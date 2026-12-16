@@ -1,0 +1,380 @@
+{
+  "id": "sk005",
+  "programId": "daily-learning",
+  "order": 5,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01"
+  ],
+  "title": "Odd and Even Answers",
+  "blurb": "Can you tell if an answer will be odd or even, before you work it out?",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Odd + odd = even!",
+      "body": "When you add, look at the **leftover** counters.\n\n**Even + even = even**: no leftovers.\n\n**Odd + odd = even**: the two leftovers make a new pair!\n\n**Odd + even = odd**: one leftover stays on its own.",
+      "image": "<svg viewBox='0 0 484 156' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='28' cy='28' r='15' fill='#5B8DEF'/><circle cx='28' cy='66' r='15' fill='#5B8DEF'/><circle cx='66' cy='28' r='15' fill='#5B8DEF'/><circle cx='66' cy='66' r='15' fill='#5B8DEF'/><circle cx='104' cy='28' r='15' fill='#E5533D'/><text x='67.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='152' y='52' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><circle cx='198' cy='28' r='15' fill='#5B8DEF'/><circle cx='198' cy='66' r='15' fill='#5B8DEF'/><circle cx='236' cy='28' r='15' fill='#E5533D'/><text x='218.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='284' y='52' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>=</text><circle cx='330' cy='28' r='15' fill='#5B8DEF'/><circle cx='330' cy='66' r='15' fill='#5B8DEF'/><circle cx='368' cy='28' r='15' fill='#5B8DEF'/><circle cx='368' cy='66' r='15' fill='#5B8DEF'/><circle cx='406' cy='28' r='15' fill='#5B8DEF'/><circle cx='406' cy='66' r='15' fill='#5B8DEF'/><circle cx='444' cy='28' r='15' fill='#5B8DEF'/><circle cx='444' cy='66' r='15' fill='#5B8DEF'/><text x='388.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='239.0' y='146' font-size='16' text-anchor='middle' fill='#1F2A44'>The two red leftovers join up to make a pair.</text></svg>"
+    },
+    {
+      "title": "Taking away works the same",
+      "body": "Subtracting follows the same rules.\n\nSo you can tell if **35 + 47** is odd or even **before** you work it out: odd + odd, so the answer is **even**. (It’s 82.)",
+      "image": "<svg viewBox='0 0 420 336' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='14' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='40' font-size='19' text-anchor='end' fill='#1F2A44'>even + even</text><text x='216' y='40' font-size='19' text-anchor='start' fill='#5B8DEF' font-weight='bold'>= even</text><rect x='10' y='60' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='86' font-size='19' text-anchor='end' fill='#1F2A44'>odd + odd</text><text x='216' y='86' font-size='19' text-anchor='start' fill='#5B8DEF' font-weight='bold'>= even</text><rect x='10' y='106' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='132' font-size='19' text-anchor='end' fill='#1F2A44'>odd + even</text><text x='216' y='132' font-size='19' text-anchor='start' fill='#C26A00' font-weight='bold'>= odd</text><rect x='10' y='152' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='178' font-size='19' text-anchor='end' fill='#1F2A44'>even − even</text><text x='216' y='178' font-size='19' text-anchor='start' fill='#5B8DEF' font-weight='bold'>= even</text><rect x='10' y='198' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='224' font-size='19' text-anchor='end' fill='#1F2A44'>odd − odd</text><text x='216' y='224' font-size='19' text-anchor='start' fill='#5B8DEF' font-weight='bold'>= even</text><rect x='10' y='244' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='270' font-size='19' text-anchor='end' fill='#1F2A44'>odd − even</text><text x='216' y='270' font-size='19' text-anchor='start' fill='#C26A00' font-weight='bold'>= odd</text><rect x='10' y='290' width='400' height='38' rx='8' fill='#EEF2FA'/><text x='200' y='316' font-size='19' text-anchor='end' fill='#1F2A44'>even − odd</text><text x='216' y='316' font-size='19' text-anchor='start' fill='#C26A00' font-weight='bold'>= odd</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.odd-even",
+        "prompt": "Without working it out: is **13 + 9** odd or even?",
+        "choices": [
+          "Odd",
+          "Even"
+        ],
+        "answer": 1,
+        "explanation": "Odd + odd = even. (13 + 9 = 22.)"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "**6 + 8** = ? (Even + even, so your answer should be even!)",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "6 + 8 = **14**. It ends in 4, so it is even, just like the rule says."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "**Odd + odd** always gives…",
+      "choices": [
+        "an odd number",
+        "an even number",
+        "sometimes odd, sometimes even",
+        "a number ending in 1"
+      ],
+      "answer": 1,
+      "explanation": "The two leftover ones make a pair, so odd + odd is always **even**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "**Even + odd** always gives…",
+      "choices": [
+        "an even number",
+        "a number ending in 0",
+        "sometimes odd, sometimes even",
+        "an odd number"
+      ],
+      "answer": 3,
+      "explanation": "The even number has no leftover and the odd number has one. That one stays, so the answer is **odd**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "3 counters and 5 counters are put together. Is the total odd or even?",
+      "image": "<svg viewBox='0 0 276 124' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='28' cy='28' r='15' fill='#5B8DEF'/><circle cx='28' cy='66' r='15' fill='#5B8DEF'/><circle cx='66' cy='28' r='15' fill='#E5533D'/><text x='48.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='114' y='52' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><circle cx='160' cy='28' r='15' fill='#5B8DEF'/><circle cx='160' cy='66' r='15' fill='#5B8DEF'/><circle cx='198' cy='28' r='15' fill='#5B8DEF'/><circle cx='198' cy='66' r='15' fill='#5B8DEF'/><circle cx='236' cy='28' r='15' fill='#E5533D'/><text x='199.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text></svg>",
+      "choices": [
+        "Odd",
+        "Even"
+      ],
+      "answer": 1,
+      "explanation": "Each group has one leftover. Together the leftovers make a pair, so 8 is **even**."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the sums that have an **even** answer.",
+      "choices": [
+        "2 + 6",
+        "3 + 4",
+        "5 + 7",
+        "8 + 1",
+        "9 + 9"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Even + even and odd + odd are even: 2 + 6 = 8, 5 + 7 = 12, 9 + 9 = 18."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Without adding, is **21 + 30** odd or even?",
+      "choices": [
+        "Odd",
+        "Even"
+      ],
+      "answer": 0,
+      "explanation": "Odd + even = **odd**. (21 + 30 = 51.)"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which subtraction has an **odd** answer?",
+      "choices": [
+        "7 − 4",
+        "8 − 2",
+        "9 − 3",
+        "6 − 6"
+      ],
+      "answer": 0,
+      "explanation": "Odd − even = odd: 7 − 4 = **3**. The others are 6, 6 and 0, all even."
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the sums that have an **odd** answer.",
+      "choices": [
+        "13 + 2",
+        "11 + 11",
+        "6 + 9",
+        "4 + 14",
+        "15 + 16"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Odd + even is odd: 13 + 2 = 15, 6 + 9 = 15, 15 + 16 = 31."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Without working it out, what kind of number is **46 + 38**?",
+      "choices": [
+        "Odd, because it is a big sum",
+        "Odd, because even + even = odd",
+        "Even, because even + even = even",
+        "Even, because 3 is odd"
+      ],
+      "answer": 2,
+      "explanation": "46 and 38 are both even. Even + even = **even**. (It is 84.)"
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "What kind of number is **57 + 25**?",
+      "choices": [
+        "Odd: odd + odd = odd",
+        "Odd: both numbers end in odd digits",
+        "Even: odd + odd = even",
+        "Even: 57 is even"
+      ],
+      "answer": 2,
+      "explanation": "57 and 25 are both odd, and odd + odd = **even**. (57 + 25 = 82.)"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "What kind of number is **93 − 40**?",
+      "choices": [
+        "Odd: odd − even = odd",
+        "Even: odd − even = even",
+        "Even: 40 is even",
+        "Even: odd − odd = even"
+      ],
+      "answer": 0,
+      "explanation": "93 is odd and 40 is even. Odd − even = **odd**. (93 − 40 = 53.)"
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Work out **84 − 27**. (Even − odd, so your answer should be odd.)",
+      "inputMode": "numeric",
+      "answer": [
+        "57"
+      ],
+      "explanation": "84 − 27 = **57**. It ends in 7, so it is odd, just as even − odd should be."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Lily adds two **odd** numbers and gets **12**. One of the numbers is 5. What is the other number?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "12 − 5 = **7**. Check: 5 and 7 are both odd, and odd + odd = even."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the ones that **always** give an **even** answer.",
+      "choices": [
+        "odd + odd",
+        "even + even",
+        "odd + even",
+        "even − odd",
+        "odd − odd"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Odd + odd, even + even and odd − odd are always **even**. The other two are always odd."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Ravi worked out **35 + 24 = 58**. How can you tell straight away that he made a mistake?",
+      "choices": [
+        "58 is too small",
+        "35 + 24 should be even",
+        "You can’t tell without adding",
+        "Odd + even must be odd, but 58 is even"
+      ],
+      "answer": 3,
+      "explanation": "35 is odd and 24 is even, so the answer must be **odd**. 58 is even, so it is wrong. (The right answer is 59.)"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Mia adds three odd numbers: **3 + 5 + 7** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "3 + 5 = 8 (odd + odd = even). Then 8 + 7 = **15** (even + odd = odd)."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Two odd numbers are added. Which of these could be the answer?",
+      "choices": [
+        "15",
+        "30",
+        "21",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Odd + odd is always even. **30** is the only even number here (for example 13 + 17)."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which answer **must be wrong**? (Think odd and even!)",
+      "choices": [
+        "26 + 13 = 39",
+        "17 + 17 = 35",
+        "40 − 18 = 22",
+        "50 − 25 = 25"
+      ],
+      "answer": 1,
+      "explanation": "Odd + odd must be even, but 35 is odd. So 17 + 17 = 35 is wrong (it is 34)."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Two **different even** numbers add up to **20**. Both numbers are **bigger than 6**. What is the **larger** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Try even numbers bigger than 6: 8 + 12 = 20. (10 + 10 uses the same number twice.) So the larger is **12**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Tom has an **odd** number of marbles. He gets **6** more. Now he has…",
+      "choices": [
+        "an even number",
+        "exactly 6",
+        "You can’t tell if it is odd or even",
+        "an odd number"
+      ],
+      "answer": 3,
+      "explanation": "Odd + even = **odd**. Adding 6 keeps the leftover marble."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "A class has **27** kids. **13** go to the library. How many kids are left in the classroom? (Odd − odd, so check your answer is even!)",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "27 − 13 = **14**. Odd − odd = even, and 14 is even."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all three** true sentences.",
+      "choices": [
+        "Odd − odd = even",
+        "Even + odd = odd",
+        "Odd + odd = odd",
+        "Even − even = even",
+        "Even + even = odd"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Odd + odd is even (not odd), and even + even is even (not odd). The other three are true."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Hana says: “**Add any two odd numbers and the answer is always even.**” Is she right?",
+      "choices": [
+        "Yes: the two leftover ones always make a pair",
+        "No: 3 + 5 = 9",
+        "No: the answer is always odd",
+        "Only for numbers under 10"
+      ],
+      "answer": 0,
+      "explanation": "Every odd number has one leftover. Two leftovers make a pair, so the answer is always **even**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Sam adds **five odd numbers** together. Is the answer odd or even? Type **odd** or **even**.",
+      "inputMode": "text",
+      "answer": [
+        "odd",
+        "an odd number",
+        "odd number",
+        "it is odd",
+        "it's odd",
+        "it is an odd number",
+        "it's an odd number",
+        "the answer is odd"
+      ],
+      "explanation": "Two odds make an even, and two more odds make another even. Even + even + one more odd = **odd**. (Try 1 + 1 + 1 + 1 + 1 = 5.)"
+    }
+  ]
+}

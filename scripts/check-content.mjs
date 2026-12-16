@@ -40,6 +40,16 @@ function checkTest(file, program) {
   if (t.stage !== undefined && !(program.stages ?? []).some((s) => s.id === t.stage)) err(where, `unknown stage "${t.stage}"`)
   if (program.stages && !t.bonus && !t.stage) err(where, 'this program has stages: every test needs a "stage"')
   if (t.intro !== undefined && (!isStr(t.intro?.title) || !isStr(t.intro?.body))) err(where, 'intro needs a title and body')
+  if (t.curriculum !== undefined && (!Array.isArray(t.curriculum) || !t.curriculum.every((c) => /^VC2M[0-9F]+[A-Z]+\d\d$/.test(c))))
+    err(where, 'curriculum must be a list of Victorian Curriculum 2.0 codes like VC2M3N04')
+  if (t.lesson !== undefined) checkSlides(where, t.lesson, program)
+  // Daily Learning Skill of the Day: lesson + 24 questions, tagged with the curriculum.
+  if (program.routine && t.section === 'skill') {
+    if (!Array.isArray(t.lesson) || t.lesson.length < 1 || t.lesson.length > 3) err(where, 'Skill of the Day needs a lesson of 1–3 slides')
+    if (!t.curriculum?.length) err(where, 'Skill of the Day needs curriculum codes')
+    if (!Number.isInteger(t.yearLevel)) err(where, 'Skill of the Day needs yearLevel')
+    if (t.questions?.length !== 24) err(where, `Skill of the Day needs 24 questions (has ${t.questions?.length})`)
+  }
 
   if (t.kind === 'writing') {
     if (!['narrative', 'persuasive'].includes(t.genre)) err(where, 'genre must be narrative or persuasive')
@@ -142,7 +152,12 @@ function checkLesson(file, program) {
   if (!program.sections.some((s) => s.id === l.id)) err(where, `no topic (section) "${l.id}" in program`)
   if (!isStr(l.title)) err(where, 'missing title')
   if (!Array.isArray(l.slides) || !l.slides.length) return err(where, 'slides must be non-empty')
-  l.slides.forEach((sl, i) => {
+  checkSlides(where, l.slides, program)
+}
+
+function checkSlides(where, slides, program) {
+  if (!Array.isArray(slides) || !slides.length) return err(where, 'lesson slides must be a non-empty list')
+  slides.forEach((sl, i) => {
     const w = `${where} slide ${i + 1}`
     if (!isStr(sl.title) || !isStr(sl.body)) err(w, 'needs title and body')
     if (sl.image) checkSvg(w, sl.image)

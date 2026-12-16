@@ -1,0 +1,353 @@
+{
+  "id": "sk013",
+  "programId": "daily-learning",
+  "order": 13,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04"
+  ],
+  "title": "Column Subtracting with Trading",
+  "blurb": "Today you will take away 2-digit numbers in columns and learn to trade a ten for 10 ones.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Not enough ones? Trade!",
+      "body": "Work out **52 − 27** in columns. Start with the ones: **2 − 7**? There are not enough ones!\n\nSo **trade 1 ten for 10 ones**. Cross out the 5 and write **4**. The 2 ones become **12**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><line x1='73' y1='112' x2='105' y2='92' stroke='#E0504A' stroke-width='3'/><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>4</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>12</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "title": "Now take away",
+      "body": "Ones: 12 − 7 = **5**. Tens: 4 − 2 = **2**.\n\nSo 52 − 27 = **25**.\n\nCheck by adding: 25 + 27 = 52. ✓",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><line x1='73' y1='112' x2='105' y2='92' stroke='#E0504A' stroke-width='3'/><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>4</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>12</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>5</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.written-sub",
+        "prompt": "Trade if you need to. What is **74 − 29**?",
+        "inputMode": "numeric",
+        "answer": [
+          "45"
+        ],
+        "explanation": "4 − 9? Trade a ten: 7 becomes 6, 4 becomes 14. 14 − 9 = 5, 6 − 2 = 4. So **45**.",
+        "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>9</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **87 − 43**?",
+      "choices": [
+        "43",
+        "44",
+        "34",
+        "54"
+      ],
+      "answer": 1,
+      "explanation": "Ones: 7 − 3 = 4. Tens: 8 − 4 = 4. No trading needed: **44**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **64 − 28**?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "4 − 8? Trade a ten: 6 becomes 5, 4 becomes 14. 14 − 8 = 6, 5 − 2 = 3. So **36**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **53 − 18**, the ones say 3 − 8. What should you do?",
+      "choices": [
+        "Do 8 − 3 instead",
+        "Write 0 in the ones",
+        "Trade 1 one for 10 tens",
+        "Trade 1 ten for 10 ones, so it is 13 − 8"
+      ],
+      "answer": 3,
+      "explanation": "You can't take 8 from 3, so **trade a ten**. The 3 ones become 13, and 13 − 8 = 5."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **71 − 36**?",
+      "inputMode": "numeric",
+      "answer": [
+        "35"
+      ],
+      "explanation": "1 − 6? Trade a ten: 7 becomes 6, 1 becomes 11. 11 − 6 = 5, 6 − 3 = 3. So **35**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "The ten has been traded. Finish **45 − 19**.",
+      "inputMode": "numeric",
+      "answer": [
+        "26"
+      ],
+      "explanation": "Ones: 15 − 9 = 6. Tens: 3 − 1 = 2. So **26**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>9</text><line x1='73' y1='112' x2='105' y2='92' stroke='#E0504A' stroke-width='3'/><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>3</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>15</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **90 − 47**?",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "0 − 7? Trade a ten: 9 becomes 8, 0 becomes 10. 10 − 7 = 3, 8 − 4 = 4. So **43**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>9</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **82 − 57**, you trade a ten. What does the top number become?",
+      "choices": [
+        "7 tens and 12 ones",
+        "8 tens and 12 ones",
+        "7 tens and 2 ones",
+        "9 tens and 12 ones"
+      ],
+      "answer": 0,
+      "explanation": "8 tens and 2 ones → give 1 ten to the ones → **7 tens and 12 ones**. It is still 82!"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **56 − 29**?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "6 − 9? Trade: 5 becomes 4, 6 becomes 16. 16 − 9 = 7, 4 − 2 = 2. So **27**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **93 − 58**?",
+      "inputMode": "numeric",
+      "answer": [
+        "35"
+      ],
+      "explanation": "3 − 8? Trade: 9 becomes 8, 3 becomes 13. 13 − 8 = 5, 8 − 5 = 3. So **35**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Ben worked out **64 − 37** and got **33**. What mistake did he make?",
+      "choices": [
+        "He took away the tens wrong",
+        "He should have added",
+        "He did 7 − 4 instead of trading",
+        "No mistake, 33 is right"
+      ],
+      "answer": 2,
+      "explanation": "4 − 7 needs a trade: 14 − 7 = 7, then 5 − 3 = 2. The answer is **27**. Never swap the digits!",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>3</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>3</text></svg>"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **80 − 26**?",
+      "choices": [
+        "66",
+        "64",
+        "54",
+        "56"
+      ],
+      "answer": 2,
+      "explanation": "0 − 6? Trade: 8 becomes 7, 0 becomes 10. 10 − 6 = 4, 7 − 2 = 5. So **54**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.written-sub",
+      "prompt": "Choose the **two** that need trading.",
+      "choices": [
+        "75 − 38",
+        "68 − 25",
+        "42 − 17",
+        "99 − 46"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Look at the ones: 5 − 8 and 2 − 7 need a trade. 8 − 5 and 9 − 6 do not."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Put the 9 under the ones. What is **61 − 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "52"
+      ],
+      "explanation": "1 − 9? Trade: 6 becomes 5, 1 becomes 11. 11 − 9 = 2. So **52**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>9</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **70 − 44**?",
+      "inputMode": "numeric",
+      "answer": [
+        "26"
+      ],
+      "explanation": "0 − 4? Trade: 7 becomes 6, 0 becomes 10. 10 − 4 = 6, 6 − 4 = 2. So **26**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Kim got **46 − 19 = 27**. Which adding sum checks her answer?",
+      "choices": [
+        "27 + 19 = 46",
+        "27 + 46 = 73",
+        "46 + 19 = 65",
+        "27 − 19 = 8"
+      ],
+      "answer": 0,
+      "explanation": "Add the answer to the number you took away: 27 + 19 = **46**. That matches, so she is right."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **85 − 68**?",
+      "choices": [
+        "23",
+        "27",
+        "13",
+        "17"
+      ],
+      "answer": 3,
+      "explanation": "5 − 8? Trade: 8 becomes 7, 5 becomes 15. 15 − 8 = 7, 7 − 6 = 1. So **17**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Mr Chen had 72 pencils. He gave out 35. How many pencils does he have left?",
+      "inputMode": "numeric",
+      "suffix": "pencils",
+      "answer": [
+        "37"
+      ],
+      "explanation": "2 − 5? Trade: 12 − 5 = 7, then 6 − 3 = 3. So **37** pencils."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "The red team scored 91 points. The blue team scored 64 points. How many more points did the red team score?",
+      "inputMode": "numeric",
+      "suffix": "points",
+      "answer": [
+        "27"
+      ],
+      "explanation": "1 − 4? Trade: 11 − 4 = 7, then 8 − 6 = 2. So **27** more points."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Sam has $50. He spends $23 on a cricket ball. How much money does he have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "27",
+        "27.00"
+      ],
+      "explanation": "0 − 3? Trade: 10 − 3 = 7, then 4 − 2 = 2. So **$27**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **6☐ − 27 = 38**, what is the missing digit?",
+      "choices": [
+        "1",
+        "5",
+        "9",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Use adding: 38 + 27 = 65. So the top number is 65 and ☐ = **5**.",
+      "image": "<svg viewBox='0 0 196 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><rect x='127' y='84' width='40' height='44' rx='6' fill='#FFF6D6' stroke='#F0A030' stroke-width='2.5'/><text x='147' y='118' font-size='30' text-anchor='middle' fill='#F0A030' font-weight='bold'>?</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='188' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>3</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>8</text></svg>"
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Start with 96. Take away 29, then take away 18. What is left?",
+      "inputMode": "numeric",
+      "answer": [
+        "49"
+      ],
+      "explanation": "96 − 29 = 67 (trade: 16 − 9 = 7, 8 − 2 = 6). Then 67 − 18 = 49 (17 − 8 = 9, 5 − 1 = 4). So **49**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Which number sentence is correct?",
+      "choices": [
+        "52 − 17 = 45",
+        "52 − 17 = 35",
+        "52 − 17 = 25",
+        "52 − 17 = 39"
+      ],
+      "answer": 1,
+      "explanation": "2 − 7? Trade: 12 − 7 = 5, then 4 − 1 = 3. So 52 − 17 = **35**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A ribbon is 84 cm long. Ana cuts off 47 cm. How long is the ribbon now?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "37"
+      ],
+      "explanation": "4 − 7? Trade: 14 − 7 = 7, then 7 − 4 = 3. So **37 cm**."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.written-sub",
+      "prompt": "Put these in order from the **smallest** answer to the **largest** answer.",
+      "items": [
+        "50 − 28",
+        "81 − 54",
+        "73 − 39",
+        "66 − 17"
+      ],
+      "explanation": "50 − 28 = 22, 81 − 54 = 27, 73 − 39 = 34, 66 − 17 = 49."
+    }
+  ]
+}

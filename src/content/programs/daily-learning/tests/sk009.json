@@ -1,0 +1,349 @@
+{
+  "id": "sk009",
+  "programId": "daily-learning",
+  "order": 9,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02"
+  ],
+  "title": "Adding 2-Digit Numbers in Your Head",
+  "blurb": "Today you will add two 2-digit numbers in your head by splitting them or jumping along a number line.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Split into tens and ones",
+      "body": "To add **34 + 25** in your head, **split** both numbers.\n\nAdd the tens: 30 + 20 = **50**. Add the ones: 4 + 5 = **9**.\n\nThen put them together: 50 + 9 = **59**.",
+      "image": "<svg viewBox='0 0 460 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230.0' y='34' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Split it!</text><text x='230.0' y='80' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>34 + 25</text><text x='230.0' y='124' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>30 + 20 = 50</text><text x='230.0' y='168' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>4 + 5 = 9</text><text x='230.0' y='212' font-size='26' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>50 + 9 = 59</text></svg>"
+    },
+    {
+      "title": "Jump on a number line",
+      "body": "Or keep the first number whole and **jump**. For **46 + 27**, jump **+20** to 66, then jump **+7** to 73.\n\nTip: jump to the next ten first if it helps: 66 + 4 = 70, then 70 + 3 = 73.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>46</text><line x1='361.1' y1='130' x2='361.1' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='361.1' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>66</text><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>73</text><path d='M 50 136 Q 205.55 -4 361.1 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='361.1 136 354.1 124 349.90000000000003 136' fill='#3DB36B'/><text x='205.55' y='60' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+20</text><path d='M 361.1 136 Q 415.55 21.55000000000001 470.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='470.0 136 463.0 124 458.8 136' fill='#3DB36B'/><text x='415.55' y='72.775' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+7</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "Use a jump of tens, then a jump of ones. What is **53 + 24**?",
+        "inputMode": "numeric",
+        "answer": [
+          "77"
+        ],
+        "explanation": "53 + 20 = 73, then 73 + 4 = **77**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Split the numbers into tens and ones. What is **32 + 45**?",
+      "inputMode": "numeric",
+      "answer": [
+        "77"
+      ],
+      "explanation": "Tens: 30 + 40 = 70. Ones: 2 + 5 = 7. 70 + 7 = **77**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To add **41 + 36** by splitting, you first add the tens. What is **40 + 30**?",
+      "choices": [
+        "7",
+        "70",
+        "77",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "4 tens and 3 tens make 7 tens, which is **70**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Jump on 5 tens. What is **23 + 50**?",
+      "inputMode": "numeric",
+      "answer": [
+        "73"
+      ],
+      "explanation": "23 + 50 is 5 jumps of ten: 33, 43, 53, 63, **73**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "The number line shows **24 + 30**. Where does it land?",
+      "choices": [
+        "27",
+        "44",
+        "64",
+        "54"
+      ],
+      "answer": 3,
+      "explanation": "Three jumps of ten from 24: 34, 44, **54**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>24</text><line x1='190.0' y1='130' x2='190.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='190.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>34</text><line x1='330.0' y1='130' x2='330.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='330.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>44</text><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><rect x='448.0' y='156' width='44' height='34' rx='6' fill='#FFF6D6' stroke='#F0A030' stroke-width='2.5'/><text x='470.0' y='181' font-size='24' text-anchor='middle' fill='#F0A030' font-weight='bold'>?</text><path d='M 50 136 Q 120.0 6.0 190.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='190.0 136 183.0 124 178.8 136' fill='#3DB36B'/><text x='120.0' y='65.0' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+10</text><path d='M 190.0 136 Q 260.0 6.0 330.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='330.0 136 323.0 124 318.8 136' fill='#3DB36B'/><text x='260.0' y='65.0' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+10</text><path d='M 330.0 136 Q 400.0 6.0 470.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='470.0 136 463.0 124 458.8 136' fill='#3DB36B'/><text x='400.0' y='65.0' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+10</text></svg>"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **61 + 27**?",
+      "inputMode": "numeric",
+      "answer": [
+        "88"
+      ],
+      "explanation": "Tens: 60 + 20 = 80. Ones: 1 + 7 = 8. So **88**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add a jump of 2 tens. What is **38 + 20**?",
+      "inputMode": "numeric",
+      "answer": [
+        "58"
+      ],
+      "explanation": "The ones stay at 8. 3 tens + 2 tens = 5 tens, so **58**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Split **43 + 25**: 40 + 20 = 60 and 3 + 5 = 8. What is the answer?",
+      "choices": [
+        "68",
+        "608",
+        "78",
+        "65"
+      ],
+      "answer": 0,
+      "explanation": "Put the tens and ones back together: 60 + 8 = **68**. (Not 608 — that is six hundred and eight!)"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **70 + 19**?",
+      "inputMode": "numeric",
+      "answer": [
+        "89"
+      ],
+      "explanation": "70 + 10 = 80, then 80 + 9 = **89**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Jump the tens, then the ones. What is **46 + 37**?",
+      "inputMode": "numeric",
+      "answer": [
+        "83"
+      ],
+      "explanation": "46 + 30 = 76. Then 76 + 4 = 80 and 80 + 3 = **83**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Kai adds **38 + 25** by splitting: 30 + 20 = 50 and 8 + 5 = 13. What is 50 + 13?",
+      "choices": [
+        "513",
+        "53",
+        "63",
+        "73"
+      ],
+      "answer": 2,
+      "explanation": "50 + 13 = 50 + 10 + 3 = **63**. The 13 ones hide an extra ten!"
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **57 + 35**?",
+      "inputMode": "numeric",
+      "answer": [
+        "92"
+      ],
+      "explanation": "Tens: 50 + 30 = 80. Ones: 7 + 5 = 12. 80 + 12 = **92**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose the **two** ways that give the right answer to **48 + 26**.",
+      "choices": [
+        "48 + 20 + 6",
+        "40 + 20 + 8 + 6",
+        "48 + 2 + 6",
+        "40 + 26 + 6"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "48 + 26 = 74. 48 + 20 + 6 = 74 and 40 + 20 + 8 + 6 = 74. The other two lose some tens."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To add 29, Mia adds **30** because it is easier. What must she do next?",
+      "choices": [
+        "Add 1",
+        "Take away 10",
+        "Take away 1",
+        "Add 9"
+      ],
+      "answer": 2,
+      "explanation": "30 is 1 more than 29, so she added 1 too many. She must **take away 1**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add 30, then take away 1. What is **64 + 29**?",
+      "inputMode": "numeric",
+      "answer": [
+        "93"
+      ],
+      "explanation": "64 + 30 = 94. Take away 1: **93**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **36 + 48**?",
+      "inputMode": "numeric",
+      "answer": [
+        "84"
+      ],
+      "explanation": "Tens: 30 + 40 = 70. Ones: 6 + 8 = 14. 70 + 14 = **84**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What adding does this number line show?",
+      "choices": [
+        "47 + 35 = 82",
+        "47 + 30 = 77",
+        "47 + 5 = 52",
+        "35 + 82 = 117"
+      ],
+      "answer": 0,
+      "explanation": "It starts at 47, jumps +30 and then +5. That is 47 + 35, which lands on **82**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>47</text><line x1='384.2' y1='130' x2='384.2' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='384.2' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>77</text><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>82</text><path d='M 50 136 Q 217.1 -4 384.2 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='384.2 136 377.2 124 373.0 136' fill='#3DB36B'/><text x='217.1' y='60' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+30</text><path d='M 384.2 136 Q 427.1 33.099999999999994 470.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='470.0 136 463.0 124 458.8 136' fill='#3DB36B'/><text x='427.1' y='78.55' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+5</text></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ava read 46 pages on Saturday and 38 pages on Sunday. How many pages did she read altogether?",
+      "inputMode": "numeric",
+      "suffix": "pages",
+      "answer": [
+        "84"
+      ],
+      "explanation": "46 + 38: 46 + 30 = 76, then 76 + 8 = **84** pages."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Look for numbers that make a ten. What is **25 + 36 + 15**?",
+      "inputMode": "numeric",
+      "answer": [
+        "76"
+      ],
+      "explanation": "25 + 15 = 40 (5 + 5 makes a ten). Then 40 + 36 = **76**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Leo says **57 + 26 = 73**. What mistake did he make?",
+      "choices": [
+        "He added the tens wrong: 50 + 20 is 60",
+        "He should have taken away",
+        "No mistake, 73 is right",
+        "He forgot the extra ten from 7 + 6 = 13"
+      ],
+      "answer": 3,
+      "explanation": "50 + 20 = 70 and 7 + 6 = 13. 70 + 13 = **83**, not 73. He lost the ten inside 13."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add 100, then take away 1. What is **48 + 99**?",
+      "inputMode": "numeric",
+      "answer": [
+        "147"
+      ],
+      "explanation": "48 + 100 = 148. Take away 1: **147**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "The answer to **37 + 45** is between which two tens?",
+      "choices": [
+        "70 and 80",
+        "80 and 90",
+        "90 and 100",
+        "60 and 70"
+      ],
+      "answer": 1,
+      "explanation": "37 + 45 = 82, and 82 is between **80 and 90**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Tom has 65 marbles. He wins 28 more. How many marbles does he have now?",
+      "inputMode": "numeric",
+      "suffix": "marbles",
+      "answer": [
+        "93"
+      ],
+      "explanation": "65 + 30 = 95, then take away 2 (because 28 is 2 less than 30): **93** marbles."
+    },
+    {
+      "id": "q23",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose the **three** sums that make **90**.",
+      "choices": [
+        "45 + 45",
+        "62 + 28",
+        "49 + 31",
+        "57 + 33",
+        "66 + 34"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "45 + 45, 62 + 28 and 57 + 33 all make 90. 49 + 31 = 80 and 66 + 34 = 100."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put these in order from the **smallest** answer to the **largest** answer.",
+      "items": [
+        "28 + 19",
+        "33 + 26",
+        "44 + 27",
+        "58 + 35"
+      ],
+      "explanation": "28 + 19 = 47, 33 + 26 = 59, 44 + 27 = 71, 58 + 35 = 93."
+    }
+  ]
+}

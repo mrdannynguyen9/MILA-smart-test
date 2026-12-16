@@ -1,0 +1,336 @@
+{
+  "id": "sk026",
+  "programId": "daily-learning",
+  "order": 26,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03"
+  ],
+  "title": "Division Facts from Times Facts",
+  "blurb": "Today you will use the times tables you know to solve division facts fast.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Fact families",
+      "body": "This array has 3 rows of 4. That makes **3 × 4 = 12** and **4 × 3 = 12**.\n\nThe same array shows **12 ÷ 3 = 4** (12 in 3 rows) and **12 ÷ 4 = 3** (12 in rows of 4).\n\nThese four facts are a **fact family**: 3, 4 and 12.",
+      "image": "<svg viewBox='0 0 332 168' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='115' cy='32' r='12' fill='#5B8DEF'/><circle cx='149' cy='32' r='12' fill='#5B8DEF'/><circle cx='183' cy='32' r='12' fill='#5B8DEF'/><circle cx='217' cy='32' r='12' fill='#5B8DEF'/><circle cx='115' cy='66' r='12' fill='#5B8DEF'/><circle cx='149' cy='66' r='12' fill='#5B8DEF'/><circle cx='183' cy='66' r='12' fill='#5B8DEF'/><circle cx='217' cy='66' r='12' fill='#5B8DEF'/><circle cx='115' cy='100' r='12' fill='#5B8DEF'/><circle cx='149' cy='100' r='12' fill='#5B8DEF'/><circle cx='183' cy='100' r='12' fill='#5B8DEF'/><circle cx='217' cy='100' r='12' fill='#5B8DEF'/><text x='166' y='158' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 × 4 = 12  ·  12 ÷ 3 = 4</text></svg>"
+    },
+    {
+      "title": "Think of the times fact",
+      "body": "To work out **35 ÷ 5**, ask: \"5 times what makes 35?\"\n\nCount by 5s: 5, 10, 15, 20, 25, 30, 35. That is 7 fives. **5 × 7 = 35**, so **35 ÷ 5 = 7**.",
+      "image": "<svg viewBox='0 0 580 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='160' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='90' y='62.7' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 × ? = 35</text><line x1='175' y1='55' x2='197' y2='55' stroke='#8A94A6' stroke-width='3'/><polygon points='205,55 193,49 193,61' fill='#8A94A6'/><rect x='210' y='20' width='160' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='290' y='62.7' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 × 7 = 35</text><line x1='375' y1='55' x2='397' y2='55' stroke='#8A94A6' stroke-width='3'/><polygon points='405,55 393,49 393,61' fill='#8A94A6'/><rect x='410' y='20' width='160' height='70' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><text x='490' y='62.7' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>35 ÷ 5 = 7</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.divide",
+        "prompt": "5 × 6 = 30. So what is 30 ÷ 5?",
+        "choices": [
+          "6",
+          "5",
+          "25",
+          "35"
+        ],
+        "answer": 0,
+        "explanation": "5 × 6 = 30 is in the same fact family as **30 ÷ 5 = 6**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "4 × 5 = 20. Use it to work out **20 ÷ 4**.",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "4 × 5 = 20, so 20 ÷ 4 = **5**. Same family: 4, 5, 20."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "2 × 8 = 16. Use it to work out **16 ÷ 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "2 × 8 = 16, so 16 ÷ 2 = **8**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which division goes with **3 × 6 = 18**?",
+      "choices": [
+        "18 − 3 = 15",
+        "18 ÷ 3 = 6",
+        "6 ÷ 3 = 2",
+        "18 ÷ 2 = 9"
+      ],
+      "answer": 1,
+      "explanation": "The family is 3, 6 and 18. **18 ÷ 3 = 6** uses the same three numbers."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "10 × 7 = 70. Use it to work out **70 ÷ 10**.",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "10 × 7 = 70, so 70 ÷ 10 = **7**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "This array has 2 rows. Use it to work out **14 ÷ 2**.",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 268 98' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='32' cy='32' r='12' fill='#F0A030'/><circle cx='66' cy='32' r='12' fill='#F0A030'/><circle cx='100' cy='32' r='12' fill='#F0A030'/><circle cx='134' cy='32' r='12' fill='#F0A030'/><circle cx='168' cy='32' r='12' fill='#F0A030'/><circle cx='202' cy='32' r='12' fill='#F0A030'/><circle cx='236' cy='32' r='12' fill='#F0A030'/><circle cx='32' cy='66' r='12' fill='#F0A030'/><circle cx='66' cy='66' r='12' fill='#F0A030'/><circle cx='100' cy='66' r='12' fill='#F0A030'/><circle cx='134' cy='66' r='12' fill='#F0A030'/><circle cx='168' cy='66' r='12' fill='#F0A030'/><circle cx='202' cy='66' r='12' fill='#F0A030'/><circle cx='236' cy='66' r='12' fill='#F0A030'/></svg>",
+      "explanation": "2 rows with 7 in each row make 14. So 14 ÷ 2 = **7**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **9 ÷ 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 × 3 = 9, so 9 ÷ 3 = **3**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **25 ÷ 5**.",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "5 × 5 = 25, so 25 ÷ 5 = **5**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which fact does **not** belong in the family of 2, 9 and 18?",
+      "choices": [
+        "9 × 2 = 18",
+        "18 ÷ 9 = 2",
+        "18 ÷ 2 = 9",
+        "2 × 18 = 36"
+      ],
+      "answer": 3,
+      "explanation": "A fact family uses only the numbers 2, 9 and 18. **2 × 18 = 36** brings in 36, so it does not belong."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **28 ÷ 4**.",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "Think: 4 × 7 = 28. So 28 ÷ 4 = **7**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **24 ÷ 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Think: 3 × 8 = 24. So 24 ÷ 3 = **8**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **40 ÷ 5**.",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Think: 5 × 8 = 40. So 40 ÷ 5 = **8**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "What number goes in the box?  ☐ × 3 = 27",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "9 × 3 = 27, so the box is **9**. That also tells us 27 ÷ 3 = 9."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.divide",
+      "prompt": "Choose the **three** facts that belong to the family of 3, 5 and 15.",
+      "choices": [
+        "3 × 5 = 15",
+        "15 ÷ 3 = 5",
+        "15 ÷ 5 = 3",
+        "15 − 5 = 10",
+        "5 + 3 = 8"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3 × 5 = 15, 15 ÷ 3 = 5 and 15 ÷ 5 = 3 all use 3, 5 and 15 with × or ÷. The others add or subtract."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "What is **32 ÷ 4**?",
+      "choices": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Think: 4 × 8 = 32. So 32 ÷ 4 = **8**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **90 ÷ 10**.",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "10 × 9 = 90, so 90 ÷ 10 = **9**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **21 ÷ 3**.",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "3 × 7 = 21, so 21 ÷ 3 = **7**."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which times fact helps you work out **36 ÷ 4**?",
+      "choices": [
+        "4 × 8 = 32",
+        "36 − 4 = 32",
+        "4 × 9 = 36",
+        "3 × 6 = 18"
+      ],
+      "answer": 2,
+      "explanation": "36 ÷ 4 asks \"4 times what makes 36?\". **4 × 9 = 36**, so 36 ÷ 4 = 9."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "What number goes in the box?  45 ÷ ☐ = 9",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "9 × 5 = 45, so 45 ÷ **5** = 9."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Six tickets to the school concert cost $30 altogether. Each ticket costs the same. How much is one ticket?",
+      "inputMode": "numeric",
+      "answer": [
+        "5",
+        "5.00"
+      ],
+      "prefix": "$",
+      "explanation": "$30 ÷ 6 = $5, because 6 × 5 = 30. One ticket is **$5**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Jai says **24 ÷ 4 = 8**, because 4 × 8 = 24. What is the mistake?",
+      "choices": [
+        "Nothing, Jai is right",
+        "He should add: 24 + 4 = 28",
+        "4 × 8 is 32, so 24 ÷ 4 = 6",
+        "It should be 24 ÷ 4 = 20"
+      ],
+      "answer": 2,
+      "explanation": "4 × 8 = 32, not 24. The right fact is 4 × 6 = 24, so **24 ÷ 4 = 6**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Work out **50 ÷ 5**.",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "5 × 10 = 50, so 50 ÷ 5 = **10**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which has the **biggest** answer?",
+      "choices": [
+        "40 ÷ 4",
+        "27 ÷ 3",
+        "35 ÷ 5",
+        "18 ÷ 2"
+      ],
+      "answer": 0,
+      "explanation": "40 ÷ 4 = 10, 27 ÷ 3 = 9, 35 ÷ 5 = 7 and 18 ÷ 2 = 9. The biggest is **40 ÷ 4**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "What number goes in the box?  16 ÷ 4 = ☐ ÷ 2",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "16 ÷ 4 = 4. Now find a number that gives 4 when divided by 2: 8 ÷ 2 = 4. The box is **8**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Leila thinks of a number. She divides it by 3 and gets 7. What was her number?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "explanation": "Undo the division with a times fact: 3 × 7 = **21**. Check: 21 ÷ 3 = 7."
+    }
+  ]
+}

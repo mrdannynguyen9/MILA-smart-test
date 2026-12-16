@@ -240,3 +240,13 @@ NAPLAN: 3 parts with a "check your answers" screen after each, earlier parts loc
 Parts are made automatically: Spelling & Grammar → dictated `spell` questions, then other
 `conv.spelling` questions (proofreading), then grammar and punctuation; other sections split into
 even thirds, keeping each reading passage's questions together. Use it for every full test.
+
+## Daily Learning: Maths Skill of the Day
+
+Program `daily-learning` (`routine: true`). One file per day, `tests/skNNN.json`, played in `order`, one a day:
+`"section": "skill"`, `"yearLevel": 3`, `"curriculum": ["VC2M3N04"]` (Victorian Curriculum 2.0 codes, checked on
+f10.vcaa.vic.edu.au), `"timeLimitMin": 25`, a `lesson` of 1–3 slides (same format as practice lesson slides:
+`title`, `body`, `image`, optional `check`) shown before the questions and from the 💡 Lesson button, and exactly
+**24 questions**, easy → harder, all with a `y3.*` skill key from the program. The checker enforces these.
+The term-by-term sequence (which skill on which day) is in `docs/DAILY-LEARNING-PLAN.md`; keep numbering on
+from the last block. The parent banner warns 3 weeks before the written days run out.

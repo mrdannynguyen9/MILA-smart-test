@@ -1,0 +1,350 @@
+{
+  "id": "sk017",
+  "programId": "daily-learning",
+  "order": 17,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06"
+  ],
+  "title": "Rounding to the Nearest 10 and 100",
+  "blurb": "Today you'll learn to round numbers to the nearest ten and the nearest hundred.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Rounding to the nearest 10",
+      "body": "**Rounding** means finding the closest friendly number.\n\n47 is between 40 and 50. It is **closer to 50**, so 47 rounds to **50**.\n\nQuick rule: look at the **ones** digit. 5 or more, round **up**. 4 or less, round **down**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>45</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><path d='M376.0,66 Q448.0,20 520.0,64' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='520.0,68 512.0,56 523.0,55' fill='#3DB36B'/><circle cx='376.0' cy='80' r='8' fill='#D64545'/><text x='376' y='118' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>47</text></svg>"
+    },
+    {
+      "title": "Rounding to the nearest 100",
+      "body": "To round to the nearest **100**, look at the **tens** digit.\n\n362 is between 300 and 400. The tens digit is 6, so round **up** to **400**.\n\nA number right in the middle, like 350, rounds **up** too.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>350</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>400</text><path d='M337.6,66 Q428.8,20 520.0,64' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='520.0,68 512.0,56 523.0,55' fill='#3DB36B'/><circle cx='337.6' cy='80' r='8' fill='#D64545'/><text x='337.6' y='118' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>362</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.estimate",
+        "prompt": "Round **83** to the nearest 10.",
+        "inputMode": "numeric",
+        "answer": [
+          "80"
+        ],
+        "explanation": "83 is between 80 and 90. The ones digit is 3, so round down to **80**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **38** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "38 is between 30 and 40. The ones digit is 8, so round up to **40**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>35</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><circle cx='424.0' cy='80' r='8' fill='#D64545'/><text x='424' y='58' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>38</text></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is **71** rounded to the nearest 10?",
+      "choices": [
+        "80",
+        "70",
+        "75",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "71 is between 70 and 80. The ones digit is 1, so round down to **70**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **45** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "45 is exactly halfway between 40 and 50. Halfway numbers round **up**, so **50**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><circle cx='280.0' cy='80' r='8' fill='#D64545'/><text x='280' y='58' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>45</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **92** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "90"
+      ],
+      "explanation": "92 is between 90 and 100. The ones digit is 2, so round down to **90**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which number rounds to **60** (nearest 10)?",
+      "choices": [
+        "54",
+        "65",
+        "66",
+        "57"
+      ],
+      "answer": 3,
+      "explanation": "57 is between 50 and 60, and 7 means round up, so 57 → **60**. 54 → 50, and 65 and 66 → 70."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **126** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "130"
+      ],
+      "explanation": "126 is between 120 and 130. The ones digit is 6, so round up to **130**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **304** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "300"
+      ],
+      "explanation": "304 is between 300 and 310. The ones digit is 4, so round down to **300**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "The red dot is at **23**. Which ten is it closest to?",
+      "choices": [
+        "20",
+        "30",
+        "25",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "23 is only 3 away from 20 but 7 away from 30. So it is closest to **20**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='64.0' y1='73' x2='64.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='112.0' y1='73' x2='112.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='160.0' y1='73' x2='160.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='208.0' y1='73' x2='208.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='256.0' y1='73' x2='256.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='304.0' y1='73' x2='304.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='352.0' y1='73' x2='352.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='400.0' y1='73' x2='400.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='448.0' y1='73' x2='448.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='496.0' y1='73' x2='496.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><circle cx='352.0' cy='80' r='8' fill='#D64545'/><text x='352' y='58' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>23</text></svg>"
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **280** to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "300"
+      ],
+      "explanation": "280 is between 200 and 300. The tens digit is 8, so round up to **300**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>200</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>250</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><circle cx='424.0' cy='80' r='8' fill='#D64545'/><text x='424' y='58' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>280</text></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **431** to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "400"
+      ],
+      "explanation": "431 is between 400 and 500. The tens digit is 3, so round down to **400**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is **650** rounded to the nearest 100?",
+      "choices": [
+        "600",
+        "650",
+        "700",
+        "660"
+      ],
+      "answer": 2,
+      "explanation": "650 is exactly halfway between 600 and 700. Halfway numbers round up, so **700**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the numbers that round to **500** (nearest 100).",
+      "choices": [
+        "462",
+        "549",
+        "551",
+        "449",
+        "503"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "462, 549 and 503 are all closest to 500. 551 rounds up to 600, and 449 rounds down to 400."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **467** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "470"
+      ],
+      "explanation": "467 is between 460 and 470. The ones digit is 7, so round up to **470**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **735** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "740"
+      ],
+      "explanation": "735 is halfway between 730 and 740. Halfway rounds up, so **740**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A number is **6☐**. Rounded to the nearest 10, it is **70**. Which digit could be in the box?",
+      "choices": [
+        "3",
+        "4",
+        "7",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "To round up to 70, the ones digit must be 5 or more. Only **7** works: 67 → 70."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **208** to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "200"
+      ],
+      "explanation": "208 is between 200 and 300. The tens digit is 0, so round down to **200**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A whole number rounds to **80** (nearest 10). What is the **smallest** number it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "75"
+      ],
+      "explanation": "75 is halfway between 70 and 80, and halfway rounds up to 80. 74 would round down to 70. So **75**.",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='80' x2='535' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='40.0' y1='73' x2='40.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='64.0' y1='73' x2='64.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='88.0' y1='73' x2='88.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='112.0' y1='73' x2='112.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='136.0' y1='73' x2='136.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='160.0' y1='73' x2='160.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='184.0' y1='73' x2='184.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='208.0' y1='73' x2='208.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='232.0' y1='73' x2='232.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='256.0' y1='73' x2='256.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='73' x2='280.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='304.0' y1='73' x2='304.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='328.0' y1='73' x2='328.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='352.0' y1='73' x2='352.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='376.0' y1='73' x2='376.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='400.0' y1='73' x2='400.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='424.0' y1='73' x2='424.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='448.0' y1='73' x2='448.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='472.0' y1='73' x2='472.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='496.0' y1='73' x2='496.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='520.0' y1='73' x2='520.0' y2='87' stroke='#1F2A44' stroke-width='1.5'/><line x1='40.0' y1='67' x2='40.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='40' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>70</text><line x1='160.0' y1='67' x2='160.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='160' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75</text><line x1='280.0' y1='67' x2='280.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='280' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>80</text><line x1='400.0' y1='67' x2='400.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='400' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>85</text><line x1='520.0' y1='67' x2='520.0' y2='93' stroke='#1F2A44' stroke-width='3'/><text x='520' y='118' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>90</text></svg>"
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A whole number rounds to **80** (nearest 10). What is the **largest** number it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "84"
+      ],
+      "explanation": "84 rounds down to 80. 85 is halfway, so it rounds up to 90. So the largest is **84**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Mia says: \"349 rounded to the nearest 100 is 400, because the 9 rounds up.\" What is her mistake?",
+      "choices": [
+        "She should look at the tens digit, 4, so it rounds down to 300",
+        "She is right, it is 400",
+        "It rounds to 350",
+        "It rounds to 340"
+      ],
+      "answer": 0,
+      "explanation": "For the nearest 100, look at the **tens** digit. 349 has 4 tens, so it rounds down to **300**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A school has **486** students. How many is that rounded to the nearest 100?",
+      "inputMode": "numeric",
+      "answer": [
+        "500"
+      ],
+      "explanation": "486 is between 400 and 500. The tens digit is 8, so round up to **500** students.",
+      "suffix": "students"
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which number rounds to **350** (nearest 10) **and** to **400** (nearest 100)?",
+      "choices": [
+        "348",
+        "355",
+        "345",
+        "352"
+      ],
+      "answer": 3,
+      "explanation": "352 → 350 to the nearest 10, and its tens digit is 5, so it rounds up to 400. 348 and 345 round to 300, and 355 rounds to 360."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **995** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "1000",
+        "1 000"
+      ],
+      "explanation": "995 is halfway between 990 and 1000. Halfway rounds up, so **1000**."
+    },
+    {
+      "id": "q23",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the true sentences.",
+      "choices": [
+        "64 rounds to 60 (nearest 10)",
+        "155 rounds to 200 (nearest 100)",
+        "725 rounds to 720 (nearest 10)",
+        "1250 rounds to 1300 (nearest 100)",
+        "438 rounds to 500 (nearest 100)"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "64 → 60, 155 → 200 and 1250 → 1300 are true. 725 is halfway, so it rounds **up** to 730, and 438 rounds down to 400."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A bike costs **$268**. How much is that rounded to the nearest $10?",
+      "inputMode": "numeric",
+      "answer": [
+        "270",
+        "270.00"
+      ],
+      "explanation": "268 is between 260 and 270. The ones digit is 8, so round up to **$270**.",
+      "prefix": "$"
+    }
+  ]
+}

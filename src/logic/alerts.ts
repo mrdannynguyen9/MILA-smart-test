@@ -42,7 +42,7 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
     for (const pid of child.activePrograms) {
       const program = content.programById[pid]
       if (!program?.ongoing) continue
-      if (program.topics || program.routine) continue
+      if (program.topics) continue
       if (program.onDemand) {
         // Papers to try whenever: only worth a reminder once every one has been tried.
         const untried = dailyTests(pid).filter((t) => !mainAttempt(attempts, pid, t.id)).length
@@ -68,8 +68,8 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
         level: 'warn',
         childId: child.id,
         text: remaining
-          ? `${program.shortTitle}: ${child.name} has ${remaining} session${remaining === 1 ? '' : 's'} left (until about ${fmtDay(new Date(runsOut))}). Ask Claude to write the next block.`
-          : `${program.shortTitle}: ${child.name} has done every session written so far. Ask Claude to write the next block.`,
+          ? `${program.shortTitle}: ${child.name} has ${remaining} ${program.routine ? 'Skill of the Day lesson' : 'session'}${remaining === 1 ? '' : 's'} left (until about ${fmtDay(new Date(runsOut))}). Ask Claude to write the next block.`
+          : `${program.shortTitle}: ${child.name} has done every ${program.routine ? 'Skill of the Day lesson' : 'session'} written so far. Ask Claude to write the next block.`,
       })
     }
 

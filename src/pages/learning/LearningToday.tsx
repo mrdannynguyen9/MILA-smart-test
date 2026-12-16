@@ -1,15 +1,17 @@
 import { Link, useNavigate } from 'react-router-dom'
 import { useReadyData } from '../../data/AppData'
 import { content } from '../../content'
-import { activitiesFor, doneToday, learningStreak, recordsOf } from '../../logic/learning'
+import { activitiesFor, doneToday, learningStreak, recordsOf, skillToday, tasksToday } from '../../logic/learning'
 import { fmtLongDay, startsOn } from '../../logic/plan'
 import { dayKey } from '../../logic/util'
 
 /** 🌱 Today's learning: the day's tasks in order, one "Start next" button, done when every task is ticked. */
 export function LearningToday({ showHome }: { showHome?: boolean }) {
   const nav = useNavigate()
-  const { child, attempts } = useReadyData()
-  const tasks = activitiesFor(child).filter((a) => a.ready)
+  const { child, attempts, settings } = useReadyData()
+  const tasks = tasksToday(child, attempts, settings)
+  const skill = skillToday(child, attempts, settings)
+  const skillTitle = skill.kind === 'ready' ? skill.test.title : skill.kind === 'done-today' ? skill.doneTest.title : undefined
   const soon = activitiesFor(child).filter((a) => !a.ready)
   const done = tasks.filter((t) => doneToday(attempts, t.id))
   const next = tasks.find((t) => !doneToday(attempts, t.id))
@@ -43,7 +45,7 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
           <div className="day-label">Next up</div>
           <div className="big-emoji">{next.icon}</div>
           <h1>{next.name}</h1>
-          <p className="blurb">{next.blurb}</p>
+          <p className="blurb">{next.id === 'skill' && skillTitle ? `Today: ${skillTitle}. ` : ''}{next.blurb}</p>
           <p className="muted">About {next.minutes}</p>
           <button className="start-btn" onClick={() => nav(`/dl/${next.id}`)}>START ▶</button>
         </div>
@@ -64,10 +66,10 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
               <span className="task-icon">{isDone ? '✅' : t.icon}</span>
               <span className="task-name">
                 <strong>{t.name}</strong>
-                <small className="muted">{t.minutes}</small>
+                <small className="muted">{t.id === 'skill' && skillTitle ? `${skillTitle} · ` : ''}{t.minutes}</small>
               </span>
               {isDone && rec ? (
-                <Link className="small-link" to={`/dl-review/${rec.id}`}>Review</Link>
+                <Link className="small-link" to={t.id === 'skill' ? `/review/${rec.id}` : `/dl-review/${rec.id}`}>Review</Link>
               ) : t === next ? (
                 <button className="mini-btn" onClick={() => nav(`/dl/${t.id}`)}>Start ▶</button>
               ) : (

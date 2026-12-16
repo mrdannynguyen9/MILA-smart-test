@@ -1,0 +1,361 @@
+{
+  "id": "sk014",
+  "programId": "daily-learning",
+  "order": 14,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04"
+  ],
+  "title": "Column Subtracting with 3-Digit Numbers",
+  "blurb": "Today you will take away 3-digit numbers in columns, even when you have to trade across a zero.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Trade in two columns",
+      "body": "**453 − 176**. Ones: 3 − 6? Trade a ten: tens 5 → 4, ones 3 → 13. 13 − 6 = **7**.\n\nTens: 4 − 7? Trade a hundred: hundreds 4 → 3, tens 4 → 14. 14 − 7 = **7**.\n\nHundreds: 3 − 1 = **2**. So 453 − 176 = **277**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><line x1='73' y1='112' x2='105' y2='92' stroke='#E0504A' stroke-width='3'/><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>3</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>14</text><line x1='189' y1='112' x2='221' y2='92' stroke='#E0504A' stroke-width='3'/><text x='205' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>13</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>7</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>7</text></svg>"
+    },
+    {
+      "title": "Trading across a zero",
+      "body": "**402 − 158**. Ones: 2 − 8? You need a ten, but there are **0 tens**!\n\nSo trade a **hundred** first: 4 → 3, and the tens become 10. Then trade a ten: 10 → 9, and the ones become 12.\n\n12 − 8 = 4, 9 − 5 = 4, 3 − 1 = 2. So **244**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><line x1='73' y1='112' x2='105' y2='92' stroke='#E0504A' stroke-width='3'/><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>3</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>9</text><line x1='189' y1='112' x2='221' y2='92' stroke='#E0504A' stroke-width='3'/><text x='205' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>12</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.written-sub",
+        "prompt": "Trade if you need to. What is **300 − 126**?",
+        "inputMode": "numeric",
+        "answer": [
+          "174"
+        ],
+        "explanation": "Trade across the zeros: 3 hundreds → 2 hundreds, 9 tens and 10 ones. 10 − 6 = 4, 9 − 2 = 7, 2 − 1 = 1. So **174**.",
+        "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **586 − 234**?",
+      "choices": [
+        "342",
+        "352",
+        "452",
+        "362"
+      ],
+      "answer": 1,
+      "explanation": "Ones: 6 − 4 = 2. Tens: 8 − 3 = 5. Hundreds: 5 − 2 = 3. No trading: **352**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **463 − 128**?",
+      "inputMode": "numeric",
+      "answer": [
+        "335"
+      ],
+      "explanation": "3 − 8? Trade a ten: 13 − 8 = 5. Tens: 5 − 2 = 3. Hundreds: 4 − 1 = 3. So **335**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **527 − 184**?",
+      "inputMode": "numeric",
+      "answer": [
+        "343"
+      ],
+      "explanation": "Ones: 7 − 4 = 3. Tens: 2 − 8? Trade a hundred: 12 − 8 = 4. Hundreds: 4 − 1 = 3. So **343**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **735 − 291**, which columns need a trade?",
+      "choices": [
+        "Only the ones",
+        "The ones and the tens",
+        "No columns",
+        "Only the tens"
+      ],
+      "answer": 3,
+      "explanation": "Ones: 5 − 1 is fine. Tens: 3 − 9 needs a trade. So **only the tens**. (The answer is 444.)"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Put 37 under the tens and ones. What is **652 − 37**?",
+      "inputMode": "numeric",
+      "answer": [
+        "615"
+      ],
+      "explanation": "2 − 7? Trade a ten: 12 − 7 = 5. Tens: 4 − 3 = 1. Hundreds: 6. So **615**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "The ten has been traded. Finish **341 − 125**.",
+      "inputMode": "numeric",
+      "answer": [
+        "216"
+      ],
+      "explanation": "Ones: 11 − 5 = 6. Tens: 3 − 2 = 1. Hundreds: 3 − 1 = 2. So **216**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><line x1='131' y1='112' x2='163' y2='92' stroke='#E0504A' stroke-width='3'/><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>3</text><line x1='189' y1='112' x2='221' y2='92' stroke='#E0504A' stroke-width='3'/><text x='205' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>11</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **504 − 236**, the ones need a trade but there are 0 tens. What do you trade first?",
+      "choices": [
+        "1 hundred for 10 tens",
+        "1 ten for 10 ones",
+        "1 one for 10 tens",
+        "Nothing, just write 0"
+      ],
+      "answer": 0,
+      "explanation": "There are no tens to trade, so first trade **1 hundred for 10 tens**. Then trade 1 of those tens for 10 ones."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **748 − 259**?",
+      "choices": [
+        "511",
+        "499",
+        "489",
+        "589"
+      ],
+      "answer": 2,
+      "explanation": "8 − 9? Trade: 18 − 9 = 9. Tens: 3 − 5? Trade: 13 − 5 = 8. Hundreds: 6 − 2 = 4. So **489**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Trade across the zeros. What is **400 − 163**?",
+      "inputMode": "numeric",
+      "answer": [
+        "237"
+      ],
+      "explanation": "400 → 3 hundreds, 9 tens, 10 ones. 10 − 3 = 7, 9 − 6 = 3, 3 − 1 = 2. So **237**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Trade across the zero. What is **605 − 248**?",
+      "inputMode": "numeric",
+      "answer": [
+        "357"
+      ],
+      "explanation": "605 → 5 hundreds, 9 tens, 15 ones. 15 − 8 = 7, 9 − 4 = 5, 5 − 2 = 3. So **357**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Priya worked out **703 − 245** and got **542**. What mistake did she make?",
+      "choices": [
+        "She forgot to take away the hundreds",
+        "She added instead of taking away",
+        "When the top digit was smaller, she took the top digit from the bottom digit",
+        "No mistake, 542 is right"
+      ],
+      "answer": 2,
+      "explanation": "She did 5 − 3 and 4 − 0 instead of trading. Trading gives 13 − 5 = 8, 9 − 4 = 5, 6 − 2 = 4. The answer is **458**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>5</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.written-sub",
+      "prompt": "Choose the **two** with the answer **275**.",
+      "choices": [
+        "500 − 225",
+        "361 − 96",
+        "432 − 157",
+        "600 − 335"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "500 − 225 = 275 and 432 − 157 = 275. 361 − 96 = 265 and 600 − 335 = 265."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **300 − 9**?",
+      "choices": [
+        "291",
+        "209",
+        "391",
+        "309"
+      ],
+      "answer": 0,
+      "explanation": "300 → 2 hundreds, 9 tens, 10 ones. 10 − 9 = 1, tens 9, hundreds 2. So **291**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **910 − 476**?",
+      "inputMode": "numeric",
+      "answer": [
+        "434"
+      ],
+      "explanation": "0 − 6? Trade: 10 − 6 = 4. Tens: 0 − 7? Trade a hundred: 10 − 7 = 3. Hundreds: 8 − 4 = 4. So **434**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Which subtraction needs trading **across a zero**?",
+      "choices": [
+        "650 − 231",
+        "409 − 205",
+        "530 − 120",
+        "608 − 259"
+      ],
+      "answer": 3,
+      "explanation": "In 608 − 259, the ones say 8 − 9, and the tens digit is 0. So you must trade a hundred first. The others don't need that."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Take away in columns. What is **700 − 486**?",
+      "inputMode": "numeric",
+      "answer": [
+        "214"
+      ],
+      "explanation": "700 → 6 hundreds, 9 tens, 10 ones. 10 − 6 = 4, 9 − 8 = 1, 6 − 4 = 2. So **214**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A school ordered 500 books. So far, 234 have arrived. How many books are still to come?",
+      "inputMode": "numeric",
+      "suffix": "books",
+      "answer": [
+        "266"
+      ],
+      "explanation": "500 → 4 hundreds, 9 tens, 10 ones. 10 − 4 = 6, 9 − 3 = 6, 4 − 2 = 2. So **266** books."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A plane flew 365 km. A train went 182 km. How much further did the plane go?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "183"
+      ],
+      "explanation": "Ones: 5 − 2 = 3. Tens: 6 − 8? Trade: 16 − 8 = 8. Hundreds: 2 − 1 = 1. So **183 km**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Grace saved $305. She spent $128 on a bike helmet and lights. How much does she have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "177",
+        "177.00"
+      ],
+      "explanation": "305 → 2 hundreds, 9 tens, 15 ones. 15 − 8 = 7, 9 − 2 = 7, 2 − 1 = 1. So **$177**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **8☐2 − 356 = 486**, what is the missing digit?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Use adding: 486 + 356 = 842. So the top number is 842 and ☐ = **4**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><rect x='127' y='84' width='40' height='44' rx='6' fill='#FFF6D6' stroke='#F0A030' stroke-width='2.5'/><text x='147' y='118' font-size='30' text-anchor='middle' fill='#F0A030' font-weight='bold'>?</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>8</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>6</text></svg>"
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A library had 624 books on the shelves. Then 158 books were borrowed and 75 books came back. How many books are on the shelves now?",
+      "inputMode": "numeric",
+      "suffix": "books",
+      "answer": [
+        "541"
+      ],
+      "explanation": "624 − 158 = 466. Then 466 + 75 = **541** books."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Which number sentence is correct?",
+      "choices": [
+        "900 − 457 = 453",
+        "900 − 457 = 443",
+        "900 − 457 = 557",
+        "900 − 457 = 543"
+      ],
+      "answer": 1,
+      "explanation": "900 → 8 hundreds, 9 tens, 10 ones. 10 − 7 = 3, 9 − 5 = 4, 8 − 4 = 4. So **443**."
+    },
+    {
+      "id": "q23",
+      "type": "multi",
+      "skill": "y3.written-sub",
+      "prompt": "Choose the **three** with an answer **less than 200**.",
+      "choices": [
+        "410 − 225",
+        "503 − 289",
+        "362 − 175",
+        "600 − 399",
+        "274 − 96"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "410 − 225 = 185, 362 − 175 = 187 and 274 − 96 = 178. 503 − 289 = 214 and 600 − 399 = 201."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.written-sub",
+      "prompt": "Put these in order from the **smallest** answer to the **largest** answer.",
+      "items": [
+        "401 − 372",
+        "530 − 466",
+        "712 − 638",
+        "300 − 213"
+      ],
+      "explanation": "401 − 372 = 29, 530 − 466 = 64, 712 − 638 = 74, 300 − 213 = 87."
+    }
+  ]
+}

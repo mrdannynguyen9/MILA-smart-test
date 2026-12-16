@@ -1,0 +1,344 @@
+{
+  "id": "sk006",
+  "programId": "daily-learning",
+  "order": 6,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04"
+  ],
+  "title": "Partitioning Numbers",
+  "blurb": "Break numbers into parts in lots of different ways.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Many ways to make a number",
+      "body": "**352** is 3 hundreds, 5 tens and 2 ones.\n\nYou can **trade** 1 hundred for 10 tens. Then 352 is **2 hundreds, 15 tens and 2 ones**.\n\nOr think of all the tens: 352 is **35 tens and 2 ones**.",
+      "image": "<svg viewBox='0 0 516 298' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='20' y1='10' x2='20' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='20' x2='110' y2='20' stroke='#2F5FBF' stroke-width='1'/><line x1='30' y1='10' x2='30' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='30' x2='110' y2='30' stroke='#2F5FBF' stroke-width='1'/><line x1='40' y1='10' x2='40' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='40' x2='110' y2='40' stroke='#2F5FBF' stroke-width='1'/><line x1='50' y1='10' x2='50' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='50' x2='110' y2='50' stroke='#2F5FBF' stroke-width='1'/><line x1='60' y1='10' x2='60' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='60' x2='110' y2='60' stroke='#2F5FBF' stroke-width='1'/><line x1='70' y1='10' x2='70' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='70' x2='110' y2='70' stroke='#2F5FBF' stroke-width='1'/><line x1='80' y1='10' x2='80' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='80' x2='110' y2='80' stroke='#2F5FBF' stroke-width='1'/><line x1='90' y1='10' x2='90' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='90' x2='110' y2='90' stroke='#2F5FBF' stroke-width='1'/><line x1='100' y1='10' x2='100' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='100' x2='110' y2='100' stroke='#2F5FBF' stroke-width='1'/><rect x='122' y='10' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='132' y1='10' x2='132' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='20' x2='222' y2='20' stroke='#2F5FBF' stroke-width='1'/><line x1='142' y1='10' x2='142' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='30' x2='222' y2='30' stroke='#2F5FBF' stroke-width='1'/><line x1='152' y1='10' x2='152' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='40' x2='222' y2='40' stroke='#2F5FBF' stroke-width='1'/><line x1='162' y1='10' x2='162' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='50' x2='222' y2='50' stroke='#2F5FBF' stroke-width='1'/><line x1='172' y1='10' x2='172' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='60' x2='222' y2='60' stroke='#2F5FBF' stroke-width='1'/><line x1='182' y1='10' x2='182' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='70' x2='222' y2='70' stroke='#2F5FBF' stroke-width='1'/><line x1='192' y1='10' x2='192' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='80' x2='222' y2='80' stroke='#2F5FBF' stroke-width='1'/><line x1='202' y1='10' x2='202' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='90' x2='222' y2='90' stroke='#2F5FBF' stroke-width='1'/><line x1='212' y1='10' x2='212' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='100' x2='222' y2='100' stroke='#2F5FBF' stroke-width='1'/><rect x='234' y='10' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='244' y1='10' x2='244' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='20' x2='334' y2='20' stroke='#2F5FBF' stroke-width='1'/><line x1='254' y1='10' x2='254' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='30' x2='334' y2='30' stroke='#2F5FBF' stroke-width='1'/><line x1='264' y1='10' x2='264' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='40' x2='334' y2='40' stroke='#2F5FBF' stroke-width='1'/><line x1='274' y1='10' x2='274' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='50' x2='334' y2='50' stroke='#2F5FBF' stroke-width='1'/><line x1='284' y1='10' x2='284' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='60' x2='334' y2='60' stroke='#2F5FBF' stroke-width='1'/><line x1='294' y1='10' x2='294' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='70' x2='334' y2='70' stroke='#2F5FBF' stroke-width='1'/><line x1='304' y1='10' x2='304' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='80' x2='334' y2='80' stroke='#2F5FBF' stroke-width='1'/><line x1='314' y1='10' x2='314' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='90' x2='334' y2='90' stroke='#2F5FBF' stroke-width='1'/><line x1='324' y1='10' x2='324' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='234' y1='100' x2='334' y2='100' stroke='#2F5FBF' stroke-width='1'/><rect x='352' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='352' y1='20' x2='362' y2='20' stroke='#23804A' stroke-width='1'/><line x1='352' y1='30' x2='362' y2='30' stroke='#23804A' stroke-width='1'/><line x1='352' y1='40' x2='362' y2='40' stroke='#23804A' stroke-width='1'/><line x1='352' y1='50' x2='362' y2='50' stroke='#23804A' stroke-width='1'/><line x1='352' y1='60' x2='362' y2='60' stroke='#23804A' stroke-width='1'/><line x1='352' y1='70' x2='362' y2='70' stroke='#23804A' stroke-width='1'/><line x1='352' y1='80' x2='362' y2='80' stroke='#23804A' stroke-width='1'/><line x1='352' y1='90' x2='362' y2='90' stroke='#23804A' stroke-width='1'/><line x1='352' y1='100' x2='362' y2='100' stroke='#23804A' stroke-width='1'/><rect x='368' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='368' y1='20' x2='378' y2='20' stroke='#23804A' stroke-width='1'/><line x1='368' y1='30' x2='378' y2='30' stroke='#23804A' stroke-width='1'/><line x1='368' y1='40' x2='378' y2='40' stroke='#23804A' stroke-width='1'/><line x1='368' y1='50' x2='378' y2='50' stroke='#23804A' stroke-width='1'/><line x1='368' y1='60' x2='378' y2='60' stroke='#23804A' stroke-width='1'/><line x1='368' y1='70' x2='378' y2='70' stroke='#23804A' stroke-width='1'/><line x1='368' y1='80' x2='378' y2='80' stroke='#23804A' stroke-width='1'/><line x1='368' y1='90' x2='378' y2='90' stroke='#23804A' stroke-width='1'/><line x1='368' y1='100' x2='378' y2='100' stroke='#23804A' stroke-width='1'/><rect x='384' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='384' y1='20' x2='394' y2='20' stroke='#23804A' stroke-width='1'/><line x1='384' y1='30' x2='394' y2='30' stroke='#23804A' stroke-width='1'/><line x1='384' y1='40' x2='394' y2='40' stroke='#23804A' stroke-width='1'/><line x1='384' y1='50' x2='394' y2='50' stroke='#23804A' stroke-width='1'/><line x1='384' y1='60' x2='394' y2='60' stroke='#23804A' stroke-width='1'/><line x1='384' y1='70' x2='394' y2='70' stroke='#23804A' stroke-width='1'/><line x1='384' y1='80' x2='394' y2='80' stroke='#23804A' stroke-width='1'/><line x1='384' y1='90' x2='394' y2='90' stroke='#23804A' stroke-width='1'/><line x1='384' y1='100' x2='394' y2='100' stroke='#23804A' stroke-width='1'/><rect x='400' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='400' y1='20' x2='410' y2='20' stroke='#23804A' stroke-width='1'/><line x1='400' y1='30' x2='410' y2='30' stroke='#23804A' stroke-width='1'/><line x1='400' y1='40' x2='410' y2='40' stroke='#23804A' stroke-width='1'/><line x1='400' y1='50' x2='410' y2='50' stroke='#23804A' stroke-width='1'/><line x1='400' y1='60' x2='410' y2='60' stroke='#23804A' stroke-width='1'/><line x1='400' y1='70' x2='410' y2='70' stroke='#23804A' stroke-width='1'/><line x1='400' y1='80' x2='410' y2='80' stroke='#23804A' stroke-width='1'/><line x1='400' y1='90' x2='410' y2='90' stroke='#23804A' stroke-width='1'/><line x1='400' y1='100' x2='410' y2='100' stroke='#23804A' stroke-width='1'/><rect x='416' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='416' y1='20' x2='426' y2='20' stroke='#23804A' stroke-width='1'/><line x1='416' y1='30' x2='426' y2='30' stroke='#23804A' stroke-width='1'/><line x1='416' y1='40' x2='426' y2='40' stroke='#23804A' stroke-width='1'/><line x1='416' y1='50' x2='426' y2='50' stroke='#23804A' stroke-width='1'/><line x1='416' y1='60' x2='426' y2='60' stroke='#23804A' stroke-width='1'/><line x1='416' y1='70' x2='426' y2='70' stroke='#23804A' stroke-width='1'/><line x1='416' y1='80' x2='426' y2='80' stroke='#23804A' stroke-width='1'/><line x1='416' y1='90' x2='426' y2='90' stroke='#23804A' stroke-width='1'/><line x1='416' y1='100' x2='426' y2='100' stroke='#23804A' stroke-width='1'/><rect x='442' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='442' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='10' y='160' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='20' y1='160' x2='20' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='170' x2='110' y2='170' stroke='#2F5FBF' stroke-width='1'/><line x1='30' y1='160' x2='30' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='180' x2='110' y2='180' stroke='#2F5FBF' stroke-width='1'/><line x1='40' y1='160' x2='40' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='190' x2='110' y2='190' stroke='#2F5FBF' stroke-width='1'/><line x1='50' y1='160' x2='50' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='200' x2='110' y2='200' stroke='#2F5FBF' stroke-width='1'/><line x1='60' y1='160' x2='60' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='210' x2='110' y2='210' stroke='#2F5FBF' stroke-width='1'/><line x1='70' y1='160' x2='70' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='220' x2='110' y2='220' stroke='#2F5FBF' stroke-width='1'/><line x1='80' y1='160' x2='80' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='230' x2='110' y2='230' stroke='#2F5FBF' stroke-width='1'/><line x1='90' y1='160' x2='90' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='240' x2='110' y2='240' stroke='#2F5FBF' stroke-width='1'/><line x1='100' y1='160' x2='100' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='250' x2='110' y2='250' stroke='#2F5FBF' stroke-width='1'/><rect x='122' y='160' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='132' y1='160' x2='132' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='170' x2='222' y2='170' stroke='#2F5FBF' stroke-width='1'/><line x1='142' y1='160' x2='142' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='180' x2='222' y2='180' stroke='#2F5FBF' stroke-width='1'/><line x1='152' y1='160' x2='152' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='190' x2='222' y2='190' stroke='#2F5FBF' stroke-width='1'/><line x1='162' y1='160' x2='162' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='200' x2='222' y2='200' stroke='#2F5FBF' stroke-width='1'/><line x1='172' y1='160' x2='172' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='210' x2='222' y2='210' stroke='#2F5FBF' stroke-width='1'/><line x1='182' y1='160' x2='182' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='220' x2='222' y2='220' stroke='#2F5FBF' stroke-width='1'/><line x1='192' y1='160' x2='192' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='230' x2='222' y2='230' stroke='#2F5FBF' stroke-width='1'/><line x1='202' y1='160' x2='202' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='240' x2='222' y2='240' stroke='#2F5FBF' stroke-width='1'/><line x1='212' y1='160' x2='212' y2='260' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='250' x2='222' y2='250' stroke='#2F5FBF' stroke-width='1'/><rect x='240' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='240' y1='170' x2='250' y2='170' stroke='#23804A' stroke-width='1'/><line x1='240' y1='180' x2='250' y2='180' stroke='#23804A' stroke-width='1'/><line x1='240' y1='190' x2='250' y2='190' stroke='#23804A' stroke-width='1'/><line x1='240' y1='200' x2='250' y2='200' stroke='#23804A' stroke-width='1'/><line x1='240' y1='210' x2='250' y2='210' stroke='#23804A' stroke-width='1'/><line x1='240' y1='220' x2='250' y2='220' stroke='#23804A' stroke-width='1'/><line x1='240' y1='230' x2='250' y2='230' stroke='#23804A' stroke-width='1'/><line x1='240' y1='240' x2='250' y2='240' stroke='#23804A' stroke-width='1'/><line x1='240' y1='250' x2='250' y2='250' stroke='#23804A' stroke-width='1'/><rect x='256' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='256' y1='170' x2='266' y2='170' stroke='#23804A' stroke-width='1'/><line x1='256' y1='180' x2='266' y2='180' stroke='#23804A' stroke-width='1'/><line x1='256' y1='190' x2='266' y2='190' stroke='#23804A' stroke-width='1'/><line x1='256' y1='200' x2='266' y2='200' stroke='#23804A' stroke-width='1'/><line x1='256' y1='210' x2='266' y2='210' stroke='#23804A' stroke-width='1'/><line x1='256' y1='220' x2='266' y2='220' stroke='#23804A' stroke-width='1'/><line x1='256' y1='230' x2='266' y2='230' stroke='#23804A' stroke-width='1'/><line x1='256' y1='240' x2='266' y2='240' stroke='#23804A' stroke-width='1'/><line x1='256' y1='250' x2='266' y2='250' stroke='#23804A' stroke-width='1'/><rect x='272' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='272' y1='170' x2='282' y2='170' stroke='#23804A' stroke-width='1'/><line x1='272' y1='180' x2='282' y2='180' stroke='#23804A' stroke-width='1'/><line x1='272' y1='190' x2='282' y2='190' stroke='#23804A' stroke-width='1'/><line x1='272' y1='200' x2='282' y2='200' stroke='#23804A' stroke-width='1'/><line x1='272' y1='210' x2='282' y2='210' stroke='#23804A' stroke-width='1'/><line x1='272' y1='220' x2='282' y2='220' stroke='#23804A' stroke-width='1'/><line x1='272' y1='230' x2='282' y2='230' stroke='#23804A' stroke-width='1'/><line x1='272' y1='240' x2='282' y2='240' stroke='#23804A' stroke-width='1'/><line x1='272' y1='250' x2='282' y2='250' stroke='#23804A' stroke-width='1'/><rect x='288' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='288' y1='170' x2='298' y2='170' stroke='#23804A' stroke-width='1'/><line x1='288' y1='180' x2='298' y2='180' stroke='#23804A' stroke-width='1'/><line x1='288' y1='190' x2='298' y2='190' stroke='#23804A' stroke-width='1'/><line x1='288' y1='200' x2='298' y2='200' stroke='#23804A' stroke-width='1'/><line x1='288' y1='210' x2='298' y2='210' stroke='#23804A' stroke-width='1'/><line x1='288' y1='220' x2='298' y2='220' stroke='#23804A' stroke-width='1'/><line x1='288' y1='230' x2='298' y2='230' stroke='#23804A' stroke-width='1'/><line x1='288' y1='240' x2='298' y2='240' stroke='#23804A' stroke-width='1'/><line x1='288' y1='250' x2='298' y2='250' stroke='#23804A' stroke-width='1'/><rect x='304' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='304' y1='170' x2='314' y2='170' stroke='#23804A' stroke-width='1'/><line x1='304' y1='180' x2='314' y2='180' stroke='#23804A' stroke-width='1'/><line x1='304' y1='190' x2='314' y2='190' stroke='#23804A' stroke-width='1'/><line x1='304' y1='200' x2='314' y2='200' stroke='#23804A' stroke-width='1'/><line x1='304' y1='210' x2='314' y2='210' stroke='#23804A' stroke-width='1'/><line x1='304' y1='220' x2='314' y2='220' stroke='#23804A' stroke-width='1'/><line x1='304' y1='230' x2='314' y2='230' stroke='#23804A' stroke-width='1'/><line x1='304' y1='240' x2='314' y2='240' stroke='#23804A' stroke-width='1'/><line x1='304' y1='250' x2='314' y2='250' stroke='#23804A' stroke-width='1'/><rect x='320' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='320' y1='170' x2='330' y2='170' stroke='#23804A' stroke-width='1'/><line x1='320' y1='180' x2='330' y2='180' stroke='#23804A' stroke-width='1'/><line x1='320' y1='190' x2='330' y2='190' stroke='#23804A' stroke-width='1'/><line x1='320' y1='200' x2='330' y2='200' stroke='#23804A' stroke-width='1'/><line x1='320' y1='210' x2='330' y2='210' stroke='#23804A' stroke-width='1'/><line x1='320' y1='220' x2='330' y2='220' stroke='#23804A' stroke-width='1'/><line x1='320' y1='230' x2='330' y2='230' stroke='#23804A' stroke-width='1'/><line x1='320' y1='240' x2='330' y2='240' stroke='#23804A' stroke-width='1'/><line x1='320' y1='250' x2='330' y2='250' stroke='#23804A' stroke-width='1'/><rect x='336' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='336' y1='170' x2='346' y2='170' stroke='#23804A' stroke-width='1'/><line x1='336' y1='180' x2='346' y2='180' stroke='#23804A' stroke-width='1'/><line x1='336' y1='190' x2='346' y2='190' stroke='#23804A' stroke-width='1'/><line x1='336' y1='200' x2='346' y2='200' stroke='#23804A' stroke-width='1'/><line x1='336' y1='210' x2='346' y2='210' stroke='#23804A' stroke-width='1'/><line x1='336' y1='220' x2='346' y2='220' stroke='#23804A' stroke-width='1'/><line x1='336' y1='230' x2='346' y2='230' stroke='#23804A' stroke-width='1'/><line x1='336' y1='240' x2='346' y2='240' stroke='#23804A' stroke-width='1'/><line x1='336' y1='250' x2='346' y2='250' stroke='#23804A' stroke-width='1'/><rect x='352' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='352' y1='170' x2='362' y2='170' stroke='#23804A' stroke-width='1'/><line x1='352' y1='180' x2='362' y2='180' stroke='#23804A' stroke-width='1'/><line x1='352' y1='190' x2='362' y2='190' stroke='#23804A' stroke-width='1'/><line x1='352' y1='200' x2='362' y2='200' stroke='#23804A' stroke-width='1'/><line x1='352' y1='210' x2='362' y2='210' stroke='#23804A' stroke-width='1'/><line x1='352' y1='220' x2='362' y2='220' stroke='#23804A' stroke-width='1'/><line x1='352' y1='230' x2='362' y2='230' stroke='#23804A' stroke-width='1'/><line x1='352' y1='240' x2='362' y2='240' stroke='#23804A' stroke-width='1'/><line x1='352' y1='250' x2='362' y2='250' stroke='#23804A' stroke-width='1'/><rect x='368' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='368' y1='170' x2='378' y2='170' stroke='#23804A' stroke-width='1'/><line x1='368' y1='180' x2='378' y2='180' stroke='#23804A' stroke-width='1'/><line x1='368' y1='190' x2='378' y2='190' stroke='#23804A' stroke-width='1'/><line x1='368' y1='200' x2='378' y2='200' stroke='#23804A' stroke-width='1'/><line x1='368' y1='210' x2='378' y2='210' stroke='#23804A' stroke-width='1'/><line x1='368' y1='220' x2='378' y2='220' stroke='#23804A' stroke-width='1'/><line x1='368' y1='230' x2='378' y2='230' stroke='#23804A' stroke-width='1'/><line x1='368' y1='240' x2='378' y2='240' stroke='#23804A' stroke-width='1'/><line x1='368' y1='250' x2='378' y2='250' stroke='#23804A' stroke-width='1'/><rect x='384' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='384' y1='170' x2='394' y2='170' stroke='#23804A' stroke-width='1'/><line x1='384' y1='180' x2='394' y2='180' stroke='#23804A' stroke-width='1'/><line x1='384' y1='190' x2='394' y2='190' stroke='#23804A' stroke-width='1'/><line x1='384' y1='200' x2='394' y2='200' stroke='#23804A' stroke-width='1'/><line x1='384' y1='210' x2='394' y2='210' stroke='#23804A' stroke-width='1'/><line x1='384' y1='220' x2='394' y2='220' stroke='#23804A' stroke-width='1'/><line x1='384' y1='230' x2='394' y2='230' stroke='#23804A' stroke-width='1'/><line x1='384' y1='240' x2='394' y2='240' stroke='#23804A' stroke-width='1'/><line x1='384' y1='250' x2='394' y2='250' stroke='#23804A' stroke-width='1'/><rect x='400' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='400' y1='170' x2='410' y2='170' stroke='#23804A' stroke-width='1'/><line x1='400' y1='180' x2='410' y2='180' stroke='#23804A' stroke-width='1'/><line x1='400' y1='190' x2='410' y2='190' stroke='#23804A' stroke-width='1'/><line x1='400' y1='200' x2='410' y2='200' stroke='#23804A' stroke-width='1'/><line x1='400' y1='210' x2='410' y2='210' stroke='#23804A' stroke-width='1'/><line x1='400' y1='220' x2='410' y2='220' stroke='#23804A' stroke-width='1'/><line x1='400' y1='230' x2='410' y2='230' stroke='#23804A' stroke-width='1'/><line x1='400' y1='240' x2='410' y2='240' stroke='#23804A' stroke-width='1'/><line x1='400' y1='250' x2='410' y2='250' stroke='#23804A' stroke-width='1'/><rect x='416' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='416' y1='170' x2='426' y2='170' stroke='#23804A' stroke-width='1'/><line x1='416' y1='180' x2='426' y2='180' stroke='#23804A' stroke-width='1'/><line x1='416' y1='190' x2='426' y2='190' stroke='#23804A' stroke-width='1'/><line x1='416' y1='200' x2='426' y2='200' stroke='#23804A' stroke-width='1'/><line x1='416' y1='210' x2='426' y2='210' stroke='#23804A' stroke-width='1'/><line x1='416' y1='220' x2='426' y2='220' stroke='#23804A' stroke-width='1'/><line x1='416' y1='230' x2='426' y2='230' stroke='#23804A' stroke-width='1'/><line x1='416' y1='240' x2='426' y2='240' stroke='#23804A' stroke-width='1'/><line x1='416' y1='250' x2='426' y2='250' stroke='#23804A' stroke-width='1'/><rect x='432' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='432' y1='170' x2='442' y2='170' stroke='#23804A' stroke-width='1'/><line x1='432' y1='180' x2='442' y2='180' stroke='#23804A' stroke-width='1'/><line x1='432' y1='190' x2='442' y2='190' stroke='#23804A' stroke-width='1'/><line x1='432' y1='200' x2='442' y2='200' stroke='#23804A' stroke-width='1'/><line x1='432' y1='210' x2='442' y2='210' stroke='#23804A' stroke-width='1'/><line x1='432' y1='220' x2='442' y2='220' stroke='#23804A' stroke-width='1'/><line x1='432' y1='230' x2='442' y2='230' stroke='#23804A' stroke-width='1'/><line x1='432' y1='240' x2='442' y2='240' stroke='#23804A' stroke-width='1'/><line x1='432' y1='250' x2='442' y2='250' stroke='#23804A' stroke-width='1'/><rect x='448' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='448' y1='170' x2='458' y2='170' stroke='#23804A' stroke-width='1'/><line x1='448' y1='180' x2='458' y2='180' stroke='#23804A' stroke-width='1'/><line x1='448' y1='190' x2='458' y2='190' stroke='#23804A' stroke-width='1'/><line x1='448' y1='200' x2='458' y2='200' stroke='#23804A' stroke-width='1'/><line x1='448' y1='210' x2='458' y2='210' stroke='#23804A' stroke-width='1'/><line x1='448' y1='220' x2='458' y2='220' stroke='#23804A' stroke-width='1'/><line x1='448' y1='230' x2='458' y2='230' stroke='#23804A' stroke-width='1'/><line x1='448' y1='240' x2='458' y2='240' stroke='#23804A' stroke-width='1'/><line x1='448' y1='250' x2='458' y2='250' stroke='#23804A' stroke-width='1'/><rect x='464' y='160' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='464' y1='170' x2='474' y2='170' stroke='#23804A' stroke-width='1'/><line x1='464' y1='180' x2='474' y2='180' stroke='#23804A' stroke-width='1'/><line x1='464' y1='190' x2='474' y2='190' stroke='#23804A' stroke-width='1'/><line x1='464' y1='200' x2='474' y2='200' stroke='#23804A' stroke-width='1'/><line x1='464' y1='210' x2='474' y2='210' stroke='#23804A' stroke-width='1'/><line x1='464' y1='220' x2='474' y2='220' stroke='#23804A' stroke-width='1'/><line x1='464' y1='230' x2='474' y2='230' stroke='#23804A' stroke-width='1'/><line x1='464' y1='240' x2='474' y2='240' stroke='#23804A' stroke-width='1'/><line x1='464' y1='250' x2='474' y2='250' stroke='#23804A' stroke-width='1'/><rect x='490' y='250' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='490' y='234' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><text x='258.0' y='136' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 hundreds, 5 tens, 2 ones</text><text x='258.0' y='286' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>= 2 hundreds, 15 tens, 2 ones</text></svg>"
+    },
+    {
+      "title": "Split into parts",
+      "body": "You can split a number into **any parts** that add up to it.\n\n**74** = 70 + 4\n\n74 = 60 + 14\n\n74 = 50 + 24\n\nThis helps you add and take away in your head.",
+      "image": "<svg viewBox='0 0 430 126' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='400' height='50' rx='6' fill='#EEF2FA' stroke='#5B8DEF' stroke-width='2'/><text x='210' y='44' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>74</text><rect x='10.0' y='66' width='324.3' height='50' rx='6' fill='#fff' stroke='#3DB36B' stroke-width='2'/><text x='172.2' y='100' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>60</text><rect x='334.3' y='66' width='75.7' height='50' rx='6' fill='#fff' stroke='#3DB36B' stroke-width='2'/><text x='372.2' y='100' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>14</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.partition",
+        "prompt": "**46** = 30 + ☐",
+        "inputMode": "numeric",
+        "answer": [
+          "16"
+        ],
+        "explanation": "46 − 30 = 16, so 46 = 30 + **16**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**58** = 50 + ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "58 is 5 tens and 8 ones, so 58 = 50 + **8**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**263** = 200 + ☐ + 3",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "263 is 2 hundreds, 6 tens and 3 ones: 200 + **60** + 3."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "Here are 3 tens and some ones. They make **47**. How many ones are there?",
+      "image": "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='10' y1='20' x2='20' y2='20' stroke='#23804A' stroke-width='1'/><line x1='10' y1='30' x2='20' y2='30' stroke='#23804A' stroke-width='1'/><line x1='10' y1='40' x2='20' y2='40' stroke='#23804A' stroke-width='1'/><line x1='10' y1='50' x2='20' y2='50' stroke='#23804A' stroke-width='1'/><line x1='10' y1='60' x2='20' y2='60' stroke='#23804A' stroke-width='1'/><line x1='10' y1='70' x2='20' y2='70' stroke='#23804A' stroke-width='1'/><line x1='10' y1='80' x2='20' y2='80' stroke='#23804A' stroke-width='1'/><line x1='10' y1='90' x2='20' y2='90' stroke='#23804A' stroke-width='1'/><line x1='10' y1='100' x2='20' y2='100' stroke='#23804A' stroke-width='1'/><rect x='26' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='26' y1='20' x2='36' y2='20' stroke='#23804A' stroke-width='1'/><line x1='26' y1='30' x2='36' y2='30' stroke='#23804A' stroke-width='1'/><line x1='26' y1='40' x2='36' y2='40' stroke='#23804A' stroke-width='1'/><line x1='26' y1='50' x2='36' y2='50' stroke='#23804A' stroke-width='1'/><line x1='26' y1='60' x2='36' y2='60' stroke='#23804A' stroke-width='1'/><line x1='26' y1='70' x2='36' y2='70' stroke='#23804A' stroke-width='1'/><line x1='26' y1='80' x2='36' y2='80' stroke='#23804A' stroke-width='1'/><line x1='26' y1='90' x2='36' y2='90' stroke='#23804A' stroke-width='1'/><line x1='26' y1='100' x2='36' y2='100' stroke='#23804A' stroke-width='1'/><rect x='42' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='42' y1='20' x2='52' y2='20' stroke='#23804A' stroke-width='1'/><line x1='42' y1='30' x2='52' y2='30' stroke='#23804A' stroke-width='1'/><line x1='42' y1='40' x2='52' y2='40' stroke='#23804A' stroke-width='1'/><line x1='42' y1='50' x2='52' y2='50' stroke='#23804A' stroke-width='1'/><line x1='42' y1='60' x2='52' y2='60' stroke='#23804A' stroke-width='1'/><line x1='42' y1='70' x2='52' y2='70' stroke='#23804A' stroke-width='1'/><line x1='42' y1='80' x2='52' y2='80' stroke='#23804A' stroke-width='1'/><line x1='42' y1='90' x2='52' y2='90' stroke='#23804A' stroke-width='1'/><line x1='42' y1='100' x2='52' y2='100' stroke='#23804A' stroke-width='1'/><rect x='68' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='68' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='68' y='68' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='68' y='52' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='68' y='36' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='84' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='84' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='84' y='68' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='84' y='52' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='84' y='36' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='100' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='100' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='100' y='68' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='100' y='52' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='100' y='36' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='116' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='116' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "3 tens = 30, and 47 − 30 = **17** ones."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "Which is the same as **125**?",
+      "choices": [
+        "12 hundreds, 5 ones",
+        "1 hundred, 2 tens, 5 ones",
+        "1 hundred, 25 tens",
+        "1 ten, 25 ones"
+      ],
+      "answer": 1,
+      "explanation": "100 + 20 + 5 = **125**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "The whole is 90. One part is 40. What is the missing part?",
+      "image": "<svg viewBox='0 0 430 126' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='400' height='50' rx='6' fill='#EEF2FA' stroke='#5B8DEF' stroke-width='2'/><text x='210' y='44' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>90</text><rect x='10.0' y='66' width='177.8' height='50' rx='6' fill='#fff' stroke='#3DB36B' stroke-width='2'/><text x='98.9' y='100' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><rect x='187.8' y='66' width='222.2' height='50' rx='6' fill='#fff' stroke='#3DB36B' stroke-width='2'/><text x='298.9' y='100' font-size='24' text-anchor='middle' fill='#E5533D' font-weight='bold'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "40 + **50** = 90."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**37** = 10 + ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "37 is 1 ten and 27 ones: 10 + **27**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "How many **tens** are there in **80** altogether?",
+      "choices": [
+        "80",
+        "10",
+        "0",
+        "8"
+      ],
+      "answer": 3,
+      "explanation": "80 = 8 tens, so there are **8** tens."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**64** = 5 tens and ☐ ones",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Trade one of the 6 tens for 10 ones: 5 tens and **14** ones."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**430** = ☐ tens",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "4 hundreds = 40 tens. Add 3 more tens: **43** tens."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "Which one does **not** make 245?",
+      "choices": [
+        "240 + 50",
+        "200 + 40 + 5",
+        "200 + 45",
+        "100 + 145"
+      ],
+      "answer": 0,
+      "explanation": "240 + 50 = 290, not 245. All the others add up to 245."
+    },
+    {
+      "id": "q11",
+      "type": "multi",
+      "skill": "y3.partition",
+      "prompt": "Choose **all four** ways to make **518**.",
+      "choices": [
+        "5 hundreds, 1 ten, 8 ones",
+        "4 hundreds, 11 tens, 8 ones",
+        "51 tens, 8 ones",
+        "5 hundreds, 18 tens",
+        "50 tens, 18 ones"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "5 hundreds and 18 tens is 680, not 518. All the others make 518."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**700** = 6 hundreds and ☐ tens",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Trade 1 hundred for **10** tens."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "What number do these blocks make?",
+      "image": "<svg viewBox='0 0 500 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='20' y1='10' x2='20' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='20' x2='110' y2='20' stroke='#2F5FBF' stroke-width='1'/><line x1='30' y1='10' x2='30' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='30' x2='110' y2='30' stroke='#2F5FBF' stroke-width='1'/><line x1='40' y1='10' x2='40' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='40' x2='110' y2='40' stroke='#2F5FBF' stroke-width='1'/><line x1='50' y1='10' x2='50' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='50' x2='110' y2='50' stroke='#2F5FBF' stroke-width='1'/><line x1='60' y1='10' x2='60' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='60' x2='110' y2='60' stroke='#2F5FBF' stroke-width='1'/><line x1='70' y1='10' x2='70' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='70' x2='110' y2='70' stroke='#2F5FBF' stroke-width='1'/><line x1='80' y1='10' x2='80' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='80' x2='110' y2='80' stroke='#2F5FBF' stroke-width='1'/><line x1='90' y1='10' x2='90' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='90' x2='110' y2='90' stroke='#2F5FBF' stroke-width='1'/><line x1='100' y1='10' x2='100' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='10' y1='100' x2='110' y2='100' stroke='#2F5FBF' stroke-width='1'/><rect x='122' y='10' width='100' height='100' fill='#5B8DEF' stroke='#2F5FBF' stroke-width='2'/><line x1='132' y1='10' x2='132' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='20' x2='222' y2='20' stroke='#2F5FBF' stroke-width='1'/><line x1='142' y1='10' x2='142' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='30' x2='222' y2='30' stroke='#2F5FBF' stroke-width='1'/><line x1='152' y1='10' x2='152' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='40' x2='222' y2='40' stroke='#2F5FBF' stroke-width='1'/><line x1='162' y1='10' x2='162' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='50' x2='222' y2='50' stroke='#2F5FBF' stroke-width='1'/><line x1='172' y1='10' x2='172' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='60' x2='222' y2='60' stroke='#2F5FBF' stroke-width='1'/><line x1='182' y1='10' x2='182' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='70' x2='222' y2='70' stroke='#2F5FBF' stroke-width='1'/><line x1='192' y1='10' x2='192' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='80' x2='222' y2='80' stroke='#2F5FBF' stroke-width='1'/><line x1='202' y1='10' x2='202' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='90' x2='222' y2='90' stroke='#2F5FBF' stroke-width='1'/><line x1='212' y1='10' x2='212' y2='110' stroke='#2F5FBF' stroke-width='1'/><line x1='122' y1='100' x2='222' y2='100' stroke='#2F5FBF' stroke-width='1'/><rect x='240' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='240' y1='20' x2='250' y2='20' stroke='#23804A' stroke-width='1'/><line x1='240' y1='30' x2='250' y2='30' stroke='#23804A' stroke-width='1'/><line x1='240' y1='40' x2='250' y2='40' stroke='#23804A' stroke-width='1'/><line x1='240' y1='50' x2='250' y2='50' stroke='#23804A' stroke-width='1'/><line x1='240' y1='60' x2='250' y2='60' stroke='#23804A' stroke-width='1'/><line x1='240' y1='70' x2='250' y2='70' stroke='#23804A' stroke-width='1'/><line x1='240' y1='80' x2='250' y2='80' stroke='#23804A' stroke-width='1'/><line x1='240' y1='90' x2='250' y2='90' stroke='#23804A' stroke-width='1'/><line x1='240' y1='100' x2='250' y2='100' stroke='#23804A' stroke-width='1'/><rect x='256' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='256' y1='20' x2='266' y2='20' stroke='#23804A' stroke-width='1'/><line x1='256' y1='30' x2='266' y2='30' stroke='#23804A' stroke-width='1'/><line x1='256' y1='40' x2='266' y2='40' stroke='#23804A' stroke-width='1'/><line x1='256' y1='50' x2='266' y2='50' stroke='#23804A' stroke-width='1'/><line x1='256' y1='60' x2='266' y2='60' stroke='#23804A' stroke-width='1'/><line x1='256' y1='70' x2='266' y2='70' stroke='#23804A' stroke-width='1'/><line x1='256' y1='80' x2='266' y2='80' stroke='#23804A' stroke-width='1'/><line x1='256' y1='90' x2='266' y2='90' stroke='#23804A' stroke-width='1'/><line x1='256' y1='100' x2='266' y2='100' stroke='#23804A' stroke-width='1'/><rect x='272' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='272' y1='20' x2='282' y2='20' stroke='#23804A' stroke-width='1'/><line x1='272' y1='30' x2='282' y2='30' stroke='#23804A' stroke-width='1'/><line x1='272' y1='40' x2='282' y2='40' stroke='#23804A' stroke-width='1'/><line x1='272' y1='50' x2='282' y2='50' stroke='#23804A' stroke-width='1'/><line x1='272' y1='60' x2='282' y2='60' stroke='#23804A' stroke-width='1'/><line x1='272' y1='70' x2='282' y2='70' stroke='#23804A' stroke-width='1'/><line x1='272' y1='80' x2='282' y2='80' stroke='#23804A' stroke-width='1'/><line x1='272' y1='90' x2='282' y2='90' stroke='#23804A' stroke-width='1'/><line x1='272' y1='100' x2='282' y2='100' stroke='#23804A' stroke-width='1'/><rect x='288' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='288' y1='20' x2='298' y2='20' stroke='#23804A' stroke-width='1'/><line x1='288' y1='30' x2='298' y2='30' stroke='#23804A' stroke-width='1'/><line x1='288' y1='40' x2='298' y2='40' stroke='#23804A' stroke-width='1'/><line x1='288' y1='50' x2='298' y2='50' stroke='#23804A' stroke-width='1'/><line x1='288' y1='60' x2='298' y2='60' stroke='#23804A' stroke-width='1'/><line x1='288' y1='70' x2='298' y2='70' stroke='#23804A' stroke-width='1'/><line x1='288' y1='80' x2='298' y2='80' stroke='#23804A' stroke-width='1'/><line x1='288' y1='90' x2='298' y2='90' stroke='#23804A' stroke-width='1'/><line x1='288' y1='100' x2='298' y2='100' stroke='#23804A' stroke-width='1'/><rect x='304' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='304' y1='20' x2='314' y2='20' stroke='#23804A' stroke-width='1'/><line x1='304' y1='30' x2='314' y2='30' stroke='#23804A' stroke-width='1'/><line x1='304' y1='40' x2='314' y2='40' stroke='#23804A' stroke-width='1'/><line x1='304' y1='50' x2='314' y2='50' stroke='#23804A' stroke-width='1'/><line x1='304' y1='60' x2='314' y2='60' stroke='#23804A' stroke-width='1'/><line x1='304' y1='70' x2='314' y2='70' stroke='#23804A' stroke-width='1'/><line x1='304' y1='80' x2='314' y2='80' stroke='#23804A' stroke-width='1'/><line x1='304' y1='90' x2='314' y2='90' stroke='#23804A' stroke-width='1'/><line x1='304' y1='100' x2='314' y2='100' stroke='#23804A' stroke-width='1'/><rect x='320' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='320' y1='20' x2='330' y2='20' stroke='#23804A' stroke-width='1'/><line x1='320' y1='30' x2='330' y2='30' stroke='#23804A' stroke-width='1'/><line x1='320' y1='40' x2='330' y2='40' stroke='#23804A' stroke-width='1'/><line x1='320' y1='50' x2='330' y2='50' stroke='#23804A' stroke-width='1'/><line x1='320' y1='60' x2='330' y2='60' stroke='#23804A' stroke-width='1'/><line x1='320' y1='70' x2='330' y2='70' stroke='#23804A' stroke-width='1'/><line x1='320' y1='80' x2='330' y2='80' stroke='#23804A' stroke-width='1'/><line x1='320' y1='90' x2='330' y2='90' stroke='#23804A' stroke-width='1'/><line x1='320' y1='100' x2='330' y2='100' stroke='#23804A' stroke-width='1'/><rect x='336' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='336' y1='20' x2='346' y2='20' stroke='#23804A' stroke-width='1'/><line x1='336' y1='30' x2='346' y2='30' stroke='#23804A' stroke-width='1'/><line x1='336' y1='40' x2='346' y2='40' stroke='#23804A' stroke-width='1'/><line x1='336' y1='50' x2='346' y2='50' stroke='#23804A' stroke-width='1'/><line x1='336' y1='60' x2='346' y2='60' stroke='#23804A' stroke-width='1'/><line x1='336' y1='70' x2='346' y2='70' stroke='#23804A' stroke-width='1'/><line x1='336' y1='80' x2='346' y2='80' stroke='#23804A' stroke-width='1'/><line x1='336' y1='90' x2='346' y2='90' stroke='#23804A' stroke-width='1'/><line x1='336' y1='100' x2='346' y2='100' stroke='#23804A' stroke-width='1'/><rect x='352' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='352' y1='20' x2='362' y2='20' stroke='#23804A' stroke-width='1'/><line x1='352' y1='30' x2='362' y2='30' stroke='#23804A' stroke-width='1'/><line x1='352' y1='40' x2='362' y2='40' stroke='#23804A' stroke-width='1'/><line x1='352' y1='50' x2='362' y2='50' stroke='#23804A' stroke-width='1'/><line x1='352' y1='60' x2='362' y2='60' stroke='#23804A' stroke-width='1'/><line x1='352' y1='70' x2='362' y2='70' stroke='#23804A' stroke-width='1'/><line x1='352' y1='80' x2='362' y2='80' stroke='#23804A' stroke-width='1'/><line x1='352' y1='90' x2='362' y2='90' stroke='#23804A' stroke-width='1'/><line x1='352' y1='100' x2='362' y2='100' stroke='#23804A' stroke-width='1'/><rect x='368' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='368' y1='20' x2='378' y2='20' stroke='#23804A' stroke-width='1'/><line x1='368' y1='30' x2='378' y2='30' stroke='#23804A' stroke-width='1'/><line x1='368' y1='40' x2='378' y2='40' stroke='#23804A' stroke-width='1'/><line x1='368' y1='50' x2='378' y2='50' stroke='#23804A' stroke-width='1'/><line x1='368' y1='60' x2='378' y2='60' stroke='#23804A' stroke-width='1'/><line x1='368' y1='70' x2='378' y2='70' stroke='#23804A' stroke-width='1'/><line x1='368' y1='80' x2='378' y2='80' stroke='#23804A' stroke-width='1'/><line x1='368' y1='90' x2='378' y2='90' stroke='#23804A' stroke-width='1'/><line x1='368' y1='100' x2='378' y2='100' stroke='#23804A' stroke-width='1'/><rect x='384' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='384' y1='20' x2='394' y2='20' stroke='#23804A' stroke-width='1'/><line x1='384' y1='30' x2='394' y2='30' stroke='#23804A' stroke-width='1'/><line x1='384' y1='40' x2='394' y2='40' stroke='#23804A' stroke-width='1'/><line x1='384' y1='50' x2='394' y2='50' stroke='#23804A' stroke-width='1'/><line x1='384' y1='60' x2='394' y2='60' stroke='#23804A' stroke-width='1'/><line x1='384' y1='70' x2='394' y2='70' stroke='#23804A' stroke-width='1'/><line x1='384' y1='80' x2='394' y2='80' stroke='#23804A' stroke-width='1'/><line x1='384' y1='90' x2='394' y2='90' stroke='#23804A' stroke-width='1'/><line x1='384' y1='100' x2='394' y2='100' stroke='#23804A' stroke-width='1'/><rect x='400' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='400' y1='20' x2='410' y2='20' stroke='#23804A' stroke-width='1'/><line x1='400' y1='30' x2='410' y2='30' stroke='#23804A' stroke-width='1'/><line x1='400' y1='40' x2='410' y2='40' stroke='#23804A' stroke-width='1'/><line x1='400' y1='50' x2='410' y2='50' stroke='#23804A' stroke-width='1'/><line x1='400' y1='60' x2='410' y2='60' stroke='#23804A' stroke-width='1'/><line x1='400' y1='70' x2='410' y2='70' stroke='#23804A' stroke-width='1'/><line x1='400' y1='80' x2='410' y2='80' stroke='#23804A' stroke-width='1'/><line x1='400' y1='90' x2='410' y2='90' stroke='#23804A' stroke-width='1'/><line x1='400' y1='100' x2='410' y2='100' stroke='#23804A' stroke-width='1'/><rect x='416' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='416' y1='20' x2='426' y2='20' stroke='#23804A' stroke-width='1'/><line x1='416' y1='30' x2='426' y2='30' stroke='#23804A' stroke-width='1'/><line x1='416' y1='40' x2='426' y2='40' stroke='#23804A' stroke-width='1'/><line x1='416' y1='50' x2='426' y2='50' stroke='#23804A' stroke-width='1'/><line x1='416' y1='60' x2='426' y2='60' stroke='#23804A' stroke-width='1'/><line x1='416' y1='70' x2='426' y2='70' stroke='#23804A' stroke-width='1'/><line x1='416' y1='80' x2='426' y2='80' stroke='#23804A' stroke-width='1'/><line x1='416' y1='90' x2='426' y2='90' stroke='#23804A' stroke-width='1'/><line x1='416' y1='100' x2='426' y2='100' stroke='#23804A' stroke-width='1'/><rect x='432' y='10' width='10' height='100' fill='#3DB36B' stroke='#23804A' stroke-width='1.5'/><line x1='432' y1='20' x2='442' y2='20' stroke='#23804A' stroke-width='1'/><line x1='432' y1='30' x2='442' y2='30' stroke='#23804A' stroke-width='1'/><line x1='432' y1='40' x2='442' y2='40' stroke='#23804A' stroke-width='1'/><line x1='432' y1='50' x2='442' y2='50' stroke='#23804A' stroke-width='1'/><line x1='432' y1='60' x2='442' y2='60' stroke='#23804A' stroke-width='1'/><line x1='432' y1='70' x2='442' y2='70' stroke='#23804A' stroke-width='1'/><line x1='432' y1='80' x2='442' y2='80' stroke='#23804A' stroke-width='1'/><line x1='432' y1='90' x2='442' y2='90' stroke='#23804A' stroke-width='1'/><line x1='432' y1='100' x2='442' y2='100' stroke='#23804A' stroke-width='1'/><rect x='458' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='458' y='84' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='458' y='68' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='458' y='52' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='458' y='36' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/><rect x='474' y='100' width='10' height='10' fill='#F0A030' stroke='#B87410' stroke-width='1.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "336"
+      ],
+      "explanation": "2 hundreds = 200, 13 tens = 130, 6 ones = 6. 200 + 130 + 6 = **336**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "**3 hundreds, 12 tens and 4 ones** is the same as…",
+      "choices": [
+        "3124",
+        "3214",
+        "424",
+        "334"
+      ],
+      "answer": 2,
+      "explanation": "300 + 120 + 4 = **424**. The 12 tens is 1 hundred and 2 tens."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**82** = 60 + ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "22"
+      ],
+      "explanation": "82 − 60 = 22, so 82 = 60 + **22**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**950** = 9 hundreds, 4 tens and ☐ ones",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "950 is 9 hundreds and 5 tens. Trade 1 ten for **10** ones."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "Eggs are packed in cartons of 10. How many **full** cartons can you fill with **163** eggs?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "163 = 16 tens and 3 ones. So **16** full cartons, with 3 eggs left over."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "A shop has **4 boxes** of 100 pencils and **27 packets** of 10 pencils. How many pencils is that altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "670"
+      ],
+      "explanation": "400 + 270 = **670** pencils."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "Ella says **6 hundreds and 15 tens** is **615**. What is the right number?",
+      "choices": [
+        "615",
+        "765",
+        "750",
+        "7150"
+      ],
+      "answer": 2,
+      "explanation": "15 tens = 150. 600 + 150 = **750**."
+    },
+    {
+      "id": "q20",
+      "type": "order",
+      "skill": "y3.partition",
+      "prompt": "Put these in order from **smallest** to **largest**.",
+      "items": [
+        "19 tens",
+        "2 hundreds and 5 ones",
+        "1 hundred and 12 tens",
+        "23 tens"
+      ],
+      "explanation": "Work out each one: 19 tens = 190, 2 hundreds and 5 ones = 205, 1 hundred and 12 tens = 220, 23 tens = 230."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "**1000** = ☐ hundreds",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "10 hundreds make 1000."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.partition",
+      "prompt": "**407** = 3 hundreds, ☐ tens and 7 ones",
+      "choices": [
+        "10",
+        "0",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Trade 1 hundred for 10 tens: 300 + **100** + 7 = 407. 100 is 10 tens."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.partition",
+      "prompt": "Ming makes **84** using **exactly 12 blocks**. He only uses tens and ones. How many **ones** blocks does he use?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "8 tens and 4 ones = 84, and 8 + 4 = 12 blocks. So **4** ones."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.partition",
+      "prompt": "Choose **all three** ways to split **96** into two parts.",
+      "choices": [
+        "90 + 6",
+        "80 + 16",
+        "50 + 46",
+        "70 + 36",
+        "60 + 26"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "90 + 6, 80 + 16 and 50 + 46 all make 96. 70 + 36 = 106 and 60 + 26 = 86."
+    }
+  ]
+}

@@ -185,6 +185,12 @@ interface TestBase {
   checkpoint?: boolean
   /** "Learn it" card shown before the first question: how to do this kind of question. */
   intro?: { title: string; body: RichText }
+  /** Daily Learning Skill of the Day: a 1–2 slide picture lesson shown before the questions. */
+  lesson?: LessonSlide[]
+  /** Victorian Curriculum 2.0 content description codes practised, e.g. ["VC2M3N04"]. */
+  curriculum?: string[]
+  /** School year the content is written for (Daily Learning; 0 = Prep). */
+  yearLevel?: number
   /**
    * Extra practice made on request. Not part of the daily sequence:
    * shown as a bonus card under today's task until finished.

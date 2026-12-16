@@ -1,0 +1,351 @@
+{
+  "id": "sk028",
+  "programId": "daily-learning",
+  "order": 28,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Times and Sharing Word Problems",
+  "blurb": "Today you will read word problems and decide whether to multiply or divide.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Multiply or divide?",
+      "body": "**Multiply** when you know the groups and want the **total**: \"5 packets with 4 stickers each\" → 5 × 4 = **20**.\n\n**Divide** when you know the total and want to **share** or make **groups**: \"20 stickers shared by 4 kids\" → 20 ÷ 4 = **5**.",
+      "image": "<svg viewBox='0 0 560 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='15' width='260' height='120' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='140' y='82.7' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><text x='140' y='55' font-size='22' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>groups → total</text><text x='140' y='100' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 × 4 = 20</text><rect x='290' y='15' width='260' height='120' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><text x='420' y='82.7' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><text x='420' y='55' font-size='22' text-anchor='middle' fill='#3DB36B' font-weight='bold'>total → share</text><text x='420' y='100' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 ÷ 4 = 5</text></svg>"
+    },
+    {
+      "title": "Read, picture, solve",
+      "body": "1. Read the problem. 2. Picture the groups. 3. Choose × or ÷. 4. Check the answer makes sense.\n\nExample: 3 vases have 5 flowers each. Picture 3 groups of 5. Multiply: 3 × 5 = **15** flowers.",
+      "image": "<svg viewBox='0 0 398 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='73' cy='73' r='53' fill='#F4F6FA' stroke='#B8BFCC' stroke-width='3'/><circle cx='51' cy='62' r='8' fill='#9A55D6'/><circle cx='73' cy='62' r='8' fill='#9A55D6'/><circle cx='95' cy='62' r='8' fill='#9A55D6'/><circle cx='62' cy='84' r='8' fill='#9A55D6'/><circle cx='84' cy='84' r='8' fill='#9A55D6'/><circle cx='199' cy='73' r='53' fill='#F4F6FA' stroke='#B8BFCC' stroke-width='3'/><circle cx='177' cy='62' r='8' fill='#9A55D6'/><circle cx='199' cy='62' r='8' fill='#9A55D6'/><circle cx='221' cy='62' r='8' fill='#9A55D6'/><circle cx='188' cy='84' r='8' fill='#9A55D6'/><circle cx='210' cy='84' r='8' fill='#9A55D6'/><circle cx='325' cy='73' r='53' fill='#F4F6FA' stroke='#B8BFCC' stroke-width='3'/><circle cx='303' cy='62' r='8' fill='#9A55D6'/><circle cx='325' cy='62' r='8' fill='#9A55D6'/><circle cx='347' cy='62' r='8' fill='#9A55D6'/><circle cx='314' cy='84' r='8' fill='#9A55D6'/><circle cx='336' cy='84' r='8' fill='#9A55D6'/><text x='199' y='166' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 × 5 = 15 flowers</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "6 nests have 3 eggs each. How many eggs altogether? Do you multiply or divide?",
+        "choices": [
+          "Multiply: 6 × 3 = 18",
+          "Divide: 6 ÷ 3 = 2",
+          "Add: 6 + 3 = 9",
+          "Divide: 18 ÷ 6 = 3"
+        ],
+        "answer": 0,
+        "explanation": "We know the groups (6 nests of 3) and want the total, so multiply: **6 × 3 = 18**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A tricycle has 3 wheels. How many wheels are on 4 tricycles?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "suffix": "wheels",
+      "explanation": "4 groups of 3: 3, 6, 9, 12. **12** wheels."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "20 grapes are shared equally between 2 friends. How many grapes does each friend get?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "suffix": "grapes",
+      "explanation": "Sharing means dividing: 20 ÷ 2 = **10** each."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Kai has 5 bags with 10 marbles in each bag. Which number sentence tells how many marbles he has?",
+      "choices": [
+        "5 + 10 = 15",
+        "5 × 10 = 50",
+        "10 ÷ 5 = 2",
+        "10 − 5 = 5"
+      ],
+      "answer": 1,
+      "explanation": "5 groups of 10 is a times problem: **5 × 10 = 50** marbles."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "18 chairs are put in rows of 3. How many rows are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "suffix": "rows",
+      "explanation": "Making groups of 3 is dividing: 18 ÷ 3 = **6** rows."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A dog has 4 legs. How many legs do 7 dogs have?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "suffix": "legs",
+      "explanation": "7 groups of 4: 4 × 7 = **28** legs."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which problem needs you to **divide**?",
+      "choices": [
+        "5 bowls have 3 pears each. How many pears?",
+        "Each kid eats 2 pears. How many for 5 kids?",
+        "There are 15 pears and 5 apples. How many fruit?",
+        "15 pears are shared by 5 kids. How many each?"
+      ],
+      "answer": 3,
+      "explanation": "Sharing a total out fairly is dividing: 15 ÷ 5 = 3. The others are times or adding problems."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Hiroshi has eight $2 coins. How much money is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "16",
+        "16.00"
+      ],
+      "prefix": "$",
+      "explanation": "8 lots of $2: 8 × 2 = **$16**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "35 cupcakes are put on trays. Each tray holds 5 cupcakes. How many trays are filled?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "suffix": "trays",
+      "explanation": "Groups of 5 from 35: 35 ÷ 5 = **7** trays."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "At a 3-on-3 basketball day there are 9 teams. Each team has 3 players. How many players are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "suffix": "players",
+      "explanation": "9 groups of 3: 9 × 3 = **27** players."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Nadia reads 5 pages each night. How many nights will it take her to read 40 pages?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "suffix": "nights",
+      "explanation": "How many 5s in 40? 40 ÷ 5 = **8** nights."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A punnet of strawberries costs $4. How much do 6 punnets cost?",
+      "choices": [
+        "$24",
+        "$10",
+        "$20",
+        "$28"
+      ],
+      "answer": 0,
+      "explanation": "6 lots of $4: 6 × 4 = **$24**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "36 students stand in 4 equal lines. How many students are in each line?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "suffix": "students",
+      "explanation": "Share 36 into 4 lines: 36 ÷ 4 = **9**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "An ant has 6 legs. How many legs do 5 ants have?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "suffix": "legs",
+      "explanation": "5 groups of 6: count by 5s six times or 6 × 5 = **30** legs."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which story matches **24 ÷ 3 = 8**?",
+      "choices": [
+        "3 bags have 24 muffins each",
+        "24 muffins and 3 more make 27",
+        "24 muffins are packed 3 to a bag, making 8 bags",
+        "8 bags have 3 muffins each, plus 24 more"
+      ],
+      "answer": 2,
+      "explanation": "The total is 24 and each bag holds 3. 24 ÷ 3 = **8** bags."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A packet has 8 sausages. How many sausages are in 3 packets?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "suffix": "sausages",
+      "explanation": "3 groups of 8: 8 + 8 + 8 = **24** sausages."
+    },
+    {
+      "id": "q16",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Choose the **two** stories that match **4 × 5**.",
+      "choices": [
+        "4 bags with 5 apples in each bag",
+        "5 rows of chairs with 4 chairs in each row",
+        "4 apples and then 5 more apples",
+        "20 pens shared between 4 kids"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "4 groups of 5 and 5 groups of 4 both make 20. \"4 and 5 more\" is adding, and sharing 20 is dividing."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Zara buys 3 packs of pencils with 4 in each pack. Her friend gives her 2 more pencils. How many pencils does she have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "suffix": "pencils",
+      "explanation": "First 3 × 4 = 12. Then 12 + 2 = **14** pencils."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "40 lollies are shared equally among 5 children. Then each child eats 3 of their lollies. How many lollies does each child have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "suffix": "lollies",
+      "explanation": "First 40 ÷ 5 = 8 each. Then 8 − 3 = **5** left each."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "30 children are at a party. Each table seats 4 children. How many tables are needed so everyone can sit?",
+      "choices": [
+        "7",
+        "26",
+        "8",
+        "120"
+      ],
+      "answer": 2,
+      "explanation": "7 tables seat 28 children, and 2 are still standing. They need **8** tables."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Hamish earns $5 each week for 4 weeks. Then he spends $12 on a book. How much money does he have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "8",
+        "8.00"
+      ],
+      "prefix": "$",
+      "explanation": "4 × $5 = $20. Then $20 − $12 = **$8**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A box holds 10 eggs. How many boxes are needed for 70 eggs?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "suffix": "boxes",
+      "explanation": "70 ÷ 10 = **7** boxes."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ellie had 3 bags with 10 balloons in each. 6 balloons popped. She says she has **24** balloons left. Is she right?",
+      "choices": [
+        "Yes: 3 × 10 = 30 and 30 − 6 = 24",
+        "No, she has 16 left",
+        "No, she has 27 left",
+        "No, she has 36 left"
+      ],
+      "answer": 0,
+      "explanation": "3 × 10 = 30 balloons. 30 − 6 = 24. Ellie is **right**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bike shop has 6 bikes (2 wheels each) and 5 tricycles (3 wheels each). How many wheels are there altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "suffix": "wheels",
+      "explanation": "6 × 2 = 12 and 5 × 3 = 15. 12 + 15 = **27** wheels."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bakery puts 45 bread rolls into bags of 5. Each bag sells for $3. How much money is made if every bag is sold?",
+      "inputMode": "numeric",
+      "answer": [
+        "27",
+        "27.00"
+      ],
+      "prefix": "$",
+      "explanation": "45 ÷ 5 = 9 bags. 9 × $3 = **$27**."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "sk015",
+  "programId": "daily-learning",
+  "order": 15,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01"
+  ],
+  "title": "Fact Families: Adding and Subtracting Are Opposites",
+  "blurb": "Today you will see how adding and taking away undo each other, and use that to check your answers.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "A fact family",
+      "body": "The numbers **7**, **8** and **15** belong together. 7 and 8 are the **parts**. 15 is the **whole**.\n\nThey make four facts: two adding facts and two taking-away facts. This is a **fact family**.",
+      "image": "<svg viewBox='0 0 460 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g><rect x='20' y='20' width='420' height='56' rx='8' fill='#DCE7FC' stroke='#5B8DEF' stroke-width='2.5'/><text x='230.0' y='57' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='20.0' y='86' width='196.0' height='56' rx='8' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='118.0' y='123' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><rect x='216.0' y='86' width='224.0' height='56' rx='8' fill='#FDEFD8' stroke='#F0A030' stroke-width='2.5'/><text x='328.0' y='123' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text></g><text x='125' y='200' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>7 + 8 = 15</text><text x='335' y='200' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>8 + 7 = 15</text><text x='125' y='244' font-size='26' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>15 − 7 = 8</text><text x='335' y='244' font-size='26' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>15 − 8 = 7</text></svg>"
+    },
+    {
+      "title": "Check with the opposite",
+      "body": "Adding and taking away are **opposites**: one undoes the other.\n\nSo you can **check a take-away by adding**. If 63 − 28 = 35, then 35 + 28 should make 63.\n\n35 + 28 = 63 ✓ The answer is right!",
+      "image": "<svg viewBox='0 0 460 152' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230.0' y='34' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Check it!</text><text x='230.0' y='80' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>63 − 28 = 35</text><text x='230.0' y='124' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>check: 35 + 28 = 63 ✓</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.inverse",
+        "prompt": "Which fact is in the same family as **9 + 6 = 15**?",
+        "choices": [
+          "15 − 6 = 9",
+          "15 + 6 = 21",
+          "9 − 6 = 3",
+          "6 + 15 = 21"
+        ],
+        "answer": 0,
+        "explanation": "The family uses only 9, 6 and 15. **15 − 6 = 9** takes a part away from the whole."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which fact is in the same family as **12 + 5 = 17**?",
+      "choices": [
+        "17 + 5 = 22",
+        "17 − 12 = 5",
+        "12 − 5 = 7",
+        "5 + 17 = 22"
+      ],
+      "answer": 1,
+      "explanation": "The family is 12, 5 and 17. Take a part from the whole: **17 − 12 = 5**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "**7 + 9 = 16**. So what is **16 − 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "16 is the whole, and 7 and 9 are the parts. Take away 9 and **7** is left."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Use the picture. What is **30 − 12**?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "The whole is 30 and the parts are 18 and 12. Take away the 12 part and **18** is left.",
+      "image": "<svg viewBox='0 0 460 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='420' height='56' rx='8' fill='#DCE7FC' stroke='#5B8DEF' stroke-width='2.5'/><text x='230.0' y='57' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><rect x='20.0' y='86' width='252.0' height='56' rx='8' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='146.0' y='123' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text><rect x='272.0' y='86' width='168.0' height='56' rx='8' fill='#FDEFD8' stroke='#F0A030' stroke-width='2.5'/><text x='356.0' y='123' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number sentence uses the same three numbers as **40 + 25 = 65**?",
+      "choices": [
+        "65 + 25 = 90",
+        "40 − 25 = 15",
+        "25 + 65 = 90",
+        "65 − 40 = 25"
+      ],
+      "answer": 3,
+      "explanation": "The family is 40, 25 and 65. **65 − 40 = 25** uses just those numbers."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "**34 + 18 = 52**. What is **52 − 18**?",
+      "inputMode": "numeric",
+      "answer": [
+        "34"
+      ],
+      "explanation": "Take one part (18) away from the whole (52) and the other part is left: **34**."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose the **two** facts in the same family as **11 − 4 = 7**.",
+      "choices": [
+        "4 + 7 = 11",
+        "11 + 4 = 15",
+        "7 + 4 = 11",
+        "7 − 4 = 3"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The family is 4, 7 and 11. The two parts add up to the whole: **4 + 7 = 11** and **7 + 4 = 11**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which adding sum checks **46 − 21 = 25**?",
+      "choices": [
+        "25 + 21 = 46",
+        "46 + 21 = 67",
+        "25 − 21 = 4",
+        "46 + 25 = 71"
+      ],
+      "answer": 0,
+      "explanation": "Add the answer to the number you took away. 25 + 21 = **46**, so 46 − 21 = 25 is right."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "**70 − 30 = 40**. What is **40 + 30**?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Adding 30 undoes taking away 30, so you are back at **70**."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "y3.inverse",
+      "prompt": "Put the steps for checking **81 − 36 = 45** in order.",
+      "items": [
+        "Work out 81 − 36 and get 45",
+        "Add the answer and the number you took away: 45 + 36",
+        "Work out 45 + 36 = 81",
+        "It matches the start number 81, so the answer is right"
+      ],
+      "explanation": "Do the take-away, then **add back** what you took away. If you get the start number, you are right."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Jack says **72 − 27 = 55**. He checks: 55 + 27 = 82. What does this tell him?",
+      "choices": [
+        "His answer is right",
+        "He should check with 55 − 27",
+        "His answer is wrong, because 82 is not 72",
+        "72 − 27 is really 82"
+      ],
+      "answer": 2,
+      "explanation": "The check should give 72. It gives 82, so 55 is wrong. The real answer is **45** (45 + 27 = 72)."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "**123 + 245 = 368**. What is **368 − 245**?",
+      "inputMode": "numeric",
+      "answer": [
+        "123"
+      ],
+      "explanation": "The whole is 368. Take away the part 245 and the other part is left: **123**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose the **three** facts in the same family as **16 + 29 = 45**.",
+      "choices": [
+        "45 − 29 = 16",
+        "29 − 16 = 13",
+        "29 + 16 = 45",
+        "45 + 16 = 61",
+        "45 − 16 = 29"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The family is 16, 29 and 45. The facts are 16 + 29, 29 + 16, 45 − 29 and 45 − 16."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "How many facts are in the fact family for **8**, **9** and **17**?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "8 + 9 = 17, 9 + 8 = 17, 17 − 8 = 9 and 17 − 9 = 8. That is **4** facts."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which take-away can you check with **58 + 26 = 84**?",
+      "choices": [
+        "84 − 26 = 58",
+        "58 − 26 = 32",
+        "84 + 26 = 110",
+        "84 − 58 = 36"
+      ],
+      "answer": 0,
+      "explanation": "84 is the whole, 58 and 26 are the parts. **84 − 26 = 58** is in the same family."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Ruby knows that **150 + 250 = 400**. What is **400 − 150**?",
+      "inputMode": "numeric",
+      "answer": [
+        "250"
+      ],
+      "explanation": "400 is the whole and 150 is one part, so the other part is **250**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which sentence is true?",
+      "choices": [
+        "If 47 + 36 = 83, then 83 + 47 = 36",
+        "If 47 + 36 = 83, then 47 − 36 = 83",
+        "If 47 + 36 = 83, then 36 − 47 = 83",
+        "If 47 + 36 = 83, then 83 − 47 = 36"
+      ],
+      "answer": 3,
+      "explanation": "Take one part (47) from the whole (83) and the other part (36) is left."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Nina had some beads. She used 38 beads and has 45 left. How many beads did she have to start with?",
+      "inputMode": "numeric",
+      "suffix": "beads",
+      "answer": [
+        "83"
+      ],
+      "explanation": "Undo the taking away by adding: 45 + 38 = **83** beads."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Alex wants to check **74 − 29 = 45**. He works out 45 − 29. What should he do instead?",
+      "choices": [
+        "Work out 74 + 29",
+        "Add: 45 + 29 should make 74",
+        "Nothing, you can't check a take-away",
+        "Work out 45 − 74"
+      ],
+      "answer": 1,
+      "explanation": "Adding undoes taking away. 45 + 29 = 74, so the answer **45** is right."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "A shop had 240 eggs. After selling some, 165 eggs are left. How many eggs were sold?",
+      "inputMode": "numeric",
+      "suffix": "eggs",
+      "answer": [
+        "75"
+      ],
+      "explanation": "The whole is 240 and one part is 165. 240 − 165 = **75** eggs. Check: 75 + 165 = 240 ✓"
+    },
+    {
+      "id": "q20",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose the **two** true sentences.",
+      "choices": [
+        "If 300 + 156 = 456, then 456 − 156 = 300",
+        "If 64 − 20 = 44, then 64 + 44 = 20",
+        "If 52 − 17 = 35, then 35 + 17 = 52",
+        "If 28 + 13 = 41, then 41 + 13 = 28"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Taking a part from the whole leaves the other part, and adding the parts makes the whole. The other two mix up the whole and the parts."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Ivy says **403 − 178 = 235**. She checks with 235 + 178 and gets 413, not 403. What is the right answer to 403 − 178?",
+      "choices": [
+        "235",
+        "225",
+        "215",
+        "325"
+      ],
+      "answer": 1,
+      "explanation": "413 is 10 too many, so her answer is 10 too big. 235 − 10 = **225**. Check: 225 + 178 = 403 ✓"
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "In a fact family, **64** and **27** are the two parts. What is the whole?",
+      "inputMode": "numeric",
+      "answer": [
+        "91"
+      ],
+      "explanation": "The whole is the two parts added: 64 + 27 = **91**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number sentence is **not** in the fact family of **19**, **33** and **52**?",
+      "choices": [
+        "52 − 33 = 19",
+        "19 + 33 = 52",
+        "52 − 19 = 33",
+        "33 − 19 = 14"
+      ],
+      "answer": 3,
+      "explanation": "33 − 19 = 14 uses the number 14, which is not in the family. So it does **not** belong."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Liam's mum spent $36 at the market and has $49 left. How much money did she have at the start?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "85",
+        "85.00"
+      ],
+      "explanation": "Undo the spending by adding: 49 + 36 = **$85**."
+    }
+  ]
+}

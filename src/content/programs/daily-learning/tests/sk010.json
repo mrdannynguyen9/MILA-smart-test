@@ -1,0 +1,345 @@
+{
+  "id": "sk010",
+  "programId": "daily-learning",
+  "order": 10,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02"
+  ],
+  "title": "Subtracting 2-Digit Numbers in Your Head",
+  "blurb": "Today you will take away 2-digit numbers in your head by counting back or counting on.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Count back",
+      "body": "For **75 − 32**, start at 75 and **jump back**.\n\nJump back 3 tens: 75 → **45**. Then jump back 2 ones: 45 → **43**.\n\nSo 75 − 32 = **43**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75</text><line x1='129.8' y1='130' x2='129.8' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='129.8' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>45</text><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>43</text><path d='M 470.0 136 Q 299.9 -4 129.8 136' fill='none' stroke='#E0504A' stroke-width='3'/><polygon points='129.8 136 136.8 124 141.0 136' fill='#E0504A'/><text x='299.9' y='60' font-size='20' text-anchor='middle' fill='#E0504A' font-weight='bold'>−30</text><path d='M 129.8 136 Q 89.9 36.099999999999994 50 136' fill='none' stroke='#E0504A' stroke-width='3'/><polygon points='50 136 57 124 61.2 136' fill='#E0504A'/><text x='89.9' y='80.05' font-size='20' text-anchor='middle' fill='#E0504A' font-weight='bold'>−2</text></svg>"
+    },
+    {
+      "title": "Count on when the numbers are close",
+      "body": "When the numbers are close together, like **62 − 58**, it is quicker to **count on**.\n\nStart at 58. Jump **+2** to 60, then **+2** to 62. That is 4 altogether.\n\nSo 62 − 58 = **4**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>58</text><line x1='260.0' y1='130' x2='260.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='260.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>60</text><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>62</text><path d='M 50 136 Q 155.0 -4 260.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='260.0 136 253.0 124 248.8 136' fill='#3DB36B'/><text x='155.0' y='60' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text><path d='M 260.0 136 Q 365.0 -4 470.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='470.0 136 463.0 124 458.8 136' fill='#3DB36B'/><text x='365.0' y='60' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "Count on from 78. What is **81 − 78**?",
+        "inputMode": "numeric",
+        "answer": [
+          "3"
+        ],
+        "explanation": "From 78, count on 2 to get to 80, then 1 more to 81. That is **3**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Count back the tens, then the ones. What is **68 − 25**?",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "68 − 20 = 48. Then 48 − 5 = **43**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Jump back 4 tens. What is **74 − 40**?",
+      "choices": [
+        "70",
+        "34",
+        "30",
+        "44"
+      ],
+      "answer": 1,
+      "explanation": "The ones stay at 4. 7 tens − 4 tens = 3 tens, so **34**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What taking away does this number line show?",
+      "choices": [
+        "86 − 20 = 66",
+        "86 + 23 = 109",
+        "66 − 3 = 60",
+        "86 − 23 = 63"
+      ],
+      "answer": 3,
+      "explanation": "It starts at 86, jumps back 20 and then back 3. That is 86 − 23, which lands on **63**.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>86</text><line x1='134.8' y1='130' x2='134.8' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='134.8' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>66</text><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>63</text><path d='M 470.0 136 Q 302.4 -4 134.8 136' fill='none' stroke='#E0504A' stroke-width='3'/><polygon points='134.8 136 141.8 124 146.0 136' fill='#E0504A'/><text x='302.4' y='60' font-size='20' text-anchor='middle' fill='#E0504A' font-weight='bold'>−20</text><path d='M 134.8 136 Q 92.4 33.599999999999994 50 136' fill='none' stroke='#E0504A' stroke-width='3'/><polygon points='50 136 57 124 61.2 136' fill='#E0504A'/><text x='92.4' y='78.8' font-size='20' text-anchor='middle' fill='#E0504A' font-weight='bold'>−3</text></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **57 − 6**?",
+      "choices": [
+        "51",
+        "63",
+        "41",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "Only the ones change: 7 − 6 = 1. So **51**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **49 − 17**?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "explanation": "49 − 10 = 39. Then 39 − 7 = **32**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To work out **83 − 51**, Hamid first jumps back 5 tens from 83. Where does he land?",
+      "choices": [
+        "78",
+        "32",
+        "33",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "83 − 50 = **33**. (Then he jumps back 1 more to get the final answer, 32.)"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Count on from 38. What is **40 − 38**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "38 → 39 → 40. That is **2** jumps."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **96 − 54**?",
+      "inputMode": "numeric",
+      "answer": [
+        "42"
+      ],
+      "explanation": "96 − 50 = 46. Then 46 − 4 = **42**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Jump back to a ten if it helps. What is **72 − 38**?",
+      "inputMode": "numeric",
+      "answer": [
+        "34"
+      ],
+      "explanation": "72 − 30 = 42. Then take 8: 42 − 2 = 40, and 40 − 6 = **34**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "The numbers are close. What is **61 − 57**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Count on from 57: 58, 59, 60, 61. That is **4**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which is the **quickest** way to work out **100 − 97**?",
+      "choices": [
+        "Count back 97 ones from 100",
+        "Count back 9 tens from 100",
+        "Count on from 97 to 100",
+        "Add 100 and 97"
+      ],
+      "answer": 2,
+      "explanation": "The numbers are close, so **count on**: 98, 99, 100. That is 3."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Take away 50, then add 1 back. What is **85 − 49**?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "85 − 50 = 35. You took 1 too many, so add 1 back: **36**."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Sienna works out **64 − 28** like this: 64 − 20 = 44, then 44 − 8 = 46. What went wrong?",
+      "choices": [
+        "44 − 8 is 36, not 46",
+        "64 − 20 is 42, not 44",
+        "She should have added 8",
+        "Nothing, 46 is right"
+      ],
+      "answer": 0,
+      "explanation": "Her first jump is right, but 44 − 8 = 36 (44 − 4 = 40, 40 − 4 = 36). So 64 − 28 = **36**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **53 − 26**?",
+      "choices": [
+        "33",
+        "37",
+        "23",
+        "27"
+      ],
+      "answer": 3,
+      "explanation": "53 − 20 = 33. Then 33 − 3 = 30 and 30 − 3 = **27**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose the **two** that give the same answer as **70 − 45**.",
+      "choices": [
+        "70 − 40 − 5",
+        "70 − 40 + 5",
+        "70 − 50 + 5",
+        "70 − 4 − 5"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "70 − 45 = 25. 70 − 40 − 5 = 25, and 70 − 50 + 5 = 25 (take 5 too many, then add 5 back)."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Count on from 47 to 83 using the jumps. How far is it?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "The jumps are 3, 30 and 3. 3 + 30 + 3 = **36**, so 83 − 47 = 36.",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='140' x2='480' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='130' x2='50' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='50' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>47</text><line x1='122.6' y1='130' x2='122.6' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='122.6' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>50</text><line x1='397.4' y1='130' x2='397.4' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='397.4' y='182' font-size='22' text-anchor='middle' fill='#1F2A44'>80</text><line x1='470.0' y1='130' x2='470.0' y2='150' stroke='#1F2A44' stroke-width='3'/><text x='470.0' y='182' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>83</text><path d='M 50 136 Q 86.3 39.7 122.6 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='122.6 136 115.6 124 111.39999999999999 136' fill='#3DB36B'/><text x='86.3' y='81.85' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text><path d='M 122.6 136 Q 260.0 -4 397.4 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='397.4 136 390.4 124 386.2 136' fill='#3DB36B'/><text x='260.0' y='60' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+30</text><path d='M 397.4 136 Q 433.7 39.69999999999999 470.0 136' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='470.0 136 463.0 124 458.8 136' fill='#3DB36B'/><text x='433.7' y='81.85' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text></svg>"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A bus had 64 people on it. At the stop, 27 people got off. How many people are still on the bus?",
+      "inputMode": "numeric",
+      "suffix": "people",
+      "answer": [
+        "37"
+      ],
+      "explanation": "64 − 20 = 44. Then 44 − 7 = **37** people."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Mei scored 91 points and Arjun scored 86 points. How many **more** points did Mei score?",
+      "inputMode": "numeric",
+      "suffix": "points",
+      "answer": [
+        "5"
+      ],
+      "explanation": "The numbers are close, so count on from 86: 87, 88, 89, 90, 91. That is **5** more."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which number sentence is true?",
+      "choices": [
+        "80 − 37 = 53",
+        "80 − 37 = 43",
+        "80 − 37 = 57",
+        "80 − 37 = 47"
+      ],
+      "answer": 1,
+      "explanation": "Count on from 37: +3 is 40, then +40 is 80. 3 + 40 = **43**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **100 − 64**?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "Count on from 64: +6 is 70, then +30 is 100. 6 + 30 = **36**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Start at 95. Take away 30, then take away 18. What number do you end on?",
+      "inputMode": "numeric",
+      "answer": [
+        "47"
+      ],
+      "explanation": "95 − 30 = 65. Then 65 − 18: 65 − 10 = 55 and 55 − 8 = **47**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which subtraction has the answer **19**?",
+      "choices": [
+        "56 − 47",
+        "61 − 42",
+        "73 − 56",
+        "84 − 55"
+      ],
+      "answer": 1,
+      "explanation": "61 − 40 = 21, then 21 − 2 = **19**. The others make 9, 17 and 29."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Lily has 75c. She buys an apple for 48c. How much change does she get?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "27"
+      ],
+      "explanation": "Count on from 48: +2 is 50, then +25 is 75. 2 + 25 = **27c**."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put these in order from the **smallest** answer to the **largest** answer.",
+      "items": [
+        "90 − 84",
+        "52 − 37",
+        "81 − 59",
+        "76 − 41"
+      ],
+      "explanation": "90 − 84 = 6, 52 − 37 = 15, 81 − 59 = 22, 76 − 41 = 35."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "id": "sk018",
+  "programId": "daily-learning",
+  "order": 18,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06"
+  ],
+  "title": "Is My Answer Reasonable?",
+  "blurb": "Today you'll round numbers to make a quick estimate, and use it to check answers.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Estimate first",
+      "body": "An **estimate** is a smart guess, close to the real answer.\n\nTo estimate **48 + 31**, round each number to the nearest 10, then add:\n\n50 + 30 = **80**. So the real answer should be close to 80. (It is 79!)",
+      "image": "<svg viewBox='0 0 560 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='46' rx='10' fill='#E8F0FE' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='40' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>48 → 50</text><rect x='10' y='66' width='540' height='46' rx='10' fill='#E6F6EC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='96' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>31 → 30</text><rect x='10' y='122' width='540' height='46' rx='10' fill='#FFF3DC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='152' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50 + 30 = 80</text><rect x='10' y='178' width='540' height='46' rx='10' fill='#FDE8E8' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='208' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>48 + 31 is about 80</text></svg>"
+    },
+    {
+      "title": "Check with an estimate",
+      "body": "Sam says **62 + 29 = 191**. Is that **reasonable**?\n\nEstimate: 60 + 30 = 90. 191 is much too far from 90, so Sam made a mistake.\n\nThe real answer is **91**.",
+      "image": "<svg viewBox='0 0 560 188' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='46' rx='10' fill='#E8F0FE' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='40' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>62 + 29 = 191 ?</text><rect x='10' y='66' width='540' height='46' rx='10' fill='#E6F6EC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='96' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Estimate: 60 + 30 = 90</text><rect x='10' y='122' width='540' height='46' rx='10' fill='#FFF3DC' stroke='#B8BFCC' stroke-width='1.5'/><text x='280' y='152' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>191 is far from 90: not reasonable!</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.estimate",
+        "prompt": "What is the best estimate for **39 + 42**?",
+        "choices": [
+          "70",
+          "80",
+          "90",
+          "100"
+        ],
+        "answer": 1,
+        "explanation": "39 rounds to 40 and 42 rounds to 40. 40 + 40 = **80**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is the best estimate for **29 + 51**?",
+      "choices": [
+        "70",
+        "80",
+        "90",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "29 → 30 and 51 → 50. 30 + 50 = **80**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest 10, then add: **18 + 41**.",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "18 → 20 and 41 → 40. 20 + 40 = **60**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is the best estimate for **78 − 32**?",
+      "choices": [
+        "40",
+        "60",
+        "110",
+        "50"
+      ],
+      "answer": 3,
+      "explanation": "78 → 80 and 32 → 30. 80 − 30 = **50**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **61 + 27** by rounding each number to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "90"
+      ],
+      "explanation": "61 → 60 and 27 → 30. 60 + 30 = **90**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "**49 + 38** = ? Without working it out exactly, which answer is most likely right?",
+      "choices": [
+        "87",
+        "187",
+        "57",
+        "127"
+      ],
+      "answer": 0,
+      "explanation": "Estimate: 50 + 40 = 90. The only answer close to 90 is **87**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **92 − 59** by rounding each number to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "92 → 90 and 59 → 60. 90 − 60 = **30**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Ava rounded each number to the nearest 10 to estimate **33 + 46**. What did she add?",
+      "choices": [
+        "40 + 50",
+        "30 + 40",
+        "30 + 50",
+        "33 + 50"
+      ],
+      "answer": 2,
+      "explanation": "33 rounds down to 30, and 46 rounds up to 50. So she added **30 + 50**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **19 + 19 + 19** by rounding to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "Each 19 rounds to 20. 20 + 20 + 20 = **60**."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round to the nearest 100. What is the best estimate for **312 + 489**?",
+      "choices": [
+        "700",
+        "900",
+        "800",
+        "1000"
+      ],
+      "answer": 2,
+      "explanation": "312 → 300 and 489 → 500. 300 + 500 = **800**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **587 − 204** by rounding each number to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "400"
+      ],
+      "explanation": "587 → 600 and 204 → 200. 600 − 200 = **400**."
+    },
+    {
+      "id": "q11",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the sums with an answer **more than 100**. Estimate first!",
+      "choices": [
+        "48 + 57",
+        "39 + 52",
+        "63 + 49",
+        "21 + 68",
+        "75 + 31"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Estimates: 50 + 60 = 110, 40 + 50 = 90, 60 + 50 = 110, 20 + 70 = 90, 80 + 30 = 110. So **48 + 57**, **63 + 49** and **75 + 31** are over 100."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Jin says **47 + 35 = 712**. Why is that **not** reasonable?",
+      "choices": [
+        "50 + 40 = 90, so the answer should be close to 90",
+        "712 is an odd number",
+        "The answer should be less than 47",
+        "712 has a 7 in it"
+      ],
+      "answer": 0,
+      "explanation": "Estimate: 47 → 50 and 35 → 40, so about 90. 712 is far too big. (The real answer is 82.)"
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A lunchbox costs **$38** and a drink bottle costs **$43**. Round each price to the nearest $10 to estimate the total.",
+      "inputMode": "numeric",
+      "answer": [
+        "80"
+      ],
+      "explanation": "$38 → $40 and $43 → $40. $40 + $40 = **$80**.",
+      "prefix": "$"
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which sum has an answer close to **500**?",
+      "choices": [
+        "148 + 251",
+        "348 + 251",
+        "248 + 51",
+        "248 + 251"
+      ],
+      "answer": 3,
+      "explanation": "Round to the nearest 100: 248 → 200 and 251 → 300, and 200 + 300 = 500. So **248 + 251**. The others are about 400, 600 and 300."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **796 + 108** by rounding each number to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "900"
+      ],
+      "explanation": "796 → 800 and 108 → 100. 800 + 100 = **900**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Mrs Kaur's class read **212** books in Term 1 and **395** books in Term 2. About how many is that altogether?",
+      "choices": [
+        "500",
+        "600",
+        "700",
+        "200"
+      ],
+      "answer": 1,
+      "explanation": "212 → 200 and 395 → 400. 200 + 400 = **600** books."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Tom says **68 + 27 = 815**. What mistake did he probably make?",
+      "choices": [
+        "He wrote 6 + 2 = 8 and 8 + 7 = 15 side by side and forgot to carry",
+        "He took away instead of adding",
+        "He rounded the numbers first",
+        "There is no mistake"
+      ],
+      "answer": 0,
+      "explanation": "Estimate: 70 + 30 = 100, so 815 is far too big. 8 + 7 = 15 means carry 1 ten: the answer is **95**."
+    },
+    {
+      "id": "q18",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Estimate each one. Choose **all** the answers that could be right.",
+      "choices": [
+        "39 + 52 = 91",
+        "72 − 28 = 64",
+        "203 + 398 = 601",
+        "88 + 19 = 170",
+        "61 − 19 = 42"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Estimates: 40 + 50 = 90 ✓, 70 − 30 = 40 (not 64), 200 + 400 = 600 ✓, 90 + 20 = 110 (not 170), 60 − 20 = 40 ✓."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Jack has **$50**. He wants a book for **$28** and a game for **$19**. Does he have enough?",
+      "choices": [
+        "No: $30 + $20 = $50, so he needs more",
+        "No: $28 + $19 is more than $50",
+        "Yes: $28 is less than $30 and $19 is less than $20, and $30 + $20 = $50",
+        "You can't tell without the exact answer"
+      ],
+      "answer": 2,
+      "explanation": "Both prices were rounded **up**, so the real total is less than $50. Jack has enough. ($28 + $19 = $47.)"
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **403 − 198** by rounding each number to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "200"
+      ],
+      "explanation": "403 → 400 and 198 → 200. 400 − 200 = **200**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is the best estimate for **49 + 52 + 48**?",
+      "choices": [
+        "100",
+        "150",
+        "200",
+        "140"
+      ],
+      "answer": 1,
+      "explanation": "Each number is about 50. 50 + 50 + 50 = **150**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "The answer to **386 + 207** is one of these. Use an estimate and the ones digits to pick it.",
+      "choices": [
+        "493",
+        "693",
+        "598",
+        "593"
+      ],
+      "answer": 3,
+      "explanation": "Estimate: 400 + 200 = 600, so it is 593 or 598. The ones: 6 + 7 = 13, so it ends in 3. The answer is **593**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "The school fete sold **298** sausages on Saturday and **312** on Sunday. Estimate the total by rounding to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "600"
+      ],
+      "explanation": "298 → 300 and 312 → 300. 300 + 300 = **600** sausages.",
+      "suffix": "sausages"
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Sara estimated **74 + 15** as 70 + 10 = 80. What did she do wrong?",
+      "choices": [
+        "74 should round up to 80",
+        "15 should round up to 20, so the estimate is 90",
+        "She should have taken away",
+        "Nothing, 80 is right"
+      ],
+      "answer": 1,
+      "explanation": "15 has 5 ones, so it rounds **up** to 20. 70 + 20 = **90**. (The real answer is 89.)"
+    }
+  ]
+}

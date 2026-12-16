@@ -5,7 +5,7 @@ import { canStart, inProgressAttempt, mainAttempt, streak, todayFor, type TodayS
 import type { Test } from '../types'
 import { testKey } from '../logic/util'
 import { countdown, fmtLongDay, startsOn, yearName } from '../logic/plan'
-import { activitiesFor, doneToday, learningStreak } from '../logic/learning'
+import { doneToday, learningStreak, tasksToday } from '../logic/learning'
 import { LearningToday } from './learning/LearningToday'
 
 function greeting() {
@@ -36,7 +36,7 @@ export function Today() {
   const testDone = states.filter((s) => s.kind === 'done-today').length
   const testTotal = testDone + states.filter((s) => s.kind === 'ready').length
   // Daily Learning progress.
-  const tasks = activitiesFor(child).filter((a) => a.ready)
+  const tasks = tasksToday(child, attempts, settings)
   const learnDone = tasks.filter((t) => doneToday(attempts, t.id)).length
   const lStreak = learningStreak(attempts)
 

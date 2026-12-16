@@ -1,0 +1,365 @@
+{
+  "id": "sk004",
+  "programId": "daily-learning",
+  "order": 4,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01"
+  ],
+  "title": "Odd and Even Numbers",
+  "blurb": "Learn how to tell if a number is odd or even.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Pairs or one left over?",
+      "body": "An **even** number can be put into **pairs** with none left over.\n\nAn **odd** number always has **one left over**.\n\n8 counters make 4 pairs: 8 is **even**. 7 counters make 3 pairs and 1 left over: 7 is **odd**.",
+      "image": "<svg viewBox='0 0 390 124' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='28' cy='28' r='15' fill='#5B8DEF'/><circle cx='28' cy='66' r='15' fill='#5B8DEF'/><circle cx='66' cy='28' r='15' fill='#5B8DEF'/><circle cx='66' cy='66' r='15' fill='#5B8DEF'/><circle cx='104' cy='28' r='15' fill='#5B8DEF'/><circle cx='104' cy='66' r='15' fill='#5B8DEF'/><circle cx='142' cy='28' r='15' fill='#5B8DEF'/><circle cx='142' cy='66' r='15' fill='#5B8DEF'/><text x='86.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><circle cx='236' cy='28' r='15' fill='#5B8DEF'/><circle cx='236' cy='66' r='15' fill='#5B8DEF'/><circle cx='274' cy='28' r='15' fill='#5B8DEF'/><circle cx='274' cy='66' r='15' fill='#5B8DEF'/><circle cx='312' cy='28' r='15' fill='#5B8DEF'/><circle cx='312' cy='66' r='15' fill='#5B8DEF'/><circle cx='350' cy='28' r='15' fill='#E5533D'/><text x='294.0' y='112' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text></svg>"
+    },
+    {
+      "title": "Look at the ones digit",
+      "body": "For big numbers, just look at the **ones** digit (the last one).\n\nEven numbers end in **0, 2, 4, 6 or 8**. Odd numbers end in **1, 3, 5, 7 or 9**.\n\n358 ends in 8, so it is **even**.",
+      "image": "<svg viewBox='0 0 520 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='32' cy='40' r='21' fill='#5B8DEF'/><text x='32' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>0</text><circle cx='82' cy='40' r='21' fill='#F0A030'/><text x='82' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>1</text><circle cx='132' cy='40' r='21' fill='#5B8DEF'/><text x='132' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>2</text><circle cx='182' cy='40' r='21' fill='#F0A030'/><text x='182' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>3</text><circle cx='232' cy='40' r='21' fill='#5B8DEF'/><text x='232' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>4</text><circle cx='282' cy='40' r='21' fill='#F0A030'/><text x='282' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>5</text><circle cx='332' cy='40' r='21' fill='#5B8DEF'/><text x='332' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>6</text><circle cx='382' cy='40' r='21' fill='#F0A030'/><text x='382' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>7</text><circle cx='432' cy='40' r='21' fill='#5B8DEF'/><text x='432' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>8</text><circle cx='482' cy='40' r='21' fill='#F0A030'/><text x='482' y='48' font-size='22' text-anchor='middle' fill='#fff' font-weight='bold'>9</text><circle cx='40' cy='96' r='10' fill='#5B8DEF'/><text x='58' y='102' font-size='17' text-anchor='start' fill='#1F2A44'>even: 0, 2, 4, 6, 8</text><circle cx='280' cy='96' r='10' fill='#F0A030'/><text x='298' y='102' font-size='17' text-anchor='start' fill='#1F2A44'>odd: 1, 3, 5, 7, 9</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.odd-even",
+        "prompt": "Is **47** odd or even?",
+        "choices": [
+          "Odd",
+          "Even"
+        ],
+        "answer": 0,
+        "explanation": "47 ends in 7, which is odd. So 47 is **odd**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Look at the counters in pairs. Is **9** odd or even?",
+      "image": "<svg viewBox='0 0 210 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='28' cy='28' r='15' fill='#5B8DEF'/><circle cx='28' cy='66' r='15' fill='#5B8DEF'/><circle cx='66' cy='28' r='15' fill='#5B8DEF'/><circle cx='66' cy='66' r='15' fill='#5B8DEF'/><circle cx='104' cy='28' r='15' fill='#5B8DEF'/><circle cx='104' cy='66' r='15' fill='#5B8DEF'/><circle cx='142' cy='28' r='15' fill='#5B8DEF'/><circle cx='142' cy='66' r='15' fill='#5B8DEF'/><circle cx='180' cy='28' r='15' fill='#E5533D'/></svg>",
+      "choices": [
+        "Odd",
+        "Even"
+      ],
+      "answer": 0,
+      "explanation": "9 counters make 4 pairs with **1 left over**, so 9 is **odd**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which number is **even**?",
+      "choices": [
+        "13",
+        "16",
+        "25",
+        "31"
+      ],
+      "answer": 1,
+      "explanation": "16 ends in 6, so it is even."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which number is **odd**?",
+      "choices": [
+        "40",
+        "22",
+        "18",
+        "57"
+      ],
+      "answer": 3,
+      "explanation": "57 ends in 7, so it is odd."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the **next even number** after 26?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "Even numbers go up in 2s: 26, **28**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the **next odd number** after 41?",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "Odd numbers go up in 2s: 41, **43**."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the even numbers.",
+      "choices": [
+        "12",
+        "15",
+        "20",
+        "33",
+        "8",
+        "7"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "**12, 20 and 8** end in 2, 0 and 8. They are even."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Every **even** number ends in…",
+      "choices": [
+        "0, 2, 4, 6 or 8",
+        "1, 3, 5, 7 or 9",
+        "0 or 5",
+        "2 or 4 only"
+      ],
+      "answer": 0,
+      "explanation": "Even numbers always end in **0, 2, 4, 6 or 8**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Is **100** odd or even?",
+      "choices": [
+        "Odd",
+        "Even"
+      ],
+      "answer": 1,
+      "explanation": "100 ends in 0, so it is **even**. (100 counters make 50 pairs.)"
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Is **3475** odd or even?",
+      "choices": [
+        "Even, because it has a 4 in it",
+        "Even, because it is a big number",
+        "Odd, because it ends in 5",
+        "Odd, because it starts with 3"
+      ],
+      "answer": 2,
+      "explanation": "Only the ones digit matters. 3475 ends in 5, so it is **odd**."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the odd numbers.",
+      "choices": [
+        "109",
+        "250",
+        "671",
+        "998",
+        "1003"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "**109, 671 and 1003** end in 9, 1 and 3, so they are odd."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the **largest even number** that is less than 50?",
+      "inputMode": "numeric",
+      "answer": [
+        "48"
+      ],
+      "explanation": "49 is odd, so the largest even number under 50 is **48**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Which **even** number is between 67 and 70?",
+      "inputMode": "numeric",
+      "answer": [
+        "68"
+      ],
+      "explanation": "68 and 69 are between them. 68 ends in 8, so **68** is even."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which list has **only odd** numbers?",
+      "choices": [
+        "5, 10, 15, 20",
+        "1, 2, 3, 4",
+        "3, 9, 15, 21",
+        "11, 13, 16, 19"
+      ],
+      "answer": 2,
+      "explanation": "3, 9, 15 and 21 all end in an odd digit. The other lists each have an even number."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "On Gum Tree Street, the houses on the left side have **odd** numbers. Which house is on the left side?",
+      "choices": [
+        "47",
+        "24",
+        "36",
+        "58"
+      ],
+      "answer": 0,
+      "explanation": "47 ends in 7, so it is odd: it is on the left side."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "How many **even** numbers are there from 1 to 10?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "2, 4, 6, 8 and 10: that’s **5** even numbers."
+    },
+    {
+      "id": "q16",
+      "type": "order",
+      "skill": "y3.odd-even",
+      "prompt": "Count on in **odd** numbers. Put them in order, starting with **45**.",
+      "items": [
+        "45",
+        "47",
+        "49",
+        "51",
+        "53"
+      ],
+      "explanation": "Odd numbers go up in 2s: 45, 47, 49, 51, 53."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Zara has 15 stickers. She sticks them in her book in **pairs**. How many stickers are **left over**?",
+      "image": "<svg viewBox='0 0 324 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='28' cy='28' r='15' fill='#5B8DEF'/><circle cx='28' cy='66' r='15' fill='#5B8DEF'/><circle cx='66' cy='28' r='15' fill='#5B8DEF'/><circle cx='66' cy='66' r='15' fill='#5B8DEF'/><circle cx='104' cy='28' r='15' fill='#5B8DEF'/><circle cx='104' cy='66' r='15' fill='#5B8DEF'/><circle cx='142' cy='28' r='15' fill='#5B8DEF'/><circle cx='142' cy='66' r='15' fill='#5B8DEF'/><circle cx='180' cy='28' r='15' fill='#5B8DEF'/><circle cx='180' cy='66' r='15' fill='#5B8DEF'/><circle cx='218' cy='28' r='15' fill='#5B8DEF'/><circle cx='218' cy='66' r='15' fill='#5B8DEF'/><circle cx='256' cy='28' r='15' fill='#5B8DEF'/><circle cx='256' cy='66' r='15' fill='#5B8DEF'/><circle cx='294' cy='28' r='15' fill='#E5533D'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "15 is odd: 7 pairs make 14, and **1** is left over."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "23 kids line up in **pairs**. How many **full pairs** are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "22 kids make 11 pairs, and 1 kid is left over. So **11** full pairs."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "I am an **even** number between 30 and 40. My digits add up to **9**. What am I?",
+      "choices": [
+        "33",
+        "45",
+        "38",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "3 + 6 = 9, and 36 ends in 6, so it is even. The answer is **36**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Ben says, “**54 is odd, because 5 is odd.**” What is his mistake?",
+      "choices": [
+        "He is right",
+        "He should look at the ones digit: 4 is even, so 54 is even",
+        "54 is odd because 5 + 4 = 9",
+        "He should look at the biggest digit"
+      ],
+      "answer": 1,
+      "explanation": "Only the **ones digit** tells you. 54 ends in 4, so it is **even**."
+    },
+    {
+      "id": "q21",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the numbers that are **odd** and **greater than 400**.",
+      "choices": [
+        "399",
+        "401",
+        "420",
+        "455",
+        "4001"
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "**401, 455 and 4001** are odd and bigger than 400. 399 is too small and 420 is even."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the **smallest odd** 3-digit number?",
+      "inputMode": "numeric",
+      "answer": [
+        "101"
+      ],
+      "explanation": "The smallest 3-digit number is 100, but it is even. The next one, **101**, is odd."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Use the digits **3, 8 and 4** once each. What is the **largest odd** number you can make?",
+      "image": "<svg viewBox='0 0 220 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='58' height='76' rx='8' fill='#fff' stroke='#5B8DEF' stroke-width='3'/><text x='39' y='62' font-size='38' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='80' y='10' width='58' height='76' rx='8' fill='#fff' stroke='#5B8DEF' stroke-width='3'/><text x='109' y='62' font-size='38' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><rect x='150' y='10' width='58' height='76' rx='8' fill='#fff' stroke='#5B8DEF' stroke-width='3'/><text x='179' y='62' font-size='38' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "843"
+      ],
+      "explanation": "An odd number must end in 3 here. Put the other digits biggest first: 8, 4, 3 → **843**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which sentence is **true**?",
+      "choices": [
+        "Every number with a 7 in it is odd",
+        "Every number that ends in 0 is even",
+        "Some even numbers end in 5",
+        "1000 is odd"
+      ],
+      "answer": 1,
+      "explanation": "Numbers ending in 0 can always be made into pairs, so they are **even**. (For example, 70 has a 7 but is even.)"
+    }
+  ]
+}

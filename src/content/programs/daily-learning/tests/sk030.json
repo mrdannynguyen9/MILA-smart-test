@@ -1,0 +1,346 @@
+{
+  "id": "sk030",
+  "programId": "daily-learning",
+  "order": 30,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09"
+  ],
+  "title": "Following Steps: Number Machines and Flowcharts",
+  "blurb": "Today you will follow steps in order, like a number machine, to get the answer.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Number machines",
+      "body": "A number machine follows a **rule**. A number goes **IN**, the machine does the rule, and a new number comes **OUT**.\n\nThis machine **multiplies by 3**. Put in 6 and out comes 6 × 3 = **18**.",
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>× 3</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text></svg>"
+    },
+    {
+      "title": "Flowcharts: one step at a time",
+      "body": "A flowchart is a list of steps. Do them **in order**, following the arrows.\n\nStart with 5. **Add 4**: 5 + 4 = 9. **Double it**: 9 + 9 = **18**.\n\nDoing the steps in a different order can give a different answer!",
+      "image": "<svg viewBox='0 0 612 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='25' width='118' height='70' rx='35' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='69' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='131' y1='60' x2='157' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='165,60 153,54 153,66' fill='#8A94A6'/><rect x='168' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='227' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>add 4</text><line x1='289' y1='60' x2='315' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='323,60 311,54 311,66' fill='#8A94A6'/><rect x='326' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='385' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>double</text><line x1='447' y1='60' x2='473' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='481,60 469,54 469,66' fill='#8A94A6'/><rect x='484' y='25' width='118' height='70' rx='35' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='543' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text><text x='69' y='120' font-size='18' text-anchor='middle' fill='#8A94A6'>start</text><text x='543' y='118' font-size='18' text-anchor='middle' fill='#8A94A6'>end</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.patterns",
+        "prompt": "This machine adds 10. What comes out if 7 goes in?",
+        "choices": [
+          "17",
+          "70",
+          "3",
+          "10"
+        ],
+        "answer": 0,
+        "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>+ 10</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+        "explanation": "7 + 10 = **17**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>+ 5</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is add 5. 8 + 5 = **13**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>× 2</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is multiply by 2. 9 × 2 = **18**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>− 4</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is take away 4. 20 − 4 = **16**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "A machine turns 2 into 6, 3 into 9, and 4 into 12. What is its rule?",
+      "choices": [
+        "+ 4",
+        "× 3",
+        "+ 6",
+        "× 2"
+      ],
+      "answer": 1,
+      "explanation": "2 × 3 = 6, 3 × 3 = 9, 4 × 3 = 12. The rule is **× 3**. (+4 only works for the first one.)"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 612 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='25' width='118' height='70' rx='35' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='69' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><line x1='131' y1='60' x2='157' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='165,60 153,54 153,66' fill='#8A94A6'/><rect x='168' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='227' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>add 6</text><line x1='289' y1='60' x2='315' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='323,60 311,54 311,66' fill='#8A94A6'/><rect x='326' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='385' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>double</text><line x1='447' y1='60' x2='473' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='481,60 469,54 469,66' fill='#8A94A6'/><rect x='484' y='25' width='118' height='70' rx='35' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='543' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='69' y='120' font-size='18' text-anchor='middle' fill='#8A94A6'>start</text><text x='543' y='118' font-size='18' text-anchor='middle' fill='#8A94A6'>end</text></svg>",
+      "explanation": "Start with 4. Add 6: 10. Double: **20**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>× 10</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is multiply by 10. 7 × 10 = **70**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "A machine turns 10 into 5, 8 into 4, and 6 into 3. What is its rule?",
+      "choices": [
+        "− 5",
+        "− 2",
+        "× 2",
+        "÷ 2"
+      ],
+      "answer": 3,
+      "explanation": "Each number is halved: 10 ÷ 2 = 5, 8 ÷ 2 = 4, 6 ÷ 2 = 3. The rule is **÷ 2**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>÷ 5</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is divide by 5. 30 ÷ 5 = **6**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "20 came **out** of this machine. What number went **in**?",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>+ 7</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text></svg>",
+      "explanation": "Work backwards: undo + 7 by taking away 7. 20 − 7 = **13**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "28 came **out** of this machine. What number went **in**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>× 4</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>28</text></svg>",
+      "explanation": "Work backwards: undo × 4 by dividing by 4. 28 ÷ 4 = **7**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Follow the steps: **Start with 12. Halve it. Then add 3.** What do you get?",
+      "choices": [
+        "9",
+        "18",
+        "7",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "Half of 12 is 6. Then 6 + 3 = **9**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "23"
+      ],
+      "image": "<svg viewBox='0 0 770 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='25' width='118' height='70' rx='35' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='69' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='131' y1='60' x2='157' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='165,60 153,54 153,66' fill='#8A94A6'/><rect x='168' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='227' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 5</text><line x1='289' y1='60' x2='315' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='323,60 311,54 311,66' fill='#8A94A6'/><rect x='326' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='385' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>− 2</text><line x1='447' y1='60' x2='473' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='481,60 469,54 469,66' fill='#8A94A6'/><rect x='484' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='543' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 10</text><line x1='605' y1='60' x2='631' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='639,60 627,54 627,66' fill='#8A94A6'/><rect x='642' y='25' width='118' height='70' rx='35' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='701' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='69' y='120' font-size='18' text-anchor='middle' fill='#8A94A6'>start</text><text x='701' y='118' font-size='18' text-anchor='middle' fill='#8A94A6'>end</text></svg>",
+      "explanation": "Start with 3. × 5 = 15. − 2 = 13. + 10 = **23**."
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "skill": "y3.patterns",
+      "prompt": "These are the steps for adding **46 + 27** in columns. Put them in order.",
+      "items": [
+        "Add the ones: 6 + 7 = 13",
+        "Write 3 in the ones and carry 1 ten",
+        "Add the tens: 4 + 2 + 1 = 7",
+        "Write 7 in the tens: the answer is 73"
+      ],
+      "explanation": "Column adding always starts with the ones, then carries, then adds the tens. 46 + 27 = 73."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. Start with **14**. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 460 316' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='170' y='10' width='120' height='56' rx='28' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='230' y='47.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>14</text><line x1='230' y1='68' x2='230' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='230,98 236,86 224,86' fill='#8A94A6'/><polygon points='230,100 380,160 230,220 80,160' fill='#FFF7D6' stroke='#1F2A44' stroke-width='3'/><text x='230' y='167' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Is it even?</text><line x1='80' y1='160' x2='61.8' y2='240.2' stroke='#8A94A6' stroke-width='3'/><polygon points='60,248 68.5,237.6 56.8,235' fill='#8A94A6'/><text x='52' y='205' font-size='18' text-anchor='middle' fill='#3DB36B' font-weight='bold'>yes</text><line x1='380' y1='160' x2='398.2' y2='240.2' stroke='#8A94A6' stroke-width='3'/><polygon points='400,248 403.2,235 391.5,237.6' fill='#8A94A6'/><text x='410' y='205' font-size='18' text-anchor='middle' fill='#D64545' font-weight='bold'>no</text><rect x='0' y='250' width='140' height='56' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='70' y='284.6' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>halve it</text><rect x='320' y='250' width='140' height='56' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='390' y='284.6' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>add 1</text></svg>",
+      "explanation": "14 is even, so follow \"yes\": halve it. Half of 14 is **7**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.patterns",
+      "prompt": "A machine does **× 2, then + 1**. Choose the **two** numbers that could come out.",
+      "choices": [
+        "7",
+        "10",
+        "13",
+        "16"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "3 → 6 → **7**, and 6 → 12 → **13**. Doubling makes an even number and adding 1 makes it odd, so 10 and 16 can never come out."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='60' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>IN</text><rect x='20' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='60' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>45</text><line x1='105' y1='90' x2='142' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='150,90 138,84 138,96' fill='#8A94A6'/><rect x='155' y='35' width='190' height='110' rx='16' fill='#5B8DEF'/><circle cx='180' cy='52' r='6' fill='#fff' opacity='0.7'/><circle cx='320' cy='52' r='6' fill='#fff' opacity='0.7'/><text x='250' y='103' font-size='30' text-anchor='middle' fill='#fff' font-weight='bold'>− 9</text><line x1='350' y1='90' x2='387' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='395,90 383,84 383,96' fill='#8A94A6'/><text x='440' y='40' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>OUT</text><rect x='400' y='55' width='80' height='70' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='440' y='100.5' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is take away 9. 45 − 9 = **36**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "image": "<svg viewBox='0 0 612 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='25' width='118' height='70' rx='35' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='69' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='131' y1='60' x2='157' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='165,60 153,54 153,66' fill='#8A94A6'/><rect x='168' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='227' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 4</text><line x1='289' y1='60' x2='315' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='323,60 311,54 311,66' fill='#8A94A6'/><rect x='326' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='385' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 3</text><line x1='447' y1='60' x2='473' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='481,60 469,54 469,66' fill='#8A94A6'/><rect x='484' y='25' width='118' height='70' rx='35' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='543' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='69' y='120' font-size='18' text-anchor='middle' fill='#8A94A6'>start</text><text x='543' y='118' font-size='18' text-anchor='middle' fill='#8A94A6'>end</text></svg>",
+      "explanation": "Start with 5. Add 4: 9. Multiply by 3: 9 × 3 = **27**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "A machine does **double, then take away 3**. Ivy puts in 10 and says 14 comes out. What did she do wrong?",
+      "choices": [
+        "She should add 3, so 23",
+        "Nothing, Ivy is right",
+        "She took away 3 first; the answer is 17",
+        "She should halve 10, so 2"
+      ],
+      "answer": 2,
+      "explanation": "Do the steps in order: double 10 = 20, then 20 − 3 = **17**. Ivy did 10 − 3 = 7 first, then doubled to get 14."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A machine does **× 2, then + 5**. 25 came out. What number went in?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Work backwards and undo each step, last one first: 25 − 5 = 20, then 20 ÷ 2 = **10**. Check: 10 × 2 + 5 = 25."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Start at 2. Keep doubling until your number is **more than 50**. What number do you stop at?",
+      "inputMode": "numeric",
+      "answer": [
+        "64"
+      ],
+      "explanation": "Doubling: 2, 4, 8, 16, 32, **64**. 32 is not more than 50, but 64 is."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "A machine turns 1 into 5, 2 into 7, and 3 into 9. What is its rule?",
+      "choices": [
+        "+ 4",
+        "+ 2",
+        "× 2, then + 3",
+        "× 5"
+      ],
+      "answer": 2,
+      "explanation": "Check every pair: 1 × 2 + 3 = 5, 2 × 2 + 3 = 7, 3 × 2 + 3 = 9. The rule is **× 2, then + 3**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Use the flowchart over and over. Start with **12**, and keep going with each new number until you reach **1**. How many steps does it take?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "suffix": "steps",
+      "image": "<svg viewBox='0 0 460 316' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='170' y='10' width='120' height='56' rx='28' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='230' y='47.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='230' y1='68' x2='230' y2='90' stroke='#8A94A6' stroke-width='3'/><polygon points='230,98 236,86 224,86' fill='#8A94A6'/><polygon points='230,100 380,160 230,220 80,160' fill='#FFF7D6' stroke='#1F2A44' stroke-width='3'/><text x='230' y='167' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Is it even?</text><line x1='80' y1='160' x2='61.8' y2='240.2' stroke='#8A94A6' stroke-width='3'/><polygon points='60,248 68.5,237.6 56.8,235' fill='#8A94A6'/><text x='52' y='205' font-size='18' text-anchor='middle' fill='#3DB36B' font-weight='bold'>yes</text><line x1='380' y1='160' x2='398.2' y2='240.2' stroke='#8A94A6' stroke-width='3'/><polygon points='400,248 403.2,235 391.5,237.6' fill='#8A94A6'/><text x='410' y='205' font-size='18' text-anchor='middle' fill='#D64545' font-weight='bold'>no</text><rect x='0' y='250' width='140' height='56' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='70' y='284.6' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>halve it</text><rect x='320' y='250' width='140' height='56' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='390' y='284.6' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>add 1</text></svg>",
+      "explanation": "12 → 6 → 3 → 4 → 2 → 1. That is **5** steps."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "image": "<svg viewBox='0 0 612 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='25' width='118' height='70' rx='35' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='69' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>27</text><line x1='131' y1='60' x2='157' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='165,60 153,54 153,66' fill='#8A94A6'/><rect x='168' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='227' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>÷ 3</text><line x1='289' y1='60' x2='315' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='323,60 311,54 311,66' fill='#8A94A6'/><rect x='326' y='25' width='118' height='70' rx='10' fill='#E8EFFD' stroke='#5B8DEF' stroke-width='3'/><text x='385' y='69.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 8</text><line x1='447' y1='60' x2='473' y2='60' stroke='#8A94A6' stroke-width='3'/><polygon points='481,60 469,54 469,66' fill='#8A94A6'/><rect x='484' y='25' width='118' height='70' rx='35' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='543' y='69.8' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='69' y='120' font-size='18' text-anchor='middle' fill='#8A94A6'>start</text><text x='543' y='118' font-size='18' text-anchor='middle' fill='#8A94A6'>end</text></svg>",
+      "explanation": "Start with 27. ÷ 3 = 9. Then + 8 = **17**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A machine does **× 3, then − 1**. 26 came out. What number went in?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Undo the steps, last one first: 26 + 1 = 27, then 27 ÷ 3 = **9**. Check: 9 × 3 − 1 = 26."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "sk008",
+  "programId": "daily-learning",
+  "order": 8,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02"
+  ],
+  "title": "Jumping Through Ten",
+  "blurb": "Jump to the next ten to add and take away in your head.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Jump to the next ten",
+      "body": "To add **28 + 5**, jump to the **next ten** first.\n\n28 + **2** = 30. That uses 2 of the 5, so **3** are left.\n\n30 + 3 = **33**.",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>25</text><line x1='80.0' y1='103' x2='80.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='180.0' y1='103' x2='180.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='98' x2='280.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='280.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>30</text><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='380.0' y1='103' x2='380.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='480.0' y1='103' x2='480.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>35</text><path d='M180.0 104 Q230.0 40.0 280.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='280.0,106 271.0,96 278.0,93' fill='#3DB36B'/><text x='230.0' y='66.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text><path d='M280.0 104 Q355.0 30.0 430.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='430.0,106 421.0,96 428.0,93' fill='#3DB36B'/><text x='355.0' y='61.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text></svg>"
+    },
+    {
+      "title": "Jumping back",
+      "body": "Taking away works the same way, backwards.\n\n**43 − 6**: jump back **3** to 40. You still need to take **3** more, so jump back to **37**.",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>35</text><line x1='80.0' y1='103' x2='80.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='180.0' y1='103' x2='180.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='98' x2='280.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='280.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>40</text><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='380.0' y1='103' x2='380.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='480.0' y1='103' x2='480.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>45</text><path d='M430.0 104 Q355.0 30.0 280.0 104' fill='none' stroke='#E5533D' stroke-width='3'/><polygon points='280.0,106 289.0,96 282.0,93' fill='#E5533D'/><text x='355.0' y='61.0' font-size='17' text-anchor='middle' fill='#E5533D' font-weight='bold'>−3</text><path d='M280.0 104 Q205.0 30.0 130.0 104' fill='none' stroke='#E5533D' stroke-width='3'/><polygon points='130.0,106 139.0,96 132.0,93' fill='#E5533D'/><text x='205.0' y='61.0' font-size='17' text-anchor='middle' fill='#E5533D' font-weight='bold'>−3</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "**47 + 5** = ?",
+        "inputMode": "numeric",
+        "answer": [
+          "52"
+        ],
+        "explanation": "47 + 3 = 50, then 2 more: **52**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Use the number line. **18 + 6** = ?",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>15</text><line x1='80.0' y1='103' x2='80.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='180.0' y1='103' x2='180.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='98' x2='280.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='280.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>20</text><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='380.0' y1='103' x2='380.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='480.0' y1='103' x2='480.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>25</text><path d='M180.0 104 Q230.0 40.0 280.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='280.0,106 271.0,96 278.0,93' fill='#3DB36B'/><text x='230.0' y='66.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text><path d='M280.0 104 Q380.0 30.0 480.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='480.0,106 471.0,96 478.0,93' fill='#3DB36B'/><text x='380.0' y='61.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+4</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "18 + 2 = 20, then 4 more: **24**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**38 + 4** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "42"
+      ],
+      "explanation": "38 + 2 = 40, then 2 more: **42**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**27 + 5**: how much do you add first to get to 30?",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "27 + **3** = 30. Then add the other 2: 32."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Use the number line. **52 − 5** = ?",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>45</text><line x1='80.0' y1='103' x2='80.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='180.0' y1='103' x2='180.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='98' x2='280.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='280.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>50</text><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='380.0' y1='103' x2='380.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='480.0' y1='103' x2='480.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>55</text><path d='M380.0 104 Q330.0 40.0 280.0 104' fill='none' stroke='#E5533D' stroke-width='3'/><polygon points='280.0,106 289.0,96 282.0,93' fill='#E5533D'/><text x='330.0' y='66.0' font-size='17' text-anchor='middle' fill='#E5533D' font-weight='bold'>−2</text><path d='M280.0 104 Q205.0 30.0 130.0 104' fill='none' stroke='#E5533D' stroke-width='3'/><polygon points='130.0,106 139.0,96 132.0,93' fill='#E5533D'/><text x='205.0' y='61.0' font-size='17' text-anchor='middle' fill='#E5533D' font-weight='bold'>−3</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "47"
+      ],
+      "explanation": "52 − 2 = 50, then back 3 more: **47**."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put the steps for **36 + 7** in order.",
+      "items": [
+        "Start at 36",
+        "Jump on 4 to get to 40",
+        "Jump on 3 more to get to 43"
+      ],
+      "explanation": "7 = 4 + 3. Jump 4 to reach the ten (40), then 3 more: 36 + 7 = **43**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**61 − 4** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "57"
+      ],
+      "explanation": "61 − 1 = 60, then back 3 more: **57**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To work out **34 − 6**, which first jump takes you to a ten?",
+      "choices": [
+        "Back 6 to 28",
+        "On 6 to 40",
+        "Back 3 to 31",
+        "Back 4 to 30"
+      ],
+      "answer": 3,
+      "explanation": "34 − 4 = 30. Then jump back 2 more to **28**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**56 + 7** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "63"
+      ],
+      "explanation": "56 + 4 = 60, then 3 more: **63**."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which sum does this number line show?",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>60</text><line x1='63.3' y1='103' x2='63.3' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='96.7' y1='103' x2='96.7' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='163.3' y1='103' x2='163.3' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='196.7' y1='98' x2='196.7' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='196.7' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>65</text><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='263.3' y1='103' x2='263.3' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='296.7' y1='103' x2='296.7' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='363.3' y1='98' x2='363.3' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='363.3' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>70</text><line x1='396.7' y1='103' x2='396.7' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='463.3' y1='103' x2='463.3' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='496.7' y1='103' x2='496.7' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>75</text><path d='M196.7 104 Q280.0 30.0 363.3 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='363.3,106 354.3,96 361.3,93' fill='#3DB36B'/><text x='280.0' y='61.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+5</text><path d='M363.3 104 Q413.3 40.0 463.3 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='463.3,106 454.3,96 461.3,93' fill='#3DB36B'/><text x='413.3' y='66.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text></svg>",
+      "choices": [
+        "65 + 8 = 73",
+        "65 + 5 = 70",
+        "70 + 3 = 73",
+        "65 + 3 = 68"
+      ],
+      "answer": 0,
+      "explanation": "Start at 65, jump 5 then 3. That is 8 altogether: **65 + 8 = 73**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**75 − 8** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "67"
+      ],
+      "explanation": "75 − 5 = 70, then back 3 more: **67**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**89 + 6** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "95"
+      ],
+      "explanation": "89 + 1 = 90, then 5 more: **95**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**46 + 8** = ?",
+      "choices": [
+        "44",
+        "53",
+        "54",
+        "64"
+      ],
+      "answer": 2,
+      "explanation": "46 + 4 = 50, then 4 more: **54**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**93 − 7** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "86"
+      ],
+      "explanation": "93 − 3 = 90, then back 4 more: **86**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose **all** the sums with an answer **bigger than 40**.",
+      "choices": [
+        "36 + 5",
+        "33 + 7",
+        "38 + 3",
+        "35 + 4",
+        "37 + 6"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "36 + 5 = 41, 38 + 3 = 41, 37 + 6 = 43. But 33 + 7 = 40 exactly, and 35 + 4 = 39."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**97 + 5** = ?",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='18' y1='110' x2='542' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='30.0' y1='98' x2='30.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='30.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>95</text><line x1='80.0' y1='103' x2='80.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='130.0' y1='103' x2='130.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='180.0' y1='103' x2='180.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='230.0' y1='103' x2='230.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='280.0' y1='98' x2='280.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='280.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>100</text><line x1='330.0' y1='103' x2='330.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='380.0' y1='103' x2='380.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='430.0' y1='103' x2='430.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='480.0' y1='103' x2='480.0' y2='117' stroke='#1F2A44' stroke-width='1.5'/><line x1='530.0' y1='98' x2='530.0' y2='122' stroke='#1F2A44' stroke-width='2.5'/><text x='530.0' y='148' font-size='17' text-anchor='middle' fill='#1F2A44'>105</text><path d='M130.0 104 Q205.0 30.0 280.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='280.0,106 271.0,96 278.0,93' fill='#3DB36B'/><text x='205.0' y='61.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text><path d='M280.0 104 Q330.0 40.0 380.0 104' fill='none' stroke='#3DB36B' stroke-width='3'/><polygon points='380.0,106 371.0,96 378.0,93' fill='#3DB36B'/><text x='330.0' y='66.0' font-size='17' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "102"
+      ],
+      "explanation": "97 + 3 = 100, then 2 more: **102**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**102 − 4** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "98"
+      ],
+      "explanation": "102 − 2 = 100, then back 2 more: **98**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Arjun has read **47** pages of his book. Today he reads **8** more pages. How many pages has he read now?",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "47 + 3 = 50, then 5 more: **55** pages."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A tram has **52** people on it. At the next stop **9** people get off. How many people are still on the tram?",
+      "inputMode": "numeric",
+      "answer": [
+        "43"
+      ],
+      "explanation": "52 − 2 = 50, then back 7 more: **43** people."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Grace worked out **35 − 7** like this: “Back 5 to 30, then back 3 to 27.” What went wrong?",
+      "choices": [
+        "Nothing, 27 is right",
+        "She should have jumped forwards",
+        "She took away 8 altogether. After back 5, she only needed back 2, to 28.",
+        "She should have jumped back 7 and then 5 more"
+      ],
+      "answer": 2,
+      "explanation": "5 + 3 = 8, but she only needed to take away 7. Back 5 to 30, then back **2** to **28**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**128 + 5** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "133"
+      ],
+      "explanation": "128 + 2 = 130, then 3 more: **133**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "**243 − 6** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "237"
+      ],
+      "explanation": "243 − 3 = 240, then back 3 more: **237**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Start at **58**. Jump **on 2**, then **on 5**. Where do you land?",
+      "choices": [
+        "65",
+        "63",
+        "60",
+        "75"
+      ],
+      "answer": 0,
+      "explanation": "58 + 2 = 60, and 60 + 5 = **65**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Mel had **86** points in a game. She lost **9** points. How many points does she have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "77"
+      ],
+      "explanation": "86 − 6 = 80, then back 3 more: **77**. (Or take 10 and add 1 back.)"
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which way of working out **74 + 9** is right?",
+      "choices": [
+        "Add 6 to get 80, then add 4: 84",
+        "Add 9 to get 84",
+        "Take away 4 to get 70, then add 9: 79",
+        "Add 10 to get 84, then take away 1: 83"
+      ],
+      "answer": 3,
+      "explanation": "Adding 9 is like adding 10 and taking 1 away: 74 + 10 = 84, 84 − 1 = **83**. (Or 74 + 6 = 80, then 3 more.)"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "sk038",
+  "programId": "daily-learning",
+  "order": 38,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Working Out Change",
+  "blurb": "Today you'll work out the change, by counting on like a shopkeeper.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Count on to find the change",
+      "body": "**Change** is the money you get back when you pay too much.\n\nA book costs **$3.60**. You pay with **$5**. Count on like a shopkeeper: $3.60 → $4 is **40c**, $4 → $5 is **$1**.\n\nYour change is **$1.40**.",
+      "image": "<svg viewBox='0 0 630 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='110' x2='600' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='60' y1='98' x2='60' y2='122' stroke='#1F2A44' stroke-width='3'/><text x='60' y='150' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.60</text><line x1='200' y1='98' x2='200' y2='122' stroke='#1F2A44' stroke-width='3'/><text x='200' y='150' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4</text><line x1='560' y1='98' x2='560' y2='122' stroke='#1F2A44' stroke-width='3'/><text x='560' y='150' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text><path d='M60 102 Q130.0 30 200 102' fill='none' stroke='#3DB36B' stroke-width='4'/><text x='130' y='52' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+40c</text><path d='M200 102 Q380.0 30 560 102' fill='none' stroke='#F0A030' stroke-width='4'/><text x='380' y='52' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+$1</text><text x='310' y='190' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Change: 40c + $1 = $1.40</text></svg>"
+    },
+    {
+      "title": "Check your change",
+      "body": "You can also **take away**: amount paid − price = change.\n\n$5 − $4 = **$1**.\n\nThen check: price + change should equal what you paid.",
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Ball</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#E9A3D0' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.money",
+        "prompt": "A ball costs **$4**. You pay with a **$5** note. How much change?",
+        "choices": [
+          "$9",
+          "$4",
+          "$1",
+          "50c"
+        ],
+        "answer": 2,
+        "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Ball</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#E9A3D0' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text></svg>",
+        "explanation": "Count on from $4 to $5: **$1** change."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A comic costs **$3**. Mo pays with a **$5** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.00",
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Comic</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#E9A3D0' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text></svg>",
+      "explanation": "Count on from $3 to $5: **$2** change."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A puzzle costs **$6**. Grace pays with a **$10** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.00",
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Puzzle</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#7FB3E8' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$10</text></svg>",
+      "explanation": "Count on from $6 to $10: **$4** change."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A lolly costs **60c**. Arjun pays with a **$1** coin. How much change?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "40"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Lolly</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>60c</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><circle cx='360' cy='65' r='25' fill='#F2C94C' stroke='#B8860B' stroke-width='2.5'/><text x='360' y='71' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1</text></svg>",
+      "explanation": "Count on from 60c to $1: **40c** change."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A pencil costs **$1.50**. Sofia pays with a **$2** coin. How much change?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "50"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Pencil</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1.50</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><circle cx='360' cy='65' r='21' fill='#F2C94C' stroke='#B8860B' stroke-width='2.5'/><text x='360' y='71' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2</text></svg>",
+      "explanation": "Count on from $1.50 to $2: **50c** change."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A drink costs **$4.50**. You pay with a **$5** note. How much change?",
+      "choices": [
+        "$1.50",
+        "50c",
+        "$1",
+        "5c"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Drink</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4.50</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#E9A3D0' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text></svg>",
+      "explanation": "Count on from $4.50 to $5: **50c** change."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A hat costs **$15**. Ming pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.00",
+        "5"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Hat</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$15</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#F08A6C' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$20</text></svg>",
+      "explanation": "Count on from $15 to $20: **$5** change."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "An eraser costs **75c**. Kofi pays with a **$1** coin. How much change?",
+      "choices": [
+        "35c",
+        "15c",
+        "25c",
+        "$1.25"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Eraser</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75c</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><circle cx='360' cy='65' r='25' fill='#F2C94C' stroke='#B8860B' stroke-width='2.5'/><text x='360' y='71' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1</text></svg>",
+      "explanation": "Count on: 75c → 80c → $1. That's 5c + 20c = **25c** change."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A kite costs **$7.50**. Ruby pays with a **$10** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.50",
+        "2.5"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Kite</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$7.50</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#7FB3E8' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$10</text></svg>",
+      "explanation": "Count on: $7.50 → $8 → $10. That's 50c + $2 = **$2.50** change."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A notebook costs **$3.20**. Liam pays with a **$5** note. How much change?",
+      "choices": [
+        "$1.80",
+        "$2.20",
+        "$2.80",
+        "$1.70"
+      ],
+      "answer": 0,
+      "explanation": "Count on: $3.20 → $4 → $5. That's 80c + $1 = **$1.80** change."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A toy car costs **$4.65**. Aisha pays with a **$10** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.35"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Toy car</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4.65</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#7FB3E8' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$10</text></svg>",
+      "explanation": "Count on: $4.65 → $4.70 → $5 → $10. That's 5c + 30c + $5 = **$5.35** change."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A sticker book costs **$1.30**. Tom pays with a **$2** coin. Which coins could be his change?",
+      "choices": [
+        "50c + 10c + 5c",
+        "20c + 20c + 20c",
+        "50c + 20c + 20c",
+        "50c + 20c"
+      ],
+      "answer": 3,
+      "explanation": "Count on from $1.30 to $2: **70c** change. 50c + 20c = 70c."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A board game costs **$12.40**. Uncle Vinh pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "7.60",
+        "7.6"
+      ],
+      "image": "<svg viewBox='0 0 460 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='200' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='40' cy='40' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='56' font-size='20' text-anchor='middle' fill='#1F2A44'>Board game</text><text x='120' y='92' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$12.40</text><text x='280' y='72' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Paid:</text><rect x='320' y='34' width='120' height='62' rx='6' fill='#F08A6C' stroke='#1F2A44' stroke-width='2'/><rect x='328' y='42' width='104' height='46' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='380' y='74' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$20</text></svg>",
+      "explanation": "Count on: $12.40 → $13 → $20. That's 60c + $7 = **$7.60** change."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Chloe buys an apple for **90c** and a banana for **60c**. She pays with a **$2** coin. How much change?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "50"
+      ],
+      "explanation": "90c + 60c = $1.50. Count on from $1.50 to $2: **50c** change."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Hugo pays with a **$5** note each time. Choose **all** the buys that give **$1** change.",
+      "choices": [
+        "a $4 book",
+        "a $3.50 pen",
+        "two $2 cards",
+        "a $1 sticker and a $3 snack",
+        "a $4.50 drink"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "You get $1 change when you spend $4. The book, two $2 cards and the sticker + snack all cost $4."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A beach towel costs **$6.85**. Nadia pays with a **$10** note. How much change?",
+      "choices": [
+        "$3.15",
+        "$4.25",
+        "$3.25",
+        "$4.15"
+      ],
+      "answer": 0,
+      "explanation": "Count on: $6.85 → $6.90 → $7 → $10. That's 5c + 10c + $3 = **$3.15** change."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A muffin costs **$2.75**. Jack pays with a **$5** note. Which count-on is right?",
+      "choices": [
+        "$2.75 → $3 → $5: 25c + $2 = $2.75 change",
+        "$2.75 → $3 → $5: 75c + $2 = $2.75 change",
+        "$2.75 → $5: $3 change",
+        "$2.75 → $3 → $5: 25c + $2 = $2.25 change"
+      ],
+      "answer": 3,
+      "explanation": "From $2.75 to $3 is 25c. From $3 to $5 is $2. 25c + $2 = **$2.25**."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ben buys a toy for **$3.40** and pays with a **$5** note. The shop gives him **$2.60** change. Is that right?",
+      "choices": [
+        "Yes, $2.60 is right",
+        "No: his change should be $1.40",
+        "No: his change should be $1.60",
+        "No: his change should be $2.40"
+      ],
+      "answer": 2,
+      "explanation": "$3.40 → $4 is 60c, $4 → $5 is $1. 60c + $1 = **$1.60**. The shop gave him $1 too much."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the canteen prices. Nina buys a **sandwich** and a **juice**. She pays with a **$10** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.30",
+        "3.3"
+      ],
+      "image": "<svg viewBox='0 0 300 276' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='150' y='30' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School Canteen</text><rect x='10' y='46' width='280' height='44' fill='#DCE7FB'/><text x='85' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Food</text><text x='225' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><text x='22' y='119' font-size='18' text-anchor='start' fill='#1F2A44'>Sandwich</text><text x='225' y='119' font-size='18' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='134' width='280' height='44' fill='#F4F6FA'/><text x='22' y='163' font-size='18' text-anchor='start' fill='#1F2A44'>Juice</text><text x='225' y='163' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.20</text><text x='22' y='207' font-size='18' text-anchor='start' fill='#1F2A44'>Apple</text><text x='225' y='207' font-size='18' text-anchor='middle' fill='#1F2A44'>80c</text><rect x='10' y='222' width='280' height='44' fill='#F4F6FA'/><text x='22' y='251' font-size='18' text-anchor='start' fill='#1F2A44'>Muffin</text><text x='225' y='251' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.60</text><rect x='10' y='46' width='280' height='220' fill='none' stroke='#1F2A44' stroke-width='2'/><line x1='160' y1='46' x2='160' y2='266' stroke='#1F2A44' stroke-width='1.5'/><line x1='10' y1='90' x2='290' y2='90' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='134' x2='290' y2='134' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='178' x2='290' y2='178' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='222' x2='290' y2='222' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "$4.50 + $2.20 = $6.70. Count on: $6.70 → $7 → $10. That's 30c + $3 = **$3.30** change."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the canteen prices. Raj buys an **apple** and a **muffin**. He pays with a **$5** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.60",
+        "1.6"
+      ],
+      "image": "<svg viewBox='0 0 300 276' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='150' y='30' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School Canteen</text><rect x='10' y='46' width='280' height='44' fill='#DCE7FB'/><text x='85' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Food</text><text x='225' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><text x='22' y='119' font-size='18' text-anchor='start' fill='#1F2A44'>Sandwich</text><text x='225' y='119' font-size='18' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='134' width='280' height='44' fill='#F4F6FA'/><text x='22' y='163' font-size='18' text-anchor='start' fill='#1F2A44'>Juice</text><text x='225' y='163' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.20</text><text x='22' y='207' font-size='18' text-anchor='start' fill='#1F2A44'>Apple</text><text x='225' y='207' font-size='18' text-anchor='middle' fill='#1F2A44'>80c</text><rect x='10' y='222' width='280' height='44' fill='#F4F6FA'/><text x='22' y='251' font-size='18' text-anchor='start' fill='#1F2A44'>Muffin</text><text x='225' y='251' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.60</text><rect x='10' y='46' width='280' height='220' fill='none' stroke='#1F2A44' stroke-width='2'/><line x1='160' y1='46' x2='160' y2='266' stroke='#1F2A44' stroke-width='1.5'/><line x1='10' y1='90' x2='290' y2='90' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='134' x2='290' y2='134' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='178' x2='290' y2='178' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='222' x2='290' y2='222' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "80c + $2.60 = $3.40. Count on: $3.40 → $4 → $5. That's 60c + $1 = **$1.60** change."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the canteen prices. Kim pays with a **$5** note and gets **20c** change. What did she buy?",
+      "choices": [
+        "a sandwich and an apple",
+        "a juice and a muffin",
+        "a muffin and an apple",
+        "a juice and an apple"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 300 276' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='150' y='30' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School Canteen</text><rect x='10' y='46' width='280' height='44' fill='#DCE7FB'/><text x='85' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Food</text><text x='225' y='75' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><text x='22' y='119' font-size='18' text-anchor='start' fill='#1F2A44'>Sandwich</text><text x='225' y='119' font-size='18' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='134' width='280' height='44' fill='#F4F6FA'/><text x='22' y='163' font-size='18' text-anchor='start' fill='#1F2A44'>Juice</text><text x='225' y='163' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.20</text><text x='22' y='207' font-size='18' text-anchor='start' fill='#1F2A44'>Apple</text><text x='225' y='207' font-size='18' text-anchor='middle' fill='#1F2A44'>80c</text><rect x='10' y='222' width='280' height='44' fill='#F4F6FA'/><text x='22' y='251' font-size='18' text-anchor='start' fill='#1F2A44'>Muffin</text><text x='225' y='251' font-size='18' text-anchor='middle' fill='#1F2A44'>$2.60</text><rect x='10' y='46' width='280' height='220' fill='none' stroke='#1F2A44' stroke-width='2'/><line x1='160' y1='46' x2='160' y2='266' stroke='#1F2A44' stroke-width='1.5'/><line x1='10' y1='90' x2='290' y2='90' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='134' x2='290' y2='134' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='178' x2='290' y2='178' stroke='#1F2A44' stroke-width='1'/><line x1='10' y1='222' x2='290' y2='222' stroke='#1F2A44' stroke-width='1'/></svg>",
+      "explanation": "She spent $5 − 20c = $4.80. Juice $2.20 + muffin $2.60 = **$4.80**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Three stickers cost **45c each**. Eva pays with a **$2** coin. How much change?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "65"
+      ],
+      "explanation": "45c + 45c + 45c = $1.35. Count on: $1.35 → $1.40 → $2. That's 5c + 60c = **65c** change."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A video game costs **$36.70**. Dad pays with a **$50** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "13.30",
+        "13.3"
+      ],
+      "explanation": "Count on: $36.70 → $37 → $50. That's 30c + $13 = **$13.30** change."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ella paid with a **$10** note and got **$2.30** change. How much did she spend?",
+      "choices": [
+        "$8.30",
+        "$7.70",
+        "$12.30",
+        "$7.30"
+      ],
+      "answer": 1,
+      "explanation": "Spent = $10 − $2.30. Count on from $2.30: to $3 is 70c, to $10 is $7. She spent **$7.70**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Two movie tickets cost **$8.50 each**. Mum pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.00",
+        "3"
+      ],
+      "explanation": "$8.50 + $8.50 = $17. Count on from $17 to $20: **$3** change."
+    }
+  ]
+}

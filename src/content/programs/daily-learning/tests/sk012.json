@@ -1,0 +1,357 @@
+{
+  "id": "sk012",
+  "programId": "daily-learning",
+  "order": 12,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04"
+  ],
+  "title": "Column Adding with 3-Digit Numbers",
+  "blurb": "Today you will add 3-digit numbers in columns, carrying into the tens and the hundreds.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Carry from the ones",
+      "body": "Add **347 + 125**. Start with the ones: 7 + 5 = **12**. Write 2 and carry 1 to the tens.\n\nTens: 4 + 2 + 1 = **7**. Hundreds: 3 + 1 = **4**.\n\nSo 347 + 125 = **472**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>1</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>7</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text></svg>"
+    },
+    {
+      "title": "Carry twice",
+      "body": "Sometimes you carry **twice**. **265 + 148**:\n\nOnes: 5 + 8 = 13. Write 3, carry 1.\nTens: 6 + 4 + 1 = 11. Write 1, carry 1.\nHundreds: 2 + 1 + 1 = **4**.\n\nSo 265 + 148 = **413**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='147' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>1</text><text x='89' y='72' font-size='22' text-anchor='middle' fill='#E0504A' font-weight='bold'>1</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>1</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>3</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.written-add",
+        "prompt": "Add in columns. What is **356 + 278**?",
+        "inputMode": "numeric",
+        "answer": [
+          "634"
+        ],
+        "explanation": "Ones: 6 + 8 = 14, write 4, carry 1. Tens: 5 + 7 + 1 = 13, write 3, carry 1. Hundreds: 3 + 2 + 1 = **6**. So **634**.",
+        "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **213 + 452**?",
+      "choices": [
+        "675",
+        "665",
+        "655",
+        "765"
+      ],
+      "answer": 1,
+      "explanation": "Ones: 3 + 2 = 5. Tens: 1 + 5 = 6. Hundreds: 2 + 4 = 6. No carrying: **665**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **336 + 127**?",
+      "inputMode": "numeric",
+      "answer": [
+        "463"
+      ],
+      "explanation": "Ones: 6 + 7 = 13, write 3, carry 1. Tens: 3 + 2 + 1 = 6. Hundreds: 3 + 1 = 4. So **463**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **254 + 183**?",
+      "inputMode": "numeric",
+      "answer": [
+        "437"
+      ],
+      "explanation": "Ones: 4 + 3 = 7. Tens: 5 + 8 = 13, write 3, carry 1. Hundreds: 2 + 1 + 1 = 4. So **437**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "In **418 + 235**, which columns need a carry?",
+      "choices": [
+        "Only the tens",
+        "The ones and the tens",
+        "No columns",
+        "Only the ones"
+      ],
+      "answer": 3,
+      "explanation": "Ones: 8 + 5 = 13, so carry 1. Tens: 1 + 3 + 1 = 5, no carry. So **only the ones**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **509 + 284**?",
+      "inputMode": "numeric",
+      "answer": [
+        "793"
+      ],
+      "explanation": "Ones: 9 + 4 = 13, write 3, carry 1. Tens: 0 + 8 + 1 = 9. Hundreds: 5 + 2 = 7. So **793**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>0</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>9</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Put 38 under the tens and ones. What is **645 + 38**?",
+      "inputMode": "numeric",
+      "answer": [
+        "683"
+      ],
+      "explanation": "Ones: 5 + 8 = 13, write 3, carry 1. Tens: 4 + 3 + 1 = 8. Hundreds: 6. So **683**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "What is **362 + 271**?",
+      "choices": [
+        "633",
+        "533",
+        "6313",
+        "623"
+      ],
+      "answer": 0,
+      "explanation": "Tens: 6 + 7 = 13, write 3, carry 1. Hundreds: 3 + 2 + 1 = 6. So **633**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>1</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **127 + 366**?",
+      "choices": [
+        "483",
+        "593",
+        "493",
+        "4813"
+      ],
+      "answer": 2,
+      "explanation": "Ones: 7 + 6 = 13, write 3, carry 1. Tens: 2 + 6 + 1 = 9. Hundreds: 1 + 3 = 4. So **493**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **368 + 257**?",
+      "inputMode": "numeric",
+      "answer": [
+        "625"
+      ],
+      "explanation": "Ones: 8 + 7 = 15, carry 1. Tens: 6 + 5 + 1 = 12, carry 1. Hundreds: 3 + 2 + 1 = 6. So **625**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><rect x='67' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='125' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/><rect x='183' y='204' width='44' height='50' rx='6' fill='#fff' stroke='#B8BFCC' stroke-width='2' stroke-dasharray='5 4'/></svg>"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **459 + 376**?",
+      "inputMode": "numeric",
+      "answer": [
+        "835"
+      ],
+      "explanation": "Ones: 9 + 6 = 15, carry 1. Tens: 5 + 7 + 1 = 13, carry 1. Hundreds: 4 + 3 + 1 = 8. So **835**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "Omar worked out **476 + 258** and got **624**. What did he do wrong?",
+      "choices": [
+        "He added the hundreds wrong",
+        "He should have started with the hundreds",
+        "He forgot to add the carried 1s",
+        "Nothing, 624 is right"
+      ],
+      "answer": 2,
+      "explanation": "Ones: 14, carry 1. Tens: 7 + 5 + 1 = 13, carry 1. Hundreds: 4 + 2 + 1 = 7. The answer is **734**.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='147' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>7</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>5</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>6</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text></svg>"
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.written-add",
+      "prompt": "Choose the **two** sums where you carry **twice**.",
+      "choices": [
+        "158 + 267",
+        "324 + 415",
+        "246 + 139",
+        "375 + 186"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "158 + 267: 8 + 7 = 15 and 5 + 6 + 1 = 12, two carries. 375 + 186: 11, then 16, two carries. 246 + 139 carries only once. 324 + 415 does not carry."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **499 + 301**?",
+      "inputMode": "numeric",
+      "answer": [
+        "800"
+      ],
+      "explanation": "Ones: 9 + 1 = 10, write 0, carry 1. Tens: 9 + 0 + 1 = 10, write 0, carry 1. Hundreds: 4 + 3 + 1 = 8. So **800**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **285 + 415**?",
+      "choices": [
+        "700",
+        "600",
+        "690",
+        "610"
+      ],
+      "answer": 0,
+      "explanation": "Ones: 5 + 5 = 10, carry 1. Tens: 8 + 1 + 1 = 10, carry 1. Hundreds: 2 + 4 + 1 = 7. So **700**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "Which sum has the answer **552**?",
+      "choices": [
+        "365 + 197",
+        "289 + 253",
+        "418 + 124",
+        "278 + 274"
+      ],
+      "answer": 3,
+      "explanation": "278 + 274: ones 12, tens 7 + 7 + 1 = 15, hundreds 2 + 2 + 1 = 5. That is **552**. The others make 562, 542 and 542."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **587 + 46**?",
+      "inputMode": "numeric",
+      "answer": [
+        "633"
+      ],
+      "explanation": "Ones: 7 + 6 = 13, carry 1. Tens: 8 + 4 + 1 = 13, carry 1. Hundreds: 5 + 1 = 6. So **633**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "A school has 268 girls and 245 boys. How many students are there altogether?",
+      "inputMode": "numeric",
+      "suffix": "students",
+      "answer": [
+        "513"
+      ],
+      "explanation": "Ones: 8 + 5 = 13, carry 1. Tens: 6 + 4 + 1 = 11, carry 1. Hundreds: 2 + 2 + 1 = 5. So **513** students."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "A farmer picked 375 apples on Monday and 189 apples on Tuesday. How many apples did she pick?",
+      "inputMode": "numeric",
+      "suffix": "apples",
+      "answer": [
+        "564"
+      ],
+      "explanation": "Ones: 5 + 9 = 14, carry 1. Tens: 7 + 8 + 1 = 16, carry 1. Hundreds: 3 + 1 + 1 = 5. So **564** apples."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Hana walked 450 m to the park and then 375 m to the shops. How far did she walk?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "825"
+      ],
+      "explanation": "Ones: 0 + 5 = 5. Tens: 5 + 7 = 12, carry 1. Hundreds: 4 + 3 + 1 = 8. So **825 m**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add all three. What is **125 + 250 + 175**?",
+      "inputMode": "numeric",
+      "answer": [
+        "550"
+      ],
+      "explanation": "125 + 175 = 300 (the 25s make 50). Then 300 + 250 = **550**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.written-add",
+      "prompt": "In **3☐6 + 248 = 624**, what is the missing digit?",
+      "choices": [
+        "8",
+        "7",
+        "6",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Ones: 6 + 8 = 14, carry 1. Tens: ☐ + 4 + 1 must end in 2, so it is 12 and ☐ = **7**. Check: 376 + 248 = 624.",
+      "image": "<svg viewBox='0 0 254 264' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='66' y='8' width='46' height='30' rx='6' fill='#5B8DEF'/><text x='89' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>H</text><rect x='124' y='8' width='46' height='30' rx='6' fill='#3DB36B'/><text x='147' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>T</text><rect x='182' y='8' width='46' height='30' rx='6' fill='#F0A030'/><text x='205' y='30' font-size='18' text-anchor='middle' fill='#fff' font-weight='bold'>O</text><text x='89' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>3</text><rect x='127' y='84' width='40' height='44' rx='6' fill='#FFF6D6' stroke='#F0A030' stroke-width='2.5'/><text x='147' y='118' font-size='30' text-anchor='middle' fill='#F0A030' font-weight='bold'>?</text><text x='205' y='120' font-size='40' text-anchor='middle' fill='#1F2A44'>6</text><text x='89' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>2</text><text x='147' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>4</text><text x='205' y='176' font-size='40' text-anchor='middle' fill='#1F2A44'>8</text><text x='24' y='176' font-size='40' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><line x1='14' y1='194' x2='246' y2='194' stroke='#1F2A44' stroke-width='3'/><text x='89' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>6</text><text x='147' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>2</text><text x='205' y='244' font-size='40' text-anchor='middle' fill='#1F7A45' font-weight='bold'>4</text></svg>"
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.written-add",
+      "prompt": "Choose the **three** sums with an answer **more than 600**.",
+      "choices": [
+        "345 + 278",
+        "199 + 399",
+        "456 + 187",
+        "309 + 290",
+        "512 + 99"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "345 + 278 = 623, 456 + 187 = 643 and 512 + 99 = 611. 199 + 399 = 598 and 309 + 290 = 599 are just under 600."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.written-add",
+      "prompt": "Add in columns. What is **678 + 456**?",
+      "inputMode": "numeric",
+      "answer": [
+        "1134"
+      ],
+      "explanation": "Ones: 14, carry 1. Tens: 7 + 5 + 1 = 13, carry 1. Hundreds: 6 + 4 + 1 = 11. 11 hundreds is 1 thousand and 1 hundred, so **1134**."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.written-add",
+      "prompt": "Put these in order from the **smallest** answer to the **largest** answer.",
+      "items": [
+        "167 + 258",
+        "309 + 147",
+        "236 + 229",
+        "388 + 95"
+      ],
+      "explanation": "167 + 258 = 425, 309 + 147 = 456, 236 + 229 = 465, 388 + 95 = 483."
+    }
+  ]
+}

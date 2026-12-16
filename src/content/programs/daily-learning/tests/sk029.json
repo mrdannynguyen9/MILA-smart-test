@@ -1,0 +1,346 @@
+{
+  "id": "sk029",
+  "programId": "daily-learning",
+  "order": 29,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09"
+  ],
+  "title": "Number Patterns and Skip Counting",
+  "blurb": "Today you will find the rule in a number pattern and keep it going.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Find the rule",
+      "body": "A number pattern follows a **rule**.\n\n**4, 7, 10, 13 …** Each jump is the same: **+3**. So the next number is 13 + 3 = **16**.\n\nTo find the rule, look at how much it goes up (or down) each time.",
+      "image": "<svg viewBox='0 0 600 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='20' y1='120' x2='580' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='30' y1='110' x2='30' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='30' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>4</text><line x1='165' y1='110' x2='165' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='165' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>7</text><line x1='300' y1='110' x2='300' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='300' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>10</text><line x1='435' y1='110' x2='435' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='435' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>13</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='570' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>16</text><path d='M30 112 Q97.5 50 165 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='165,112 156,100 163,98' fill='#F0A030'/><path d='M165 112 Q232.5 50 300 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='300,112 291,100 298,98' fill='#F0A030'/><path d='M300 112 Q367.5 50 435 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='435,112 426,100 433,98' fill='#F0A030'/><path d='M435 112 Q502.5 50 570 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='570,112 561,100 568,98' fill='#F0A030'/></svg>"
+    },
+    {
+      "title": "Patterns that go down",
+      "body": "Some patterns go **down**.\n\n**50, 45, 40, 35 …** Each number is 5 less: the rule is **−5**. The next number is 35 − 5 = **30**.\n\nSkip counting by 2s, 3s, 4s, 5s and 10s makes patterns too.",
+      "image": "<svg viewBox='0 0 530 95' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='55' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><rect x='117' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='157' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>45</text><rect x='219' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='259' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><rect x='321' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='361' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>35</text><rect x='423' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='463' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.patterns",
+        "prompt": "What comes next?  6, 8, 10, 12, …",
+        "choices": [
+          "14",
+          "13",
+          "16",
+          "20"
+        ],
+        "answer": 0,
+        "explanation": "The rule is +2. 12 + 2 = **14**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  5, 10, 15, 20, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "image": "<svg viewBox='0 0 530 95' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='55' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='117' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='157' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><rect x='219' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='259' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='321' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3'/><text x='361' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><rect x='423' y='15' width='80' height='64' rx='10' fill='#fff' stroke='#1F2A44' stroke-width='3' stroke-dasharray='6 4'/><text x='463' y='56.1' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The rule is +5. 20 + 5 = **25**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  30, 40, 50, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "The rule is +10. 50 + 10 = **60**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "What is the rule for this pattern?  3, 6, 9, 12, …",
+      "choices": [
+        "add 6",
+        "add 3",
+        "add 2",
+        "take away 3"
+      ],
+      "answer": 1,
+      "explanation": "Each number is 3 more than the one before: the rule is **add 3**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  22, 24, 26, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "The rule is +2. 26 + 2 = **28**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  100, 90, 80, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "The rule is −10. 80 − 10 = **70**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Tom skip counts by 4s on the number line: 0, 4, 8, 12. Where will he land next?",
+      "choices": [
+        "13",
+        "14",
+        "20",
+        "16"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 600 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='20' y1='120' x2='580' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='30' y1='110' x2='30' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='30' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>0</text><line x1='57' y1='113' x2='57' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='84' y1='113' x2='84' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='111' y1='113' x2='111' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='138' y1='110' x2='138' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='138' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>4</text><line x1='165' y1='113' x2='165' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='192' y1='113' x2='192' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='219' y1='113' x2='219' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='246' y1='110' x2='246' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='246' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>8</text><line x1='273' y1='113' x2='273' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='300' y1='113' x2='300' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='327' y1='113' x2='327' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='354' y1='110' x2='354' y2='130' stroke='#1F2A44' stroke-width='2'/><text x='354' y='156' font-size='18' text-anchor='middle' fill='#1F2A44'>12</text><line x1='381' y1='113' x2='381' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='408' y1='113' x2='408' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='435' y1='113' x2='435' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='462' y1='113' x2='462' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='489' y1='113' x2='489' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='516' y1='113' x2='516' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='543' y1='113' x2='543' y2='127' stroke='#1F2A44' stroke-width='1.5'/><line x1='570' y1='113' x2='570' y2='127' stroke='#1F2A44' stroke-width='1.5'/><path d='M30 112 Q84 50 138 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='138,112 129,100 136,98' fill='#F0A030'/><path d='M138 112 Q192 50 246 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='246,112 237,100 244,98' fill='#F0A030'/><path d='M246 112 Q300 50 354 112' fill='none' stroke='#F0A030' stroke-width='3'/><polygon points='354,112 345,100 352,98' fill='#F0A030'/></svg>",
+      "explanation": "Each jump is 4. From 12, count on 4 marks: 13, 14, 15, **16**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  13, 16, 19, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "22"
+      ],
+      "explanation": "The rule is +3. 19 + 3 = **22**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  45, 40, 35, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "The rule is −5. 35 − 5 = **30**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What number is missing?  7, 11, ☐, 19",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "The rule is +4: 7, 11, **15**, 19."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which number would you say if you count by 4s from 0?",
+      "choices": [
+        "24",
+        "14",
+        "18",
+        "22"
+      ],
+      "answer": 0,
+      "explanation": "Counting by 4s: 4, 8, 12, 16, 20, **24**. 14, 18 and 22 are missed."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "On this grid, the coloured numbers count by 3s. If the grid kept going, what is the next coloured number after 30?",
+      "inputMode": "numeric",
+      "answer": [
+        "33"
+      ],
+      "image": "<svg viewBox='0 0 480 158' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='33' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>1</text><rect x='56' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='79' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>2</text><rect x='102' y='10' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='125' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>3</text><rect x='148' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='171' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>4</text><rect x='194' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='217' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>5</text><rect x='240' y='10' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='263' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>6</text><rect x='286' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='309' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>7</text><rect x='332' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='355' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>8</text><rect x='378' y='10' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='401' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>9</text><rect x='424' y='10' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='447' y='40' font-size='19' text-anchor='middle' fill='#1F2A44'>10</text><rect x='10' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='33' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>11</text><rect x='56' y='56' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='79' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>12</text><rect x='102' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='125' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>13</text><rect x='148' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='171' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>14</text><rect x='194' y='56' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='217' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>15</text><rect x='240' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='263' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>16</text><rect x='286' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='309' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>17</text><rect x='332' y='56' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='355' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>18</text><rect x='378' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='401' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>19</text><rect x='424' y='56' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='447' y='86' font-size='19' text-anchor='middle' fill='#1F2A44'>20</text><rect x='10' y='102' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='33' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>21</text><rect x='56' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='79' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>22</text><rect x='102' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='125' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>23</text><rect x='148' y='102' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='171' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>24</text><rect x='194' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='217' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>25</text><rect x='240' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='263' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>26</text><rect x='286' y='102' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='309' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>27</text><rect x='332' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='355' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>28</text><rect x='378' y='102' width='46' height='46' fill='#fff' stroke='#B8BFCC' stroke-width='2'/><text x='401' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>29</text><rect x='424' y='102' width='46' height='46' fill='#FFE08A' stroke='#B8BFCC' stroke-width='2'/><text x='447' y='132' font-size='19' text-anchor='middle' fill='#1F2A44'>30</text></svg>",
+      "explanation": "The rule is +3. 30 + 3 = **33**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  250, 260, 270, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "280"
+      ],
+      "explanation": "The rule is +10. 270 + 10 = **280**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  700, 600, 500, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "400"
+      ],
+      "explanation": "The rule is −100. 500 − 100 = **400**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.patterns",
+      "prompt": "The pattern 2, 5, 8, 11, … keeps going. Choose the **three** numbers that will be in it.",
+      "choices": [
+        "14",
+        "15",
+        "20",
+        "23",
+        "25"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Keep adding 3: 2, 5, 8, 11, **14**, 17, **20**, **23**, 26. 15 and 25 are skipped."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which number is **not** in the pattern when you count by 5s from 5?",
+      "choices": [
+        "35",
+        "50",
+        "62",
+        "85"
+      ],
+      "answer": 2,
+      "explanation": "Counting by 5s always ends in 5 or 0. **62** ends in 2, so it is not in the pattern."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What comes next?  96, 93, 90, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "87"
+      ],
+      "explanation": "The rule is −3. 90 − 3 = **87**."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Ruby continued the pattern **4, 8, 12** like this: **4, 8, 12, 15, 18**. What is her mistake?",
+      "choices": [
+        "Nothing, Ruby is right",
+        "It should go down: 8, 4",
+        "She changed the rule from +4 to +3; it should be 16, 20",
+        "She should add 12 each time"
+      ],
+      "answer": 2,
+      "explanation": "The pattern 4, 8, 12 goes up by 4 every time. So the next numbers are **16, 20**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "The pattern is 3, 6, 9, 12, … What is the **10th** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "This is counting by 3s. The 10th number is 3 × 10 = **30**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Each triangle is made from 3 sticks. How many sticks are needed to make **6** triangles like these?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "suffix": "sticks",
+      "image": "<svg viewBox='0 0 512 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,100 70,100 45,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><text x='45' y='135' font-size='17' text-anchor='middle' fill='#8A94A6'>1 triangle</text><polygon points='122,100 172,100 147,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><polygon points='184,100 234,100 209,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><text x='178' y='135' font-size='17' text-anchor='middle' fill='#8A94A6'>2 triangles</text><polygon points='286,100 336,100 311,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><polygon points='348,100 398,100 373,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><polygon points='410,100 460,100 435,56' fill='none' stroke='#F0A030' stroke-width='6' stroke-linejoin='round'/><text x='373' y='135' font-size='17' text-anchor='middle' fill='#8A94A6'>3 triangles</text></svg>",
+      "explanation": "The pattern is 3, 6, 9, … (+3 each time). 6 triangles need 6 × 3 = **18** sticks."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "This pattern doubles each time. What comes next?  1, 2, 4, 8, ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "Double 8: 8 + 8 = **16**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which pattern has the rule **take away 3**?",
+      "choices": [
+        "20, 17, 14, 11",
+        "20, 23, 26, 29",
+        "20, 18, 16, 14",
+        "3, 6, 9, 12"
+      ],
+      "answer": 0,
+      "explanation": "In **20, 17, 14, 11** each number is 3 less than the one before."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Leah has $10. She saves $5 every week. How much will she have after 4 weeks?",
+      "inputMode": "numeric",
+      "answer": [
+        "30",
+        "30.00"
+      ],
+      "prefix": "$",
+      "explanation": "Count on by 5s from 10: 15, 20, 25, **30**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "The pattern 1, 4, 7, 10, … keeps adding 3. Will **40** be in the pattern?",
+      "choices": [
+        "No, all the numbers are odd",
+        "No, the pattern stops at 30",
+        "You cannot tell",
+        "Yes"
+      ],
+      "answer": 3,
+      "explanation": "Keep adding 3: …, 31, 34, 37, **40**. So yes. (4 and 10 are even, so the numbers are not all odd.)"
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.patterns",
+      "prompt": "Put the numbers in order to count **back** by 25s from 100.",
+      "items": [
+        "100",
+        "75",
+        "50",
+        "25",
+        "0"
+      ],
+      "explanation": "Take away 25 each time: 100, 75, 50, 25, 0."
+    }
+  ]
+}

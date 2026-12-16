@@ -1,0 +1,356 @@
+{
+  "id": "sk019",
+  "programId": "daily-learning",
+  "order": 19,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Word Problems: One Step",
+  "blurb": "Today you'll read short stories with numbers and decide: add or take away?",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Joining: add",
+      "body": "Read the story. Ask: **What do I know? What do I need to find?**\n\nLily has **34** shells. She finds **25** more. How many now?\n\nTwo amounts **join together**, so add: 34 + 25 = **59** shells.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='480' height='50' rx='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='53' font-size='22' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><rect x='20.0' y='80' width='276.6' height='50' rx='6' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><text x='158.305' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>34</text><rect x='296.6' y='80' width='203.4' height='50' rx='6' fill='#F0A030' stroke='#1F2A44' stroke-width='2'/><text x='398.305' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>25</text></svg>"
+    },
+    {
+      "title": "Taking away and finding the difference",
+      "body": "There were **48** apples. **15** were eaten. How many are left?\n\nSome are **taken away**, so subtract: 48 − 15 = **33** apples.\n\nWe also subtract to find **how many more** or **how many fewer**.",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='480' height='50' rx='6' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='53' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>48</text><rect x='20.0' y='80' width='150.0' height='50' rx='6' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><text x='95' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>15</text><rect x='170.0' y='80' width='330.0' height='50' rx='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='335' y='113' font-size='22' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "Kai has **40** stickers. He gives **12** away. Which number sentence finds how many he has left?",
+        "choices": [
+          "40 + 12",
+          "40 − 12",
+          "12 − 40",
+          "40 + 40"
+        ],
+        "answer": 1,
+        "explanation": "He gives some away, so take away: **40 − 12** = 28."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ruby has **23** marbles. Her friend gives her **14** more. How many marbles does Ruby have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "37"
+      ],
+      "explanation": "She gets more, so add: 23 + 14 = **37** marbles.",
+      "suffix": "marbles"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "There are **45** birds on a fence. **21** fly away. How many birds are left on the fence?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "Some fly away, so subtract: 45 − 21 = **24** birds.",
+      "suffix": "birds"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "\"There were **36** apricots in a bowl. **18** were eaten.\" Which number sentence finds how many are left?",
+      "choices": [
+        "36 + 18",
+        "36 − 18",
+        "18 − 36",
+        "36 + 36"
+      ],
+      "answer": 1,
+      "explanation": "Some were eaten, so take away. Start with the bigger number: **36 − 18** = 18."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A tram has **52** passengers. At the next stop **16** more get on. How many passengers are on the tram now?",
+      "inputMode": "numeric",
+      "answer": [
+        "68"
+      ],
+      "explanation": "More get on, so add: 52 + 16 = **68** passengers.",
+      "suffix": "passengers"
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Noah read **27** pages on Monday and **35** pages on Tuesday. How many pages did he read altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "62"
+      ],
+      "explanation": "Altogether means add: 27 + 35 = **62** pages.",
+      "suffix": "pages"
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ollie had **64** footy cards. He gave **30** to his brother. How many cards does Ollie have left?",
+      "choices": [
+        "94",
+        "30",
+        "24",
+        "34"
+      ],
+      "answer": 3,
+      "explanation": "He gave some away, so subtract: 64 − 30 = **34** cards."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A box should hold **48** crayons, but **9** are missing. How many crayons are in the box?",
+      "inputMode": "numeric",
+      "answer": [
+        "39"
+      ],
+      "explanation": "Missing ones are not there, so subtract: 48 − 9 = **39** crayons.",
+      "suffix": "crayons"
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which problem needs **adding**?",
+      "choices": [
+        "There are 12 boys and 15 girls in the class. How many children are there?",
+        "Sam had 20 lollies and ate 5. How many are left?",
+        "A shelf had 30 books and 8 fell off. How many are on the shelf?",
+        "Mum had $20 and spent $7. How much does she have now?"
+      ],
+      "answer": 0,
+      "explanation": "Boys and girls **join together** to make the whole class, so we add: 12 + 15 = 27. The others take something away."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Zara is **132 cm** tall. Her brother Lucas is **98 cm** tall. How much taller is Zara?",
+      "inputMode": "numeric",
+      "answer": [
+        "34"
+      ],
+      "explanation": "\"How much taller\" means find the difference: 132 − 98 = **34 cm**.",
+      "suffix": "cm"
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "The library had **245** books. It got **138** new books. How many books does it have now?",
+      "inputMode": "numeric",
+      "answer": [
+        "383"
+      ],
+      "explanation": "New books are added: 245 + 138 = **383** books.",
+      "suffix": "books"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Hamish scored **86** points in a game. Chen scored **59**. How many **more** points did Hamish score?",
+      "choices": [
+        "145",
+        "33",
+        "27",
+        "37"
+      ],
+      "answer": 2,
+      "explanation": "\"How many more\" means subtract: 86 − 59 = **27**. (145 is what you get if you add by mistake.)"
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Mei had **$9**. She spent **$5.50** on a book. How much money does she have left?",
+      "inputMode": "numeric",
+      "answer": [
+        "3.50",
+        "3.5"
+      ],
+      "explanation": "Take away what she spent: $9.00 − $5.50 = **$3.50**.",
+      "prefix": "$"
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Some people were on a bus. At a stop, **17** got off. Now there are **28** people on the bus. How many were on the bus at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "Put the 17 people back on: 28 + 17 = **45** people.",
+      "suffix": "people",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='480' height='50' rx='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='53' font-size='22' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><rect x='20.0' y='80' width='181.3' height='50' rx='6' fill='#3DB36B' stroke='#1F2A44' stroke-width='2'/><text x='110.667' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>17 got off</text><rect x='201.3' y='80' width='298.7' height='50' rx='6' fill='#F0A030' stroke='#1F2A44' stroke-width='2'/><text x='350.667' y='113' font-size='22' text-anchor='middle' fill='#FFFFFF' font-weight='bold'>28 still on</text></svg>"
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Isla has **125** beads. Jai has **40 fewer** beads than Isla. How many beads does Jai have?",
+      "choices": [
+        "165",
+        "80",
+        "85",
+        "95"
+      ],
+      "answer": 2,
+      "explanation": "Fewer means take away: 125 − 40 = **85** beads."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A farm had **300** sheep. The farmer sold **145**. How many sheep are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "155"
+      ],
+      "explanation": "Sold sheep are taken away: 300 − 145 = **155** sheep.",
+      "suffix": "sheep"
+    },
+    {
+      "id": "q16",
+      "type": "order",
+      "skill": "y3.word-problems",
+      "prompt": "Put the steps for solving a word problem in order.",
+      "items": [
+        "Read the problem carefully",
+        "Work out what you need to find",
+        "Choose add or subtract and write the number sentence",
+        "Work it out",
+        "Check that the answer makes sense"
+      ],
+      "explanation": "First read, then find the question, choose add or subtract, work it out, and last check it makes sense."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Sienna has **48** stickers. That is **19 more** than Ahmed has. How many stickers does Ahmed have?",
+      "inputMode": "numeric",
+      "answer": [
+        "29"
+      ],
+      "explanation": "Sienna has more, so Ahmed has fewer: 48 − 19 = **29** stickers.",
+      "suffix": "stickers"
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "\"Ella has **70** cards. That is **25 more** than Kim has. How many cards does Kim have?\" Ben says: \"It says *more*, so I add: 95.\" Who is right?",
+      "choices": [
+        "Ben is wrong: Kim has fewer cards, so 70 − 25 = 45",
+        "Ben is right: Kim has 95 cards",
+        "Kim has 25 cards",
+        "Kim has 70 cards"
+      ],
+      "answer": 0,
+      "explanation": "Ella has 25 more than Kim, so Kim has 25 fewer: 70 − 25 = **45**. Always think about who has more."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "In a netball game, **63** goals were scored altogether. The Possums scored **38**. How many goals did the other team score?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "explanation": "Take the Possums' goals from the total: 63 − 38 = **25** goals.",
+      "suffix": "goals"
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A scooter costs **$85**. Hana has saved **$47**. How much more money does she need?",
+      "inputMode": "numeric",
+      "answer": [
+        "38"
+      ],
+      "explanation": "Find the difference: 85 − 47 = **$38**.",
+      "prefix": "$"
+    },
+    {
+      "id": "q21",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "\"A jar had some lollies. Dev added **24** more, and now there are **61**.\" Choose **all** the number sentences that match the story.",
+      "choices": [
+        "61 − 24 = ☐",
+        "24 + ☐ = 61",
+        "61 + 24 = ☐",
+        "☐ + 24 = 61",
+        "24 − 61 = ☐"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The start number plus 24 makes 61, so ☐ + 24 = 61 and 24 + ☐ = 61. To find it, take away: 61 − 24 = ☐ (it is 37)."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A concert hall has **450** seats. **286** people came to the show. How many seats were empty?",
+      "inputMode": "numeric",
+      "answer": [
+        "164"
+      ],
+      "explanation": "Empty seats = all seats − people: 450 − 286 = **164** seats.",
+      "suffix": "seats"
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which problem has the answer **26**?",
+      "choices": [
+        "There are 40 kids and 16 go home. How many are left?",
+        "Tom has 13 pens. Ali has 2 more than Tom. How many pens does Ali have?",
+        "A plate had 30 biscuits and 3 were eaten. How many are left?",
+        "Ava has 14 shells and finds 12 more. How many does she have now?"
+      ],
+      "answer": 3,
+      "explanation": "14 + 12 = **26**. The others are 40 − 16 = 24, 13 + 2 = 15 and 30 − 3 = 27."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Wei walked **475 m** to the park and then **386 m** to the shop. How far did he walk altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "861"
+      ],
+      "explanation": "Add the two distances: 475 + 386 = **861 m**.",
+      "suffix": "m"
+    }
+  ]
+}

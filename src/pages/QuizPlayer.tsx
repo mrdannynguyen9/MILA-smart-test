@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useReadyData } from '../data/AppData'
-import { sectionOf } from '../content'
+import { content, sectionOf } from '../content'
 import type { AnswerValue, Attempt, QuizTest } from '../types'
 import { QuestionView } from '../components/QuestionView'
 import { RichParagraphs, Svg } from '../components/Rich'
 import { LearnIt } from '../components/LearnIt'
+import { LessonSlides } from '../components/LessonSlides'
 import { isAnswered, isCorrect } from '../logic/grade'
 import { stopSpeaking } from '../logic/speech'
 import { layoutOf } from '../logic/layout'
@@ -25,7 +26,9 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
   const [checking, setChecking] = useState(false)
   const [showMap, setShowMap] = useState(false)
   // "Learn it" card before the first question of a new kind of question.
-  const [showIntro, setShowIntro] = useState(() => !!test.intro && !Object.keys(initial.answers).length && initial.currentIndex === 0)
+  const [showIntro, setShowIntro] = useState(
+    () => !!(test.intro || test.lesson) && !Object.values(initial.answers).some((r) => isAnswered(r.value)) && initial.currentIndex === 0,
+  )
   const section = sectionOf(test.programId, test.section)!
   const idx = Math.min(attempt.currentIndex, test.questions.length - 1)
   const pos = Math.max(0, seq.indexOf(idx))
@@ -121,6 +124,24 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
   const lastFive = leftMs < 5 * 60000
   const showTimer = !timerHidden || lastFive
 
+  if (showIntro && test.lesson)
+    return (
+      <div className="page player" style={{ ['--c' as string]: section.color }}>
+        <header className="player-bar">
+          <button className="small-link" onClick={() => { flushTime(); nav(content.programById[test.programId]?.routine ? '/daily-learning' : '/') }}>
+            ✕ Stop for now
+          </button>
+        </header>
+        <LessonSlides
+          slides={test.lesson}
+          tag={`${section.icon} Today’s skill: ${test.title}`}
+          seed={test.id}
+          doneLabel={Object.values(attempt.answers).some((r) => isAnswered(r.value)) ? 'Back to the questions ▶' : `Start the ${test.questions.length} questions ▶`}
+          onDone={() => { shownAt.current = Date.now(); setShowIntro(false) }}
+        />
+      </div>
+    )
+
   if (showIntro && test.intro)
     return (
       <div className="page player" style={{ ['--c' as string]: section.color }}>
@@ -146,12 +167,12 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
     <div className="page player" style={{ ['--c' as string]: section.color }}>
       <header className="player-bar">
         <span className="bar-left">
-          <button className="small-link" onClick={() => { flushTime(); nav('/') }}>
+          <button className="small-link" onClick={() => { flushTime(); nav(content.programById[test.programId]?.routine ? '/daily-learning' : '/') }}>
             ✕ Stop for now
           </button>
-          {test.intro && (
+          {(test.intro || test.lesson) && (
             <button className="small-link" onClick={() => { flushTime(); setShowIntro(true) }}>
-              💡 How to
+              💡 {test.lesson ? 'Lesson' : 'How to'}
             </button>
           )}
         </span>
