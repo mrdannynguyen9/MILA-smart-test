@@ -8,6 +8,7 @@ import { AttemptDetail } from './AttemptDetail'
 import { ParentSettings } from './ParentSettings'
 import { TestPreview } from './TestPreview'
 import { Setup } from '../Setup'
+import { TryIt } from './TryIt'
 import { parentAlerts } from '../../logic/alerts'
 import { maskEmail } from '../../logic/util'
 
@@ -71,6 +72,7 @@ export function ParentArea() {
         <NavLink to="/parent" end>Overview</NavLink>
         <NavLink to="/parent/skills">Skills</NavLink>
         <NavLink to="/parent/tests">Tests</NavLink>
+        <NavLink to="/parent/try">🧪 Try it</NavLink>
         <NavLink to="/parent/settings">Settings</NavLink>
       </nav>
       <Routes key={child.id}>
@@ -79,6 +81,7 @@ export function ParentArea() {
         <Route path="tests" element={<TestsList />} />
         <Route path="attempt/:attemptId" element={<AttemptDetail />} />
         <Route path="settings" element={<ParentSettings />} />
+        <Route path="try" element={<TryIt />} />
         <Route path="preview/:programId/:testId" element={<TestPreview />} />
         <Route path="add-child" element={<Setup adding onDone={() => nav('/parent')} />} />
       </Routes>

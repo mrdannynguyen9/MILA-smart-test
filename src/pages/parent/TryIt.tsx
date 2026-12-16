@@ -1,0 +1,83 @@
+import { useState } from 'react'
+import { content, sectionOf } from '../../content'
+import { isRealMode } from '../../logic/layout'
+import { useTryout } from '../../tryout'
+import type { Test } from '../../types'
+
+/** Samples, built from the programs themselves so new programs and topics appear automatically. */
+function samplesFor(programId: string) {
+  const p = content.programById[programId]
+  const tests = content.testsByProgram[programId].filter((t) => !t.bonus)
+  const out: { label: string; path: string; test?: Test; note?: string }[] = []
+  for (const s of p.sections) {
+    if (p.topics) {
+      if (content.getLesson(programId, s.id)) out.push({ label: `${s.icon} ${s.name}: lesson`, path: `/learn/${programId}/${s.id}`, note: 'Learn slides' })
+      const set = tests.find((t) => t.section === s.id)
+      if (set) out.push({ label: `${s.icon} ${set.title}`, path: `/do/${programId}/${set.id}`, test: set })
+      continue
+    }
+    const inSection = tests.filter((t) => t.section === s.id && !t.checkpoint)
+    const normal = inSection.find((t) => !isRealMode(t))
+    const real = inSection.find((t) => isRealMode(t))
+    for (const t of [normal, real]) if (t) out.push({ label: `${s.icon} ${t.title}`, path: `/do/${programId}/${t.id}`, test: t })
+  }
+  const cp = tests.find((t) => t.checkpoint)
+  if (cp) out.push({ label: `🏁 ${cp.title}`, path: `/do/${programId}/${cp.id}`, test: cp })
+  return out
+}
+
+const noteFor = (t?: Test) =>
+  !t ? undefined : t.kind === 'writing' ? `Writing on paper · ${t.timeLimitMin} min` : `${t.questions.length} questions · ${t.timeLimitMin} min${isRealMode(t) ? ' · real test mode' : ''}`
+
+/** Parent area tab: try any kind of test exactly as the children get it, without saving anything. */
+export function TryIt() {
+  const { start } = useTryout()
+  return (
+    <div className="parent-body">
+      <section className="panel">
+        <h3>🧪 Try a test yourself</h3>
+        <p className="muted">
+          These open the real test screens, exactly as the children see them, with the same questions, timer, parts, flags
+          and review. Nothing you do here is saved or counted. Use ✕ Exit at the top to come back.
+        </p>
+      </section>
+      {content.programs.map((p) => (
+        <section key={p.id} className="panel">
+          <h3>{p.title}</h3>
+          <div className="try-list">
+            {samplesFor(p.id).map((s) => (
+              <div key={s.path} className="try-row">
+                <span>
+                  <strong>{s.label}</strong>
+                  <small className="muted">{s.note ?? noteFor(s.test)}</small>
+                </span>
+                <button className="mini-btn" onClick={() => start(s.path)}>Try ▶</button>
+              </div>
+            ))}
+          </div>
+          <AnyTest programId={p.id} onTry={start} />
+        </section>
+      ))}
+    </div>
+  )
+}
+
+/** Pick any other test in the program. */
+function AnyTest({ programId, onTry }: { programId: string; onTry: (path: string) => void }) {
+  const tests = content.testsByProgram[programId]
+  const [id, setId] = useState(tests[0]?.id ?? '')
+  if (tests.length < 2) return null
+  return (
+    <div className="try-any">
+      <span className="muted">Or any test:</span>
+      <select value={id} onChange={(e) => setId(e.target.value)}>
+        {tests.map((t) => (
+          <option key={t.id} value={t.id}>
+            {sectionOf(programId, t.section)?.icon} {t.title}
+          </option>
+        ))}
+      </select>
+      <button className="mini-btn" onClick={() => onTry(`/do/${programId}/${id}`)}>Try ▶</button>
+    </div>
+  )
+}

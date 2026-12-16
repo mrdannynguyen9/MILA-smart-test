@@ -8,7 +8,7 @@ export type DeviceRole = 'child' | 'shared' | 'parent'
 /** On a shared iPad: set (in sessionStorage) once a child has said who they are. */
 export const WHO_KEY = 'smarttest.whoPicked'
 
-interface AppDataValue {
+export interface AppDataValue {
   ready: boolean
   store: Store
   children: Child[]
@@ -31,6 +31,8 @@ interface AppDataValue {
 }
 
 const Ctx = createContext<AppDataValue | null>(null)
+/** For the parent tryout sandbox, which provides its own value with the same shape. */
+export const AppDataContext = Ctx
 
 const ROLE_KEY = 'smarttest.deviceRole'
 const CHILD_KEY = 'smarttest.childId'

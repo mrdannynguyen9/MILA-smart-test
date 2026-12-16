@@ -12,4 +12,6 @@ Rules for working here:
 - Never rename or delete a test/question id that may have results; don't rewrite used questions.
 - Commit with the repo-local git identity already set in `.git/config` (never the global one).
 - Deploy: push `main` (Vercel builds) and `npm run deploy` (Firebase Hosting, project `smarttest-naplan`).
+- The parent **🧪 Try it** tab must keep running the real test screens: when adding a new kind of test,
+  screen or program, make sure it can be tried there (`src/tryout.tsx`, `src/pages/parent/TryIt.tsx`).
 - Don't put personal details (children's names, dates of birth, emails) in the repo.

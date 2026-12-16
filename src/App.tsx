@@ -9,6 +9,7 @@ import { AllTests } from './pages/AllTests'
 import { ParentArea } from './pages/parent/ParentArea'
 import { WhoIsIt } from './pages/WhoIsIt'
 import { LessonView, PracticeHome, PracticeTopic } from './pages/Practice'
+import { TryoutHost } from './tryout'
 
 export default function App() {
   const { ready, child, children, settings, deviceRole } = useAppData()
@@ -19,6 +20,7 @@ export default function App() {
   if (!ready) return <div className="splash">Loading…</div>
   if (!child || !settings) return <Setup />
   return (
+    <TryoutHost>
     <BrowserRouter>
       {deviceRole === 'shared' && children.length > 1 && <AskAgainAfterBreak />}
       <Routes>
@@ -35,6 +37,7 @@ export default function App() {
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
+    </TryoutHost>
   )
 }
 

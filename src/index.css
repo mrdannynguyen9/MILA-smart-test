@@ -456,3 +456,11 @@ button.cal-day:disabled { color: inherit; }
 .check-cell.open { border-color: #f59e0b; background: #fffbeb; }
 .check-cell strong { font-size: 1.1rem; }
 .check-warning { margin: 12px 0 16px; padding: 12px 16px; border-radius: 12px; background: #eef4ff; color: #1e3a8a; font-weight: 600; }
+
+/* Parent tryout */
+.tryout-banner { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #fef3c7; color: #78350f; border-bottom: 2px solid #f59e0b; font-size: 0.95rem; }
+.try-list { display: grid; gap: 8px; }
+.try-row { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); }
+.try-row > span { flex: 1; display: grid; gap: 2px; }
+.try-any { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.try-any select { max-width: 100%; padding: 6px 8px; border-radius: 10px; border: 2px solid var(--line); font: inherit; }

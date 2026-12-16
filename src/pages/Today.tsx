@@ -126,7 +126,7 @@ function ProgramCard({ programId, state, showTitle }: { programId: string; state
         <h1>All done for today!</h1>
         {dateLine}
         <p className="blurb">
-          {state.doneTest.kind === 'quiz' ? `You got ${a.score} out of ${a.maxScore}. ` : waiting ? 'Your writing is being marked. ' : 'Your writing has been marked! '}
+          {state.doneTest.kind === 'quiz' ? `You got ${a.score} out of ${a.maxScore} (${Math.round((100 * (a.score ?? 0)) / (a.maxScore || 1))}%). ` : waiting ? 'Your writing is being marked. ' : 'Your writing has been marked! '}
           See you tomorrow.
         </p>
         <Link className="big-btn" to={`/review/${a.id}`}>

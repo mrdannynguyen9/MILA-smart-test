@@ -103,7 +103,8 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 
 ### Parent area
 Overview (plan, countdown to the real test, checkpoints, weak skills, calendar, charts, report download),
-Skills, Tests (preview any test, allow retakes, results), Settings (child, DOB, programs + start
+Skills, Tests (filter, collapsible programs, preview, allow retakes, results), 🧪 Try it (take any test as a child
+would, nothing saved), Settings (child, DOB, programs + start
 dates, device, PIN, backup, countdown toggle).
 
 ## 5. Content rules (summary; full detail in content-guide.md)
@@ -159,6 +160,12 @@ dates, device, PIN, backup, countdown toggle).
   "check your answers" screen after each part (answered / not answered / flagged), earlier parts locked, 🚩 flags,
   timer forced on in the last 5 minutes (all tests). Skipped true adaptive branching. Next: new question styles
   (drop-down, tap-on-picture, drag and drop). Parent should try the official public demonstration site (Year 3).
+
+- **2026-12-16** Parent **🧪 Try it** tab: parents can take any kind of test exactly as the children see it
+  (same components and content, a pretend child, attempts kept in memory only, nothing saved). Samples are built
+  from the programs (one per section, normal + real test mode, checkpoint, topic lesson + set) plus "any test".
+  Rule: Try it must always run the real screens; when a new kind of test or screen is added, check it appears there
+  (`src/tryout.tsx`, `src/pages/parent/TryIt.tsx`). Today's "All done" card now shows the score as a percentage too.
 
 ## 7. Open items / next steps
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
