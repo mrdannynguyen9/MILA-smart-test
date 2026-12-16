@@ -443,3 +443,16 @@ button.cal-day:disabled { color: inherit; }
 .tests-group > summary::before { content: '▾'; font-size: 1.2rem; color: var(--ink-2); transition: transform 0.15s; }
 .tests-group:not([open]) > summary::before { transform: rotate(-90deg); }
 .tests-group[open] > summary { margin-bottom: 12px; }
+
+/* Real test mode: parts, flags, check screen */
+.part-label { font-weight: 700; color: var(--c); margin: 2px 0 8px; }
+.flag-btn.on { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
+.q-map button.locked { opacity: 0.35; }
+.q-map button { position: relative; }
+.map-flag { position: absolute; top: -8px; right: -6px; font-size: 0.75rem; }
+.check-screen { max-width: 760px; }
+.check-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 10px; margin: 16px 0; }
+.check-cell { display: grid; justify-items: center; gap: 2px; padding: 10px 0; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); }
+.check-cell.open { border-color: #f59e0b; background: #fffbeb; }
+.check-cell strong { font-size: 1.1rem; }
+.check-warning { margin: 12px 0 16px; padding: 12px 16px; border-radius: 12px; background: #eef4ff; color: #1e3a8a; font-weight: 600; }

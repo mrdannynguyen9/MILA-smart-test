@@ -232,3 +232,11 @@ Learning finishes by the end of Year 6 (stages y3–y6, maths ahead of school in
 decimals, percentages, ratios, negative numbers, simple algebra). Year 7: a timed exam section
 daily, a full practice exam monthly (the checkpoints), extra work on weak skills. Year 8 to
 June: practice exams only, about one a week.
+
+## Real test mode (full tests)
+
+`"realMode": true` on a test (or on the program for all its tests) makes it behave like online
+NAPLAN: 3 parts with a "check your answers" screen after each, earlier parts locked, 🚩 flags.
+Parts are made automatically: Spelling & Grammar → dictated `spell` questions, then other
+`conv.spelling` questions (proofreading), then grammar and punctuation; other sections split into
+even thirds, keeping each reading passage's questions together. Use it for every full test.

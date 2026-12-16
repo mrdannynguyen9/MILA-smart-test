@@ -55,6 +55,8 @@ export interface Program {
   onDemand?: boolean
   /** Don't show "Tomorrow: <subject>" on the Today card once today's test is done. */
   hideTomorrow?: boolean
+  /** Every quiz in this program runs in real test mode (see TestBase.realMode). */
+  realMode?: boolean
   /**
    * Practice by topic: each section is a topic tile with a lesson (lessons/<sectionId>.json) and
    * practice sets (tests with that section) that can be redone any number of times.
@@ -168,6 +170,11 @@ interface TestBase {
   /** Stage id (multi-year programs). */
   stage?: string
   /**
+   * Real test mode (like online NAPLAN): 3 parts, a "check your answers" screen between parts,
+   * earlier parts locked once you move on, flags. Spelling & Grammar runs spelling → proofreading → grammar.
+   */
+  realMode?: boolean
+  /**
    * A mixed, timed test that checks progress (e.g. monthly). Not part of the daily sequence:
    * offered instead of the daily session when due (see Program.checkpointEveryDays).
    */
@@ -255,7 +262,12 @@ export interface Attempt {
   isRetake?: boolean
   // quiz
   answers: Record<string, AnswerRecord>
+  /** Index into test.questions of the question on screen. */
   currentIndex: number
+  /** Real test mode: question ids flagged to come back to. */
+  flags?: string[]
+  /** Real test mode: the part the child is on (earlier parts are locked). */
+  part?: number
   score?: number
   maxScore?: number
   // writing (currentIndex is the step: 0 read prompt, 1 writing, 2 hand in)

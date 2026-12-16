@@ -6,6 +6,7 @@ import { Rich, RichParagraphs } from './Rich'
 import { correctAnswerText, givenAnswerText, isAnswered } from '../logic/grade'
 import { fmtDuration, pct } from '../logic/util'
 import { useAppData } from '../data/AppData'
+import { shownOrder } from '../logic/layout'
 
 export function stars(score: number, max: number) {
   const p = pct(score, max)
@@ -29,14 +30,16 @@ export function QuizResults({ test, attempt, parent }: { test: QuizTest; attempt
   const { child } = useAppData()
   const [filter, setFilter] = useState<Filter>('all')
   const rec = (id: string) => attempt.answers[id]
-  const wrongQs = test.questions.filter((q) => !rec(q.id)?.correct)
+  // Same order (and numbers) as the child saw them; real test mode puts spelling first.
+  const ordered = shownOrder(test)
+  const wrongQs = ordered.filter((q) => !rec(q.id)?.correct)
   const skipped = test.questions.filter((q) => !isAnswered(rec(q.id)?.value ?? null)).length
   const score = attempt.score ?? 0
   const max = attempt.maxScore ?? test.questions.length
   const s = stars(score, max)
   const timeMs = Object.values(attempt.answers).reduce((a, r) => a + r.timeMs, 0)
   const underTime = timeMs <= test.timeLimitMin * 60000
-  const list = filter === 'all' ? test.questions : filter === 'wrong' ? wrongQs : test.questions.filter((q) => rec(q.id)?.correct)
+  const list = filter === 'all' ? ordered : filter === 'wrong' ? wrongQs : ordered.filter((q) => rec(q.id)?.correct)
   const who = parent ? `${child?.name ?? 'Their'}'s answer` : 'Your answer'
 
   // Score per skill in this test.
@@ -117,7 +120,7 @@ export function QuizResults({ test, attempt, parent }: { test: QuizTest; attempt
       {list.map((q) => {
         const r = rec(q.id)
         const ok = !!r?.correct
-        const n = test.questions.indexOf(q) + 1
+        const n = ordered.indexOf(q) + 1
         const passage = q.passageId ? test.passages?.find((p) => p.id === q.passageId) : undefined
         const quick = parent && r && !ok && r.timeMs < 6000
         return (

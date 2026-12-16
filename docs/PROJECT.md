@@ -151,11 +151,21 @@ dates, device, PIN, backup, countdown toggle).
 
 - **2026-12-16** Parent Tests tab: each program is a collapsible section (open by default) and a filter All / Finished / Not finished.
 
+- **2026-12-16** Checked official NAPLAN info (nap.edu.au): 2027 window **10–22 March** (Year 3 writing day 1,
+  on paper; narrative or persuasive revealed on the day); reading/conventions/numeracy online, adaptive in 3 stages;
+  conventions = dictated spelling → proofreading → grammar, spelling locks; flags + review summary; timer always shown
+  in the last 5 min; no calculator in Year 3. Built **real test mode** (`realMode`) for all full tests
+  (naplan-y3-full and the Full Practice Tests in naplan-y3): 3 parts (spelling first in Spelling & Grammar), a
+  "check your answers" screen after each part (answered / not answered / flagged), earlier parts locked, 🚩 flags,
+  timer forced on in the last 5 minutes (all tests). Skipped true adaptive branching. Next: new question styles
+  (drop-down, tap-on-picture, drag and drop). Parent should try the official public demonstration site (Year 3).
+
 ## 7. Open items / next steps
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
   run out (parent banner warns). Write more practice exams (e02…) over time.
 - Programs still to create when due (banner reminds): NAPLAN Year 5 (March 2029 for the elder child).
-- Update the Year 3 NAPLAN date in `naplan-y3*/program.json` and `test-calendar.json` when published.
+- Year 3 NAPLAN 2027 confirmed 10–22 March (target date 10 March is right).
+- New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
 

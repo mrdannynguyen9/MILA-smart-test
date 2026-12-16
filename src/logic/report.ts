@@ -3,6 +3,7 @@ import { content, dayLabel } from '../content'
 import { correctAnswerText, givenAnswerText } from './grade'
 import { dayKey, fmtDuration } from './util'
 import { yearLevelOn, yearName } from './plan'
+import { shownOrder } from './layout'
 
 /**
  * Plain-text (Markdown) reports of a child's results, made to be sent to Claude for analysis:
@@ -46,7 +47,7 @@ export function attemptSection(a: Attempt, skillNames: Record<string, string>): 
       '| # | Skill | Question | Answer given | Right answer | ✓ | Time |',
       '|---|---|---|---|---|---|---|',
     )
-    test.questions.forEach((q, i) => {
+    shownOrder(test).forEach((q, i) => {
       const r = a.answers[q.id]
       const quick = r && !r.correct && r.timeMs < 6000 ? ' (quick guess?)' : ''
       out.push(
