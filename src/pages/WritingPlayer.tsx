@@ -9,7 +9,7 @@ const STEPS = ['Read', 'Write', 'Hand in']
 
 export function WritingPlayer({ test, initial }: { test: WritingTest; initial: Attempt }) {
   const nav = useNavigate()
-  const { saveAttempt, settings } = useReadyData()
+  const { saveAttempt } = useReadyData()
   const [attempt, setAttempt] = useState(initial)
   const section = sectionOf(test.programId, test.section)!
   const step = attempt.currentIndex
@@ -82,11 +82,9 @@ export function WritingPlayer({ test, initial }: { test: WritingTest; initial: A
       {step === 1 && (
         <main className="single writing-step center">
           <p className="muted">Write on your paper now.</p>
-          {settings.timerOn && (
-            <div className={`big-timer ${leftMs < 0 ? 'over' : leftMs < 5 * 60000 ? 'low' : ''}`}>
-              {leftMs < 0 ? "Time's up!" : `${Math.floor(leftMs / 60000)}:${String(Math.floor((leftMs % 60000) / 1000)).padStart(2, '0')}`}
-            </div>
-          )}
+          <div className={`big-timer ${leftMs < 0 ? 'over' : leftMs < 5 * 60000 ? 'low' : ''}`}>
+            {leftMs < 0 ? "Time's up!" : `${Math.floor(leftMs / 60000)}:${String(Math.floor((leftMs % 60000) / 1000)).padStart(2, '0')}`}
+          </div>
           {leftMs > 0 && leftMs < 5 * 60000 && <p className="blurb">5 minutes left: time to finish your ending and check your work!</p>}
           <details className="info-box">
             <summary>Show the writing task again</summary>

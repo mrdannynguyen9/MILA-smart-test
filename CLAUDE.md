@@ -6,6 +6,8 @@ Daily test-practice web app (NAPLAN, Selective Entry) for a family's children, o
 and open items. Content rules and formats are in `docs/content-guide.md`.
 
 Rules for working here:
+- Everything follows the real test (NAPLAN / selective): inputs, timer, layout and rules, in practice too.
+  Check official info (nap.edu.au) before inventing a different interaction.
 - Keep `docs/PROJECT.md` up to date: add a dated line to its decision log for every decision or feature.
 - Content: write new material from scratch, use helper writers plus independent reviewers, and
   `npm run check-content` must pass (no errors, no warnings for new files). Run `npm run catalogue` first.

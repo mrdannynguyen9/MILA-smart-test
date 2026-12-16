@@ -78,7 +78,7 @@ function TopicTile({ program, topic, attempts, seen }: { program: Program; topic
 /** /practice/:programId/:topicId — Learn + the practice sets. */
 export function PracticeTopic() {
   const { programId = '', topicId = '' } = useParams()
-  const { child, attempts, settings } = useReadyData()
+  const { child, attempts } = useReadyData()
   const nav = useNavigate()
   const program = content.programById[programId]
   const topic = program?.sections.find((s) => s.id === topicId)
@@ -125,7 +125,7 @@ export function PracticeTopic() {
           )
         })}
       </div>
-      {settings.timerOn && <p className="muted">There's a timer, but take your time: practice is for learning.</p>}
+      <p className="muted">There's a timer, like in the real test, but take your time: practice is for learning.</p>
     </div>
   )
 }

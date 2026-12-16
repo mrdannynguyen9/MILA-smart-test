@@ -19,7 +19,8 @@ session a day, with a parent area for progress, marking and settings.
 - **Goal:** daily practice toward real tests: Year 3 NAPLAN (March 2027) first, then the
   Victorian Selective Entry High School exam (June of Year 8), and more tests over the years
   (NAPLAN Years 5/7/9, scholarships…). It is a long-term **test-practice platform**.
-- **Principle:** open the app → today's task is obvious → start. No hunting around.
+- **Principles:** open the app → today's task is obvious → start, no hunting around. **Everything follows the real
+  test** (inputs, timer, layout, rules), in practice as well as full tests.
 
 ## 2. Where things live
 
@@ -175,6 +176,10 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-16** Money answers follow the real test everywhere (decision: practice too): one box with "$"
   beside it and a decimal keypad, placeholder "e.g. 3.50". The two-box dollars/cents input was removed.
   Writing money correctly is taught in the Money practice lesson instead.
+
+- **2026-12-16** Principle (parent): **everything follows the real test**, in practice too. Timer: shown from the
+  start in every quiz, the child can tap to hide it, and it always shows in the last 5 minutes (as NAPLAN); the parent
+  "Show the timer" setting was removed. Writing (paper) keeps its on-screen countdown.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).

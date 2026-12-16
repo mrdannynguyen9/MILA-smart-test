@@ -12,7 +12,9 @@ import { layoutOf } from '../logic/layout'
 
 export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt }) {
   const nav = useNavigate()
-  const { saveAttempt, settings } = useReadyData()
+  const { saveAttempt } = useReadyData()
+  // Like NAPLAN: the timer shows from the start; the child may hide it, but it comes back for the last 5 minutes.
+  const [timerHidden, setTimerHidden] = useState(false)
   const layout = useMemo(() => layoutOf(test), [test])
   const { seq, parts, real } = layout
   // Real test mode starts on the first question of part 1.
@@ -116,7 +118,8 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
   const lastOfPart = pos === part.end - 1
   const lastOfTest = pos === seq.length - 1
   // Like the real test: the timer always shows in the last 5 minutes, even when turned off.
-  const showTimer = settings.timerOn || leftMs < 5 * 60000
+  const lastFive = leftMs < 5 * 60000
+  const showTimer = !timerHidden || lastFive
 
   if (showIntro && test.intro)
     return (
@@ -156,11 +159,16 @@ export function QuizPlayer({ test, initial }: { test: QuizTest; initial: Attempt
           Question {pos + 1} of {seq.length} ▾
         </button>
         {showTimer ? (
-          <span className={`timer ${leftMs < 0 ? 'over' : leftMs < 5 * 60000 ? 'low' : ''}`}>
+          <button
+            className={`timer ${leftMs < 0 ? 'over' : lastFive ? 'low' : ''}`}
+            onClick={() => !lastFive && setTimerHidden(true)}
+            title={lastFive ? 'The timer stays on for the last 5 minutes' : 'Hide the timer'}
+          >
             {leftMs < 0 ? "Time's up!" : `⏱ ${Math.floor(leftMs / 60000)}:${String(Math.floor((leftMs % 60000) / 1000)).padStart(2, '0')}`}
-          </span>
+            {!lastFive && <span className="timer-hide"> ✕</span>}
+          </button>
         ) : (
-          <span />
+          <button className="small-link" onClick={() => setTimerHidden(false)}>⏱ Show timer</button>
         )}
       </header>
       <div className="progress">
