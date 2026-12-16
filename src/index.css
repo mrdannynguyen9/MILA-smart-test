@@ -427,13 +427,6 @@ button.cal-day:disabled { color: inherit; }
 .report-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; font-size: 0.95rem; } .report-bar select { padding: 6px 8px; border-radius: 10px; border: 2px solid var(--line); font: inherit; }
 .attempt-actions { margin: 4px 0 20px; }
 
-/* Money answers: $ [dollars] . [cents] */
-.money-input { display: flex; align-items: flex-start; gap: 8px; margin-top: 14px; }
-.money-input label { display: grid; justify-items: center; gap: 4px; }
-.money-input small { color: var(--ink-2); font-weight: 600; }
-.money-input .affix, .money-dot { font-size: 1.8rem; font-weight: 800; line-height: 64px; }
-.money-dollars { width: 120px; text-align: right; }
-.money-cents { width: 80px; text-align: left; }
 
 /* Parent Tests tab: filter + collapsible program sections */
 .tests-filter { margin: 0 0 14px; }

@@ -91,7 +91,8 @@ Commands: `npm run dev` (cloud) · `npm run dev:local` (no sign-in, data on devi
 
 ### Tests and results
 - Question types: mc, multi, input, tapword, order, spell (read aloud), with SVG pictures.
-  Money answers (input with prefix "$") show two boxes: $ [dollars] . [cents].
+  Money answers (input with prefix "$"): ONE box "$ [ e.g. 3.50 ]" everywhere, like the real NAPLAN
+  (the child types the decimal point).
 - Timer counts only while the question is on screen; leaving or a flat battery doesn't lose time
   or progress; "Stop for now" saves. No pause button (decision: follow real test conditions).
 - Review shows every question with answer, right answer, a short "why", time, skill.
@@ -146,8 +147,7 @@ dates, device, PIN, backup, countdown toggle).
 
 - **2026-12-16** First real result analysed (Numeracy Full Test 1, 22/32): he writes money as separate
   dollars and cents ("$3. 50c", "$4 100c") and doesn't regroup 100c ↔ $1; also ordering with zeros,
-  borrowing across 0, measuring not from 0, growing patterns. Built: money answers now use two boxes
-  **$ [dollars] . [cents]** (any `input` question with prefix "$"); new practice topics Taking Away
+  borrowing across 0, measuring not from 0, growing patterns. Built: new practice topics Taking Away
   with Borrowing, Measuring with a Ruler, Growing Patterns.
 
 - **2026-12-16** Parent Tests tab: each program is a collapsible section (open by default) and a filter All / Finished / Not finished.
@@ -171,6 +171,10 @@ dates, device, PIN, backup, countdown toggle).
   `ongoing` and gets batches of 20: **batch 2 = days 21–40** written and reviewed (Numeracy/Reading/
   Spelling & Grammar Full Tests 6–10 + 5 writing tasks). About 63 more were needed to reach 10 March at one a day:
   next batches are days 41–60 and 61–80 (banner warns ~3 weeks ahead).
+
+- **2026-12-16** Money answers follow the real test everywhere (decision: practice too): one box with "$"
+  beside it and a decimal keypad, placeholder "e.g. 3.50". The two-box dollars/cents input was removed.
+  Writing money correctly is taught in the Money practice lesson instead.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
