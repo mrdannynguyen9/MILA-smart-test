@@ -26,7 +26,12 @@ const app = initializeApp({
 })
 const auth = getAuth(app)
 setPersistence(auth, browserLocalPersistence)
-getRedirectResult(auth).catch(() => {})
+getRedirectResult(auth)
+  .then((r) => {
+    // Coming back from "Forgot PIN?" (password checked by Google through a redirect).
+    if (r && sessionStorage.getItem('smarttest.pinReset')) sessionStorage.setItem('smarttest.pinResetOk', String(Date.now()))
+  })
+  .catch(() => {})
 
 /** Signs the family in with Google, then provides the cloud store to the app. */
 export function CloudRoot({ children }: { children: ReactNode }) {

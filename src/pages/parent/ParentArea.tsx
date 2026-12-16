@@ -90,8 +90,12 @@ export function ParentArea() {
 }
 
 function PinGate({ pin, onOk }: { pin: string; onOk: () => void }) {
+  const { store, family, saveFamily } = useReadyData()
   const [v, setV] = useState('')
   const [bad, setBad] = useState(false)
+  // "Forgot PIN?": after Google confirms the family account's password, choose a new PIN.
+  const [resetting, setResetting] = useState(() => !!store.recentlyConfirmed?.())
+  const [msg, setMsg] = useState('')
   const typed = useRef('')
   const press = (d: string) => {
     const next = (typed.current + d).slice(0, 4)
@@ -103,6 +107,37 @@ function PinGate({ pin, onOk }: { pin: string; onOk: () => void }) {
       else setBad(true)
     }
   }
+  async function forgot() {
+    setMsg('')
+    if (!store.reauthenticate) {
+      // Device-only mode (no account to check against).
+      if (confirm('Reset the parent PIN on this device?')) setResetting(true)
+      return
+    }
+    try {
+      if ((await store.reauthenticate()) === 'ok') setResetting(true)
+    } catch (e) {
+      const code = (e as { code?: string }).code ?? ''
+      setMsg(
+        code === 'auth/user-mismatch'
+          ? 'That was a different Google account. Use the family account this app is signed in with.'
+          : code.includes('popup-closed') || code.includes('cancelled')
+            ? ''
+            : 'That didn’t work. Please try again.',
+      )
+    }
+  }
+  if (resetting)
+    return (
+      <NewPin
+        onSave={async (p) => {
+          await saveFamily({ ...family, parentPin: p })
+          sessionStorage.removeItem('smarttest.pinReset')
+          sessionStorage.removeItem('smarttest.pinResetOk')
+          onOk()
+        }}
+      />
+    )
   return (
     <div className="page pin-gate">
       <h1>👤 Parent area</h1>
@@ -119,7 +154,31 @@ function PinGate({ pin, onOk }: { pin: string; onOk: () => void }) {
           ),
         )}
       </div>
+      <button className="small-link" onClick={forgot}>Forgot PIN?</button>
+      {msg && <p className="error">{msg}</p>}
       <Link to="/" className="small-link">◀ Back</Link>
+    </div>
+  )
+}
+
+function NewPin({ onSave }: { onSave: (pin: string) => void }) {
+  const [a, setA] = useState('')
+  const [b, setB] = useState('')
+  const ok = /^\d{4}$/.test(a) && a === b
+  return (
+    <div className="page pin-gate">
+      <h1>🔐 Choose a new PIN</h1>
+      <p className="muted">Your Google account was confirmed. Pick a new 4-number parent PIN.</p>
+      <label className="field">
+        <span>New PIN</span>
+        <input inputMode="numeric" maxLength={4} type="password" value={a} onChange={(e) => setA(e.target.value.replace(/\D/g, ''))} />
+      </label>
+      <label className="field">
+        <span>Type it again</span>
+        <input inputMode="numeric" maxLength={4} type="password" value={b} onChange={(e) => setB(e.target.value.replace(/\D/g, ''))} />
+        {b.length === 4 && a !== b && <em className="error">The PINs don't match.</em>}
+      </label>
+      <button className="big-btn primary" disabled={!ok} onClick={() => onSave(a)}>Save new PIN</button>
     </div>
   )
 }

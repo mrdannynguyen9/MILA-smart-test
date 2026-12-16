@@ -1,6 +1,6 @@
 import type { FirebaseApp } from 'firebase/app'
 import type { Auth } from 'firebase/auth'
-import { signOut } from 'firebase/auth'
+import { GoogleAuthProvider, reauthenticateWithPopup, reauthenticateWithRedirect, signOut } from 'firebase/auth'
 import {
   collection,
   deleteDoc,
@@ -116,6 +116,30 @@ export class FirebaseStore implements Store {
   async deleteAttempt(a: Attempt) {
     this.write(deleteDoc(doc(this.db, this.base, 'attempts', a.id)))
   }
+  /** "Forgot PIN?": Google asks for the account password again (prompt=login), so a child can't reset it. */
+  async reauthenticate(): Promise<'ok' | 'redirect'> {
+    const user = this.auth.currentUser!
+    const provider = new GoogleAuthProvider()
+    provider.setCustomParameters({ prompt: 'login', ...(user.email ? { login_hint: user.email } : {}) })
+    try {
+      await reauthenticateWithPopup(user, provider)
+      return 'ok'
+    } catch (e) {
+      const code = (e as { code?: string }).code ?? ''
+      if (code === 'auth/popup-blocked' || code === 'auth/operation-not-supported-in-this-environment') {
+        sessionStorage.setItem('smarttest.pinReset', String(Date.now()))
+        await reauthenticateWithRedirect(user, provider)
+        return 'redirect'
+      }
+      throw e
+    }
+  }
+  recentlyConfirmed() {
+    // Set by CloudRoot when Google hands back a successful password check after the redirect.
+    const ok = Number(sessionStorage.getItem('smarttest.pinResetOk') ?? 0)
+    return !!ok && Date.now() - ok < 10 * 60000
+  }
+
   async signOut() {
     await signOut(this.auth)
     location.reload()

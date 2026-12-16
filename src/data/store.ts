@@ -16,6 +16,13 @@ export interface Store {
   /** Who is signed in (cloud only). */
   readonly account?: { email: string | null }
   signOut?(): Promise<void>
+  /**
+   * Asks for the family Google account's password again (used by "Forgot PIN?").
+   * 'ok' = confirmed now; 'redirect' = the page will reload through Google, then `recentlyConfirmed()`.
+   */
+  reauthenticate?(): Promise<'ok' | 'redirect'>
+  /** True for a few minutes after a password check that went through a redirect. */
+  recentlyConfirmed?(): boolean
   /** `family` may still hold child prefs saved by older versions (used to migrate). */
   load(): Promise<StoreData>
   /** Live updates (cloud only): calls back now and whenever any device changes something. Returns unsubscribe. */

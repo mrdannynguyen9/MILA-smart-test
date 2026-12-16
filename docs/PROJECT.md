@@ -183,6 +183,8 @@ dates, device, PIN, backup, countdown toggle).
 
 - **2026-12-16** Settings: "Starts on" only shows for programs that start in the future (e.g. Selective); others show a small "Start later…" link.
 
+- **2026-12-16** "Forgot PIN?" on the PIN screen: Google asks for the family account's password again (prompt=login, popup or redirect), then the parent sets a new PIN. Tip: set the parent's phone as "Parent's device" so there is always a way in.
+
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
 - Write the next blocks of `vic-selective` (from s041, stage y3) and checkpoint c02 before they
