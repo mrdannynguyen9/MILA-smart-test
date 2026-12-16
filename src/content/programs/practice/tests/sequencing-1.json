@@ -1,0 +1,198 @@
+{
+  "id": "sequencing-1",
+  "programId": "practice",
+  "order": 16,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 1",
+  "blurb": "Three short texts. Find each event in the text, and look for time words like first, next and finally.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Biscuit's Bath",
+      "kind": "Story",
+      "body": "On Saturday morning, Priya decided to give her puppy, Biscuit, a bath.\n\nFirst, she filled the old tub with warm water. Next, she lifted Biscuit into the tub. Biscuit wriggled and splashed water all over Priya's shirt! Then Priya rubbed dog shampoo into his fur until he was covered in bubbles. After that, she rinsed him with the hose.\n\nBiscuit shook himself hard, and Priya got wet all over again. Finally, she wrapped him in a big fluffy towel.\n\n\"Now we both need a bath,\" Priya laughed."
+    },
+    {
+      "id": "p2",
+      "title": "Grow a Bean in a Jar",
+      "kind": "Instructions",
+      "body": "You will need: a glass jar, a paper towel, some water and a dried bean.\n\nFirst, fold the paper towel and push it into the jar so it lines the inside. Next, pour in a little water to make the paper towel damp. Then slide the bean down between the glass and the paper towel. After that, put the jar in a warm, bright place.\n\nCheck your jar every day. Add a few drops of water if the paper towel dries out. In about a week, you should see a root growing down and a shoot growing up!"
+    },
+    {
+      "id": "p3",
+      "title": "Our Sports Day",
+      "kind": "Recount",
+      "body": "Last Friday was our school sports day. In the morning, we walked to the oval with our teachers.\n\nFirst, we ran the sprint races. I came third! Next, we did the sack race, and I fell over twice. At lunchtime, we ate our sandwiches under the big gum trees.\n\nIn the afternoon, we had the tug-of-war. My team, the Blue team, won! At the end of the day, the principal gave out the ribbons. I was tired but happy when I got home.\n\nBy Hamid"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Priya filled the tub with warm water.",
+        "Priya lifted Biscuit into the tub.",
+        "Priya wrapped Biscuit in a towel."
+      ],
+      "explanation": "\"**First**, she filled the old tub.\" \"**Next**, she lifted Biscuit into the tub.\" \"**Finally**, she wrapped him in a big fluffy towel.\" The time words show the order."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p1",
+      "prompt": "Which word tells you that wrapping Biscuit in the towel happened **last**?",
+      "choices": [
+        "Next",
+        "Then",
+        "After that",
+        "Finally"
+      ],
+      "answer": 3,
+      "explanation": "\"**Finally**, she wrapped him in a big fluffy towel.\" **Finally** means at the end. Next, then and after that are used for the middle steps."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Biscuit splashed water on Priya's shirt.",
+        "Priya rubbed shampoo into Biscuit's fur.",
+        "Biscuit shook himself hard."
+      ],
+      "explanation": "Find each one in the text. Biscuit **splashed** Priya as soon as he was in the tub. \"**Then**\" Priya rubbed in the shampoo. Biscuit **shook** himself after she rinsed him with the hose."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What did Priya do just **after** she rubbed in the shampoo?",
+      "choices": [
+        "She lifted Biscuit into the tub.",
+        "She rinsed him with the hose.",
+        "She wrapped him in a towel.",
+        "She filled the tub with water."
+      ],
+      "answer": 1,
+      "explanation": "The next sentence after the shampoo is \"**After that**, she rinsed him with the hose.\" Filling the tub and lifting Biscuit in came before. The towel came later."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Priya rinsed Biscuit with the hose.",
+        "Biscuit shook himself hard.",
+        "Priya said they both needed a bath."
+      ],
+      "explanation": "The text tells it in order: Priya **rinsed** him, then Biscuit **shook** himself and Priya got wet. At the very end, after the towel, Priya laughed, \"**Now we both need a bath**.\""
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Push a paper towel into the jar.",
+        "Pour in a little water.",
+        "Slide the bean down beside the glass."
+      ],
+      "explanation": "The time words give the order: \"**First**, fold the paper towel and push it into the jar.\" \"**Next**, pour in a little water.\" \"**Then** slide the bean down between the glass and the paper towel.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What should you do just **before** you put the jar in a warm, bright place?",
+      "choices": [
+        "Pour in a little water.",
+        "Fold the paper towel.",
+        "Slide the bean down between the glass and the paper towel.",
+        "Check the jar every day."
+      ],
+      "answer": 2,
+      "explanation": "\"**Then** slide the bean down… **After that**, put the jar in a warm, bright place.\" The bean goes in just before. The paper towel and water came earlier, and checking comes later."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Pour in a little water.",
+        "Put the jar in a warm, bright place.",
+        "Look for a root and a shoot."
+      ],
+      "explanation": "Water goes in at the start (\"**Next**\"). The jar goes somewhere warm \"**After that**\". The root and shoot only grow \"**In about a week**\", so that is last."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The children ran the sprint races.",
+        "The children ate sandwiches under the gum trees.",
+        "The principal gave out the ribbons."
+      ],
+      "explanation": "Sprints were \"**First**\", lunch was \"**At lunchtime**\", and the ribbons were \"**At the end of the day**\"."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p3",
+      "prompt": "Which words tell you **when** the tug-of-war happened?",
+      "choices": [
+        "In the afternoon",
+        "At lunchtime",
+        "Last Friday",
+        "First"
+      ],
+      "answer": 0,
+      "explanation": "The text says \"**In the afternoon**, we had the tug-of-war.\" \"Last Friday\" is the whole sports day, not just the tug-of-war."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Hamid came third in a sprint race.",
+        "Hamid fell over in the sack race.",
+        "The Blue team won the tug-of-war."
+      ],
+      "explanation": "Winning the tug-of-war is the most exciting part, but it was **not** first. The sprints were \"**First**\", the sack race was \"**Next**\", and the tug-of-war was \"**In the afternoon**\"."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "What happened just **before** the children ate lunch?",
+      "choices": [
+        "The sprint races",
+        "The tug-of-war",
+        "The sack race",
+        "The ribbons"
+      ],
+      "answer": 2,
+      "explanation": "The order in the morning was: sprints, then \"**Next**, we did the sack race\", then lunch. So the **sack race** was just before lunch. The tug-of-war and ribbons were in the afternoon."
+    }
+  ]
+}

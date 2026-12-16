@@ -97,7 +97,8 @@ export function givenAnswerText(q: Question, v: AnswerValue): string {
     case 'order':
       return (v as number[]).map((i, n) => `${n + 1}. ${q.items[i]}`).join('\n')
     case 'input':
-      return `${q.prefix ?? ''}${v}${q.suffix ? ' ' + q.suffix : ''}`
+      // A child may type the "$" too: don't show it twice ("$$5").
+      return `${q.prefix && !String(v).trim().startsWith(q.prefix) ? q.prefix : ''}${String(v).trim()}${q.suffix ? ' ' + q.suffix : ''}`
     case 'spell':
       return String(v)
   }

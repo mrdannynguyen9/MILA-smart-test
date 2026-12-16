@@ -1,0 +1,205 @@
+{
+  "id": "sequencing-2",
+  "programId": "practice",
+  "order": 17,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 2",
+  "blurb": "Four events to put in order each time. Watch out for \"before\" and \"after\", and use the step numbers in the instructions.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Pelican on the Jetty",
+      "kind": "Story",
+      "body": "Ari and his grandpa went fishing off the jetty early on Sunday morning. Before they cast their lines, Grandpa showed Ari how to tie a strong knot. Ari practised three times until he got it right.\n\nFor a long time, nothing happened. Then Ari felt a sharp tug. He wound in his reel as fast as he could and pulled up a shiny silver fish.\n\nJust as Ari held up the fish for a photo, a huge pelican waddled along the jetty. It snapped its long beak and grabbed the fish right out of his hands! Ari was so surprised that he sat down with a thump.\n\nGrandpa laughed until his eyes watered. \"That pelican is the best fisher on the jetty,\" he said.\n\nAfter they packed up, they bought fish and chips on the way home. Ari did not share a single chip with the birds."
+    },
+    {
+      "id": "p2",
+      "title": "Fruit Ice Blocks",
+      "kind": "Instructions",
+      "body": "These fruity ice blocks are a cool treat on a hot day.\n\nYou will need: 2 cups of chopped fruit (such as mango, watermelon or berries), 1 cup of orange juice, a blender, ice-block moulds and sticks.\n\nSteps\n1. Ask an adult to help you use the blender.\n2. Put the chopped fruit and the orange juice into the blender.\n3. Blend until the mixture is smooth.\n4. Pour the mixture into the moulds.\n5. Push a stick into each mould.\n6. Put the moulds in the freezer for at least 4 hours.\n7. To get the ice blocks out, run warm water over the outside of the moulds for a few seconds.\n\nTip: Leave a little space at the top of each mould, because the mixture gets bigger when it freezes!"
+    },
+    {
+      "id": "p3",
+      "title": "From Egg to Butterfly",
+      "kind": "Information",
+      "body": "A butterfly's life has four stages: egg, caterpillar, pupa and adult.\n\nIt begins when a female butterfly lays a tiny egg on a plant. After a few days, a caterpillar hatches out of the egg. Many caterpillars eat their own eggshell first. Then they eat leaves, day after day. As a caterpillar grows, it sheds its skin several times.\n\nWhen the caterpillar is fully grown, it finds a safe place and a hard case forms around its body. This stage is called the pupa, or chrysalis. Inside the case, the caterpillar's body changes completely.\n\nFinally, the case splits open and an adult butterfly crawls out. Its wings are crumpled and wet at first, so it rests while they dry and spread out. Then it flies away to find flowers to drink nectar from."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Grandpa showed Ari how to tie a knot.",
+        "Ari felt a sharp tug on his line.",
+        "A pelican grabbed Ari's fish.",
+        "Ari and Grandpa bought fish and chips."
+      ],
+      "explanation": "The knot was \"**Before** they cast their lines\". **Then** Ari felt a tug. The pelican came when he held up the fish. Fish and chips were \"**After** they packed up\", on the way home."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "\"**Before** they cast their lines, Grandpa showed Ari how to tie a strong knot.\" Which of these happened **first**?",
+      "choices": [
+        "They cast their lines.",
+        "Grandpa showed Ari how to tie a knot.",
+        "Ari pulled up a silver fish.",
+        "A pelican waddled along the jetty."
+      ],
+      "answer": 1,
+      "explanation": "\"**Before** they cast their lines\" tells you the knot came first, even though the casting is said first in the sentence."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Ari practised the knot three times.",
+        "Ari wound in his reel.",
+        "Ari held up the fish for a photo.",
+        "Ari sat down with a thump."
+      ],
+      "explanation": "Find each one: the knot practice is in the first paragraph, winding the reel is in the second, and the photo and sitting down are in the third. Ari sat down **because** the pelican surprised him, so that came after the photo."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Ari pulled up a silver fish.",
+        "A pelican waddled along the jetty.",
+        "Grandpa laughed until his eyes watered.",
+        "Ari and Grandpa packed up."
+      ],
+      "explanation": "The text tells these in order. Ari caught the fish, **then** the pelican came \"**Just as** Ari held up the fish\". Grandpa laughed after the pelican took it, and they packed up at the end."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Put the fruit and juice into the blender.",
+        "Blend until the mixture is smooth.",
+        "Pour the mixture into the moulds.",
+        "Put the moulds in the freezer."
+      ],
+      "explanation": "Use the step numbers: step **2** fruit and juice in, step **3** blend, step **4** pour, step **6** freeze."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must you do **before** you can pour the mixture into the moulds?",
+      "choices": [
+        "Blend the fruit and juice.",
+        "Push in the sticks.",
+        "Run warm water over the moulds.",
+        "Put the moulds in the freezer."
+      ],
+      "answer": 0,
+      "explanation": "You can't pour the mixture until it has been made! Step **3** (blend) comes before step **4** (pour). The other three come after."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Pour the mixture into the moulds.",
+        "Push a stick into each mould.",
+        "Freeze for at least 4 hours.",
+        "Run warm water over the moulds."
+      ],
+      "explanation": "Steps **4, 5, 6, 7**: pour, then the sticks, then freeze. Warm water is last, because it is how you get the **frozen** ice blocks out."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What do you do straight **after** you push a stick into each mould?",
+      "choices": [
+        "Pour the mixture into the moulds.",
+        "Blend until smooth.",
+        "Ask an adult to help.",
+        "Put the moulds in the freezer."
+      ],
+      "answer": 3,
+      "explanation": "Pushing in the sticks is step **5**. The next one, step **6**, is \"Put the moulds in the freezer\"."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happen.",
+      "items": [
+        "A female butterfly lays an egg.",
+        "A caterpillar hatches out.",
+        "A hard case forms around the caterpillar.",
+        "The butterfly's wings dry and spread out."
+      ],
+      "explanation": "The text goes in order: the egg is laid (\"It **begins** when…\"), the caterpillar hatches \"**After** a few days\", a hard case forms \"**When** the caterpillar is fully grown\", and \"**Finally**\" the butterfly comes out and its wings dry."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "After it hatches, what do many caterpillars eat **first**?",
+      "choices": [
+        "Leaves",
+        "Nectar from flowers",
+        "Their own eggshell",
+        "Their old skin"
+      ],
+      "answer": 2,
+      "explanation": "\"Many caterpillars eat their own eggshell **first**. **Then** they eat leaves.\" Nectar is what the adult butterfly drinks."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happen.",
+      "items": [
+        "The caterpillar sheds its skin.",
+        "The caterpillar's body changes inside the case.",
+        "An adult butterfly crawls out.",
+        "The butterfly flies off to find flowers."
+      ],
+      "explanation": "It sheds its skin while it grows. Its body changes in the pupa stage. \"**Finally**\" the butterfly crawls out, and \"**Then** it flies away\" once its wings are dry."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p3",
+      "prompt": "What does the new butterfly do **while** its wings dry?",
+      "choices": [
+        "It rests.",
+        "It drinks nectar.",
+        "It eats leaves.",
+        "It lays an egg."
+      ],
+      "answer": 0,
+      "explanation": "\"It **rests while** they dry and spread out.\" **While** means at the same time. It drinks nectar **after** that, when it flies away."
+    }
+  ]
+}

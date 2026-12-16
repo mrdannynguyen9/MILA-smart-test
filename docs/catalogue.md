@@ -392,7 +392,7 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ## Practice (`practice`)
 
-15 tests, 180 questions. Ongoing: add blocks over time.
+19 tests, 228 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
@@ -411,23 +411,43 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 - Measuring word problems (`measure.problems`): 5
 - Pattern tables (`pattern.table`): 5
 - Smallest to largest (`order.smallest-largest`): 6
+- Time words (first, next, then, after, finally) (`seq.time-words`): 6
 - Comparing two numbers (`order.compare`): 7
 - Using place value to order (`order.place-value`): 7
 - Numbers on a number line (`order.number-line`): 7
 - Taking-away word problems (`sub.problems`): 7
 - Growing shape patterns (`pattern.shapes`): 7
+- Before and after (`seq.before-after`): 7
 - Knowing coins and notes (`money.coins`): 8
 - Finding the rule (`pattern.rule`): 8
 - Counting money (`money.count`): 9
 - Borrowing from the tens (`sub.borrow-tens`): 9
 - Taking away across a zero (`sub.zeros`): 9
 - cm, m, mL, L, g, kg (`measure.units`): 9
+- Steps in instructions (`seq.instructions`): 11
 - Growing number patterns (`pattern.growing`): 12
+- Order of events in a story (`seq.story`): 12
+- Recounts, diaries and life stories (`seq.recount`): 12
 - Measuring when it doesn't start at 0 (`measure.not-zero`): 14
+
+### Passages used
+
+- sequencing-1: Biscuit's Bath (Story)
+- sequencing-1: Grow a Bean in a Jar (Instructions)
+- sequencing-1: Our Sports Day (Recount)
+- sequencing-2: The Pelican on the Jetty (Story)
+- sequencing-2: Fruit Ice Blocks (Instructions)
+- sequencing-2: From Egg to Butterfly (Information)
+- sequencing-3: The Secret Cake (Story)
+- sequencing-3: Kiri's Chicken Diary (Diary)
+- sequencing-3: Grandpa Minh's Story (Life story)
+- sequencing-4: Amira's Big Jump (Story)
+- sequencing-4: How to Plant a Seedling (Instructions)
+- sequencing-4: Lost Kelpie Rides Home in Style (News report)
 
 ### Tests
 
-money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3
+money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3 · sequencing-1 Putting Events in Order · Practice 1 · sequencing-2 Putting Events in Order · Practice 2 · sequencing-3 Putting Events in Order · Practice 3 · sequencing-4 Putting Events in Order · Practice 4
 
 ## Selective Entry High School (`vic-selective`)
 

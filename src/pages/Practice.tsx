@@ -16,14 +16,14 @@ export function practicePrograms(activePrograms: string[], child: Parameters<typ
 }
 
 /** Percent right on some skills, across every test the child has done (undefined if under 3 answers). */
-function skillPct(attempts: Attempt[], skills: string[]) {
+function skillPct(attempts: Attempt[], skills: string[], types?: string[]) {
   let right = 0
   let total = 0
   for (const a of attempts) {
     const t = content.getTest(a.programId, a.testId)
     if (t?.kind !== 'quiz') continue
     for (const q of t.questions) {
-      if (!skills.includes(q.skill) || !a.answers[q.id]) continue
+      if (!skills.includes(q.skill) || (types && !types.includes(q.type)) || !a.answers[q.id]) continue
       total++
       if (a.answers[q.id].correct) right++
     }
@@ -62,7 +62,7 @@ export function PracticeHome() {
 function TopicTile({ program, topic, attempts, seen }: { program: Program; topic: Section; attempts: Attempt[]; seen: boolean }) {
   const sets = content.testsByProgram[program.id].filter((t) => t.section === topic.id)
   const done = sets.filter((t) => best(attempts, program.id, t.id)).length
-  const weak = topic.relatedSkills ? skillPct(attempts, topic.relatedSkills) : undefined
+  const weak = topic.relatedSkills ? skillPct(attempts, topic.relatedSkills, topic.relatedTypes) : undefined
   return (
     <Link to={`/practice/${program.id}/${topic.id}`} className="topic-tile" style={{ ['--c' as string]: topic.color }}>
       <span className="topic-icon">{topic.icon}</span>

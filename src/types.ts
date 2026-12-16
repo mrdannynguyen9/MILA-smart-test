@@ -14,6 +14,8 @@ export interface Section {
   readAloud?: boolean
   /** Practice topics: skills in other programs this topic helps with (marks the tile "good to practise" when weak). */
   relatedSkills?: string[]
+  /** Only count these question types for "good to practise" (e.g. ["order"] for putting events in order). */
+  relatedTypes?: string[]
 }
 
 export interface RubricCriterion {

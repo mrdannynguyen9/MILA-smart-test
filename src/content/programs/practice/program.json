@@ -63,6 +63,24 @@
         "num.patterns",
         "quant.series"
       ]
+    },
+    {
+      "id": "sequencing",
+      "name": "Putting Events in Order",
+      "icon": "🔀",
+      "color": "#0F766E",
+      "readAloud": true,
+      "relatedSkills": [
+        "read.literal",
+        "read.structure",
+        "read.inference",
+        "y3.read.locate",
+        "y3.read.structure",
+        "y3.read.infer"
+      ],
+      "relatedTypes": [
+        "order"
+      ]
     }
   ],
   "skills": {
@@ -93,6 +111,11 @@
     "pattern.growing": "Growing number patterns",
     "pattern.rule": "Finding the rule",
     "pattern.shapes": "Growing shape patterns",
-    "pattern.table": "Pattern tables"
+    "pattern.table": "Pattern tables",
+    "seq.story": "Order of events in a story",
+    "seq.time-words": "Time words (first, next, then, after, finally)",
+    "seq.before-after": "Before and after",
+    "seq.instructions": "Steps in instructions",
+    "seq.recount": "Recounts, diaries and life stories"
   }
 }

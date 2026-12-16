@@ -1,0 +1,206 @@
+{
+  "id": "sequencing-3",
+  "programId": "practice",
+  "order": 18,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 3",
+  "blurb": "Careful: these texts don't always tell things in the order they happened. Look for clues like \"earlier that day\", days of the week and years.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Secret Cake",
+      "kind": "Story",
+      "body": "When Mum walked through the front door at six o'clock, the whole family jumped out and shouted, \"Happy birthday!\" Mum was so surprised that she dropped her keys.\n\nGetting ready had not been easy. Earlier that day, Lena and her brother Tariq had baked a chocolate cake. They forgot to set the timer, and the top came out a little burnt. Tariq scraped off the black bits, and then Lena covered the cake with thick pink icing so nobody would notice.\n\nLater in the afternoon, Dad hung colourful streamers across the lounge room and blew up ten balloons. Just before six, Lena hid behind the couch and Tariq turned off all the lights.\n\nAfter the cake was cut, Mum took a big bite. \"This is the best cake I've ever had,\" she said. Lena and Tariq looked at each other and grinned. They decided to keep the burnt bits a secret until next year."
+    },
+    {
+      "id": "p2",
+      "title": "Kiri's Chicken Diary",
+      "kind": "Diary",
+      "body": "Monday\nToday Dad and I collected three chickens from the farm down the road. I named them Pepper, Salt and Toast. They hid in the corner of the coop all afternoon.\n\nTuesday\nThe chickens came out to explore the garden. Toast found a worm and ran around with it while the other two chased her. It was the funniest thing I have ever seen.\n\nThursday\nI forgot to write yesterday because I had swimming. On Wednesday, Pepper squeezed under the fence and got into Mrs Wong's veggie patch! That night, Dad fixed the hole with wire. Today, Mrs Wong came over with a bag of lettuce leaves for the chickens, so I think she has forgiven us.\n\nSaturday\nEGGS! When I checked the nesting box this morning, I found our very first egg. It was small and brown. I think Toast laid it, because she was clucking very loudly. Mum fried it for breakfast, and we cut it into four tiny pieces so everyone could have a taste."
+    },
+    {
+      "id": "p3",
+      "title": "Grandpa Minh's Story",
+      "kind": "Life story",
+      "body": "My grandpa, Minh, was born in a fishing village in Vietnam in 1955. When he was six, he started helping his father mend fishing nets. He loved the sea, but he dreamed of being a builder.\n\nIn 1980, when Grandpa was twenty-five, he moved to Australia. Before he left, his mother gave him a small wooden boat that his father had carved. He still keeps it on his bookshelf, next to a photo of his parents.\n\nIn his first year in Melbourne, Grandpa worked on building sites during the day and studied English at night. Three years after he arrived, he met Grandma at a community dance. They got married in 1985, and in 1990 they opened a hardware shop together.\n\nNow Grandpa is retired. Every Sunday, he takes me to the pier to fish, and he tells me stories about his village and the boats there. Last month, he taught me how to mend a net, just like his father taught him."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Lena and Tariq baked a cake.",
+        "Lena covered the cake with pink icing.",
+        "Dad hung streamers in the lounge room.",
+        "Mum dropped her keys."
+      ],
+      "explanation": "The story **starts** with Mum coming home, but that happened last! \"**Earlier that day**\" they baked the cake, **then** Lena iced it. Dad hung streamers \"**Later in the afternoon**\". Mum came home at six and dropped her keys."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p1",
+      "prompt": "Which words tell you that the cake was baked **before** Mum came home?",
+      "choices": [
+        "at six o'clock",
+        "Earlier that day",
+        "After the cake was cut",
+        "until next year"
+      ],
+      "answer": 1,
+      "explanation": "\"**Earlier that day**\" takes the story back in time, to before Mum walked in at six o'clock."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Tariq scraped off the burnt bits.",
+        "Tariq turned off all the lights.",
+        "The family shouted, \"Happy birthday!\"",
+        "Mum took a big bite of cake."
+      ],
+      "explanation": "Scraping the cake was earlier that day. Tariq turned off the lights \"**Just before six**\". The shout came when Mum walked in, and she ate the cake \"**After** the cake was cut\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Which of these happened **first**?",
+      "choices": [
+        "Mum walked through the front door.",
+        "Dad hung streamers.",
+        "Lena and Tariq forgot to set the timer.",
+        "Lena hid behind the couch."
+      ],
+      "answer": 2,
+      "explanation": "Forgetting the timer happened while they were baking the cake, \"**Earlier that day**\". The streamers were later in the afternoon, Lena hid just before six, and Mum came in at six."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Kiri named the chickens.",
+        "Toast ran around with a worm.",
+        "Pepper got into Mrs Wong's veggie patch.",
+        "Mrs Wong brought lettuce leaves."
+      ],
+      "explanation": "Use the days: naming was **Monday**, the worm was **Tuesday**, Pepper escaped \"**On Wednesday**\" (written in the Thursday entry), and Mrs Wong came over \"**Today**\", which is **Thursday**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "On which day did Pepper get into Mrs Wong's veggie patch?",
+      "choices": [
+        "Tuesday",
+        "Thursday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "answer": 2,
+      "explanation": "It is written under **Thursday**, but Kiri says \"**On Wednesday**, Pepper squeezed under the fence\". She is looking back at the day before."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The chickens hid in the corner of the coop.",
+        "Dad fixed the hole in the fence.",
+        "Kiri found the first egg.",
+        "Mum fried the egg."
+      ],
+      "explanation": "The chickens hid on **Monday**. Dad fixed the hole on Wednesday night (\"**That night**\"). Kiri found the egg on **Saturday** morning, and then Mum fried it for breakfast."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p2",
+      "prompt": "Which of these happened **after** Mrs Wong came over?",
+      "choices": [
+        "Pepper squeezed under the fence.",
+        "Kiri found an egg.",
+        "Toast found a worm.",
+        "Dad fixed the fence."
+      ],
+      "answer": 1,
+      "explanation": "Mrs Wong came on **Thursday**. Kiri found the egg on **Saturday**, which is later. The worm (Tuesday), the escape and the fence fix (Wednesday) were all before."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Minh helped his father mend nets.",
+        "Minh moved to Australia.",
+        "Minh met Grandma at a dance.",
+        "Minh and Grandma opened a hardware shop."
+      ],
+      "explanation": "Use the ages and years: mending nets \"**When he was six**\", moving \"**In 1980**\", meeting Grandma \"**Three years after he arrived**\" (1983), and the shop \"**in 1990**\"."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "When did Minh's mother give him the wooden boat?",
+      "choices": [
+        "Just before he moved to Australia",
+        "When he was six",
+        "When he got married",
+        "Last month"
+      ],
+      "answer": 0,
+      "explanation": "\"**Before he left**, his mother gave him a small wooden boat.\" He left Vietnam to move to Australia in 1980."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Minh's mother gave him a wooden boat.",
+        "Minh studied English at night.",
+        "Minh and Grandma got married.",
+        "Minh taught his grandchild to mend a net."
+      ],
+      "explanation": "The boat was given **before he left** Vietnam. He studied English \"**In his first year** in Melbourne\": after he arrived, and years before the wedding. They married **in 1985**. Teaching the net was \"**Last month**\", which is now, when Grandpa is retired."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p3",
+      "prompt": "Minh met Grandma \"**three years after he arrived**\". In which year was that?",
+      "choices": [
+        "1958",
+        "1985",
+        "1990",
+        "1983"
+      ],
+      "answer": 3,
+      "explanation": "He arrived in Australia **in 1980**. Three years after 1980 is **1983**. That is before the wedding in 1985, so it makes sense."
+    }
+  ]
+}

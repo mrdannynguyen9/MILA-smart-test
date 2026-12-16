@@ -1,0 +1,209 @@
+{
+  "id": "sequencing-4",
+  "programId": "practice",
+  "order": 19,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 4",
+  "blurb": "Like the real test: longer texts and up to five events. Watch for memories, two things that look alike, and news that starts at the end.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Amira's Big Jump",
+      "kind": "Story",
+      "body": "Amira stood at the end of the diving board with her toes curled over the edge. The water looked very far away. She remembered last summer, when she had climbed all the way up the ladder and then climbed straight back down again while everyone watched.\n\n\"You don't have to jump,\" called her swimming teacher, Mr Tran. \"You can try again next week.\"\n\nAmira took a deep breath. She counted to three in her head, and then she stepped off. She dropped like a stone and hit the water with a huge splash. For a moment, everything was green and quiet. Then she kicked hard and burst up to the surface.\n\nEveryone at the side of the pool was clapping. Amira swam to the ladder and climbed out, shivering and grinning.\n\n\"Again?\" asked Mr Tran.\n\nThis time, Amira did not stop at the end of the board. She ran along it and jumped straight off, hugging her knees into a bomb. The splash soaked Mr Tran's clipboard.\n\nThat afternoon, Amira told Grandma all about it. \"Next summer,\" she said, \"I'm going to try the high board.\""
+    },
+    {
+      "id": "p2",
+      "title": "How to Plant a Seedling",
+      "kind": "Instructions",
+      "body": "Seedlings are young plants that grow in small plastic pots called punnets. Moving one into the garden is easy if you follow these steps.\n\nYou will need: a seedling, a trowel, compost, a watering can and some mulch.\n\nSteps\n1. Choose a spot that gets the right amount of sun for your plant. The label on the punnet will tell you.\n2. Water the seedling in its punnet an hour before planting. Damp roots are less likely to be damaged.\n3. Dig a hole about twice as wide as the punnet.\n4. Mix a handful of compost into the soil at the bottom of the hole.\n5. Gently squeeze the punnet and slide the seedling out. Hold it by its leaves, not its stem.\n6. Place the seedling in the hole at the same depth it was in the punnet. Fill in around it with soil and press down gently.\n7. Water it well. Then spread mulch around it, keeping the mulch away from the stem.\n\nRemember: check your seedling every day for the first two weeks. If the soil feels dry, give it a drink."
+    },
+    {
+      "id": "p3",
+      "title": "Lost Kelpie Rides Home in Style",
+      "kind": "News report",
+      "body": "A kelpie that went missing from a farm near Dubbo was home again yesterday, after a five-day adventure that ended with a ride in a police car.\n\nTwo-year-old Rusty disappeared last Tuesday during a thunderstorm. His owner, farmer Jill Hartley, believes the loud thunder frightened him and he jumped the fence.\n\n\"We drove up and down every road looking for him,\" Ms Hartley said. \"We put up posters at the shop and the school, and my kids shared his photo online. Our neighbours even checked their sheds and dams.\"\n\nOn Saturday night, a truck driver spotted a tired red dog lying beside the highway, more than forty kilometres from the farm. The driver gave Rusty some water, and then he called the police.\n\nThe next morning, Senior Constable Ben Okafor scanned Rusty's microchip and found Ms Hartley's phone number. Later that day, he drove Rusty home.\n\n\"He sat on the back seat like he owned the car,\" Senior Constable Okafor said.\n\nRusty is now resting by the fire. Ms Hartley said she will be fixing the fence this weekend. \"We are just so happy to have him back,\" she said."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Amira climbed back down the ladder.",
+        "Mr Tran said Amira could try again next week.",
+        "Amira counted to three in her head.",
+        "Amira burst up to the surface."
+      ],
+      "explanation": "Climbing back down is a **memory** from \"**last summer**\", so it happened first, even though it is not the first thing in the story. Then Mr Tran called out, Amira counted to three, stepped off, and \"**Then**\" burst up to the surface."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Which of these happened **first**?",
+      "choices": [
+        "Amira stood at the end of the diving board.",
+        "Mr Tran called out to Amira.",
+        "Amira climbed down the ladder while everyone watched.",
+        "Amira counted to three."
+      ],
+      "answer": 2,
+      "explanation": "\"She **remembered last summer**, when she had climbed… back down.\" A memory happened before the story. The other three all happen today."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Amira stepped off the end of the board.",
+        "Everyone at the pool clapped.",
+        "Amira climbed out of the pool, shivering.",
+        "Amira jumped off the board in a bomb.",
+        "Amira told Grandma about the jump."
+      ],
+      "explanation": "There are **two** jumps! The first time she **stepped off**, then everyone clapped and she climbed out. \"**This time**\" (the second jump) she did a **bomb**. She told Grandma \"**That afternoon**\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What happened just **after** Amira's **second** jump?",
+      "choices": [
+        "Mr Tran asked, \"Again?\"",
+        "The splash soaked Mr Tran's clipboard.",
+        "Everyone started clapping.",
+        "Amira counted to three."
+      ],
+      "answer": 1,
+      "explanation": "The second jump is the bomb. The very next sentence is \"The splash soaked Mr Tran's clipboard.\" The clapping and counting were part of the **first** jump, and \"Again?\" came before the second jump."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Water the seedling in its punnet.",
+        "Dig a hole.",
+        "Mix compost into the bottom of the hole.",
+        "Slide the seedling out of the punnet.",
+        "Spread mulch around the seedling."
+      ],
+      "explanation": "Use the step numbers: step **2** water in the punnet, step **3** dig, step **4** compost, step **5** slide it out, step **7** mulch."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "The steps tell you to water the seedling **two** times. When is the **second** time?",
+      "choices": [
+        "An hour before planting",
+        "After it is planted in the hole",
+        "Before you dig the hole",
+        "While you mix in the compost"
+      ],
+      "answer": 1,
+      "explanation": "The first watering is step **2**, \"an hour **before** planting\". The second is step **7**, \"Water it well\", after the seedling is in the hole and the soil is pressed down."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Choose a spot with the right amount of sun.",
+        "Fill in soil around the seedling.",
+        "Give the planted seedling a good watering.",
+        "Check the soil every day for two weeks."
+      ],
+      "explanation": "Step **1** choose a spot, step **6** fill in with soil, step **7** water it well. Checking every day comes **after** all the steps, \"for the first two weeks\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What should you do **before** you slide the seedling out of the punnet?",
+      "choices": [
+        "Mix compost into the hole.",
+        "Spread mulch around it.",
+        "Check it every day.",
+        "Fill in around it with soil."
+      ],
+      "answer": 0,
+      "explanation": "Sliding it out is step **5**. Mixing in compost is step **4**, so it comes before. Mulch, checking and filling in all need the seedling to be in the hole already."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Rusty went missing during a thunderstorm.",
+        "Posters went up at the shop and the school.",
+        "A truck driver spotted Rusty by the highway.",
+        "A police officer scanned Rusty's microchip.",
+        "Rusty rode home in a police car."
+      ],
+      "explanation": "A news report often starts with the **ending**. Rusty went missing \"**last Tuesday**\". The posters went up while the family was looking for him. The truck driver saw him \"**On Saturday night**\", the microchip was scanned \"**The next morning**\", and he was driven home \"**Later that day**\"."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "The report **begins** with Rusty getting home. Where does that event go in the order?",
+      "choices": [
+        "First",
+        "Second",
+        "In the middle",
+        "Last"
+      ],
+      "answer": 3,
+      "explanation": "Rusty getting home was the **end** of his \"five-day adventure\". News reports often tell the most important news first, even when it happened last."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Rusty disappeared from the farm.",
+        "The truck driver gave Rusty some water.",
+        "The truck driver called the police.",
+        "Senior Constable Okafor found Ms Hartley's phone number."
+      ],
+      "explanation": "Rusty disappeared \"**last Tuesday**\". On Saturday night the driver \"gave Rusty some water, **and then** he called the police\". The phone number was found \"**The next morning**\"."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p3",
+      "prompt": "On which day did the police officer scan Rusty's microchip?",
+      "choices": [
+        "Tuesday",
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "answer": 2,
+      "explanation": "The truck driver found Rusty on **Saturday night**. The officer scanned the chip \"**The next morning**\", so it was **Sunday**."
+    }
+  ]
+}
