@@ -1,7 +1,8 @@
 # Plan: Prep Daily Learning (the younger child, Prep in 2027)
 
-Status: **plan only, nothing built yet** (2026-12-17). The ❓ items are decisions for the parent; each has a
-recommendation. Building starts once they are answered.
+Status: **on hold** (decided 2026-12-17): the younger child does Prep (2027) without SmartTest and starts in
+**Year 1 (2028)**. This plan is kept as a starting point: before Year 1, rewrite it for Year 1 (Level 1 of the
+curriculum) and answer the ❓ decisions then. Nothing is built.
 
 Goal: from the first week of Prep, a **short daily routine** that the child knows he finishes every day, like his
 brother's Daily Learning, built for a child who **cannot read yet**. It follows the Victorian Curriculum 2.0
