@@ -151,7 +151,7 @@ function AnswerInput({ value, onChange, numeric, disabled, placeholder }: { valu
       autoCorrect="off"
       autoComplete="off"
       spellCheck={false}
-      placeholder={placeholder ?? 'Type your answer'}
+      placeholder={placeholder}
     />
   )
 }
