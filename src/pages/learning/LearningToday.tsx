@@ -8,7 +8,7 @@ import { dayKey } from '../../logic/util'
 /** 🌱 Today's learning: the day's tasks in order, one "Start next" button, done when every task is ticked. */
 export function LearningToday({ showHome }: { showHome?: boolean }) {
   const nav = useNavigate()
-  const { child, attempts, settings } = useReadyData()
+  const { child, children, attempts, settings, deviceRole } = useReadyData()
   const tasks = tasksToday(child, attempts, settings)
   const titleOf = (id: Parameters<typeof todayItem>[1]) => todayItem(attempts, id, child).title
   const soon = activitiesFor(child).filter((a) => !a.ready || !tasks.includes(a))
@@ -23,6 +23,13 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
       <header className="top-bar">
         {showHome ? <Link to="/" className="small-link">◀ Home</Link> : <span className="hello">{child.avatar} Hi, {child.name}!</span>}
         <span className="top-links">
+          {/* Same as the home screen: another child can take over this iPad. */}
+          {!showHome && children.length > 1 &&
+            (deviceRole === 'shared' ? (
+              <Link to="/who" className="switch-btn">🔄 Switch child</Link>
+            ) : (
+              <Link to="/who" className="small-link">Not {child.name}?</Link>
+            ))}
           <Link to="/parent" className="icon-btn" aria-label="Parent area">👤</Link>
         </span>
       </header>
