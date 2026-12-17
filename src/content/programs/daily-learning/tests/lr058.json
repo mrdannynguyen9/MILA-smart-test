@@ -1,0 +1,96 @@
+{
+  "id": "lr058",
+  "programId": "daily-learning",
+  "order": 5058,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Ming and the Ship",
+  "blurb": "Swish! The wind takes Ming's ship. Who can help?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "ff",
+    "w",
+    "z",
+    "qu",
+    "sh",
+    "th",
+    "ng",
+    "nk"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "and",
+    "to",
+    "you",
+    "little",
+    "her"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ming and the Ship",
+      "kind": "Story",
+      "body": "Ming has a little ship. Ming sets her ship in the pond.\n\nThe wind gets the ship. Swish! The ship zips off.\n\nMing runs and runs. Ming can not get the ship.\n\nThen a duck swims up. The duck hops on the ship. Quack!\n\nThe duck and the ship bob back to Ming. Thank you, duck!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='130' width='320' height='70' fill='#9BD27A'/><ellipse cx='190' cy='168' rx='130' ry='28' fill='#4DABF7'/><path d='M170 40 q24 -6.4 48 0 q11.2 3.2 8 -8' fill='none' stroke='#74C0FC' stroke-width='2.4' stroke-linecap='round'/><path d='M170 51.2 q24 -6.4 48 0 q11.2 3.2 8 -8' fill='none' stroke='#74C0FC' stroke-width='2.4' stroke-linecap='round'/><path d='M170 62.4 q24 -6.4 48 0 q11.2 3.2 8 -8' fill='none' stroke='#74C0FC' stroke-width='2.4' stroke-linecap='round'/><text x='200' y='160' font-size='30' text-anchor='middle' dominant-baseline='central'>🚢</text><text x='205' y='136' font-size='24' text-anchor='middle' dominant-baseline='central' transform='translate(410 0) scale(-1 1)'>🦆</text><path d='M36 116 Q33 130 41 132 L59 132 Q67 130 64 116 A14 14 0 0 0 36 116 Z' fill='#343A40'/><line x1='45' y1='158' x2='44' y2='180' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='55' y1='158' x2='56' y2='180' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='41' y1='136' x2='34' y2='154' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='59' y1='136' x2='66' y2='154' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='40' y='130' width='20' height='30' rx='5' fill='#F06595'/><circle cx='50' cy='116' r='12' fill='#F1C27D'/><path d='M38 114 Q50 96 62 114 Q50 106 38 114 Z' fill='#343A40'/><circle cx='46' cy='117' r='1.6' fill='#333'/><circle cx='54' cy='117' r='1.6' fill='#333'/><path d='M46.5 122 Q50 126.2 53.5 122' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><text x='270' y='30' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>swish!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who hops on the ship?",
+      "say": "Who hops on the ship? A frog, a duck, a cat or a dog?",
+      "choices": [
+        "🐸",
+        "🦆",
+        "🐱",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "The duck hops on the ship."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Ming have?",
+      "say": "What does Ming have? A ball, a car, a teddy or a ship?",
+      "choices": [
+        "⚽",
+        "🚗",
+        "🧸",
+        "🚢"
+      ],
+      "answer": 3,
+      "explanation": "Ming has a little ship."
+    }
+  ]
+}

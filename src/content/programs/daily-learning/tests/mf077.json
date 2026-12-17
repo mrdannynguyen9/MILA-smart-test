@@ -1,0 +1,112 @@
+{
+  "id": "mf077",
+  "programId": "daily-learning",
+  "order": 6077,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Objects: Roll or Stack?",
+  "blurb": "Which ones roll? Which ones stack?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Roll and stack",
+      "body": "A ball can **roll**. Boxes can **stack**.",
+      "image": "<svg viewBox='0 0 420 220' xmlns='http://www.w3.org/2000/svg'><circle cx='90' cy='170' r='40' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 50 170 Q 90 192 130 170' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='76' cy='154' rx='8.8' ry='6' fill='#FFFFFF' opacity='0.6'/><path d='M 20 150 h 20 M 14 170 h 26 M 20 190 h 20' stroke='#78909C' stroke-width='4' stroke-linecap='round'/><polygon points='253,148 273,136 347,136 327,148' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='327,148 347,136 347,198 327,210' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='253' y='148' width='74' height='62' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='253,86 273,74 347,74 327,86' fill='#D3C8C4' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='327,86 347,74 347,136 327,148' fill='#8D807B' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='253' y='86' width='74' height='62' fill='#BCAAA4' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='253,24 273,12 347,12 327,24' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='327,24 347,12 347,74 327,86' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='253' y='24' width='74' height='62' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "A ball is round all over, so it rolls away. Boxes have flat sides, so we can stack them up into a tower."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one rolls?",
+      "say": "Which one can roll away? The box or the ball?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='18.7,46 45.3,30 121.3,30 94.7,46' fill='#6DB2EE' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='94.7,46 121.3,30 121.3,106 94.7,122' fill='#1666AC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='18.7' y='46' width='76' height='76' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The ball rolls. It is round all over. The box slides."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one stacks?",
+      "say": "Which one is easy to stack into a tower? The box or the ball?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='18.7,46 45.3,30 121.3,30 94.7,46' fill='#85C187' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='94.7,46 121.3,30 121.3,106 94.7,122' fill='#327835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='18.7' y='46' width='76' height='76' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#FDD835' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#B19725' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The box is easy to stack, because it has flat sides."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "prep.objects",
+      "prompt": "Tap all the things that roll.",
+      "say": "Tap all the things that can roll. There are two. A soccer ball, a present, a can of food and a dice.",
+      "choices": [
+        "⚽",
+        "🎁",
+        "🥫",
+        "🎲"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The soccer ball and the can of food can roll. The present and the dice have flat sides, so they slide."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which tower will stay up?",
+      "say": "Which tower will stay up? The tower of boxes, or the tower of balls?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 160 220' xmlns='http://www.w3.org/2000/svg'><polygon points='28,148 48,136 122,136 102,148' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='102,148 122,136 122,198 102,210' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='28' y='148' width='74' height='62' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='28,86 48,74 122,74 102,86' fill='#D3C8C4' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='102,86 122,74 122,136 102,148' fill='#8D807B' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='28' y='86' width='74' height='62' fill='#BCAAA4' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='28,24 48,12 122,12 102,24' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='102,24 122,12 122,74 102,86' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='28' y='24' width='74' height='62' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 160 220' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='178' r='32' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 38 178 Q 70 195.6 102 178' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='58.8' cy='165.2' rx='7' ry='4.8' fill='#FFFFFF' opacity='0.6'/><circle cx='112' cy='118' r='28' fill='#1E88E5' stroke='#37474F' stroke-width='3'/><path d='M 84 118 Q 112 133.4 140 118' fill='none' stroke='#155FA0' stroke-width='2'/><ellipse cx='102.2' cy='106.8' rx='6.2' ry='4.2' fill='#FFFFFF' opacity='0.6'/><circle cx='48' cy='64' r='26' fill='#43A047' stroke='#37474F' stroke-width='3'/><path d='M 22 64 Q 48 78.3 74 64' fill='none' stroke='#2F7032' stroke-width='2'/><ellipse cx='38.9' cy='53.6' rx='5.7' ry='3.9' fill='#FFFFFF' opacity='0.6'/><path d='M 128 72 q 14 -6 22 4' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round'/><path d='M 20 30 q -10 8 -6 20' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The tower of boxes stays up. Balls roll off each other, so they fall down."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Rolls AND stacks?",
+      "say": "Which one can roll, and can also stack? The ball, the can, or the cone?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#1E88E5' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#155FA0' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 32 30 L 32 112 A 38 12.2 0 0 0 108 112 L 108 30 Z' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='87.1' y='36' width='7.6' height='70' fill='#FFFFFF' opacity='0.3'/><ellipse cx='70' cy='30' rx='38' ry='12.2' fill='#EF8886' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The can! It rolls on its round side, and it stacks on its flat top and bottom."
+    }
+  ]
+}

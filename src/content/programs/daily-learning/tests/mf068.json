@@ -1,0 +1,120 @@
+{
+  "id": "mf068",
+  "programId": "daily-learning",
+  "order": 6068,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN03"
+  ],
+  "title": "Numbers to 20: Count Big Groups",
+  "blurb": "Count lots of things carefully.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Count each one once",
+      "body": "Count each one **once**. The last number tells **how many**.",
+      "image": "<svg viewBox='0 0 270 170' xmlns='http://www.w3.org/2000/svg'><text x='35' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='135' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='235' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='35' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='135' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='235' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='35' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+      "say": "When there are lots of things, count along each row and touch each one once. The last number you say tells you how many. There are twelve stars here."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many ducks?",
+      "say": "Count the ducks. How many ducks are there? Eleven, twelve or ten?",
+      "image": "<svg viewBox='0 0 270 170' xmlns='http://www.w3.org/2000/svg'><text x='35' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='85' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='135' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='185' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='235' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='35' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='85' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='135' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='185' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='235' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='35' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "choices": [
+        "11",
+        "12",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Eleven ducks. Five, ten, and one more make eleven."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many stars?",
+      "say": "Count the stars. How many stars are there? Thirteen, fourteen or fifteen?",
+      "image": "<svg viewBox='0 0 270 170' xmlns='http://www.w3.org/2000/svg'><text x='35' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='135' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='235' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='35' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='135' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='235' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='35' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='135' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+      "choices": [
+        "13",
+        "14",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Fourteen stars. Five, ten, and four more make fourteen."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "Which group has more apples?",
+      "say": "Look at the two groups of apples. Which group has more apples?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 210 134' xmlns='http://www.w3.org/2000/svg'><text x='29' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='67' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='105' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='143' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='181' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='29' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='67' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='105' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='143' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='181' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='29' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='67' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='105' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='143' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='181' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+        "<svg viewBox='0 0 210 134' xmlns='http://www.w3.org/2000/svg'><text x='29' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='67' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='105' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='143' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='181' y='29' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='29' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='67' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='105' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='143' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='181' y='67' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='29' y='105' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The group with fifteen apples has more. The other group has eleven apples."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many fish?",
+      "say": "Count the fish. How many fish are there? Sixteen, seventeen or nineteen?",
+      "image": "<svg viewBox='0 0 270 220' xmlns='http://www.w3.org/2000/svg'><text x='35' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='85' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='135' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='185' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='35' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='85' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='135' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='185' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='35' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='85' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='135' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='185' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='35' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='85' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "16",
+        "17",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "Seventeen fish. Five, ten, fifteen, and two more make seventeen."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "Which group has 13?",
+      "say": "Which group has thirteen dots?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 210 164' xmlns='http://www.w3.org/2000/svg'><circle cx='37' cy='31' r='12' fill='#8E24AA'/><circle cx='71' cy='31' r='12' fill='#8E24AA'/><circle cx='105' cy='31' r='12' fill='#8E24AA'/><circle cx='139' cy='31' r='12' fill='#8E24AA'/><circle cx='173' cy='31' r='12' fill='#8E24AA'/><circle cx='37' cy='65' r='12' fill='#8E24AA'/><circle cx='71' cy='65' r='12' fill='#8E24AA'/><circle cx='105' cy='65' r='12' fill='#8E24AA'/><circle cx='139' cy='65' r='12' fill='#8E24AA'/><circle cx='173' cy='65' r='12' fill='#8E24AA'/></svg>",
+        "<svg viewBox='0 0 210 164' xmlns='http://www.w3.org/2000/svg'><circle cx='37' cy='31' r='12' fill='#8E24AA'/><circle cx='71' cy='31' r='12' fill='#8E24AA'/><circle cx='105' cy='31' r='12' fill='#8E24AA'/><circle cx='139' cy='31' r='12' fill='#8E24AA'/><circle cx='173' cy='31' r='12' fill='#8E24AA'/><circle cx='37' cy='65' r='12' fill='#8E24AA'/><circle cx='71' cy='65' r='12' fill='#8E24AA'/><circle cx='105' cy='65' r='12' fill='#8E24AA'/><circle cx='139' cy='65' r='12' fill='#8E24AA'/><circle cx='173' cy='65' r='12' fill='#8E24AA'/><circle cx='37' cy='99' r='12' fill='#8E24AA'/><circle cx='71' cy='99' r='12' fill='#8E24AA'/><circle cx='105' cy='99' r='12' fill='#8E24AA'/><circle cx='139' cy='99' r='12' fill='#8E24AA'/><circle cx='173' cy='99' r='12' fill='#8E24AA'/><circle cx='37' cy='133' r='12' fill='#8E24AA'/></svg>",
+        "<svg viewBox='0 0 210 164' xmlns='http://www.w3.org/2000/svg'><circle cx='37' cy='31' r='12' fill='#8E24AA'/><circle cx='71' cy='31' r='12' fill='#8E24AA'/><circle cx='105' cy='31' r='12' fill='#8E24AA'/><circle cx='139' cy='31' r='12' fill='#8E24AA'/><circle cx='173' cy='31' r='12' fill='#8E24AA'/><circle cx='37' cy='65' r='12' fill='#8E24AA'/><circle cx='71' cy='65' r='12' fill='#8E24AA'/><circle cx='105' cy='65' r='12' fill='#8E24AA'/><circle cx='139' cy='65' r='12' fill='#8E24AA'/><circle cx='173' cy='65' r='12' fill='#8E24AA'/><circle cx='37' cy='99' r='12' fill='#8E24AA'/><circle cx='71' cy='99' r='12' fill='#8E24AA'/><circle cx='105' cy='99' r='12' fill='#8E24AA'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The group with thirteen dots: two full rows of five, and three more."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many balls?",
+      "say": "Count the soccer balls. How many are there? Twelve, nineteen or twenty?",
+      "image": "<svg viewBox='0 0 270 220' xmlns='http://www.w3.org/2000/svg'><text x='35' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='85' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='135' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='185' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='235' y='35' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='35' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='85' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='135' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='185' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='235' y='85' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='35' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='85' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='135' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='185' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='235' y='135' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='35' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='85' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='135' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='185' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='235' y='185' font-size='40' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>",
+      "choices": [
+        "12",
+        "19",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Twenty soccer balls. Four rows of five make twenty."
+    }
+  ]
+}

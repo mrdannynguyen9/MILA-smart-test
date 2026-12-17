@@ -1,0 +1,107 @@
+{
+  "id": "lr033",
+  "programId": "daily-learning",
+  "order": 5033,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Rex the Fox",
+  "blurb": "What is in the box? Rex will show you.",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "ff",
+    "x"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "no",
+    "what"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Rex the Fox",
+      "kind": "Story",
+      "body": "Rex is a fox. Rex has a box.\n\nKit the cat sniffs the box. What is in it?\n\nIs it a sock? No. Is it a bun? No.\n\nRex lifts the lid. Six red bugs hop up!\n\nThe bugs hop on Kit. Kit runs and runs!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><polygon points='86,131 70,113 102,113 118,131' fill='#C8894E'/><polygon points='154,131 170,113 138,113 122,131' fill='#C8894E'/><rect x='86' y='131' width='68' height='44' fill='#D9A066' stroke='#B5763D'/><text x='60' y='140' font-size='56' text-anchor='middle' dominant-baseline='central'>🦊</text><path d='M211.2 161.2 Q192 142 199.2 125.2' fill='none' stroke='#F4A340' stroke-width='6' stroke-linecap='round'/><ellipse cx='230.4' cy='161.2' rx='24' ry='15.6' fill='#F4A340'/><rect x='213.6' y='168.4' width='7.2' height='9.6' fill='#F4A340'/><rect x='242.4' y='168.4' width='7.2' height='9.6' fill='#F4A340'/><polygon points='249.6,134.8 252,118 261.6,130' fill='#F4A340'/><polygon points='266.4,130 276,118 278.4,134.8' fill='#F4A340'/><circle cx='264' cy='142' r='15.6' fill='#F4A340'/><circle cx='258' cy='139.6' r='2.4' fill='#333'/><circle cx='270' cy='139.6' r='2.4' fill='#333'/><circle cx='264' cy='146.8' r='2.2' fill='#E86A8B'/><text x='100' y='100' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='125' y='85' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='150' y='100' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='200' y='110' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='225' y='92' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='250' y='115' font-size='20' text-anchor='middle' dominant-baseline='central'>🐞</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Rex have?",
+      "say": "What does Rex have? A bag, a hat, a box or a cup?",
+      "choices": [
+        "👜",
+        "🎩",
+        "📦",
+        "☕"
+      ],
+      "answer": 2,
+      "explanation": "Rex has a box."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "How many bugs hop up?",
+      "say": "How many bugs hop up? Three, four, five or six?",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "Six red bugs hop up."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who runs at the end?",
+      "say": "Who runs at the end? A fox, a cat, a dog or an ant?",
+      "choices": [
+        "🦊",
+        "🐱",
+        "🐶",
+        "🐜"
+      ],
+      "answer": 1,
+      "explanation": "Kit the cat runs and runs!"
+    }
+  ]
+}

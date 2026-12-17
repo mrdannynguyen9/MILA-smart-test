@@ -1,0 +1,98 @@
+{
+  "id": "mf055",
+  "programId": "daily-learning",
+  "order": 6055,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04"
+  ],
+  "title": "Parts Review",
+  "blurb": "Parts of 5 and 10.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Parts make the whole",
+      "body": "Two parts together make the **whole**.",
+      "image": "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "say": "Two red counters and three yellow counters. The parts make the whole: five counters."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are five snails. You can see three. How many snails are hiding under the leaf? One, two or three?",
+      "image": "<svg viewBox='0 0 392 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='110' width='392' height='40' fill='#A5D6A7'/><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='180' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><path d='M 222 125 Q 232 10 377 30 Q 387 130 222 125 Z' fill='#66BB6A' stroke='#2E7D32' stroke-width='4'/><path d='M 232 117 Q 302 75 364 40' fill='none' stroke='#2E7D32' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Two snails are hiding. Three and two make five."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are yellow?",
+      "say": "The ten frame is full. How many counters are yellow? Six, three or four?",
+      "image": "<svg viewBox='0 0 304 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='14' width='280' height='112' rx='4' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='68' y1='14' x2='68' y2='126' stroke='#37474F' stroke-width='3'/><line x1='124' y1='14' x2='124' y2='126' stroke='#37474F' stroke-width='3'/><line x1='180' y1='14' x2='180' y2='126' stroke='#37474F' stroke-width='3'/><line x1='236' y1='14' x2='236' y2='126' stroke='#37474F' stroke-width='3'/><line x1='12' y1='70' x2='292' y2='70' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='152' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='208' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='264' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='98' r='20.2' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='152' cy='98' r='20.2' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='208' cy='98' r='20.2' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='264' cy='98' r='20.2' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "6",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Four are yellow. Six and four make ten."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many more to make 10?",
+      "say": "How many more counters to fill the ten frame? Three, four or two?",
+      "image": "<svg viewBox='0 0 304 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='14' width='280' height='112' rx='4' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='68' y1='14' x2='68' y2='126' stroke='#37474F' stroke-width='3'/><line x1='124' y1='14' x2='124' y2='126' stroke='#37474F' stroke-width='3'/><line x1='180' y1='14' x2='180' y2='126' stroke='#37474F' stroke-width='3'/><line x1='236' y1='14' x2='236' y2='126' stroke='#37474F' stroke-width='3'/><line x1='12' y1='70' x2='292' y2='70' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='152' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='208' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='264' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Three more. Seven and three make ten."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "Which two numbers make 5?",
+      "say": "Which two numbers make five? Three and one, two and two, or three and two?",
+      "choices": [
+        "3 and 1",
+        "2 and 2",
+        "3 and 2"
+      ],
+      "answer": 2,
+      "explanation": "Three and two make five."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are red?",
+      "say": "Here are five counters. How many are red? Four, one or zero?",
+      "image": "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "4",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "One is red. One and four make five."
+    }
+  ]
+}

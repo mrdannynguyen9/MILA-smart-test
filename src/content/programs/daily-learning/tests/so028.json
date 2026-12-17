@@ -1,0 +1,126 @@
+{
+  "id": "so028",
+  "programId": "daily-learning",
+  "order": 4028,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter y",
+  "blurb": "Today's sound: y, like in yes!",
+  "timeLimitMin": 5,
+  "sound": "y",
+  "lesson": [
+    {
+      "title": "y Y",
+      "body": "**y** is the sound at the start of\n\n👍 **y**es   🪀 **y**o-yo   🟡 **y**ellow",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>y Y</text></svg>",
+      "say": "This is the letter Y. It makes the sound at the start of yes, yo-yo and yellow."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.y",
+      "prompt": "Which one starts like **yes**?",
+      "say": "Which one starts like yes? Dog, yo-yo, bed or fish?",
+      "choices": [
+        "🐶",
+        "🪀",
+        "🛏️",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Yo-yo starts like yes. They both start with the letter Y."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.y",
+      "prompt": "🪀 Which letter does yo-yo start with?",
+      "say": "Look at the yo-yo. Which letter does yo-yo start with?",
+      "choices": [
+        "v",
+        "y",
+        "w",
+        "j"
+      ],
+      "answer": 1,
+      "explanation": "Yo-yo starts with the letter Y."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.y",
+      "prompt": "Which word starts with **y**?",
+      "say": "Which word starts with the letter Y? Tap it.",
+      "choices": [
+        "net",
+        "wet",
+        "yet",
+        "pet"
+      ],
+      "answer": 2,
+      "explanation": "Yet starts with the letter Y."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word yes. Tap the letters in order.",
+      "items": [
+        "y",
+        "e",
+        "s"
+      ],
+      "explanation": "Yes is Y, E, S."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word yum, like yum, this is good! Tap the letters in order.",
+      "items": [
+        "y",
+        "u",
+        "m"
+      ],
+      "explanation": "Yum is Y, U, M."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "sound.y",
+      "prompt": "Tap the word that starts with **y**.",
+      "say": "Find the word that starts with the letter Y. Tap it.",
+      "sentence": "I said yes to Mum",
+      "answer": [
+        2
+      ],
+      "explanation": "Yes starts with the letter Y."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **yes**?",
+      "say": "Which one rhymes with yes? Cat, dress, sun or bee?",
+      "choices": [
+        "🐱",
+        "👗",
+        "☀️",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "Yes and dress rhyme. They end the same way."
+    }
+  ]
+}

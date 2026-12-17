@@ -1,0 +1,94 @@
+{
+  "id": "mf071",
+  "programId": "daily-learning",
+  "order": 6071,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Time: Quick or Long?",
+  "blurb": "Some things are quick. Some take a long time.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Quick and long",
+      "body": "A clap is **quick**. Sleeping all night takes a **long time**.",
+      "image": "<svg viewBox='0 0 400 170' xmlns='http://www.w3.org/2000/svg'><text x='100' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>👏</text><text x='100' y='145' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>quick</text><text x='300' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🛌</text><text x='300' y='145' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>long time</text></svg>",
+      "say": "Some things are very quick, like one clap of your hands. Some things take a long time, like sleeping all night."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes longer?",
+      "say": "Which takes a longer time: one clap, or sleeping all night?",
+      "choices": [
+        "👏",
+        "🛌"
+      ],
+      "answer": 1,
+      "explanation": "Sleeping all night takes a long time. One clap is quick."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is quicker?",
+      "say": "Which is quicker: eating your whole dinner, or one bite of an apple?",
+      "choices": [
+        "🍝",
+        "🍎"
+      ],
+      "answer": 1,
+      "explanation": "One bite of an apple is quicker than eating your whole dinner."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "prep.measure",
+      "prompt": "Tap the two quick things.",
+      "say": "Tap the two things that are quick. One clap, one kick of a ball, sleeping all night, and a long trip in the car.",
+      "choices": [
+        "👏",
+        "⚽",
+        "🛌",
+        "🚗"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "One clap and one kick are quick. Sleeping all night and a long car trip take a long time."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Quickest first.",
+      "say": "Put these in order, quickest first. Sleeping all night, one clap, and eating your lunch.",
+      "items": [
+        "👏",
+        "🥪",
+        "🛌"
+      ],
+      "explanation": "One clap is quickest, then eating lunch, and sleeping all night takes the longest."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes longer?",
+      "say": "Which takes a longer time: a whole day at the beach, or blowing out your birthday candles?",
+      "choices": [
+        "🏖️",
+        "🎂"
+      ],
+      "answer": 0,
+      "explanation": "A whole day at the beach takes longer. Blowing out candles is quick."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "so034",
+  "programId": "daily-learning",
+  "order": 4034,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "th",
+  "blurb": "Two letters, one sound: th, like in this and thin!",
+  "timeLimitMin": 5,
+  "sound": "th",
+  "lesson": [
+    {
+      "title": "th",
+      "body": "**t** and **h** together: **th**\n\n**th**umb   3️⃣ **th**ree   **th**is",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>th</text></svg>",
+      "say": "Here are two letters that work together: T and H. They make the sound at the start of thumb, three and this. Put your tongue between your teeth and blow!"
+    },
+    {
+      "title": "th words",
+      "body": "**th**is   **th**at   **th**in   **th**ick",
+      "say": "T and H are in lots of words, like this, that, thin and thick."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.th",
+      "prompt": "Which one starts like **thumb**?",
+      "say": "Which one starts like thumb? Sun, three, cat or dog?",
+      "choices": [
+        "☀️",
+        "3️⃣",
+        "🐱",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "Three starts like thumb. They both start with T and H."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.th",
+      "prompt": "3️⃣ Which letters are at the start of three?",
+      "say": "Look at the number three. Which letters are at the start of three?",
+      "choices": [
+        "t",
+        "th",
+        "sh",
+        "ch"
+      ],
+      "answer": 1,
+      "explanation": "Three starts with T and H."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word thin. Tap the letters in order.",
+      "items": [
+        "th",
+        "i",
+        "n"
+      ],
+      "explanation": "Thin is T H, then I, then N."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word moth. A moth is like a butterfly that comes out at night. Tap the letters in order.",
+      "items": [
+        "m",
+        "o",
+        "th"
+      ],
+      "explanation": "Moth is M, O, then T H."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **this**.",
+      "say": "Find the word this. Tap it.",
+      "choices": [
+        "tin",
+        "his",
+        "this",
+        "thin"
+      ],
+      "answer": 2,
+      "explanation": "The word this starts with T and H, then I, then S."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "sound.th",
+      "prompt": "Tap the **two** words that start with **th**.",
+      "say": "Find the two words that start with T and H. Tap them.",
+      "sentence": "The cat is thin",
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The word the and the word thin both start with T and H."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "sound.th",
+      "prompt": "Which word ends with **th**?",
+      "say": "Which word ends with T and H? Tap it.",
+      "choices": [
+        "wit",
+        "win",
+        "with",
+        "wig"
+      ],
+      "answer": 2,
+      "explanation": "With ends with T and H."
+    }
+  ]
+}

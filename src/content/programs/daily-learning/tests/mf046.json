@@ -1,0 +1,120 @@
+{
+  "id": "mf046",
+  "programId": "daily-learning",
+  "order": 6046,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN02"
+  ],
+  "title": "Dot Patterns",
+  "blurb": "How many dots? Look quickly!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Dot patterns",
+      "body": "A dice shows numbers as **dot patterns**. You can know how many **at a glance**, without counting!",
+      "image": "<svg viewBox='0 0 520 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='45' cy='45' r='6' fill='#263238'/><rect x='96' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='114.9' cy='28.9' r='6' fill='#263238'/><circle cx='147.1' cy='61.1' r='6' fill='#263238'/><rect x='182' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='200.9' cy='28.9' r='6' fill='#263238'/><circle cx='217' cy='45' r='6' fill='#263238'/><circle cx='233.1' cy='61.1' r='6' fill='#263238'/><rect x='268' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='286.9' cy='28.9' r='6' fill='#263238'/><circle cx='319.1' cy='28.9' r='6' fill='#263238'/><circle cx='286.9' cy='61.1' r='6' fill='#263238'/><circle cx='319.1' cy='61.1' r='6' fill='#263238'/><rect x='354' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='372.9' cy='28.9' r='6' fill='#263238'/><circle cx='405.1' cy='28.9' r='6' fill='#263238'/><circle cx='389' cy='45' r='6' fill='#263238'/><circle cx='372.9' cy='61.1' r='6' fill='#263238'/><circle cx='405.1' cy='61.1' r='6' fill='#263238'/><rect x='440' y='10' width='70' height='70' rx='11.2' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='458.9' cy='27.5' r='6' fill='#263238'/><circle cx='458.9' cy='45' r='6' fill='#263238'/><circle cx='458.9' cy='62.5' r='6' fill='#263238'/><circle cx='491.1' cy='27.5' r='6' fill='#263238'/><circle cx='491.1' cy='45' r='6' fill='#263238'/><circle cx='491.1' cy='62.5' r='6' fill='#263238'/></svg>",
+      "say": "Look at the dice. Each one has a dot pattern. One, two, three, four, five, six. When you know the pattern, you can tell how many with one quick look!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "How many dots?",
+      "say": "Take a quick look. How many dots are on the dice? Two, four or three?",
+      "image": "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='65' cy='65' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>",
+      "choices": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "There are three dots, in a line from corner to corner."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "How many dots?",
+      "say": "How many dots are on this dice? Look quickly! Five, four or six?",
+      "image": "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='90.3' cy='39.7' r='9.4' fill='#263238'/><circle cx='65' cy='65' r='9.4' fill='#263238'/><circle cx='39.7' cy='90.3' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>",
+      "choices": [
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "There are five dots: four corners and one in the middle."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "How many dots?",
+      "say": "One quick look. How many dots can you see? Three, five or four?",
+      "image": "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='90.3' cy='39.7' r='9.4' fill='#263238'/><circle cx='39.7' cy='90.3' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "There are four dots, one in each corner."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "How many dots?",
+      "say": "How many dots are on the dice now? Six, five or seven?",
+      "image": "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='37.5' r='9.4' fill='#263238'/><circle cx='39.7' cy='65' r='9.4' fill='#263238'/><circle cx='39.7' cy='92.5' r='9.4' fill='#263238'/><circle cx='90.3' cy='37.5' r='9.4' fill='#263238'/><circle cx='90.3' cy='65' r='9.4' fill='#263238'/><circle cx='90.3' cy='92.5' r='9.4' fill='#263238'/></svg>",
+      "choices": [
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "There are six dots: two rows of three."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "Which dice shows 2?",
+      "say": "Which dice shows two dots?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='65' cy='65' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='65' cy='65' r='9.4' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The dice with two dots is right: one dot in each of two corners."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "Which dice has more dots?",
+      "say": "Which dice has more dots?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='39.7' r='9.4' fill='#263238'/><circle cx='90.3' cy='39.7' r='9.4' fill='#263238'/><circle cx='39.7' cy='90.3' r='9.4' fill='#263238'/><circle cx='90.3' cy='90.3' r='9.4' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='110' rx='17.6' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='39.7' cy='37.5' r='9.4' fill='#263238'/><circle cx='39.7' cy='65' r='9.4' fill='#263238'/><circle cx='39.7' cy='92.5' r='9.4' fill='#263238'/><circle cx='90.3' cy='37.5' r='9.4' fill='#263238'/><circle cx='90.3' cy='65' r='9.4' fill='#263238'/><circle cx='90.3' cy='92.5' r='9.4' fill='#263238'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The dice with six dots has more. Six is more than four."
+    }
+  ]
+}

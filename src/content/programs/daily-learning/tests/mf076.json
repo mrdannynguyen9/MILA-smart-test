@@ -1,0 +1,115 @@
+{
+  "id": "mf076",
+  "programId": "daily-learning",
+  "order": 6076,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Objects: Ball, Box, Can, Cone",
+  "blurb": "Meet the shapes we can hold.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Ball, box, can, cone",
+      "body": "A **ball**, a **box**, a **can** and a **cone**.",
+      "image": "<svg viewBox='0 0 530 200' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='92' r='46' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 24 92 Q 70 117.3 116 92' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='53.9' cy='73.6' rx='10.1' ry='6.9' fill='#FFFFFF' opacity='0.6'/><polygon points='153.7,64 180.3,48 256.3,48 229.7,64' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='229.7,64 256.3,48 256.3,124 229.7,140' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='153.7' y='64' width='76' height='76' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 297 52 L 297 136 A 38 12.2 0 0 0 373 136 L 373 52 Z' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='352.1' y='58' width='7.6' height='72' fill='#FFFFFF' opacity='0.3'/><ellipse cx='335' cy='52' rx='38' ry='12.2' fill='#78B8EF' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 460 38 L 416 138 A 44 14.1 0 0 0 504 138 Z' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 466.6 56 L 482 134' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/><text x='70' y='178' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>ball</text><text x='205' y='178' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>box</text><text x='335' y='178' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>can</text><text x='460' y='178' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>cone</text></svg>",
+      "say": "These are things we can hold. A ball is round all over. A box has flat sides and corners. A can is round, with a flat top and a flat bottom. A cone has a flat round bottom and a point at the top."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one is a ball?",
+      "say": "Which one is a ball?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='18.7,46 45.3,30 121.3,30 94.7,46' fill='#6DB2EE' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='94.7,46 121.3,30 121.3,106 94.7,122' fill='#1666AC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='18.7' y='46' width='76' height='76' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#43A047' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#2F7032' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The ball is round all over, like the green one."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one is a can?",
+      "say": "Which one is a can?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 32 30 L 32 112 A 38 12.2 0 0 0 108 112 L 108 30 Z' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='87.1' y='36' width='7.6' height='70' fill='#FFFFFF' opacity='0.3'/><ellipse cx='70' cy='30' rx='38' ry='12.2' fill='#BB7CCC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='18.7,46 45.3,30 121.3,30 94.7,46' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='94.7,46 121.3,30 121.3,106 94.7,122' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='18.7' y='46' width='76' height='76' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The can is the purple one: round, with a flat top and a flat bottom."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one is a cone?",
+      "say": "Which one is a cone?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#1E88E5' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#155FA0' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 32 30 L 32 112 A 38 12.2 0 0 0 108 112 L 108 30 Z' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='87.1' y='36' width='7.6' height='70' fill='#FFFFFF' opacity='0.3'/><ellipse cx='70' cy='30' rx='38' ry='12.2' fill='#EF8886' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The cone is the green one, with a point at the top."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one is a box?",
+      "say": "Which one is a box?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='9,66 35,50.4 131,50.4 105,66' fill='#EE7E7C' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='105,66 131,50.4 131,102.4 105,118' fill='#AC2B28' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='9' y='66' width='96' height='52' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#FDD835' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#B19725' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The box is the red one. It has flat sides and corners. Boxes can be long, too."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "How many balls?",
+      "say": "Look at all the things. How many balls can you see? Three, five or four?",
+      "image": "<svg viewBox='0 0 620 160' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='620' height='160' fill='#FFF8E1'/><rect x='0' y='130' width='620' height='30' fill='#D7CCC8'/><circle cx='40' cy='102' r='28' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 12 102 Q 40 117.4 68 102' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='30.2' cy='90.8' rx='6.2' ry='4.2' fill='#FFFFFF' opacity='0.6'/><polygon points='85,78 103,67.2 155,67.2 137,78' fill='#6DB2EE' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='137,78 155,67.2 155,119.2 137,130' fill='#1666AC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='85' y='78' width='52' height='52' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 169 66 L 169 130 A 26 8.3 0 0 0 221 130 L 221 66 Z' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='206.7' y='72' width='5.2' height='52' fill='#FFFFFF' opacity='0.3'/><ellipse cx='195' cy='66' rx='26' ry='8.3' fill='#8EC691' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='262' cy='106' r='24' fill='#FDD835' stroke='#37474F' stroke-width='3'/><path d='M 238 106 Q 262 119.2 286 106' fill='none' stroke='#B19725' stroke-width='2'/><ellipse cx='253.6' cy='96.4' rx='5.3' ry='3.6' fill='#FFFFFF' opacity='0.6'/><path d='M 330 56 L 300 130 A 30 9.6 0 0 0 360 130 Z' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 334.5 74 L 345 126' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/><circle cx='403' cy='98' r='32' fill='#8E24AA' stroke='#37474F' stroke-width='3'/><path d='M 371 98 Q 403 115.6 435 98' fill='none' stroke='#631977' stroke-width='2'/><ellipse cx='391.8' cy='85.2' rx='7' ry='4.8' fill='#FFFFFF' opacity='0.6'/><polygon points='446,86 466,74 524,74 504,86' fill='#E5C6A1' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='504,86 524,74 524,118 504,130' fill='#A17E52' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='446' y='86' width='58' height='44' fill='#D7A86E' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='552' cy='110' r='20' fill='#43A047' stroke='#37474F' stroke-width='3'/><path d='M 532 110 Q 552 121 572 110' fill='none' stroke='#2F7032' stroke-width='2'/><ellipse cx='545' cy='102' rx='4.4' ry='3' fill='#FFFFFF' opacity='0.6'/><path d='M 582 90 L 582 130 A 14 4.5 0 0 0 610 130 L 610 90 Z' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='602.3' y='96' width='2.8' height='28' fill='#FFFFFF' opacity='0.3'/><ellipse cx='596' cy='90' rx='14' ry='4.5' fill='#EF8886' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Four balls: red, yellow, purple and a small green one."
+    }
+  ]
+}

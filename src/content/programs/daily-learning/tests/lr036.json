@@ -1,0 +1,87 @@
+{
+  "id": "lr036",
+  "programId": "daily-learning",
+  "order": 5036,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Buzz",
+  "blurb": "Buzz the bug is looking for a snug spot.",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "zz"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "little"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Buzz",
+      "kind": "Story",
+      "body": "Buzz, buzz! Buzz is a little bug.\n\nBuzz lands on a red cup. It has fizz in it! Fizz, fizz! Buzz hops up.\n\nBuzz lands on Kit the cat. Kit has fuzz. Buzz is snug in the fuzz.\n\nKit naps. Buzz naps in Kit's fuzz. Buzz, buzz, buzz!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><path d='M88.2 144.2 q15.6 2.6 13 13 q-2.6 7.8 -15.6 5.2' fill='none' stroke='#E03131' stroke-width='5.2'/><path d='M49.2 136.4 L90.8 136.4 L85.6 178 L54.4 178 Z' fill='#E03131'/><circle cx='66' cy='128' r='3' fill='#A5D8FF'/><circle cx='74' cy='120' r='2.5' fill='#A5D8FF'/><circle cx='70' cy='112' r='2' fill='#A5D8FF'/><rect x='140' y='166' width='140' height='16' rx='3' fill='#4DABF7'/><rect x='140' y='166' width='11.7' height='16' fill='#FFD8A8'/><rect x='163.3' y='166' width='11.7' height='16' fill='#FFD8A8'/><rect x='186.7' y='166' width='11.7' height='16' fill='#FFD8A8'/><rect x='210' y='166' width='11.7' height='16' fill='#FFD8A8'/><rect x='233.3' y='166' width='11.7' height='16' fill='#FFD8A8'/><rect x='256.7' y='166' width='11.7' height='16' fill='#FFD8A8'/><path d='M176.6 153.6 Q151 128 160.6 105.6' fill='none' stroke='#F4A340' stroke-width='8' stroke-linecap='round'/><ellipse cx='202.2' cy='153.6' rx='32' ry='20.8' fill='#F4A340'/><rect x='179.8' y='163.2' width='9.6' height='12.8' fill='#F4A340'/><rect x='218.2' y='163.2' width='9.6' height='12.8' fill='#F4A340'/><polygon points='227.8,118.4 231,96 243.8,112' fill='#F4A340'/><polygon points='250.2,112 263,96 266.2,118.4' fill='#F4A340'/><circle cx='247' cy='128' r='20.8' fill='#F4A340'/><circle cx='239' cy='124.8' r='3.2' fill='#333'/><circle cx='255' cy='124.8' r='3.2' fill='#333'/><circle cx='247' cy='134.4' r='2.9' fill='#E86A8B'/><text x='240' y='104' font-size='26' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='270' y='80' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>buzz!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Buzz land on first?",
+      "say": "What does Buzz land on first? A cup, a hat, a log or a bed?",
+      "choices": [
+        "☕",
+        "🎩",
+        "🪵",
+        "🛏️"
+      ],
+      "answer": 0,
+      "explanation": "Buzz lands on a red cup first."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who has fuzz?",
+      "say": "Who has fuzz? A fish, a frog, a snake or a cat?",
+      "choices": [
+        "🐟",
+        "🐸",
+        "🐍",
+        "🐱"
+      ],
+      "answer": 3,
+      "explanation": "Kit the cat has fuzz."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "mf078",
+  "programId": "daily-learning",
+  "order": 6078,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Objects: Find the Shape",
+  "blurb": "Find balls, boxes, cans and cones around us.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Shapes around us",
+      "body": "An orange is like a **ball**. A present is like a **box**.",
+      "image": "<svg viewBox='0 0 440 130' xmlns='http://www.w3.org/2000/svg'><text x='55' y='60' font-size='70' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='165' y='60' font-size='70' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='275' y='60' font-size='70' text-anchor='middle' dominant-baseline='central'>🥫</text><text x='385' y='60' font-size='70' text-anchor='middle' dominant-baseline='central'>🍦</text></svg>",
+      "say": "These shapes are all around us! An orange is like a ball. A present is like a box. A can of food is like a can. An ice cream cone is like a cone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "What shape is the basketball like?",
+      "say": "Look at the basketball. What shape is it like? A box, a cone, a ball or a can?",
+      "image": "<svg viewBox='0 0 160 140' xmlns='http://www.w3.org/2000/svg'><text x='80' y='70' font-size='100' text-anchor='middle' dominant-baseline='central'>🏀</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><polygon points='18.7,46 45.3,30 121.3,30 94.7,46' fill='#6DB2EE' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='94.7,46 121.3,30 121.3,106 94.7,122' fill='#1666AC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='18.7' y='46' width='76' height='76' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#A02825' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 32 30 L 32 112 A 38 12.2 0 0 0 108 112 L 108 30 Z' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='87.1' y='36' width='7.6' height='70' fill='#FFFFFF' opacity='0.3'/><ellipse cx='70' cy='30' rx='38' ry='12.2' fill='#BB7CCC' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "A basketball is like a ball: round all over."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which is shaped like a can?",
+      "say": "Which one is shaped like a can? A drum, a soccer ball or a present?",
+      "choices": [
+        "🥁",
+        "⚽",
+        "🎁"
+      ],
+      "answer": 0,
+      "explanation": "The drum is shaped like a can: round, with a flat top and a flat bottom."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which is shaped like a box?",
+      "say": "Which one is shaped like a box? An ice cream, a dice or a basketball?",
+      "choices": [
+        "🍦",
+        "🎲",
+        "🏀"
+      ],
+      "answer": 1,
+      "explanation": "The dice is shaped like a box. It has flat sides and corners."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "What shape is it like?",
+      "say": "You see these orange things on the road. What shape is it like? A can, a ball or a cone?",
+      "image": "<svg viewBox='0 0 160 190' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='158' width='120' height='16' rx='3' fill='#E65100' stroke='#37474F' stroke-width='3'/><polygon points='80,18 116,158 44,158' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='68.7,62 91.3,62 96.9,84 63.1,84' fill='#FFFFFF'/><polygon points='59.7,96 100.3,96 106,118 54,118' fill='#FFFFFF'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 32 30 L 32 112 A 38 12.2 0 0 0 108 112 L 108 30 Z' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='87.1' y='36' width='7.6' height='70' fill='#FFFFFF' opacity='0.3'/><ellipse cx='70' cy='30' rx='38' ry='12.2' fill='#78B8EF' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='72' r='48' fill='#43A047' stroke='#37474F' stroke-width='3'/><path d='M 22 72 Q 70 98.4 118 72' fill='none' stroke='#2F7032' stroke-width='2'/><ellipse cx='53.2' cy='52.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M 70 16 L 26 112 A 44 14.1 0 0 0 114 112 Z' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 76.6 34 L 92 108' stroke='#FFFFFF' stroke-width='5' opacity='0.35' stroke-linecap='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "It is like a cone: a point at the top and a wide bottom."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.objects",
+      "prompt": "Tap the two things like a ball.",
+      "say": "Tap the two things shaped like a ball. A tennis ball, a present, a soccer ball and a can of food.",
+      "choices": [
+        "🎾",
+        "🎁",
+        "⚽",
+        "🥫"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The tennis ball and the soccer ball are shaped like a ball: round all over."
+    }
+  ]
+}

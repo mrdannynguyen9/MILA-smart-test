@@ -100,6 +100,21 @@ Written by helper writers, checked by independent reviewers, `check-content` mus
   to 20), no written content needed.
 - Pictures: simple, clear SVG drawings made by script (no photos).
 
+### Prep Term 2 (written and reviewed 2026-12-17)
+
+Same formats and rules as Term 1 (content guide, "Daily Learning: Prep"); writers plus independent reviewers.
+- **Sound of the Day** so025–so036 (order 4025–4036), in this order: **v, w, x, y, z, zz, qu, sh, ch, th, ng, nk**.
+  x is taught at the end of words (fox, box, six); y as at the start of *yes*; qu as at the start of *queen*;
+  th as in *this* and *thin*; ng and nk at the end (ring, pink). Codes VC2EFLY03–06.
+- **Little Reader** lr031–lr060 (order 5031–5060): stories using the Term 2 sounds as they arrive, longer (30–80
+  words) and with Magic Words up to the Term 2 list. Codes VC2EFLY05, 07, 09, 12.
+- **Magic Words**: 20 more (31–50) added to `magicwords.json`: there, little, all, some, when, were, her, by, for,
+  your, who, old, out, down, from, into, day, play, love, push.
+- **Maths Fun** mf041–mf080 (order 6041–6080), 8 weekly topics: numbers to 10 (order, before/after), how many at a
+  glance and ten frames, parts of 5 and 10, adding stories, taking-away stories, numbers to 20, how long things take
+  and simple money (coins, buying one thing), 3D objects around us (ball, box, can, cone). Codes VC2MFN01–N06,
+  VC2MFM01, VC2MFSP01.
+
 ## 8. How it is built (for the record)
 
 - The same **`daily-learning`** program and engine as his brother's (checklist, order, review screens, records saved as

@@ -1,0 +1,130 @@
+{
+  "id": "so031",
+  "programId": "daily-learning",
+  "order": 4031,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "qu",
+  "blurb": "Two letters, one sound: qu, like in queen!",
+  "timeLimitMin": 5,
+  "sound": "qu",
+  "lesson": [
+    {
+      "title": "qu",
+      "body": "**q** and **u** together: **qu**\n\n🫅 **qu**een   🦆 **qu**ack   **qu**ick",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>qu</text></svg>",
+      "say": "Here are two letters that work together: Q and U. They make the sound at the start of queen, quack and quick."
+    },
+    {
+      "title": "Best friends",
+      "body": "**q** nearly always has **u** next to it.\n\n**qu**een   **qu**ack   **qu**ick",
+      "say": "The letter Q nearly always has the letter U next to it. They are best friends!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.qu",
+      "prompt": "Which one starts like **quack**?",
+      "say": "Which one starts like quack? Queen, cat, sun or bed?",
+      "choices": [
+        "🫅",
+        "🐱",
+        "☀️",
+        "🛏️"
+      ],
+      "answer": 0,
+      "explanation": "Queen starts like quack. They both start with Q and U."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.qu",
+      "prompt": "🦆 A duck says quack. Which letters are at the start of **quack**?",
+      "say": "A duck says quack. Which letters are at the start of quack?",
+      "choices": [
+        "d",
+        "qu",
+        "m",
+        "b"
+      ],
+      "answer": 1,
+      "explanation": "Quack starts with Q and U."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.qu",
+      "prompt": "Which word starts with **qu**?",
+      "say": "Which word starts with Q and U? Tap it.",
+      "choices": [
+        "kit",
+        "sit",
+        "fit",
+        "quit"
+      ],
+      "answer": 3,
+      "explanation": "Quit starts with Q and U."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word quiz. A quiz is a game with questions. Tap the letters in order.",
+      "items": [
+        "qu",
+        "i",
+        "z"
+      ],
+      "explanation": "Quiz is Q U, then I, then zed."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🦆 Build the word. Tap the letters in order.",
+      "say": "Build the word quack, like a duck. Tap the letters in order.",
+      "items": [
+        "qu",
+        "a",
+        "ck"
+      ],
+      "explanation": "Quack is Q U, then the letter A, then C K."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word quilt. A quilt is a warm cover for a bed. Tap the letters in order.",
+      "items": [
+        "qu",
+        "i",
+        "l",
+        "t"
+      ],
+      "explanation": "Quilt is Q U, I, L, T."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.qu",
+      "prompt": "Tap the word that starts with **qu**.",
+      "say": "Find the word that starts with Q and U. Tap it.",
+      "sentence": "The duck said quack",
+      "answer": [
+        3
+      ],
+      "explanation": "Quack starts with Q and U."
+    }
+  ]
+}

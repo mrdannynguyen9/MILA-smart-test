@@ -1,0 +1,134 @@
+{
+  "id": "so026",
+  "programId": "daily-learning",
+  "order": 4026,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter w",
+  "blurb": "Today's sound: w, like in web!",
+  "timeLimitMin": 5,
+  "sound": "w",
+  "lesson": [
+    {
+      "title": "w W",
+      "body": "**w** is the sound at the start of\n\n🕸️ **w**eb   🍉 **w**atermelon   🪱 **w**orm",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>w W</text></svg>",
+      "say": "This is the letter W. It makes the sound at the start of web, watermelon and worm."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.w",
+      "prompt": "Which one starts like **web**?",
+      "say": "Which one starts like web? Bed, watch, cat or sun?",
+      "choices": [
+        "🛏️",
+        "⌚",
+        "🐱",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "Watch starts like web. They both start with the letter W."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.w",
+      "prompt": "🍉 Which letter does watermelon start with?",
+      "say": "Look at the watermelon. Which letter does watermelon start with?",
+      "choices": [
+        "v",
+        "m",
+        "w",
+        "n"
+      ],
+      "answer": 2,
+      "explanation": "Watermelon starts with the letter W."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.w",
+      "prompt": "Tap the **two** that start like **worm**.",
+      "say": "Tap the two that start like worm. Wave, dog, web or pig?",
+      "choices": [
+        "🌊",
+        "🐶",
+        "🕸️",
+        "🐷"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Wave and web start with the letter W, like worm."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word wet. Rain makes us wet. Tap the letters in order.",
+      "items": [
+        "w",
+        "e",
+        "t"
+      ],
+      "explanation": "Wet is W, E, T."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **web**",
+      "say": "Read the word. Which picture matches it? Bed, web, bee or dog?",
+      "choices": [
+        "🛏️",
+        "🕸️",
+        "🐝",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "The word says web."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **win**.",
+      "say": "Find the word win, like win a race. Tap it.",
+      "choices": [
+        "pin",
+        "win",
+        "wig",
+        "bin"
+      ],
+      "answer": 1,
+      "explanation": "Win is W, I, N."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **wig**?",
+      "say": "Which one rhymes with wig? Pig, dog, sun or cat?",
+      "choices": [
+        "🐷",
+        "🐶",
+        "☀️",
+        "🐱"
+      ],
+      "answer": 0,
+      "explanation": "Wig and pig rhyme. They end the same way."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "mf058",
+  "programId": "daily-learning",
+  "order": 6058,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05",
+    "VC2MFN01"
+  ],
+  "title": "Hop Along",
+  "blurb": "Count on along a number line.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Hop along",
+      "body": "The frog starts on **3** and hops **2** more. It lands on **5**.",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><path d='M 180 108 Q 205 68 230 108' fill='none' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><path d='M 230 108 Q 255 68 280 108' fill='none' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='180' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "say": "This is a number line. The frog starts on three. It hops two more: hop, hop! It lands on five. Three and two more make five."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Where does the frog land?",
+      "say": "The frog starts on two and hops one more. Where does it land? Four, three or one?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><path d='M 130 108 Q 155 68 180 108' fill='none' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='130' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": 1,
+      "explanation": "It lands on three. Two and one more make three."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Where does the frog land?",
+      "say": "The frog starts on four and hops two more. Hop, hop! Where does it land? Six, five or seven?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><path d='M 230 108 Q 255 68 280 108' fill='none' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><path d='M 280 108 Q 305 68 330 108' fill='none' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='230' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "6",
+        "5",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "It lands on six. Four and two more make six."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Where will the frog land?",
+      "say": "The frog is on five. It hops three more. Count the hops: one, two, three. Where will it land? Seven, eight or nine?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><text x='280' y='82' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "It lands on eight. Five and three more make eight."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Where will the frog land?",
+      "say": "The frog is on six. It hops one more. Where will it land? Seven, five or eight?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><text x='330' y='82' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "7",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "It lands on seven. Six and one more make seven."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Where will the frog land?",
+      "say": "The frog is on seven. It hops three more, all the way to the end! Where will it land? Nine, ten or eight?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><text x='380' y='82' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "9",
+        "10",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "It lands on ten. Seven and three more make ten."
+    }
+  ]
+}

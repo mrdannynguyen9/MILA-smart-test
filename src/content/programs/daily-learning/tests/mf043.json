@@ -1,0 +1,114 @@
+{
+  "id": "mf043",
+  "programId": "daily-learning",
+  "order": 6043,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01"
+  ],
+  "title": "Before and After",
+  "blurb": "Find the number just before or after.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Before and after",
+      "body": "The number **before** 4 is **3**. The number **after** 4 is **5**.",
+      "image": "<svg viewBox='0 0 426 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='33' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='93' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><rect x='126' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='153' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><rect x='186' y='6' width='54' height='54' rx='10' fill='#FFF3C4' stroke='#64B5F6' stroke-width='3'/><text x='213' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><rect x='246' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='273' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><rect x='306' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='333' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><rect x='366' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='393' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text></svg>",
+      "say": "Look at four. The number just before four is three. The number just after four is five. After means one more. Before means one less."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What comes after 5?",
+      "say": "What number comes just after five? Four, six or seven?",
+      "image": "<svg viewBox='0 0 126 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='33' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='93' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Six comes after five. Five, six!"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What comes before 3?",
+      "say": "What number comes just before three? Two, four or one?",
+      "image": "<svg viewBox='0 0 126 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='33' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='93' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text></svg>",
+      "choices": [
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Two comes before three. Two, three!"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What comes after 8?",
+      "say": "What number comes just after eight? Seven, ten or nine?",
+      "image": "<svg viewBox='0 0 126 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='33' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='93' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "7",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Nine comes after eight. Eight, nine!"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What comes before 10?",
+      "say": "What number comes just before ten? Eight, nine or seven?",
+      "image": "<svg viewBox='0 0 126 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='33' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='93' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text></svg>",
+      "choices": [
+        "8",
+        "9",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Nine comes before ten. Nine, ten!"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Where does the frog land?",
+      "say": "The frog is on four. It hops one step forward. Which number does it land on? Three, six or five?",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='15' y1='120' x2='545' y2='120' stroke='#37474F' stroke-width='4' stroke-linecap='round'/><line x1='30' y1='110' x2='30' y2='130' stroke='#37474F' stroke-width='3'/><text x='30' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>0</text><line x1='80' y1='110' x2='80' y2='130' stroke='#37474F' stroke-width='3'/><text x='80' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>1</text><line x1='130' y1='110' x2='130' y2='130' stroke='#37474F' stroke-width='3'/><text x='130' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>2</text><line x1='180' y1='110' x2='180' y2='130' stroke='#37474F' stroke-width='3'/><text x='180' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>3</text><line x1='230' y1='110' x2='230' y2='130' stroke='#37474F' stroke-width='3'/><text x='230' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text><line x1='280' y1='110' x2='280' y2='130' stroke='#37474F' stroke-width='3'/><text x='280' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>5</text><line x1='330' y1='110' x2='330' y2='130' stroke='#37474F' stroke-width='3'/><text x='330' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><line x1='380' y1='110' x2='380' y2='130' stroke='#37474F' stroke-width='3'/><text x='380' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text><line x1='430' y1='110' x2='430' y2='130' stroke='#37474F' stroke-width='3'/><text x='430' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text><line x1='480' y1='110' x2='480' y2='130' stroke='#37474F' stroke-width='3'/><text x='480' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>9</text><line x1='530' y1='110' x2='530' y2='130' stroke='#37474F' stroke-width='3'/><text x='530' y='152' font-size='24' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>10</text><text x='230' y='82' font-size='40' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "3",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "The frog lands on five. One more than four is five."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Which number goes in the middle?",
+      "say": "Which number goes between six and eight? Seven, five or nine?",
+      "image": "<svg viewBox='0 0 186 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='33' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>6</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='93' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='126' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='153' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>8</text></svg>",
+      "choices": [
+        "7",
+        "5",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Seven goes in the middle. Six, seven, eight."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "mf073",
+  "programId": "daily-learning",
+  "order": 6073,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Money: Our Coins",
+  "blurb": "Gold and silver coins.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Australian coins",
+      "body": "Some coins are **silver**. The **gold** coins are dollars: **$1** and **$2**.",
+      "image": "<svg viewBox='0 0 566 131' xmlns='http://www.w3.org/2000/svg'><circle cx='46' cy='65.5' r='31' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='46' cy='65.5' r='24' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='46' y='65.5' font-size='19' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>5</text><circle cx='127' cy='65.5' r='38' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='127' cy='65.5' r='31' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='127' y='65.5' font-size='24' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>10</text><circle cx='222.5' cy='65.5' r='45.5' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='222.5' cy='65.5' r='38.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='222.5' y='65.5' font-size='28' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>20</text><polygon points='379.3,78.6 366.2,101.2 343.6,114.3 317.4,114.3 294.8,101.2 281.7,78.6 281.7,52.4 294.8,29.8 317.4,16.7 343.6,16.7 366.2,29.8 379.3,52.4' fill='#D5DDE2' stroke='#78909C' stroke-width='3' stroke-linejoin='round'/><circle cx='330.5' cy='65.5' r='43.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='330.5' y='65.5' font-size='31' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>50</text><circle cx='433' cy='65.5' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='433' cy='65.5' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='433' y='65.5' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='518' cy='65.5' r='33' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='518' cy='65.5' r='26' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='518' y='65.5' font-size='20' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$2</text></svg>",
+      "say": "These are Australian coins. Some coins are silver and some coins are gold. The gold coins are dollars. The one dollar coin is gold. The two dollar coin is gold too, and it is small."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Which coin is gold?",
+      "say": "Look at the three coins. Which coin is gold?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='60' cy='60' r='31' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='24' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>10</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='45.5' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='60' cy='60' r='38.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='28' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>20</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The one dollar coin is gold. The other two coins are silver."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Which is the $2 coin?",
+      "say": "Which one is the two dollar coin?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='33' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='26' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='20' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$2</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='60' cy='60' r='31' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='24' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>10</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The two dollar coin is the small gold coin with a 2 on it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Which is the $1 coin?",
+      "say": "Which one is the one dollar coin?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='45.5' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='60' cy='60' r='38.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='28' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>20</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='33' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='26' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='20' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$2</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The one dollar coin is the bigger gold coin with a 1 on it."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "How many gold coins?",
+      "say": "Look at all the coins. How many gold coins are there? Seven, three or four?",
+      "image": "<svg viewBox='0 0 646 131' xmlns='http://www.w3.org/2000/svg'><circle cx='53' cy='65.5' r='38' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='53' cy='65.5' r='31' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='53' y='65.5' font-size='24' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>10</text><circle cx='141' cy='65.5' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='141' cy='65.5' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='141' y='65.5' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='236.5' cy='65.5' r='45.5' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='236.5' cy='65.5' r='38.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='236.5' y='65.5' font-size='28' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>20</text><circle cx='325' cy='65.5' r='33' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='325' cy='65.5' r='26' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='325' y='65.5' font-size='20' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$2</text><circle cx='399' cy='65.5' r='31' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='399' cy='65.5' r='24' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='399' y='65.5' font-size='19' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>5</text><circle cx='480' cy='65.5' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='480' cy='65.5' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='480' y='65.5' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><polygon points='629.3,78.6 616.2,101.2 593.6,114.3 567.4,114.3 544.8,101.2 531.7,78.6 531.7,52.4 544.8,29.8 567.4,16.7 593.6,16.7 616.2,29.8 629.3,52.4' fill='#D5DDE2' stroke='#78909C' stroke-width='3' stroke-linejoin='round'/><circle cx='580.5' cy='65.5' r='43.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='580.5' y='65.5' font-size='31' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>50</text></svg>",
+      "choices": [
+        "7",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Three gold coins: two one dollar coins and one two dollar coin. The others are silver."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Which coin is not round?",
+      "say": "Which coin is not round?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#D5DDE2' stroke='#78909C' stroke-width='3'/><circle cx='60' cy='60' r='31' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='24' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>10</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='108.8,73.1 95.7,95.7 73.1,108.8 46.9,108.8 24.3,95.7 11.2,73.1 11.2,46.9 24.3,24.3 46.9,11.2 73.1,11.2 95.7,24.3 108.8,46.9' fill='#D5DDE2' stroke='#78909C' stroke-width='3' stroke-linejoin='round'/><circle cx='60' cy='60' r='43.5' fill='none' stroke='#78909C' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='31' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>50</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The fifty cent coin is not round. It has lots of straight edges."
+    }
+  ]
+}

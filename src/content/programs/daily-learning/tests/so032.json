@@ -1,0 +1,137 @@
+{
+  "id": "so032",
+  "programId": "daily-learning",
+  "order": 4032,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "sh",
+  "blurb": "Two letters, one sound: sh, like in ship!",
+  "timeLimitMin": 5,
+  "sound": "sh",
+  "lesson": [
+    {
+      "title": "sh",
+      "body": "**s** and **h** together: **sh**\n\n🚢 **sh**ip   🐚 **sh**ell   🦈 **sh**ark",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>sh</text></svg>",
+      "say": "Here are two letters that work together: S and H. They make the sound at the start of ship, shell and shark. It is the sound we make when we ask someone to be quiet."
+    },
+    {
+      "title": "At the end too",
+      "body": "**sh** can come at the **end** of a word too.\n\n🐟 fi**sh**   di**sh**   wi**sh**",
+      "say": "S and H can come at the end of a word too, like fish, dish and wish."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.sh",
+      "prompt": "Which one starts like **ship**?",
+      "say": "Which one starts like ship? Sun, sheep, cat or bee?",
+      "choices": [
+        "☀️",
+        "🐑",
+        "🐱",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "Sheep starts like ship. They both start with S and H."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.sh",
+      "prompt": "Tap the **two** that start like **shell**.",
+      "say": "Tap the two that start like shell. Shoe, sock, shark or sun?",
+      "choices": [
+        "👞",
+        "🧦",
+        "🦈",
+        "☀️"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Shoe and shark start with S and H, like shell."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.sh",
+      "prompt": "🐟 Which letters are at the end of fish?",
+      "say": "Look at the fish. Which letters are at the end of fish?",
+      "choices": [
+        "ss",
+        "sh",
+        "s",
+        "ck"
+      ],
+      "answer": 1,
+      "explanation": "Fish ends with S and H."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🚢 Build the word. Tap the letters in order.",
+      "say": "Build the word ship. Tap the letters in order.",
+      "items": [
+        "sh",
+        "i",
+        "p"
+      ],
+      "explanation": "Ship is S H, then I, then P."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🐟 Build the word. Tap the letters in order.",
+      "say": "Build the word fish. Tap the letters in order.",
+      "items": [
+        "f",
+        "i",
+        "sh"
+      ],
+      "explanation": "Fish is F, I, then S H."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **shell**",
+      "say": "Read the word. Which picture matches it? Bell, shell, ship or fish?",
+      "choices": [
+        "🔔",
+        "🐚",
+        "🚢",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "The word says shell."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **shell**?",
+      "say": "Which one rhymes with shell? Bell, dog, sun or cat?",
+      "choices": [
+        "🔔",
+        "🐶",
+        "☀️",
+        "🐱"
+      ],
+      "answer": 0,
+      "explanation": "Shell and bell rhyme. They end the same way."
+    }
+  ]
+}

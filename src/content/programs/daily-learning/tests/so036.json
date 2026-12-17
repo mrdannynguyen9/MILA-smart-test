@@ -1,0 +1,132 @@
+{
+  "id": "so036",
+  "programId": "daily-learning",
+  "order": 4036,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "nk at the end",
+  "blurb": "Two letters at the end: nk, like in pink!",
+  "timeLimitMin": 5,
+  "sound": "nk",
+  "lesson": [
+    {
+      "title": "nk",
+      "body": "**n** and **k** together at the **end**: **nk**\n\n🩷 pi**nk**   🥤 dri**nk**   si**nk**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>nk</text></svg>",
+      "say": "Here are two letters that work together at the end of a word: N and K. They make the sound at the end of pink, drink and sink."
+    },
+    {
+      "title": "ng or nk?",
+      "body": "si**ng**   si**nk**\n\nri**ng**   ri**nk**",
+      "say": "Listen: sing and sink. They sound nearly the same, but sink ends with N and K, and sing ends with N and G."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.nk",
+      "prompt": "Which one ends like **pink**?",
+      "say": "Which one ends like pink? Drink, ring, cat or sun?",
+      "choices": [
+        "🥤",
+        "💍",
+        "🐱",
+        "☀️"
+      ],
+      "answer": 0,
+      "explanation": "Drink ends like pink. They both end with N and K."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.nk",
+      "prompt": "Which letters are at the end of **sink**?",
+      "say": "Listen: sink. Which letters are at the end of sink?",
+      "choices": [
+        "ng",
+        "nk",
+        "ck",
+        "n"
+      ],
+      "answer": 1,
+      "explanation": "Sink ends with N and K."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🩷 Build the word. Tap the letters in order.",
+      "say": "Build the word pink. Tap the letters in order.",
+      "items": [
+        "p",
+        "i",
+        "nk"
+      ],
+      "explanation": "Pink is P, I, then N K."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Which sound comes first, next and last? Make the word.",
+      "say": "Build the word think. Tap the letters in order.",
+      "items": [
+        "th",
+        "i",
+        "nk"
+      ],
+      "explanation": "Think is T H, then I, then N K."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **sink**.",
+      "say": "Find the word sink. Tap it.",
+      "choices": [
+        "sing",
+        "sink",
+        "sick",
+        "sit"
+      ],
+      "answer": 1,
+      "explanation": "Sink is S, I, then N K."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "sound.nk",
+      "prompt": "Tap the **two** words that end with **nk**.",
+      "say": "Find the two words that end with N and K. Tap them.",
+      "sentence": "I think the bed is pink",
+      "answer": [
+        1,
+        5
+      ],
+      "explanation": "Think and pink end with N and K."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **sink**?",
+      "say": "Which one rhymes with sink? Drink, dog, sun or bee?",
+      "choices": [
+        "🥤",
+        "🐶",
+        "☀️",
+        "🐝"
+      ],
+      "answer": 0,
+      "explanation": "Sink and drink rhyme. They end the same way."
+    }
+  ]
+}

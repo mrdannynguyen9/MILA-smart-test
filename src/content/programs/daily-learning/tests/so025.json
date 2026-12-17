@@ -1,0 +1,131 @@
+{
+  "id": "so025",
+  "programId": "daily-learning",
+  "order": 4025,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter v",
+  "blurb": "Today's sound: v, like in van!",
+  "timeLimitMin": 5,
+  "sound": "v",
+  "lesson": [
+    {
+      "title": "v V",
+      "body": "**v** is the sound at the start of\n\n🚐 **v**an   🌋 **v**olcano   🎻 **v**iolin",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>v V</text></svg>",
+      "say": "This is the letter V. It makes the sound at the start of van, volcano and violin."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.v",
+      "prompt": "Which one starts like **van**?",
+      "say": "Which one starts like van? Violin, dog, sun or cat?",
+      "choices": [
+        "🎻",
+        "🐶",
+        "☀️",
+        "🐱"
+      ],
+      "answer": 0,
+      "explanation": "Violin starts like van. They both start with the letter V."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.v",
+      "prompt": "🌋 Which letter does volcano start with?",
+      "say": "Look at the volcano. Which letter does volcano start with?",
+      "choices": [
+        "f",
+        "v",
+        "b",
+        "n"
+      ],
+      "answer": 1,
+      "explanation": "Volcano starts with the letter V."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.v",
+      "prompt": "Tap the **two** that start like **volcano**.",
+      "say": "Tap the two that start like volcano. Van, bee, violin or fish?",
+      "choices": [
+        "🚐",
+        "🐝",
+        "🎻",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Van and violin start with the letter V, like volcano."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🚐 Build the word. Tap the letters in order.",
+      "say": "Build the word van. Tap the letters in order.",
+      "items": [
+        "v",
+        "a",
+        "n"
+      ],
+      "explanation": "Van is V, then the letter A, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word vet. A vet looks after sick animals. Tap the letters in order.",
+      "items": [
+        "v",
+        "e",
+        "t"
+      ],
+      "explanation": "Vet is V, E, T."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **van**",
+      "say": "Read the word. Which picture matches it? Dog, van, apple or bell?",
+      "choices": [
+        "🐶",
+        "🚐",
+        "🍎",
+        "🔔"
+      ],
+      "answer": 1,
+      "explanation": "The word says van."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🌋 Clap the word **volcano**. How many claps?",
+      "say": "Clap the word volcano. Vol, cay, no. How many claps? One, two or three?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Vol-ca-no has three claps."
+    }
+  ]
+}

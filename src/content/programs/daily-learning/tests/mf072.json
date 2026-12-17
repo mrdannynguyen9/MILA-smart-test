@@ -1,0 +1,95 @@
+{
+  "id": "mf072",
+  "programId": "daily-learning",
+  "order": 6072,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Time: Longer or Shorter?",
+  "blurb": "Which takes more time?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Which takes longer?",
+      "body": "Washing hands: **short** time. A bath: **longer** time.",
+      "image": "<svg viewBox='0 0 400 170' xmlns='http://www.w3.org/2000/svg'><text x='100' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🧼</text><text x='100' y='145' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>short</text><text x='300' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🛁</text><text x='300' y='145' font-size='26' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>longer</text></svg>",
+      "say": "Washing your hands takes a short time. Having a bath takes a longer time."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes longer?",
+      "say": "Which takes a longer time: a tree growing big and tall, or picking a flower?",
+      "choices": [
+        "🌳",
+        "🌸"
+      ],
+      "answer": 0,
+      "explanation": "A tree growing big and tall takes a very long time, many years. Picking a flower is quick."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is quicker?",
+      "say": "Which is quicker: a whole day at school, or putting on one sock?",
+      "choices": [
+        "🏫",
+        "🧦"
+      ],
+      "answer": 1,
+      "explanation": "Putting on one sock is quicker. A day at school takes a long time."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes the longest?",
+      "say": "Which takes the longest time: putting on your shoes, a whole day at school, or one clap?",
+      "choices": [
+        "👟",
+        "🏫",
+        "👏"
+      ],
+      "answer": 1,
+      "explanation": "A whole day at school takes the longest. Putting on shoes and one clap are quicker."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "prep.measure",
+      "prompt": "Tap the two things that take a long time.",
+      "say": "Tap the two things that take a long time. A tree growing tall, a balloon popping, a whole day at the beach, and one clap.",
+      "choices": [
+        "🌳",
+        "🎈",
+        "🏖️",
+        "👏"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "A tree growing tall and a day at the beach take a long time. A balloon popping and a clap are quick."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes more time?",
+      "say": "Which takes more time: counting to twenty, or counting to three?",
+      "choices": [
+        "20",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Counting to twenty takes more time: there are more numbers to say."
+    }
+  ]
+}

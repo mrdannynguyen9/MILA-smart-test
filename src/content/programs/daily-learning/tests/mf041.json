@@ -1,0 +1,124 @@
+{
+  "id": "mf041",
+  "programId": "daily-learning",
+  "order": 6041,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01",
+    "VC2MFN03"
+  ],
+  "title": "Count and Match",
+  "blurb": "Count how many, up to 10.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Touch and count",
+      "body": "Touch each one and count. The **last number** you say tells you **how many**.",
+      "image": "<svg viewBox='0 0 392 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='351' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+      "say": "Let's count the apples. Touch each apple as you count. One, two, three, four, five, six. The last number we said was six, so there are six apples."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many ducks?",
+      "say": "Touch each duck and count. How many ducks are there? Four, six or five?",
+      "image": "<svg viewBox='0 0 330 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "choices": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "There are five ducks."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many stars?",
+      "say": "Count the stars. How many stars are there? Seven, six or eight?",
+      "image": "<svg viewBox='0 0 268 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+      "choices": [
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "There are seven stars: four on top and three under them."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "Which one has 8 balloons?",
+      "say": "Count the balloons in each picture. Which picture has eight balloons?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='227' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+        "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+        "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The picture with eight balloons is right: five on top and three under them."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "Which one has this many?",
+      "say": "Look at the number. Which picture has that many cookies?",
+      "image": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='108' height='108' rx='16' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><text x='60' y='63' font-size='80' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>4</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 268 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+        "<svg viewBox='0 0 268 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+        "<svg viewBox='0 0 268 82' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The number is four, so the picture with four cookies is right."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many fish?",
+      "say": "Count the fish carefully. How many fish are there? Ten, nine or eight?",
+      "image": "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='227' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "10",
+        "9",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "There are nine fish: five on top and four under them."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many cookies are on the plate?",
+      "say": "Uh oh! Someone ate all the cookies. How many cookies are on the plate now? One, two or zero?",
+      "image": "<svg viewBox='0 0 236 112' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='118' cy='56' rx='113' ry='51' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><ellipse cx='118' cy='56' rx='96' ry='38' fill='none' stroke='#CFD8DC' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "There are zero cookies. Zero means none at all."
+    }
+  ]
+}

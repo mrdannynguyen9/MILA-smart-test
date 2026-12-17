@@ -1,0 +1,132 @@
+{
+  "id": "so033",
+  "programId": "daily-learning",
+  "order": 4033,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ch",
+  "blurb": "Two letters, one sound: ch, like in chick!",
+  "timeLimitMin": 5,
+  "sound": "ch",
+  "lesson": [
+    {
+      "title": "ch",
+      "body": "**c** and **h** together: **ch**\n\n🐤 **ch**ick   🧀 **ch**eese   🪑 **ch**air",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ch</text></svg>",
+      "say": "Here are two letters that work together: C and H. They make the sound at the start of chick, cheese and chair. A train goes choo choo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ch",
+      "prompt": "Which one starts like **chick**?",
+      "say": "Which one starts like chick? Cat, cheese, sun or dog?",
+      "choices": [
+        "🐱",
+        "🧀",
+        "☀️",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "Cheese starts like chick. They both start with C and H."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ch",
+      "prompt": "Tap the **two** that start like **chair**.",
+      "say": "Tap the two that start like chair. Cherries, ship, chick or sun?",
+      "choices": [
+        "🍒",
+        "🚢",
+        "🐤",
+        "☀️"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Cherries and chick start with C and H, like chair."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ch",
+      "prompt": "🧀 Which letters are at the start of cheese?",
+      "say": "Look at the cheese. Which letters are at the start of cheese?",
+      "choices": [
+        "c",
+        "sh",
+        "ch",
+        "k"
+      ],
+      "answer": 2,
+      "explanation": "Cheese starts with C and H."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word chip, like a hot chip. Tap the letters in order.",
+      "items": [
+        "ch",
+        "i",
+        "p"
+      ],
+      "explanation": "Chip is C H, then I, then P."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🐤 Put the sounds together to make the baby bird word.",
+      "say": "Build the word chick. Tap the letters in order.",
+      "items": [
+        "ch",
+        "i",
+        "ck"
+      ],
+      "explanation": "Chick is C H, then I, then C K."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "sound.ch",
+      "prompt": "Which word ends with **ch**?",
+      "say": "Which word ends with C and H? Tap it.",
+      "choices": [
+        "rip",
+        "rich",
+        "rib",
+        "rim"
+      ],
+      "answer": 1,
+      "explanation": "Rich ends with C and H."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **chip**?",
+      "say": "Which one rhymes with chip? Ship, cat, bee or dog?",
+      "choices": [
+        "🚢",
+        "🐱",
+        "🐝",
+        "🐶"
+      ],
+      "answer": 0,
+      "explanation": "Chip and ship rhyme. They end the same way."
+    }
+  ]
+}

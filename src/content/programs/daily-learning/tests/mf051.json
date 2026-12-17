@@ -1,0 +1,117 @@
+{
+  "id": "mf051",
+  "programId": "daily-learning",
+  "order": 6051,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04"
+  ],
+  "title": "Making 5",
+  "blurb": "Two parts make 5.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Parts of 5",
+      "body": "**3** red and **2** yellow make **5** counters. 3 and 2 make 5.",
+      "image": "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "say": "Here are five counters. Three are red and two are yellow. Three and two make five."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are yellow?",
+      "say": "Here are five counters. Some are red and some are yellow. How many are yellow? Two, one or three?",
+      "image": "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "One is yellow. Four red and one yellow make five."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "Which one shows 2 red and 3 yellow?",
+      "say": "Which picture shows two red counters and three yellow counters?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The picture with two red and three yellow is right. Two and three make five."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many more to make 5?",
+      "say": "We need five counters. We have two. How many more do we need to make five? Three, two or four?",
+      "image": "<svg viewBox='0 0 330 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='23' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='23' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='23' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='6 4'/><circle cx='220' cy='40' r='23' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='6 4'/><circle cx='280' cy='40' r='23' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='6 4'/></svg>",
+      "choices": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "We need three more. Two and three make five."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many ducks on the grass?",
+      "say": "There are five ducks. Some are in the pond and some are on the grass. How many ducks are on the grass? Three, two or five?",
+      "image": "<svg viewBox='0 0 520 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='300' height='200' rx='16' fill='#BBDEFB' stroke='none' stroke-width='0'/><rect x='300' y='0' width='220' height='200' rx='16' fill='#C5E1A5' stroke='none' stroke-width='0'/><text x='60' y='60' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='150' y='60' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='60' y='140' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='370' y='100' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='450' y='100' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "choices": [
+        "3",
+        "2",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Two ducks are on the grass. Three in the pond and two on the grass make five."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "Which two numbers make 5?",
+      "say": "Which two numbers make five? Four and one, two and two, or one and one?",
+      "choices": [
+        "4 and 1",
+        "2 and 2",
+        "1 and 1"
+      ],
+      "answer": 0,
+      "explanation": "Four and one make five."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are yellow?",
+      "say": "All five counters are red. How many are yellow? One, zero or five?",
+      "image": "<svg viewBox='0 0 320 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='100' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='160' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='220' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='280' cy='40' r='22.8' fill='#E53935' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "0",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Zero are yellow. Five red and zero yellow make five."
+    }
+  ]
+}

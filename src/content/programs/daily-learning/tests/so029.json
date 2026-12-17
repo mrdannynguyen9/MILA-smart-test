@@ -1,0 +1,133 @@
+{
+  "id": "so029",
+  "programId": "daily-learning",
+  "order": 4029,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter z",
+  "blurb": "Today's sound: z, like in zebra!",
+  "timeLimitMin": 5,
+  "sound": "z",
+  "lesson": [
+    {
+      "title": "z Z",
+      "body": "**z** is the sound at the start of\n\n🦓 **z**ebra   0️⃣ **z**ero   **z**ip",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>z Z</text></svg>",
+      "say": "This is the letter zed. It makes the sound at the start of zebra, zero and zip."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.z",
+      "prompt": "Which one starts like **zebra**?",
+      "say": "Which one starts like zebra? Zero, cat, bee or dog?",
+      "choices": [
+        "0️⃣",
+        "🐱",
+        "🐝",
+        "🐶"
+      ],
+      "answer": 0,
+      "explanation": "Zero starts like zebra. They both start with the letter zed."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.z",
+      "prompt": "🦓 Which letter does zebra start with?",
+      "say": "Look at the zebra. Which letter does zebra start with?",
+      "choices": [
+        "s",
+        "z",
+        "x",
+        "v"
+      ],
+      "answer": 1,
+      "explanation": "Zebra starts with the letter zed."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.z",
+      "prompt": "Tap the **two** that start like **zip**.",
+      "say": "Tap the two that start like zip. Zebra, sun, zero or fish?",
+      "choices": [
+        "🦓",
+        "☀️",
+        "0️⃣",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Zebra and zero start with the letter zed, like zip."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word zip, like the zip on your jacket. Tap the letters in order.",
+      "items": [
+        "z",
+        "i",
+        "p"
+      ],
+      "explanation": "Zip is zed, I, P."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **zip**.",
+      "say": "Find the word zip. Tap it.",
+      "choices": [
+        "sip",
+        "tip",
+        "zip",
+        "lip"
+      ],
+      "answer": 2,
+      "explanation": "Zip starts with the letter zed."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **zip**?",
+      "say": "Which one rhymes with zip? Ship, cat, bee or sun?",
+      "choices": [
+        "🚢",
+        "🐱",
+        "🐝",
+        "☀️"
+      ],
+      "answer": 0,
+      "explanation": "Zip and ship rhyme. They end the same way."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🦓 Clap the word **zebra**. How many claps?",
+      "say": "Clap the word zebra. Zee, bra. How many claps? One, two or three?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Ze-bra has two claps."
+    }
+  ]
+}

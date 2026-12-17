@@ -1,0 +1,114 @@
+{
+  "id": "mf052",
+  "programId": "daily-learning",
+  "order": 6052,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04"
+  ],
+  "title": "How Many Hiding?",
+  "blurb": "Find the missing part.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "How many are hiding?",
+      "body": "There are **5** ladybirds. We can see **3**. So **2** are hiding under the leaf!",
+      "image": "<svg viewBox='0 0 392 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='180' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><path d='M 222 125 Q 232 10 377 30 Q 387 130 222 125 Z' fill='#66BB6A' stroke='#2E7D32' stroke-width='4'/><path d='M 232 117 Q 302 75 364 40' fill='none' stroke='#2E7D32' stroke-width='3'/></svg>",
+      "say": "There are five ladybirds. We can see three. Some are hiding under the leaf. Three and two make five, so two ladybirds are hiding."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are five ladybirds. You can see four. How many are hiding under the leaf? Two, one or three?",
+      "image": "<svg viewBox='0 0 456 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='180' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='244' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐞</text><path d='M 286 125 Q 296 10 441 30 Q 451 130 286 125 Z' fill='#66BB6A' stroke='#2E7D32' stroke-width='4'/><path d='M 296 117 Q 366 75 428 40' fill='none' stroke='#2E7D32' stroke-width='3'/></svg>",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "One ladybird is hiding. Four and one make five."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are five fish. You can see two. How many fish are hiding behind the rock? Three, two or four?",
+      "image": "<svg viewBox='0 0 328 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='328' height='150' rx='16' fill='#E3F2FD'/><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐟</text><path d='M 156 135 Q 153 25 238 23 Q 323 25 320 135 Z' fill='#9E9E9E' stroke='#616161' stroke-width='4'/></svg>",
+      "choices": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Three fish are hiding. Two and three make five."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are five birds. You can see one. How many birds are hiding behind the cloud? Three, five or four?",
+      "image": "<svg viewBox='0 0 264 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='264' height='150' rx='16' fill='#E1F5FE'/><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐦</text><g fill='#FFFFFF' stroke='#90A4AE' stroke-width='8'><circle cx='134' cy='90' r='42'/><circle cx='214' cy='90' r='42'/><circle cx='174' cy='60' r='50'/><rect x='134' y='60' width='80' height='72'/></g><g fill='#FFFFFF'><circle cx='134' cy='90' r='42'/><circle cx='214' cy='90' r='42'/><circle cx='174' cy='60' r='50'/><rect x='134' y='60' width='80' height='72'/></g></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Four birds are hiding. One and four make five."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are six snails. You can see four. How many snails are hiding under the leaf? One, two or three?",
+      "image": "<svg viewBox='0 0 456 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='110' width='456' height='40' fill='#A5D6A7'/><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='180' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='244' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐌</text><path d='M 286 125 Q 296 10 441 30 Q 451 130 286 125 Z' fill='#66BB6A' stroke='#2E7D32' stroke-width='4'/><path d='M 296 117 Q 366 75 428 40' fill='none' stroke='#2E7D32' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Two snails are hiding. Four and two make six."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are under the card?",
+      "say": "There are ten counters. A card covers some of them. You can see seven. How many are under the card? Two, four or three?",
+      "image": "<svg viewBox='0 0 304 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='14' width='280' height='112' rx='4' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='68' y1='14' x2='68' y2='126' stroke='#37474F' stroke-width='3'/><line x1='124' y1='14' x2='124' y2='126' stroke='#37474F' stroke-width='3'/><line x1='180' y1='14' x2='180' y2='126' stroke='#37474F' stroke-width='3'/><line x1='236' y1='14' x2='236' y2='126' stroke='#37474F' stroke-width='3'/><line x1='12' y1='70' x2='292' y2='70' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='152' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='208' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='264' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><rect x='120' y='62' width='176' height='72' rx='8' fill='#B0BEC5' stroke='#78909C' stroke-width='3'/></svg>",
+      "choices": [
+        "2",
+        "4",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Three are under the card. Seven and three make ten."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many are hiding?",
+      "say": "There are five frogs. You can see all five. How many frogs are hiding under the leaf? Zero, one or five?",
+      "image": "<svg viewBox='0 0 520 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='52' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='116' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='180' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='244' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='308' y='85' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><path d='M 350 125 Q 360 10 505 30 Q 515 130 350 125 Z' fill='#66BB6A' stroke='#2E7D32' stroke-width='4'/><path d='M 360 117 Q 430 75 492 40' fill='none' stroke='#2E7D32' stroke-width='3'/></svg>",
+      "choices": [
+        "0",
+        "1",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Zero frogs are hiding. We can see all five."
+    }
+  ]
+}

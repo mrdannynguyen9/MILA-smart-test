@@ -1,0 +1,99 @@
+{
+  "id": "mf062",
+  "programId": "daily-learning",
+  "order": 6062,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Take Away: Yum, Eaten Up!",
+  "blurb": "Some get eaten. How many are left?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Cross them out",
+      "body": "5 cookies. 2 are eaten. **3 are left.**",
+      "image": "<svg viewBox='0 0 350 102' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='338' height='90' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='237' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍪</text><line x1='213' y1='27' x2='261' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='261' y1='27' x2='213' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='299' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍪</text><line x1='275' y1='27' x2='323' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='323' y1='27' x2='275' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "say": "There were five cookies on the plate. Two cookies got eaten, so we cross them out. Now count the cookies that are left: one, two, three. Three cookies are left!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many strawberries are left?",
+      "say": "There are six strawberries. Two strawberries get eaten. They have a cross. How many strawberries are left? Four, three or six?",
+      "image": "<svg viewBox='0 0 350 164' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='338' height='152' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='237' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='299' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍓</text><line x1='275' y1='27' x2='323' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='323' y1='27' x2='275' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='51' y='113' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍓</text><line x1='27' y1='89' x2='75' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='75' y1='89' x2='27' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "choices": [
+        "4",
+        "3",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Four strawberries are left. Six strawberries, and two are eaten, leaves four."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many cupcakes are left?",
+      "say": "Four cupcakes are on the plate. Dad eats one cupcake. How many cupcakes are left? Two, three or five?",
+      "image": "<svg viewBox='0 0 288 102' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='276' height='90' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='237' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🧁</text><line x1='213' y1='27' x2='261' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='261' y1='27' x2='213' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Three cupcakes are left. Four cupcakes, and Dad eats one, leaves three."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many cookies were eaten?",
+      "say": "Look at the cookies. The ones with a cross were eaten. How many cookies were eaten? Two, four or six?",
+      "image": "<svg viewBox='0 0 350 164' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='338' height='152' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='237' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='299' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍪</text><line x1='275' y1='27' x2='323' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='323' y1='27' x2='275' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='51' y='113' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍪</text><line x1='27' y1='89' x2='75' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='75' y1='89' x2='27' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "choices": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Two cookies were eaten: the two with a cross. Four cookies are left."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many bananas are left?",
+      "say": "A monkey has three bananas. It eats two bananas. How many bananas are left? One, two or three?",
+      "image": "<svg viewBox='0 0 226 102' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='214' height='90' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍌</text><line x1='89' y1='27' x2='137' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='137' y1='27' x2='89' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍌</text><line x1='151' y1='27' x2='199' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='199' y1='27' x2='151' y2='75' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "One banana is left. Three bananas, and the monkey eats two, leaves one."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many apples are left?",
+      "say": "Eight apples are in the bowl. The children eat three apples. How many apples are left? Six, five or three?",
+      "image": "<svg viewBox='0 0 350 164' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='338' height='152' rx='26' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='51' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='113' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='175' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='237' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='299' y='51' font-size='48' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='51' y='113' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍎</text><line x1='27' y1='89' x2='75' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='75' y1='89' x2='27' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='113' y='113' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍎</text><line x1='89' y1='89' x2='137' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='137' y1='89' x2='89' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><text x='175' y='113' font-size='48' text-anchor='middle' dominant-baseline='central' opacity='0.45'>🍎</text><line x1='151' y1='89' x2='199' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/><line x1='199' y1='89' x2='151' y2='137' stroke='#D32F2F' stroke-width='6' stroke-linecap='round'/></svg>",
+      "choices": [
+        "6",
+        "5",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Five apples are left. Eight apples, and three are eaten, leaves five."
+    }
+  ]
+}

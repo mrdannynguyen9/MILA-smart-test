@@ -232,9 +232,15 @@ function checkPrep(where, t, program) {
     for (const w of new Set(storyWords)) {
       const lw = w.toLowerCase()
       if (words.includes(lw)) continue
-      if (!decodable(lw.replace(/'s$/, 's'), sounds)) err(where, `"${w}" can't be read with sounds [${sounds.join(' ')}] and isn't one of its Magic Words`)
-      // Short words ending in a vowel (go, me, he) have a long vowel sound, not taught in Prep Term 1.
-      else if (/^[^aeiou]+[aeiou]$/.test(lw)) err(where, `"${w}" has a long vowel sound: use it only as a Magic Word (needsWords)`)
+      // Sound pairs must be taught as pairs: "ship" needs sh, not s + h.
+      const pair = ['tch', 'sh', 'ch', 'th', 'ng', 'nk', 'qu', 'ck'].find((d) => lw.includes(d) && !sounds.includes(d))
+      if (pair) err(where, `"${w}" needs the sound "${pair}" (add it to needsSounds once it is taught)`)
+      else if (!decodable(lw.replace(/'s$/, 's'), sounds)) err(where, `"${w}" can't be read with sounds [${sounds.join(' ')}] and isn't one of its Magic Words`)
+      // Letters that look decodable but make sounds not taught in Prep: long vowels at the end (go, me, my),
+      // vowel pairs (see, rain, out), vowel + w/y (saw, day), vowel + r (car, her, for) and a final y (funny).
+      // (The u in qu is part of the qu sound, not a vowel.)
+      else if (/^[^aeiou]+[aeiouy]$/.test(lw.replace(/qu/g, 'q')) || /[aeiou][aeiou]|[aeiou][wy]|[aeiou]r(?![aeiou])|.y$/.test(lw.replace(/qu/g, 'q')))
+        err(where, `"${w}" uses a sound not taught in Prep (long vowel, vowel pair, ar/er/or or y): use it only as a Magic Word (needsWords)`)
     }
     const count = (t.passages[0].body.match(/[A-Za-z']+/g) ?? []).length
     if (count < 8 || count > 80) warn.push(`${where}: story has ${count} words (aim for 15–60)`)

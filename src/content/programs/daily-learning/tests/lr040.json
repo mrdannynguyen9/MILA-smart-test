@@ -1,0 +1,90 @@
+{
+  "id": "lr040",
+  "programId": "daily-learning",
+  "order": 5040,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "The Quiz",
+  "blurb": "Dad has a silly quiz. Can you answer it?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "f",
+    "l",
+    "y",
+    "z",
+    "qu"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "and",
+    "no"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Quiz",
+      "kind": "Story",
+      "body": "Dad has a quiz. Kim and Sam sit on the rug.\n\nCan a log run? No!\n\nCan a frog hop? Yes!\n\nCan a duck quack? Yes! Quack, quack!\n\nCan a cat quack? No! Kit the cat can not quack.\n\nCan Dad quack? Yes! Dad quacks and quacks. Kim and Sam grin.",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='10' y='172' width='300' height='16' rx='3' fill='#E03131'/><rect x='10' y='172' width='25' height='16' fill='#FFD8A8'/><rect x='60' y='172' width='25' height='16' fill='#FFD8A8'/><rect x='110' y='172' width='25' height='16' fill='#FFD8A8'/><rect x='160' y='172' width='25' height='16' fill='#FFD8A8'/><rect x='210' y='172' width='25' height='16' fill='#FFD8A8'/><rect x='260' y='172' width='25' height='16' fill='#FFD8A8'/><line x1='154' y1='153.6' x2='152.8' y2='180' stroke='#495057' stroke-width='7.2' stroke-linecap='round'/><line x1='166' y1='153.6' x2='167.2' y2='180' stroke='#495057' stroke-width='7.2' stroke-linecap='round'/><line x1='149.2' y1='127.2' x2='136' y2='108' stroke='#F1C27D' stroke-width='6' stroke-linecap='round'/><line x1='170.8' y1='127.2' x2='184' y2='108' stroke='#F1C27D' stroke-width='6' stroke-linecap='round'/><rect x='148' y='120' width='24' height='36' rx='6' fill='#40C057'/><circle cx='160' cy='103.2' r='14.4' fill='#F1C27D'/><path d='M145.6 100.8 Q160 79.2 174.4 100.8 Q160 91.2 145.6 100.8 Z' fill='#343A40'/><circle cx='155.2' cy='104.4' r='1.9' fill='#333'/><circle cx='164.8' cy='104.4' r='1.9' fill='#333'/><path d='M155.8 110.4 Q160 115.4 164.2 110.4' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M46 136 Q43 150 51 152 L69 152 Q77 150 74 136 A14 14 0 0 0 46 136 Z' fill='#343A40'/><path d='M56 178 L80 178 L82 182' fill='none' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='69' y1='156' x2='78' y2='170' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='50' y='150' width='20' height='28' rx='5' fill='#F06595'/><circle cx='60' cy='136' r='12' fill='#F1C27D'/><path d='M48 134 Q60 116 72 134 Q60 126 48 134 Z' fill='#343A40'/><circle cx='56' cy='137' r='1.6' fill='#333'/><circle cx='64' cy='137' r='1.6' fill='#333'/><path d='M56.5 142 Q60 146.2 63.5 142' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M256 178 L280 178 L282 182' fill='none' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='269' y1='156' x2='278' y2='170' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='250' y='150' width='20' height='28' rx='5' fill='#4DABF7'/><circle cx='260' cy='136' r='12' fill='#F1C27D'/><path d='M248 134 Q260 116 272 134 Q260 126 248 134 Z' fill='#5B3A29'/><circle cx='256' cy='137' r='1.6' fill='#333'/><circle cx='264' cy='137' r='1.6' fill='#333'/><path d='M256.5 142 Q260 146.2 263.5 142' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><text x='160' y='48' font-family='sans-serif' font-size='18' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>quack, quack!</text><text x='250' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='70' y='60' font-size='26' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Which one can quack?",
+      "say": "Which one can quack? A cat, a fish, a duck or a dog?",
+      "choices": [
+        "🐱",
+        "🐟",
+        "🦆",
+        "🐶"
+      ],
+      "answer": 2,
+      "explanation": "A duck can quack."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who quacks at the end?",
+      "say": "Who quacks at the end? Dad, Mum, Nan or a baby?",
+      "choices": [
+        "👨",
+        "👩",
+        "👵",
+        "👶"
+      ],
+      "answer": 0,
+      "explanation": "Dad quacks and quacks."
+    }
+  ]
+}

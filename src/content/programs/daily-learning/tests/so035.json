@@ -1,0 +1,129 @@
+{
+  "id": "so035",
+  "programId": "daily-learning",
+  "order": 4035,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ng at the end",
+  "blurb": "Two letters at the end: ng, like in ring!",
+  "timeLimitMin": 5,
+  "sound": "ng",
+  "lesson": [
+    {
+      "title": "ng",
+      "body": "**n** and **g** together at the **end**: **ng**\n\n💍 ri**ng**   si**ng**   ki**ng**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ng</text></svg>",
+      "say": "Here are two letters that work together at the end of a word: N and G. They make the sound at the end of ring, sing and king."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ng",
+      "prompt": "Which one ends like **sing**?",
+      "say": "Which one ends like sing? Ring, sun, cat or dog?",
+      "choices": [
+        "💍",
+        "☀️",
+        "🐱",
+        "🐶"
+      ],
+      "answer": 0,
+      "explanation": "Ring ends like sing. They both end with N and G."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.ng",
+      "prompt": "💍 Which letters are at the end of ring?",
+      "say": "Look at the ring. Which letters are at the end of ring?",
+      "choices": [
+        "n",
+        "ng",
+        "g",
+        "ck"
+      ],
+      "answer": 1,
+      "explanation": "Ring ends with N and G."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word king. Tap the letters in order.",
+      "items": [
+        "k",
+        "i",
+        "ng"
+      ],
+      "explanation": "King is K, I, then N G."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word sing, like sing a song. Tap the letters in order.",
+      "items": [
+        "s",
+        "i",
+        "ng"
+      ],
+      "explanation": "Sing is S, I, then N G."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **ring**",
+      "say": "Read the word. Which picture matches it? Dog, bell, ring or bee?",
+      "choices": [
+        "🐶",
+        "🔔",
+        "💍",
+        "🐝"
+      ],
+      "answer": 2,
+      "explanation": "The word says ring."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "sound.ng",
+      "prompt": "Which word ends with **ng**?",
+      "say": "Which word ends with N and G? Tap it.",
+      "choices": [
+        "log",
+        "lot",
+        "long",
+        "lock"
+      ],
+      "answer": 2,
+      "explanation": "Long ends with N and G."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **king**?",
+      "say": "Which one rhymes with king? Cat, ring, sun or bed?",
+      "choices": [
+        "🐱",
+        "💍",
+        "☀️",
+        "🛏️"
+      ],
+      "answer": 1,
+      "explanation": "King and ring rhyme. They end the same way."
+    }
+  ]
+}

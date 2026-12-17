@@ -1,0 +1,111 @@
+{
+  "id": "mf075",
+  "programId": "daily-learning",
+  "order": 6075,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Money: Let's Go Shopping",
+  "blurb": "Pay with dollar coins.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Pay for it",
+      "body": "The apple costs **$2**. Pay with **2** one dollar coins.",
+      "image": "<svg viewBox='0 0 480 140' xmlns='http://www.w3.org/2000/svg'><text x='70' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🍎</text><polygon points='120,70 136,47 190,47 190,93 136,93' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='134' cy='70' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='164' y='71' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$2</text><circle cx='270' cy='70' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='270' cy='70' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='270' y='70' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='362' cy='70' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='362' cy='70' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='362' y='70' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+      "say": "At the shop, the price tag tells us how much something costs. This apple costs two dollars. We can pay with two one dollar coins: one, two."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Pay $3 for the ice cream.",
+      "say": "The ice cream costs three dollars. Which coins are exactly three dollars?",
+      "image": "<svg viewBox='0 0 480 140' xmlns='http://www.w3.org/2000/svg'><text x='70' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🍦</text><polygon points='120,70 136,47 190,47 190,93 136,93' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='134' cy='70' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='164' y='71' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$3</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 360 110' xmlns='http://www.w3.org/2000/svg'><circle cx='136' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='136' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='136' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='224' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='224' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='224' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+        "<svg viewBox='0 0 360 110' xmlns='http://www.w3.org/2000/svg'><circle cx='92' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='92' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='92' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='180' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='180' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='180' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='268' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='268' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='268' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+        "<svg viewBox='0 0 360 110' xmlns='http://www.w3.org/2000/svg'><circle cx='180' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='180' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='180' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Three one dollar coins make exactly three dollars, the price of the ice cream."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "How many $1 coins?",
+      "say": "The ball costs four dollars. How many one dollar coins do you need? Four, five or three?",
+      "image": "<svg viewBox='0 0 480 140' xmlns='http://www.w3.org/2000/svg'><text x='70' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>⚽</text><polygon points='120,70 136,47 190,47 190,93 136,93' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='134' cy='70' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='164' y='71' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$4</text></svg>",
+      "choices": [
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Four one dollar coins pay for a ball that costs four dollars."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Does Leo have enough?",
+      "say": "Leo has three one dollar coins. The toy car costs five dollars. Does Leo have enough money? Yes or no?",
+      "image": "<svg viewBox='0 0 516 140' xmlns='http://www.w3.org/2000/svg'><text x='70' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🚗</text><polygon points='120,70 136,47 190,47 190,93 136,93' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='134' cy='70' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='164' y='71' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$5</text><circle cx='270' cy='70' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='270' cy='70' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='270' y='70' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='362' cy='70' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='362' cy='70' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='362' y='70' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='454' cy='70' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='454' cy='70' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='454' y='70' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "answer": 1,
+      "explanation": "No. Leo has three dollars, but the car costs five dollars. He needs two more dollars."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "You have $3. What can you buy?",
+      "say": "You have three one dollar coins. Which one can you buy? The cookie, the teddy, or the kite?",
+      "image": "<svg viewBox='0 0 480 110' xmlns='http://www.w3.org/2000/svg'><circle cx='144' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='144' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='144' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='240' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='240' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='240' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text><circle cx='336' cy='55' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='336' cy='55' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='336' y='55' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 170 130' xmlns='http://www.w3.org/2000/svg'><text x='55' y='65' font-size='72' text-anchor='middle' dominant-baseline='central'>🍪</text><polygon points='95,65 111,42 165,42 165,88 111,88' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='109' cy='65' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='139' y='66' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$3</text></svg>",
+        "<svg viewBox='0 0 170 130' xmlns='http://www.w3.org/2000/svg'><text x='55' y='65' font-size='72' text-anchor='middle' dominant-baseline='central'>🧸</text><polygon points='95,65 111,42 165,42 165,88 111,88' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='109' cy='65' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='139' y='66' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$5</text></svg>",
+        "<svg viewBox='0 0 170 130' xmlns='http://www.w3.org/2000/svg'><text x='55' y='65' font-size='72' text-anchor='middle' dominant-baseline='central'>🪁</text><polygon points='95,65 111,42 165,42 165,88 111,88' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='109' cy='65' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='139' y='66' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$4</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The cookie costs three dollars, and you have three dollars. The teddy and the kite cost more."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.money",
+      "prompt": "Pay with one coin.",
+      "say": "The banana costs two dollars. You can pay with just one coin. Which coin?",
+      "image": "<svg viewBox='0 0 480 140' xmlns='http://www.w3.org/2000/svg'><text x='70' y='70' font-size='80' text-anchor='middle' dominant-baseline='central'>🍌</text><polygon points='120,70 136,47 190,47 190,93 136,93' fill='#FFF59D' stroke='#F9A825' stroke-width='3' stroke-linejoin='round'/><circle cx='134' cy='70' r='4' fill='#FFFFFF' stroke='#F9A825' stroke-width='2'/><text x='164' y='71' font-size='24' font-family='sans-serif' font-weight='bold' fill='#5D4037' text-anchor='middle' dominant-baseline='central'>$2</text></svg>",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='33' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='26' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='20' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$2</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='40' fill='#F2C14E' stroke='#A67C00' stroke-width='3'/><circle cx='60' cy='60' r='33' fill='none' stroke='#A67C00' stroke-width='1.5' opacity='0.7'/><text x='60' y='60' font-size='25' font-family='sans-serif' font-weight='bold' fill='#A67C00' text-anchor='middle' dominant-baseline='central'>$1</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The two dollar coin is worth two dollars: just right for the banana. One dollar is not enough."
+    }
+  ]
+}

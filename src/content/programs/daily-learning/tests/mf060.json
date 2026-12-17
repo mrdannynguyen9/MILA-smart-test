@@ -1,0 +1,120 @@
+{
+  "id": "mf060",
+  "programId": "daily-learning",
+  "order": 6060,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01",
+    "VC2MFN02",
+    "VC2MFN03",
+    "VC2MFN04",
+    "VC2MFN05"
+  ],
+  "title": "Number Fun Review",
+  "blurb": "A bit of everything with numbers!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "You are a number star!",
+      "body": "Counting, order, quick looks, parts and adding. Let's show what you know!",
+      "image": "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='227' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='289' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+      "say": "You have learnt so much about numbers! Counting, numbers in order, quick looks, parts of numbers and adding stories. Let's show what you know!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many trucks?",
+      "say": "Count the trucks. How many trucks are there? Eight, ten or nine?",
+      "image": "<svg viewBox='0 0 330 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='41' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='103' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='165' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='227' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='289' y='41' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='41' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='103' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='165' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text><text x='227' y='103' font-size='48' text-anchor='middle' dominant-baseline='central'>🚚</text></svg>",
+      "choices": [
+        "8",
+        "10",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "There are nine trucks: five on top and four under them."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What comes before 7?",
+      "say": "What number comes just before seven? Six, eight or five?",
+      "image": "<svg viewBox='0 0 126 66' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='54' height='54' rx='10' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='7 5'/><text x='33' y='35' font-size='34' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='66' y='6' width='54' height='54' rx='10' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='93' y='35' font-size='30' font-weight='bold' fill='#1E3A5F' text-anchor='middle' dominant-baseline='central'>7</text></svg>",
+      "choices": [
+        "6",
+        "8",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Six comes before seven. Six, seven!"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.subitise",
+      "prompt": "How many dots?",
+      "say": "Quick look! How many dots are on the dice? Four, six or five?",
+      "image": "<svg viewBox='0 0 116 116' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='96' height='96' rx='15.4' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><circle cx='35.9' cy='35.9' r='8.2' fill='#263238'/><circle cx='80.1' cy='35.9' r='8.2' fill='#263238'/><circle cx='58' cy='58' r='8.2' fill='#263238'/><circle cx='35.9' cy='80.1' r='8.2' fill='#263238'/><circle cx='80.1' cy='80.1' r='8.2' fill='#263238'/></svg>",
+      "choices": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "There are five dots: four corners and one in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many more to make 10?",
+      "say": "How many more counters do we need to fill the ten frame? Four, three or five?",
+      "image": "<svg viewBox='0 0 304 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='14' width='280' height='112' rx='4' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='68' y1='14' x2='68' y2='126' stroke='#37474F' stroke-width='3'/><line x1='124' y1='14' x2='124' y2='126' stroke='#37474F' stroke-width='3'/><line x1='180' y1='14' x2='180' y2='126' stroke='#37474F' stroke-width='3'/><line x1='236' y1='14' x2='236' y2='126' stroke='#37474F' stroke-width='3'/><line x1='12' y1='70' x2='292' y2='70' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='96' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='152' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='208' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='264' cy='42' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/><circle cx='40' cy='98' r='20.2' fill='#E53935' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Four more. Six and four make ten."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many ladybirds now?",
+      "say": "Four ladybirds are on a leaf. Three more fly in. How many ladybirds now? Six, eight or seven?",
+      "image": "<svg viewBox='0 0 480 80' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='220' height='70' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='40' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='90' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='140' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='190' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='265' y='40' font-size='44' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>+</text><rect x='305' y='5' width='170' height='70' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='340' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='390' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='440' y='40' font-size='38' text-anchor='middle' dominant-baseline='central'>🐞</text></svg>",
+      "choices": [
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Seven ladybirds. Four and three more make seven."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.compare",
+      "prompt": "Which group has more snails?",
+      "say": "Which group has more snails?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 244 132' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='38' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='94' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='150' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='206' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='38' y='94' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='94' y='94' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='150' y='94' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='206' y='94' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text></svg>",
+        "<svg viewBox='0 0 244 132' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='38' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='94' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='150' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='206' y='38' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text><text x='38' y='94' font-size='42' text-anchor='middle' dominant-baseline='central'>🐌</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The group with eight snails has more. Eight is more than five."
+    }
+  ]
+}

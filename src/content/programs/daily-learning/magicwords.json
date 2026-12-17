@@ -1,35 +1,205 @@
 {
   "_about": "Prep Magic Words (high-frequency words), introduced in this order: a new word every second session on weekdays, then review. Each sentence is read aloud after the word.",
   "words": [
-    { "word": "I", "sentence": "I can run." },
-    { "word": "a", "sentence": "I see a cat." },
-    { "word": "the", "sentence": "The sun is hot." },
-    { "word": "is", "sentence": "The dog is big." },
-    { "word": "and", "sentence": "Mum and Dad sat down." },
-    { "word": "to", "sentence": "We go to the park." },
-    { "word": "my", "sentence": "This is my hat." },
-    { "word": "go", "sentence": "We can go now." },
-    { "word": "no", "sentence": "No, thank you." },
-    { "word": "we", "sentence": "We like to play." },
-    { "word": "he", "sentence": "He has a red ball." },
-    { "word": "she", "sentence": "She can hop." },
-    { "word": "me", "sentence": "Look at me!" },
-    { "word": "you", "sentence": "I like you." },
-    { "word": "was", "sentence": "It was a big dog." },
-    { "word": "are", "sentence": "You are my friend." },
-    { "word": "they", "sentence": "They sat on the mat." },
-    { "word": "said", "sentence": "Dad said yes." },
-    { "word": "of", "sentence": "I ate a lot of grapes." },
-    { "word": "like", "sentence": "I like apples." },
-    { "word": "see", "sentence": "I can see a bird." },
-    { "word": "look", "sentence": "Look at the moon." },
-    { "word": "come", "sentence": "Come and play with me." },
-    { "word": "here", "sentence": "Come here, puppy." },
-    { "word": "put", "sentence": "Put it in the box." },
-    { "word": "want", "sentence": "I want a drink." },
-    { "word": "what", "sentence": "What is that?" },
-    { "word": "do", "sentence": "What do you see?" },
-    { "word": "have", "sentence": "I have two shoes." },
-    { "word": "one", "sentence": "I have one nose." }
+    {
+      "word": "I",
+      "sentence": "I can run."
+    },
+    {
+      "word": "a",
+      "sentence": "I see a cat."
+    },
+    {
+      "word": "the",
+      "sentence": "The sun is hot."
+    },
+    {
+      "word": "is",
+      "sentence": "The dog is big."
+    },
+    {
+      "word": "and",
+      "sentence": "Mum and Dad sat down."
+    },
+    {
+      "word": "to",
+      "sentence": "We go to the park."
+    },
+    {
+      "word": "my",
+      "sentence": "This is my hat."
+    },
+    {
+      "word": "go",
+      "sentence": "We can go now."
+    },
+    {
+      "word": "no",
+      "sentence": "No, thank you."
+    },
+    {
+      "word": "we",
+      "sentence": "We like to play."
+    },
+    {
+      "word": "he",
+      "sentence": "He has a red ball."
+    },
+    {
+      "word": "she",
+      "sentence": "She can hop."
+    },
+    {
+      "word": "me",
+      "sentence": "Look at me!"
+    },
+    {
+      "word": "you",
+      "sentence": "I like you."
+    },
+    {
+      "word": "was",
+      "sentence": "It was a big dog."
+    },
+    {
+      "word": "are",
+      "sentence": "You are my friend."
+    },
+    {
+      "word": "they",
+      "sentence": "They sat on the mat."
+    },
+    {
+      "word": "said",
+      "sentence": "Dad said yes."
+    },
+    {
+      "word": "of",
+      "sentence": "I ate a lot of grapes."
+    },
+    {
+      "word": "like",
+      "sentence": "I like apples."
+    },
+    {
+      "word": "see",
+      "sentence": "I can see a bird."
+    },
+    {
+      "word": "look",
+      "sentence": "Look at the moon."
+    },
+    {
+      "word": "come",
+      "sentence": "Come and play with me."
+    },
+    {
+      "word": "here",
+      "sentence": "Come here, puppy."
+    },
+    {
+      "word": "put",
+      "sentence": "Put it in the box."
+    },
+    {
+      "word": "want",
+      "sentence": "I want a drink."
+    },
+    {
+      "word": "what",
+      "sentence": "What is that?"
+    },
+    {
+      "word": "do",
+      "sentence": "What do you see?"
+    },
+    {
+      "word": "have",
+      "sentence": "I have two shoes."
+    },
+    {
+      "word": "one",
+      "sentence": "I have one nose."
+    },
+    {
+      "word": "there",
+      "sentence": "There is a cat on the mat."
+    },
+    {
+      "word": "little",
+      "sentence": "The little pup is asleep."
+    },
+    {
+      "word": "all",
+      "sentence": "We all sat down."
+    },
+    {
+      "word": "some",
+      "sentence": "Can I have some milk?"
+    },
+    {
+      "word": "when",
+      "sentence": "When is lunch?"
+    },
+    {
+      "word": "were",
+      "sentence": "The ducks were in the pond."
+    },
+    {
+      "word": "her",
+      "sentence": "That is her bag."
+    },
+    {
+      "word": "by",
+      "sentence": "The dog sat by the door."
+    },
+    {
+      "word": "for",
+      "sentence": "This gift is for you."
+    },
+    {
+      "word": "your",
+      "sentence": "Is this your hat?"
+    },
+    {
+      "word": "who",
+      "sentence": "Who is at the door?"
+    },
+    {
+      "word": "old",
+      "sentence": "My shoes are old."
+    },
+    {
+      "word": "out",
+      "sentence": "Let's go out to play."
+    },
+    {
+      "word": "down",
+      "sentence": "The cat ran down the hill."
+    },
+    {
+      "word": "from",
+      "sentence": "I got a card from Nan."
+    },
+    {
+      "word": "into",
+      "sentence": "The frog hopped into the pond."
+    },
+    {
+      "word": "day",
+      "sentence": "It is a sunny day."
+    },
+    {
+      "word": "play",
+      "sentence": "Can you play with me?"
+    },
+    {
+      "word": "love",
+      "sentence": "I love my family."
+    },
+    {
+      "word": "push",
+      "sentence": "Push the swing, please."
+    }
   ]
 }

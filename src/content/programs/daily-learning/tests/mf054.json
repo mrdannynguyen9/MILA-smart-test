@@ -1,0 +1,98 @@
+{
+  "id": "mf054",
+  "programId": "daily-learning",
+  "order": 6054,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04"
+  ],
+  "title": "Parts of a Number",
+  "blurb": "Find the parts, find the whole.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Two parts, one whole",
+      "body": "**4** sheep in the pen and **3** outside. 4 and 3 make **7** sheep.",
+      "image": "<svg viewBox='0 0 520 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='260' height='170' rx='6' fill='#F1F8E9' stroke='#8D6E63' stroke-width='6'/><text x='70' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='190' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='70' y='135' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='190' y='135' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='330' y='100' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='400' y='100' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='470' y='100' font-size='50' text-anchor='middle' dominant-baseline='central'>🐑</text></svg>",
+      "say": "Four sheep are in the pen. Three sheep are outside. The two parts make the whole. Four and three make seven sheep."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many green apples?",
+      "say": "There are six apples. Four are red. How many are green? Two, three or one?",
+      "image": "<svg viewBox='0 0 400 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='45' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='107' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='169' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='231' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='293' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍏</text><text x='355' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🍏</text></svg>",
+      "choices": [
+        "2",
+        "3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Two apples are green. Four and two make six."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many dots are hiding?",
+      "say": "This domino has six dots altogether. One side has two. How many dots are on the hidden side? Three, five or four?",
+      "image": "<svg viewBox='0 0 220 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='200' height='100' rx='16' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='110' y1='22' x2='110' y2='98' stroke='#37474F' stroke-width='3'/><circle cx='37' cy='37' r='8.5' fill='#263238'/><circle cx='83' cy='83' r='8.5' fill='#263238'/><rect x='116' y='16' width='88' height='88' rx='12' fill='#B0BEC5' stroke='#78909C' stroke-width='3'/><text x='160' y='62' font-size='44' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Four dots are hidden. Two and four make six."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many under the cup?",
+      "say": "There are eight cookies. You can see five. How many cookies are under the cup? Four, three or two?",
+      "image": "<svg viewBox='0 0 500 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='45' y='95' font-size='44' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='107' y='95' font-size='44' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='169' y='95' font-size='44' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='231' y='95' font-size='44' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='293' y='95' font-size='44' text-anchor='middle' dominant-baseline='central'>🍪</text><path d='M 360 140 L 380 40 L 470 40 L 490 140 Z' fill='#4FC3F7' stroke='#37474F' stroke-width='4' stroke-linejoin='round'/><rect x='350' y='136' width='150' height='12' rx='6' fill='#0288D1' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Three cookies are under the cup. Five and three make eight."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "Which two numbers make 10?",
+      "say": "Which two numbers make ten? Four and four, three and five, or five and five?",
+      "choices": [
+        "4 and 4",
+        "3 and 5",
+        "5 and 5"
+      ],
+      "answer": 2,
+      "explanation": "Five and five make ten."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many flowers altogether?",
+      "say": "Four flowers in one pot and three in the other. How many flowers altogether? Six, eight or seven?",
+      "image": "<svg viewBox='0 0 440 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='50' y1='92' x2='90' y2='125' stroke='#43A047' stroke-width='4'/><line x1='90' y1='92' x2='103' y2='125' stroke='#43A047' stroke-width='4'/><line x1='130' y1='92' x2='116' y2='125' stroke='#43A047' stroke-width='4'/><line x1='170' y1='92' x2='130' y2='125' stroke='#43A047' stroke-width='4'/><line x1='290' y1='92' x2='316' y2='125' stroke='#43A047' stroke-width='4'/><line x1='330' y1='92' x2='330' y2='125' stroke='#43A047' stroke-width='4'/><line x1='370' y1='92' x2='343' y2='125' stroke='#43A047' stroke-width='4'/><path d='M 65 120 L 155 120 L 145 190 L 75 190 Z' fill='#CE93D8' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><path d='M 285 120 L 375 120 L 365 190 L 295 190 Z' fill='#CE93D8' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><text x='50' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='90' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='130' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='170' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='290' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='330' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='370' y='80' font-size='40' text-anchor='middle' dominant-baseline='central'>🌸</text></svg>",
+      "choices": [
+        "6",
+        "8",
+        "7"
+      ],
+      "answer": 2,
+      "explanation": "Seven flowers. Four and three make seven."
+    }
+  ]
+}

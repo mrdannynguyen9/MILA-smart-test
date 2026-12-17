@@ -1,0 +1,111 @@
+{
+  "id": "mf070",
+  "programId": "daily-learning",
+  "order": 6070,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01"
+  ],
+  "title": "Numbers to 20: Number Track",
+  "blurb": "Count forwards and backwards to 20.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Count back",
+      "body": "We can count back too: **20, 19, 18**…",
+      "image": "<svg viewBox='0 0 404 90' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='42' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>20</text><rect x='74' y='10' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='106' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>19</text><rect x='138' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='170' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>18</text><rect x='202' y='10' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='234' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>17</text><rect x='266' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='298' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>16</text><rect x='330' y='10' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='362' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>15</text></svg>",
+      "say": "We can count backwards too, like a rocket! Twenty, nineteen, eighteen, seventeen, sixteen, fifteen… Each number is one less."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Count back. What comes next?",
+      "say": "Count back. Twenty, nineteen, eighteen… What number comes next? Seventeen, sixteen or nineteen?",
+      "image": "<svg viewBox='0 0 276 90' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='42' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>20</text><rect x='74' y='10' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='106' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>19</text><rect x='138' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='170' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>18</text><rect x='202' y='10' width='64' height='64' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='234' y='42' font-size='36' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "17",
+        "16",
+        "19"
+      ],
+      "answer": 0,
+      "explanation": "Seventeen. Counting back: twenty, nineteen, eighteen, seventeen."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Where does the frog land?",
+      "say": "The frog is on fourteen. It jumps forward one. Where does it land? Thirteen, fifteen or sixteen?",
+      "image": "<svg viewBox='0 0 404 150' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='70' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='42' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>12</text><rect x='74' y='70' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='106' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>13</text><rect x='138' y='70' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='170' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>14</text><text x='170' y='34' font-size='44' text-anchor='middle' dominant-baseline='central'>🐸</text><rect x='202' y='70' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='234' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>15</text><rect x='266' y='70' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='298' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>16</text><rect x='330' y='70' width='64' height='64' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><text x='362' y='102' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>17</text></svg>",
+      "choices": [
+        "13",
+        "15",
+        "16"
+      ],
+      "answer": 1,
+      "explanation": "Fifteen. One more than fourteen is fifteen."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Which number is in between?",
+      "say": "Which number goes in between eleven and thirteen? Ten, twelve or fourteen?",
+      "image": "<svg viewBox='0 0 212 90' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='42' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>11</text><rect x='74' y='10' width='64' height='64' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='106' y='42' font-size='36' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='138' y='10' width='64' height='64' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><text x='170' y='42' font-size='30' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>13</text></svg>",
+      "choices": [
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Twelve. Eleven, twelve, thirteen."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.order",
+      "prompt": "Put the numbers in order, smallest first.",
+      "say": "Put these numbers in order, from the smallest. Eighteen, sixteen, nineteen and seventeen.",
+      "items": [
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "explanation": "Sixteen, seventeen, eighteen, nineteen: counting on by one."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "Which number is the biggest?",
+      "say": "Which number is the biggest? Fifteen, eleven or nineteen?",
+      "choices": [
+        "15",
+        "11",
+        "19"
+      ],
+      "answer": 2,
+      "explanation": "Nineteen is the biggest. It comes last when we count."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "One more than 19 is…",
+      "say": "What is one more than nineteen? Eighteen, twenty or ten?",
+      "choices": [
+        "18",
+        "20",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Twenty. One more than nineteen is twenty."
+    }
+  ]
+}
