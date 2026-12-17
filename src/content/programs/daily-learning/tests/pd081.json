@@ -1,0 +1,45 @@
+{
+  "id": "pd081",
+  "programId": "daily-learning",
+  "order": 2081,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06",
+    "VC2M3N08"
+  ],
+  "title": "Round and Round",
+  "blurb": "Round the same number three ways.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Kim rounds a number to the nearest **10**, then to the nearest **100**, then to the nearest **1000**. She gets the **same answer all three times**. Which number did she round?",
+      "choices": [
+        "6950",
+        "7049",
+        "6998",
+        "6994"
+      ],
+      "answer": 2,
+      "hint": "Round each number to the nearest 10 first. Which one already lands on a thousand?",
+      "explanation": "1. To the nearest 10: 6950 stays **6950**, 7049 → **7050**, 6998 → **7000**, 6994 → **6990**.\n2. Only 6998 gives a thousand straight away.\n3. 6998 to the nearest 100 is **7000**, and to the nearest 1000 is **7000**. So the answer is **6998**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Two whole numbers both round to **3000** when you round them to the nearest **1000**. What is the **biggest** possible difference between them?",
+      "inputMode": "numeric",
+      "answer": [
+        "999"
+      ],
+      "hint": "Find the smallest number that rounds to 3000, and the biggest one.",
+      "explanation": "1. The smallest number that rounds to 3000 is **2500** (halfway rounds up).\n2. The biggest is **3499**, because 3500 would round to 4000.\n3. Difference: 3499 − 2500 = **999**."
+    }
+  ]
+}

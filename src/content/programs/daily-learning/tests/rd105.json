@@ -1,0 +1,145 @@
+{
+  "id": "rd105",
+  "programId": "daily-learning",
+  "order": 1105,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Make Rice Paper Rolls",
+  "blurb": "Learn to roll fresh Vietnamese rice paper rolls with your own fillings.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Make Rice Paper Rolls",
+      "kind": "Procedure",
+      "body": "Rice paper rolls are a fresh, crunchy snack that comes from Vietnam, where they are called gỏi cuốn. They are fun to make because you can choose your own fillings, and there is no cooking at the table. This recipe makes 8 rolls.\n\n**You will need:**\n\n- 8 round rice paper sheets\n- 100 g thin rice noodles, cooked by an adult and cooled\n- 1 carrot, peeled and grated\n- 1 Lebanese cucumber, cut into thin sticks\n- 8 lettuce leaves\n- a handful of fresh mint leaves\n- 16 cooked prawns, peeled and cut in half (or strips of cooked chicken or tofu)\n- a large shallow dish of warm water\n- a clean, damp tea towel\n- dipping sauce, such as sweet chilli or peanut sauce\n\n**What to do:**\n\n1. Wash your hands. Set out all your fillings in small bowls so they are ready before you start. Rolling is quick, so you don't want to be searching for things halfway through.\n\n2. Dip one sheet of rice paper into the warm water for about 10 seconds. It will still feel a little stiff when you take it out, but it will keep softening as you work.\n\n3. Lay the sheet flat on the damp tea towel. The towel stops it sticking to the bench.\n\n4. Place a lettuce leaf across the bottom third of the sheet. Add a small pile of noodles, some carrot, a few cucumber sticks and two or three mint leaves. Don't overfill it, or the roll will split.\n\n5. Lay four prawn halves in a row on the middle of the sheet, pink side down.\n\n6. Fold the bottom edge up and over the filling. Then fold in the left and right sides, like an envelope.\n\n7. Roll it away from you, keeping it firm and tight, until it is closed. The wet paper will stick to itself.\n\n8. Put the finished roll on a plate and cover it with a damp cloth so it doesn't dry out. Repeat with the rest of the sheets.\n\n9. Serve your rolls straight away with the dipping sauce.\n\n**Tip:** Because rice paper is see-through, the prawns or herbs placed on the middle of the sheet will show through the outside of the roll and make it look beautiful."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which country do rice paper rolls come from?",
+      "choices": [
+        "Japan",
+        "Vietnam",
+        "Italy",
+        "India"
+      ],
+      "answer": 1,
+      "explanation": "The first sentence says rice paper rolls come \"from Vietnam\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to persuade people to visit Vietnam",
+        "to tell a story about a family dinner",
+        "to describe how rice is grown",
+        "to explain how to make rice paper rolls"
+      ],
+      "answer": 3,
+      "explanation": "The text has a list of things you need and numbered steps, so it teaches the reader how to make something."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should you set out all your fillings before you start?",
+      "choices": [
+        "because rolling is quick and you must work without stopping",
+        "so the noodles can cook",
+        "so the rice paper dries out",
+        "because the fillings need to get warm"
+      ],
+      "answer": 0,
+      "explanation": "Step 1 says, \"Rolling is quick, so you don't want to be searching for things halfway through.\""
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Dip a sheet of rice paper in warm water.",
+        "Lay the sheet on the damp tea towel.",
+        "Add lettuce, noodles and vegetables.",
+        "Fold the bottom edge and the sides in.",
+        "Roll it up tightly."
+      ],
+      "explanation": "Steps 2 to 7 give this order: dip, lay it flat, add the fillings, fold, then roll."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What would most likely happen if you put too much filling in a roll?",
+      "choices": [
+        "The roll would taste of chilli.",
+        "The roll would dry out.",
+        "The rice paper would tear open.",
+        "The rice paper would stay stiff."
+      ],
+      "answer": 2,
+      "explanation": "Step 4 warns, \"Don't overfill it, or the roll will split.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is the damp tea towel used for in Step 3?",
+      "choices": [
+        "to dry your hands",
+        "to wrap the prawns",
+        "to cool the noodles",
+        "to stop the rice paper sticking to the bench"
+      ],
+      "answer": 3,
+      "explanation": "Step 3 says, \"The towel stops it sticking to the bench.\""
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **you can see through it**.",
+      "sentence": "Because rice paper is see-through, the prawns or herbs placed on the middle of the sheet will show through the outside of the roll and make it look beautiful.",
+      "answer": [
+        4
+      ],
+      "explanation": "See-through means light passes through it, so you can see what is behind or inside."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why are the steps numbered?",
+      "choices": [
+        "to show how many rolls you will make",
+        "so the reader follows them in the right order",
+        "to count the ingredients",
+        "to show which steps are most important"
+      ],
+      "answer": 1,
+      "explanation": "Numbers show the order of the steps in a procedure. You do step 1 first, then step 2, and so on."
+    }
+  ]
+}

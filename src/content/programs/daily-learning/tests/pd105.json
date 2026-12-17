@@ -1,0 +1,50 @@
+{
+  "id": "pd105",
+  "programId": "daily-learning",
+  "order": 2105,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M04",
+    "VC2M3M03",
+    "VC2M3N08"
+  ],
+  "title": "Day and Night",
+  "blurb": "Use am and pm and read the clock to the minute.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Nurse Kemi starts work at **10:45 pm**. She works for **8 hours**. At what time does she finish?",
+      "choices": [
+        "6:45 am",
+        "6:45 pm",
+        "2:45 am",
+        "7:45 am"
+      ],
+      "answer": 0,
+      "hint": "Count on to midnight first. What happens to pm after midnight?",
+      "explanation": "1. From 10:45 pm to midnight (12:00) is **1 hour 15 minutes**.\n2. 8 hours − 1 hour 15 minutes = **6 hours 45 minutes** after midnight.\n3. Times after midnight are **am**, so she finishes at **6:45 am**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "It is the **afternoon** and this is the time now. Tom's swimming lesson starts in **47 minutes**. What time does it start?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='110' cy='110' r='100' fill='white' stroke='#1F2A44' stroke-width='3'/><line x1='110' y1='22' x2='110' y2='10' stroke='#1F2A44' stroke-width='2.5'/><line x1='119.8' y1='16.5' x2='120.5' y2='10.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='129.5' y1='18.1' x2='130.8' y2='12.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='139' y1='20.6' x2='140.9' y2='14.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='148.2' y1='24.1' x2='150.7' y2='18.6' stroke='#1F2A44' stroke-width='1.2'/><line x1='154' y1='33.8' x2='160' y2='23.4' stroke='#1F2A44' stroke-width='2.5'/><line x1='165.3' y1='34' x2='168.8' y2='29.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='172.9' y1='40.1' x2='176.9' y2='35.7' stroke='#1F2A44' stroke-width='1.2'/><line x1='179.9' y1='47.1' x2='184.3' y2='43.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='186' y1='54.7' x2='190.9' y2='51.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='186.2' y1='66' x2='196.6' y2='60' stroke='#1F2A44' stroke-width='2.5'/><line x1='195.9' y1='71.8' x2='201.4' y2='69.3' stroke='#1F2A44' stroke-width='1.2'/><line x1='199.4' y1='81' x2='205.1' y2='79.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='201.9' y1='90.5' x2='207.8' y2='89.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='203.5' y1='100.2' x2='209.5' y2='99.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='198' y1='110' x2='210' y2='110' stroke='#1F2A44' stroke-width='2.5'/><line x1='203.5' y1='119.8' x2='209.5' y2='120.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='201.9' y1='129.5' x2='207.8' y2='130.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='199.4' y1='139' x2='205.1' y2='140.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='195.9' y1='148.2' x2='201.4' y2='150.7' stroke='#1F2A44' stroke-width='1.2'/><line x1='186.2' y1='154' x2='196.6' y2='160' stroke='#1F2A44' stroke-width='2.5'/><line x1='186' y1='165.3' x2='190.9' y2='168.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='179.9' y1='172.9' x2='184.3' y2='176.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='172.9' y1='179.9' x2='176.9' y2='184.3' stroke='#1F2A44' stroke-width='1.2'/><line x1='165.3' y1='186' x2='168.8' y2='190.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='154' y1='186.2' x2='160' y2='196.6' stroke='#1F2A44' stroke-width='2.5'/><line x1='148.2' y1='195.9' x2='150.7' y2='201.4' stroke='#1F2A44' stroke-width='1.2'/><line x1='139' y1='199.4' x2='140.9' y2='205.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='129.5' y1='201.9' x2='130.8' y2='207.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='119.8' y1='203.5' x2='120.5' y2='209.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='110' y1='198' x2='110' y2='210' stroke='#1F2A44' stroke-width='2.5'/><line x1='100.2' y1='203.5' x2='99.5' y2='209.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='90.5' y1='201.9' x2='89.2' y2='207.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='81' y1='199.4' x2='79.1' y2='205.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='71.8' y1='195.9' x2='69.3' y2='201.4' stroke='#1F2A44' stroke-width='1.2'/><line x1='66' y1='186.2' x2='60' y2='196.6' stroke='#1F2A44' stroke-width='2.5'/><line x1='54.7' y1='186' x2='51.2' y2='190.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='47.1' y1='179.9' x2='43.1' y2='184.3' stroke='#1F2A44' stroke-width='1.2'/><line x1='40.1' y1='172.9' x2='35.7' y2='176.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='34' y1='165.3' x2='29.1' y2='168.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='33.8' y1='154' x2='23.4' y2='160' stroke='#1F2A44' stroke-width='2.5'/><line x1='24.1' y1='148.2' x2='18.6' y2='150.7' stroke='#1F2A44' stroke-width='1.2'/><line x1='20.6' y1='139' x2='14.9' y2='140.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='18.1' y1='129.5' x2='12.2' y2='130.8' stroke='#1F2A44' stroke-width='1.2'/><line x1='16.5' y1='119.8' x2='10.5' y2='120.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='22' y1='110' x2='10' y2='110' stroke='#1F2A44' stroke-width='2.5'/><line x1='16.5' y1='100.2' x2='10.5' y2='99.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='18.1' y1='90.5' x2='12.2' y2='89.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='20.6' y1='81' x2='14.9' y2='79.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='24.1' y1='71.8' x2='18.6' y2='69.3' stroke='#1F2A44' stroke-width='1.2'/><line x1='33.8' y1='66' x2='23.4' y2='60' stroke='#1F2A44' stroke-width='2.5'/><line x1='34' y1='54.7' x2='29.1' y2='51.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='40.1' y1='47.1' x2='35.7' y2='43.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='47.1' y1='40.1' x2='43.1' y2='35.7' stroke='#1F2A44' stroke-width='1.2'/><line x1='54.7' y1='34' x2='51.2' y2='29.1' stroke='#1F2A44' stroke-width='1.2'/><line x1='66' y1='33.8' x2='60' y2='23.4' stroke='#1F2A44' stroke-width='2.5'/><line x1='71.8' y1='24.1' x2='69.3' y2='18.6' stroke='#1F2A44' stroke-width='1.2'/><line x1='81' y1='20.6' x2='79.1' y2='14.9' stroke='#1F2A44' stroke-width='1.2'/><line x1='90.5' y1='18.1' x2='89.2' y2='12.2' stroke='#1F2A44' stroke-width='1.2'/><line x1='100.2' y1='16.5' x2='99.5' y2='10.5' stroke='#1F2A44' stroke-width='1.2'/><text x='146' y='53.6' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='172.4' y='80' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='182' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='172.4' y='152' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='146' y='178.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='110' y='188' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='74' y='178.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='47.6' y='152' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='38' y='116' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='47.6' y='80' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='74' y='53.6' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text><text x='110' y='44' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><line x1='110' y1='110' x2='142.8' y2='147.7' stroke='#1F2A44' stroke-width='7' stroke-linecap='round'/><line x1='110' y1='110' x2='46.1' y2='167.5' stroke='#5B8DEF' stroke-width='4' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1F2A44'/></svg>",
+      "choices": [
+        "5:15 pm",
+        "5:25 am",
+        "5:25 pm",
+        "5:35 pm"
+      ],
+      "answer": 2,
+      "hint": "Read the time first. How many minutes until the next o'clock?",
+      "explanation": "1. The short hand is past 4 and the long hand is 38 minutes past the 12, so it is **4:38 pm** (afternoon).\n2. 4:38 + 22 minutes = **5:00**. That uses 22 of the 47 minutes, leaving 47 − 22 = **25** minutes.\n3. 5:00 + 25 minutes = **5:25 pm**."
+    }
+  ]
+}

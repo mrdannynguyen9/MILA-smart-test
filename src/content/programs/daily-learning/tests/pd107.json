@@ -1,0 +1,45 @@
+{
+  "id": "pd107",
+  "programId": "daily-learning",
+  "order": 2107,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3N08"
+  ],
+  "title": "Calendar Puzzles",
+  "blurb": "Count days and weeks on a calendar.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Today is **Tuesday 9 March**. Lily's party is in **3 weeks and 2 days**. When is the party? (March has **31** days.)",
+      "choices": [
+        "Wednesday 31 March",
+        "Friday 2 April",
+        "Thursday 1 April",
+        "Thursday 30 March"
+      ],
+      "answer": 2,
+      "hint": "3 weeks later is still a Tuesday. What date is that?",
+      "explanation": "1. 3 weeks = 21 days. 9 + 21 = **30 March**, which is a **Tuesday**.\n2. 2 more days: Wednesday 31 March, then **Thursday 1 April** (March has only 31 days).\n3. The party is on **Thursday 1 April**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A month has **31 days**, and the 1st of the month is a **Friday**. Netball training is on **every Saturday and every Sunday**. How many training days are there in the month?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "hint": "Write the dates of the Saturdays. The next Saturday is always 7 days later.",
+      "explanation": "1. Saturdays: **2, 9, 16, 23, 30**, which is 5 Saturdays.\n2. Sundays: **3, 10, 17, 24, 31**, which is 5 Sundays.\n3. 5 + 5 = **10** training days."
+    }
+  ]
+}

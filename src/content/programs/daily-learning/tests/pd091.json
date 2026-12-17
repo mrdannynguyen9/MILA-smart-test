@@ -1,0 +1,44 @@
+{
+  "id": "pd091",
+  "programId": "daily-learning",
+  "order": 2091,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Threes and Fours",
+  "blurb": "Use your 3s and 4s facts.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A café makes **6 omelettes** with **3 eggs** each and **5 cakes** with **4 eggs** each. Eggs come in cartons of **12**. How many cartons must the café open?",
+      "inputMode": "numeric",
+      "suffix": "cartons",
+      "answer": [
+        "4"
+      ],
+      "hint": "How many eggs are needed altogether?",
+      "explanation": "1. Omelettes: 6 × 3 = **18** eggs. Cakes: 5 × 4 = **20** eggs.\n2. Altogether: 18 + 20 = **38** eggs.\n3. 3 cartons hold 36 eggs, which is not enough. The café must open **4** cartons."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mia's dart board only has rings worth **3 points** and **4 points**. She can throw as many darts as she likes. Some scores she can **never** make, like 1 and 2. What is the **biggest** score she can never make?",
+      "inputMode": "numeric",
+      "suffix": "points",
+      "answer": [
+        "5"
+      ],
+      "hint": "List the scores 3, 4, 5, 6, 7 … and check which ones you can make with 3s and 4s.",
+      "explanation": "1. 3, 4, 6 (3 + 3), 7 (3 + 4) and 8 (4 + 4) can be made. **5** can't: one dart gives 3 or 4, and two darts give at least 6.\n2. Once 6, 7 and 8 work, add another 3 to each to get 9, 10, 11, then 12, 13, 14 and so on forever.\n3. So the biggest score she can never make is **5**."
+    }
+  ]
+}

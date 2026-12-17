@@ -1,0 +1,47 @@
+{
+  "id": "pd115",
+  "programId": "daily-learning",
+  "order": 2115,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST02",
+    "VC2M3N08"
+  ],
+  "title": "Graphs with a Scale",
+  "blurb": "Read column graphs where each square stands for 2.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The scale on this graph goes up in **2s**. How many **more** votes did **mango and grapes together** get than **apple and banana together**?",
+      "image": "<svg viewBox='0 0 400 285' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200.0' y='22' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Favourite fruit</text><line x1='60' y1='250' x2='390' y2='250' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='255' font-size='14' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='218.3' x2='390' y2='218.3' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='223.3' font-size='14' text-anchor='end' fill='#1F2A44'>2</text><line x1='60' y1='186.7' x2='390' y2='186.7' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='191.7' font-size='14' text-anchor='end' fill='#1F2A44'>4</text><line x1='60' y1='155' x2='390' y2='155' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='160' font-size='14' text-anchor='end' fill='#1F2A44'>6</text><line x1='60' y1='123.3' x2='390' y2='123.3' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='128.3' font-size='14' text-anchor='end' fill='#1F2A44'>8</text><line x1='60' y1='91.7' x2='390' y2='91.7' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='96.7' font-size='14' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='60' x2='390' y2='60' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='65' font-size='14' text-anchor='end' fill='#1F2A44'>12</text><line x1='60' y1='60' x2='60' y2='250' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='250' x2='390' y2='250' stroke='#1F2A44' stroke-width='2'/><text x='20' y='46' font-size='13' text-anchor='start' fill='#1F2A44'>Votes</text><rect x='78' y='123.3' width='46' height='126.7' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='101' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>apple</text><rect x='158' y='170.8' width='46' height='79.2' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='181' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>banana</text><rect x='238' y='75.8' width='46' height='174.2' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='261' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>mango</text><rect x='318' y='155' width='46' height='95' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='341' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>grapes</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Some columns stop halfway between two lines. Halfway between 4 and 6 is 5.",
+      "explanation": "1. Read the graph: apple **8**, banana **5**, mango **11**, grapes **6**.\n2. Mango and grapes: 11 + 6 = **17**. Apple and banana: 8 + 5 = **13**.\n3. 17 − 13 = **4** more votes."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "The scale on this graph goes up in **2s**. Which **two pets together** got the **same** number of votes as **dog**?",
+      "image": "<svg viewBox='0 0 400 285' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200.0' y='22' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Favourite pet</text><line x1='60' y1='250' x2='390' y2='250' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='255' font-size='14' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='226.2' x2='390' y2='226.2' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='231.2' font-size='14' text-anchor='end' fill='#1F2A44'>2</text><line x1='60' y1='202.5' x2='390' y2='202.5' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='207.5' font-size='14' text-anchor='end' fill='#1F2A44'>4</text><line x1='60' y1='178.8' x2='390' y2='178.8' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='183.8' font-size='14' text-anchor='end' fill='#1F2A44'>6</text><line x1='60' y1='155' x2='390' y2='155' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='160' font-size='14' text-anchor='end' fill='#1F2A44'>8</text><line x1='60' y1='131.2' x2='390' y2='131.2' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='136.2' font-size='14' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='107.5' x2='390' y2='107.5' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='112.5' font-size='14' text-anchor='end' fill='#1F2A44'>12</text><line x1='60' y1='83.8' x2='390' y2='83.8' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='88.8' font-size='14' text-anchor='end' fill='#1F2A44'>14</text><line x1='60' y1='60' x2='390' y2='60' stroke='#D5DBE3' stroke-width='1.2'/><text x='52' y='65' font-size='14' text-anchor='end' fill='#1F2A44'>16</text><line x1='60' y1='60' x2='60' y2='250' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='250' x2='390' y2='250' stroke='#1F2A44' stroke-width='2'/><text x='20' y='46' font-size='13' text-anchor='start' fill='#1F2A44'>Children</text><rect x='78' y='83.8' width='46' height='166.2' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='101' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>dog</text><rect x='158' y='143.1' width='46' height='106.9' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='181' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cat</text><rect x='238' y='190.6' width='46' height='59.4' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='261' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>fish</text><rect x='318' y='202.5' width='46' height='47.5' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='341' y='272' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>bird</text></svg>",
+      "choices": [
+        "cat and fish",
+        "cat and bird",
+        "fish and bird",
+        "No two pets do"
+      ],
+      "answer": 0,
+      "hint": "Read every column first. A column that stops halfway between two lines is an odd number.",
+      "explanation": "1. Read the graph: dog **14**, cat **9**, fish **5**, bird **4**.\n2. Try the pairs: cat + fish = **14** ✓, cat + bird = 13, fish + bird = 9.\n3. The answer is **cat and fish**."
+    }
+  ]
+}

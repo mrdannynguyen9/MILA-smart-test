@@ -1,0 +1,44 @@
+{
+  "id": "pd108",
+  "programId": "daily-learning",
+  "order": 2108,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Stacks and Planks",
+  "blurb": "Work with centimetres and metres.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ivy is **1 m 30 cm** tall. She stacks **3 big boxes** that are each **40 cm** tall and **2 small boxes** that are each **25 cm** tall. How many centimetres **taller than Ivy** is the stack?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "40"
+      ],
+      "hint": "Change Ivy's height into centimetres first.",
+      "explanation": "1. Ivy: 1 m 30 cm = 100 + 30 = **130 cm**.\n2. Stack: 3 × 40 = 120 and 2 × 25 = 50, so 120 + 50 = **170 cm**.\n3. 170 − 130 = **40 cm** taller."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Dad cuts a **2 m** plank into pieces that are **30 cm** or **50 cm** long. He uses **the whole plank**, and he cuts **at least one** piece of each length. How many pieces does he cut altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "hint": "2 m = 200 cm. Try 1 piece of 50 cm. What is left for the 30 cm pieces?",
+      "explanation": "1. 2 m = **200 cm**.\n2. Try the 50 cm pieces: 1 leaves 150 cm (150 ÷ 30 = **5** ✓). 2 leave 100 cm, 3 leave 50 cm: neither is in 30s. 4 leave nothing, but then there is no 30 cm piece.\n3. So he cuts 1 piece of 50 cm and 5 pieces of 30 cm: **6** pieces."
+    }
+  ]
+}

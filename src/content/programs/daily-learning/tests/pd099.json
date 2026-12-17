@@ -1,0 +1,47 @@
+{
+  "id": "pd099",
+  "programId": "daily-learning",
+  "order": 2099,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3A02",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Flowchart Fun",
+  "blurb": "Follow flowcharts with yes/no questions.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ravi starts this flowchart with the number **8**. What number does he **write down** at the end?",
+      "image": "<svg viewBox='0 0 360 315' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#1F2A44'/></marker></defs><rect x='110' y='10' width='140' height='36' rx='18.0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='180.0' y='34.0' font-size='17' text-anchor='middle' fill='#1F2A44'>Start</text><line x1='180' y1='46' x2='180' y2='70' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><rect x='110' y='70' width='140' height='40' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='180.0' y='96.0' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Add 15</text><line x1='180' y1='110' x2='180' y2='134' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><polygon points='180,134.0 290.0,184 180,234.0 70.0,184' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='180' y='180.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Is the number</text><text x='180' y='198.0' font-size='15' text-anchor='middle' fill='#1F2A44'>bigger than 50?</text><polyline points='70,184 30,184 30,90' fill='none' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='90' x2='108' y2='90' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='52' y='176' font-size='15' text-anchor='middle' fill='#1A7F37' font-weight='bold'>No</text><line x1='180' y1='234' x2='180' y2='262' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='196' y='254' font-size='15' text-anchor='start' fill='#1A7F37' font-weight='bold'>Yes</text><rect x='80' y='262' width='200' height='40' rx='20.0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='180.0' y='288.0' font-size='16' text-anchor='middle' fill='#1F2A44'>Write it down. Stop.</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "53"
+      ],
+      "hint": "Add 15 to 8, then ask the question. Keep going until the answer is Yes.",
+      "explanation": "1. 8 + 15 = **23**. Is it bigger than 50? No, so go back.\n2. 23 + 15 = **38**. No. 38 + 15 = **53**.\n3. 53 is bigger than 50, so the answer is Yes. Ravi writes down **53**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Use this flowchart. Start with the number **12**. Each time you **halve** the number or do **× 3, then + 1**, that is **one step**. How many steps does it take to reach **1**?",
+      "image": "<svg viewBox='0 0 410 360' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#1F2A44'/></marker></defs><rect x='130' y='8' width='120' height='34' rx='17.0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='190.0' y='31.0' font-size='17' text-anchor='middle' fill='#1F2A44'>Start</text><line x1='190' y1='42' x2='190' y2='62' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><polygon points='190,62.0 280.0,104 190,146.0 100.0,104' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='190' y='100.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Is the</text><text x='190' y='118.0' font-size='15' text-anchor='middle' fill='#1F2A44'>number 1?</text><line x1='280' y1='104' x2='318' y2='104' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='298' y='96' font-size='15' text-anchor='middle' fill='#1A7F37' font-weight='bold'>Yes</text><rect x='320' y='86' width='80' height='36' rx='18.0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='360.0' y='110.0' font-size='17' text-anchor='middle' fill='#1F2A44'>Stop</text><line x1='190' y1='146' x2='190' y2='172' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='204' y='164' font-size='15' text-anchor='start' fill='#1A7F37' font-weight='bold'>No</text><polygon points='190,172.0 280.0,214 190,256.0 100.0,214' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='190' y='210.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Is the</text><text x='190' y='228.0' font-size='15' text-anchor='middle' fill='#1F2A44'>number even?</text><polyline points='100,214 95,214 95,262' fill='none' stroke='#1F2A44' stroke-width='2.5'/><line x1='95' y1='262' x2='95' y2='280' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='80' y='206' font-size='15' text-anchor='middle' fill='#1A7F37' font-weight='bold'>Yes</text><polyline points='280,214 305,214 305,262' fill='none' stroke='#1F2A44' stroke-width='2.5'/><line x1='305' y1='262' x2='305' y2='280' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><text x='294' y='206' font-size='15' text-anchor='middle' fill='#1A7F37' font-weight='bold'>No</text><rect x='40' y='280' width='110' height='40' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='95.0' y='306.0' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Halve it</text><rect x='235' y='280' width='140' height='40' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='305.0' y='306.0' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 3, then + 1</text><polyline points='95,320 95,345 20,345 20,52 170,52' fill='none' stroke='#1F2A44' stroke-width='2.5'/><line x1='170' y1='52' x2='188' y2='52' stroke='#1F2A44' stroke-width='2.5' marker-end='url(#a)'/><polyline points='305,320 305,345 95,345' fill='none' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "inputMode": "numeric",
+      "suffix": "steps",
+      "answer": [
+        "9"
+      ],
+      "hint": "Write the numbers in a list: 12 is even, so the first step gives 6.",
+      "explanation": "1. 12 → 6 → 3 (halving twice).\n2. 3 is odd: 3 × 3 + 1 = 10. Then 10 → 5, and 5 is odd: 5 × 3 + 1 = 16.\n3. 16 → 8 → 4 → 2 → 1. The whole list is 12, 6, 3, 10, 5, 16, 8, 4, 2, 1: that is 10 numbers with **9** steps (arrows) between them."
+    }
+  ]
+}

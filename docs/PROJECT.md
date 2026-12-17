@@ -203,6 +203,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-17** The Daily Learning screen (opened directly when Daily Test is off, e.g. for a Prep child) now has 🔄 Switch child / "Not …?" like the home screen.
 - **2026-12-17** **Prep Term 3** written by 4 writers and checked by 4 independent reviewers: Sound of the Day so037–so048 (ai ee igh oa oo ar or ur ow oi er ear), Little Reader lr061–lr090, Maths Fun mf081–mf120 (doubles, making 10, sharing, bee-robot steps and map paths, comparing lengths, holds more and heavier, yes/no surveys, review), Magic Words 51–70. The story checker accepts taught vowel sound pairs. Magic Words 71–90 and Term 4 sound skills added for Term 4.
 - **2026-12-17** **Prep Term 4** written by 4 writers and checked by 4 independent reviewers: Sound of the Day so049–so060 (air ay ou oy ir ue aw ew ea ie wh ph), Little Reader lr091–lr120 (the last four are end-of-Prep celebration stories), Maths Fun mf121–mf160 (number line to 20, collections to 30 in tens and ones, parts of numbers in stories, adding or taking away with spoken plus/minus buttons, pattern rules, sorting shapes and objects, days and times, end-of-Prep review). The whole Prep year is now written: 60 sounds, 120 stories, 160 Maths Fun activities, 90 Magic Words.
+- **2026-12-17** **Year 3 Term 3** written by 9 writers and checked by independent reviewers: Maths Skill of the Day sk081–sk120 (rounding and estimating, 3-digit mental and written methods incl. across zeros, missing numbers, 3/4/5/10 facts and division, ×10, splitting, remainders, flowcharts, number patterns, fractions review and comparing, am/pm and time to the minute, timelines, real 2027 calendars, length, scales, jugs, compass, cube nets, map routes, graphs with a scale, a data investigation, chance, change and best buy, multi-step problems, review), Reading rd081–rd120, Problem of the Day pd081–pd120, Spelling sp017–sp024 (-tch/-ch, air/are/ear, -le, -ful/-less, -ly, -er/-or, ph/wh, contractions), Quick Write prompts 81–120. Same Level 3 codes.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
@@ -213,7 +214,7 @@ dates, device, PIN, backup, countdown toggle).
 - New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
 - Prep Daily Learning: the whole Prep year is written (Terms 1–4). Add the younger child's profile and turn on Daily Learning when Prep starts (late January 2027); tick the school's sounds once his class order is known. Year 1 content to be planned during 2027.
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
-- Daily Learning next: Year 3 Term 3 blocks (sk081+, rd081+, pd081+, sp017+, Quick Write prompts 81+). See DAILY-LEARNING-PLAN.md.
+- Daily Learning next: Year 3 Term 4 blocks (sk121+, rd121+, pd121+, sp025+, Quick Write prompts 121+). See DAILY-LEARNING-PLAN.md.
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.
 
 ## 8. How to continue in a new conversation

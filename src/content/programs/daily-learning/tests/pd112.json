@@ -1,0 +1,52 @@
+{
+  "id": "pd112",
+  "programId": "daily-learning",
+  "order": 2112,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01",
+    "VC2M3N08"
+  ],
+  "title": "Nets and Dice",
+  "blurb": "Fold nets in your head to make cubes.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "This net folds up to make a dice. On a dice, **opposite faces add up to 7**. What number goes on the face with the **★**?",
+      "image": "<svg viewBox='0 0 296 212' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='74' width='64' height='64' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='52.0' y='118.0' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='84' y='74' width='64' height='64' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='116.0' y='118.0' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='148' y='74' width='64' height='64' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='180.0' y='118.0' font-size='34' text-anchor='middle' fill='#D64545' font-weight='bold'>★</text><rect x='212' y='74' width='64' height='64' fill='white' stroke='#1F2A44' stroke-width='2.5'/><rect x='84' y='10' width='64' height='64' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='116.0' y='54.0' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='84' y='138' width='64' height='64' fill='white' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "hint": "When the net folds, which face ends up opposite the ★? Skip one square along the row.",
+      "explanation": "1. In a row of 4 squares, the 1st and 3rd squares end up **opposite** each other, and so do the 2nd and 4th.\n2. The ★ is the 3rd square, so it is opposite the 1st square, which shows **2**.\n3. 7 − 2 = **5**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Which of these nets folds up to make a **cube**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='140' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='20' y='60' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='60' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='60' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='80' y='60' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='120' y='60' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='40' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='80' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='120' y='100' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='40' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='80' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='80' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='100' y='120' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='140' y='120' width='40' height='40' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='100' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='100' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='83' y='100' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='117' y='100' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='151' y='100' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='83' y='66' width='34.0' height='34.0' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ],
+      "hint": "A cube net has 6 squares, and no two squares can land on the same face. Imagine folding each one.",
+      "explanation": "1. **A**: the two squares on top fold onto the same face, so they overlap.\n2. **B** (2 rows of 3) leaves a hole and makes overlaps, and **D** has 5 squares in a row, which wraps round onto itself.\n3. **C** is a staircase of pairs. It folds into a cube with every face covered once. The answer is **C**."
+    }
+  ]
+}

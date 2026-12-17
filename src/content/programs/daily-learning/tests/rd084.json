@@ -1,0 +1,151 @@
+{
+  "id": "rd084",
+  "programId": "daily-learning",
+  "order": 1084,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Build Bridges for Animals",
+  "blurb": "Should every new road have a safe way across for possums, wombats and crabs?",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Build Bridges for Animals",
+      "kind": "Persuasive text",
+      "body": "Every night, all over Australia, animals try to cross our roads. Possums, gliders, wombats, koalas, kangaroos and even crabs need to get from one side to the other to find food, mates and shelter. Many of them never make it. I believe every new road built near bushland should include safe crossings for animals.\n\nFirst, roads cut animal homes in half. Imagine if a busy highway ran straight through the middle of your house, between your bedroom and the kitchen. You would have to risk your life every time you wanted breakfast! That is what life is like for a sugar glider whose trees are on both sides of a road.\n\nSecond, animal crossings really work. Some are tunnels under the road for wombats, koalas and bandicoots. Others are rope bridges strung between tall trees, so possums and gliders can scamper across high above the traffic. On Christmas Island, millions of red crabs march to the sea every year. Tunnels and even a special crab bridge help them cross the roads safely. Cameras have filmed animals using crossings like these again and again.\n\nThird, crossings keep people safe too. Hitting a kangaroo can badly damage a car and frighten or hurt the people inside. Fewer animals on the road means fewer accidents.\n\nSome people say animal crossings cost too much money. It is true that they are not free. But compared with the cost of a whole new road, a tunnel or rope bridge is a small part of the price. And how can we put a price on a koala?\n\nOthers say that animals will not know how to use them. However, animals are clever. They learn the way, just like we learn to use a pedestrian crossing. Fences along the road can also guide them to the right spot.\n\nOur roads take us to school, to work and to the beach. They should not take away the homes and lives of our native animals. Write to your local council and ask: does our next road have a bridge for the animals?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want readers to agree with?",
+      "choices": [
+        "People should stop building roads.",
+        "New roads near bushland should include safe crossings for animals.",
+        "Kangaroos should be kept in zoos.",
+        "Everyone should drive more slowly at night."
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says, \"I believe every new road built near bushland should include safe crossings for animals.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer ask you to imagine a highway running through your house?",
+      "choices": [
+        "to explain how highways are built",
+        "to make you laugh about breakfast",
+        "to show that houses are dangerous",
+        "to help you understand how a road can split an animal's home"
+      ],
+      "answer": 3,
+      "explanation": "The writer compares your house to a sugar glider's trees on both sides of a road, so you can feel how hard it is for the animal."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which kinds of animal crossings does the writer describe? Choose **two**.",
+      "choices": [
+        "tunnels under the road",
+        "traffic lights for kangaroos",
+        "rope bridges between tall trees",
+        "boats across rivers"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The second reason describes tunnels under the road and rope bridges \"strung between tall trees\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Possums and gliders **scamper** across the rope bridges. What does **scamper** mean?",
+      "choices": [
+        "run quickly with small steps",
+        "sleep",
+        "fly with wings",
+        "walk very slowly"
+      ],
+      "answer": 0,
+      "explanation": "Scamper means to run quickly and lightly, the way small animals move."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What helps the red crabs on Christmas Island cross the roads?",
+      "choices": [
+        "ferries",
+        "rangers who carry them",
+        "tunnels and a special crab bridge",
+        "fences only"
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"Tunnels and even a special crab bridge help them cross the roads safely.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people say\" do?",
+      "choices": [
+        "It tells a story about a koala.",
+        "It gives an argument against crossings and then answers it.",
+        "It lists the animals that live near roads.",
+        "It gives instructions for building a tunnel."
+      ],
+      "answer": 1,
+      "explanation": "The writer explains that some people think crossings cost too much, then argues that the cost is small compared with a whole road."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"How can we put a price on a koala?\" What does the writer mean?",
+      "choices": [
+        "Koalas are very cheap.",
+        "Koalas should be sold in shops.",
+        "Nobody knows what a koala weighs.",
+        "A koala's life is worth more than money."
+      ],
+      "answer": 3,
+      "explanation": "The writer is saying that you cannot measure a koala's value in dollars, so saving it is worth the cost."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "How does the writer end the text?",
+      "choices": [
+        "by asking readers to write to their local council",
+        "by telling a joke",
+        "by describing a car accident",
+        "by listing the cost of a tunnel"
+      ],
+      "answer": 0,
+      "explanation": "The last sentence says, \"Write to your local council and ask: does our next road have a bridge for the animals?\""
+    }
+  ]
+}

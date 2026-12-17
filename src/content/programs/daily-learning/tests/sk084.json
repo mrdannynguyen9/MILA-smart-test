@@ -1,0 +1,345 @@
+{
+  "id": "sk084",
+  "programId": "daily-learning",
+  "order": 84,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04"
+  ],
+  "title": "Subtracting by Counting Up",
+  "blurb": "Today you will find the difference between two numbers by counting up.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Count up to find the difference",
+      "body": "**503 − 278** looks tricky. Instead of taking away, **count up** from 278 to 503.\n\n278 → 280 is **2**\n280 → 300 is **20**\n300 → 503 is **203**\n\nAdd the jumps: 2 + 20 + 203 = **225**.",
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>278</text><line x1='135.232' y1='110' x2='135.232' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='135.232' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>280</text><line x1='220.464' y1='110' x2='220.464' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='220.464' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>503</text><path d='M50.0 112 Q92.6 -12.7 135.2 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='135.2,111.0 134.3,98.2 123.5,105.8' fill='#3DB36B'/><text x='92.6159' y='43.6457' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+2</text><path d='M135.2 112 Q177.8 -12.7 220.5 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='220.5,111.0 219.6,98.2 208.7,105.8' fill='#F0A030'/><text x='177.848' y='43.6457' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+20</text><path d='M220.5 112 Q395.2 -56.0 570.0 112' fill='none' stroke='#5B8DEF' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#5B8DEF'/><text x='395.232' y='22' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>+203</text></svg>"
+    },
+    {
+      "title": "When to count up",
+      "body": "Counting up works well when the numbers are **close together**, or near a **hundred**.\n\nIt answers questions like **“how many more?”**, **“what is the difference?”** and **“how much change?”**\n\nJump to the next ten, then the next hundred, then the rest.",
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>287</text><line x1='159.628' y1='110' x2='159.628' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='159.628' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>290</text><line x1='452.751' y1='110' x2='452.751' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='452.751' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>304</text><path d='M50.0 112 Q104.8 -34.7 159.6 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='159.6,111.0 158.7,98.2 147.9,105.8' fill='#3DB36B'/><text x='104.814' y='32.6674' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+3</text><path d='M159.6 112 Q306.2 -56.0 452.8 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='452.8,111.0 451.8,98.2 441.0,105.8' fill='#F0A030'/><text x='306.189' y='22' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+10</text><path d='M452.8 112 Q511.4 -41.5 570.0 112' fill='none' stroke='#5B8DEF' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#5B8DEF'/><text x='511.375' y='29.2379' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>+4</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "Count up from 287 to 304. What is **304 − 287**?",
+        "inputMode": "numeric",
+        "answer": [
+          "17"
+        ],
+        "explanation": "287 → 290 is 3, 290 → 300 is 10, 300 → 304 is 4. 3 + 10 + 4 = **17**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Count up from **380** to **400**. How far is it?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "380, 390, 400: two jumps of ten, so **20**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add the jumps. What is **312 − 265**?",
+      "inputMode": "numeric",
+      "answer": [
+        "47"
+      ],
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>265</text><line x1='152.728' y1='110' x2='152.728' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='152.728' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>270</text><line x1='450.78' y1='110' x2='450.78' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='450.78' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>312</text><path d='M50.0 112 Q101.4 -28.5 152.7 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='152.7,111.0 151.8,98.2 141.0,105.8' fill='#3DB36B'/><text x='101.364' y='35.7723' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+5</text><path d='M152.7 112 Q301.8 -56.0 450.8 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='450.8,111.0 449.9,98.2 439.1,105.8' fill='#F0A030'/><text x='301.754' y='22' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+30</text><path d='M450.8 112 Q510.4 -43.3 570.0 112' fill='none' stroke='#5B8DEF' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#5B8DEF'/><text x='510.39' y='28.3508' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>+12</text></svg>",
+      "explanation": "5 + 30 + 12 = **47**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **500 − 470**?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "Count up from 470: 480, 490, 500. That is **30**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **1000 − 750**?",
+      "choices": [
+        "350",
+        "250",
+        "150",
+        "1750"
+      ],
+      "answer": 1,
+      "explanation": "750 → 800 is 50, and 800 → 1000 is 200. 50 + 200 = **250**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "The numbers are very close. What is **603 − 598**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "598 → 600 is 2, then 600 → 603 is 3. 2 + 3 = **5**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To work out **420 − 385** by counting up, which number do you start from?",
+      "choices": [
+        "420",
+        "0",
+        "400",
+        "385"
+      ],
+      "answer": 3,
+      "explanation": "Start at the **smaller** number, 385, and count up to 420. (The answer is 35.)"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **250 − 175**?",
+      "inputMode": "numeric",
+      "answer": [
+        "75"
+      ],
+      "explanation": "175 → 200 is 25, and 200 → 250 is 50. 25 + 50 = **75**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **710 − 690**?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "690 → 700 is 10, and 700 → 710 is 10. **20**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Count up to find **403 − 278**.",
+      "inputMode": "numeric",
+      "answer": [
+        "125"
+      ],
+      "explanation": "278 → 280 is 2, 280 → 300 is 20, 300 → 403 is 103. 2 + 20 + 103 = **125**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which jumps count up from **158** to **400**?",
+      "choices": [
+        "+2, then +40, then +200",
+        "+2, then +4, then +200",
+        "+42, then +300",
+        "+2, then +40, then +300"
+      ],
+      "answer": 0,
+      "explanation": "158 → 160 (+2), 160 → 200 (+40), 200 → 400 (+200). The difference is 242."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is the **difference** between **815** and **790**?",
+      "choices": [
+        "35",
+        "15",
+        "25",
+        "1605"
+      ],
+      "answer": 2,
+      "explanation": "790 → 800 is 10, and 800 → 815 is 15. 10 + 15 = **25**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ruby’s book has **312** pages. She has read **286** pages. How many pages does she still have to read?",
+      "inputMode": "numeric",
+      "suffix": "pages",
+      "answer": [
+        "26"
+      ],
+      "explanation": "286 → 290 is 4, 290 → 300 is 10, 300 → 312 is 12. 4 + 10 + 12 = **26** pages."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **1000 − 865**?",
+      "inputMode": "numeric",
+      "answer": [
+        "135"
+      ],
+      "explanation": "865 → 870 is 5, 870 → 900 is 30, 900 → 1000 is 100. 5 + 30 + 100 = **135**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose **all** the subtractions with a difference of **25**.",
+      "choices": [
+        "325 − 300",
+        "410 − 385",
+        "590 − 565",
+        "475 − 440",
+        "260 − 245"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "325 − 300, 410 − 385 and 590 − 565 all have a difference of 25. 475 − 440 = 35 and 260 − 245 = 15."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Leo counts up from **367** to **500**: +3 to 370, +30 to 400, then +100 to 500. He says **500 − 367 = 133**. Is he right?",
+      "choices": [
+        "No, it is 233",
+        "No, it is 143",
+        "Yes, 3 + 30 + 100 = 133",
+        "No, he should only add the 100"
+      ],
+      "answer": 2,
+      "explanation": "His jumps are right and they add to 3 + 30 + 100 = **133**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **604 − 357**?",
+      "inputMode": "numeric",
+      "answer": [
+        "247"
+      ],
+      "explanation": "357 → 360 is 3, 360 → 400 is 40, 400 → 604 is 204. 3 + 40 + 204 = **247**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Zayn’s family is driving **450 km** to Mildura. They have driven **286 km**. How much further do they have to go?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "164"
+      ],
+      "explanation": "286 → 290 is 4, 290 → 300 is 10, 300 → 450 is 150. 4 + 10 + 150 = **164 km**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Mount Buller is **1805 m** high. Mount Buffalo’s highest point is **1723 m** high. How much higher is Mount Buller?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "82"
+      ],
+      "explanation": "1723 → 1730 is 7, 1730 → 1800 is 70, 1800 → 1805 is 5. 7 + 70 + 5 = **82 m**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which two numbers have a difference of **48**?",
+      "choices": [
+        "352 and 400",
+        "352 and 300",
+        "248 and 300",
+        "452 and 400"
+      ],
+      "answer": 0,
+      "explanation": "352 → 400 is 48 (8 to 360, then 40 to 400). The other pairs have a difference of 52."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **2000 − 1985**?",
+      "choices": [
+        "25",
+        "115",
+        "85",
+        "15"
+      ],
+      "answer": 3,
+      "explanation": "1985 → 1990 is 5, and 1990 → 2000 is 10. 5 + 10 = **15**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Year 3 wants to collect **500** bottle tops. They have **374**. How many more do they need?",
+      "inputMode": "numeric",
+      "suffix": "bottle tops",
+      "answer": [
+        "126"
+      ],
+      "explanation": "374 → 380 is 6, 380 → 400 is 20, 400 → 500 is 100. 6 + 20 + 100 = **126**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Find the missing jump. Counting up from **186** to **523**: +4 to 190, +10 to 200, then +☐ to 523.",
+      "inputMode": "numeric",
+      "answer": [
+        "323"
+      ],
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>186</text><line x1='131.804' y1='110' x2='131.804' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='131.804' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>190</text><line x1='213.609' y1='110' x2='213.609' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='213.609' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>200</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>523</text><path d='M50.0 112 Q90.9 -9.6 131.8 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='131.8,111.0 130.9,98.2 120.1,105.8' fill='#3DB36B'/><text x='90.9022' y='45.188' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+4</text><path d='M131.8 112 Q172.7 -9.6 213.6 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='213.6,111.0 212.7,98.2 201.9,105.8' fill='#F0A030'/><text x='172.707' y='45.188' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+10</text><path d='M213.6 112 Q391.8 -56.0 570.0 112' fill='none' stroke='#5B8DEF' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#5B8DEF'/><text x='391.804' y='22' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>?</text></svg>",
+      "explanation": "From 200 to 523 is **323**. (So 523 − 186 = 4 + 10 + 323 = 337.)"
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which pair of numbers has the **bigger** difference?",
+      "choices": [
+        "395 and 410",
+        "605 and 585",
+        "They have the same difference",
+        "You can’t tell"
+      ],
+      "answer": 1,
+      "explanation": "395 → 410 is 15. 585 → 605 is 20. So **605 and 585** have the bigger difference."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put these in order from the **smallest** difference to the **largest**.",
+      "items": [
+        "700 − 694",
+        "402 − 389",
+        "520 − 498",
+        "1000 − 970"
+      ],
+      "explanation": "700 − 694 = 6, 402 − 389 = 13, 520 − 498 = 22, 1000 − 970 = 30."
+    }
+  ]
+}

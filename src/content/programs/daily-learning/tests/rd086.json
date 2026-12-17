@@ -1,0 +1,144 @@
+{
+  "id": "rd086",
+  "programId": "daily-learning",
+  "order": 1086,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Fog on the River",
+  "blurb": "A sunrise paddle turns into a puzzle when thick fog swallows Mateo and his aunt.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Fog on the River",
+      "kind": "Story",
+      "body": "Aunty Rewa had promised Mateo a sunrise paddle, so at six o'clock they slid the red kayak off the trailer and into the river. The water was as still as a mirror. Ducks drifted beside the reeds, and somewhere a kookaburra was just warming up.\n\n\"We'll paddle upstream to the old railway bridge,\" said Aunty Rewa, \"then let the river carry us back.\"\n\nMateo sat in the front seat and dipped his paddle, left, right, left, right. He loved the gentle slap of the water and the way the gum trees leaned over the bank as if they were peering at their reflections.\n\nThey were nearly at the bridge when Mateo noticed a soft white cloud sliding across the water towards them.\n\n\"Fog,\" said Aunty Rewa. \"It often rolls in on cold mornings.\"\n\nWithin a minute, the fog had swallowed them. Mateo could not see the bank. He could barely see the tip of his own paddle. The trees, the reeds and the ducks had all vanished. It was like being inside a glass of milk.\n\n\"Which way is home?\" Mateo asked. His voice came out small and wobbly.\n\n\"Let's stop and think,\" said Aunty Rewa calmly. \"Rest your paddle across the kayak and don't move.\"\n\nMateo did as she said. For a moment, nothing happened. Then, slowly, the kayak began to turn and drift. A leaf floated past them, going the same way.\n\n\"The river is telling us,\" said Aunty Rewa. \"Water always flows downstream, and downstream is the way we came. All we have to do is go with it.\"\n\nThey paddled gently, keeping the sound of the water rippling against the reeds on their left, just as it had been on their right on the way up. Mateo counted his strokes to keep himself steady.\n\nAfter a long ten minutes, the fog began to thin. Shapes appeared: first a fence post, then a picnic table, then the trailer, waiting on the bank exactly where they had left it.\n\nMateo let out a huge breath. \"I thought we were lost forever.\"\n\nAunty Rewa smiled. \"We were never really lost,\" she said. \"We just had to listen to the river.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where were Mateo and Aunty Rewa planning to paddle to?",
+      "choices": [
+        "the old railway bridge",
+        "the sea",
+        "a picnic table",
+        "the other side of the lake"
+      ],
+      "answer": 0,
+      "explanation": "Aunty Rewa said, \"We'll paddle upstream to the old railway bridge.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The water was as still as a mirror.\" This tells you the water was",
+      "choices": [
+        "very cold.",
+        "full of fish.",
+        "smooth and flat.",
+        "moving very fast."
+      ],
+      "answer": 2,
+      "explanation": "A mirror is smooth and flat. The water was so calm that it reflected things like a mirror."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the fog **covered them completely**.",
+      "sentence": "Within a minute, the fog had swallowed them.",
+      "answer": [
+        6
+      ],
+      "explanation": "The fog did not really eat them. Swallowed shows that the fog covered them so completely that they disappeared inside it."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Mateo feel when he asked, \"Which way is home?\"",
+      "choices": [
+        "excited",
+        "bored",
+        "angry",
+        "worried"
+      ],
+      "answer": 3,
+      "explanation": "His voice \"came out small and wobbly\", which shows he was frightened and worried."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Aunty Rewa tell Mateo to rest his paddle and not move?",
+      "choices": [
+        "so they could have a sleep",
+        "so they could watch which way the river carried them",
+        "because the kayak had a leak",
+        "so the ducks would come closer"
+      ],
+      "answer": 1,
+      "explanation": "When they stopped paddling, the kayak drifted with the current. That showed them which way was downstream."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the leaf floating past help them?",
+      "choices": [
+        "It meant they were near the trees.",
+        "It told them it was autumn.",
+        "It showed which way the water was flowing.",
+        "It showed the fog was lifting."
+      ],
+      "answer": 2,
+      "explanation": "The leaf moved with the water, so it pointed downstream, the way home."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Which word best describes Aunty Rewa in this story?",
+      "choices": [
+        "calm",
+        "careless",
+        "grumpy",
+        "panicky"
+      ],
+      "answer": 0,
+      "explanation": "She said \"Let's stop and think\" calmly and worked out the way home without panicking."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of the story?",
+      "choices": [
+        "Never go kayaking with an aunt.",
+        "Fog only happens in the afternoon.",
+        "Paddling fast is the best way home.",
+        "When you feel lost, stop, stay calm and look for clues."
+      ],
+      "answer": 3,
+      "explanation": "Aunty Rewa stopped, stayed calm and used the river's flow as a clue. She says, \"We just had to listen to the river.\""
+    }
+  ]
+}

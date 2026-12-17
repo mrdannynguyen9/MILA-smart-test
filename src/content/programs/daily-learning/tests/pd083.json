@@ -1,0 +1,45 @@
+{
+  "id": "pd083",
+  "programId": "daily-learning",
+  "order": 2083,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Brainy Adding",
+  "blurb": "Add 3-digit numbers in your head.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In a number-line game, Kai starts on **268**. Each move, he jumps **forward** by **100**, by **10** or by **1**. What is the **fewest** jumps he needs to land exactly on **700**?",
+      "inputMode": "numeric",
+      "suffix": "jumps",
+      "answer": [
+        "9"
+      ],
+      "hint": "How far is it from 268 to 700? Use as many big jumps as you can.",
+      "explanation": "1. From 268 to 700 is **432**.\n2. 432 = 4 hundreds + 3 tens + 2 ones.\n3. 4 jumps of 100 (to 668), 3 jumps of 10 (to 698) and 2 jumps of 1 (to 700): 4 + 3 + 2 = **9** jumps."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In this number pyramid, each brick is the **sum of the two bricks below it**. The top brick is **875**. What number goes in the **?** brick?",
+      "image": "<svg viewBox='0 46 310 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='150' width='90' height='46' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='65.0' y='180.9' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>215</text><rect x='110' y='150' width='90' height='46' rx='6' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='155.0' y='180.9' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><rect x='200' y='150' width='90' height='46' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='245.0' y='180.9' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>180</text><rect x='65.0' y='104' width='90' height='46' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='155.0' y='104' width='90' height='46' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='110' y='58' width='90' height='46' rx='6' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='155.0' y='88.9' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>875</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "240"
+      ],
+      "hint": "Guess a number for the ? brick, work out the top, then improve your guess.",
+      "explanation": "1. Try **200**: the middle bricks are 215 + 200 = 415 and 200 + 180 = 380. The top is 415 + 380 = **795**.\n2. That is 80 too small. Each 1 you add to the ? brick adds 2 to the top, so add **40**.\n3. Check **240**: 215 + 240 = 455, 240 + 180 = 420, and 455 + 420 = **875**. ✓"
+    }
+  ]
+}

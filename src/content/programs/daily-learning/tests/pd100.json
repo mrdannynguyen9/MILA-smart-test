@@ -1,0 +1,44 @@
+{
+  "id": "pd100",
+  "programId": "daily-learning",
+  "order": 2100,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3A03",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Pattern Power",
+  "blurb": "Use a rule to grow a pattern.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In week 1, a pond has **3** lily pads. Every week, the number of lily pads **doubles**. In which week will there **first** be **more than 50** lily pads? Type the week number.",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "hint": "Make a table: week 1 has 3, week 2 has 6 …",
+      "explanation": "1. Week 1: 3. Week 2: 6. Week 3: 12. Week 4: 24.\n2. Week 5: 48, which is still not more than 50.\n3. Week 6: **96**. The first week with more than 50 is week **6**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Pattern A starts at **5** and **adds 4** each time. Pattern B starts at **50** and **takes away 5** each time. At one place in the two lists (for example, both 4th), the patterns have the **same number**. What is that number?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "hint": "Write both patterns one above the other and look down each place.",
+      "explanation": "1. Pattern A: 5, 9, 13, 17, 21, **25**, 29 …\n2. Pattern B: 50, 45, 40, 35, 30, **25**, 20 …\n3. In the 6th place both patterns have **25**. (Before that A is smaller, after that A is bigger.)"
+    }
+  ]
+}

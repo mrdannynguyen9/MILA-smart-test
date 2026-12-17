@@ -1,0 +1,49 @@
+{
+  "id": "pd106",
+  "programId": "daily-learning",
+  "order": 2106,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Timelines",
+  "blurb": "Work forwards and backwards along a timeline.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana's plane leaves early in the morning. She must be at the airport by **6:10 am**. The drive takes **55 minutes**. She needs **35 minutes** to get ready after she wakes up. What is the **latest** time she can wake up?",
+      "choices": [
+        "5:15 am",
+        "4:50 am",
+        "5:40 am",
+        "4:40 am"
+      ],
+      "answer": 3,
+      "hint": "Work backwards from 6:10 am. When must she leave home?",
+      "explanation": "1. Leave home: 6:10 am − 55 minutes = **5:15 am**.\n2. Wake up: 5:15 am − 35 minutes = **4:40 am**.\n3. Check: 4:40 + 35 minutes = 5:15, and 5:15 + 55 minutes = 6:10 ✓"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Kai sets off on a bushwalk at **9:25 am** and reaches the waterfall at **11:10 am**. He rests there for **40 minutes**. Walking back takes him **20 minutes less** than walking there. What time does he get back?",
+      "choices": [
+        "12:55 pm",
+        "1:15 pm",
+        "1:35 pm",
+        "12:35 pm"
+      ],
+      "answer": 1,
+      "hint": "First find how long the walk there took.",
+      "explanation": "1. Walk there: 9:25 to 11:10 = **1 hour 45 minutes** (105 minutes).\n2. Walk back: 105 − 20 = **85 minutes** (1 hour 25 minutes).\n3. He leaves the waterfall at 11:10 + 40 minutes = **11:50 am**, then 11:50 + 1 hour 25 minutes = **1:15 pm**."
+    }
+  ]
+}

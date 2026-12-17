@@ -1,0 +1,49 @@
+{
+  "id": "pd116",
+  "programId": "daily-learning",
+  "order": 2116,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST03",
+    "VC2M3ST02",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Data Detectives",
+  "blurb": "Look closely at what the data really says.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Two Year 3 classes voted for their favourite playground activity. Each child voted once. Which activity won when **both classes are counted together**?",
+      "image": "<svg viewBox='0 0 480 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='120.0' y='24' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Class 3A</text><rect x='20' y='38' width='200' height='144' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='38' width='200' height='36' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='20' y1='74' x2='220' y2='74' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='110' x2='220' y2='110' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='146' x2='220' y2='146' stroke='#1F2A44' stroke-width='1.2'/><text x='85.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Activity</text><text x='85.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Slide</text><text x='85.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Swings</text><text x='85.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Monkey bars</text><line x1='150' y1='38' x2='150' y2='182' stroke='#1F2A44' stroke-width='1.2'/><text x='185.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Votes</text><text x='185.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10</text><text x='185.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9</text><text x='185.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>5</text><g transform='translate(240 0)'><text x='120.0' y='24' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Class 3B</text><rect x='20' y='38' width='200' height='144' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='38' width='200' height='36' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='20' y1='74' x2='220' y2='74' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='110' x2='220' y2='110' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='146' x2='220' y2='146' stroke='#1F2A44' stroke-width='1.2'/><text x='85.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Activity</text><text x='85.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Slide</text><text x='85.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Swings</text><text x='85.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>Monkey bars</text><line x1='150' y1='38' x2='150' y2='182' stroke='#1F2A44' stroke-width='1.2'/><text x='185.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Votes</text><text x='185.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>6</text><text x='185.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8</text><text x='185.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9</text></g></svg>",
+      "choices": [
+        "Slide",
+        "Swings",
+        "Monkey bars",
+        "It was a tie"
+      ],
+      "answer": 1,
+      "hint": "Add the votes for each activity from both tables.",
+      "explanation": "1. Slide: 10 + 6 = **16**. Swings: 9 + 8 = **17**. Monkey bars: 5 + 9 = **14**.\n2. **Swings** has the most, with 17 votes.\n3. Swings came second in each class, but it won overall!"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana asked **20 children**, \"How many pets do you have?\" This table shows her results. How many **pets** do the 20 children have **altogether**?",
+      "image": "<svg viewBox='0 0 310 236' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='155.0' y='24' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>How many pets?</text><rect x='20' y='38' width='270' height='180' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='38' width='270' height='36' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='20' y1='74' x2='290' y2='74' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='110' x2='290' y2='110' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='146' x2='290' y2='146' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='182' x2='290' y2='182' stroke='#1F2A44' stroke-width='1.2'/><text x='100.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Number of pets</text><text x='100.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>0</text><text x='100.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>1</text><text x='100.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>2</text><text x='100.0' y='206.0' font-size='15' text-anchor='middle' fill='#1F2A44'>3</text><line x1='180' y1='38' x2='180' y2='218' stroke='#1F2A44' stroke-width='1.2'/><text x='235.0' y='62.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Children</text><text x='235.0' y='98.0' font-size='15' text-anchor='middle' fill='#1F2A44'>5</text><text x='235.0' y='134.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8</text><text x='235.0' y='170.0' font-size='15' text-anchor='middle' fill='#1F2A44'>4</text><text x='235.0' y='206.0' font-size='15' text-anchor='middle' fill='#1F2A44'>3</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "hint": "The table counts children, not pets. How many pets do the 4 children in the '2 pets' row have?",
+      "explanation": "1. 5 children have **0** pets: 0 pets.\n2. 8 children have 1 pet: **8** pets. 4 children have 2 pets: 4 × 2 = **8** pets. 3 children have 3 pets: 3 × 3 = **9** pets.\n3. 0 + 8 + 8 + 9 = **25** pets."
+    }
+  ]
+}

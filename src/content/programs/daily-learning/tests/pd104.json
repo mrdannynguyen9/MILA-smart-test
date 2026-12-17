@@ -1,0 +1,43 @@
+{
+  "id": "pd104",
+  "programId": "daily-learning",
+  "order": 2104,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Making Wholes",
+  "blurb": "Put fractions together to make whole ones.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "These **5 bottles** are all the same size. Ruby pours the juice from them into other bottles of the same size, filling each one to the top. How many bottles can she fill **to the top**?",
+      "image": "<svg viewBox='0 0 400 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='38.0' y='10' width='20' height='30' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='40' width='56' height='100' rx='8' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='22' y='115' width='52' height='23' rx='6' fill='#F2994A'/><line x1='20' y1='115' x2='32' y2='115' stroke='#1F2A44' stroke-width='1.5'/><line x1='20' y1='90' x2='32' y2='90' stroke='#1F2A44' stroke-width='1.5'/><line x1='20' y1='65' x2='32' y2='65' stroke='#1F2A44' stroke-width='1.5'/><rect x='20' y='40' width='56' height='100' rx='8' fill='none' stroke='#1F2A44' stroke-width='2'/><text x='48.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/4</text><rect x='114.0' y='10' width='20' height='30' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='96' y='40' width='56' height='100' rx='8' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='98' y='90' width='52' height='48' rx='6' fill='#F2994A'/><line x1='96' y1='115' x2='108' y2='115' stroke='#1F2A44' stroke-width='1.5'/><line x1='96' y1='90' x2='108' y2='90' stroke='#1F2A44' stroke-width='1.5'/><line x1='96' y1='65' x2='108' y2='65' stroke='#1F2A44' stroke-width='1.5'/><rect x='96' y='40' width='56' height='100' rx='8' fill='none' stroke='#1F2A44' stroke-width='2'/><text x='124.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/2</text><rect x='190.0' y='10' width='20' height='30' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='172' y='40' width='56' height='100' rx='8' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='174' y='65' width='52' height='73' rx='6' fill='#F2994A'/><line x1='172' y1='115' x2='184' y2='115' stroke='#1F2A44' stroke-width='1.5'/><line x1='172' y1='90' x2='184' y2='90' stroke='#1F2A44' stroke-width='1.5'/><line x1='172' y1='65' x2='184' y2='65' stroke='#1F2A44' stroke-width='1.5'/><rect x='172' y='40' width='56' height='100' rx='8' fill='none' stroke='#1F2A44' stroke-width='2'/><text x='200.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3/4</text><rect x='266.0' y='10' width='20' height='30' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='248' y='40' width='56' height='100' rx='8' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='250' y='90' width='52' height='48' rx='6' fill='#F2994A'/><line x1='248' y1='115' x2='260' y2='115' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='90' x2='260' y2='90' stroke='#1F2A44' stroke-width='1.5'/><line x1='248' y1='65' x2='260' y2='65' stroke='#1F2A44' stroke-width='1.5'/><rect x='248' y='40' width='56' height='100' rx='8' fill='none' stroke='#1F2A44' stroke-width='2'/><text x='276.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1/2</text><rect x='342.0' y='10' width='20' height='30' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='324' y='40' width='56' height='100' rx='8' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='326' y='65' width='52' height='73' rx='6' fill='#F2994A'/><line x1='324' y1='115' x2='336' y2='115' stroke='#1F2A44' stroke-width='1.5'/><line x1='324' y1='90' x2='336' y2='90' stroke='#1F2A44' stroke-width='1.5'/><line x1='324' y1='65' x2='336' y2='65' stroke='#1F2A44' stroke-width='1.5'/><rect x='324' y='40' width='56' height='100' rx='8' fill='none' stroke='#1F2A44' stroke-width='2'/><text x='352.0' y='164' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3/4</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "hint": "Find parts that make a whole bottle: 1/4 and 3/4, or 1/2 and 1/2.",
+      "explanation": "1. 1/4 + 3/4 = **1 whole** bottle.\n2. 1/2 + 1/2 = **1 whole** bottle.\n3. Only one 3/4 bottle is left over, which is not full. She can fill **2** bottles to the top."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A cake was cut into **equal pieces**. Ali ate **1/5** of the cake. Bo ate **1/2** of the cake. Cy ate the **last 3 pieces**. How many pieces was the cake cut into?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "hint": "Try cutting the cake into tenths. How many tenths did Ali and Bo eat?",
+      "explanation": "1. In tenths: 1/5 = **2/10** and 1/2 = **5/10**. Ali and Bo ate 7/10.\n2. That leaves **3/10** for Cy, and Cy ate 3 pieces, so each piece is 1/10.\n3. The cake was cut into **10** pieces. Check: 2 + 5 + 3 = 10 ✓"
+    }
+  ]
+}

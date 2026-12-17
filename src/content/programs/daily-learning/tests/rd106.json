@@ -1,0 +1,144 @@
+{
+  "id": "rd106",
+  "programId": "daily-learning",
+  "order": 1106,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Little Blue Library",
+  "blurb": "Hamid and his grandfather build a tiny library on the nature strip and wait to see what happens.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Little Blue Library",
+      "kind": "Story",
+      "body": "Hamid had lived on Banksia Street his whole life, but he only knew the names of two neighbours. Most people hurried from their cars to their front doors without saying a word.\n\n\"Back in my village,\" Baba Jaan said one evening, \"everybody knew everybody. We shared bread, stories and books.\" He tapped the old wooden crate in the shed. \"Shall we build something?\"\n\nAll weekend, Hamid and his grandfather measured, sawed and hammered. They made a little wooden house with a sloping roof and a clear plastic door that swung open on hinges. Hamid painted it bright blue and wrote on the front in careful white letters: STREET LIBRARY. TAKE A BOOK. LEAVE A BOOK.\n\nThey fixed it to a post on the nature strip and filled it with ten of Hamid's old books. Then they waited.\n\nOn Monday, nobody stopped. On Tuesday, a jogger glanced at it and kept running. On Wednesday, Hamid checked the box before school and after school. Still ten books.\n\n\"Nobody cares,\" he grumbled, flopping onto the couch.\n\n\"Patience,\" said Baba Jaan. \"A seed doesn't sprout overnight.\"\n\nOn Thursday morning, there were nine books. On Friday, there were eleven, including a cookbook with a sticky note inside: Try the banana bread on page 40. It's the best! From number 12.\n\nAfter that, the little library seemed to come alive. A girl from across the road left a pile of comics. Someone added a jar of pencils and a notepad so people could leave messages. Mrs Nguyen at number 7, who walked with a stick, began stopping by every afternoon to swap mystery novels. She and Baba Jaan would chat on the low brick wall for so long that Hamid had to call them in for dinner.\n\nOne Saturday, a small crowd gathered around the blue box. A man from number 12 had brought his famous banana bread. The girl with the comics had brought her little brother. Mrs Nguyen had brought a thermos of tea. People who had lived side by side for years were finally learning each other's names.\n\nHamid looked down the street, at the laughing neighbours and the overflowing shelves. He no longer knew only two names. He knew twenty.\n\n\"You were right, Baba Jaan,\" he said quietly. \"It just needed time to grow.\"\n\nHis grandfather smiled and handed him a slice of banana bread. \"Page 40,\" he said. \"The best.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "At the start of the story, how many neighbours' names did Hamid know?",
+      "choices": [
+        "two",
+        "ten",
+        "twelve",
+        "twenty"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence says he \"only knew the names of two neighbours\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Baba Jaan want to build the street library?",
+      "choices": [
+        "He wanted to sell his old books.",
+        "He needed somewhere to store his tools.",
+        "He wanted neighbours to share and get to know each other, like in his village.",
+        "Hamid's school asked him to build one."
+      ],
+      "answer": 2,
+      "explanation": "Baba Jaan remembers that in his village \"everybody knew everybody\" and people shared books, so he suggests building something."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Hamid feel when he said \"Nobody cares\"?",
+      "choices": [
+        "proud",
+        "excited",
+        "frightened",
+        "disappointed"
+      ],
+      "answer": 3,
+      "explanation": "For three days nobody took a book, so Hamid \"grumbled\" and flopped onto the couch. He was disappointed."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Baba Jaan says, \"A seed doesn't sprout overnight.\" What does he mean?",
+      "choices": [
+        "They should plant a garden instead.",
+        "Good things can take time to happen.",
+        "Seeds grow best at night.",
+        "The library should be moved."
+      ],
+      "answer": 1,
+      "explanation": "He is not really talking about seeds. He means the library needs time before people start using it, just as a seed needs time to grow."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Hamid painted the little house blue.",
+        "A jogger glanced at the library and kept running.",
+        "Someone left a cookbook with a sticky note.",
+        "Mrs Nguyen began swapping mystery novels.",
+        "Neighbours gathered around the blue box on Saturday."
+      ],
+      "explanation": "The story moves from building the library, to the quiet first days, to the cookbook on Friday, and then to the neighbours meeting."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **so full that things are spilling over**.",
+      "sentence": "Hamid looked down the street, at the laughing neighbours and the overflowing shelves.",
+      "answer": [
+        11
+      ],
+      "explanation": "Overflowing means too full to hold any more. So many people had added books that the shelves were spilling over."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Baba Jaan say \"Page 40\" at the end?",
+      "choices": [
+        "He is reminding Hamid of the note in the cookbook from number 12.",
+        "He wants Hamid to read 40 pages.",
+        "He is telling Hamid where to find a mystery novel.",
+        "He is counting the books in the library."
+      ],
+      "answer": 0,
+      "explanation": "The sticky note in the cookbook said, \"Try the banana bread on page 40. It's the best!\" The note that started it all ends the story."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of this story?",
+      "choices": [
+        "Books are better than comics.",
+        "It is not worth trying new things.",
+        "Small acts of sharing can bring a community together.",
+        "Everyone should learn to bake."
+      ],
+      "answer": 2,
+      "explanation": "Sharing books on the street helped people \"who had lived side by side for years\" finally learn each other's names."
+    }
+  ]
+}

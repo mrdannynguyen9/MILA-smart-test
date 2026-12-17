@@ -1,0 +1,149 @@
+{
+  "id": "rd104",
+  "programId": "daily-learning",
+  "order": 1104,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Adopt, Don't Shop",
+  "blurb": "A dog lover argues that your next pet should come from an animal shelter.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Adopt, Don't Shop",
+      "kind": "Persuasive text",
+      "body": "Is your family thinking about getting a dog or a cat? Before you visit a pet shop or a breeder, I have one important piece of advice: adopt your new pet from an animal shelter.\n\nEvery year, thousands of dogs, cats, rabbits and guinea pigs end up in shelters across Australia. Some were lost and never found by their owners. Others belonged to families who moved house or could no longer care for them. None of these animals did anything wrong. They are simply waiting for someone to give them a second chance. When you adopt, you give a homeless animal a family, and you free up a space at the shelter for another animal in need.\n\nSome people think shelter animals must be badly behaved or unhealthy. This is not true. Shelter staff get to know every animal well. They check its health, give it any vaccinations it needs and microchip it before it goes home. They can tell you whether a dog is calm or bouncy, whether a cat likes children and whether a rabbit is happy to be picked up. This means you are more likely to find a pet that suits your family.\n\nAdopting is also kinder to your family's budget. Buying a puppy or kitten can cost a great deal of money. The adoption fee at most shelters is much lower, and it usually includes the vet checks, vaccinations and microchip. You can spend the money you save on a comfy bed, healthy food and plenty of toys.\n\nFinally, think about who you could meet. Shelters are not only full of puppies and kittens. There are gentle older dogs who would love to snooze at your feet, and wise old cats who just want a sunny windowsill. Older pets are often already house-trained, and they are usually calmer than babies.\n\nMy own dog, Maple, came from a shelter when she was four. She was shy at first, but now she greets me at the gate every afternoon with her whole body wagging.\n\nA pet is a friend for many years. So when you are ready for a new friend, don't shop. Visit your local shelter and adopt."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer trying to persuade readers to do?",
+      "choices": [
+        "buy a puppy from a pet shop",
+        "never own a pet",
+        "adopt a pet from an animal shelter",
+        "give money to a vet"
+      ],
+      "answer": 2,
+      "explanation": "The writer says in the first paragraph, \"adopt your new pet from an animal shelter\", and repeats it at the end."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for animals ending up in shelters? Choose **two**.",
+      "choices": [
+        "They were lost and not found by their owners.",
+        "They bit someone.",
+        "Their families moved or could no longer care for them.",
+        "They were too old to be sold.",
+        "They ran away from the shelter."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text says some \"were lost and never found\" and others belonged to families \"who moved house or could no longer care for them\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say \"None of these animals did anything wrong\"?",
+      "choices": [
+        "to explain how shelters train animals",
+        "to show readers that shelter animals deserve a chance",
+        "to blame the families who gave them up",
+        "to warn readers about naughty pets"
+      ],
+      "answer": 1,
+      "explanation": "The writer wants readers to feel sorry for the animals, which are \"simply waiting for someone to give them a second chance\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the main idea of the third paragraph?",
+      "choices": [
+        "Shelter animals are healthy and the staff know them well.",
+        "Shelters are always full of puppies.",
+        "Adoption is cheaper than buying.",
+        "Rabbits do not like being picked up."
+      ],
+      "answer": 0,
+      "explanation": "This paragraph argues against the idea that shelter animals are unhealthy or badly behaved, because staff check them and get to know them."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "According to the writer, what is usually included in the adoption fee?",
+      "choices": [
+        "a comfy bed and toys",
+        "a year of free pet food",
+        "a lead and a collar",
+        "vet checks, vaccinations and a microchip"
+      ],
+      "answer": 3,
+      "explanation": "The fee \"usually includes the vet checks, vaccinations and microchip\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer tell the story of Maple?",
+      "choices": [
+        "to show from their own life that adopting can work out well",
+        "to explain how to train a dog",
+        "to show that shy dogs should not be adopted",
+        "to tell readers what Maple eats"
+      ],
+      "answer": 0,
+      "explanation": "Maple came from a shelter, and now she greets the writer \"with her whole body wagging\". It is a happy example."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the older cats are **clever and experienced**.",
+      "sentence": "There are gentle older dogs who would love to snooze at your feet, and wise old cats who just want a sunny windowsill.",
+      "answer": [
+        14
+      ],
+      "explanation": "Wise means clever and sensible because of having lived and learnt a lot."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "\"Don't shop.\" Why does the writer finish with these short, strong words?",
+      "choices": [
+        "to tell readers that shops are closed",
+        "to start a new argument",
+        "to describe what Maple looks like",
+        "to leave the reader with a clear message to remember"
+      ],
+      "answer": 3,
+      "explanation": "Persuasive texts often end by repeating the main message in a short, strong way so readers remember it."
+    }
+  ]
+}

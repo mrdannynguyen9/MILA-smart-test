@@ -1,0 +1,149 @@
+{
+  "id": "rd118",
+  "programId": "daily-learning",
+  "order": 1118,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Our Old Dog",
+  "blurb": "A poem about loving and caring for a dog who is growing old.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Our Old Dog",
+      "kind": "Poem",
+      "body": "Our dog is old, our dog is grey,\nhe sleeps through most of every day.\nHe used to race the fence and bark\nat every possum after dark.\n\nHe used to leap to catch a ball,\nand chase the cat right down the hall.\nHe used to dig up Mum's best roses,\nthe champion of muddy noses.\n\nBut now he likes the sunny spot\nbeside the door, where it's warm, not hot.\nHe turns around three times, then flops,\nand sighs a sigh, and his eyelid drops.\n\nAt night he dreams: his paws all twitch,\nhis whiskers wiggle, his ears go itch,\nand I can tell from his muffled woof\nhe's chasing possums across the roof.\n\nHis muzzle's white, his legs are stiff,\nhe climbs the stairs with a groan and a sniff,\nand when we walk around the block,\nhe stops to rest by every rock.\n\nThe vet says, \"Banjo's doing fine,\nbut he's thirteen, and that's a sign\nto take things easy, soft and slow,\nwith shorter walks than long ago.\"\n\nSo now I walk him at his pace.\nI wait while he sniffs each smelly place.\nThere's no rush now, there's nowhere to be,\njust my old dog, the street and me.\n\nI brush his coat each Sunday night,\nI make his bed up soft and right,\nI cut his food in tiny bits,\nand scratch the spot where his collar sits.\n\nHe doesn't fetch, he doesn't run,\nhe doesn't chase the cat for fun,\nbut when I come home from school each day,\nhis tail still thumps the same old way.\n\nThump, thump, thump on the kitchen floor,\nthe way he did when I was four.\nHe's slow and grey and growing old,\nbut his heart is still as good as gold."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things did Banjo do when he was younger? Choose **three**.",
+      "choices": [
+        "chased the cat down the hall",
+        "slept all day in the sun",
+        "dug up Mum's roses",
+        "leapt to catch a ball",
+        "took the stairs slowly"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The second verse says he used to \"leap to catch a ball\", \"chase the cat\" and \"dig up Mum's best roses\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Banjo was \"the champion of muddy noses\". What does this mean?",
+      "choices": [
+        "He won a prize at a dog show.",
+        "He got the muddiest nose from all his digging.",
+        "He was good at cleaning noses.",
+        "He liked to sniff mud."
+      ],
+      "answer": 1,
+      "explanation": "The line comes straight after he dug up the roses. Digging so much gave him the muddiest nose of all."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What clues tell you that Banjo is getting old?",
+      "choices": [
+        "He barks at possums every night.",
+        "He chases the cat.",
+        "He runs around the block.",
+        "His muzzle is white and his legs are stiff."
+      ],
+      "answer": 3,
+      "explanation": "The fifth verse says \"His muzzle's white, his legs are stiff\" and he climbs the stairs \"with a groan\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How old is Banjo?",
+      "choices": [
+        "thirteen",
+        "four",
+        "three",
+        "eight"
+      ],
+      "answer": 0,
+      "explanation": "The vet says, \"he's thirteen\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How has the speaker changed the way they walk Banjo?",
+      "choices": [
+        "They run with him so he gets fit.",
+        "They have stopped walking him.",
+        "They walk slowly and let him sniff as long as he likes.",
+        "They carry him around the block."
+      ],
+      "answer": 2,
+      "explanation": "The speaker says, \"So now I walk him at his pace\" and waits while he sniffs."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the speaker cut Banjo's food into tiny bits and make his bed soft?",
+      "choices": [
+        "The vet told them to stop feeding him.",
+        "They love him and want to make him comfortable.",
+        "Banjo is still a puppy.",
+        "They want him to chase the cat again."
+      ],
+      "answer": 1,
+      "explanation": "These are kind, gentle jobs that show how much the speaker cares for their old dog."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that is a **sound word** for Banjo's tail hitting the floor.",
+      "sentence": "his tail still thumps the same old way.",
+      "answer": [
+        3
+      ],
+      "explanation": "Thump is a word that sounds like the noise it describes: a dull, heavy bump."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of the poem?",
+      "choices": [
+        "Even though Banjo is old, he still loves his family and they still love him.",
+        "Old dogs should not be taken for walks.",
+        "Cats and dogs never get along.",
+        "Dogs should be kept outside."
+      ],
+      "answer": 0,
+      "explanation": "The poem ends by saying Banjo is old, \"but his heart is still as good as gold\"."
+    }
+  ]
+}

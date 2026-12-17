@@ -1,0 +1,45 @@
+{
+  "id": "pd111",
+  "programId": "daily-learning",
+  "order": 2111,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05",
+    "VC2M3N08"
+  ],
+  "title": "Compass Walks",
+  "blurb": "Use north, east, south and west, and count right angles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Sami walks **3 blocks north**, then **2 blocks east**, then **5 blocks south**, then **2 blocks west**. Where is he now, compared with where he started?",
+      "choices": [
+        "2 blocks north",
+        "2 blocks south",
+        "8 blocks south",
+        "4 blocks east"
+      ],
+      "answer": 1,
+      "hint": "Do the east and west walks cancel out? Then look at north and south.",
+      "explanation": "1. 2 blocks east then 2 blocks west puts him back in line with the start.\n2. 3 blocks north then 5 blocks south: he comes back 3 and goes **2 more** south.\n3. He is **2 blocks south** of where he started."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana is facing **east** and Ben is facing **south**. They both turn **clockwise** until they face **north**. How many **right angles** do they turn **altogether**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "hint": "Clockwise goes N → E → S → W → N. Count the quarter turns for each person.",
+      "explanation": "1. Clockwise order: north, east, south, west, north. Each step is a **right angle**.\n2. Ana: east → south → west → north = **3** right angles.\n3. Ben: south → west → north = **2** right angles. Altogether 3 + 2 = **5**."
+    }
+  ]
+}

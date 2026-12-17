@@ -1,0 +1,45 @@
+{
+  "id": "pd088",
+  "programId": "daily-learning",
+  "order": 2088,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Two Steps Ahead",
+  "blurb": "Solve problems in two steps.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Sam's family drives **168 km** to the beach, then **47 km** further to a campsite. Mia's family drives **250 km** to a different campsite. Both families drive home the **same way** they came. How many km **more** does Mia's family drive **altogether**?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "70"
+      ],
+      "hint": "How far is it to Sam's campsite? Then think about the trip home too.",
+      "explanation": "1. Sam's family: 168 + 47 = **215 km** one way.\n2. Mia's family drives 250 − 215 = **35 km** more each way.\n3. There and back is two ways: 35 + 35 = **70 km** more."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mum is **28 years older** than Leo. In **6 years**, Mum's age and Leo's age will **add up to 60**. How old is Leo **now**?",
+      "inputMode": "numeric",
+      "suffix": "years old",
+      "answer": [
+        "10"
+      ],
+      "hint": "Guess Leo's age now, add 6 years to both ages, and check the total.",
+      "explanation": "1. Try Leo **8** now: Mum is 36. In 6 years: 14 + 42 = **56**. Too small.\n2. Try Leo **10** now: Mum is 38. In 6 years: 16 + 44 = **60**. ✓\n3. Leo is **10** now."
+    }
+  ]
+}

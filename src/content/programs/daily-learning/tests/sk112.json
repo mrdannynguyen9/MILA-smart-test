@@ -1,0 +1,403 @@
+{
+  "id": "sk112",
+  "programId": "daily-learning",
+  "order": 112,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01"
+  ],
+  "title": "Nets of Objects",
+  "blurb": "Today you'll find out which flat nets fold up into a cube, a box, a prism or a pyramid.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "What is a net?",
+      "body": "A **net** is a flat shape that you can **fold up** to make a 3D object.\n\nThis net has **6 squares**. Fold the squares up along the lines and they meet to make a **cube**.",
+      "image": "<svg viewBox='0 0 470 210' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='70' y='25' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='20' y='75' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='75' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='120' y='75' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='75' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='125' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><line x1='240' y1='105' x2='300' y2='105' stroke='#1F2A44' stroke-width='4'/><polygon points='312.0,105.0 296.0,95.4 296.0,114.6' fill='#1F2A44'/><text x='270' y='90' font-size='16' text-anchor='middle' fill='#1F2A44'>fold</text><polygon points='330,86.0 420,86.0 420,176.0 330,176.0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><polygon points='330,86.0 366.0,50 456.0,50 420,86.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='420,86.0 456.0,50 456.0,140 420,176.0' fill='#F3CFA0' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+    },
+    {
+      "title": "Testing a cube net",
+      "body": "Not every 6 squares make a cube! Pretend one square is the **bottom**. Fold the others up in your head.\n\nEvery square must find its **own** face. If two squares fold onto the **same** face, it is **not** a cube net.",
+      "image": "<svg viewBox='0 0 224 174' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='62' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='62' y='62' width='50' height='50' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><text x='87' y='92.4' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>bottom</text><rect x='112' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='112' y='112' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='162' y='112' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='187' y='142.4' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>top</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.objects",
+        "prompt": "Will this net fold up into a cube?",
+        "image": "<svg viewBox='0 0 224 174' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='62' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='112' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='162' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='162' y='112' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "choices": [
+          "Yes, it makes a cube",
+          "No, two squares overlap",
+          "No, it needs 8 squares",
+          "No, it makes a pyramid"
+        ],
+        "answer": 0,
+        "explanation": "The 4 squares in the middle row wrap around, one square folds up as the top and one down as the bottom: a **cube**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "How many **squares** are in the net of a cube?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "A cube has 6 square faces, so its net has **6** squares."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net folds up into an object. What is it?",
+      "choices": [
+        "Cube",
+        "Square pyramid",
+        "Triangular prism",
+        "Cone"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 209.0 209.0' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='69.5' y='69.5' width='70' height='70' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><polygon points='69.5,69.5 139.5,69.5 104.5,10.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='139.5,69.5 139.5,139.5 199.0,104.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='69.5,139.5 139.5,139.5 104.5,199.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='69.5,69.5 69.5,139.5 10.0,104.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "A square in the middle with 4 triangles that fold up and meet at a point: a **square pyramid**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net folds up into an object. What is it?",
+      "choices": [
+        "Cube",
+        "Square pyramid",
+        "Cylinder",
+        "Rectangular prism"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 170 280' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='50' y='10' width='70' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='50' width='70' height='90' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='140' width='70' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='180' width='70' height='90' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><rect x='10' y='50' width='40' height='90' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='120' y='50' width='40' height='90' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "All the faces are rectangles, and they are not all the same size: a **rectangular prism** (a box shape)."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net folds up into an object. What is it?",
+      "choices": [
+        "Triangular prism",
+        "Square pyramid",
+        "Rectangular prism",
+        "Triangular pyramid"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 261.2435565298214 230' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='70.6218' y='10' width='120' height='70' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6218' y='80' width='120' height='70' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70.6218' y='150' width='120' height='70' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><polygon points='70.6,80.0 70.6,150.0 10.0,115.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='190.6,80.0 190.6,150.0 251.2,115.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "Two triangles on the ends and three rectangles round the middle: a **triangular prism**, like a tent."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at this net. How many **faces** will the object have when it is folded up?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "image": "<svg viewBox='0 0 182.0 182.0' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='61' y='61' width='60' height='60' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><polygon points='61.0,61.0 121.0,61.0 91.0,10.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='121.0,61.0 121.0,121.0 172.0,91.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='61.0,121.0 121.0,121.0 91.0,172.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='61.0,61.0 61.0,121.0 10.0,91.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "Count every flat shape in the net: 1 square and 4 triangles. That is **5** faces."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Which net will fold into a **cube**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "choiceImages": [
+        "<svg viewBox='0 0 144 104' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 224 104' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='172' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 184 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 144 184' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='132' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='132' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='132' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ],
+      "explanation": "Only the cross shape works. The 4 squares in the middle row wrap around, with one square for the top and one for the bottom."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net folds up into an object. What is it?",
+      "choices": [
+        "Cone",
+        "Sphere",
+        "Cylinder",
+        "Rectangular prism"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 220 278' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='86' width='200' height='110' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/><circle cx='110' cy='48' r='36' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><circle cx='110' cy='234' r='36' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "A rectangle rolls up into a tube, and the two circles cover the ends: a **cylinder**, like a tin."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at this net. How many **rectangles** does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "image": "<svg viewBox='0 0 215.26279441628824 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='57.6314' y='10' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.6314' y='65' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.6314' y='120' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><polygon points='57.6,65.0 57.6,120.0 10.0,92.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='157.6,65.0 157.6,120.0 205.3,92.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "There is a rectangle on top, one in the middle and one at the bottom: **3** rectangles (and 2 triangles)."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Which of these nets will fold into a **cube**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 144 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 184 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 184 104' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 144 104' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ],
+      "explanation": "The staircase net works: every square folds onto its own face. Nets with a 2 by 2 block of squares, or two squares on the same side of a row of 4, make faces overlap."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.objects",
+      "prompt": "Choose **all** the nets that will fold into a **cube**.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "image": "<svg viewBox='0 0 811.0 196' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='83' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='82' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='49' y='116' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='66' y='184' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>A</text><rect x='147' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='181' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='215' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='249' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='181' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='215' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='215' y='184' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>B</text><rect x='313' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='347' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='381' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='381' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='415' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='449' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='398' y='184' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>C</text><rect x='513' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='513' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='513' y='82' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='513' y='116' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='547' y='116' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='581' y='116' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='564' y='184' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>D</text><rect x='645' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='679' y='14' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='679' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='713' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='747' y='48' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='679' y='82' width='34' height='34' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='713' y='184' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>E</text></svg>",
+      "explanation": "A, C and E fold into a cube. In B, the two squares above the row of 4 fold onto the same face. In D, the last square folds onto a face the column already covers."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net is folded into a cube. Which letter will be on the face **opposite** B?",
+      "choices": [
+        "D",
+        "C",
+        "E",
+        "A"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 232 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='64' y='12' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='90' y='45.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><rect x='12' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='38' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><rect x='64' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='90' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><rect x='116' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='142' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><rect x='168' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='194' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><rect x='64' y='116' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='90' y='149.862' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>F</text></svg>",
+      "explanation": "In the row B, C, D, E, the squares fold around in a loop. B and D are one square apart, so they end up **opposite** each other."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "This net folds into an object. How many **faces** will it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 200 175.88457268119896' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='10.0,165.9 100.0,165.9 55.0,87.9' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='100.0,165.9 190.0,165.9 145.0,87.9' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='55.0,87.9 145.0,87.9 100.0,10.0' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='55.0,87.9 100.0,165.9 145.0,87.9' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "Count the triangles: there are **4**. They fold up into a triangular pyramid."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "On a dice, **opposite** faces always add up to **7**. This dice net has one face empty. Which number goes on it?",
+      "choices": [
+        "4",
+        "5",
+        "1",
+        "3"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 232 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='38' y='45.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='64' y='12' width='52' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><rect x='64' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='90' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='116' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='142' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='168' y='64' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='194' y='97.8624' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='64' y='116' width='52' height='52' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='90' y='149.862' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>",
+      "explanation": "Fold it in your head: the empty square ends up opposite the 4. 7 − 4 = **3**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Ava folds up this net of **5** squares. What does she make?",
+      "choices": [
+        "A closed cube",
+        "A cube-shaped box with no lid",
+        "A square pyramid",
+        "A flat square"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 168 168' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='60' y='12' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='108' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='108' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "A cube needs 6 faces. With only 5 squares, the top is missing: **a box with no lid**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "This net folds into a triangular prism. How many **vertices** (corners) will the prism have?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 215.26279441628824 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='57.6314' y='10' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.6314' y='65' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><rect x='57.6314' y='120' width='100' height='55' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2.5'/><polygon points='57.6,65.0 57.6,120.0 10.0,92.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/><polygon points='157.6,65.0 157.6,120.0 205.3,92.5' fill='#FBE1B8' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "Each triangle end has 3 corners. Two ends: 3 + 3 = **6** vertices."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "This net is folded into a cube. Which letter will be on the face **opposite Q**?",
+      "choices": [
+        "R",
+        "S",
+        "T",
+        "U"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 274 124' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='37' y='44.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>P</text><rect x='62' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='87' y='44.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Q</text><rect x='112' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='137' y='44.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>R</text><rect x='112' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='137' y='94.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><rect x='162' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='187' y='94.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>T</text><rect x='212' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='237' y='94.56' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>U</text></svg>",
+      "explanation": "P and R are one square apart in the top row, so they end up opposite each other. S and U are one square apart too, so they are opposite. That leaves **T** opposite Q."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Three of these nets fold into a cube. Which one does **not**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "choiceImages": [
+        "<svg viewBox='0 0 184 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 144 184' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='132' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 184 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='92' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+        "<svg viewBox='0 0 184 104' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='52' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='132' y='52' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='92' y='12' width='40' height='40' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>"
+      ],
+      "explanation": "The net with **two squares on the same side** of the row of 4 does not work: those two squares both fold onto the same face, and one face is left open."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "How many of these four nets will fold into a **cube**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 761.0 174' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='17' y='14' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='55' y='14' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='55' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='93' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='93' y='90' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='131' y='90' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='93' y='162' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>A</text><rect x='241' y='14' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='203' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='241' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='279' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='241' y='90' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='279' y='90' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='260' y='162' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>B</text><rect x='351' y='14' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='351' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='389' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='427' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='465' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='465' y='90' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='427' y='162' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>C</text><rect x='537' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='575' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='613' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='651' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='689' y='52' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='613' y='14' width='38' height='38' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='632' y='162' font-size='24' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>D</text></svg>",
+      "explanation": "A and C work. B has a 2 by 2 block of squares and D has 5 squares in a row: those faces overlap. So **2** nets work."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Max says this net will fold into a cube. What will really happen?",
+      "choices": [
+        "Some squares overlap and part of the cube stays open",
+        "It makes a cube",
+        "It makes a square pyramid",
+        "It makes a cylinder"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 174 124' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='62' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='112' y='12' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='62' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='112' y='62' width='50' height='50' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "The 6 squares are in a 2 by 3 block. When you fold them, squares land on top of each other, so you can not close a cube."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Sana is making **4** dice from paper nets. Each net has one square for every face of a cube. How many squares does she cut out altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "Each cube net has 6 squares. 4 × 6 = **24** squares."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Opposite faces of a dice add up to **7**. Which number belongs on the **empty** face of this dice net?",
+      "choices": [
+        "6",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 162 208' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='12' width='46' height='46' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='35' y='41.9552' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='58' y='12' width='46' height='46' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='81' y='41.9552' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='104' y='12' width='46' height='46' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='127' y='41.9552' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='58' y='58' width='46' height='46' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='81' y='87.9552' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='58' y='104' width='46' height='46' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><text x='81' y='133.955' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='58' y='150' width='46' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "explanation": "Folding the long column round, the empty square comes opposite the 5. 7 − 5 = **2**."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.objects",
+      "prompt": "Choose **all** the objects whose nets are made **only** of squares or rectangles.",
+      "choices": [
+        "Cube",
+        "Rectangular prism",
+        "Square pyramid",
+        "Triangular prism",
+        "Cylinder"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "A cube has only squares and a rectangular prism has only rectangles. Pyramids and triangular prisms have triangles, and a cylinder has circles."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Kira has drawn 5 squares of a cube net. Where should she draw the **6th** square to make a cube net?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 264 168' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='12' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='108' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='156' y='60' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='60' y='12' width='48' height='48' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2.5'/><rect x='12' y='12' width='48' height='48' fill='#FFFFFF' stroke='#4A7BD0' stroke-width='2.5' stroke-dasharray='6 5'/><text x='36' y='43.2' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>A</text><rect x='108' y='12' width='48' height='48' fill='#FFFFFF' stroke='#4A7BD0' stroke-width='2.5' stroke-dasharray='6 5'/><text x='132' y='43.2' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>B</text><rect x='156' y='108' width='48' height='48' fill='#FFFFFF' stroke='#4A7BD0' stroke-width='2.5' stroke-dasharray='6 5'/><text x='180' y='139.2' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>C</text><rect x='204' y='60' width='48' height='48' fill='#FFFFFF' stroke='#4A7BD0' stroke-width='2.5' stroke-dasharray='6 5'/><text x='228' y='91.2' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>D</text></svg>",
+      "explanation": "The square above the row folds up to be the top. The bottom must come from the **other** side of the row, so it goes at **C**. A and B would land on the top again, and D would make 5 in a row."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "A net has **2 circles** and **1 rectangle**. Ben says it folds into a **cone**. What is his mistake?",
+      "choices": [
+        "Nothing, it makes a cone.",
+        "It makes a sphere.",
+        "It makes a square pyramid.",
+        "It makes a cylinder. A cone has only one circle."
+      ],
+      "answer": 3,
+      "explanation": "The rectangle rolls into a tube and the 2 circles close both ends: a **cylinder**. A cone has just 1 circle for its base."
+    }
+  ]
+}

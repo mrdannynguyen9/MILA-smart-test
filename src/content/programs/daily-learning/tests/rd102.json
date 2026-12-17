@@ -1,0 +1,153 @@
+{
+  "id": "rd102",
+  "programId": "daily-learning",
+  "order": 1102,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Chocolate: From Bean to Bar",
+  "blurb": "Follow the long journey from a bitter seed on a tree to a sweet bar of chocolate.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Chocolate: From Bean to Bar",
+      "kind": "Information",
+      "body": "Chocolate is one of the most popular treats in the world. But before it becomes a smooth, sweet bar, it starts its life as a bitter seed growing on a tree.\n\n**The cacao tree**\n\nChocolate is made from the seeds of the cacao tree. These trees only grow in hot, wet places close to the equator, such as parts of West Africa, South America and South-East Asia. Their flowers and fruit grow straight out of the trunk and the thick branches, which looks very unusual. The fruit is a large, ridged pod about the size of a small football. When it is ripe it may be yellow, orange, red or purple. Inside each pod are dozens of seeds, called cocoa beans, wrapped in a sticky white pulp.\n\n**From pod to bean**\n\nFarmers cut the ripe pods from the trees by hand, using long poles or sharp knives. They split the pods open and scoop out the beans and pulp. The beans are piled up and covered with banana leaves for several days. During this time they ferment, which means they slowly change and begin to develop their chocolate flavour. Next, the beans are spread out in the sun to dry. Then they are packed into sacks and sent to factories all around the world.\n\n**From bean to bar**\n\nAt the factory, the beans are roasted, which makes them smell delicious. Their shells are cracked off and the insides are ground up until they turn into a thick, dark paste. This paste is very bitter. To turn it into the chocolate we know, makers mix in sugar and cocoa butter, the fat from the beans. For milk chocolate, they add milk powder too. The mixture is stirred, warmed, cooled and poured into moulds to set.\n\n**A drink before a bar**\n\nFor thousands of years, chocolate was not eaten at all. Long ago, the Maya and Aztec peoples of Mexico and Central America made cacao into a bitter, frothy drink, often flavoured with chilli. Cocoa beans were so valuable to the Aztecs that they even used them as money. Solid chocolate bars were not invented until much later.\n\nSo the next time you unwrap a piece of chocolate, remember the farmers and the long journey it took to reach you."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do cacao trees grow?",
+      "choices": [
+        "in hot, wet places close to the equator",
+        "in cold places near the mountains",
+        "in dry deserts",
+        "in every country in the world"
+      ],
+      "answer": 0,
+      "explanation": "The text says cacao trees \"only grow in hot, wet places close to the equator\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is unusual about the way cacao pods grow?",
+      "choices": [
+        "They grow under the ground.",
+        "They grow on vines along the ground.",
+        "They grow straight out of the trunk and thick branches.",
+        "They grow at the very tips of the leaves."
+      ],
+      "answer": 2,
+      "explanation": "The text says the flowers and fruit \"grow straight out of the trunk and the thick branches\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"During this time they **ferment**.\" What happens to the beans when they ferment?",
+      "choices": [
+        "They are cooked in a hot oven.",
+        "They slowly change and start to get their chocolate flavour.",
+        "They are planted to grow new trees.",
+        "They are mixed with milk and sugar."
+      ],
+      "answer": 1,
+      "explanation": "The text explains that ferment \"means they slowly change and begin to develop their chocolate flavour\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the order they happen.",
+      "items": [
+        "Farmers cut the ripe pods from the trees.",
+        "The beans are covered with banana leaves.",
+        "The beans are dried in the sun.",
+        "The beans are roasted at a factory.",
+        "The mixture is poured into moulds to set."
+      ],
+      "explanation": "The text follows the beans from the tree, through fermenting and drying on the farm, to roasting and moulding at the factory."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do chocolate makers add sugar to the paste?",
+      "choices": [
+        "because sugar makes the paste turn dark",
+        "because sugar helps the beans dry",
+        "because the Aztecs used sugar as money",
+        "because the paste on its own tastes very bitter"
+      ],
+      "answer": 3,
+      "explanation": "The text says the paste \"is very bitter\", so sugar is added to make the chocolate sweet."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What do makers add to the paste to make **milk chocolate**? Choose **three**.",
+      "choices": [
+        "sugar",
+        "chilli",
+        "cocoa butter",
+        "milk powder",
+        "banana leaves"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Makers mix in \"sugar and cocoa butter\" and, for milk chocolate, \"milk powder too\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The Aztecs used cocoa beans as money. What does this tell you?",
+      "choices": [
+        "Cocoa beans were very precious to them.",
+        "Cocoa beans were easy to find everywhere.",
+        "The Aztecs did not like chocolate.",
+        "The Aztecs made coins out of chocolate bars."
+      ],
+      "answer": 0,
+      "explanation": "The text says the beans \"were so valuable to the Aztecs\" that they used them as money."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author use headings in this text?",
+      "choices": [
+        "to tell a funny story",
+        "to give the names of chocolate farmers",
+        "to break the information into parts so it is easy to follow",
+        "to show the reader where to buy chocolate"
+      ],
+      "answer": 2,
+      "explanation": "Each heading, such as **From pod to bean**, tells the reader what that part of the text is about."
+    }
+  ]
+}

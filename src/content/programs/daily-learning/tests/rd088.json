@@ -1,0 +1,148 @@
+{
+  "id": "rd088",
+  "programId": "daily-learning",
+  "order": 1088,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Ghan Diary",
+  "blurb": "A diary of two days on the Ghan, the long train that crosses the red centre of Australia.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Ghan Diary",
+      "kind": "Diary",
+      "body": "**Sunday**\n\nToday Nana and I boarded the Ghan at Adelaide! The Ghan is a famous passenger train that travels right through the middle of Australia, from Adelaide to Alice Springs and on to Darwin. That is nearly 3,000 kilometres. We are only going as far as Alice Springs, where my cousins live.\n\nThe train is so long that when I stood on the platform, I could not see the end of it. Our cabin is tiny but clever. In the daytime it has a comfy seat by the window, and at night the seat turns into bunk beds. I called the top bunk straight away.\n\nIn the afternoon, the green paddocks slowly disappeared and the land turned brown and flat. Far away, I could see the purple shapes of the Flinders Ranges. At dinner I had a lamb pie and watched the sun sink behind the saltbush.\n\n**Monday**\n\nI woke up early and lifted the blind. Outside, everything was red. Red sand, red dirt, red rocks, all glowing in the sunrise. There were no houses, no roads and no people, just low bushes stretching all the way to the horizon. It made me feel very small.\n\nAt breakfast, a man from the train crew told us how the Ghan got its name. Long before the railway was built, cameleers from Afghanistan and nearby countries led trains of camels through the desert, carrying food, mail and supplies to faraway towns. People called the cameleers \"Afghans\", and the train was named after them.\n\nAfter breakfast, Nana taught me to play Go Fish in the lounge car. She won every single game and then said she had just been lucky. I think she has been practising for about sixty years.\n\nLater that morning, we crossed the border into the Northern Territory. The crew made an announcement and everybody clapped.\n\nIn the afternoon, the train slowed down and the MacDonnell Ranges rose up beside us like a red wall. Then we pulled into Alice Springs. My cousins were waving from the platform.\n\n**Tuesday**\n\nI miss the train already. Nana says one day we will ride it all the way to Darwin. I am going to hold her to that."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are the writer and Nana only going as far as Alice Springs?",
+      "choices": [
+        "The train does not go any further.",
+        "Nana does not like Darwin.",
+        "The writer's cousins live there.",
+        "The train breaks down."
+      ],
+      "answer": 2,
+      "explanation": "On Sunday the writer explains, \"We are only going as far as Alice Springs, where my cousins live.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happens to the seat in the cabin at night?",
+      "choices": [
+        "It turns into bunk beds.",
+        "It is taken away.",
+        "It becomes a table.",
+        "It turns to face the window."
+      ],
+      "answer": 0,
+      "explanation": "The writer says, \"at night the seat turns into bunk beds\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "\"It made me feel very small.\" Why did the writer feel this way?",
+      "choices": [
+        "The cabin was tiny.",
+        "The train was too long to see the end of.",
+        "The other passengers were adults.",
+        "The empty desert was so huge."
+      ],
+      "answer": 3,
+      "explanation": "The land stretched \"all the way to the horizon\" with no houses or people. Being in such a big, empty place made the writer feel small."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did the Ghan get its name?",
+      "choices": [
+        "It was named after a town in the desert.",
+        "It was named after cameleers who carried supplies through the desert.",
+        "It was named after the first train driver.",
+        "It was named after a type of camel."
+      ],
+      "answer": 1,
+      "explanation": "The crew member explained that the cameleers were called \"Afghans\", and \"the train was named after them\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say Nana \"has been practising for about sixty years\"?",
+      "choices": [
+        "Nana told the writer she practises every day.",
+        "Nana is exactly sixty years old.",
+        "Nana won every game, so the writer jokes that she must be very experienced.",
+        "The cards were sixty years old."
+      ],
+      "answer": 2,
+      "explanation": "Nana \"won every single game\", so the writer does not believe it was just luck and jokes that she has had lots of practice."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the diary in order.",
+      "items": [
+        "The writer chose the top bunk.",
+        "The writer saw the Flinders Ranges in the distance.",
+        "The writer saw the red desert at sunrise.",
+        "The train crossed into the Northern Territory.",
+        "The train pulled into Alice Springs."
+      ],
+      "explanation": "The diary is in time order: Sunday (the bunk, the Flinders Ranges), then Monday (sunrise, the border, then Alice Springs)."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The MacDonnell Ranges \"rose up beside us **like a red wall**\". This helps you picture the ranges as",
+      "choices": [
+        "made of bricks.",
+        "tall, long and red.",
+        "small and round.",
+        "far away and hard to see."
+      ],
+      "answer": 1,
+      "explanation": "A wall is tall and long. The writer is comparing the red mountains to a wall beside the train."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"I am going to hold her to that.\" What does the writer mean?",
+      "choices": [
+        "The writer will make sure Nana keeps her promise.",
+        "The writer will hug Nana.",
+        "The writer wants to hold Nana's hand.",
+        "The writer is angry with Nana."
+      ],
+      "answer": 0,
+      "explanation": "To hold someone to something means to make sure they do what they promised, here riding the train to Darwin."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "rd091",
+  "programId": "daily-learning",
+  "order": 1091,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Up, Up and Away",
+  "blurb": "Leila joins Grandpa Joe for a birthday hot-air balloon ride at sunrise.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Up, Up and Away",
+      "kind": "Story",
+      "body": "It was still dark when Grandpa Joe and Leila arrived at the paddock. Leila could hear the balloon before she could see it. WHOOSH! A long tongue of yellow flame roared into the air, lighting up a huge bag of rainbow-striped fabric lying on the grass.\n\n\"Happy birthday, Grandpa,\" Leila whispered. The balloon ride was his present from the whole family, and Leila had begged to come too.\n\nThe pilot, a tall woman named Sunita, waved them over. \"We fly at dawn,\" she explained, \"because that's when the wind is calmest. Hot air is lighter than cold air, so when I heat the air inside the balloon, up we go.\"\n\nWith every blast of the burner, the giant balloon swelled and lifted, until it stood upright like an enormous light bulb. Leila climbed into the wicker basket after Grandpa. It creaked under her feet.\n\nSunita pulled the burner handle. WHOOSH! Leila didn't even feel them leave the ground. One moment the paddock was beside her; the next moment it was below, getting smaller and smaller.\n\nThen Sunita let go of the handle, and everything went silent. There was no engine, no wind in their faces, nothing but the soft creak of the basket. Because the balloon floated along with the breeze, the air around them felt perfectly still.\n\nThe sun peeped over the hills and turned the river below into a ribbon of gold. Leila could see sheep like grains of rice, and a tractor no bigger than a toy. A flock of white cockatoos flew beneath them.\n\n\"How do you steer?\" Leila asked.\n\n\"I don't,\" Sunita laughed. \"Not really. The wind blows in different directions at different heights. I go up or down to find the wind that's going my way.\"\n\nAfter an hour, it was time to land. \"Knees bent and hold on tight!\" Sunita called. The basket bumped once, twice, then tipped gently onto its side in a paddock full of very surprised cows.\n\nLeila crawled out, laughing, with grass in her hair. A truck and trailer came bouncing across the paddock to collect them.\n\nGrandpa Joe brushed off his hat and smiled the biggest smile Leila had ever seen. \"Best birthday,\" he said, \"for seventy-five years.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why was Grandpa Joe going on a balloon ride?",
+      "choices": [
+        "He had won a competition.",
+        "He was learning to be a pilot.",
+        "It was his birthday present.",
+        "He wanted to see his cows."
+      ],
+      "answer": 2,
+      "explanation": "The story says, \"The balloon ride was his present from the whole family.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why do balloons fly at dawn, according to Sunita?",
+      "choices": [
+        "The wind is calmest then.",
+        "The air is warmest then.",
+        "The cows are asleep.",
+        "The sunrise lights the way."
+      ],
+      "answer": 0,
+      "explanation": "Sunita explains, \"We fly at dawn because that's when the wind is calmest.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The balloon **swelled** with every blast of the burner. What does **swelled** mean?",
+      "choices": [
+        "became louder",
+        "got hotter and darker",
+        "shrank and sagged",
+        "grew bigger and rounder"
+      ],
+      "answer": 3,
+      "explanation": "As hot air filled the balloon, it swelled until it stood upright \"like an enormous light bulb\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the air around the basket feel perfectly still while they were flying?",
+      "choices": [
+        "The wind had stopped blowing.",
+        "The balloon was moving along with the breeze.",
+        "The basket had walls around it.",
+        "The burner kept them warm."
+      ],
+      "answer": 1,
+      "explanation": "The story explains, \"Because the balloon floated along with the breeze, the air around them felt perfectly still.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Leila could see sheep like grains of rice.\" This tells you that",
+      "choices": [
+        "the sheep were eating rice.",
+        "the sheep were brown.",
+        "the sheep looked tiny from high up.",
+        "the sheep were running fast."
+      ],
+      "answer": 2,
+      "explanation": "Grains of rice are tiny and white. From high in the balloon, the sheep looked that small."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How does Sunita control where the balloon goes?",
+      "choices": [
+        "She goes up or down to find wind blowing the right way.",
+        "She turns a steering wheel.",
+        "She uses a big fan.",
+        "She pulls ropes on the side."
+      ],
+      "answer": 0,
+      "explanation": "Sunita says the wind blows different ways at different heights, so \"I go up or down to find the wind that's going my way.\""
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The burner lit up the balloon on the grass.",
+        "Leila climbed into the wicker basket.",
+        "The sun turned the river gold.",
+        "The basket tipped over in a paddock of cows.",
+        "A truck and trailer came to collect them."
+      ],
+      "explanation": "The balloon was filled, they climbed in, flew at sunrise, landed among the cows and were then picked up."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Grandpa Joe feel at the end of the story?",
+      "choices": [
+        "disappointed",
+        "frightened",
+        "tired and grumpy",
+        "delighted"
+      ],
+      "answer": 3,
+      "explanation": "He smiled \"the biggest smile Leila had ever seen\" and called it the best birthday in seventy-five years."
+    }
+  ]
+}

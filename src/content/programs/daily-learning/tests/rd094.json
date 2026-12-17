@@ -1,0 +1,153 @@
+{
+  "id": "rd094",
+  "programId": "daily-learning",
+  "order": 1094,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Every Kid Is an Inventor",
+  "blurb": "Icy poles and earmuffs were invented by kids. Should every school hold an Invention Day?",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Kid Is an Inventor",
+      "kind": "Persuasive text",
+      "body": "When you hear the word \"inventor\", you might picture a grown-up scientist in a white coat. But some of the world's best inventions were thought up by children. I believe every school should hold an Invention Day, so that every kid gets the chance to be an inventor.\n\nMy first reason is that kids are great at noticing problems. Children see the world with fresh eyes. We notice when a lunchbox is too hard to open, when a school bag is too heavy, or when the dog keeps knocking over its water bowl. Every one of those problems is an invention waiting to happen.\n\nMy second reason is that kids have already proved they can invent. The story goes that in 1905, an eleven-year-old boy named Frank Epperson left a cup of fizzy drink outside on a cold night, with a stick still in it. In the morning, it had frozen solid. He had made an ice block on a stick! Years later, he sold his idea, and people have been licking icy poles ever since. A teenager named Chester Greenwood had ears that got painfully cold when he went ice skating, so he invented earmuffs.\n\nMy third reason is that inventing teaches us to keep trying. Most inventions do not work the first time. Inventors have to test their ideas, find out what went wrong and try again. That is exactly what we need to do in maths, in sport and in life.\n\nSome people might say that schools are too busy for an Invention Day. However, inventing uses reading, writing, maths, science and art all at once. One day of inventing could be one of the best learning days of the year.\n\nOthers might say that kids' inventions are just silly. But silly ideas are sometimes the start of brilliant ones. Even if an invention never leaves the classroom, the person who made it has learnt to think in a new way.\n\nImagine a hall full of strange and wonderful machines, each one made by a kid who saw a problem and decided to fix it. The next great inventor could be sitting in your classroom right now. It could even be you. So let's give every kid the chance to invent!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want schools to do?",
+      "choices": [
+        "buy more science equipment",
+        "stop teaching maths",
+        "hold an Invention Day",
+        "give every student an icy pole"
+      ],
+      "answer": 2,
+      "explanation": "The first paragraph says, \"I believe every school should hold an Invention Day.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Children \"see the world with **fresh eyes**\". What does this mean?",
+      "choices": [
+        "They notice things in a new way.",
+        "They have just washed their eyes.",
+        "They need glasses.",
+        "They only see new things."
+      ],
+      "answer": 0,
+      "explanation": "Fresh eyes means looking at something in a new way, so you notice things other people miss."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Frank Epperson make his ice block on a stick?",
+      "choices": [
+        "He put juice in the freezer at school.",
+        "He stuck a stick into some ice.",
+        "He bought a special machine.",
+        "He left a cup of fizzy drink with a stick in it outside on a cold night."
+      ],
+      "answer": 3,
+      "explanation": "The writer says he \"left a cup of fizzy drink outside on a cold night, with a stick still in it\" and it froze."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Chester Greenwood invent earmuffs?",
+      "choices": [
+        "He wanted to sell them to skaters.",
+        "His own ears got painfully cold when he went ice skating.",
+        "He did not like loud noises.",
+        "His school asked him to."
+      ],
+      "answer": 1,
+      "explanation": "The text says he had \"ears that got painfully cold when he went ice skating\". He invented something to fix his own problem."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for holding an Invention Day? Choose **three**.",
+      "choices": [
+        "Kids are great at noticing problems.",
+        "Kids have already invented things.",
+        "Inventing teaches us to keep trying.",
+        "Inventors become rich.",
+        "Inventing is quick and easy."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The three reasons begin \"My first reason\", \"My second reason\" and \"My third reason\". The writer says inventions often fail at first, so inventing is not quick or easy."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does the writer use the words \"My first reason\", \"My second reason\" and \"My third reason\"?",
+      "choices": [
+        "to show the order things were invented",
+        "to count the inventors",
+        "to tell a story in time order",
+        "to help readers follow the writer's argument step by step"
+      ],
+      "answer": 3,
+      "explanation": "These words introduce each reason in turn, so the argument is clear and easy to follow."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Every one of those problems is an invention waiting to happen.\" The writer means that",
+      "choices": [
+        "inventions take a long time to arrive.",
+        "each problem could be solved by a new invention.",
+        "problems are the same as inventions.",
+        "you have to wait for someone else to invent things."
+      ],
+      "answer": 1,
+      "explanation": "A problem like a heavy school bag gives an inventor something to fix, so it could lead to an invention."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer say \"It could even be you\" near the end?",
+      "choices": [
+        "to blame the reader for a problem",
+        "to ask the reader a maths question",
+        "to make each reader feel that they could be an inventor",
+        "to tell the reader to sit down"
+      ],
+      "answer": 2,
+      "explanation": "The writer speaks straight to the reader to make them feel included and excited about inventing."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "rd093",
+  "programId": "daily-learning",
+  "order": 1093,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Jump In!",
+  "blurb": "Amira watches the long skipping rope every lunchtime, too scared to jump in, until one week changes everything.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Jump In!",
+      "kind": "Poem",
+      "body": "At lunchtime by the netball court\nthe long rope starts to swing.\nTwo turners wind it round and round,\nand everybody sings:\n\n\"Teddy bear, teddy bear, turn around!\nTeddy bear, teddy bear, touch the ground!\"\nThe skippers leap in, one by one,\nand bounce without a sound.\n\nBut I stand at the edge each day,\nmy lunchbox in my hand.\nThe rope goes slap, the rope goes whip,\ntoo fast to understand.\n\nMy heart goes thump. My feet stay stuck,\nlike boots in sticky glue.\nThey call, \"Amira, jump right in!\"\nI wish I could. I do.\n\nOn Monday, Tess said, \"Watch the rope.\nJust listen for the beat.\nWhen it hits the ground and flies away,\nthat's when you move your feet.\"\n\nThat night I dreamed of spinning ropes\nthat turned around the moon,\nand woke up humming \"Teddy Bear\",\nthat silly skipping tune.\n\nOn Tuesday, I just watched and nodded,\nwhispering the count.\nOn Wednesday, I swung my arms\nto practise when to bounce.\n\nOn Thursday, I stepped closer,\nso close I felt the breeze.\nOn Friday, I ran in. I tripped.\nI landed on my knees.\n\nMy knees were grazed, my face was hot,\nI wanted to go and hide.\nI nearly picked my lunchbox up\nand sat down on the side.\n\nBut no one laughed. They turned again.\n\"Try once more!\" they said.\nSo I took a breath, I watched the rope,\nI counted in my head...\n\nOne, two, THREE! And I was in!\nI jumped. And jumped. And jumped!\nThe world became a spinning hoop,\nand my heart went bump-bump-bump.\n\n\"Teddy bear, teddy bear, show your shoe!\"\nThe whole line cheered me on.\nI skipped till the bell rang out for class,\nand all my fears were gone.\n\nNow I'm the one who turns the rope,\nand when a new kid stands\nwith frozen feet beside the court,\nI tell them: \"Watch my hands.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do the children skip at lunchtime?",
+      "choices": [
+        "by the netball court",
+        "in the classroom",
+        "under the trees",
+        "in the library"
+      ],
+      "answer": 0,
+      "explanation": "The first line says, \"At lunchtime by the netball court the long rope starts to swing.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"My feet stay stuck, like boots in sticky glue.\" This tells you that Amira",
+      "choices": [
+        "had glue on her shoes.",
+        "was wearing new boots.",
+        "was running fast.",
+        "could not make herself move."
+      ],
+      "answer": 3,
+      "explanation": "Boots in glue cannot move. Amira's feet felt that stuck because she was too scared to jump in."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What advice did Tess give Amira?",
+      "choices": [
+        "Close your eyes and jump.",
+        "Listen for the beat and move your feet when the rope hits the ground.",
+        "Skip on your own first.",
+        "Hold your lunchbox tightly."
+      ],
+      "answer": 1,
+      "explanation": "Tess said, \"Just listen for the beat. When it hits the ground and flies away, that's when you move your feet.\""
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put Amira's week in order.",
+      "items": [
+        "She watched and whispered the count.",
+        "She swung her arms to practise.",
+        "She stepped close enough to feel the breeze.",
+        "She ran in and tripped.",
+        "She jumped in and skipped."
+      ],
+      "explanation": "Tuesday she watched, Wednesday she practised, Thursday she stepped closer, Friday she tripped, then she tried again and was in."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"But no one laughed.\" Why is this important in the poem?",
+      "choices": [
+        "Nobody saw Amira fall.",
+        "The bell had already rung.",
+        "The other children were kind, so Amira was brave enough to try again.",
+        "Amira was not hurt."
+      ],
+      "answer": 2,
+      "explanation": "Because no one laughed and they said \"Try once more!\", Amira felt safe to have another go."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that **sounds like** Amira's heartbeat when she is excited.",
+      "sentence": "and my heart went bump-bump-bump.",
+      "answer": [
+        4
+      ],
+      "explanation": "Bump-bump-bump sounds like a heart beating fast with excitement."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Amira's feelings change from the start to the end of the poem?",
+      "choices": [
+        "from scared to confident",
+        "from happy to sad",
+        "from bored to angry",
+        "from confident to scared"
+      ],
+      "answer": 0,
+      "explanation": "At first her heart went thump and her feet were stuck. By the end, \"all my fears were gone\" and she helps others."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the poem end with Amira saying \"Watch my hands\" to a new kid?",
+      "choices": [
+        "to show that Amira wants to stop skipping",
+        "to tell readers to wash their hands",
+        "to show that the new kid is better than Amira",
+        "to show that Amira now helps others, just as Tess helped her"
+      ],
+      "answer": 3,
+      "explanation": "Tess once gave Amira advice. Now Amira turns the rope and helps a frightened new kid in the same way."
+    }
+  ]
+}

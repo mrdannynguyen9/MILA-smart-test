@@ -1,0 +1,48 @@
+{
+  "id": "pd101",
+  "programId": "daily-learning",
+  "order": 2101,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Folds and Pies",
+  "blurb": "Fold, cut and share to find the fraction.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Mo folds a long paper strip **in half**. He keeps it folded and folds the doubled strip like a fan into **5 equal parts**. Then he opens it out flat. The fold lines split the **whole strip** into equal parts. What fraction of the whole strip is **each part**?",
+      "choices": [
+        "1/5",
+        "1/7",
+        "1/10",
+        "1/2"
+      ],
+      "answer": 2,
+      "hint": "Each half of the strip gets split into 5 parts. How many parts is that for the whole strip?",
+      "explanation": "1. The first fold makes **2 halves**, lying on top of each other.\n2. Folding into 5 parts splits **each half** into 5 parts: 2 × 5 = **10** equal parts.\n3. 10 equal parts means each part is **1/10** of the strip."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Grandma bakes **3 pies**, all the same size. She shares them fairly among **5 grandchildren**. She cuts every pie into **fifths**. How much pie does each grandchild get?",
+      "choices": [
+        "1/5 of a pie",
+        "3/5 of a pie",
+        "1/3 of a pie",
+        "2/5 of a pie"
+      ],
+      "answer": 1,
+      "hint": "How many pieces are there altogether? Share them out.",
+      "explanation": "1. 3 pies cut into fifths make 3 × 5 = **15** pieces.\n2. Shared among 5 grandchildren: 15 ÷ 5 = **3 pieces** each.\n3. Each piece is 1/5 of a pie, so 3 pieces are **3/5 of a pie**."
+    }
+  ]
+}

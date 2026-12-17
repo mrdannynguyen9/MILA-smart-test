@@ -1,0 +1,47 @@
+{
+  "id": "pd110",
+  "programId": "daily-learning",
+  "order": 2110,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "Jugs and Pouring",
+  "blurb": "Read jugs and plan clever pours.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella pours water from Jug B into Jug A until the two jugs have **the same amount**. How much water is in each jug then?",
+      "image": "<svg viewBox='0 0 340 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 10 L130 10 L130 210 L20 210 Z' fill='white' stroke='#1F2A44' stroke-width='2.5'/><path d='M130 40 C170 40 170 130 130 130' fill='none' stroke='#1F2A44' stroke-width='5'/><rect x='22' y='143.5' width='106' height='65' fill='#8EC5FF' opacity='0.9'/><line x1='20' y1='200.5' x2='34' y2='200.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='191' x2='46' y2='191' stroke='#1F2A44' stroke-width='2'/><text x='50' y='196' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>100 mL</text><line x1='20' y1='181.5' x2='34' y2='181.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='172' x2='46' y2='172' stroke='#1F2A44' stroke-width='2'/><text x='50' y='177' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>200 mL</text><line x1='20' y1='162.5' x2='34' y2='162.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='153' x2='46' y2='153' stroke='#1F2A44' stroke-width='2'/><text x='50' y='158' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>300 mL</text><line x1='20' y1='143.5' x2='34' y2='143.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='134' x2='46' y2='134' stroke='#1F2A44' stroke-width='2'/><text x='50' y='139' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>400 mL</text><line x1='20' y1='124.5' x2='34' y2='124.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='115' x2='46' y2='115' stroke='#1F2A44' stroke-width='2'/><text x='50' y='120' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>500 mL</text><line x1='20' y1='105.5' x2='34' y2='105.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='96' x2='46' y2='96' stroke='#1F2A44' stroke-width='2'/><text x='50' y='101' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>600 mL</text><line x1='20' y1='86.5' x2='34' y2='86.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='77' x2='46' y2='77' stroke='#1F2A44' stroke-width='2'/><text x='50' y='82' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>700 mL</text><line x1='20' y1='67.5' x2='34' y2='67.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='58' x2='46' y2='58' stroke='#1F2A44' stroke-width='2'/><text x='50' y='63' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>800 mL</text><line x1='20' y1='48.5' x2='34' y2='48.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='39' x2='46' y2='39' stroke='#1F2A44' stroke-width='2'/><text x='50' y='44' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>900 mL</text><line x1='20' y1='29.5' x2='34' y2='29.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='20' x2='46' y2='20' stroke='#1F2A44' stroke-width='2'/><text x='50' y='25' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>1 L</text><text x='75.0' y='236' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jug A</text><path d='M190 10 L300 10 L300 210 L190 210 Z' fill='white' stroke='#1F2A44' stroke-width='2.5'/><path d='M300 40 C340 40 340 130 300 130' fill='none' stroke='#1F2A44' stroke-width='5'/><rect x='192' y='48.5' width='106' height='160' fill='#8EC5FF' opacity='0.9'/><line x1='190' y1='200.5' x2='204' y2='200.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='191' x2='216' y2='191' stroke='#1F2A44' stroke-width='2'/><text x='220' y='196' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>100 mL</text><line x1='190' y1='181.5' x2='204' y2='181.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='172' x2='216' y2='172' stroke='#1F2A44' stroke-width='2'/><text x='220' y='177' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>200 mL</text><line x1='190' y1='162.5' x2='204' y2='162.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='153' x2='216' y2='153' stroke='#1F2A44' stroke-width='2'/><text x='220' y='158' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>300 mL</text><line x1='190' y1='143.5' x2='204' y2='143.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='134' x2='216' y2='134' stroke='#1F2A44' stroke-width='2'/><text x='220' y='139' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>400 mL</text><line x1='190' y1='124.5' x2='204' y2='124.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='115' x2='216' y2='115' stroke='#1F2A44' stroke-width='2'/><text x='220' y='120' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>500 mL</text><line x1='190' y1='105.5' x2='204' y2='105.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='96' x2='216' y2='96' stroke='#1F2A44' stroke-width='2'/><text x='220' y='101' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>600 mL</text><line x1='190' y1='86.5' x2='204' y2='86.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='77' x2='216' y2='77' stroke='#1F2A44' stroke-width='2'/><text x='220' y='82' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>700 mL</text><line x1='190' y1='67.5' x2='204' y2='67.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='58' x2='216' y2='58' stroke='#1F2A44' stroke-width='2'/><text x='220' y='63' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>800 mL</text><line x1='190' y1='48.5' x2='204' y2='48.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='39' x2='216' y2='39' stroke='#1F2A44' stroke-width='2'/><text x='220' y='44' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>900 mL</text><line x1='190' y1='29.5' x2='204' y2='29.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='190' y1='20' x2='216' y2='20' stroke='#1F2A44' stroke-width='2'/><text x='220' y='25' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>1 L</text><text x='245.0' y='236' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jug B</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "mL",
+      "answer": [
+        "600"
+      ],
+      "hint": "Read both jugs. How much water is there altogether?",
+      "explanation": "1. Jug A shows **350 mL** and Jug B shows **850 mL**.\n2. Altogether: 350 + 850 = **1200 mL**.\n3. Shared equally: 1200 ÷ 2 = **600 mL** in each jug (she pours 250 mL from B into A)."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Sam has a **big 5 L jug** and a **small 3 L jug** with no markings, and a tap. Which plan ends with exactly **4 L** in the **big** jug?",
+      "choices": [
+        "Fill small, pour into big. Fill small again, pour into big until big is full.",
+        "Fill big, pour into small until small is full. Empty small. Pour big into small.",
+        "Fill small, pour into big. Fill small again, pour into big until big is full. Empty big. Pour small into big.",
+        "Fill big, pour into small until small is full. Empty small. Pour big into small. Fill big, pour into small until small is full."
+      ],
+      "answer": 3,
+      "hint": "Follow each plan step by step. Write how much is in each jug after every step.",
+      "explanation": "1. Last plan: fill the big jug and pour 3 L into the small jug, leaving **2 L** in the big jug. Empty the small jug and pour the 2 L into it.\n2. Fill the big jug again. The small jug has room for only **1 L** more, so 1 L is poured.\n3. 5 − 1 = **4 L** stays in the big jug ✓. The other plans end with 5 L, 0 L and 1 L in the big jug."
+    }
+  ]
+}

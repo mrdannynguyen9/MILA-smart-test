@@ -1,0 +1,45 @@
+{
+  "id": "pd118",
+  "programId": "daily-learning",
+  "order": 2118,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Best Buy",
+  "blurb": "Find the cheapest way to buy, and give the best change.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Juice poppers cost **90c** each, or **$3.20** for a pack of 4, or **$4.50** for a pack of 6. Ari needs **exactly 10** poppers, no more. What is the **cheapest** he can pay?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "7.70",
+        "7.7"
+      ],
+      "hint": "Try a pack of 6 first. How can you make the other 4?",
+      "explanation": "1. Ways to make exactly 10: 6-pack + 4-pack = $4.50 + $3.20 = **$7.70**.\n2. 6-pack + 4 singles = $4.50 + $3.60 = $8.10. Two 4-packs + 2 singles = $6.40 + $1.80 = $8.20. 10 singles = $9.00.\n3. The cheapest is **$7.70**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ben buys a book for **$13.65** and pays with a **$20** note. The shopkeeper gives him his change using the **fewest** coins and notes she can. How many coins and notes does Ben get?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "hint": "Work out the change first. Then use the biggest notes and coins you can.",
+      "explanation": "1. Change: $20 − $13.65 = **$6.35**.\n2. Fewest pieces: **$5** note + **$1** coin + **20c** + **10c** + **5c** = $6.35.\n3. That is **5** coins and notes."
+    }
+  ]
+}

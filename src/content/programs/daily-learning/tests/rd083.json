@@ -1,0 +1,145 @@
+{
+  "id": "rd083",
+  "programId": "daily-learning",
+  "order": 1083,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from Kakadu",
+  "blurb": "Hana writes to her aunt about rock art, crocodiles and a golden sunset in Kakadu.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Kakadu",
+      "kind": "Letter",
+      "body": "Dear Aunty Mel,\n\nGreetings from Kakadu National Park! We are camping near Jabiru in the Northern Territory, about three hours' drive east of Darwin. It is the dry season, so the sky is blue every single day.\n\nKakadu is huge. Dad says it is one of the biggest national parks in Australia. It is cared for by the Bininj and Mungguy people, who are the Traditional Owners, together with the park rangers. Aboriginal people have lived here for many thousands of years.\n\nOn Tuesday we visited Ubirr. A ranger named Joel showed us rock paintings that are thousands of years old. Some of the fish and turtles are painted in what is called X-ray style. You can see their bones and insides, as if you had special glasses! Joel explained that the paintings are not just pictures. They hold stories, rules and knowledge that are still important today. We were asked not to touch the rock, because the oils on our hands can damage the paint.\n\nIn the evening we climbed to the top of the Ubirr lookout. The floodplain stretched out below us, flat and green, all the way to the edge of the sky. When the sun went down, the whole plain turned gold. Nobody said a word. Even my little brother Sami was quiet, which is a miracle.\n\nYesterday we went on a boat cruise on Yellow Water. I counted eleven saltwater crocodiles! The biggest one was lying on the mud with its mouth wide open. The guide said crocodiles do that to cool down, but it looked like it was waiting for lunch. We also saw jabirus, which are tall black and white storks with long red legs, and hundreds of noisy magpie geese.\n\nThe most interesting thing I learnt is that the Bininj people describe six seasons in Kakadu, not just four. Each season is named for the changes in the weather, plants and animals. I think that makes much more sense than our four.\n\nThere are signs everywhere warning people not to swim, because of the crocodiles. Believe me, I am not going anywhere near the water!\n\nWe drive back to Darwin on Saturday. I will show you my photos when we visit at Christmas.\n\nLots of love,\nHana"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is Hana's family camping?",
+      "choices": [
+        "near Jabiru in the Northern Territory",
+        "in the middle of Darwin",
+        "beside Yellow Water",
+        "on top of the Ubirr lookout"
+      ],
+      "answer": 0,
+      "explanation": "In the first paragraph Hana writes, \"We are camping near Jabiru in the Northern Territory.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Some paintings are in **X-ray style**. What does this mean?",
+      "choices": [
+        "The paintings were made with a camera.",
+        "The paintings can only be seen at night.",
+        "The paintings show the animal's bones and insides.",
+        "The paintings are very small."
+      ],
+      "answer": 2,
+      "explanation": "Hana explains, \"You can see their bones and insides, as if you had special glasses!\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why were visitors asked not to touch the rock paintings?",
+      "choices": [
+        "The rock is very hot.",
+        "The paintings are still wet.",
+        "Crocodiles live near the rock.",
+        "Oils from people's hands can damage the paint."
+      ],
+      "answer": 3,
+      "explanation": "The letter says, \"the oils on our hands can damage the paint.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Hana says it was \"a miracle\" that Sami was quiet. What does this tell you about Sami?",
+      "choices": [
+        "He was feeling sick.",
+        "He is usually noisy.",
+        "He was asleep.",
+        "He does not like sunsets."
+      ],
+      "answer": 1,
+      "explanation": "A miracle is something amazing that hardly ever happens. Sami being quiet was surprising, so he is usually noisy."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the floodplain spread out a long way.",
+      "sentence": "The floodplain stretched out below us, flat and green, all the way to the edge of the sky.",
+      "answer": [
+        2
+      ],
+      "explanation": "Stretched out means spread over a long distance, here all the way to the horizon."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why do crocodiles lie with their mouths open, according to the guide?",
+      "choices": [
+        "to catch flies",
+        "to cool down",
+        "to show their teeth to visitors",
+        "because they are waiting for lunch"
+      ],
+      "answer": 1,
+      "explanation": "The guide said crocodiles do that \"to cool down\". Hana only joked that it looked like it was waiting for lunch."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of Hana's letter?",
+      "choices": [
+        "to persuade her aunt to swim with crocodiles",
+        "to give instructions for painting rocks",
+        "to tell her aunt about her family's trip to Kakadu",
+        "to ask her aunt to come camping"
+      ],
+      "answer": 2,
+      "explanation": "Hana describes the places they visited and what she saw and learnt in Kakadu."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why does Hana think six seasons \"makes much more sense\"?",
+      "choices": [
+        "Six is her favourite number.",
+        "It means more school holidays.",
+        "It is always the dry season in Kakadu.",
+        "The seasons follow real changes in the weather, plants and animals."
+      ],
+      "answer": 3,
+      "explanation": "She writes that each season \"is named for the changes in the weather, plants and animals\"."
+    }
+  ]
+}

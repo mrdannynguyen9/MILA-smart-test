@@ -1,0 +1,358 @@
+{
+  "id": "sk090",
+  "programId": "daily-learning",
+  "order": 90,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01"
+  ],
+  "title": "Checking with the Opposite",
+  "blurb": "Today you will check adding with taking away, and taking away with adding.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Check with the opposite",
+      "body": "Adding and taking away **undo** each other.\n\nTo check **642 − 275 = 367**, add: 367 + 275 = **642** ✓. We got back to the start, so the answer is right.\n\nTo check an adding sum, take away: 358 + 476 = 834, so 834 − 476 should be **358** ✓.",
+      "image": "<svg viewBox='0 0 520 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='12' width='480' height='56' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='260' y='50' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>642 − 275 = 367</text><rect x='20' y='122' width='480' height='56' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='260' y='160' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>367 + 275 = 642  ✓</text><line x1='260' y1='72' x2='260' y2='110' stroke='#3DB36B' stroke-width='4'/><polygon points='260.0,118.0 267.2,106.0 252.8,106.0' fill='#3DB36B'/><text x='276' y='100' font-size='18' text-anchor='start' fill='#3DB36B' font-weight='bold'>check</text></svg>"
+    },
+    {
+      "title": "When the check doesn’t match",
+      "body": "Raf says **513 − 248 = 275**.\n\nCheck: 275 + 248 = **523**. That is **not** 513, so his answer is wrong!\n\nWork it out again: 513 − 248 = **265**. Check: 265 + 248 = 513 ✓",
+      "image": "<svg viewBox='0 0 520 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='12' width='480' height='56' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='260' y='50' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>513 − 248 = 275 ?</text><rect x='20' y='122' width='480' height='56' rx='10' fill='#FBE3E1' stroke='#E8504A' stroke-width='2.5'/><text x='260' y='160' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>275 + 248 = 523  ✗</text><line x1='260' y1='72' x2='260' y2='110' stroke='#E8504A' stroke-width='4'/><polygon points='260.0,118.0 267.2,106.0 252.8,106.0' fill='#E8504A'/><text x='276' y='100' font-size='18' text-anchor='start' fill='#E8504A' font-weight='bold'>check</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.inverse",
+        "prompt": "Which adding sum checks **85 − 37 = 48**?",
+        "choices": [
+          "85 + 37",
+          "48 − 37",
+          "48 + 37",
+          "85 + 48"
+        ],
+        "answer": 2,
+        "explanation": "Add the answer to the number you took away: 48 + 37 = **85** ✓."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which take-away sum checks **126 + 53 = 179**?",
+      "choices": [
+        "126 − 53",
+        "179 − 53",
+        "179 + 53",
+        "53 − 126"
+      ],
+      "answer": 1,
+      "explanation": "Take the 53 back off the total: 179 − 53 should give **126** ✓."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Check **92 − 38 = 54** by adding. What is **54 + 38**?",
+      "inputMode": "numeric",
+      "answer": [
+        "92"
+      ],
+      "explanation": "54 + 38 = **92**. That is the number we started with, so 92 − 38 = 54 is right."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Check **250 + 175 = 425** by taking away. What is **425 − 175**?",
+      "inputMode": "numeric",
+      "answer": [
+        "250"
+      ],
+      "explanation": "425 − 175 = **250**. We got back the first number, so the sum is right."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Jai works out **63 − 18 = 45**. He checks: 45 + 18 = **63**. What does that tell him?",
+      "choices": [
+        "His answer is wrong",
+        "He should take away 18 again",
+        "He should add 63 + 18 instead",
+        "His answer is right"
+      ],
+      "answer": 3,
+      "explanation": "The check gave back **63**, the number he started with, so 45 is right."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Pia worked out **81 − 26** and got **65**. When she adds 65 + 26 she gets **91**, not 81. What is the right answer to 81 − 26?",
+      "choices": [
+        "55",
+        "65",
+        "45",
+        "107"
+      ],
+      "answer": 0,
+      "explanation": "65 was 10 too big, because the check gave 91 instead of 81. 81 − 26 = **55**. Check: 55 + 26 = 81 ✓."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Check **516 + 238 = 754** by taking away. What is **754 − 238**?",
+      "inputMode": "numeric",
+      "answer": [
+        "516"
+      ],
+      "explanation": "754 − 238 = **516**. That matches, so the sum is right."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "What is the **opposite** of adding?",
+      "choices": [
+        "adding again",
+        "rounding",
+        "taking away",
+        "counting on"
+      ],
+      "answer": 2,
+      "explanation": "Taking away **undoes** adding: 20 + 5 = 25 and 25 − 5 = 20."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Check **300 − 120 = 180** by adding. What is **180 + 120**?",
+      "inputMode": "numeric",
+      "answer": [
+        "300"
+      ],
+      "explanation": "180 + 120 = **300** ✓. So 300 − 120 = 180 is right."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Lucas says **432 − 158 = 274**. Add 274 + 158 to check. Is he right?",
+      "choices": [
+        "No, because 274 + 158 = 422",
+        "No, because 274 + 158 = 332",
+        "Yes, because 274 + 158 = 432",
+        "Yes, because 274 − 158 = 116"
+      ],
+      "answer": 2,
+      "explanation": "274 + 158: 4 + 8 = 12, 7 + 5 + 1 = 13, 2 + 1 + 1 = 4. **432** ✓, so Lucas is right."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Ava says **367 + 245 = 602**. She checks: 602 − 245 = **357**, not 367. What is the right answer to 367 + 245?",
+      "choices": [
+        "612",
+        "602",
+        "512",
+        "622"
+      ],
+      "answer": 0,
+      "explanation": "The check was 10 short, so her answer was 10 short too. 367 + 245 = **612**. Check: 612 − 245 = 367 ✓."
+    },
+    {
+      "id": "q11",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Check each one with the opposite. Choose **all** the number sentences that are **right**.",
+      "choices": [
+        "503 − 278 = 225",
+        "416 + 287 = 693",
+        "820 − 365 = 455",
+        "248 + 376 = 624",
+        "701 − 452 = 259"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "225 + 278 = 503 ✓, 455 + 365 = 820 ✓, 624 − 376 = 248 ✓. But 693 − 287 = 406 (not 416) and 259 + 452 = 711 (not 701)."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Finish the check for **610 − 247 = 363**: **363 + 247** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "610"
+      ],
+      "explanation": "363 + 247 = **610** ✓. So 610 − 247 = 363 is right."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which sum would you use to check **900 − 437 = 463**?",
+      "choices": [
+        "900 + 437",
+        "463 − 437",
+        "900 + 463",
+        "463 + 437"
+      ],
+      "answer": 3,
+      "explanation": "Add the answer to the number taken away: 463 + 437 should give **900** ✓."
+    },
+    {
+      "id": "q14",
+      "type": "order",
+      "skill": "y3.inverse",
+      "prompt": "Put the steps for checking a take-away answer in order.",
+      "items": [
+        "Work out the take-away",
+        "Add your answer to the number you took away",
+        "See if you get the number you started with",
+        "If it doesn’t match, work it out again"
+      ],
+      "explanation": "First get an answer, then add it to the number you took away. If you get back to the start, you’re right. If not, try again."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Maria worked out **543 − 186** and got **367**. Her check, 367 + 186, gave 553. What is the right answer to 543 − 186?",
+      "inputMode": "numeric",
+      "answer": [
+        "357"
+      ],
+      "explanation": "543 − 186 = **357**. Check: 357 + 186 = 543 ✓."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Tran added **458 + 375** and got **833**. Which check shows he is right?",
+      "choices": [
+        "833 + 375 = 1208",
+        "833 − 375 = 458",
+        "458 − 375 = 83",
+        "833 − 458 = 385"
+      ],
+      "answer": 1,
+      "explanation": "Take one number back off the total. 833 − 375 = **458**, the other number, so 833 is right."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "A shop sold **148** apples and has **276** left. Hana thinks it started with **424** apples. Check: what is **424 − 148**?",
+      "inputMode": "numeric",
+      "answer": [
+        "276"
+      ],
+      "explanation": "424 − 148 = **276**, the number left. So Hana is right: the shop started with 424 apples."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Eli says **702 − 365 = 447**. What is a good way to check his answer?",
+      "choices": [
+        "Take away 447 − 365",
+        "Add 447 + 365 and see if it makes 702",
+        "Add 702 + 365",
+        "Round 447 to 400"
+      ],
+      "answer": 1,
+      "explanation": "Add the answer to the number taken away. 447 + 365 = 812, not 702, so Eli is wrong."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Eli’s answer was wrong. What is **702 − 365**?",
+      "inputMode": "numeric",
+      "answer": [
+        "337"
+      ],
+      "explanation": "702 − 365 = **337**. Check: 337 + 365 = 702 ✓."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Kiri knows that **286 + 159 = 445**. Which of these must also be true?",
+      "choices": [
+        "445 + 159 = 286",
+        "286 − 159 = 445",
+        "159 − 286 = 445",
+        "445 − 159 = 286"
+      ],
+      "answer": 3,
+      "explanation": "Taking away undoes adding: 445 − 159 = **286**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Sione thinks of a number. He adds **145** and gets **400**. What number did he think of?",
+      "inputMode": "numeric",
+      "answer": [
+        "255"
+      ],
+      "explanation": "Undo adding 145 by taking it away: 400 − 145 = **255**. Check: 255 + 145 = 400 ✓."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Lia thinks of a number. She takes away **238** and gets **167**. What number did she think of?",
+      "inputMode": "numeric",
+      "answer": [
+        "405"
+      ],
+      "explanation": "Undo taking away 238 by adding it: 167 + 238 = **405**. Check: 405 − 238 = 167 ✓."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Mo wrote **625 − 348 = 323**. His check: 323 + 348 = **671**. What does the check show?",
+      "choices": [
+        "His answer is 46 too big. It should be 277",
+        "His answer is right. It is 323",
+        "His answer is too small. It should be 973",
+        "His answer is 36 too big. It should be 287"
+      ],
+      "answer": 0,
+      "explanation": "The check gave 671, which is 46 more than 625, so his answer is 46 too big: 323 − 46 = **277**. Check: 277 + 348 = 625 ✓."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose **all** the number sentences that go with **175 + 248 = 423**.",
+      "choices": [
+        "423 − 248 = 175",
+        "423 − 175 = 248",
+        "175 − 248 = 423",
+        "248 + 175 = 423",
+        "423 + 175 = 248"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "423 − 248 = 175 and 423 − 175 = 248 undo the adding, and 248 + 175 = 423 is the turn-around. The other two are false."
+    }
+  ]
+}

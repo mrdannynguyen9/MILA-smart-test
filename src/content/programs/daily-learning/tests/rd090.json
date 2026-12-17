@@ -1,0 +1,151 @@
+{
+  "id": "rd090",
+  "programId": "daily-learning",
+  "order": 1090,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Storm Uncovers Old Shipwreck",
+  "blurb": "A wild storm washes away a beach's sand and reveals a ship that sank more than a century ago.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Storm Uncovers Old Shipwreck",
+      "kind": "News report",
+      "body": "The wooden bones of an old shipwreck have appeared on a beach near Port Hallett after last week's wild storm washed away tonnes of sand.\n\nThe wreck was discovered on Saturday morning by nine-year-old Zara Okafor, who was walking her dog along Gull Point Beach with her father.\n\n\"At first I thought it was a row of old fence posts sticking out of the sand,\" Zara said. \"Then Dad said, 'Those aren't fence posts. That's a ship!'\"\n\nThe timbers form the long, curved shape of a ship's hull, about 25 metres in length. Dark iron bolts can still be seen in some of the beams.\n\nMembers of the Port Hallett Historical Society believe the wreck is the Emily Rose, a wooden sailing ship that ran aground in a storm in 1887. According to old newspaper reports, the ship was carrying timber and flour. All eight people on board were rescued by local fishermen, who rowed out through huge waves.\n\n\"For more than a hundred years, the sand has kept her hidden,\" said the society's president, Mrs Gwen Pappas. \"It's like the sea has opened a history book for us.\"\n\nStrong storms can move large amounts of sand from beaches. Experts say this is how old wrecks are sometimes uncovered, often only for a short time.\n\nA heritage officer, Mr Daniel Wu, visited the beach on Monday to measure and photograph the wreck. He reminded visitors that old shipwrecks are protected by law.\n\n\"It's wonderful for people to come and look,\" he said. \"But please don't climb on the timbers or take anything away, not even a small piece. Every part of the wreck helps us tell its story.\"\n\nSince the discovery, crowds of people have visited Gull Point Beach. Local cafés have been busy, and Zara's school is planning an excursion.\n\nExperts expect that the waves will slowly bring the sand back over the coming months, covering the Emily Rose once again. Until then, the town is enjoying a rare look at its past.\n\n\"I just wanted to walk my dog,\" Zara said with a grin. \"I didn't expect to find a ship!\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who discovered the shipwreck?",
+      "choices": [
+        "Mrs Gwen Pappas",
+        "Zara Okafor, while walking her dog",
+        "a heritage officer",
+        "local fishermen"
+      ],
+      "answer": 1,
+      "explanation": "The second paragraph says it \"was discovered on Saturday morning by nine-year-old Zara Okafor, who was walking her dog\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why could people suddenly see the wreck?",
+      "choices": [
+        "Someone had dug it up.",
+        "The ship had just sunk.",
+        "The tide had carried it to the beach.",
+        "The storm had washed away the sand that covered it."
+      ],
+      "answer": 3,
+      "explanation": "The first paragraph says it appeared \"after last week's wild storm washed away tonnes of sand\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happened to the people on board the Emily Rose in 1887?",
+      "choices": [
+        "They were all rescued by local fishermen.",
+        "They swam to another town.",
+        "They stayed on the ship for a year.",
+        "They built a house from the timber."
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"All eight people on board were rescued by local fishermen.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"It's like the sea has opened a history book for us.\" Mrs Pappas means that",
+      "choices": [
+        "a book was found inside the ship.",
+        "the sea is full of paper.",
+        "the wreck lets people learn about the past.",
+        "the library is near the beach."
+      ],
+      "answer": 2,
+      "explanation": "A history book teaches us about the past. The uncovered wreck is showing the town a piece of its history."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Mr Wu ask people not to take any pieces of the wreck?",
+      "choices": [
+        "The timbers are too heavy to carry.",
+        "Every part helps experts tell the ship's story, and it is protected by law.",
+        "The pieces are worth a lot of money.",
+        "The wood is poisonous."
+      ],
+      "answer": 1,
+      "explanation": "He says old shipwrecks \"are protected by law\" and \"Every part of the wreck helps us tell its story.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What do experts think will happen to the wreck over the next few months?",
+      "choices": [
+        "The sand will slowly cover it again.",
+        "It will be taken to a museum.",
+        "It will float away.",
+        "It will be turned into a café."
+      ],
+      "answer": 0,
+      "explanation": "The text says \"the waves will slowly bring the sand back over the coming months, covering the Emily Rose once again\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is the first paragraph of this news report useful?",
+      "choices": [
+        "It tells the end of the story.",
+        "It gives the reporter's opinion.",
+        "It sums up the main news in one sentence.",
+        "It describes the dog."
+      ],
+      "answer": 2,
+      "explanation": "News reports begin with the most important facts. The first paragraph tells what appeared, where and why."
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include quotes from Zara? Choose **two**.",
+      "choices": [
+        "to show how the wreck was found",
+        "to give the exact length of the ship",
+        "to make the report lively and personal",
+        "to explain the law about shipwrecks"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Zara's words tell how she found the wreck (she thought it was fence posts) and add a lively, personal touch. The length and the law come from other parts of the report."
+    }
+  ]
+}

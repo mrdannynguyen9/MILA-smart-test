@@ -1,0 +1,153 @@
+{
+  "id": "rd087",
+  "programId": "daily-learning",
+  "order": 1087,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "The Olympic Games: Then and Now",
+  "blurb": "From olive wreaths in ancient Greece to Brisbane 2032: the story of the Olympic Games.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Olympic Games: Then and Now",
+      "kind": "Information",
+      "body": "Every four years, thousands of athletes from all over the world gather in one city to compete in the Olympic Games. Millions of people watch on television. But the Olympics did not begin with stadiums and cameras. They began more than 2,700 years ago in ancient Greece.\n\n**The ancient Games**\n\nThe first Olympic Games were held at a place called Olympia, in Greece. They were part of a festival to honour Zeus, the king of the Greek gods. Athletes ran races, wrestled, boxed, threw the discus and javelin, and raced chariots pulled by horses. Only men and boys were allowed to compete.\n\nWinners did not receive medals. Instead, they were crowned with a wreath made from the leaves of an olive tree. Back home, they were treated as heroes.\n\nThe ancient Games were held every four years for more than a thousand years. Then they stopped, and for a very long time there were no Olympics at all.\n\n**The Games return**\n\nIn the 1890s, a Frenchman named Pierre de Coubertin had an idea. He believed sport could bring the countries of the world together in friendship. Thanks to his work, the first modern Olympic Games were held in Athens, Greece, in 1896.\n\nToday there are Summer Olympics and Winter Olympics. Each is held every four years, but they take turns, so there is an Olympic Games every two years. Today, women and men compete in almost every sport.\n\n**Symbols of the Games**\n\nThe Olympic flag shows five coloured rings joined together on a white background. The rings stand for five parts of the world joined together in friendship.\n\nBefore each Games, a flame is lit at Olympia using the rays of the sun and a curved mirror. The flame is carried by runners in a torch relay, often for many weeks, until it reaches the stadium and lights a giant cauldron.\n\n**Australia and the Olympics**\n\nAustralia has taken part in the modern Games since the very beginning. Melbourne hosted the Olympics in 1956, and Sydney hosted them in 2000. In 2032, the Games will come to Brisbane.\n\nFrom an olive wreath to a gold medal, the Olympics are still about the same thing: doing your very best."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where were the first Olympic Games held, more than 2,700 years ago?",
+      "choices": [
+        "in Athens, in 1896",
+        "in Melbourne",
+        "in France",
+        "at Olympia, in Greece"
+      ],
+      "answer": 3,
+      "explanation": "The section \"The ancient Games\" says they \"were held at a place called Olympia, in Greece\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did winners of the ancient Games receive?",
+      "choices": [
+        "a gold medal",
+        "a wreath of olive leaves",
+        "a chariot",
+        "a flag"
+      ],
+      "answer": 1,
+      "explanation": "The text says winners \"were crowned with a wreath made from the leaves of an olive tree\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Pierre de Coubertin want to bring back the Olympics?",
+      "choices": [
+        "He believed sport could help countries become friends.",
+        "He wanted to win a gold medal.",
+        "He wanted to honour Zeus.",
+        "He wanted to build a stadium in France."
+      ],
+      "answer": 0,
+      "explanation": "The text says \"He believed sport could bring the countries of the world together in friendship.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The flame lights a giant **cauldron**. What is a **cauldron**?",
+      "choices": [
+        "a kind of race",
+        "a curved mirror",
+        "a large bowl or pot",
+        "a type of torch"
+      ],
+      "answer": 2,
+      "explanation": "A cauldron is a big metal pot or bowl. At the stadium, the Olympic flame lights a giant one."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which sports were part of the ancient Games? Choose **three**.",
+      "choices": [
+        "chariot racing",
+        "swimming",
+        "wrestling",
+        "running races",
+        "skiing"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The text says athletes \"ran races, wrestled, boxed, threw the discus and javelin, and raced chariots\". Swimming and skiing are not mentioned."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is there an Olympic Games every two years, even though each kind is held every four years?",
+      "choices": [
+        "The Games are too popular.",
+        "Athletes asked for more Games.",
+        "Greece holds extra Games.",
+        "The Summer and Winter Games take turns."
+      ],
+      "answer": 3,
+      "explanation": "The text explains that Summer and Winter Olympics \"take turns, so there is an Olympic Games every two years\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you look under to find out about the Olympic flag?",
+      "choices": [
+        "Symbols of the Games",
+        "The ancient Games",
+        "The Games return",
+        "Australia and the Olympics"
+      ],
+      "answer": 0,
+      "explanation": "The flag with five rings is described in the section called \"Symbols of the Games\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to tell a story about an athlete",
+        "to give information about the history of the Olympic Games",
+        "to persuade readers to become athletes",
+        "to explain how to light a torch"
+      ],
+      "answer": 1,
+      "explanation": "The text gives facts about the ancient Games, the modern Games, their symbols and Australia's part in them."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pd095",
+  "programId": "daily-learning",
+  "order": 2095,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Times Ten",
+  "blurb": "Multiply by 10 to solve problems.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A jar holds only **10c coins**. Altogether they are worth **$13.50**. Leo takes out **40** of the coins. How much money is **left** in the jar?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "9.50",
+        "9.5"
+      ],
+      "hint": "How many 10c coins make $13.50?",
+      "explanation": "1. Ten 10c coins make $1, so $13 is 130 coins and 50c is 5 coins: **135** coins.\n2. 135 − 40 = **95** coins left.\n3. 95 coins × 10c = 950c = **$9.50**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zara thinks of a number. She **multiplies it by 10**, then **takes away** the number she first thought of. Her answer is **126**. What number did she think of?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "hint": "Try a number like 10: 10 × 10 = 100, take away 10. Is that too small or too big?",
+      "explanation": "1. Try **10**: 100 − 10 = 90. Too small.\n2. Try **15**: 150 − 15 = 135. Too big.\n3. Try **14**: 140 − 14 = **126**. ✓ The number is **14**."
+    }
+  ]
+}

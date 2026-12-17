@@ -1,0 +1,44 @@
+{
+  "id": "pd092",
+  "programId": "daily-learning",
+  "order": 2092,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "High Fives",
+  "blurb": "Patterns with fives and tens.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "I am between **60 and 100**. You say me when you count by **5s**, but **not** when you count by **10s**. My digits add up to **14**. What number am I?",
+      "inputMode": "numeric",
+      "answer": [
+        "95"
+      ],
+      "hint": "List the numbers between 60 and 100 that you say when counting by 5s but not 10s.",
+      "explanation": "1. Counting by 5s but not 10s means the ones digit is **5**: 65, 75, 85, 95.\n2. Digit sums: 6 + 5 = 11, 7 + 5 = 12, 8 + 5 = 13, 9 + 5 = **14**.\n3. The number is **95**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In Ms Lee's class, every child holds up **both hands**, except **one** child, who holds up just **one hand**. Ms Lee counts **135** fingers. How many children are in the class?",
+      "inputMode": "numeric",
+      "suffix": "children",
+      "answer": [
+        "14"
+      ],
+      "hint": "If that one child held up both hands, how many fingers would there be?",
+      "explanation": "1. If the last child held up both hands, there would be 135 + 5 = **140** fingers.\n2. Each child has **10** fingers. 140 is 14 tens.\n3. There are **14** children."
+    }
+  ]
+}

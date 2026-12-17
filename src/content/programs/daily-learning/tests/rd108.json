@@ -1,0 +1,149 @@
+{
+  "id": "rd108",
+  "programId": "daily-learning",
+  "order": 1108,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Frost",
+  "blurb": "A frosty morning crunches, sparkles and then slowly melts away.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Frost",
+      "kind": "Poem",
+      "body": "While we were tucked in bed last night,\nthe frost crept down, all silver-white.\nIt tiptoed over lawn and lane\nand painted ferns across the pane.\n\nAt breakfast, Dad said, \"Rug up tight!\nThe car is frozen, sparkly white.\"\nSo on went beanie, scarf and coat,\nand gloves, and a jumper up to my throat.\n\nOutside, the grass was stiff and pale.\nIt crunched like cornflakes on my trail.\nEach blade was furry, fine and bright,\nas if it had grown a coat overnight.\n\nThe puddle by the gate was glass,\ntoo hard to splash, too slick to pass.\nI tapped it with my gumboot toe\nand watched a crack go zig-zag, slow.\n\nMy breath puffed out in clouds of white.\nI was a dragon, breathing light!\nMy nose went red, my ears went cold,\nmy cheeks felt fizzy, bright and bold.\n\nAcross the paddock, cows stood still\nlike statues on the frosty hill,\ntheir breath like smoke from chimney tops,\ntheir backs all sprinkled with icy drops.\n\nA magpie fluffed up round and fat,\nas puffy as a feathered hat.\nIt hopped across the frozen ground\nand left its footprints all around.\n\nThen up the sky the sun climbed slow\nand touched the frost with a golden glow.\nThe silver softened, drop by drop,\nthe gutters dribbled: drip, drip, plop!\n\nBy recess, all the white had gone.\nThe grass was green, the sun shone on.\nBut in the shadow of the shed,\na strip of frost hung on instead.\n\nIt hid there, sulking, cold and small,\nthe very last of the frost of all,\nuntil the shadow moved away,\nand then it too slipped into day.\n\nTomorrow, if the night is clear,\nI'll know the frost is coming here.\nI'll set my alarm and race out the door\nto crunch the frosty lawn once more."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When did the frost arrive?",
+      "choices": [
+        "at recess",
+        "after breakfast",
+        "during the night, while the family was in bed",
+        "late in the afternoon"
+      ],
+      "answer": 2,
+      "explanation": "The first lines say the frost crept down \"While we were tucked in bed last night\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The grass \"crunched like cornflakes\". This tells you that the frozen grass",
+      "choices": [
+        "made a crisp, crackly sound when it was walked on.",
+        "tasted like breakfast cereal.",
+        "was soft and wet.",
+        "was the colour of cornflakes."
+      ],
+      "answer": 0,
+      "explanation": "Cornflakes crunch when you bite them. The frozen grass made the same crunchy sound under the speaker's feet."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the speaker put on a beanie, scarf, coat, gloves and a jumper?",
+      "choices": [
+        "They were going to the snow.",
+        "It was raining heavily.",
+        "They were dressing up for a play.",
+        "It was a very cold morning."
+      ],
+      "answer": 3,
+      "explanation": "There was frost everywhere and Dad told them to \"Rug up tight!\" because it was so cold."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I was a dragon, breathing light!\" Why did the speaker pretend to be a dragon?",
+      "choices": [
+        "They were wearing a dragon costume.",
+        "Their breath looked like puffs of smoke in the cold air.",
+        "They had eaten something spicy.",
+        "They were angry with Dad."
+      ],
+      "answer": 1,
+      "explanation": "The line before says \"My breath puffed out in clouds of white\". Like a dragon, they seemed to be breathing smoke."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things were frozen or covered in frost? Choose **three**.",
+      "choices": [
+        "the grass",
+        "the puddle by the gate",
+        "the car",
+        "the sun",
+        "the speaker's gumboots"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The poem describes the frosty grass, the puddle that \"was glass\" and the car that was \"frozen, sparkly white\"."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **ran out slowly in small drops**.",
+      "sentence": "the gutters dribbled: drip, drip, plop!",
+      "answer": [
+        2
+      ],
+      "explanation": "Dribbled means flowed slowly in small drops. The melting frost dripped from the gutters."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did a strip of frost last longer beside the shed?",
+      "choices": [
+        "It was in the shadow, where the sun could not warm it.",
+        "Someone had put ice there.",
+        "The shed was made of frost.",
+        "It was the coldest part of the morning."
+      ],
+      "answer": 0,
+      "explanation": "The frost was \"in the shadow of the shed\" and only melted \"until the shadow moved away\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How does the speaker feel about frost at the end of the poem?",
+      "choices": [
+        "glad it will never come back",
+        "worried about the cold",
+        "excited to see it again",
+        "bored with it"
+      ],
+      "answer": 2,
+      "explanation": "The speaker will \"race out the door\" to crunch the frosty lawn \"once more\"."
+    }
+  ]
+}

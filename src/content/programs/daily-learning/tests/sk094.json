@@ -1,0 +1,360 @@
+{
+  "id": "sk094",
+  "programId": "daily-learning",
+  "order": 94,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05"
+  ],
+  "title": "Arrays Both Ways",
+  "blurb": "Today you'll see that turning an array round gives the same total, and use it to pick the easier fact.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Turn the array around",
+      "body": "The blue array has **3 rows of 5**. Turn it on its side and you get **5 rows of 3**.\n\nThe dots don't change, so the total doesn't change: **3 × 5 = 5 × 3 = 15**.\n\nThese are called **turn-around facts**.",
+      "image": "<svg viewBox='0 0 334 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='39' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='151' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='151' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='151' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><text x='95' y='188' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 × 5 = 15</text><circle cx='239' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='141' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='141' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='141' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='267' y='188' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 × 3 = 15</text></svg>"
+    },
+    {
+      "title": "Pick the easier way",
+      "body": "Don't know **7 × 4**? Turn it around! **4 × 7** is a fours fact you know.\n\nDouble 7 is 14, double 14 is 28. So **7 × 4 = 28**.",
+      "image": "<svg viewBox='0 0 418 256' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='39' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='113' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='113' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='113' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='113' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='141' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='141' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='141' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='141' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='169' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='169' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='169' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='169' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='197' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='197' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='197' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='197' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><text x='81' y='244' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7 × 4</text><circle cx='211' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='323' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='351' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='379' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='323' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='351' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='379' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='323' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='351' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='379' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='295' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='323' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='351' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='379' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='295' y='244' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4 × 7 = 28</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.multiply",
+        "prompt": "Which is the turn-around of **6 × 3**?",
+        "choices": [
+          "3 × 6",
+          "6 + 3",
+          "6 × 6",
+          "3 + 6"
+        ],
+        "answer": 0,
+        "explanation": "Swap the two numbers: **3 × 6**. Both make 18.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "Choose the **two** facts that match this array.",
+      "choices": [
+        "4 × 5",
+        "5 × 4",
+        "4 + 5",
+        "5 × 5"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "image": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='100' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "It has 4 rows of 5, or 5 columns of 4. **4 × 5** and **5 × 4** both make 20."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**3 × 6 = 18**, so **6 × 3** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "It is the turn-around fact, so the answer is the same: **18**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "If **5 × 7 = 35**, what is **7 × 5**?",
+      "inputMode": "numeric",
+      "answer": [
+        "35"
+      ],
+      "explanation": "Turning the numbers around gives the same answer: **35**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "This array has **2 rows of 8**. If you turn it on its side, what will you see?",
+      "choices": [
+        "2 rows of 8",
+        "8 rows of 2",
+        "8 rows of 8",
+        "2 rows of 2"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 320 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='55' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='85' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='235' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='265' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='55' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='85' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='235' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='265' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "Turning it swaps the rows and columns: **8 rows of 2**. It still has 16 dots."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "How many dots are in this array?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "image": "<svg viewBox='0 0 320 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='130' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "5 rows of 3, or 3 columns of 5: **15** dots."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which is the turn-around fact for **9 × 4 = 36**?",
+      "choices": [
+        "9 + 4 = 13",
+        "36 ÷ 4 = 9",
+        "4 × 9 = 36",
+        "9 × 4 = 63"
+      ],
+      "answer": 2,
+      "explanation": "Swap the 9 and the 4: **4 × 9 = 36**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Fill the gap: **3 × 8 = 8 × ☐**",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Turn-around facts use the same two numbers, so the gap is **3**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Fill the gap: **☐ × 5 = 5 × 9**",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Swap the numbers: **9** × 5 = 5 × 9."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "This array has **7** rows of **4**. Use a fact you know to find how many dots there are.",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "image": "<svg viewBox='0 0 320 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='115' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='150' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='180' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='180' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='180' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='180' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='115' cy='210' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='145' cy='210' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='175' cy='210' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='205' cy='210' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "Turn it around: 4 × 7. Double 7 is 14, double 14 is **28**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Do these two arrays have the same number of dots?",
+      "choices": [
+        "No, the first has more",
+        "No, the second has more",
+        "Yes, both have 7",
+        "Yes, both have 12"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 306 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='39' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='29' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='57' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='39' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='67' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='95' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='123' cy='85' r='10' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='29' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='57' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='85' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='211' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='239' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><circle cx='267' cy='113' r='10' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "3 rows of 4 = 12 and 4 rows of 3 = 12. One is the other turned around."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A chocolate block has **4** rows of **6** squares. Turned around, it has **6** rows. How many squares are in each of those rows?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Turning it around swaps the numbers: 6 rows of **4**. Still 24 squares."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "Choose **all** the arrays that have the **same** number of dots as **3 rows of 10**.",
+      "choices": [
+        "10 rows of 3",
+        "5 rows of 6",
+        "4 rows of 8",
+        "3 rows of 9",
+        "6 rows of 5"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "3 rows of 10 is 30. 10 rows of 3 = 30, 5 rows of 6 = 30 and 6 rows of 5 = 30. The others make 32 and 27."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Turn it around to work it out: **9 × 3** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "27"
+      ],
+      "explanation": "9 × 3 is the same as 3 × 9. Double 9 is 18, plus one more 9 is **27**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Turn it around to work it out: **8 × 5** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "8 × 5 is the same as 5 × 8 = **40**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "A muffin tray has **3** rows of **4** holes. Which tray holds the **same** number of muffins?",
+      "choices": [
+        "4 rows of 3",
+        "3 rows of 3",
+        "4 rows of 4",
+        "2 rows of 4"
+      ],
+      "answer": 0,
+      "explanation": "3 × 4 = 12 and 4 × 3 = 12. The others hold 9, 16 and 8."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A garden bed has **3** rows of **10** lettuces. Mai plants the same lettuces in **10** rows instead. How many lettuces are in each of her rows?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 rows of 10 turned around is 10 rows of **3**. Both make 30."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Ethan says **4 × 7** and **7 × 4** have different answers, because the numbers are in a different order. Is he right?",
+      "choices": [
+        "Yes: 4 × 7 is bigger",
+        "No: it is the same array turned around, so both are 28",
+        "Yes: 7 × 4 is bigger",
+        "No: they both make 11"
+      ],
+      "answer": 1,
+      "explanation": "Turning an array around doesn't change how many dots it has. Both are **28**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "An array has **8** rows and **5** columns. How many dots does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "8 rows of 5 is the same as 5 × 8 = **40**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which number sentence does **not** match an array of **4 rows of 6**?",
+      "choices": [
+        "4 + 6 = 10",
+        "4 × 6 = 24",
+        "6 × 4 = 24",
+        "6 + 6 + 6 + 6 = 24"
+      ],
+      "answer": 0,
+      "explanation": "The array has 24 dots, not 10. Adding 4 + 6 does not count all the dots."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Zainab puts **20** tiles in an array with **4** rows. Then she turns it around. How many rows are there now?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "4 rows of 5 make 20. Turned around, it is **5** rows of 4."
+    },
+    {
+      "id": "q21",
+      "type": "order",
+      "skill": "y3.multiply",
+      "prompt": "Put these arrays in order from the **fewest** dots to the **most** dots.",
+      "items": [
+        "2 rows of 7",
+        "3 rows of 5",
+        "4 rows of 4",
+        "6 rows of 3",
+        "5 rows of 4"
+      ],
+      "explanation": "They have 14, 15, 16, 18 and 20 dots."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "**12** cupcakes go in a box, in an array. Choose **all** the arrays that use exactly 12.",
+      "choices": [
+        "3 rows of 4",
+        "2 rows of 6",
+        "4 rows of 3",
+        "5 rows of 2",
+        "6 rows of 2",
+        "10 rows of 2"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "3 × 4, 2 × 6, 4 × 3 and 6 × 2 all make 12. 5 rows of 2 is 10 and 10 rows of 2 is 20."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A sheet of stamps has **10** rows with **7** stamps in each row. How many stamps are on the sheet?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "10 × 7 is the same as 7 × 10 = **70**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Yusuf's vegetable patch has **5** rows of **8** carrots. Ali's patch has **8** rows of **5** carrots. Which is true?",
+      "choices": [
+        "Yusuf has 3 more",
+        "Ali has more",
+        "They have the same number: 40 each",
+        "Yusuf has 13 carrots"
+      ],
+      "answer": 2,
+      "explanation": "5 × 8 and 8 × 5 are turn-around facts. Both patches have **40** carrots."
+    }
+  ]
+}

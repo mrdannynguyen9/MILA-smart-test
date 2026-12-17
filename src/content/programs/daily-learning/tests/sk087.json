@@ -1,0 +1,367 @@
+{
+  "id": "sk087",
+  "programId": "daily-learning",
+  "order": 87,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N04"
+  ],
+  "title": "Adding and Subtracting Money",
+  "blurb": "Today you will add and take away amounts of money in dollars and cents.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Adding money",
+      "body": "**$3.60 + $2.70**\n\nAdd the **dollars**: $3 + $2 = **$5**.\n\nAdd the **cents**: 60c + 70c = **130c**. That is **$1.30**, because 100c = $1.\n\n$5 + $1.30 = **$6.30**.",
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Juice</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.60</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Muffin</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.70</text></svg>"
+    },
+    {
+      "title": "Taking away money",
+      "body": "**$8.50 − $3.75**\n\nTake away the **dollars** first: $8.50 − $3 = **$5.50**.\n\nThen take away the **cents**: $5.50 − 75c = **$4.75**.\n\nYou can also count up to find the difference.",
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$8.50</text><line x1='162.157' y1='110' x2='162.157' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='162.157' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.50</text><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4.75</text><path d='M570.0 112 Q366.1 -56.0 162.2 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='162.2,111.0 173.9,105.8 163.1,98.2' fill='#3DB36B'/><text x='366.078' y='22' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>−$3</text><path d='M162.2 112 Q106.1 -36.9 50.0 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='50.0,111.0 61.7,105.8 50.9,98.2' fill='#F0A030'/><text x='106.078' y='31.5294' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>−75c</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.money",
+        "prompt": "**$4.80 + $1.50** = ?",
+        "inputMode": "numeric",
+        "prefix": "$",
+        "answer": [
+          "6.30",
+          "6.3"
+        ],
+        "explanation": "$4 + $1 = $5. 80c + 50c = 130c = $1.30. $5 + $1.30 = **$6.30**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$2.40 + $1.30** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.70",
+        "3.7"
+      ],
+      "explanation": "$2 + $1 = $3, and 40c + 30c = 70c. **$3.70**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$5.50 + $2.50** = ?",
+      "choices": [
+        "$7.00",
+        "$8.00",
+        "$8.50",
+        "$9.00"
+      ],
+      "answer": 1,
+      "explanation": "$5 + $2 = $7, and 50c + 50c = $1. **$8.00**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**80c + 60c** = ? Write your answer in dollars.",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.40",
+        "1.4"
+      ],
+      "explanation": "80c + 60c = 140c. 100c is $1, so 140c = **$1.40**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "How many cents are in **$3.25**?",
+      "choices": [
+        "32.5c",
+        "3025c",
+        "30.25c",
+        "325c"
+      ],
+      "answer": 3,
+      "explanation": "$3 is 300c. 300c + 25c = **325c**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$9.80 − $4.20** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.60",
+        "5.6"
+      ],
+      "explanation": "$9 − $4 = $5, and 80c − 20c = 60c. **$5.60**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Take away: **$6.00 − $2.50** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.50",
+        "3.5"
+      ],
+      "explanation": "$6 − $2 = $4, then take away 50c: **$3.50**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mila has a **$2** coin, a **$1** coin, a **50c** coin and two **20c** coins. How much money is that?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.90",
+        "3.9"
+      ],
+      "explanation": "$2 + $1 = $3. 50c + 20c + 20c = 90c. **$3.90**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$4.75 + 25c** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.00",
+        "5"
+      ],
+      "explanation": "75c + 25c = 100c = $1. $4 + $1 = **$5.00**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$4.80 + $3.50** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "8.30",
+        "8.3"
+      ],
+      "explanation": "$4 + $3 = $7. 80c + 50c = 130c = $1.30. $7 + $1.30 = **$8.30**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$12.40 − $5.20** = ?",
+      "choices": [
+        "$7.20",
+        "$7.60",
+        "$17.60",
+        "$6.20"
+      ],
+      "answer": 0,
+      "explanation": "$12 − $5 = $7, and 40c − 20c = 20c. **$7.20**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$7.65 + $1.45** = ?",
+      "choices": [
+        "$8.10",
+        "$9.20",
+        "$9.10",
+        "$8.90"
+      ],
+      "answer": 2,
+      "explanation": "$7 + $1 = $8. 65c + 45c = 110c = $1.10. $8 + $1.10 = **$9.10**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A scarf costs **$14.50** and gloves cost **$8.70**. How much do they cost together?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "23.20",
+        "23.2"
+      ],
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Scarf</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$14.50</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Gloves</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$8.70</text></svg>",
+      "explanation": "$14 + $8 = $22. 50c + 70c = 120c = $1.20. $22 + $1.20 = **$23.20**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "**$10 − $3.65** = ?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.35"
+      ],
+      "explanation": "Count up: $3.65 → $4 is 35c, $4 → $10 is $6. **$6.35**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Choose **all** the pairs that add to exactly **$5**.",
+      "choices": [
+        "$2.50 + $2.50",
+        "$3.75 + $1.25",
+        "$4.40 + 60c",
+        "$1.80 + $3.30",
+        "$2.95 + $2.15"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "$2.50 + $2.50, $3.75 + $1.25 and $4.40 + 60c all make $5. $1.80 + $3.30 and $2.95 + $2.15 make $5.10."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ella worked out **$6.80 + $2.50** and wrote **$8.130**. What is the right answer?",
+      "choices": [
+        "$8.30",
+        "$9.13",
+        "$9.30",
+        "$8.13"
+      ],
+      "answer": 2,
+      "explanation": "80c + 50c = 130c, which is **$1.30**, not 130 more cents. $8 + $1.30 = **$9.30**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "**$15.25 − $6.50** = ?",
+      "choices": [
+        "$8.75",
+        "$9.75",
+        "$8.25",
+        "$9.25"
+      ],
+      "answer": 0,
+      "explanation": "$15.25 − $6 = $9.25. Then take away 50c: **$8.75**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Oscar had **$12.60**. He earned **$4.50** for washing the car. How much money does he have now?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "17.10",
+        "17.1"
+      ],
+      "explanation": "$12 + $4 = $16. 60c + 50c = $1.10. $16 + $1.10 = **$17.10**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A bus trip costs **$2.85**. Jess takes the bus there and back. How much do the **two** trips cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.70",
+        "5.7"
+      ],
+      "explanation": "$2.85 + $2.85: $2 + $2 = $4, 85c + 85c = 170c = $1.70. **$5.70**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mum had **$35.00**. She spent **$18.45** at the chemist. How much money does she have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "16.55"
+      ],
+      "explanation": "Count up: $18.45 → $19 is 55c, $19 → $35 is $16. **$16.55**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which **two** things cost exactly **$10** together?",
+      "choices": [
+        "the paints and the glue",
+        "the notebook and the glue",
+        "the glue and the ruler",
+        "the notebook and the paints"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 676 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='152' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='86' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Notebook</text><text x='86' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4.35</text><rect x='178' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='196' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='253' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Paints</text><text x='253' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.65</text><rect x='344' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='362' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='419' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Glue</text><text x='419' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.20</text><rect x='510' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='528' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='585' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Ruler</text><text x='585' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.90</text></svg>",
+      "explanation": "$4.35 + $5.65: $4 + $5 = $9, and 35c + 65c = $1. **$10** exactly."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "How much **more** do the paints cost than the ruler?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.75"
+      ],
+      "image": "<svg viewBox='0 0 676 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='152' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='86' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Notebook</text><text x='86' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4.35</text><rect x='178' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='196' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='253' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Paints</text><text x='253' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.65</text><rect x='344' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='362' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='419' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Glue</text><text x='419' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.20</text><rect x='510' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='528' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='585' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Ruler</text><text x='585' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.90</text></svg>",
+      "explanation": "Count up from $2.90: to $3 is 10c, to $5.65 is $2.65. 10c + $2.65 = **$2.75**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Sienna has **$7.35**. How much more does she need to have **$10**?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.65"
+      ],
+      "explanation": "Count up: $7.35 → $8 is 65c, $8 → $10 is $2. **$2.65**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which is **more** money?",
+      "choices": [
+        "$8.20 − $2.30",
+        "$3.05 + $2.95",
+        "They are the same",
+        "You can’t tell"
+      ],
+      "answer": 1,
+      "explanation": "$3.05 + $2.95 = **$6.00**. $8.20 − $2.30 = **$5.90**. So $3.05 + $2.95 is more."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "At the market, Wei buys strawberries for **$4.90**, bread for **$5.60** and honey for **$8.75**. What is the total?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "19.25"
+      ],
+      "explanation": "$4.90 + $5.60 = $10.50. Then $10.50 + $8.75 = **$19.25**."
+    }
+  ]
+}

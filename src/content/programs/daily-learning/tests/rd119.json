@@ -1,0 +1,150 @@
+{
+  "id": "rd119",
+  "programId": "daily-learning",
+  "order": 1119,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Let Kids Design the Playground",
+  "blurb": "A student argues that the children who play on a playground should help design it.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Let Kids Design the Playground",
+      "kind": "Persuasive text",
+      "body": "Next year, our school's old playground will be pulled down and a brand-new one will be built. Adults will choose the company, set the budget and make sure everything is safe. That is fair enough. But I believe that the students, the people who will actually play on it, should help design it.\n\nFirstly, we know what we like. Adults might think a playground needs a long, straight slide and a few swings. But ask any Year 3 student and you will hear about tunnels, climbing nets, a spinning seat, cubby houses, a sandpit with a water pump and a quiet spot to read under the trees. Nobody knows more about playing than the people who do it every single day.\n\nSecondly, designing a playground would be a brilliant way to learn. We could measure the space, draw plans to scale, work out costs, survey every class and vote on the best ideas. That is maths, writing, science and teamwork, all in one project. We would learn how real designers and builders work.\n\nThirdly, students would take better care of a playground they helped to create. When something belongs to you, you are proud of it. You make sure nobody damages it, and you remind others to put rubbish in the bin. A playground designed by students would be looked after by students.\n\nSome people might worry that kids will ask for silly things, like a roller coaster or a swimming pool with a waterslide. It's true that some ideas will be impossible. But that is part of the learning. Landscape designers can visit our school and explain what is safe and what fits the budget. Then students can choose from ideas that will really work.\n\nAnother worry is that it would take too long. It doesn't have to. Each class could spend just a few lessons sharing ideas and drawing plans. A small student group could then meet with the designers to present them.\n\nMany schools have already asked their students for ideas, and the results are often more creative and more fun than anything an adult would have chosen alone.\n\nOur playground is the heart of our school. It's where we make friends, solve problems and burn off energy. Please, let us help to build it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want?",
+      "choices": [
+        "The old playground should not be pulled down.",
+        "Adults should choose all the equipment.",
+        "Students should help design the new playground.",
+        "The school should build a swimming pool."
+      ],
+      "answer": 2,
+      "explanation": "The writer says, \"I believe that the students ... should help design it.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say \"That is fair enough\" in the first paragraph?",
+      "choices": [
+        "to show they agree that adults should handle money and safety",
+        "to show they think the playground is fine as it is",
+        "to complain about the adults",
+        "to end the argument"
+      ],
+      "answer": 0,
+      "explanation": "The writer agrees adults should choose the company, budget and safety, but still wants students to help with the design."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which school subjects does the writer say a playground project would include? Choose **three**.",
+      "choices": [
+        "maths",
+        "music",
+        "writing",
+        "science",
+        "French"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The writer says the project would be \"maths, writing, science and teamwork, all in one\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the main idea of the fourth paragraph?",
+      "choices": [
+        "Students know what equipment they like.",
+        "Designing would take too long.",
+        "Playgrounds need cubby houses.",
+        "Students would look after a playground they helped design."
+      ],
+      "answer": 3,
+      "explanation": "The paragraph begins \"Thirdly, students would take better care of a playground they helped to create.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention a roller coaster?",
+      "choices": [
+        "because the writer wants a roller coaster",
+        "as an example of a silly idea that people worry kids might ask for",
+        "to show the budget is very big",
+        "because another school has one"
+      ],
+      "answer": 1,
+      "explanation": "The writer admits \"some ideas will be impossible\" and uses a roller coaster as an example, then explains how this can be managed."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **full of new and clever ideas**.",
+      "sentence": "Many schools have already asked their students for ideas, and the results are often more creative and more fun than anything an adult would have chosen alone.",
+      "answer": [
+        15
+      ],
+      "explanation": "Creative means good at thinking of new and interesting ideas."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Our playground is the **heart** of our school.\" What does the writer mean?",
+      "choices": [
+        "The playground is shaped like a heart.",
+        "The playground is in the exact middle of the school.",
+        "The playground is one of the most important parts of the school.",
+        "The playground needs a doctor."
+      ],
+      "answer": 2,
+      "explanation": "The heart is a very important part of the body. The writer means the playground is just as important to the school."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Who is the writer most likely trying to persuade?",
+      "choices": [
+        "the company that sells slides",
+        "the children's grandparents",
+        "students at another school",
+        "the principal and teachers who are planning the playground"
+      ],
+      "answer": 3,
+      "explanation": "The writer ends with \"Please, let us help to build it\", asking the adults in charge to let students take part."
+    }
+  ]
+}

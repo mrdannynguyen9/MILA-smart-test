@@ -1,0 +1,342 @@
+{
+  "id": "sk083",
+  "programId": "daily-learning",
+  "order": 83,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04"
+  ],
+  "title": "Adding 3-Digit Numbers in Your Head",
+  "blurb": "Today you will add 3-digit numbers in your head by splitting and jumping.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Split it",
+      "body": "To add **245 + 132** in your head, split both numbers into **hundreds, tens and ones**.\n\n200 + 100 = **300**\n40 + 30 = **70**\n5 + 2 = **7**\n\n300 + 70 + 7 = **377**.",
+      "image": "<svg viewBox='0 0 560 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='150' rx='12' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='280' y='45' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>245 + 132</text><rect x='30' y='65' width='160' height='44' rx='8' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2'/><text x='110' y='95' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>200 + 100</text><rect x='200' y='65' width='160' height='44' rx='8' fill='#FDF0DC' stroke='#F0A030' stroke-width='2'/><text x='280' y='95' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40 + 30</text><rect x='370' y='65' width='160' height='44' rx='8' fill='#E0EBFA' stroke='#5B8DEF' stroke-width='2'/><text x='450' y='95' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 + 2</text><text x='110' y='145' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>300</text><text x='280' y='145' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>70</text><text x='450' y='145' font-size='26' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>7</text><text x='195' y='145' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><text x='365' y='145' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text></svg>"
+    },
+    {
+      "title": "Jump it",
+      "body": "Or keep the first number whole and **jump** on the second one.\n\n**356 + 230**: jump **200** to 556, then jump **30** to **586**.",
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>356</text><line x1='465.004' y1='110' x2='465.004' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='465.004' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>556</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>586</text><path d='M50.0 112 Q257.5 -56.0 465.0 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='465.0,111.0 464.1,98.2 453.3,105.8' fill='#3DB36B'/><text x='257.502' y='22' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+200</text><path d='M465.0 112 Q517.5 -30.5 570.0 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#F0A030'/><text x='517.502' y='34.7518' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+30</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "Split or jump: **412 + 135** = ?",
+        "inputMode": "numeric",
+        "answer": [
+          "547"
+        ],
+        "explanation": "400 + 100 = 500, 10 + 30 = 40, 2 + 5 = 7. 500 + 40 + 7 = **547**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Split into hundreds, tens and ones. What is **423 + 154**?",
+      "inputMode": "numeric",
+      "answer": [
+        "577"
+      ],
+      "explanation": "400 + 100 = 500, 20 + 50 = 70, 3 + 4 = 7. So **577**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Jump **200** on from **341**. Where do you land?",
+      "inputMode": "numeric",
+      "answer": [
+        "541"
+      ],
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>341</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><rect x='544' y='136' width='52' height='30' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><path d='M50.0 112 Q310.0 -56.0 570.0 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#3DB36B'/><text x='310' y='22' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+200</text></svg>",
+      "explanation": "341 + 200: the hundreds go from 3 to 5. **541**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **634 + 50**?",
+      "inputMode": "numeric",
+      "answer": [
+        "684"
+      ],
+      "explanation": "Add 5 tens: 634 → **684**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "The number line shows **215 + 300 + 40**. Where does it land?",
+      "inputMode": "numeric",
+      "answer": [
+        "555"
+      ],
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>215</text><line x1='466.222' y1='110' x2='466.222' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='466.222' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>515</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><rect x='544' y='136' width='52' height='30' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><path d='M50.0 112 Q258.1 -56.0 466.2 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='466.2,111.0 465.3,98.2 454.5,105.8' fill='#3DB36B'/><text x='258.111' y='22' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+300</text><path d='M466.2 112 Q518.1 -29.4 570.0 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#F0A030'/><text x='518.111' y='35.2999' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+40</text></svg>",
+      "explanation": "215 + 300 = 515, then + 40 = **555**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **450 + 230**?",
+      "choices": [
+        "580",
+        "680",
+        "780",
+        "670"
+      ],
+      "answer": 1,
+      "explanation": "400 + 200 = 600 and 50 + 30 = 80. **680**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which split is right for **326 + 152**?",
+      "choices": [
+        "300 + 50,  20 + 100,  6 + 2",
+        "326 + 100 + 5 + 2",
+        "3 + 1,  2 + 5,  6 + 2",
+        "300 + 100,  20 + 50,  6 + 2"
+      ],
+      "answer": 3,
+      "explanation": "Add hundreds to hundreds, tens to tens and ones to ones: 300 + 100, 20 + 50, 6 + 2. The answer is 478."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **508 + 201**?",
+      "inputMode": "numeric",
+      "answer": [
+        "709"
+      ],
+      "explanation": "500 + 200 = 700, and 8 + 1 = 9. **709**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **330 + 470**?",
+      "inputMode": "numeric",
+      "answer": [
+        "800"
+      ],
+      "explanation": "300 + 400 = 700 and 30 + 70 = 100. 700 + 100 = **800**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **247 + 136**?",
+      "inputMode": "numeric",
+      "answer": [
+        "383"
+      ],
+      "explanation": "200 + 100 = 300, 40 + 30 = 70, 7 + 6 = 13. 300 + 70 + 13 = **383**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **365 + 280**?",
+      "choices": [
+        "645",
+        "545",
+        "635",
+        "565"
+      ],
+      "answer": 0,
+      "explanation": "300 + 200 = 500, 60 + 80 = 140, 5 + 0 = 5. 500 + 140 + 5 = **645**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ling adds **438 + 245** by jumping from 438. Which jumps are right?",
+      "choices": [
+        "Jump 200, then 4, then 5",
+        "Jump 20, then 40, then 5",
+        "Jump 200, then 40, then 5",
+        "Jump 400, then 30, then 8"
+      ],
+      "answer": 2,
+      "explanation": "245 is 200 + 40 + 5, so she jumps 200, then 40, then 5. She lands on 683."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Follow the jumps. Where does it land?",
+      "inputMode": "numeric",
+      "answer": [
+        "795"
+      ],
+      "image": "<svg viewBox='0 0 620 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='120' x2='585' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='110' x2='50' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='50' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>527</text><line x1='376.06' y1='110' x2='376.06' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='376.06' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>727</text><line x1='473.878' y1='110' x2='473.878' y2='130' stroke='#1F2A44' stroke-width='3'/><text x='473.878' y='158' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>787</text><line x1='570' y1='110' x2='570' y2='130' stroke='#1F2A44' stroke-width='3'/><rect x='544' y='136' width='52' height='30' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='570' y='158' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><path d='M50.0 112 Q213.0 -56.0 376.1 112' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='376.1,111.0 375.2,98.2 364.3,105.8' fill='#3DB36B'/><text x='213.03' y='22' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+200</text><path d='M376.1 112 Q425.0 -24.0 473.9 112' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='473.9,111.0 473.0,98.2 462.2,105.8' fill='#F0A030'/><text x='424.969' y='37.9819' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>+60</text><path d='M473.9 112 Q521.9 -22.5 570.0 112' fill='none' stroke='#5B8DEF' stroke-width='3.5'/><polygon points='570.0,111.0 569.1,98.2 558.3,105.8' fill='#5B8DEF'/><text x='521.939' y='38.7449' font-size='20' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>+8</text></svg>",
+      "explanation": "527 + 200 = 727, + 60 = 787, + 8 = **795**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add 200, then take away 2. What is **156 + 198**?",
+      "inputMode": "numeric",
+      "answer": [
+        "354"
+      ],
+      "explanation": "156 + 200 = 356. 198 is 2 less than 200, so take 2 away: **354**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose **all** the sums that make **600**.",
+      "choices": [
+        "350 + 250",
+        "275 + 325",
+        "420 + 160",
+        "345 + 245"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "350 + 250 = 600 and 275 + 325 = 600. 420 + 160 = 580 and 345 + 245 = 590."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **472 + 129**?",
+      "inputMode": "numeric",
+      "answer": [
+        "601"
+      ],
+      "explanation": "400 + 100 = 500, 70 + 20 = 90, 2 + 9 = 11. 500 + 90 + 11 = **601**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Grace says **367 + 225 = 582**. What went wrong?",
+      "choices": [
+        "She added the hundreds wrong. It is 682",
+        "She should have taken away. It is 142",
+        "She forgot that 7 + 5 = 12 makes one more ten. It is 592",
+        "Nothing. 582 is right"
+      ],
+      "answer": 2,
+      "explanation": "300 + 200 = 500, 60 + 20 = 80, 7 + 5 = 12. 500 + 80 + 12 = **592**. The 12 has a ten in it."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A bakery made **238** bread rolls in the morning and **156** in the afternoon. How many rolls did it make?",
+      "inputMode": "numeric",
+      "suffix": "rolls",
+      "answer": [
+        "394"
+      ],
+      "explanation": "200 + 100 = 300, 30 + 50 = 80, 8 + 6 = 14. 300 + 80 + 14 = **394**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Look for a friendly pair first. What is **125 + 340 + 75**?",
+      "inputMode": "numeric",
+      "answer": [
+        "540"
+      ],
+      "explanation": "125 + 75 = 200. 200 + 340 = **540**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is the quickest way to add **399 + 246** in your head?",
+      "choices": [
+        "Add 400 to 246, then take away 1",
+        "Count on 399 ones from 246",
+        "Add 300 to 246, then take away 1",
+        "Add 246 to 400, then add 1"
+      ],
+      "answer": 0,
+      "explanation": "399 is 1 less than 400. 246 + 400 = 646, then take 1 away: 645."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Now work it out. What is **399 + 246**?",
+      "inputMode": "numeric",
+      "answer": [
+        "645"
+      ],
+      "explanation": "246 + 400 = 646. Take 1 away: **645**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A train has **248** people on it. At Flinders Street, another **167** people get on. How many people are on the train now?",
+      "inputMode": "numeric",
+      "suffix": "people",
+      "answer": [
+        "415"
+      ],
+      "explanation": "200 + 100 = 300, 40 + 60 = 100, 8 + 7 = 15. 300 + 100 + 15 = **415**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which sum has an answer **between 700 and 800**?",
+      "choices": [
+        "456 + 389",
+        "256 + 389",
+        "356 + 459",
+        "356 + 389"
+      ],
+      "answer": 3,
+      "explanation": "356 + 389 = 300 + 300 + 50 + 80 + 6 + 9 = **745**. The others are 845, 645 and 815."
+    },
+    {
+      "id": "q23",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put these sums in order from the **smallest** total to the **largest**.",
+      "items": [
+        "205 + 310",
+        "260 + 270",
+        "199 + 345",
+        "333 + 222"
+      ],
+      "explanation": "205 + 310 = 515, 260 + 270 = 530, 199 + 345 = 544, 333 + 222 = 555."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Aunty Mei drove **465 km** on Monday and **235 km** on Tuesday. How far did she drive altogether?",
+      "choices": [
+        "600 km",
+        "700 km",
+        "690 km",
+        "710 km"
+      ],
+      "answer": 1,
+      "explanation": "400 + 200 = 600, 60 + 30 = 90, 5 + 5 = 10. 600 + 90 + 10 = **700 km**."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "rd116",
+  "programId": "daily-learning",
+  "order": 1116,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Ellie's Holi Shirt",
+  "blurb": "Ellie's friend invites her to a Holi festival, where she discovers why everyone wears white.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ellie's Holi Shirt",
+      "kind": "Story",
+      "body": "\"Wear your oldest clothes,\" Aarav had said on Friday. \"White is best. And don't wear anything you love.\"\n\nSo on Sunday morning, Ellie stood at the gate of Ridgeway Park in an old white T-shirt that used to be Dad's and a pair of shorts with a hole in the knee. She felt a bit silly. She had no idea what to expect.\n\nThe park was packed. Music thumped from a speaker near the rotunda. There were food stalls with steaming pots, and families in white clothes everywhere. On long tables sat bowls of powder in the brightest colours Ellie had ever seen: hot pink, lime green, sunflower yellow and electric blue.\n\nAarav ran up, waving. His face was already streaked with green. \"Happy Holi!\" he shouted.\n\n\"What is Holi, exactly?\" Ellie asked.\n\n\"It's a Hindu festival,\" Aarav explained. \"In India it celebrates the start of spring, even though it's autumn here in Melbourne. It's also about good winning over bad, and making a fresh start with friends and family. You forgive people and forget old arguments.\" He grinned. \"And you throw colour at everybody.\"\n\nEllie looked down at her clean white shirt. \"Everybody?\"\n\nBefore she could say another word, Aarav's grandmother came up behind her and gently patted a handful of pink powder onto both of her cheeks. \"Holi hai!\" she said kindly, which Aarav said meant \"It's Holi!\"\n\nEllie blinked. The powder was soft and smelled faintly of flowers. Then she laughed, scooped up a handful of yellow and sprinkled it over Aarav's hair.\n\nAfter that, there was no stopping. Clouds of colour puffed into the air like smoke from a magic show. Children chased each other across the grass. Uncles danced. A tiny boy on his dad's shoulders threw blue powder at the sky and sneezed. Ellie even saw her teacher, Mr Bell, who had purple eyebrows and a bright orange beard.\n\nAt lunchtime, Aarav's mum handed them plates of crispy pakoras and sweet, chewy gujiya filled with coconut. Ellie ate two of each.\n\nLate in the afternoon, Dad came to pick her up. He stopped at the gate and stared. Ellie's shirt was no longer white. It was pink, green, yellow, blue and purple, like a rainbow had exploded on it.\n\n\"Is that my old T-shirt?\" Dad asked.\n\n\"Not any more,\" said Ellie, beaming. \"It's my Holi shirt now. And I'm never washing it.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Aarav tell Ellie to wear?",
+      "choices": [
+        "her best party dress",
+        "a raincoat",
+        "a costume",
+        "her oldest clothes, white if possible"
+      ],
+      "answer": 3,
+      "explanation": "Aarav said, \"Wear your oldest clothes ... White is best.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Ellie feel when she arrived at the park gate?",
+      "choices": [
+        "angry, because she wanted to stay home",
+        "a bit unsure, because she didn't know what would happen",
+        "bored, because she had been before",
+        "sad, because it was raining"
+      ],
+      "answer": 1,
+      "explanation": "The story says, \"She felt a bit silly. She had no idea what to expect.\""
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does Aarav say Holi is about? Choose **three**.",
+      "choices": [
+        "the start of spring",
+        "good winning over bad",
+        "giving presents to teachers",
+        "forgiving people and making a fresh start",
+        "winning a race"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Aarav explains Holi celebrates \"the start of spring\", \"good winning over bad\" and making \"a fresh start\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Ellie looked at her shirt and asked, \"Everybody?\" What was she thinking?",
+      "choices": [
+        "She was worried her clean shirt was about to get covered in colour.",
+        "She wanted to know how many people were at the park.",
+        "She was hoping to change her shirt.",
+        "She thought Aarav was joking about spring."
+      ],
+      "answer": 0,
+      "explanation": "Aarav had just said \"you throw colour at everybody\", and Ellie was wearing a clean white shirt."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What made Ellie decide to join in?",
+      "choices": [
+        "Her teacher told her to.",
+        "Her dad threw powder at her.",
+        "Aarav's grandmother kindly patted pink powder on her cheeks.",
+        "The music got louder."
+      ],
+      "answer": 2,
+      "explanation": "After the grandmother's gentle \"Holi hai!\", Ellie laughed and threw yellow powder over Aarav's hair."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you Ellie was **smiling a big, happy smile**.",
+      "sentence": "\"Not any more,\" said Ellie, beaming.",
+      "answer": [
+        5
+      ],
+      "explanation": "Beaming means smiling widely because you are very happy."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Clouds of colour puffed into the air like smoke from a magic show.\" This helps you picture",
+      "choices": [
+        "a fire in the park.",
+        "a magician on a stage.",
+        "rain clouds coming over.",
+        "bursts of bright powder floating in the air."
+      ],
+      "answer": 3,
+      "explanation": "The author compares the puffs of coloured powder to the smoke in a magic show to help you see them."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Ellie say she is \"never washing\" the shirt?",
+      "choices": [
+        "She wants to keep it as a happy reminder of Holi.",
+        "She is too tired to do the washing.",
+        "She thinks the colours will never come out.",
+        "Dad told her not to wash it."
+      ],
+      "answer": 0,
+      "explanation": "Ellie calls it \"my Holi shirt now\". She loved the day and wants to remember it."
+    }
+  ]
+}

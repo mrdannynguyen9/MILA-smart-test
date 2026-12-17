@@ -1,0 +1,349 @@
+{
+  "id": "sk081",
+  "programId": "daily-learning",
+  "order": 81,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06"
+  ],
+  "title": "Rounding to 10, 100 and 1000",
+  "blurb": "Today you will round numbers to the nearest 10, 100 and 1000.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Nearest thousand on a number line",
+      "body": "**3640** is between **3000** and **4000**.\n\nHalfway is **3500**. 3640 is past halfway, so it is **closer to 4000**.\n\n3640 rounded to the nearest 1000 is **4000**.",
+      "image": "<svg viewBox='0 0 600 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='90' x2='565' y2='90' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='74' x2='50' y2='106' stroke='#1F2A44' stroke-width='3'/><line x1='100' y1='82' x2='100' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='150' y1='82' x2='150' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='200' y1='82' x2='200' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='250' y1='82' x2='250' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2'/><line x1='350' y1='82' x2='350' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='400' y1='82' x2='400' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='450' y1='82' x2='450' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='500' y1='82' x2='500' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='550' y1='74' x2='550' y2='106' stroke='#1F2A44' stroke-width='3'/><text x='50' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><text x='550' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='300' y='130' font-size='16' text-anchor='middle' fill='#8A94A6' font-weight='bold'>3500</text><text x='300' y='148' font-size='15' text-anchor='middle' fill='#8A94A6'>halfway</text><circle cx='370' cy='90' r='9' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='370' y='68' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>3640</text></svg>"
+    },
+    {
+      "title": "Look at the next digit",
+      "body": "To round to the nearest **1000**, look at the **hundreds** digit.\n\n**0 to 4**: round **down** (2380 → 2000).\n\n**5 to 9**: round **up** (2580 → 3000).\n\nIt works the same way for 10s (look at the ones) and 100s (look at the tens).",
+      "image": "<svg viewBox='0 0 560 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='260' height='110' rx='12' fill='#E3F5EA' stroke='#3DB36B' stroke-width='3'/><text x='140' y='45' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2380</text><text x='140' y='70' font-size='16' text-anchor='middle' fill='#1F2A44'>hundreds digit 3</text><text x='140' y='105' font-size='26' text-anchor='middle' fill='#3DB36B' font-weight='bold'>→ 2000</text><rect x='290' y='10' width='260' height='110' rx='12' fill='#FDF0DC' stroke='#F0A030' stroke-width='3'/><text x='420' y='45' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2580</text><text x='420' y='70' font-size='16' text-anchor='middle' fill='#1F2A44'>hundreds digit 5</text><text x='420' y='105' font-size='26' text-anchor='middle' fill='#F0A030' font-weight='bold'>→ 3000</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.estimate",
+        "prompt": "Round **6420** to the nearest 1000.",
+        "inputMode": "numeric",
+        "answer": [
+          "6000"
+        ],
+        "explanation": "The hundreds digit is 4, so round **down**: **6000**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "The red dot is at **3800**. Round it to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "4000"
+      ],
+      "image": "<svg viewBox='0 0 600 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='90' x2='565' y2='90' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='74' x2='50' y2='106' stroke='#1F2A44' stroke-width='3'/><line x1='100' y1='82' x2='100' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='150' y1='82' x2='150' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='200' y1='82' x2='200' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='250' y1='82' x2='250' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2'/><line x1='350' y1='82' x2='350' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='400' y1='82' x2='400' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='450' y1='82' x2='450' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='500' y1='82' x2='500' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='550' y1='74' x2='550' y2='106' stroke='#1F2A44' stroke-width='3'/><text x='50' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><text x='550' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='300' y='130' font-size='16' text-anchor='middle' fill='#8A94A6' font-weight='bold'>3500</text><text x='300' y='148' font-size='15' text-anchor='middle' fill='#8A94A6'>halfway</text><circle cx='450' cy='90' r='9' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='450' y='68' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>3800</text></svg>",
+      "explanation": "3800 is past halfway (3500), so it is closer to **4000**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which thousand is **6200** closest to?",
+      "choices": [
+        "7000",
+        "6000",
+        "6500",
+        "5000"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 600 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='90' x2='565' y2='90' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='74' x2='50' y2='106' stroke='#1F2A44' stroke-width='3'/><line x1='100' y1='82' x2='100' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='150' y1='82' x2='150' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='200' y1='82' x2='200' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='250' y1='82' x2='250' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2'/><line x1='350' y1='82' x2='350' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='400' y1='82' x2='400' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='450' y1='82' x2='450' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='500' y1='82' x2='500' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='550' y1='74' x2='550' y2='106' stroke='#1F2A44' stroke-width='3'/><text x='50' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6000</text><text x='550' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7000</text><text x='300' y='130' font-size='16' text-anchor='middle' fill='#8A94A6' font-weight='bold'>6500</text><text x='300' y='148' font-size='15' text-anchor='middle' fill='#8A94A6'>halfway</text><circle cx='150' cy='90' r='9' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='150' y='68' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>6200</text></svg>",
+      "explanation": "6200 is before halfway (6500), so it is closer to **6000**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **1490** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "1000"
+      ],
+      "explanation": "The hundreds digit is 4, so round down: **1000**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "**7500** is exactly halfway between 7000 and 8000. Round it to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "8000"
+      ],
+      "explanation": "Halfway numbers round **up**, so 7500 becomes **8000**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **463** to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "500"
+      ],
+      "explanation": "Look at the tens digit: 6 is 5 or more, so round up: **500**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "To round **5381** to the nearest 1000, which digit do you look at?",
+      "choices": [
+        "the 5 (thousands)",
+        "the 8 (tens)",
+        "the 1 (ones)",
+        "the 3 (hundreds)"
+      ],
+      "answer": 3,
+      "explanation": "For the nearest 1000, look at the digit just after the thousands: the **hundreds** digit, 3."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **2745** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "2750"
+      ],
+      "explanation": "The ones digit is 5, so round up: **2750**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **9160** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "9000"
+      ],
+      "explanation": "The hundreds digit is 1, so round down: **9000**."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round **4372** to the nearest 100.",
+      "choices": [
+        "4400",
+        "4300",
+        "4000",
+        "4370"
+      ],
+      "answer": 0,
+      "explanation": "Look at the tens digit: 7 is 5 or more, so 4372 rounds up to **4400**."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the numbers that round to **3000** (nearest 1000).",
+      "choices": [
+        "2500",
+        "3499",
+        "2950",
+        "3500",
+        "2499"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "2500, 2950 and 3499 are closer to 3000 (2500 is halfway, so it rounds up). 3500 rounds up to 4000 and 2499 rounds down to 2000."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **6085** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "6090"
+      ],
+      "explanation": "The ones digit is 5, so round up to the next ten: **6090**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round **5628** to the nearest 10, the nearest 100 and the nearest 1000. Which list is right?",
+      "choices": [
+        "5620, 5600, 6000",
+        "5630, 5700, 6000",
+        "5630, 5600, 6000",
+        "5630, 5600, 5000"
+      ],
+      "answer": 2,
+      "explanation": "Nearest 10: ones digit 8, so **5630**. Nearest 100: tens digit 2, so **5600**. Nearest 1000: hundreds digit 6, so **6000**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A country town has **8640** people. How many is that rounded to the nearest 1000?",
+      "inputMode": "numeric",
+      "suffix": "people",
+      "answer": [
+        "9000"
+      ],
+      "explanation": "The hundreds digit is 6, so round up: about **9000** people."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **950** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "1000"
+      ],
+      "explanation": "950 is between 0 and 1000, and past halfway (500), so it rounds to **1000**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A number rounded to the nearest 100 is **700**. Which number could it be?",
+      "choices": [
+        "750",
+        "640",
+        "652",
+        "599"
+      ],
+      "answer": 2,
+      "explanation": "652 has 5 tens, so it rounds up to 700. 750 rounds to 800, 640 to 600 and 599 to 600."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **4996** to the nearest 10.",
+      "inputMode": "numeric",
+      "answer": [
+        "5000"
+      ],
+      "explanation": "4996 is between 4990 and 5000, and the ones digit is 6, so it rounds up to **5000**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A whole number rounds to **5000** (nearest 1000). What is the **smallest** number it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "4500"
+      ],
+      "explanation": "4500 is halfway between 4000 and 5000, and halfway rounds up. So the smallest is **4500**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A whole number rounds to **5000** (nearest 1000). What is the **largest** number it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "5499"
+      ],
+      "explanation": "5500 would round up to 6000, so the largest is just before it: **5499**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Leila says **3449** rounded to the nearest 1000 is **4000**, because the 9 rounds up and pushes the other digits up. What is the right answer?",
+      "choices": [
+        "3000, because only the hundreds digit (4) matters",
+        "4000, Leila is right",
+        "3400, because you round the hundreds",
+        "3500, because 3449 is near the middle"
+      ],
+      "answer": 0,
+      "explanation": "For the nearest 1000, only look at the hundreds digit. It is 4, so round down: **3000**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A second-hand car costs **$7650**. How much is that rounded to the nearest $1000?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "8000"
+      ],
+      "explanation": "The hundreds digit is 6, so round up: **$8000**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "The number **4☐62** rounds to **5000** (nearest 1000). Which digit could be in the box?",
+      "choices": [
+        "3",
+        "4",
+        "1",
+        "7"
+      ],
+      "answer": 3,
+      "explanation": "To round up to 5000, the hundreds digit must be 5 or more. Only **7** works: 4762 → 5000."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the true sentences.",
+      "choices": [
+        "2350 rounded to the nearest 100 is 2400",
+        "2350 rounded to the nearest 1000 is 3000",
+        "8905 rounded to the nearest 10 is 8910",
+        "6049 rounded to the nearest 100 is 6100",
+        "999 rounded to the nearest 1000 is 1000"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "2350 → 2400 (5 tens rounds up), 8905 → 8910 and 999 → 1000 are true. 2350 rounds to 2000 and 6049 rounds to 6000."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Mount Kosciuszko is **2228 m** high. How high is that rounded to the nearest 100 m?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "2200"
+      ],
+      "explanation": "Look at the tens digit: 2 is less than 5, so round down: **2200 m**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which number gives the **same** answer when you round it to the nearest 10 and to the nearest 100?",
+      "choices": [
+        "4715",
+        "4702",
+        "4680",
+        "4650"
+      ],
+      "answer": 1,
+      "explanation": "4702 → 4700 (nearest 10) and 4700 (nearest 100). 4715 → 4720 and 4700; 4680 → 4680 and 4700; 4650 → 4650 and 4700."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "rd110",
+  "programId": "daily-learning",
+  "order": 1110,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Yuri Gagarin: First Person in Space",
+  "blurb": "The farm boy from Russia who became the first human to fly into space.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Yuri Gagarin: First Person in Space",
+      "kind": "Biography",
+      "body": "On 12 April 1961, a young pilot lay strapped inside a small round spacecraft on top of a giant rocket. As the engines roared, he called out, \"Poyekhali!\", which means \"Let's go!\" in Russian. Minutes later, Yuri Gagarin became the first person ever to travel into space.\n\n**A boy from the farm**\n\nYuri Gagarin was born on 9 March 1934 in a small village in Russia, which was then part of a country called the Soviet Union. His family worked on a farm. When Yuri was a boy, war came to his village, and his family went through very hard times.\n\nAs a teenager, Yuri trained as a metal worker in a factory. But he was fascinated by aeroplanes. He joined a flying club and soon learnt to fly. Later he became a pilot in the air force.\n\n**Chosen for space**\n\nIn 1959, the Soviet Union began searching for its first cosmonauts, the Russian word for astronauts. Hundreds of pilots were tested. They had to be fit, calm and brave, and they also had to be fairly short, because the spacecraft was very small inside. Yuri was only about 157 centimetres tall. After months of tough training, he was chosen to make the first flight.\n\n**108 minutes that changed history**\n\nYuri's spacecraft was called Vostok 1. It blasted off and flew once around the whole Earth. Looking out of the small window, Yuri saw our planet from above. He later described a beautiful blue halo around the edge of the Earth.\n\nThe whole trip lasted about 108 minutes. As the spacecraft came back down, Yuri was thrown out of it by an ejection seat, just as planned, and floated to the ground by parachute. He landed in a farm field, where a farmer and her granddaughter stared in surprise at the man in an orange spacesuit and white helmet.\n\n**A hero around the world**\n\nYuri became famous overnight. He travelled to many countries, where huge crowds came to see him. Sadly, he died in 1968 when the jet he was flying in during a training flight crashed. He was only 34 years old.\n\nToday, 12 April is celebrated around the world as a day to remember the first human spaceflight. Every astronaut who has travelled into space since then has followed the path of the farm boy who said, \"Let's go!\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was the date of Yuri Gagarin's flight into space?",
+      "choices": [
+        "12 April 1961",
+        "9 March 1934",
+        "12 April 1968",
+        "9 March 1959"
+      ],
+      "answer": 0,
+      "explanation": "The first sentence says the flight happened \"On 12 April 1961\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does the word **cosmonaut** mean?",
+      "choices": [
+        "a kind of rocket engine",
+        "a farmer in Russia",
+        "the Russian word for an astronaut",
+        "a pilot who flies jets"
+      ],
+      "answer": 2,
+      "explanation": "The text says cosmonauts is \"the Russian word for astronauts\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the first cosmonauts need to be fairly short?",
+      "choices": [
+        "Short people are better pilots.",
+        "The inside of the spacecraft was very small.",
+        "The spacesuits only came in small sizes.",
+        "Short people can run faster."
+      ],
+      "answer": 1,
+      "explanation": "They had to be short \"because the spacecraft was very small inside\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Yuri's life in order.",
+      "items": [
+        "Yuri was born in a small village.",
+        "Yuri joined a flying club.",
+        "Yuri was chosen to make the first flight into space.",
+        "Yuri flew once around the Earth in Vostok 1.",
+        "Yuri died in a jet crash."
+      ],
+      "explanation": "A biography usually tells a life in time order: born in 1934, learnt to fly, chosen for space, flew in 1961 and died in 1968."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Yuri get back to the ground?",
+      "choices": [
+        "He landed the spacecraft on a runway.",
+        "He splashed down in the ocean.",
+        "A helicopter picked him up in space.",
+        "He was thrown out by an ejection seat and came down by parachute."
+      ],
+      "answer": 3,
+      "explanation": "The text says he \"was thrown out of it by an ejection seat\" and \"floated to the ground by parachute\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the farmer and her granddaughter \"stare in surprise\"?",
+      "choices": [
+        "They thought Yuri was a farmer.",
+        "They were expecting a visitor.",
+        "They had never seen a person in a spacesuit fall from the sky.",
+        "They had lost their parachute."
+      ],
+      "answer": 2,
+      "explanation": "A man in an orange spacesuit landing in their field would have been a very strange, unexpected sight."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Yuri \"became famous **overnight**\". What does overnight mean here?",
+      "choices": [
+        "very quickly",
+        "only at night-time",
+        "after a long time",
+        "while he was asleep"
+      ],
+      "answer": 0,
+      "explanation": "Overnight here means suddenly or very quickly. Straight after his flight, people all over the world knew his name."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author begin with Yuri shouting \"Poyekhali!\"?",
+      "choices": [
+        "to teach readers to speak Russian",
+        "to show that Yuri was scared",
+        "to explain how rockets work",
+        "to start with an exciting moment that makes readers want to read on"
+      ],
+      "answer": 3,
+      "explanation": "Biographies often begin with an exciting moment to grab the reader's interest before going back to the person's childhood."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pd098",
+  "programId": "daily-learning",
+  "order": 2098,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Party Planning",
+  "blurb": "Times and sharing in two steps.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Dad buys **4 packets** of sausages with **10** in each packet. At the barbecue, **12 people** each eat **3 sausages**. How many sausages are **left**?",
+      "inputMode": "numeric",
+      "suffix": "sausages",
+      "answer": [
+        "4"
+      ],
+      "hint": "How many sausages did Dad buy, and how many were eaten?",
+      "explanation": "1. Bought: 4 × 10 = **40** sausages.\n2. Eaten: 12 × 3 = **36** sausages.\n3. Left: 40 − 36 = **4** sausages."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella and Jo start the same **40-page** book on the same day. Ella reads **3 pages** a day. Jo reads **5 pages** a day. On the day Jo **finishes**, how many pages does Ella still have to read?",
+      "inputMode": "numeric",
+      "suffix": "pages",
+      "answer": [
+        "16"
+      ],
+      "hint": "How many days does Jo take to finish?",
+      "explanation": "1. Jo: 40 ÷ 5 = **8** days.\n2. In 8 days Ella reads 8 × 3 = **24** pages.\n3. Ella still has 40 − 24 = **16** pages to read."
+    }
+  ]
+}

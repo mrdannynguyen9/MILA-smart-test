@@ -1,0 +1,43 @@
+{
+  "id": "pd114",
+  "programId": "daily-learning",
+  "order": 2114,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST01",
+    "VC2M3N08"
+  ],
+  "title": "Tallies and Tables",
+  "blurb": "Read tallies and tables carefully.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lia tossed **2 coins** at once, **20 times**, and made this tally. How many **heads** did she get altogether, counting every coin?",
+      "image": "<svg viewBox='0 0 420 204' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='210' y='24' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tossing 2 coins: 20 tosses</text><rect x='20' y='40' width='380' height='144' fill='white' stroke='#1F2A44' stroke-width='2'/><line x1='200' y1='40' x2='200' y2='184' stroke='#1F2A44' stroke-width='1.5'/><text x='30' y='70' font-size='15' text-anchor='start' fill='#1F2A44'>Two heads</text><line x1='218' y1='50' x2='218' y2='78' stroke='#1F2A44' stroke-width='2.5'/><line x1='227' y1='50' x2='227' y2='78' stroke='#1F2A44' stroke-width='2.5'/><line x1='236' y1='50' x2='236' y2='78' stroke='#1F2A44' stroke-width='2.5'/><line x1='245' y1='50' x2='245' y2='78' stroke='#1F2A44' stroke-width='2.5'/><line x1='213' y1='74' x2='250' y2='54' stroke='#1F2A44' stroke-width='2.5'/><line x1='270' y1='50' x2='270' y2='78' stroke='#1F2A44' stroke-width='2.5'/><line x1='20' y1='88' x2='400' y2='88' stroke='#1F2A44' stroke-width='1.5'/><text x='30' y='118' font-size='15' text-anchor='start' fill='#1F2A44'>One head, one tail</text><line x1='218' y1='98' x2='218' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='227' y1='98' x2='227' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='236' y1='98' x2='236' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='245' y1='98' x2='245' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='213' y1='122' x2='250' y2='102' stroke='#1F2A44' stroke-width='2.5'/><line x1='270' y1='98' x2='270' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='279' y1='98' x2='279' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='288' y1='98' x2='288' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='297' y1='98' x2='297' y2='126' stroke='#1F2A44' stroke-width='2.5'/><line x1='20' y1='136' x2='400' y2='136' stroke='#1F2A44' stroke-width='1.5'/><text x='30' y='166' font-size='15' text-anchor='start' fill='#1F2A44'>Two tails</text><line x1='218' y1='146' x2='218' y2='174' stroke='#1F2A44' stroke-width='2.5'/><line x1='227' y1='146' x2='227' y2='174' stroke='#1F2A44' stroke-width='2.5'/><line x1='236' y1='146' x2='236' y2='174' stroke='#1F2A44' stroke-width='2.5'/><line x1='245' y1='146' x2='245' y2='174' stroke='#1F2A44' stroke-width='2.5'/><line x1='213' y1='170' x2='250' y2='150' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "hint": "A toss with two heads gives 2 heads. A toss with one head and one tail gives 1.",
+      "explanation": "1. Two heads: **6** tosses × 2 = **12** heads.\n2. One head and one tail: **9** tosses × 1 = **9** heads. Two tails gives no heads.\n3. 12 + 9 = **21** heads."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Class 3P has **24 children**, and **13** of them are girls. **10** children walk to school, and **6** of the walkers are girls. How many **boys do not walk** to school?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "hint": "Make a table with rows for girls and boys and columns for walk and don't walk.",
+      "explanation": "1. Boys: 24 − 13 = **11**.\n2. Boys who walk: 10 − 6 = **4**.\n3. Boys who don't walk: 11 − 4 = **7**.\n4. Table: girls 6 walk, 7 don't; boys 4 walk, 7 don't. Total 6 + 7 + 4 + 7 = 24 ✓"
+    }
+  ]
+}

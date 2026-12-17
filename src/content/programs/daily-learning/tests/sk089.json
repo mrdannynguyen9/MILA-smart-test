@@ -1,0 +1,343 @@
+{
+  "id": "sk089",
+  "programId": "daily-learning",
+  "order": 89,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01"
+  ],
+  "title": "Missing Numbers in Number Sentences",
+  "blurb": "Today you will find the missing number in adding and take-away sentences.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Use the opposite",
+      "body": "**☐ + 48 = 125**\n\nThe whole is **125** and one part is **48**. To find the other part, **take away**: 125 − 48 = **77**.\n\nCheck: 77 + 48 = 125 ✓\n\nFor **☐ − 30 = 50**, do the opposite and **add**: 50 + 30 = **80**.",
+      "image": "<svg viewBox='0 0 520 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='14' width='480' height='56' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='260' y='51' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>125</text><rect x='20' y='74' width='295.68' height='56' rx='0' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='167.84' y='112' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='315.68' y='74' width='184.32' height='56' rx='0' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2'/><text x='407.84' y='111' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>48</text></svg>"
+    },
+    {
+      "title": "Both sides balance",
+      "body": "**35 + 20 = ☐ + 25**\n\nThe = sign means both sides are worth the **same**.\n\nThe left side is 35 + 20 = **55**.\n\nSo ☐ + 25 must make 55 too: ☐ = 55 − 25 = **30**.",
+      "image": "<svg viewBox='0 0 560 206' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='280.0,132 246.0,196 314.0,196' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='40' y1='132' x2='520' y2='132' stroke='#1F2A44' stroke-width='6'/><circle cx='280' cy='132' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='130' y1='132' x2='130' y2='112' stroke='#1F2A44' stroke-width='4'/><rect x='30' y='104' width='200' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='45' y='52' width='170' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='86' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>35 + 20</text><line x1='430' y1='132' x2='430' y2='112' stroke='#1F2A44' stroke-width='4'/><rect x='330' y='104' width='200' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='345' y='52' width='170' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='430' y='86' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>☐ + 25</text><text x='280' y='28' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.inverse",
+        "prompt": "What number goes in the box? **☐ + 36 = 90**",
+        "inputMode": "numeric",
+        "answer": [
+          "54"
+        ],
+        "explanation": "Take away to find the missing part: 90 − 36 = **54**. Check: 54 + 36 = 90."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **16 + ☐ = 30**",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "30 − 16 = **14**. Check: 16 + 14 = 30."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **☐ + 20 = 75**",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "75 − 20 = **55**. Check: 55 + 20 = 75."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **90 − ☐ = 60**",
+      "choices": [
+        "150",
+        "30",
+        "40",
+        "60"
+      ],
+      "answer": 1,
+      "explanation": "How much do you take from 90 to leave 60? 90 − 60 = **30**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **☐ − 12 = 30**",
+      "inputMode": "numeric",
+      "answer": [
+        "42"
+      ],
+      "explanation": "Do the opposite and add: 30 + 12 = **42**. Check: 42 − 12 = 30."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "To find the box in **☐ − 35 = 40**, what should you do?",
+      "choices": [
+        "Take 35 away from 40",
+        "Take 40 away from 35",
+        "Add 40 + 40",
+        "Add 40 + 35"
+      ],
+      "answer": 3,
+      "explanation": "The box is the number you started with. Put back what was taken: 40 + 35 = **75**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What is the missing part?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "image": "<svg viewBox='0 0 520 144' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='14' width='480' height='56' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='260' y='51' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100</text><rect x='20' y='74' width='307.2' height='56' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='173.6' y='111' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>64</text><rect x='327.2' y='74' width='172.8' height='56' rx='0' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='413.6' y='112' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text></svg>",
+      "explanation": "The whole is 100 and one part is 64. 100 − 64 = **36**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **200 + ☐ = 650**",
+      "inputMode": "numeric",
+      "answer": [
+        "450"
+      ],
+      "explanation": "650 − 200 = **450**. Check: 200 + 450 = 650."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. What number goes in the box? **☐ + 7 = 13 + 10**",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "13 + 10 = 23. So the box + 7 = 23, and 23 − 7 = **16**."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **127 + ☐ = 300**",
+      "choices": [
+        "173",
+        "427",
+        "183",
+        "273"
+      ],
+      "answer": 0,
+      "explanation": "Count up from 127: 3 to 130, 70 to 200, 100 to 300. 3 + 70 + 100 = **173**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **☐ − 145 = 230**",
+      "inputMode": "numeric",
+      "answer": [
+        "375"
+      ],
+      "explanation": "Add to undo the take-away: 230 + 145 = **375**. Check: 375 − 145 = 230."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **520 − ☐ = 280**",
+      "inputMode": "numeric",
+      "answer": [
+        "240"
+      ],
+      "explanation": "520 − 280 = **240**. Check: 520 − 240 = 280."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. What number goes in the box? **45 + 30 = ☐ + 50**",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "explanation": "45 + 30 = 75. The box + 50 = 75, so the box is **25**."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number makes **600 − ☐ = 235** true?",
+      "choices": [
+        "435",
+        "835",
+        "365",
+        "375"
+      ],
+      "answer": 2,
+      "explanation": "600 − 235 = **365**. Check: 600 − 365 = 235."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose **all** the number sentences where ☐ = **50**.",
+      "choices": [
+        "☐ + 150 = 200",
+        "120 − ☐ = 70",
+        "☐ − 25 = 75",
+        "300 − ☐ = 250",
+        "40 + ☐ = 100"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "50 + 150 = 200, 120 − 50 = 70 and 300 − 50 = 250. In ☐ − 25 = 75 the box is 100, and in 40 + ☐ = 100 it is 60."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What number goes in the box?",
+      "choices": [
+        "81",
+        "101",
+        "61",
+        "41"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 560 206' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='280.0,132 246.0,196 314.0,196' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='40' y1='132' x2='520' y2='132' stroke='#1F2A44' stroke-width='6'/><circle cx='280' cy='132' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='130' y1='132' x2='130' y2='112' stroke='#1F2A44' stroke-width='4'/><rect x='30' y='104' width='200' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='45' y='52' width='170' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='86' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>63 + 18</text><line x1='430' y1='132' x2='430' y2='112' stroke='#1F2A44' stroke-width='4'/><rect x='330' y='104' width='200' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='345' y='52' width='170' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='430' y='86' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>☐ + 20</text><text x='280' y='28' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "63 + 18 = 81. So ☐ + 20 = 81, and 81 − 20 = **61**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Omar says the box in **84 − ☐ = 29** is **113**, because 84 + 29 = 113. What should he do instead?",
+      "choices": [
+        "Work out 84 − 29, so the box is 55",
+        "Work out 29 − 84",
+        "Work out 113 − 84, so the box is 29",
+        "Nothing, 113 is right"
+      ],
+      "answer": 0,
+      "explanation": "84 take away the box leaves 29, so the box is the part taken away: 84 − 29 = **55**. (84 − 113 can’t be 29.)"
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Zara had some marbles. She won **46** more and now she has **130**. How many marbles did she have to start with?",
+      "inputMode": "numeric",
+      "suffix": "marbles",
+      "answer": [
+        "84"
+      ],
+      "explanation": "☐ + 46 = 130. 130 − 46 = **84** marbles."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "A jar held **250** jellybeans. After a party there were **96** left. How many jellybeans were eaten?",
+      "inputMode": "numeric",
+      "suffix": "jellybeans",
+      "answer": [
+        "154"
+      ],
+      "explanation": "250 − ☐ = 96. 250 − 96 = **154** jellybeans."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "What number goes in the box? **38 + ☐ + 25 = 100**",
+      "inputMode": "numeric",
+      "answer": [
+        "37"
+      ],
+      "explanation": "38 + 25 = 63. 100 − 63 = **37**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. What number goes in the box? **300 − 120 = 400 − ☐**",
+      "inputMode": "numeric",
+      "answer": [
+        "220"
+      ],
+      "explanation": "300 − 120 = 180. 400 − ☐ = 180, so the box is 400 − 180 = **220**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number sentence has the **same** missing number as **☐ + 65 = 140**?",
+      "choices": [
+        "☐ − 65 = 140",
+        "☐ + 140 = 65",
+        "65 − ☐ = 140",
+        "140 − ☐ = 65"
+      ],
+      "answer": 3,
+      "explanation": "In ☐ + 65 = 140 the box is 75. In 140 − ☐ = 65 the box is also 75, because 140 − 75 = 65."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number sentence is true when ☐ = **125**?",
+      "choices": [
+        "☐ − 25 = 150",
+        "☐ + ☐ = 250",
+        "500 − ☐ = 325",
+        "☐ + 75 = 210"
+      ],
+      "answer": 1,
+      "explanation": "125 + 125 = **250** ✓. 125 − 25 = 100, 500 − 125 = 375 and 125 + 75 = 200."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both boxes hold the **same** number. **☐ + ☐ = 90**. What is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "45 + 45 = 90, so the number is **45** (half of 90)."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "A book cost **$12.80**. Kofi paid with one note and got **$7.20** change. Which note did he pay with?",
+      "choices": [
+        "$10",
+        "$20",
+        "$50",
+        "$5"
+      ],
+      "answer": 1,
+      "explanation": "$12.80 + $7.20 = **$20**. So he paid with a $20 note."
+    }
+  ]
+}

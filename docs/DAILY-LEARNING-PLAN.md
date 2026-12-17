@@ -1,6 +1,6 @@
 # Plan: two tiles, "Daily Test" and "Daily Learning"
 
-Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Terms 1 and 2 written and reviewed (2026-12-16): Reading (80 texts), Maths Skill of the Day (80), Problem of the Day (80), Spelling (16 lists), Quick Write prompts (80). Next: Term 3. Decisions are recorded in section 9.
+Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Terms 1–3 written and reviewed (Term 3 on 2026-12-17): Reading (120 texts), Maths Skill of the Day (120), Problem of the Day (120), Spelling (24 lists), Quick Write prompts (120). Next: Term 4. Decisions are recorded in section 9.
 
 ---
 
@@ -256,8 +256,82 @@ Same rules as Term 1: day N uses maths from Skill of the Day 1…N (so fractions
 Prompts 41–80 added for Term 2 (one a day in order, repeating after the end), so prompts don't repeat within
 the first two terms.
 
-Later blocks (Terms 3–4): more practice of all skills, harder fractions, measurement and time, and NAPLAN-style
-mixed reviews.
+### Year 3, Term 3: Maths Skill of the Day (sk081–sk120)
+
+Same codes (checked on the VCAA site, Level 3 Mathematics, 2026-12-16). Term 3 goes deeper into the Term 1–2 skills
+and brings them together: bigger numbers, written methods, times tables and division, fractions, measuring with scales,
+time, data and chance, and word problems that need more than one step.
+
+| Day | Skill | Skill key | Codes |
+|---|---|---|---|
+| 81 | Rounding to the nearest 10, 100 and 1000 | y3.estimate | VC2M3N06 |
+| 82 | Estimating sums and differences before working them out | y3.estimate | VC2M3N06 |
+| 83 | Adding 3-digit numbers in your head (jump and split) | y3.mental-add-sub | VC2M3A02, VC2M3N04 |
+| 84 | Subtracting by counting up (finding the difference) | y3.mental-add-sub | VC2M3A02, VC2M3N04 |
+| 85 | Column adding with two carries (3-digit) | y3.written-add | VC2M3N04 |
+| 86 | Column subtracting across zeros (e.g. 503 − 167) | y3.written-sub | VC2M3N04 |
+| 87 | Adding and subtracting money amounts | y3.money | VC2M3N07, VC2M3N04 |
+| 88 | Two-step adding and subtracting word problems | y3.word-problems | VC2M3N08 |
+| 89 | Number sentences with a missing number (☐) | y3.inverse | VC2M3A01 |
+| 90 | Checking with the opposite operation | y3.inverse | VC2M3A01 |
+| 91 | Threes and fours facts (fluency) | y3.multiply | VC2M3A03 |
+| 92 | Fives and tens facts and their patterns | y3.multiply | VC2M3A03 |
+| 93 | Division facts from times facts (3, 4, 5, 10) | y3.divide | VC2M3A03 |
+| 94 | Arrays both ways (turn-around facts) | y3.multiply | VC2M3N05 |
+| 95 | Multiplying by 10 | y3.multiply | VC2M3N05 |
+| 96 | 2-digit × 1-digit by splitting the number | y3.multiply | VC2M3N05 |
+| 97 | Grouping with some left over | y3.divide | VC2M3N05 |
+| 98 | Times and sharing word problems (two steps) | y3.word-problems | VC2M3N08 |
+| 99 | Flowcharts with yes/no decisions | y3.patterns | VC2M3N09 |
+| 100 | Number patterns with a rule (+, −, ×) | y3.patterns | VC2M3N09 |
+| 101 | Fractions review: 1/2, 1/3, 1/4, 1/5, 1/10 | y3.fractions | VC2M3N03 |
+| 102 | Fractions of a collection | y3.fractions | VC2M3N03, VC2M3N05 |
+| 103 | Comparing fractions with pictures | y3.fractions | VC2M3N03 |
+| 104 | Fractions that make a whole | y3.fractions | VC2M3N03 |
+| 105 | am and pm; reading the time to the minute | y3.time | VC2M3M04 |
+| 106 | How long? Using a timeline for elapsed time | y3.time | VC2M3M03 |
+| 107 | Calendars: days, weeks and months | y3.time | VC2M3M03 |
+| 108 | Measuring and comparing length in cm and m | y3.measure | VC2M3M02 |
+| 109 | Reading kitchen and bathroom scales | y3.measure | VC2M3M02 |
+| 110 | Reading measuring jugs and containers | y3.measure | VC2M3M02 |
+| 111 | Turns, right angles and the compass (N, E, S, W) | y3.angles | VC2M3M05 |
+| 112 | Objects and their nets: which net makes the box? | y3.objects | VC2M3SP01 |
+| 113 | Grid maps: directions and routes | y3.maps | VC2M3SP02 |
+| 114 | Collecting data with tallies and tables | y3.data | VC2M3ST01 |
+| 115 | Column graphs with a scale (each square = 2) | y3.data | VC2M3ST02 |
+| 116 | A data investigation from question to answer | y3.data | VC2M3ST03 |
+| 117 | Chance: likely, unlikely, certain, impossible; trying it out | y3.chance | VC2M3P01, VC2M3P02 |
+| 118 | Money: change and the best buy | y3.money | VC2M3N07, VC2M3N08 |
+| 119 | Multi-step problems: choose the operations | y3.word-problems | VC2M3N08 |
+| 120 | Term 3 review | y3.word-problems | VC2M3N08 |
+
+### Year 3, Term 3: Reading (rd081–rd120)
+
+Same format and 5-day cycle as Terms 1–2 (rd081 = story). Texts about 300–440 words, a little richer vocabulary,
+topics new (never the same topic as an earlier text; check all passages in the app), spread widely.
+
+### Year 3, Term 3: Problem of the Day (pd081–pd120)
+
+Same rules: day N uses only maths from Skill of the Day 1…N.
+
+### Year 3, Term 3: Spelling (sp017–sp024)
+
+| List | Pattern | Codes |
+|---|---|---|
+| sp017 | -tch and -ch (catch, kitchen, much) | VC2E3LY05 |
+| sp018 | air, are and ear saying "air" (chair, care, bear) | VC2E3LY05 |
+| sp019 | -le at the end (table, little, apple) | VC2E3LY05, VC2E3LY03 |
+| sp020 | Adding -ful and -less (helpful, careless) | VC2E3LY04 |
+| sp021 | Adding -ly (quickly, happily) | VC2E3LY04 |
+| sp022 | People words with -er and -or (teacher, actor) | VC2E3LY04 |
+| sp023 | ph and wh (phone, whale, wheel) | VC2E3LY05 |
+| sp024 | Contractions (don't, can't, it's, I'm, we're, didn't) | VC2E3LY06 |
+
+### Quick Write prompts
+
+Prompts 81–120 added for Term 3.
+
+Later blocks (Term 4): more practice of all skills and NAPLAN-style mixed reviews.
 
 ---
 

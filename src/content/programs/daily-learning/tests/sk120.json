@@ -1,0 +1,345 @@
+{
+  "id": "sk120",
+  "programId": "daily-learning",
+  "order": 120,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Term 3 Review",
+  "blurb": "Today you'll solve a mix of problems from the whole term: numbers, money, time, measuring, maps, data and chance.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Term 3 review",
+      "body": "Today mixes everything from this term: big numbers, money, times and sharing, fractions, time, measuring, maps, data and chance.\n\nFor every problem: **read** it, **plan** the steps, **solve**, then **check** that the answer makes sense.",
+      "image": "<svg viewBox='0 0 644 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='140' height='110' rx='12' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='80' y='40' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Read</text><text x='80' y='72' font-size='15' text-anchor='middle' fill='#1F2A44'>What is the</text><text x='80' y='94' font-size='15' text-anchor='middle' fill='#1F2A44'>question?</text><line x1='152' y1='65' x2='162' y2='65' stroke='#1F2A44' stroke-width='3'/><polygon points='170.0,65.0 161.0,59.6 161.0,70.4' fill='#1F2A44'/><rect x='170' y='10' width='140' height='110' rx='12' fill='#FDF0DC' stroke='#1F2A44' stroke-width='2'/><text x='240' y='40' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Plan</text><text x='240' y='72' font-size='15' text-anchor='middle' fill='#1F2A44'>Which steps?</text><text x='240' y='94' font-size='15' text-anchor='middle' fill='#1F2A44'>Which operation?</text><line x1='312' y1='65' x2='322' y2='65' stroke='#1F2A44' stroke-width='3'/><polygon points='330.0,65.0 321.0,59.6 321.0,70.4' fill='#1F2A44'/><rect x='330' y='10' width='140' height='110' rx='12' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='400' y='40' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Solve</text><text x='400' y='72' font-size='15' text-anchor='middle' fill='#1F2A44'>Work it out</text><line x1='472' y1='65' x2='482' y2='65' stroke='#1F2A44' stroke-width='3'/><polygon points='490.0,65.0 481.0,59.6 481.0,70.4' fill='#1F2A44'/><rect x='490' y='10' width='140' height='110' rx='12' fill='#F9D3D0' stroke='#1F2A44' stroke-width='2'/><text x='560' y='40' font-size='21' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Check</text><text x='560' y='72' font-size='15' text-anchor='middle' fill='#1F2A44'>Does it make</text><text x='560' y='94' font-size='15' text-anchor='middle' fill='#1F2A44'>sense?</text></svg>"
+    },
+    {
+      "title": "Check with the opposite",
+      "body": "A good way to check is to use the **opposite** operation.\n\n**503 − 167 = 336**. Check: 336 + 167 = **503**. It matches, so the answer is right!",
+      "image": "<svg viewBox='0 0 420 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='400' height='46' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='210' y='41' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>503 − 167 = 336</text><rect x='10' y='66' width='400' height='46' rx='10' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='210' y='97' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Check: 336 + 167 = 503 ✓</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "Which sum checks that **84 − 29 = 55** is right?",
+        "choices": [
+          "84 + 29",
+          "55 + 29",
+          "55 − 29",
+          "84 + 55"
+        ],
+        "answer": 1,
+        "explanation": "Add the answer back to the number you took away: 55 + 29 = 84. It matches!"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "The school fete raised **$386** on Saturday and **$200** on Sunday. How much did it raise altogether?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "586"
+      ],
+      "explanation": "Add the hundreds: 386 + 200 = **$586**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which is the **best estimate** for **298 + 403**?",
+      "choices": [
+        "600",
+        "800",
+        "700",
+        "500"
+      ],
+      "answer": 2,
+      "explanation": "298 is about 300 and 403 is about 400. 300 + 400 = **700**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A library has **604** books. **258** of them are out on loan. How many books are on the shelves?",
+      "inputMode": "numeric",
+      "answer": [
+        "346"
+      ],
+      "explanation": "604 − 258 = **346**. Check: 346 + 258 = 604."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Juice boxes come in packs of **4**. The coach buys **9** packs. How many juice boxes is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "9 × 4 = **36**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "There are **20** children in the choir. **1/4** of them are in Year 3. How many choir children are in Year 3?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "1/4 of 20 means 20 shared into 4 equal groups: 20 ÷ 4 = **5**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A movie starts at **2:40 pm** and goes for **1 hour 30 minutes**. When does it finish?",
+      "choices": [
+        "4:10 pm",
+        "3:70 pm",
+        "4:30 pm",
+        "3:10 pm"
+      ],
+      "answer": 0,
+      "explanation": "2:40 + 1 hour = 3:40. 3:40 + 30 minutes = **4:10 pm**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A ribbon is **2 m** long. Nadia cuts off **75 cm**. How many centimetres of ribbon are left?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "125"
+      ],
+      "explanation": "2 m = 200 cm. 200 − 75 = **125** cm."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A robot faces **west**. It makes a **quarter turn anticlockwise**. Which way does it face now?",
+      "choices": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answer": 1,
+      "explanation": "Anticlockwise from west, the next direction is **south**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A muffin tray holds **5** muffins. Omar wants to bake **23** muffins. How many trays does he need?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "4 trays hold only 20. The last 3 muffins need one more tray: **5** trays."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A class buys **16** packs of textas with **3** textas in each pack. How many textas is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "48"
+      ],
+      "explanation": "Split 16 into 10 and 6. 10 × 3 = 30 and 6 × 3 = 18. 30 + 18 = **48**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ruby saves **$4** in week 1. Each week she saves **$3 more** than the week before. How much does she save in **week 6**?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "19"
+      ],
+      "explanation": "The pattern is 4, 7, 10, 13, 16, … (add 3 each time). Week 6: **$19**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ava gave away **27** stickers and has **48** left. How many stickers did she have at the start?",
+      "choices": [
+        "75",
+        "21",
+        "65",
+        "85"
+      ],
+      "answer": 0,
+      "explanation": "Put back the ones she gave away: 48 + 27 = **75**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Today is **Monday 3 March**. The swimming carnival is **2 weeks** from today. On what date in March is the carnival?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "2 weeks = 14 days. 3 + 14 = **17** March."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bag of potatoes weighs **2 kg**. Dad uses **750 g** for dinner. How many grams of potatoes are left?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "1250"
+      ],
+      "explanation": "2 kg = 2000 g. 2000 − 750 = **1250** g."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A jug holds **1 L** of juice. Eli pours **4** cups of **200 mL** each. How much juice is left in the jug?",
+      "choices": [
+        "800 mL",
+        "400 mL",
+        "600 mL",
+        "200 mL"
+      ],
+      "answer": 3,
+      "explanation": "4 × 200 mL = 800 mL. 1 L = 1000 mL. 1000 − 800 = **200 mL**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Look at the graph. How many laps did the four children run **altogether**?",
+      "inputMode": "numeric",
+      "answer": [
+        "34"
+      ],
+      "image": "<svg viewBox='0 0 458 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='254' y='26' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Laps of the oval</text><line x1='70' y1='260' x2='438' y2='260' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='266' font-size='16' text-anchor='end' fill='#1F2A44'>0</text><line x1='70' y1='223.333' x2='438' y2='223.333' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='229.333' font-size='16' text-anchor='end' fill='#1F2A44'>2</text><line x1='70' y1='186.667' x2='438' y2='186.667' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='192.667' font-size='16' text-anchor='end' fill='#1F2A44'>4</text><line x1='70' y1='150' x2='438' y2='150' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='156' font-size='16' text-anchor='end' fill='#1F2A44'>6</text><line x1='70' y1='113.333' x2='438' y2='113.333' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='119.333' font-size='16' text-anchor='end' fill='#1F2A44'>8</text><line x1='70' y1='76.6667' x2='438' y2='76.6667' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='82.6667' font-size='16' text-anchor='end' fill='#1F2A44'>10</text><line x1='70' y1='40' x2='438' y2='40' stroke='#C8CFDB' stroke-width='1'/><text x='60' y='46' font-size='16' text-anchor='end' fill='#1F2A44'>12</text><rect x='88.4' y='150' width='55.2' height='110' rx='0' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='116' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Aria</text><rect x='180.4' y='95' width='55.2' height='165' rx='0' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='208' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Ben</text><rect x='272.4' y='40' width='55.2' height='220' rx='0' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='300' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Chen</text><rect x='364.4' y='131.667' width='55.2' height='128.333' rx='0' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2'/><text x='392' y='286' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Dina</text><line x1='70' y1='40' x2='70' y2='260' stroke='#1F2A44' stroke-width='2.5'/><line x1='70' y1='260' x2='438' y2='260' stroke='#1F2A44' stroke-width='2.5'/><text x='18' y='150' font-size='15' text-anchor='middle' fill='#1F2A44' transform='rotate(-90 18 150)'>Number of laps</text></svg>",
+      "explanation": "Aria 6, Ben 9, Chen 12, Dina 7. 6 + 9 + 12 + 7 = **34**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Three tickets to the aquarium cost **$6.50** each. Grandma pays with a **$50** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "30.50",
+        "30.5"
+      ],
+      "explanation": "3 × $6.50 = $19.50. $50 − $19.50 = **$30.50**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "On a grid map, Kai starts in square **B2**. He goes **3 squares east** and then **2 squares south**. Which square is he in? (North is at the top.)",
+      "inputMode": "text",
+      "answer": [
+        "E4",
+        "e4",
+        "E 4",
+        "e 4"
+      ],
+      "explanation": "East is to the right: B → C → D → E. South is down: row 2 → 3 → 4. He is in **E4**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A bag has **7 red** and **3 blue** counters. Lin picks one, writes the colour, puts it back, and does this **20** times. About how many times would you expect **blue**?",
+      "choices": [
+        "About 3",
+        "About 14",
+        "About 6",
+        "About 20"
+      ],
+      "answer": 2,
+      "explanation": "Blue is 3 of every 10 counters. In 20 picks (two lots of 10) expect about 3 + 3 = **6** blues. Results may be a little different."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A picnic lasted from **11:45 am** to **2:15 pm**. How many **minutes** long was the picnic?",
+      "inputMode": "numeric",
+      "suffix": "min",
+      "answer": [
+        "150"
+      ],
+      "explanation": "11:45 to 12:00 is 15 min. 12:00 to 2:00 is 120 min. 2:00 to 2:15 is 15 min. 15 + 120 + 15 = **150** minutes."
+    },
+    {
+      "id": "q21",
+      "type": "order",
+      "skill": "y3.word-problems",
+      "prompt": "Five pizzas are all the same size. Each friend eats one piece: 1/4, 1/10, 1/2, 1/5 or 1/3 of a pizza. Put the pieces in order from **smallest** to **biggest**.",
+      "items": [
+        "1/10",
+        "1/5",
+        "1/4",
+        "1/3",
+        "1/2"
+      ],
+      "explanation": "The more equal parts a pizza is cut into, the **smaller** each part. Tenths are smallest and halves are biggest."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A veggie garden has **4** rows of **10** carrots. Rabbits eat **1/5** of the carrots. How many carrots are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "explanation": "4 × 10 = 40 carrots. 1/5 of 40 = 40 ÷ 5 = 8 eaten. 40 − 8 = **32**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**2468** people went to a footy match. The newspaper rounds this to the nearest **hundred**. What number does it print?",
+      "inputMode": "numeric",
+      "answer": [
+        "2500"
+      ],
+      "explanation": "2468 is between 2400 and 2500. 68 is more than 50, so it rounds **up** to **2500**."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Jo worked out **72 − 38 = 44**. Choose **all** the checks that show her answer is **wrong**.",
+      "choices": [
+        "44 + 38 = 82, which is not 72",
+        "72 − 44 = 28, which is not 38",
+        "38 + 44 = 72",
+        "72 + 38 = 110"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "72 − 38 is really 34. Adding 44 + 38 gives 82, not 72, and 72 − 44 gives 28, not 38: both show she is wrong. 38 + 44 is really 82, not 72, and 72 + 38 does not check a take-away."
+    }
+  ]
+}

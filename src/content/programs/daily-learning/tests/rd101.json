@@ -1,0 +1,143 @@
+{
+  "id": "rd101",
+  "programId": "daily-learning",
+  "order": 1101,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Leaves on the Gum Tree",
+  "blurb": "Lucía has always thought trees look like fuzzy green clouds, until a visit to the optometrist.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Leaves on the Gum Tree",
+      "body": "For as long as she could remember, Lucía had thought that trees looked like green clouds on sticks. From her bedroom window, the big gum tree in the park was a soft, fuzzy blob. She never wondered about it. Didn't everyone see trees that way?\n\nThen, in Term 2, Lucía started having trouble at school. When Mr Abara wrote on the whiteboard, the words looked smudgy, as if someone had rubbed them with a wet finger. She copied from her friend Jonah's book instead. She squinted so hard that her forehead ached by lunchtime.\n\n\"Are you feeling all right?\" Mr Abara asked one afternoon. \"You keep screwing up your eyes.\"\n\nThat week, Mum took her to the optometrist, a person who tests eyes and works out who needs glasses. Ms Farrah had a calm voice and a chair that went up and down. Lucía read letters on a chart across the room. The big ones at the top were easy. The small ones at the bottom wriggled like ants.\n\n\"Your eyes are healthy,\" said Ms Farrah, \"but you are short-sighted. Things close to you look clear, but things far away look blurry. Glasses will fix that.\"\n\nLucía chose purple frames with tiny silver stars on the sides. A week later, they were ready. Ms Farrah slid them gently onto her nose. \"Have a look outside,\" she said.\n\nLucía stepped out onto the footpath and gasped. Across the road stood a gum tree just like the one in the park, but it was not a green cloud at all. It was made of leaves: thousands and thousands of separate leaves, each one hanging from its own thin twig and turning in the breeze. She could see grey and cream patches on the trunk and a magpie sitting on a branch.\n\n\"Mum,\" she whispered. \"Trees have leaves. You can see every single one!\"\n\nMum's eyes went shiny. \"Oh, sweetheart. Have you never seen them before?\"\n\nAll the way home, Lucía pointed at things: the numbers on letterboxes, a cat asleep on a faraway roof, the writing on the front of a bus.\n\nAt school the next day, some kids stared at her glasses. Lucía felt her cheeks go warm. Then Jonah leaned over. \"Those stars are cool,\" he said. \"Can you read the board now?\"\n\nLucía looked up. Every word was sharp and black. \"Yes,\" she said, smiling. \"And I can see the leaves on the trees.\"\n\nJonah frowned. \"Everybody can see leaves.\"\n\n\"Not everybody,\" said Lucía. \"Not until yesterday.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Before she had glasses, what did the gum tree in the park look like to Lucía?",
+      "choices": [
+        "a bare tree with no leaves",
+        "a soft, fuzzy green blob",
+        "a tall grey pole",
+        "a tree full of magpies"
+      ],
+      "answer": 1,
+      "explanation": "The story says the gum tree \"was a soft, fuzzy blob\", like a green cloud on a stick."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Lucía copy from Jonah's book?",
+      "choices": [
+        "She had forgotten her pencil.",
+        "Mr Abara told her to.",
+        "She wanted to finish faster.",
+        "The words on the whiteboard looked smudgy to her."
+      ],
+      "answer": 3,
+      "explanation": "The words on the board \"looked smudgy\", so she copied from Jonah's book, which was close to her."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **narrowed her eyes to try to see better**.",
+      "sentence": "She squinted so hard that her forehead ached by lunchtime.",
+      "answer": [
+        1
+      ],
+      "explanation": "To squint is to half close your eyes to see something more clearly. Lucía did it so much that her forehead ached."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Ms Farrah says Lucía is **short-sighted**. What does this mean?",
+      "choices": [
+        "Things far away look blurry, but things close by look clear.",
+        "Things close by look blurry, but things far away look clear.",
+        "She cannot see any colours.",
+        "Her eyes are sick and need medicine."
+      ],
+      "answer": 0,
+      "explanation": "Ms Farrah explains: \"Things close to you look clear, but things far away look blurry.\""
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mr Abara asked Lucía if she was feeling all right.",
+        "Lucía read letters on a chart across the room.",
+        "Lucía chose purple frames with silver stars.",
+        "Lucía saw the leaves on the gum tree.",
+        "Jonah said her glasses were cool."
+      ],
+      "explanation": "Lucía had trouble at school, had her eyes tested, chose her frames, saw the tree clearly when she got her glasses, then went back to school the next day."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why did Mum's eyes go shiny?",
+      "choices": [
+        "She was angry with the optometrist.",
+        "The sun was too bright outside.",
+        "She was touched, and a little sad that Lucía had never seen the leaves before.",
+        "She wanted glasses with stars too."
+      ],
+      "answer": 2,
+      "explanation": "Mum asks, \"Have you never seen them before?\" She is moved, and a little sad, to find out what Lucía had been missing all this time."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Lucía feel when some kids stared at her glasses?",
+      "choices": [
+        "proud",
+        "angry",
+        "bored",
+        "a bit embarrassed"
+      ],
+      "answer": 3,
+      "explanation": "The story says \"Lucía felt her cheeks go warm\". Your cheeks can go warm when you feel embarrassed."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "At the end, Lucía says, \"Not everybody. Not until yesterday.\" What does she mean?",
+      "choices": [
+        "Jonah needs glasses too.",
+        "She could not see the leaves herself until she got her glasses.",
+        "She had never been to the park before.",
+        "The leaves only grew yesterday."
+      ],
+      "answer": 1,
+      "explanation": "Lucía got her glasses the day before. Until then, the trees looked like fuzzy blobs to her, so she could not see the leaves."
+    }
+  ]
+}

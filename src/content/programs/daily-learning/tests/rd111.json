@@ -1,0 +1,152 @@
+{
+  "id": "rd111",
+  "programId": "daily-learning",
+  "order": 1111,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Mister Smiley and the Hot Day",
+  "blurb": "Sione takes the class axolotl home for the holidays, and then a heatwave arrives.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mister Smiley and the Hot Day",
+      "kind": "Story",
+      "body": "When Ms Kaur asked who could look after Axel during the holidays, Sione's hand shot up so fast that he nearly fell off his chair.\n\nAxel was the class axolotl. He was pale pink, about as long as a pencil, with tiny legs, a wide mouth that always seemed to be smiling and three feathery frills on each side of his head. The frills were his gills, which let him breathe underwater.\n\n\"Axolotls are easy,\" Ms Kaur said, handing Sione a folder, \"but they have three rules. Keep the water cool. Keep the tank out of the sun. And never pick him up, because his skin is very delicate.\"\n\nSione read the folder twice on the way home. Dad read it once and raised his eyebrows. \"Cool water? It's going to be thirty-five degrees on Thursday.\"\n\nFor the first few days, everything went perfectly. Sione fed Axel two worm pellets each morning and watched him gulp them down with a loud little snap. His baby sister, Mele, pressed her face to the glass and called him \"Mister Smiley\". Even Grandma came to visit him. \"What a strange little fish,\" she said. Sione explained, very patiently, that Axel was not a fish but a kind of salamander, an animal that is related to frogs.\n\nThen Thursday came. The air felt like the inside of an oven. By lunchtime, the fan was whirring, the blinds were down and the dog had crawled under the deck to hide from the heat.\n\nSione checked the tank. Axel was lying very still at the bottom. He did not snap at his pellets. His gills were curled forward, which the folder said meant he was not happy.\n\nSione's stomach dropped. He ran to find Dad. \"The water's too warm!\" he said. \"We have to cool it down, but we can't just tip ice in. That would be too much of a shock.\"\n\nTogether they read the folder again. Then Sione had an idea. He filled a small plastic bottle with water, froze it and floated it in the tank, so the water would cool down slowly. Dad moved the tank to the hallway, the coolest place in the house.\n\nAll afternoon, Sione sat beside the tank, checking. By dinnertime, Axel's gills had fanned out again, wide and feathery. He drifted up to the front of the glass and snapped at a pellet.\n\nMele clapped. \"Mister Smiley is smiling!\"\n\nWhen school went back, Sione carried the tank in carefully. He handed Ms Kaur the folder, now covered in his own notes.\n\n\"Well,\" she said, reading them. \"I think we have a new axolotl expert.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What are Axel's feathery frills used for?",
+      "choices": [
+        "swimming fast",
+        "catching food",
+        "keeping warm",
+        "breathing underwater"
+      ],
+      "answer": 3,
+      "explanation": "The text says the frills \"were his gills, which let him breathe underwater\"."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What were Ms Kaur's three rules? Choose **three**.",
+      "choices": [
+        "Keep the water cool.",
+        "Feed him every hour.",
+        "Keep the tank out of the sun.",
+        "Never pick him up.",
+        "Take him outside every day."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Ms Kaur said: \"Keep the water cool. Keep the tank out of the sun. And never pick him up\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Dad raise his eyebrows when he read the folder?",
+      "choices": [
+        "He thought axolotls were scary.",
+        "He was worried about keeping the water cool on a very hot day.",
+        "He did not like reading.",
+        "He was surprised Axel ate worm pellets."
+      ],
+      "answer": 1,
+      "explanation": "Dad says, \"Cool water? It's going to be thirty-five degrees on Thursday.\" He could see a problem coming."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The air felt like the inside of an oven.\" What does this tell you?",
+      "choices": [
+        "It was very hot.",
+        "Someone was baking a cake.",
+        "The kitchen was full of smoke.",
+        "It was cold and windy."
+      ],
+      "answer": 0,
+      "explanation": "An oven is very hot inside, so the day felt extremely hot."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How did Sione know something was wrong with Axel?",
+      "choices": [
+        "Axel's skin turned blue.",
+        "Axel jumped out of the tank.",
+        "Axel lay still, would not eat and had curled gills.",
+        "Mele told him Axel was sick."
+      ],
+      "answer": 2,
+      "explanation": "Axel \"did not snap at his pellets\" and his gills were curled forward, which the folder said meant \"he was not happy\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Sione float a frozen bottle in the tank instead of tipping ice straight in?",
+      "choices": [
+        "because they had run out of ice",
+        "so Axel would have something to play with",
+        "because ice would make the water dirty",
+        "so the water would cool slowly and not shock Axel"
+      ],
+      "answer": 3,
+      "explanation": "Sione says tipping ice in \"would be too much of a shock\", so he cooled the water slowly."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Sione put up his hand to look after Axel.",
+        "Grandma called Axel a strange little fish.",
+        "Axel lay still at the bottom of the tank.",
+        "Sione floated a frozen bottle in the tank.",
+        "Axel snapped at a pellet again."
+      ],
+      "explanation": "The story moves from offering to help, to the good first days, to the hot Thursday problem, the fix and the happy ending."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why does Ms Kaur call Sione \"a new axolotl expert\"?",
+      "choices": [
+        "He bought Axel a new tank.",
+        "He learnt a lot and cared for Axel very well.",
+        "He has kept axolotls for years.",
+        "He read a book about frogs."
+      ],
+      "answer": 1,
+      "explanation": "Sione's folder was \"covered in his own notes\", and he solved the problem on the hot day. He had become an expert."
+    }
+  ]
+}

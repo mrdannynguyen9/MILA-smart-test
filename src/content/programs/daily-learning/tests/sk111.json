@@ -1,0 +1,381 @@
+{
+  "id": "sk111",
+  "programId": "daily-learning",
+  "order": 111,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05"
+  ],
+  "title": "Turns and the Compass",
+  "blurb": "Today you'll use north, east, south and west, and turn through right angles to face a new way.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "The four compass directions",
+      "body": "A compass shows **north (N)**, **east (E)**, **south (S)** and **west (W)**.\n\nOn a map, north is at the **top**. Going clockwise from north you meet **E**, **S**, then **W**.\n\nA trick to remember: **N**ever **E**at **S**oggy **W**orms.",
+      "image": "<svg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='150.0,55.0 165.2,150.0 134.8,150.0' fill='#E8504A'/><polygon points='245.0,150.0 150.0,165.2 150.0,134.8' fill='#1F2A44'/><polygon points='150.0,245.0 134.8,150.0 165.2,150.0' fill='#1F2A44'/><polygon points='55.0,150.0 150.0,134.8 150.0,165.2' fill='#1F2A44'/><circle cx='150' cy='150' r='9.5' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='150' y='40.3' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='270.5' y='160.8' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='150' y='281.3' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='29.5' y='160.8' font-size='30' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>"
+    },
+    {
+      "title": "Turning between directions",
+      "body": "From one direction to the next is a **quarter turn**: one **right angle**.\n\nJun faces **north**. He turns **clockwise** through one right angle, so now he faces **east**. Two right angles (a half turn) would make him face **south**.",
+      "image": "<svg viewBox='0 0 500 430' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230' y='24' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jun's backyard</text><rect x='192' y='70' width='136' height='50' rx='10' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='260' y='101.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cubby</text><rect x='342' y='205' width='136' height='50' rx='10' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='410' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gum tree</text><rect x='192' y='340' width='136' height='50' rx='10' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='260' y='371.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shed</text><rect x='42' y='205' width='136' height='50' rx='10' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='110' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Veggie patch</text><circle cx='260' cy='230' r='22' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><circle cx='253' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='267' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><path d='M252 237 Q260 243 268 237' fill='none' stroke='#1F2A44' stroke-width='2'/><line x1='260' y1='204' x2='260' y2='176' stroke='#E8504A' stroke-width='5'/><polygon points='260.0,168.0 250.4,184.0 269.6,184.0' fill='#E8504A'/><polygon points='60.0,66.0 65.4,100.0 54.6,100.0' fill='#E8504A'/><polygon points='94.0,100.0 60.0,105.4 60.0,94.6' fill='#1F2A44'/><polygon points='60.0,134.0 54.6,100.0 65.4,100.0' fill='#1F2A44'/><polygon points='26.0,100.0 60.0,94.6 60.0,105.4' fill='#1F2A44'/><circle cx='60' cy='100' r='3.4' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='60' y='57.18' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='109.3' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='60' y='155.78' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='10.7' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.angles",
+        "prompt": "Jun faces **east**. He makes a **half turn**. Which way does he face now?",
+        "choices": [
+          "North",
+          "West",
+          "South",
+          "East"
+        ],
+        "answer": 1,
+        "explanation": "A half turn faces you the opposite way. The opposite of east is **west**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "This compass has one letter missing. Which letter should go where the **?** is?",
+      "choices": [
+        "W",
+        "E",
+        "S",
+        "N"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='130.0,52.0 142.5,130.0 117.5,130.0' fill='#E8504A'/><polygon points='208.0,130.0 130.0,142.5 130.0,117.5' fill='#1F2A44'/><polygon points='130.0,208.0 117.5,130.0 142.5,130.0' fill='#1F2A44'/><polygon points='52.0,130.0 130.0,117.5 130.0,142.5' fill='#1F2A44'/><circle cx='130' cy='130' r='7.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='130' y='40.73' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='227.55' y='138.28' font-size='23' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='130' y='235.83' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='32.45' y='138.28' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "explanation": "Going clockwise from N you meet E, S, W. The right-hand side is **E** for east."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which direction is **opposite** to north?",
+      "choices": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "answer": 0,
+      "explanation": "North and south point opposite ways: north is at the top, **south** at the bottom."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "You face **north** and turn **clockwise** until you face **south**. How many **right angles** do you turn through?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "North to east is 1 right angle, east to south is 1 more: **2** right angles (a half turn)."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Look at the compass. Which way is the blue arrow pointing?",
+      "choices": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='130.0,52.0 142.5,130.0 117.5,130.0' fill='#F7B6B2'/><polygon points='208.0,130.0 130.0,142.5 130.0,117.5' fill='#1F2A44'/><polygon points='130.0,208.0 117.5,130.0 142.5,130.0' fill='#1F2A44'/><polygon points='52.0,130.0 130.0,117.5 130.0,142.5' fill='#1F2A44'/><circle cx='130' cy='130' r='7.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='130' y='40.73' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='227.55' y='138.28' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='130' y='235.83' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='32.45' y='138.28' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text><line x1='130' y1='130' x2='69.8' y2='130' stroke='#4A7BD0' stroke-width='7'/><polygon points='59.8,130.0 79.8,142.0 79.8,118.0' fill='#4A7BD0'/></svg>",
+      "explanation": "The arrow points to the **W**: west."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Turning from facing **north** to facing **east** is…",
+      "choices": [
+        "a quarter turn clockwise",
+        "a quarter turn anticlockwise",
+        "a half turn",
+        "a full turn"
+      ],
+      "answer": 0,
+      "explanation": "East is the next direction **clockwise** after north, one right angle away: a **quarter turn clockwise**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Look at Jun's backyard. What is **west** of Jun?",
+      "choices": [
+        "Gum tree",
+        "Cubby",
+        "Veggie patch",
+        "Shed"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 500 430' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230' y='24' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jun's backyard</text><rect x='192' y='70' width='136' height='50' rx='10' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='260' y='101.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cubby</text><rect x='342' y='205' width='136' height='50' rx='10' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='410' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gum tree</text><rect x='192' y='340' width='136' height='50' rx='10' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='260' y='371.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shed</text><rect x='42' y='205' width='136' height='50' rx='10' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='110' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Veggie patch</text><circle cx='260' cy='230' r='22' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><circle cx='253' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='267' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><path d='M252 237 Q260 243 268 237' fill='none' stroke='#1F2A44' stroke-width='2'/><polygon points='60.0,66.0 65.4,100.0 54.6,100.0' fill='#E8504A'/><polygon points='94.0,100.0 60.0,105.4 60.0,94.6' fill='#1F2A44'/><polygon points='60.0,134.0 54.6,100.0 65.4,100.0' fill='#1F2A44'/><polygon points='26.0,100.0 60.0,94.6 60.0,105.4' fill='#1F2A44'/><circle cx='60' cy='100' r='3.4' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='60' y='57.18' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='109.3' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='60' y='155.78' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='10.7' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "explanation": "West is on the **left** of the compass. To Jun's west is the **veggie patch**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Look at Jun's backyard. Jun is looking at the **shed**. Which direction is he facing?",
+      "choices": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 500 430' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230' y='24' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jun's backyard</text><rect x='192' y='70' width='136' height='50' rx='10' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='260' y='101.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cubby</text><rect x='342' y='205' width='136' height='50' rx='10' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='410' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gum tree</text><rect x='192' y='340' width='136' height='50' rx='10' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='260' y='371.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shed</text><rect x='42' y='205' width='136' height='50' rx='10' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='110' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Veggie patch</text><circle cx='260' cy='230' r='22' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><circle cx='253' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='267' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><path d='M252 237 Q260 243 268 237' fill='none' stroke='#1F2A44' stroke-width='2'/><polygon points='60.0,66.0 65.4,100.0 54.6,100.0' fill='#E8504A'/><polygon points='94.0,100.0 60.0,105.4 60.0,94.6' fill='#1F2A44'/><polygon points='60.0,134.0 54.6,100.0 65.4,100.0' fill='#1F2A44'/><polygon points='26.0,100.0 60.0,94.6 60.0,105.4' fill='#1F2A44'/><circle cx='60' cy='100' r='3.4' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='60' y='57.18' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='109.3' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='60' y='155.78' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='10.7' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "explanation": "The shed is below Jun on the map, and the bottom of a map is **south**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "How many **right angles** make a **three-quarter turn**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Each quarter turn is one right angle. Three quarter turns: **3** right angles."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Look at Jun's backyard. Jun is looking at the **cubby**. He turns **anticlockwise** through one right angle. What is he looking at now?",
+      "choices": [
+        "Gum tree",
+        "Veggie patch",
+        "Shed",
+        "Cubby"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 500 430' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230' y='24' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jun's backyard</text><rect x='192' y='70' width='136' height='50' rx='10' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='260' y='101.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cubby</text><rect x='342' y='205' width='136' height='50' rx='10' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='410' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gum tree</text><rect x='192' y='340' width='136' height='50' rx='10' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='260' y='371.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shed</text><rect x='42' y='205' width='136' height='50' rx='10' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='110' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Veggie patch</text><circle cx='260' cy='230' r='22' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><circle cx='253' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='267' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><path d='M252 237 Q260 243 268 237' fill='none' stroke='#1F2A44' stroke-width='2'/><polygon points='60.0,66.0 65.4,100.0 54.6,100.0' fill='#E8504A'/><polygon points='94.0,100.0 60.0,105.4 60.0,94.6' fill='#1F2A44'/><polygon points='60.0,134.0 54.6,100.0 65.4,100.0' fill='#1F2A44'/><polygon points='26.0,100.0 60.0,94.6 60.0,105.4' fill='#1F2A44'/><circle cx='60' cy='100' r='3.4' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='60' y='57.18' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='109.3' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='60' y='155.78' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='10.7' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "explanation": "Anticlockwise from north is west. To the west is the **veggie patch**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "A weathervane arrow points **west**. The wind swings it round through **two right angles**. Which way does it point now?",
+      "choices": [
+        "East",
+        "North",
+        "South",
+        "West"
+      ],
+      "answer": 0,
+      "explanation": "Two right angles is a half turn, so the arrow points the opposite way: **east**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "Ella faces **south**. She turns **clockwise** until she faces **north**. How many right angles does she turn through?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Clockwise from south: west (1), then north (2). That is **2** right angles."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Which turn takes you from facing **east** to facing **north**?",
+      "choices": [
+        "A quarter turn clockwise",
+        "A half turn",
+        "A full turn",
+        "A quarter turn anticlockwise"
+      ],
+      "answer": 3,
+      "explanation": "North is the next direction **anticlockwise** from east. That is a **quarter turn anticlockwise**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.angles",
+      "prompt": "Sam faces **north**. Choose **all** the turns that leave him facing **south**.",
+      "choices": [
+        "A half turn clockwise",
+        "A quarter turn clockwise",
+        "Two quarter turns anticlockwise",
+        "A three-quarter turn anticlockwise",
+        "A half turn anticlockwise"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Any **half turn** faces you the opposite way, whichever way you turn. Two quarter turns make a half turn. A quarter turn or a three-quarter turn faces you east or west."
+    },
+    {
+      "id": "q14",
+      "type": "order",
+      "skill": "y3.angles",
+      "prompt": "Gemma starts facing **north**. She keeps making quarter turns **clockwise**. Put the directions in the order she faces them, ending back at north.",
+      "items": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "explanation": "Clockwise from north: east, south, west, and then north again. (Never Eat Soggy Worms.)"
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Kai drew this compass. What is **wrong** with it?",
+      "choices": [
+        "East and west are swapped",
+        "North and south are swapped",
+        "North should be at the bottom",
+        "Nothing is wrong"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='130.0,52.0 142.5,130.0 117.5,130.0' fill='#E8504A'/><polygon points='208.0,130.0 130.0,142.5 130.0,117.5' fill='#1F2A44'/><polygon points='130.0,208.0 117.5,130.0 142.5,130.0' fill='#1F2A44'/><polygon points='52.0,130.0 130.0,117.5 130.0,142.5' fill='#1F2A44'/><circle cx='130' cy='130' r='7.8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='130' y='40.73' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='227.55' y='138.28' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text><text x='130' y='235.83' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='32.45' y='138.28' font-size='23' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text></svg>",
+      "explanation": "East should be on the **right** and west on the **left**. Kai swapped **east and west**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "A robot faces **east**. It turns **clockwise** through **3** right angles. Which way does it face now? (Write north, east, south or west.)",
+      "inputMode": "text",
+      "answer": [
+        "north",
+        "North",
+        "NORTH",
+        "N",
+        "n"
+      ],
+      "explanation": "Clockwise from east: south (1), west (2), north (3). It faces **north**."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Tia faces **east**. She makes a quarter turn clockwise, and then a half turn. Which way does she face now?",
+      "choices": [
+        "South",
+        "East",
+        "West",
+        "North"
+      ],
+      "answer": 3,
+      "explanation": "A quarter turn clockwise from east is south. A half turn from south is **north**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Leo faces **west** and wants to face **north**. Which is the **smallest** turn he can make?",
+      "choices": [
+        "A quarter turn clockwise",
+        "A quarter turn anticlockwise",
+        "A half turn",
+        "A three-quarter turn clockwise"
+      ],
+      "answer": 0,
+      "explanation": "Clockwise from west, the very next direction is north. So **a quarter turn clockwise** is enough."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "Turning **clockwise** from **south** to **east**, how many right angles do you turn through?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "Clockwise from south: west (1), north (2), east (3). That is **3** right angles."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Ali faces **north** and makes a **three-quarter turn anticlockwise**. Mia faces **north** and makes a **quarter turn clockwise**. Which is true?",
+      "choices": [
+        "Ali faces west and Mia faces east.",
+        "They both face west.",
+        "They both face east.",
+        "They face opposite ways."
+      ],
+      "answer": 2,
+      "explanation": "Three quarter turns anticlockwise ends in the same place as one quarter turn clockwise. They **both face east**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Zoe faces **east** and makes a **quarter turn anticlockwise**. She says, \"Now I face south.\" What is her mistake?",
+      "choices": [
+        "Nothing, she is right.",
+        "She turned the clockwise way; anticlockwise from east is north.",
+        "A quarter turn from east is always west.",
+        "She should face east again."
+      ],
+      "answer": 1,
+      "explanation": "Anticlockwise from east goes back towards north. South is the **clockwise** quarter turn. She should face **north**."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.angles",
+      "prompt": "Choose **all** the true sentences.",
+      "choices": [
+        "North and south are opposite each other.",
+        "A half turn faces you the opposite way.",
+        "Turning clockwise from west, the next direction is north.",
+        "East is a quarter turn **anticlockwise** from north.",
+        "Four right angles make a half turn."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "East is **clockwise** from north, not anticlockwise. Four right angles make a **full** turn, not a half turn. The other three are true."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.angles",
+      "prompt": "A garden sprinkler points **north**. Every minute it turns clockwise through one right angle. After how many minutes does it first point **west**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "After 1 minute it points east, after 2 south, after 3 **west**. So **3** minutes."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.angles",
+      "prompt": "Look at Jun's backyard. Jun is facing the **veggie patch**. He turns **clockwise** through **3** right angles. What is he facing now?",
+      "choices": [
+        "Veggie patch",
+        "Shed",
+        "Cubby",
+        "Gum tree"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 500 430' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='230' y='24' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Jun's backyard</text><rect x='192' y='70' width='136' height='50' rx='10' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='260' y='101.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cubby</text><rect x='342' y='205' width='136' height='50' rx='10' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='410' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gum tree</text><rect x='192' y='340' width='136' height='50' rx='10' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='260' y='371.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shed</text><rect x='42' y='205' width='136' height='50' rx='10' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='110' y='236.3' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Veggie patch</text><circle cx='260' cy='230' r='22' fill='#FCAD70' stroke='#1F2A44' stroke-width='2.5'/><circle cx='253' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><circle cx='267' cy='226' r='2.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><path d='M252 237 Q260 243 268 237' fill='none' stroke='#1F2A44' stroke-width='2'/><polygon points='60.0,66.0 65.4,100.0 54.6,100.0' fill='#E8504A'/><polygon points='94.0,100.0 60.0,105.4 60.0,94.6' fill='#1F2A44'/><polygon points='60.0,134.0 54.6,100.0 65.4,100.0' fill='#1F2A44'/><polygon points='26.0,100.0 60.0,94.6 60.0,105.4' fill='#1F2A44'/><circle cx='60' cy='100' r='3.4' fill='#FFFFFF' stroke='#1F2A44' stroke-width='1.5'/><text x='60' y='57.18' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>N</text><text x='109.3' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='60' y='155.78' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>S</text><text x='10.7' y='106.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>W</text></svg>",
+      "explanation": "Clockwise from west: north (1), east (2), south (3). He faces the **shed**."
+    }
+  ]
+}

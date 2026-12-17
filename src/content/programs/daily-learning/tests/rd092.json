@@ -1,0 +1,153 @@
+{
+  "id": "rd092",
+  "programId": "daily-learning",
+  "order": 1092,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Fungi: Not Plants at All",
+  "blurb": "Mushrooms, mould and glowing ghost fungus: meet the clean-up crew of the forest.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Fungi: Not Plants at All",
+      "kind": "Information",
+      "body": "After a rainy week, you might spot them popping up in the garden or along a bush track: mushrooms. Some are round and brown, some are bright orange, and some look like little umbrellas. Mushrooms belong to a group of living things called fungi (say FUN-guy). Fungi are so different from everything else that scientists put them in a kingdom of their own.\n\n**Not plants at all**\n\nMany people think fungi are plants, but they are not. Plants are green and make their own food using sunlight. Fungi cannot do that. Instead, they get their food by soaking it up from the things they grow on, such as rotting logs, dead leaves and soil. Scientists have discovered that fungi are actually more closely related to animals than to plants!\n\n**The hidden part**\n\nA mushroom is only a small part of a fungus. Most of the fungus lives out of sight, underground or inside wood, as a tangle of tiny threads. These threads spread out a long way, soaking up food. The mushroom pops up only when the fungus is ready to spread.\n\nFungi do not grow from seeds. Instead, they make spores, which are smaller than specks of dust. One mushroom can release millions of spores, which drift away on the wind to start new fungi.\n\n**Nature's clean-up crew**\n\nFungi are very important recyclers. When a tree falls in the forest, fungi slowly break the wood down. This returns goodness to the soil so that new plants can grow. Without fungi, forests would be buried under piles of dead leaves and logs.\n\n**Fungi all around you**\n\nYou have probably eaten fungi without knowing it. The yeast that makes bread dough rise is a tiny fungus. The fuzzy mould that grows on old bread is a fungus too. Some fungi are even used to make medicines.\n\nIn some Australian forests, you might be lucky enough to see ghost fungus. At night, it glows with a soft, greenish light.\n\n**A warning**\n\nSome wild mushrooms are very poisonous, and they can look just like the ones you buy at the shop. Never touch or eat a mushroom you find outside. Just look, and let the fungi get on with their important work."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are fungi not plants?",
+      "choices": [
+        "They do not grow in soil.",
+        "They cannot make their own food using sunlight.",
+        "They only grow at night.",
+        "They are always poisonous."
+      ],
+      "answer": 1,
+      "explanation": "The section \"Not plants at all\" says, \"Plants are green and make their own food using sunlight. Fungi cannot do that.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer show how to say \"fungi\" (FUN-guy)?",
+      "choices": [
+        "to make a joke about a funny man",
+        "to show that fungi are fun",
+        "to teach the names of mushrooms",
+        "to help readers say a word that may be new to them"
+      ],
+      "answer": 3,
+      "explanation": "Fungi may be a new word for readers, so the writer shows how it sounds."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where does most of a fungus live?",
+      "choices": [
+        "underground or inside wood, as tiny threads",
+        "inside the mushroom cap",
+        "high up in trees",
+        "in the air, as spores"
+      ],
+      "answer": 0,
+      "explanation": "The section \"The hidden part\" says most of the fungus lives \"underground or inside wood, as a tangle of tiny threads\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What are **spores**?",
+      "choices": [
+        "the seeds of a plant",
+        "threads under the ground",
+        "tiny specks that fungi make to start new fungi",
+        "the caps of mushrooms"
+      ],
+      "answer": 2,
+      "explanation": "The text says spores are \"smaller than specks of dust\" and \"drift away on the wind to start new fungi\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer call fungi \"nature's clean-up crew\"?",
+      "choices": [
+        "They pick up rubbish in parks.",
+        "They break down dead wood and leaves.",
+        "They wash the forest floor.",
+        "They eat insects."
+      ],
+      "answer": 1,
+      "explanation": "Fungi break down fallen trees and dead leaves, so forests are not \"buried under piles of dead leaves and logs\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these are fungi? Choose **three**.",
+      "choices": [
+        "yeast",
+        "seagrass",
+        "mould on old bread",
+        "ghost fungus",
+        "gum trees"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The text says yeast is a tiny fungus, mould on bread is a fungus, and ghost fungus glows in Australian forests. Seagrass and gum trees are plants."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why is the section **A warning** placed at the end?",
+      "choices": [
+        "to explain how bread is made",
+        "to describe ghost fungus",
+        "to leave readers with an important safety message",
+        "to tell a story about a picnic"
+      ],
+      "answer": 2,
+      "explanation": "The last section tells readers never to touch or eat wild mushrooms. Ending with it makes the safety message stand out."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to inform readers about what fungi are and why they matter",
+        "to persuade readers to eat more mushrooms",
+        "to tell a story about a forest",
+        "to give instructions for growing mushrooms"
+      ],
+      "answer": 0,
+      "explanation": "The text gives facts about fungi under headings: what they are, how they grow and why they are important."
+    }
+  ]
+}

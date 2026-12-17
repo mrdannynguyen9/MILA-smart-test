@@ -1,0 +1,47 @@
+{
+  "id": "pd087",
+  "programId": "daily-learning",
+  "order": 2087,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Canteen Cash",
+  "blurb": "Add and take away money amounts.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "At the canteen: juice **$2.60**, sandwich **$5.25**, muffin **$3.85**, fruit cup **$3.60**. Kai buys **two different** things. He pays with a **$10** note and gets exactly **$1.15** change. What did he buy?",
+      "choices": [
+        "Juice and sandwich",
+        "Sandwich and muffin",
+        "Sandwich and fruit cup",
+        "Muffin and fruit cup"
+      ],
+      "answer": 2,
+      "hint": "How much did he spend altogether? Then look for two prices that make that amount.",
+      "explanation": "1. He spent $10 − $1.15 = **$8.85**.\n2. Only the sandwich is big enough to get near $8.85 with one other thing: $8.85 − $5.25 = **$3.60**.\n3. $3.60 is the fruit cup. Check: $5.25 + $3.60 = $8.85. He bought the **sandwich and fruit cup**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mum's shopping docket got wet. It shows rice **$12.85**, milk **$7.40** and cereal **$?**. She paid with a **$50** note and got **$18.40** change. How much did the cereal cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "11.35"
+      ],
+      "hint": "Use the change to find what she spent altogether.",
+      "explanation": "1. She spent $50 − $18.40 = **$31.60**.\n2. Rice and milk: $12.85 + $7.40 = **$20.25**.\n3. Cereal: $31.60 − $20.25 = **$11.35**."
+    }
+  ]
+}

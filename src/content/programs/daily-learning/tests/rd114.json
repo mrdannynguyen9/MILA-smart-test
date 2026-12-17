@@ -1,0 +1,150 @@
+{
+  "id": "rd114",
+  "programId": "daily-learning",
+  "order": 1114,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Be Brave: Try a New Food",
+  "blurb": "A young writer argues that every child should taste something new each week.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Be Brave: Try a New Food",
+      "kind": "Persuasive text",
+      "body": "Do you push the broccoli to the side of your plate? Do you say \"Yuck!\" before you have even tasted something? You are not alone. Lots of kids eat the same few foods again and again. But I think every child should try at least one new food every week, and I am going to tell you why.\n\nFirst of all, you might discover a new favourite. Before I was brave enough to try sushi, I was sure it would be disgusting. Now I ask for it every Friday. How will you know that you love mango, dumplings, hummus or a juicy plum unless you give it a go? A food you have never tasted could become the best thing you have ever eaten.\n\nSecond, trying different foods is good for your body. Different fruits, vegetables, grains and beans are full of different vitamins and minerals. If you only eat a few foods, you might miss out on some of the things your body needs to grow strong and stay healthy. Eating a rainbow of colours is a simple way to give your body a bit of everything.\n\nThird, food is a delicious way to learn about the world. Australia is home to families from almost every country on Earth. In my street alone, you can smell Indian curries, Greek lamb, Vietnamese pho and Lebanese bread. When you try someone's food, you learn about their culture, and you might make a new friend at the same time.\n\nSome people say that kids are fussy and will never change. I disagree. Scientists who study taste say that children often need to try a food many times before they start to like it. That means one taste is not enough. If you didn't like carrots the first time, try them again, perhaps roasted, grated or dipped in something tasty.\n\nTrying new foods doesn't have to be scary. Start with a tiny bite. Try a new fruit at breakfast, or swap a sandwich filling at lunch. Ask your family to cook a dish from a different country once a week, and help to make it.\n\nSo, next time something unfamiliar lands on your plate, don't say \"Yuck!\" Say \"Why not?\" Your taste buds might thank you."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main opinion?",
+      "choices": [
+        "Children should never eat sushi.",
+        "Broccoli is the healthiest food.",
+        "Every child should try at least one new food every week.",
+        "Kids should cook dinner every night."
+      ],
+      "answer": 2,
+      "explanation": "The writer says, \"I think every child should try at least one new food every week\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer tell readers about sushi?",
+      "choices": [
+        "to show that a food you expect to dislike could become a favourite",
+        "to explain how sushi is made",
+        "to say that sushi is only eaten on Fridays",
+        "to warn readers that sushi is disgusting"
+      ],
+      "answer": 0,
+      "explanation": "The writer was \"sure it would be disgusting\" but now asks for it \"every Friday\". It is an example from their own life."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for trying new foods? Choose **three**.",
+      "choices": [
+        "You might find a new favourite.",
+        "It is good for your body.",
+        "It is cheaper than eating the same foods.",
+        "You can learn about other cultures.",
+        "You will grow taller than your friends."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The writer's three reasons are a new favourite, being good for your body, and learning about the world."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Eating a **rainbow** of colours\" means",
+      "choices": [
+        "eating only red and yellow foods.",
+        "eating many different coloured foods.",
+        "eating outside on rainy days.",
+        "eating food with food colouring in it."
+      ],
+      "answer": 1,
+      "explanation": "Fruits and vegetables come in many colours. Eating \"a rainbow\" means eating lots of different ones."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "According to the writer, what do scientists who study taste say?",
+      "choices": [
+        "Children cannot taste bitter foods.",
+        "Fussy children never change.",
+        "Carrots taste best raw.",
+        "Children often need to try a food many times before liking it."
+      ],
+      "answer": 3,
+      "explanation": "The writer says scientists find children \"often need to try a food many times before they start to like it\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "In the fifth paragraph, the writer",
+      "choices": [
+        "answers people who say kids are too fussy to change.",
+        "lists foods from different countries.",
+        "explains how vitamins work.",
+        "describes the writer's street."
+      ],
+      "answer": 0,
+      "explanation": "The paragraph begins \"Some people say that kids are fussy and will never change. I disagree.\""
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **new and not known to you**.",
+      "sentence": "So, next time something unfamiliar lands on your plate, don't say \"Yuck!\" Say \"Why not?\"",
+      "answer": [
+        4
+      ],
+      "explanation": "Unfamiliar means something you do not know or have not met before."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer finish with \"don't say 'Yuck!' Say 'Why not?'\"?",
+      "choices": [
+        "to tell a joke about food",
+        "to explain how to cook vegetables",
+        "to give readers a short, catchy message to remember",
+        "to show the writer is still fussy"
+      ],
+      "answer": 2,
+      "explanation": "A short, catchy ending leaves readers with the main message: be brave and give new foods a try."
+    }
+  ]
+}

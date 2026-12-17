@@ -1,0 +1,151 @@
+{
+  "id": "rd082",
+  "programId": "daily-learning",
+  "order": 1082,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Sea Turtles: Ocean Travellers",
+  "blurb": "Meet the ocean travellers that come ashore on Australian beaches to lay their eggs.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Sea Turtles: Ocean Travellers",
+      "kind": "Information",
+      "body": "Sea turtles have been swimming in the world's oceans since long before people existed. Today there are seven kinds of sea turtle, and six of them can be found in the waters around Australia.\n\n**Built for the sea**\n\nA sea turtle's body is perfect for ocean life. Its shell is flat and smooth, so it slides easily through the water. Its front legs are long flippers that work like wings, helping it \"fly\" through the sea. Unlike land turtles, a sea turtle cannot pull its head or flippers inside its shell.\n\nSea turtles breathe air, just like us. They must swim up to the surface to take a breath, but they can hold their breath for a long time, especially when they are resting.\n\n**What's for dinner?**\n\nDifferent turtles eat different foods. Adult green turtles graze on seagrass and seaweed, a bit like cows in an underwater paddock. Leatherback turtles, the biggest of all, eat jellyfish. Sadly, a floating plastic bag looks a lot like a jellyfish, and turtles sometimes swallow plastic by mistake.\n\n**Nests on the beach**\n\nAlthough they live in the sea, sea turtles lay their eggs on land. On a warm summer night, a female crawls up a sandy beach. She digs a deep hole with her back flippers and lays about 100 soft, round eggs that look like ping-pong balls. Then she covers them with sand and slowly returns to the sea. She never meets her babies.\n\nThe warmth of the sand decides whether the babies will be male or female. Warmer nests produce more females, and cooler nests produce more males.\n\n**The race to the water**\n\nAbout two months later, the tiny hatchlings dig their way out, usually at night. They scramble towards the brightest part of the sky, which is normally the sea. Bright lights from houses and roads can confuse them and lead them the wrong way. That is why some beach towns turn down their lights during nesting season.\n\nOne kind, the flatback turtle, nests only on Australian beaches. When you protect a turtle beach, you are helping an animal that is found nowhere else."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many kinds of sea turtle can be found in the waters around Australia?",
+      "choices": [
+        "seven",
+        "six",
+        "two",
+        "one hundred"
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says there are seven kinds of sea turtle, and \"six of them can be found in the waters around Australia\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Green turtles **graze** on seagrass. What does **graze** mean?",
+      "choices": [
+        "swim very fast",
+        "dig a deep hole",
+        "hide from danger",
+        "eat plants slowly over a long time"
+      ],
+      "answer": 3,
+      "explanation": "The text compares green turtles to cows in a paddock. Cows graze: they eat grass slowly, bit by bit."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why might a leatherback turtle swallow a plastic bag?",
+      "choices": [
+        "It mistakes the bag for a jellyfish.",
+        "It is looking for seagrass.",
+        "It wants to build a nest with it.",
+        "It needs plastic to grow its shell."
+      ],
+      "answer": 0,
+      "explanation": "Leatherbacks eat jellyfish, and \"a floating plastic bag looks a lot like a jellyfish\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in a turtle's nesting story in order.",
+      "items": [
+        "A female turtle crawls up the beach at night.",
+        "She digs a hole with her back flippers.",
+        "She lays about 100 eggs.",
+        "The hatchlings dig their way out.",
+        "The hatchlings scramble towards the sea."
+      ],
+      "explanation": "The section \"Nests on the beach\" and \"The race to the water\" tell these steps in this order."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do some beach towns turn down their lights during nesting season?",
+      "choices": [
+        "so the turtles can sleep",
+        "to save money on power bills",
+        "so the hatchlings head to the sea, not towards the town",
+        "so people can see the stars"
+      ],
+      "answer": 2,
+      "explanation": "Hatchlings head for the brightest part of the sky. Bright lights from houses can \"lead them the wrong way\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these are true about sea turtles? Choose **two**.",
+      "choices": [
+        "They breathe air.",
+        "They can pull their heads into their shells.",
+        "The warmth of the sand helps decide if babies are male or female.",
+        "The mother looks after her babies."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text says sea turtles \"breathe air, just like us\" and \"the warmth of the sand decides whether the babies will be male or female\". They cannot pull their heads in, and the mother \"never meets her babies\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the main job of the headings, like **Nests on the beach**?",
+      "choices": [
+        "They tell the reader what each part of the text is about.",
+        "They tell the reader what happens next in a story.",
+        "They show who wrote the text.",
+        "They are the turtles' names."
+      ],
+      "answer": 0,
+      "explanation": "Each heading names the topic of the paragraphs underneath it, so readers can find information quickly."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer end by telling us flatback turtles nest only in Australia?",
+      "choices": [
+        "to explain how flatbacks got their name",
+        "to show that flatbacks are the biggest turtles",
+        "to tell readers where to buy a turtle",
+        "to make readers feel that Australians have a special job to protect turtles"
+      ],
+      "answer": 3,
+      "explanation": "The last paragraph says protecting a turtle beach helps \"an animal that is found nowhere else\". The writer wants readers to care."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "rd107",
+  "programId": "daily-learning",
+  "order": 1107,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "From Sand to Glass",
+  "blurb": "Find out how grains of sand become windows, jars and vases.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "From Sand to Glass",
+      "kind": "Information",
+      "body": "Look around you. Glass is in windows, jars, drinking glasses, mirrors, light globes and the screens of phones and tablets. It is so clear that we often forget it is there. But did you know that most glass is made from sand?\n\n**What is glass made of?**\n\nThe main ingredient in most glass is silica sand, a pale sand made of tiny grains of quartz. Glassmakers mix the sand with two other ingredients. One is soda ash, which helps the sand melt at a lower heat. The other is limestone, a kind of rock, which makes the glass strong and stops it dissolving in water. Many factories also add broken, recycled glass to the mix.\n\n**Melting and shaping**\n\nThe mixture is tipped into a huge furnace, an oven far hotter than any kitchen oven. After many hours, the sand melts into a glowing, orange liquid, a bit like thick honey. While it is hot and soft, the glass can be shaped in different ways. Bottles and jars are made by pressing or blowing the hot glass into moulds. As the glass slowly cools, it hardens and becomes clear.\n\nFlat window glass is made in a clever way. The melted glass is poured onto a long bath of melted tin. The glass floats on top of the tin and spreads out into a perfectly flat, smooth sheet before it cools.\n\n**Glassblowing**\n\nSome glass is still shaped by hand. About two thousand years ago, people discovered that they could blow into a blob of hot glass on the end of a long metal pipe. The glass puffs up like a bubble. Glassblowers turn the pipe, swing it and shape the glass with tools to make bowls, vases and ornaments. It takes years of practice to become skilled.\n\n**Glass in nature**\n\nPeople are not the only glassmakers. When a volcano erupts, the lava can cool so quickly that it forms a shiny black glass called obsidian. And when lightning strikes sand, the heat can melt it into thin, rough tubes of glass.\n\n**Use it again**\n\nGlass can be melted down and made into new glass again and again without wearing out. That is why it is important to put glass bottles and jars in the recycling bin."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is the main ingredient in most glass?",
+      "choices": [
+        "tin",
+        "sand",
+        "honey",
+        "lava"
+      ],
+      "answer": 1,
+      "explanation": "The text says \"The main ingredient in most glass is silica sand\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The mixture is tipped into a huge **furnace**.\" What is a furnace?",
+      "choices": [
+        "a large mixing bowl",
+        "a kind of glass bottle",
+        "a long metal pipe",
+        "a very hot oven used in factories"
+      ],
+      "answer": 3,
+      "explanation": "The text explains that a furnace is \"an oven far hotter than any kitchen oven\"."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which **three** ingredients are mixed to make glass?",
+      "choices": [
+        "silica sand",
+        "soda ash",
+        "melted tin",
+        "limestone",
+        "obsidian"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Glassmakers mix silica sand with \"soda ash\" and \"limestone\". The tin is only used to make windows flat."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the author compare melted glass to \"thick honey\"?",
+      "choices": [
+        "to help readers picture how thick and gooey it is",
+        "because glass tastes sweet",
+        "because honey is used to make glass",
+        "because glass is made by bees"
+      ],
+      "answer": 0,
+      "explanation": "Comparing melted glass with something readers know helps them imagine how it looks and moves."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How is flat window glass made?",
+      "choices": [
+        "Glass is blown into a big bubble and squashed.",
+        "Glass is pressed into a jar-shaped mould.",
+        "Melted glass floats on a bath of melted tin and spreads out flat.",
+        "Lightning melts the sand into flat sheets."
+      ],
+      "answer": 2,
+      "explanation": "The text says \"The glass floats on top of the tin and spreads out into a perfectly flat, smooth sheet\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"It takes years of practice to become skilled.\" What does this tell you about glassblowing?",
+      "choices": [
+        "Anyone can do it on their first try.",
+        "It is a difficult craft to learn.",
+        "It was only done long ago.",
+        "It is done by machines."
+      ],
+      "answer": 1,
+      "explanation": "If it takes years of practice, glassblowing must be hard to do well."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you look under to find out about obsidian?",
+      "choices": [
+        "Melting and shaping",
+        "Glassblowing",
+        "Use it again",
+        "Glass in nature"
+      ],
+      "answer": 3,
+      "explanation": "Obsidian is glass made by a volcano, so it is described under **Glass in nature**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author end with the paragraph called **Use it again**?",
+      "choices": [
+        "to explain how to blow glass at home",
+        "to tell a story about a broken window",
+        "to encourage readers to recycle glass",
+        "to describe the colours of glass"
+      ],
+      "answer": 2,
+      "explanation": "The last sentence tells readers \"it is important to put glass bottles and jars in the recycling bin\"."
+    }
+  ]
+}

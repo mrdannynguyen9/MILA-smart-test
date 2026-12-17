@@ -1,0 +1,144 @@
+{
+  "id": "rd096",
+  "programId": "daily-learning",
+  "order": 1096,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Stick with Eyes",
+  "blurb": "After a wild storm, Mei finds a stick in the backyard that stares back at her.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Stick with Eyes",
+      "kind": "Story",
+      "body": "The storm had howled all night, and in the morning the backyard was a mess. Leaves, twigs and a whole branch of the old gum tree lay scattered across the grass.\n\n\"Can you two pick up the sticks before school?\" Dad asked.\n\nEthan grabbed the bucket, and his little sister Mei ran ahead. She bent down to pick up a fat grey stick lying near the fence, then froze.\n\n\"Ethan,\" she whispered. \"This stick has eyes.\"\n\nEthan crept over. Sitting perfectly still on the grass was a small, fluffy grey bird. It had a wide, flat beak and big yellow eyes, and it was pointing its head up at the sky. With its streaky feathers, it looked exactly like a broken branch.\n\n\"Is it an owl?\" Mei asked.\n\n\"I don't know,\" said Ethan. \"But it must have fallen out of the tree in the storm.\"\n\nDad came out, took one look and phoned the local wildlife rescue. Half an hour later, a woman named Mrs O'Brien arrived with a towel and a cardboard box.\n\n\"Well, aren't you a beauty,\" she said softly, kneeling beside the bird. \"This is a tawny frogmouth chick. People often think frogmouths are owls, but they are a different kind of bird. When they feel scared, they freeze and point their beaks up, so they look like a dead branch. It's their best disguise.\"\n\n\"It fooled me,\" Mei admitted.\n\nMrs O'Brien checked the chick gently. \"No injuries,\" she said. \"The best place for this little one is with its parents. They'll be roosting somewhere close by, and they'll feed it tonight.\"\n\nShe asked Dad for a small basket, lined it with dry leaves and tied it firmly into a low fork of the gum tree. Then she lifted the chick into it.\n\n\"Keep your cat inside for a few nights,\" she said, \"and keep an eye out. If the chick is still alone tomorrow, give me a call.\"\n\nThat evening, Ethan and Mei watched from the kitchen window as the sky grew dark. Just as Mum called them for dinner, a large grey shape glided silently down to the basket.\n\n\"Its mum!\" Mei squeaked. \"Or its dad!\"\n\n\"Either way,\" said Ethan, grinning, \"that stick is going to be just fine.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why was the backyard a mess?",
+      "choices": [
+        "The cat had knocked things over.",
+        "Dad had cut down a tree.",
+        "The children had been playing.",
+        "There had been a storm in the night."
+      ],
+      "answer": 3,
+      "explanation": "The first sentence says, \"The storm had howled all night, and in the morning the backyard was a mess.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mei think the bird was a stick at first?",
+      "choices": [
+        "It sat very still, and its streaky grey feathers looked like a branch.",
+        "It was lying in the bucket.",
+        "It was the same size as a ruler.",
+        "It was covered in leaves."
+      ],
+      "answer": 0,
+      "explanation": "The story says the bird sat \"perfectly still\" and \"with its streaky feathers, it looked exactly like a broken branch\"."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you how Ethan moved **slowly and quietly**.",
+      "sentence": "Ethan crept over.",
+      "answer": [
+        1
+      ],
+      "explanation": "Crept means moved slowly and quietly, so you do not frighten something."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Mrs O'Brien says freezing is the frogmouth's \"best **disguise**\". What is a **disguise**?",
+      "choices": [
+        "a kind of nest",
+        "a loud warning call",
+        "a way of looking like something else so you are not noticed",
+        "a type of food"
+      ],
+      "answer": 2,
+      "explanation": "By freezing with its beak up, the frogmouth looks like a dead branch, so other animals do not notice it."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mrs O'Brien put the chick in a basket in the tree instead of taking it away?",
+      "choices": [
+        "She did not have room in her car.",
+        "She thought its parents would come back and feed it.",
+        "The chick was badly hurt.",
+        "The chick did not like the box."
+      ],
+      "answer": 1,
+      "explanation": "She said, \"The best place for this little one is with its parents... they'll feed it tonight.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mrs O'Brien ask the family to keep their cat inside?",
+      "choices": [
+        "so the cat would not get wet",
+        "because the cat was sick",
+        "so the cat would not hurt the chick",
+        "so the cat could watch the chick"
+      ],
+      "answer": 2,
+      "explanation": "The chick was in a low basket in the tree, where a cat could reach it."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mei found a \"stick\" with eyes.",
+        "Dad phoned the wildlife rescue.",
+        "Mrs O'Brien checked the chick for injuries.",
+        "The chick was placed in a basket in the gum tree.",
+        "A large grey bird glided down to the basket."
+      ],
+      "explanation": "Mei found the bird, Dad called for help, Mrs O'Brien checked it and put it in the tree, and in the evening a parent arrived."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does Ethan call the chick \"that stick\" in the last line?",
+      "choices": [
+        "as a joke, because Mei first thought it was a stick",
+        "because he still thinks it is a stick",
+        "because the chick is very thin",
+        "because he forgot its name"
+      ],
+      "answer": 0,
+      "explanation": "Ethan is making a joke that links back to the start, when Mei picked up the \"stick\" that had eyes."
+    }
+  ]
+}

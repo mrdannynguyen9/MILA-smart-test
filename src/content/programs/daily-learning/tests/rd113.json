@@ -1,0 +1,147 @@
+{
+  "id": "rd113",
+  "programId": "daily-learning",
+  "order": 1113,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter About Our New House",
+  "blurb": "Nico writes to his grandmother about each stage of building the family's new house.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter About Our New House",
+      "kind": "Letter",
+      "body": "Dear Lola,\n\nKumusta! I hope you are well and that it isn't raining too much in Manila. Mum says to tell you that we finally have a roof! Let me tell you everything that has happened to our new house since I last wrote.\n\nDo you remember the empty block of land with the long grass and the one big gum tree? It doesn't look like that any more. First, a digger came and scraped the ground until it was flat. Then the builders put down metal bars and long pipes for the water and drains. After that, a huge truck with a spinning drum on the back poured wet concrete over everything. It made a big grey floor called a slab. We had to wait two weeks for it to dry and harden, and I was not allowed to write my name in it. (I really wanted to.)\n\nNext came the frame. It's like the skeleton of the house, made of wooden posts and beams nailed together. Now I can walk through the frame and see exactly where my bedroom will be. It's at the back, next to the gum tree. Dad says it looks like a giant wooden cage, but I think it looks like a drawing of a house.\n\nLast week, a crane lifted big wooden triangles, called roof trusses, onto the top of the frame. Then the roofers put on sheets of grey metal. When it rained on Saturday, we stood underneath and stayed completely dry! It was the best sound ever.\n\nNext, the bricklayers will build the outside walls, and the windows and doors will go in. The builder calls that stage \"lock-up\", because after that the house can be locked. Then the electricians and plumbers will put in all the wires and pipes, and the inside walls will be covered in plasterboard. Last of all come the painting, the kitchen cupboards and the carpet.\n\nThe builder says we should be able to move in before Christmas. Mum has already planned where your bed will go when you come to visit. It will be in the spare room, right next to mine, so we can talk at night.\n\nI have drawn a picture of the house for you. The orange blob in the window is me.\n\nLots of love and hugs from your favourite grandson,\n\nNico"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who is Nico writing to?",
+      "choices": [
+        "the builder",
+        "his grandmother, Lola",
+        "his mum",
+        "his teacher"
+      ],
+      "answer": 1,
+      "explanation": "The letter begins \"Dear Lola\" and ends \"from your favourite grandson\", so Lola is his grandmother. (Lola is the Filipino word for grandma.)"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why is Nico writing this letter?",
+      "choices": [
+        "to tell Lola how the building of the new house is going",
+        "to ask Lola to send money",
+        "to persuade Lola to move to Australia",
+        "to give instructions for building a house"
+      ],
+      "answer": 0,
+      "explanation": "Nico writes, \"Let me tell you everything that has happened to our new house since I last wrote.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a **slab**?",
+      "choices": [
+        "a wooden roof triangle",
+        "a pile of bricks",
+        "a kind of digger",
+        "a big, flat concrete floor"
+      ],
+      "answer": 3,
+      "explanation": "The wet concrete made \"a big grey floor called a slab\"."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these building stages in order.",
+      "items": [
+        "A digger made the ground flat.",
+        "Concrete was poured for the slab.",
+        "The wooden frame was built.",
+        "A crane lifted the roof trusses on.",
+        "The bricklayers will build the outside walls."
+      ],
+      "explanation": "Nico describes the house being built in the order it happened, and then what will come next."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Nico writes, \"(I really wanted to.)\" What does this tell you?",
+      "choices": [
+        "He wanted to drive the concrete truck.",
+        "He wanted to wait longer for the slab to dry.",
+        "He wished he could have written his name in the wet concrete.",
+        "He wanted to help pour the concrete."
+      ],
+      "answer": 2,
+      "explanation": "He was \"not allowed to write my name in it\", and he adds that he really wanted to. It is a funny, honest comment."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Nico says the frame is \"like the skeleton of the house\". What does he mean?",
+      "choices": [
+        "It is spooky and scary.",
+        "It is the strong inside shape that holds the house up.",
+        "It is made of bones.",
+        "It will be knocked down soon."
+      ],
+      "answer": 1,
+      "explanation": "A skeleton is the frame inside a body that holds it up. The wooden frame does the same job for the house."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why is one stage called \"lock-up\"?",
+      "choices": [
+        "The builders lock their tools away.",
+        "The windows have bars on them.",
+        "The family moves in and locks the door.",
+        "After it, the house can be locked."
+      ],
+      "answer": 3,
+      "explanation": "The builder calls it lock-up \"because after that the house can be locked\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How do you think Nico feels about Lola visiting?",
+      "choices": [
+        "excited, because he wants her close by",
+        "worried, because there is no room",
+        "bored, because she visits often",
+        "unsure, because the house is not finished"
+      ],
+      "answer": 0,
+      "explanation": "Nico is pleased that Lola's bed will be \"right next to mine, so we can talk at night\"."
+    }
+  ]
+}

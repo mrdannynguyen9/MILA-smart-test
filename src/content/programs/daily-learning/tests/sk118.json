@@ -1,0 +1,374 @@
+{
+  "id": "sk118",
+  "programId": "daily-learning",
+  "order": 118,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Change and the Best Buy",
+  "blurb": "Today you'll count up to find change and compare prices to find the best buy.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Change by counting up",
+      "body": "To find **change**, count up from the price to the money you paid.\n\nA cap costs **$6.40** and you pay with **$10**. Count up: 10c to $6.50, 50c to $7, then $3 to $10.\n\n10c + 50c + $3 = **$3.60** change.",
+      "image": "<svg viewBox='0 0 650 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='120' x2='620' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='108' x2='50' y2='132' stroke='#1F2A44' stroke-width='3'/><text x='50' y='156' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6.40</text><line x1='190' y1='108' x2='190' y2='132' stroke='#1F2A44' stroke-width='3'/><text x='190' y='156' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6.50</text><line x1='330' y1='108' x2='330' y2='132' stroke='#1F2A44' stroke-width='3'/><text x='330' y='156' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$7</text><line x1='600' y1='108' x2='600' y2='132' stroke='#1F2A44' stroke-width='3'/><text x='600' y='156' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$10</text><path d='M50 112 Q120 44 190 112' fill='none' stroke='#E8504A' stroke-width='3'/><text x='120' y='70' font-size='17' text-anchor='middle' fill='#E8504A' font-weight='bold'>+10c</text><path d='M190 112 Q260 44 330 112' fill='none' stroke='#E8504A' stroke-width='3'/><text x='260' y='70' font-size='17' text-anchor='middle' fill='#E8504A' font-weight='bold'>+50c</text><path d='M330 112 Q465 44 600 112' fill='none' stroke='#E8504A' stroke-width='3'/><text x='465' y='70' font-size='17' text-anchor='middle' fill='#E8504A' font-weight='bold'>+$3</text></svg>"
+    },
+    {
+      "title": "The best buy",
+      "body": "The **best buy** gives you the **most for your money**. Work out the price of **one** to compare.\n\n**3 pens for $6** is $2 for each pen. One pen on its own costs **$2.50**. So the pack of 3 is the better buy.",
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>3 pens</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>1 pen</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.50</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.money",
+        "prompt": "Which is the better buy?",
+        "image": "<svg viewBox='0 0 360 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='166' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='93' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>2 muffins</text><text x='93' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text><rect x='192' y='20' width='152' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='210' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='268' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>1 muffin</text><text x='268' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3</text></svg>",
+        "choices": [
+          "1 muffin for $3",
+          "2 muffins for $5",
+          "They are the same",
+          "You can not tell"
+        ],
+        "answer": 1,
+        "explanation": "2 muffins for $5 is $2.50 each. That is less than $3, so **2 for $5** is the better buy."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Lena buys sunscreen for **$8** and hands over a **$10** note. What change should she get back?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.00",
+        "2"
+      ],
+      "explanation": "$8 and $2 more makes $10. Her change is **$2**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which is the cheaper way to buy notebooks?",
+      "choices": [
+        "1 notebook for $3.50",
+        "2 notebooks for $6",
+        "They cost the same",
+        "You can not tell"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>1 notebook</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.50</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>2 notebooks</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$6</text></svg>",
+      "explanation": "2 notebooks for $6 means each notebook is $3. That is less than $3.50."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mum hands over **$5** for a loaf of bread that costs **$4.60**. How much change, in cents?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "40"
+      ],
+      "explanation": "$4.60 + 40c = $5. The change is **40c**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ivan needs **2** drinks. Which costs less?",
+      "choices": [
+        "A 2-pack for $2.80",
+        "2 cans at $1.50 each",
+        "They cost the same",
+        "You can not tell"
+      ],
+      "answer": 0,
+      "explanation": "Two cans at $1.50 cost $3. The 2-pack is only **$2.80**, so it costs less."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Apples are on sale: **3 for $2**. How much do **6** apples cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.00",
+        "4"
+      ],
+      "explanation": "6 apples is two lots of 3. 2 × $2 = **$4**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A shopkeeper gives **$3.50** change. Which uses the **fewest** coins?",
+      "choices": [
+        "$1, $1, $1, 50c",
+        "$2, 50c, 50c, 50c",
+        "$1, $1, 50c, 50c, 50c",
+        "$2, $1, 50c"
+      ],
+      "answer": 3,
+      "explanation": "$2 + $1 + 50c = $3.50, using only **3** coins."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A pack of **4** juice boxes costs **$4**. How much is that for each juice box?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.00",
+        "1"
+      ],
+      "explanation": "$4 shared by 4 boxes: **$1** each."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which sticker deal is the better buy?",
+      "choices": [
+        "5 stickers for $1.50",
+        "They are the same",
+        "10 stickers for $2",
+        "You can not tell"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 416 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='180' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='100' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>5 stickers</text><text x='100' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1.50</text><rect x='206' y='20' width='194' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='224' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='303' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>10 stickers</text><text x='303' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2</text></svg>",
+      "explanation": "10 for $2 is 20c each. 5 for $1.50 is 30c each. **10 for $2** is cheaper for each sticker."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Three bunches of flowers cost **$4.50** each. Grandpa pays with a **$20** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.50",
+        "6.5"
+      ],
+      "explanation": "3 × $4.50 = $13.50. $20 − $13.50 = **$6.50**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Rice costs **$3** for a 1 kg bag or **$5** for a 2 kg bag. Which is the better buy?",
+      "choices": [
+        "The 1 kg bag",
+        "The 2 kg bag",
+        "They are the same",
+        "You can not tell"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 374 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='166' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='93' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Rice 1 kg</text><text x='93' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3</text><rect x='192' y='20' width='166' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='210' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Rice 2 kg</text><text x='275' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text></svg>",
+      "explanation": "Two 1 kg bags would cost $6. The 2 kg bag is only $5, so it is the **better buy**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Pencils are **4 for $1.20**. How much does **one** pencil cost, in cents?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "30"
+      ],
+      "explanation": "$1.20 is 120c. 120 ÷ 4 = **30c**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Zane buys a book for **$12.95**. He pays with a **$20** note. How much change?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "7.05"
+      ],
+      "explanation": "Count up: 5c to $13, then $7 to $20. 5c + $7 = **$7.05**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Kira has a **$10** note. Choose **all** the prices she can pay with it and still get some **change** back.",
+      "choices": [
+        "$9.95",
+        "$10.00",
+        "$7.50",
+        "$10.20",
+        "$4.85"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "She gets change only if the price is **less than $10**: $9.95, $7.50 and $4.85. At $10.00 there is no change, and $10.20 is too much."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Muffins cost **$3** each, but there is a deal: **buy 2, get 1 free**. How much do **3** muffins cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.00",
+        "6"
+      ],
+      "explanation": "Pay for 2 muffins and the 3rd is free. 2 × $3 = **$6**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Noah needs **6** yoghurts. Which deal costs the **least**?",
+      "choices": [
+        "6-pack for $5.40",
+        "$1 each",
+        "3-pack for $3",
+        "2 for $2.20"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 720 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='166' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='93' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>1 yoghurt</text><text x='93' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1</text><rect x='192' y='20' width='180' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='210' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='282' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>2 yoghurts</text><text x='282' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2.20</text><rect x='388' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='406' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='463' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>3-pack</text><text x='463' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3</text><rect x='554' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='572' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='629' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>6-pack</text><text x='629' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5.40</text></svg>",
+      "explanation": "$1 each: $6. Two 3-packs: $6. Three lots of 2 for $2.20: $6.60. The **6-pack for $5.40** costs the least."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mai pays for her shopping with **two $20 notes**. She gets **$3.70** change. How much did her shopping cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "36.30",
+        "36.3"
+      ],
+      "explanation": "Two $20 notes make $40. $40 − $3.70 = **$36.30**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Shop A sells **5 bananas for $3**. Shop B sells **10 bananas for $5.50**. Jo needs 10 bananas. How many cents does she save by buying them at Shop B?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "50"
+      ],
+      "explanation": "At Shop A, 10 bananas cost 2 × $3 = $6. Shop B: $5.50. $6 − $5.50 = **50c**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Raj says, \"A **bigger** pack is **always** cheaper for each one.\" Which deal shows he is wrong?",
+      "choices": [
+        "1 pen for $2, or 4 pens for $6",
+        "1 pen for $2, or 2 pens for $3",
+        "1 pen for $2, or 5 pens for $5",
+        "1 pen for $2, or 4 pens for $10"
+      ],
+      "answer": 3,
+      "explanation": "4 pens for $10 is $2.50 each, which is **more** than $2 for one pen. So the bigger pack is not always cheaper."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Lucy buys **2** movie tickets at **$7.50** each and a drink for **$2.80**. She pays with a **$20** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.20",
+        "2.2"
+      ],
+      "explanation": "2 × $7.50 = $15. $15 + $2.80 = $17.80. $20 − $17.80 = **$2.20**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "A shop must give **$16.70** change. Which way uses the **fewest** notes and coins?",
+      "choices": [
+        "$10, $2, $2, $2, 50c, 20c",
+        "$10, $5, $1, 50c, 20c",
+        "$5, $5, $5, $1, 50c, 20c",
+        "$10, $5, $1, 20c, 20c, 20c, 10c"
+      ],
+      "answer": 1,
+      "explanation": "They all make $16.70, but **$10, $5, $1, 50c, 20c** uses only 5 pieces."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Socks are **3 pairs for $10**. How much do **9** pairs cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "30.00",
+        "30"
+      ],
+      "explanation": "9 pairs is 3 lots of 3 pairs. 3 × $10 = **$30**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Sophie needs **1 litre** of milk. Which is the better buy?",
+      "choices": [
+        "One 1 L bottle for $3.20",
+        "Two 500 mL bottles at $1.80 each",
+        "They cost the same",
+        "You can not tell"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 388 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='194' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='107' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Milk 500 mL</text><text x='107' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1.80</text><rect x='220' y='20' width='152' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='238' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='296' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Milk 1 L</text><text x='296' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$3.20</text></svg>",
+      "explanation": "2 × 500 mL = 1 L, and 2 × $1.80 = $3.60. The **1 L bottle for $3.20** is cheaper."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Dad has **$50**. He buys **4** bags of mulch at **$9** each. How much money does he have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "14.00",
+        "14"
+      ],
+      "explanation": "4 × $9: double $9 is $18, and double again is $36. $50 − $36 = **$14.00**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ella has **$5**. Packs of gum cost **85c** each. She buys as many packs as she can. What happens?",
+      "choices": [
+        "6 packs, with no change",
+        "5 packs, with 85c change",
+        "5 packs, with 75c change",
+        "4 packs, with $1.60 change"
+      ],
+      "answer": 2,
+      "explanation": "Split 85c into 80c and 5c. 5 × 80c = $4.00 and 5 × 5c = 25c, so 5 packs cost $4.25. 6 packs would be $5.10 (too much). $5 − $4.25 = **75c** change."
+    }
+  ]
+}

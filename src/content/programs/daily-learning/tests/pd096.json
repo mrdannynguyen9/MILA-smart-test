@@ -1,0 +1,49 @@
+{
+  "id": "pd096",
+  "programId": "daily-learning",
+  "order": 2096,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Split and Times",
+  "blurb": "Multiply 2-digit numbers by splitting.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ari builds **4 towers** with **23 bricks** in each. Bea builds **3 towers** with **31 bricks** in each. Who used **more** bricks, and how many more?",
+      "choices": [
+        "Ari, 1 more brick",
+        "They used the same number",
+        "Bea, 3 more bricks",
+        "Bea, 1 more brick"
+      ],
+      "answer": 3,
+      "hint": "Split 23 into 20 and 3, and 31 into 30 and 1.",
+      "explanation": "1. Ari: 4 × 23 = 4 × 20 + 4 × 3 = 80 + 12 = **92** bricks.\n2. Bea: 3 × 31 = 3 × 30 + 3 × 1 = 90 + 3 = **93** bricks.\n3. **Bea** used **1** more brick."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Yo-yos cost **$14** each and kites cost **$23** each. Sam buys **5 toys** (some yo-yos and some kites) and spends exactly **$88**. What did he buy?",
+      "choices": [
+        "3 yo-yos and 2 kites",
+        "2 yo-yos and 3 kites",
+        "4 yo-yos and 1 kite",
+        "1 yo-yo and 4 kites"
+      ],
+      "answer": 0,
+      "hint": "Pick one choice, work out its cost, then decide if you need more kites or fewer.",
+      "explanation": "1. 2 yo-yos and 3 kites: 2 × 14 + 3 × 23 = 28 + 69 = **$97**. Too much, so try fewer kites.\n2. 3 yo-yos and 2 kites: 3 × 14 + 2 × 23 = 42 + 46 = **$88**. ✓\n3. (4 yo-yos and 1 kite = $79, 1 yo-yo and 4 kites = $106.) Sam bought **3 yo-yos and 2 kites**."
+    }
+  ]
+}

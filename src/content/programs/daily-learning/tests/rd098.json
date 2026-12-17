@@ -1,0 +1,147 @@
+{
+  "id": "rd098",
+  "programId": "daily-learning",
+  "order": 1098,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from the Wind Farm",
+  "blurb": "Kasia writes to her uncle about giant turbines, whooshing blades and some very calm sheep.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from the Wind Farm",
+      "kind": "Letter",
+      "body": "Dear Uncle Tomasz,\n\nYou always say I should tell you about interesting things I see, so here is one. Last Thursday our class went on an excursion to a wind farm! It is about an hour's drive from our school, on top of a long, grassy hill.\n\nAs our bus came around the last bend, everybody gasped. There were dozens of giant white wind turbines standing in rows along the hill. Each one had three long blades, turning slowly, like the arms of a giant who was very relaxed.\n\nOur guide, Ms Adeyemi, took us to stand right underneath one. You have to tip your head right back to see the top. She told us each blade is longer than two buses parked end to end! When the blades swept past above us, they made a deep whoosh, whoosh sound.\n\nMs Adeyemi explained how a turbine works. The wind pushes on the blades and makes them turn. The blades are joined to a machine at the top called a generator, which turns that spinning movement into electricity. The electricity travels along power lines to homes, schools and shops, maybe even to your house.\n\nThe turbine can turn its whole head to face the wind, a bit like a weathervane. If the wind gets too strong, the blades are stopped so they do not get damaged. That means a wind farm cannot make electricity on a perfectly still day, or in a wild storm.\n\nThe best part, Ms Adeyemi said, is that the wind will never run out. Wind turbines do not burn anything, so they do not make smoke.\n\nCan you guess what was living right underneath the turbines? Sheep! A farmer owns the land, and his sheep graze around the bottom of the towers. They did not even look up at the blades. I suppose they are used to them.\n\nOn the way home, I drew a picture of the turbines for you. I have put it in the envelope. Can you see the sheep? They are the little white blobs.\n\nI hope your knee is getting better. Please write back and tell me if you have ever seen a wind farm.\n\nLove from your favourite niece,\nKasia"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is the wind farm?",
+      "choices": [
+        "next to Kasia's school",
+        "beside the sea",
+        "on top of a long, grassy hill about an hour from Kasia's school",
+        "in the middle of a city"
+      ],
+      "answer": 2,
+      "explanation": "Kasia writes that it is \"about an hour's drive from our school, on top of a long, grassy hill\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The blades turned slowly, \"like the arms of a giant who was very relaxed\". This comparison helps you picture the blades as",
+      "choices": [
+        "huge and moving calmly.",
+        "small and fast.",
+        "angry and noisy.",
+        "broken and still."
+      ],
+      "answer": 0,
+      "explanation": "A giant's arms are huge, and a relaxed giant moves slowly and calmly, just like the blades."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these steps in the order that a wind turbine makes electricity.",
+      "items": [
+        "The wind pushes on the blades.",
+        "The blades turn.",
+        "The generator turns the spinning into electricity.",
+        "The electricity travels along power lines to homes."
+      ],
+      "explanation": "Ms Adeyemi explained it in this order: wind pushes the blades, they spin, the generator makes electricity, and power lines carry it away."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why can't a wind farm make electricity on a perfectly still day?",
+      "choices": [
+        "The sheep get in the way.",
+        "The blades are stopped to keep them safe.",
+        "The power lines are switched off.",
+        "There is no wind to push the blades."
+      ],
+      "answer": 3,
+      "explanation": "The blades only turn when the wind pushes them. With no wind, they cannot turn."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happens when the wind gets too strong?",
+      "choices": [
+        "The turbines spin faster than ever.",
+        "The blades are stopped so they do not get damaged.",
+        "The sheep are moved away.",
+        "The turbines fall over."
+      ],
+      "answer": 1,
+      "explanation": "Kasia writes, \"If the wind gets too strong, the blades are stopped so they do not get damaged.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I suppose they are used to them.\" What does Kasia think about the sheep?",
+      "choices": [
+        "They are scared of the turbines.",
+        "They have never seen the turbines.",
+        "They have lived near the turbines so long that they do not notice them.",
+        "They like to watch the blades."
+      ],
+      "answer": 2,
+      "explanation": "The sheep \"did not even look up\", so Kasia guesses they are so used to the turbines that they ignore them."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What has Kasia put in the envelope?",
+      "choices": [
+        "a picture she drew of the turbines",
+        "a photo of Ms Adeyemi",
+        "some wool from the sheep",
+        "a model of a blade"
+      ],
+      "answer": 0,
+      "explanation": "She writes, \"I drew a picture of the turbines for you. I have put it in the envelope.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of Kasia's letter?",
+      "choices": [
+        "to persuade her uncle to buy a wind turbine",
+        "to give instructions for drawing sheep",
+        "to complain about the bus trip",
+        "to tell her uncle about her excursion to a wind farm"
+      ],
+      "answer": 3,
+      "explanation": "Kasia describes what she saw and learnt on the excursion so she can share it with her uncle."
+    }
+  ]
+}

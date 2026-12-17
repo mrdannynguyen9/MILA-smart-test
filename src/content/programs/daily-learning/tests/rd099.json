@@ -1,0 +1,150 @@
+{
+  "id": "rd099",
+  "programId": "daily-learning",
+  "order": 1099,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Sharks Need Friends, Not Fear",
+  "blurb": "Are sharks really the monsters of the movies? This writer says they need our help.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Sharks Need Friends, Not Fear",
+      "kind": "Persuasive text",
+      "body": "Dun-dun. Dun-dun. Dun-dun-dun-dun! When most people think about sharks, they think of scary music, sharp teeth and frightening films. But sharks are not the monsters that movies make them out to be. I believe sharks deserve our respect and protection, not our fear.\n\nFirst, most sharks are no danger to people at all. There are more than 500 kinds of shark, and only a few of them have ever hurt a person. Many sharks are small and shy. The dwarf lanternshark is so tiny that it could fit in your hand. The biggest fish in the world, the whale shark, eats mostly tiny floating animals called plankton. It is as gentle as a giant can be.\n\nSecond, sharks are survivors. They have been swimming in the oceans since long before the dinosaurs. They have lived through changes that wiped out many other animals. It would be terrible if, after all that time, people were the reason they disappeared.\n\nThird, the ocean needs sharks. Many sharks are hunters at the top of the food chain. They often catch fish that are old, weak or sick, which helps keep the rest of the fish healthy. When sharks disappear from a place, the whole balance of life in the sea can change.\n\nSadly, sharks are in trouble. Every year, huge numbers of sharks are caught by people, far more than the number of people hurt by sharks. Some kinds, such as the grey nurse shark found off Australia's east coast, have become very rare and are now protected by law. The grey nurse shark looks fierce, with its pointy, ragged teeth, but it is actually calm and slow.\n\nSome people say we should be afraid of sharks because they can be dangerous. It is true that we should be careful. We should swim between the flags at patrolled beaches and listen to lifesavers. But being careful is not the same as being cruel.\n\nThere are many ways you can help. Learn about sharks and share the true facts with your friends. Never leave fishing line or rubbish on the beach. Support marine parks, where sea creatures are protected.\n\nSharks have survived for millions of years. With our help, they can survive for millions more."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want readers to believe?",
+      "choices": [
+        "Sharks are monsters.",
+        "People should never swim in the sea.",
+        "Sharks should be kept in aquariums.",
+        "Sharks deserve respect and protection, not fear."
+      ],
+      "answer": 3,
+      "explanation": "The first paragraph says, \"I believe sharks deserve our respect and protection, not our fear.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer begin with \"Dun-dun. Dun-dun\"?",
+      "choices": [
+        "to show the sound a shark makes",
+        "to remind readers of scary shark music from films and grab their attention",
+        "to teach readers a song",
+        "to describe waves on a beach"
+      ],
+      "answer": 1,
+      "explanation": "Most people know this scary music from shark films. The writer uses it to catch readers' attention before showing that sharks are not monsters."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the whale shark eat?",
+      "choices": [
+        "tiny floating animals called plankton",
+        "other sharks",
+        "seals and penguins",
+        "people"
+      ],
+      "answer": 0,
+      "explanation": "The text says the whale shark \"eats mostly tiny floating animals called plankton\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Sharks are **survivors**.\" What does **survivors** mean here?",
+      "choices": [
+        "animals that live in rivers",
+        "people who rescue swimmers",
+        "living things that have kept on living through hard times",
+        "animals that are easy to catch"
+      ],
+      "answer": 2,
+      "explanation": "The writer explains that sharks have lived since before the dinosaurs and \"lived through changes that wiped out many other animals\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How do sharks help keep the rest of the fish healthy?",
+      "choices": [
+        "They clean the water with their fins.",
+        "They chase fish into marine parks.",
+        "They share their food with other fish.",
+        "They often catch fish that are old, weak or sick."
+      ],
+      "answer": 3,
+      "explanation": "The third reason says sharks \"often catch fish that are old, weak or sick, which helps keep the rest of the fish healthy\"."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that describes the grey nurse shark's teeth as **rough and uneven**.",
+      "sentence": "The grey nurse shark looks fierce, with its pointy, ragged teeth, but it is actually calm and slow.",
+      "answer": [
+        9
+      ],
+      "explanation": "Ragged means rough and uneven, with sharp, jagged edges."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the paragraph that begins \"Some people say\" do?",
+      "choices": [
+        "It tells readers to stay out of the water.",
+        "It agrees we should be careful, but argues that being careful is not the same as being cruel.",
+        "It lists all the kinds of shark.",
+        "It gives the writer's first reason."
+      ],
+      "answer": 1,
+      "explanation": "The writer admits sharks can be dangerous and suggests safe swimming, then argues that this is no reason to harm them."
+    },
+    {
+      "id": "q8",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which ways to help sharks does the writer suggest? Choose **three**.",
+      "choices": [
+        "Share true facts about sharks.",
+        "Never leave fishing line or rubbish on the beach.",
+        "Feed sharks from a boat.",
+        "Support marine parks.",
+        "Keep a shark as a pet."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The second-last paragraph says to share the true facts, never leave fishing line or rubbish on the beach, and support marine parks."
+    }
+  ]
+}

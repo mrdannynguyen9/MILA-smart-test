@@ -1,0 +1,377 @@
+{
+  "id": "sk082",
+  "programId": "daily-learning",
+  "order": 82,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06"
+  ],
+  "title": "Estimate Before You Work It Out",
+  "blurb": "Today you will estimate sums and differences before working them out.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Estimate first",
+      "body": "Before you work out **386 + 412**, make a quick **estimate**.\n\nRound each number to the nearest 100: 386 → **400** and 412 → **400**.\n\n400 + 400 = **800**, so the answer is **about 800**. (It is really 798.)",
+      "image": "<svg viewBox='0 0 560 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='140' rx='12' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='120' y='55' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>386</text><text x='220' y='55' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><text x='320' y='55' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>412</text><line x1='120' y1='66' x2='120' y2='96' stroke='#3DB36B' stroke-width='3'/><polygon points='120.0,104.0 126.0,94.0 114.0,94.0' fill='#3DB36B'/><line x1='320' y1='66' x2='320' y2='96' stroke='#3DB36B' stroke-width='3'/><polygon points='320.0,104.0 326.0,94.0 314.0,94.0' fill='#3DB36B'/><text x='120' y='136' font-size='34' text-anchor='middle' fill='#3DB36B' font-weight='bold'>400</text><text x='220' y='136' font-size='34' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+</text><text x='320' y='136' font-size='34' text-anchor='middle' fill='#3DB36B' font-weight='bold'>400</text><text x='440' y='136' font-size='30' text-anchor='middle' fill='#3DB36B' font-weight='bold'>= 800</text><text x='220' y='92' font-size='15' text-anchor='middle' fill='#8A94A6'>round to 100s</text></svg>"
+    },
+    {
+      "title": "Catch a mistake",
+      "body": "Ben says **527 + 286 = 1513**.\n\nEstimate: 500 + 300 = **800**.\n\n1513 is much bigger than 800, so Ben has made a **mistake**. (The real answer is 813.)",
+      "image": "<svg viewBox='0 0 520 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='12' width='480' height='56' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='260' y='50' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>527 + 286 = 1513 ?</text><rect x='20' y='122' width='480' height='56' rx='10' fill='#FBE3E1' stroke='#E8504A' stroke-width='2.5'/><text x='260' y='160' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>about 500 + 300 = 800</text><line x1='260' y1='72' x2='260' y2='110' stroke='#E8504A' stroke-width='4'/><polygon points='260.0,118.0 267.2,106.0 252.8,106.0' fill='#E8504A'/><text x='276' y='100' font-size='18' text-anchor='start' fill='#E8504A' font-weight='bold'>check</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.estimate",
+        "prompt": "What is the best estimate for **492 + 307**?",
+        "choices": [
+          "700",
+          "800",
+          "900",
+          "80"
+        ],
+        "answer": 1,
+        "explanation": "492 is about 500 and 307 is about 300. 500 + 300 = **800**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "What is the best estimate for **208 + 691**?",
+      "choices": [
+        "800",
+        "900",
+        "1000",
+        "90"
+      ],
+      "answer": 1,
+      "explanation": "208 is about 200 and 691 is about 700. 200 + 700 = **900**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest 100, then add: **398 + 205**. What do you get?",
+      "inputMode": "numeric",
+      "answer": [
+        "600"
+      ],
+      "explanation": "398 → 400 and 205 → 200. 400 + 200 = **600**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **612 − 289** by rounding each number to the nearest 100.",
+      "choices": [
+        "400",
+        "200",
+        "900",
+        "300"
+      ],
+      "answer": 3,
+      "explanation": "612 → 600 and 289 → 300. 600 − 300 = **300**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest 10 to estimate **47 + 82**.",
+      "choices": [
+        "130",
+        "120",
+        "140",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "47 → 50 and 82 → 80. 50 + 80 = **130**. (It is really 129.)"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which is a sensible estimate for **395 + 402**?",
+      "choices": [
+        "about 700",
+        "about 80",
+        "about 800",
+        "about 8000"
+      ],
+      "answer": 2,
+      "explanation": "395 is about 400 and 402 is about 400. 400 + 400 = **800**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest 10, then take away: **91 − 38**. What do you get?",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "91 → 90 and 38 → 40. 90 − 40 = **50**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Ahmed estimated **513 + 276** by rounding each number to the nearest 100. What was his estimate?",
+      "inputMode": "numeric",
+      "answer": [
+        "800"
+      ],
+      "explanation": "513 → 500 and 276 → 300. 500 + 300 = **800**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Without working it out, which is true about **299 + 302**?",
+      "choices": [
+        "It is a bit less than 500",
+        "It is about 400",
+        "It is a bit more than 600",
+        "It is about 6000"
+      ],
+      "answer": 2,
+      "explanation": "299 is just under 300 and 302 is just over 300, so the answer is close to **600** (it is 601)."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Estimate first, then pick the right answer: **487 + 316** = ?",
+      "choices": [
+        "803",
+        "703",
+        "603",
+        "8013"
+      ],
+      "answer": 0,
+      "explanation": "Estimate: 500 + 300 = 800. Only **803** is close to 800."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Estimate first, then pick the right answer: **724 − 395** = ?",
+      "choices": [
+        "429",
+        "229",
+        "1119",
+        "329"
+      ],
+      "answer": 3,
+      "explanation": "Estimate: 700 − 400 = 300. Only **329** is close to 300."
+    },
+    {
+      "id": "q11",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the sums with an answer **more than 1000**. Estimate first!",
+      "choices": [
+        "612 + 497",
+        "488 + 391",
+        "705 + 344",
+        "250 + 699",
+        "530 + 530"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "612 + 497 ≈ 600 + 500 = 1100, 705 + 344 ≈ 700 + 300 = 1000 (really 1049) and 530 + 530 = 1060. The others are less than 1000."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Mila wrote **382 + 219 = 501**. Use an estimate. Is she right?",
+      "choices": [
+        "Yes, it looks about right",
+        "No. 400 + 200 = 600, so 501 is too small",
+        "No, it should be about 200",
+        "No, it should be about 1000"
+      ],
+      "answer": 1,
+      "explanation": "An estimate is 400 + 200 = 600. 501 is too far away, so it must be wrong. (It is 601.)"
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "The canteen sold **189** pies on Thursday and **212** pies on Friday. About how many pies is that altogether?",
+      "choices": [
+        "about 300",
+        "about 400",
+        "about 500",
+        "about 40"
+      ],
+      "answer": 1,
+      "explanation": "189 is about 200 and 212 is about 200. 200 + 200 = **about 400**. (It is 401.)"
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Jarrah’s school has **598** students. Sadia’s school has **304** students. About how many **more** students does Jarrah’s school have?",
+      "choices": [
+        "about 200",
+        "about 900",
+        "about 400",
+        "about 300"
+      ],
+      "answer": 3,
+      "explanation": "598 is about 600 and 304 is about 300. 600 − 300 = **about 300**. (It is 294.)"
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which subtraction has an answer close to **200**?",
+      "choices": [
+        "503 − 296",
+        "503 − 196",
+        "703 − 296",
+        "403 − 396"
+      ],
+      "answer": 0,
+      "explanation": "503 − 296 is about 500 − 300 = **200**. The others are about 300, 400 and almost 0."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest 10 to estimate **68 + 23 + 41**.",
+      "choices": [
+        "120",
+        "140",
+        "130",
+        "110"
+      ],
+      "answer": 2,
+      "explanation": "68 → 70, 23 → 20, 41 → 40. 70 + 20 + 40 = **130**. (It is really 132.)"
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A family drives **312 km** on Saturday and **279 km** on Sunday. About how far is that altogether?",
+      "choices": [
+        "about 500 km",
+        "about 700 km",
+        "about 600 km",
+        "about 60 km"
+      ],
+      "answer": 2,
+      "explanation": "312 is about 300 and 279 is about 300. 300 + 300 = **about 600 km**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Tom says **806 − 397 = 509**. Estimate to check. Which is true?",
+      "choices": [
+        "It should be about 400, so 509 is wrong",
+        "It should be about 500, so 509 is right",
+        "It should be about 1200, so 509 is wrong",
+        "It should be about 300, so 509 is right"
+      ],
+      "answer": 0,
+      "explanation": "806 is about 800 and 397 is about 400. 800 − 400 = 400, so 509 is too big. (It is 409.)"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which sum is **closest** to **1000**?",
+      "choices": [
+        "389 + 497",
+        "612 + 497",
+        "698 + 412",
+        "489 + 497"
+      ],
+      "answer": 3,
+      "explanation": "489 + 497 is about 500 + 500 = 1000 (really 986). The others are about 900, 1100 and 1100."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Kiri has **$50**. She wants a hat for **$19.80**, a book for **$14.95** and a bottle for **$9.90**. Round each price to the nearest dollar. Does she have enough?",
+      "choices": [
+        "No, it is about $55",
+        "Yes, it is about $45",
+        "Yes, it is about $35",
+        "No, it is about $60"
+      ],
+      "answer": 1,
+      "explanation": "$19.80 → $20, $14.95 → $15, $9.90 → $10. $20 + $15 + $10 = **about $45**, which is less than $50."
+    },
+    {
+      "id": "q21",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Use estimates. Choose **all** the number sentences that **can’t** be right.",
+      "choices": [
+        "304 + 295 = 599",
+        "512 + 389 = 1201",
+        "703 − 498 = 205",
+        "615 − 207 = 208",
+        "199 + 199 = 3908"
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "512 + 389 is about 500 + 400 = 900, not 1201. 615 − 207 is about 600 − 200 = 400, not 208. 199 + 199 is about 400, not 3908."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Rounding to the nearest 100, **449 + 449** is about 400 + 400 = **800**. But the real answer is **898**. Why is the estimate so far off?",
+      "choices": [
+        "You should never round numbers",
+        "Both numbers were rounded down by almost 50",
+        "449 should round to 500",
+        "The real answer must be wrong"
+      ],
+      "answer": 1,
+      "explanation": "449 rounds down to 400, which is 49 less. Both numbers lost 49, so the estimate is almost **100** too small."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Estimate **146 + 147** by rounding each number to the nearest **10**. What do you get?",
+      "inputMode": "numeric",
+      "answer": [
+        "300"
+      ],
+      "explanation": "146 → 150 and 147 → 150. 150 + 150 = **300**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Rounding to the nearest **100**, **146 + 147** is about 100 + 100 = 200. Rounding to the nearest **10**, it is about 300. The real answer is **293**. Which estimate was closer?",
+      "choices": [
+        "rounding to the nearest 100",
+        "they were both exactly right",
+        "they were equally close",
+        "rounding to the nearest 10"
+      ],
+      "answer": 3,
+      "explanation": "300 is only 7 away from 293, but 200 is 93 away. Rounding to the nearest 10 gave the **closer** estimate."
+    }
+  ]
+}

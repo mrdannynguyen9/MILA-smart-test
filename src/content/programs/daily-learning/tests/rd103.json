@@ -1,0 +1,147 @@
+{
+  "id": "rd103",
+  "programId": "daily-learning",
+  "order": 1103,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Eid Diary",
+  "blurb": "A diary of the end of Ramadan and three happy days of Eid.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Eid Diary",
+      "kind": "Diary",
+      "body": "**Tuesday**\n\nTonight might be the last night of Ramadan! For a whole month, Mum, Dad and my big sister Yasmin have been fasting, which means they don't eat or drink anything from dawn until sunset. Kids my age don't have to fast, but I tried it on Saturday until lunchtime. My tummy rumbled so loudly in the car that Yasmin laughed at me.\n\nAfter sunset, Dad went outside to look for the thin new moon. If people see it, Eid starts tomorrow. We waited and waited by the window. Then Dad's phone pinged with a message from Uncle Bilal. The moon had been seen! Eid Mubarak!\n\n**Wednesday: Eid!**\n\nI woke up before my alarm. We all put on our new clothes. Mine is a green shirt with gold buttons, and Yasmin's scarf is the colour of the sky. Dad says that wearing new clothes on Eid is like getting a fresh start.\n\nWe went to the big prayer in the park near the mosque. There were hundreds of people standing in long, straight rows, and the grass was covered in prayer mats of every colour. Afterwards, everyone hugged and said \"Eid Mubarak\", which means \"Blessed Eid\". A man I didn't even know gave me a lollipop.\n\nThen we drove to Nana's house. Her kitchen smelled of cardamom and fried dough. She had made a mountain of ma'amoul, which are little biscuits stuffed with dates. I ate four. Okay, five.\n\nThe best part was the Eidi! Eidi is money or gifts that grown-ups give to children on Eid. I got twenty dollars from Nana and ten from Uncle Bilal. I'm saving it for a new soccer ball.\n\n**Thursday**\n\nToday was quieter, but we still visited my cousins in Dandenong. Mum packed a box of ma'amoul to share, and we took a bag of groceries to the food bank on the way. Mum says Eid isn't only about presents. It's also about sharing and remembering people who don't have enough.\n\nI gave the food bank lady five dollars of my Eidi. It felt good, even better than the biscuits. Almost."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"They have been **fasting**.\" What does fasting mean in this diary?",
+      "choices": [
+        "running very fast in a race",
+        "not eating or drinking from dawn until sunset",
+        "cooking special food",
+        "praying in the park"
+      ],
+      "answer": 1,
+      "explanation": "The writer explains that fasting \"means they don't eat or drink anything from dawn until sunset\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did the family find out that Eid would start the next day?",
+      "choices": [
+        "Uncle Bilal sent a message saying the moon had been seen.",
+        "They read it in the newspaper.",
+        "Nana phoned them.",
+        "The writer saw the moon from the window."
+      ],
+      "answer": 0,
+      "explanation": "Dad's phone \"pinged with a message from Uncle Bilal. The moon had been seen!\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I woke up before my alarm.\" Why did the writer wake up early?",
+      "choices": [
+        "because the house was noisy",
+        "because they were hungry from fasting",
+        "because Yasmin woke them up",
+        "because they were excited about Eid"
+      ],
+      "answer": 3,
+      "explanation": "This happened on the morning of Eid. The writer was so excited that they woke up early."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Dad looked for the new moon.",
+        "The family put on their new clothes.",
+        "The family went to the prayer in the park.",
+        "The writer ate Nana's ma'amoul.",
+        "The family took groceries to the food bank."
+      ],
+      "explanation": "The diary is in time order: Tuesday night (the moon), Wednesday (clothes, prayer, Nana's house) and Thursday (food bank)."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What are ma'amoul?",
+      "choices": [
+        "new clothes for Eid",
+        "money given to children",
+        "little biscuits stuffed with dates",
+        "colourful prayer mats"
+      ],
+      "answer": 2,
+      "explanation": "Nana \"had made a mountain of ma'amoul, which are little biscuits stuffed with dates\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I ate four. Okay, five.\" Why does the writer add \"Okay, five\"?",
+      "choices": [
+        "to be honest about eating more than they first said",
+        "because Nana counted the biscuits",
+        "to show they did not like the biscuits",
+        "because they gave one to Yasmin"
+      ],
+      "answer": 0,
+      "explanation": "The writer first says four and then owns up that it was really five. It is a funny, honest moment."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What did Mum want the children to learn on Thursday?",
+      "choices": [
+        "Eid is only about getting presents.",
+        "Eid is also about sharing with people who need help.",
+        "It is important to save money for toys.",
+        "Biscuits should not be shared."
+      ],
+      "answer": 1,
+      "explanation": "Mum says Eid \"isn't only about presents\". It is \"also about sharing and remembering people who don't have enough\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "How can you tell this text is a diary?",
+      "choices": [
+        "It has a list of steps to follow.",
+        "It tries to make the reader agree with an opinion.",
+        "It is written by one person about their own days, under the names of days.",
+        "It is written in rhyming lines."
+      ],
+      "answer": 2,
+      "explanation": "A diary records the writer's own experiences. This one uses \"I\" and has headings for Tuesday, Wednesday and Thursday."
+    }
+  ]
+}

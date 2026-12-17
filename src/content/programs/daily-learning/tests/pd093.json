@@ -1,0 +1,47 @@
+{
+  "id": "pd093",
+  "programId": "daily-learning",
+  "order": 2093,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Share It Out",
+  "blurb": "Use times facts to divide.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ms Ali has **60 pencils** in boxes of **10**. She shares the boxes equally among **3 tables**. At each table, **4 children** share their pencils equally. How many pencils does each child get?",
+      "inputMode": "numeric",
+      "suffix": "pencils",
+      "answer": [
+        "5"
+      ],
+      "hint": "How many pencils does each table get first?",
+      "explanation": "1. 60 ÷ 3 = **20** pencils for each table (2 boxes).\n2. 20 ÷ 4 = **5**, because 4 × 5 = 20.\n3. Each child gets **5** pencils."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "At the fair, the **slide** costs **3 tickets**, the **dodgems** cost **4 tickets** and the **Ferris wheel** costs **5 tickets**. Lily has **40 tickets**. She rides the Ferris wheel **4 times**. Then she spends **all** the rest on **one other ride**, again and again, with none left over. What does she do?",
+      "choices": [
+        "Rides the slide 7 times",
+        "Rides the dodgems 5 times",
+        "Rides the dodgems 4 times",
+        "Rides the slide 6 times"
+      ],
+      "answer": 1,
+      "hint": "How many tickets are left after the Ferris wheel rides?",
+      "explanation": "1. Ferris wheel: 4 × 5 = **20** tickets. 40 − 20 = **20** tickets left.\n2. Slide: 20 ÷ 3 doesn't work (6 × 3 = 18 and 7 × 3 = 21), so some tickets would be left over.\n3. Dodgems: 20 ÷ 4 = **5**. She rides the **dodgems 5 times**."
+    }
+  ]
+}

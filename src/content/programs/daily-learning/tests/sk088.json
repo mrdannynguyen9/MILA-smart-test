@@ -1,0 +1,351 @@
+{
+  "id": "sk088",
+  "programId": "daily-learning",
+  "order": 88,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Two-Step Word Problems",
+  "blurb": "Today you will solve word problems that need two steps of adding and taking away.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Two steps",
+      "body": "A library had **245** books on the shelf. **68** were borrowed, then **39** came back. How many are on the shelf now?\n\n**Step 1:** 245 − 68 = **177**\n\n**Step 2:** 177 + 39 = **216**\n\nUse the answer from step 1 in step 2.",
+      "image": "<svg viewBox='0 0 560 152' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='58' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='30' y='47' font-size='20' text-anchor='start' fill='#3DB36B' font-weight='bold'>Step 1</text><text x='330' y='48' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>245 − 68 = 177</text><rect x='10' y='84' width='540' height='58' rx='10' fill='#FDF0DC' stroke='#F0A030' stroke-width='2.5'/><text x='30' y='121' font-size='20' text-anchor='start' fill='#F0A030' font-weight='bold'>Step 2</text><text x='330' y='122' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>177 + 39 = 216</text></svg>"
+    },
+    {
+      "title": "Draw a bar",
+      "body": "Mia has **134** cards. Sam has **48 more** than Mia. How many cards do they have **altogether**?\n\n**Step 1:** Sam has 134 + 48 = **182**.\n\n**Step 2:** Together: 134 + 182 = **316**.\n\nA bar picture helps you see both steps.",
+      "image": "<svg viewBox='0 0 530 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='50' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Mia</text><rect x='85' y='22' width='309.231' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='239.615' y='51' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>134</text><text x='70' y='120' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Sam</text><rect x='85' y='92' width='309.231' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='239.615' y='121' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>134</text><rect x='394.231' y='92' width='110.769' height='44' rx='0' fill='#FDF0DC' stroke='#F0A030' stroke-width='2'/><text x='449.615' y='121' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>48</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.word-problems",
+        "prompt": "Ali has **25** shells. Lee has **10 more** than Ali. How many shells do they have **altogether**?",
+        "inputMode": "numeric",
+        "answer": [
+          "60"
+        ],
+        "explanation": "Lee has 25 + 10 = 35. Together: 25 + 35 = **60** shells."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A shop had **120** ice blocks. It sold **45** on Saturday and **30** on Sunday. How many ice blocks are left?",
+      "inputMode": "numeric",
+      "suffix": "ice blocks",
+      "answer": [
+        "45"
+      ],
+      "explanation": "120 − 45 = 75. Then 75 − 30 = **45** ice blocks."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "There were **56** kids in the pool. **18** got out, then **24** jumped in. How many kids are in the pool now?",
+      "inputMode": "numeric",
+      "suffix": "kids",
+      "answer": [
+        "62"
+      ],
+      "explanation": "56 − 18 = 38. Then 38 + 24 = **62** kids."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ari has **75** marbles. He gives **20** to his sister, then buys **15** more. Which two steps find how many he has now?",
+      "choices": [
+        "75 + 20, then take away 15",
+        "75 − 20, then add 15",
+        "75 − 20, then take away 15",
+        "20 + 15, then add 75"
+      ],
+      "answer": 1,
+      "explanation": "Giving away means take away: 75 − 20 = 55. Buying more means add: 55 + 15 = 70."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Nadia read **34** pages on Monday, **28** on Tuesday and **40** on Wednesday. How many pages did she read?",
+      "choices": [
+        "92",
+        "112",
+        "62",
+        "102"
+      ],
+      "answer": 3,
+      "explanation": "34 + 28 = 62. Then 62 + 40 = **102** pages."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bus had **42** people on it. At the first stop **15** got off. At the next stop **9** more got off. How many people are still on the bus?",
+      "inputMode": "numeric",
+      "suffix": "people",
+      "answer": [
+        "18"
+      ],
+      "explanation": "42 − 15 = 27. Then 27 − 9 = **18** people."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Kai has **38** shells. Zoe has **14 more** than Kai. How many shells do they have **altogether**?",
+      "inputMode": "numeric",
+      "suffix": "shells",
+      "answer": [
+        "90"
+      ],
+      "image": "<svg viewBox='0 0 530 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='50' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Kai</text><rect x='85' y='22' width='306.923' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='238.462' y='51' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>38</text><text x='70' y='120' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Zoe</text><rect x='85' y='92' width='306.923' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='238.462' y='121' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>38</text><rect x='391.923' y='92' width='113.077' height='44' rx='0' fill='#FDF0DC' stroke='#F0A030' stroke-width='2'/><text x='448.462' y='121' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>14</text></svg>",
+      "explanation": "Zoe has 38 + 14 = 52. Together: 38 + 52 = **90** shells."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A baker made **150** muffins. **64** were blueberry and **48** were chocolate. The rest were banana. How many were banana?",
+      "inputMode": "numeric",
+      "suffix": "muffins",
+      "answer": [
+        "38"
+      ],
+      "explanation": "64 + 48 = 112. Then 150 − 112 = **38** banana muffins."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which of these is a **two-step** problem?",
+      "choices": [
+        "Tom had 50 cards. He gave away 12, then lost 15. How many are left?",
+        "Tom had 50 cards. He gave away 12. How many are left?",
+        "Tom has 50 cards and Ali has 30. How many altogether?",
+        "Tom had some cards and got 12 more. Now he has 50. How many did he start with?"
+      ],
+      "answer": 0,
+      "explanation": "Giving away 12 and then losing 15 means you must take away **twice**: two steps."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Year 3 collected **236** cans. Year 4 collected **85 more** than Year 3. How many cans did the two years collect altogether?",
+      "inputMode": "numeric",
+      "suffix": "cans",
+      "answer": [
+        "557"
+      ],
+      "image": "<svg viewBox='0 0 530 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='50' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Year 3</text><rect x='85' y='22' width='308.785' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='239.393' y='51' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>236</text><text x='70' y='120' font-size='20' text-anchor='end' fill='#1F2A44' font-weight='bold'>Year 4</text><rect x='85' y='92' width='308.785' height='44' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='239.393' y='121' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>236</text><rect x='393.785' y='92' width='111.215' height='44' rx='0' fill='#FDF0DC' stroke='#F0A030' stroke-width='2'/><text x='449.393' y='121' font-size='20' text-anchor='middle' fill='#F0A030' font-weight='bold'>85</text></svg>",
+      "explanation": "Year 4: 236 + 85 = 321. Together: 236 + 321 = **557** cans."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Grace had **$60**. She spent **$24** on a book and **$19** on a game. How much money does she have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "17"
+      ],
+      "explanation": "$60 − $24 = $36. Then $36 − $19 = **$17**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A farmer had **312** sheep. In spring **45** lambs were born. Then she sold **120** sheep. How many sheep does she have now?",
+      "choices": [
+        "477",
+        "147",
+        "237",
+        "227"
+      ],
+      "answer": 2,
+      "explanation": "312 + 45 = 357. Then 357 − 120 = **237** sheep."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A water tank held **500 L**. On Monday **125 L** was used and on Tuesday **180 L** was used. How much water is left?",
+      "inputMode": "numeric",
+      "suffix": "L",
+      "answer": [
+        "195"
+      ],
+      "explanation": "125 + 180 = 305 L used. 500 − 305 = **195 L**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Raj had **90** stickers. He gave **25** to Ben and **30** to Lucy. Choose **all** the ways to find how many he has left.",
+      "choices": [
+        "90 − 25 − 30",
+        "Work out 25 + 30 = 55, then 90 − 55",
+        "90 − 25 + 30",
+        "25 + 30 − 90"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "You can take away 25 then 30, or add what he gave away (55) and take that from 90. Both give **35**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "The Hawks scored **87** points. The Swans scored **15 fewer** points than the Hawks. How many points did the two teams score **altogether**?",
+      "inputMode": "numeric",
+      "suffix": "points",
+      "answer": [
+        "159"
+      ],
+      "explanation": "Swans: 87 − 15 = 72. Together: 87 + 72 = **159** points."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A roll had **250** stickers. Eli used **85** stickers, then another **90**. How many stickers are left on the roll?",
+      "choices": [
+        "165",
+        "85",
+        "75",
+        "95"
+      ],
+      "answer": 2,
+      "explanation": "250 − 85 = 165. Then 165 − 90 = **75** stickers."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Lily had **85** beads. She used **30**, then bought **20** more. She wrote **85 − 30 − 20 = 35**. What is wrong?",
+      "choices": [
+        "She should add the 20 she bought: 85 − 30 + 20 = 75",
+        "She should add the 30: 85 + 30 − 20 = 95",
+        "Nothing, 35 is right",
+        "She should take away 50 more: 85 − 50 = 35"
+      ],
+      "answer": 0,
+      "explanation": "Buying more beads means she gets **more**, so add the 20: 55 + 20 = **75**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A school hall has **320** chairs. **145** parents and **112** grandparents sit down. How many chairs are empty?",
+      "inputMode": "numeric",
+      "suffix": "chairs",
+      "answer": [
+        "63"
+      ],
+      "explanation": "145 + 112 = 257 people. 320 − 257 = **63** empty chairs."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Nina had some beads. She got **24** more, then used **15**. Now she has **50**. How many beads did she have at the start?",
+      "inputMode": "numeric",
+      "suffix": "beads",
+      "answer": [
+        "41"
+      ],
+      "explanation": "Work backwards: before using 15 she had 50 + 15 = 65. Before getting 24 she had 65 − 24 = **41**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Mei is **128 cm** tall. Her brother is **15 cm shorter** than Mei. Their dad is **52 cm taller** than her brother. How tall is their dad?",
+      "inputMode": "numeric",
+      "suffix": "cm",
+      "answer": [
+        "165"
+      ],
+      "explanation": "Brother: 128 − 15 = 113 cm. Dad: 113 + 52 = **165 cm**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A family wants to ride **120 km** on a 3-day bike trip. They ride **48 km**, **36 km** and **29 km**. How far short of their goal are they?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "7"
+      ],
+      "explanation": "48 + 36 + 29 = 113 km. 120 − 113 = **7 km** short."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A concert has **400** seats. **165** seats were sold on Friday and **148** on Saturday. Which number sentence finds how many seats are left?",
+      "choices": [
+        "400 − 165 + 148",
+        "165 + 148 − 400",
+        "400 + 165 − 148",
+        "400 − 165 − 148"
+      ],
+      "answer": 3,
+      "explanation": "Both days’ sales come off the 400 seats: 400 − 165 − 148 = **87** seats left."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Jack has **125** cards. Lena has **40 more** than Jack. Ivy has **25 fewer** than Lena. How many cards does Ivy have?",
+      "inputMode": "numeric",
+      "suffix": "cards",
+      "answer": [
+        "140"
+      ],
+      "explanation": "Lena: 125 + 40 = 165. Ivy: 165 − 25 = **140** cards."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Zoo tickets cost **$35** for an adult and **$18** for a child. Dad buys 1 adult ticket and 1 child ticket. He pays with a **$100** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "47"
+      ],
+      "explanation": "$35 + $18 = $53. $100 − $53 = **$47**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which problem has the answer **54** kids?",
+      "choices": [
+        "There were 60 kids at the park. 14 more arrived, then 8 left.",
+        "There were 60 kids at the park. 14 left, then 8 more arrived.",
+        "There were 60 kids at the park. 14 left, then 8 more left.",
+        "There were 60 kids at the park. 8 more arrived, then 14 more arrived."
+      ],
+      "answer": 1,
+      "explanation": "60 − 14 = 46, then 46 + 8 = **54**. The others give 66, 38 and 82."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "rd112",
+  "programId": "daily-learning",
+  "order": 1112,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Lunar New Year",
+  "blurb": "Red lanterns, dancing lions and lucky dumplings: discover how Lunar New Year is celebrated.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Lunar New Year",
+      "kind": "Information",
+      "body": "In late January or February each year, the streets of many Australian cities fill with red lanterns, drums and dancing lions. It is time to celebrate Lunar New Year, one of the biggest festivals in the world.\n\n**A moon calendar**\n\nLunar means \"to do with the moon\". Lunar New Year follows a calendar based on the moon, so its date changes from year to year. It always falls on a day between 21 January and 20 February. It is celebrated by Chinese, Vietnamese, Korean and many other communities around the world. In Vietnam, the festival is called Tết, and in Korea it is called Seollal.\n\n**Getting ready**\n\nBefore the new year begins, families give their homes a big clean. Sweeping out the dust is a way of sweeping away the bad luck of the old year. But many families are careful not to sweep on New Year's Day itself, in case they sweep away the new good luck too! Homes are decorated with red paper, lanterns and flowers. Red is everywhere, because it is a colour of luck and happiness.\n\n**Family and food**\n\nThe most important part of the festival is family. People travel long distances to be home, and on New Year's Eve, families share a big dinner. Many of the foods have special meanings. In Chinese families, dumplings are shaped a little like old-fashioned gold money, so eating them is a wish for wealth. Long noodles stand for a long life, so they should not be cut!\n\n**Red envelopes**\n\nChildren look forward to red envelopes with money inside. Grown-ups give them to wish the children good luck in the new year. Children often say \"Happy New Year\" and wish their elders good health before they receive one.\n\n**Lions, drums and firecrackers**\n\nIn the streets, lion dancers leap and shake to the crash of drums and cymbals. Two performers work together inside each colourful lion costume, one controlling the head and one the tail. Fireworks and firecrackers light up the night, because their noise was once believed to scare away bad luck.\n\n**The animal years**\n\nIn the Chinese calendar, each year is linked to one of twelve animals: the rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog and pig. After twelve years, the cycle starts again. Which animal was the year you were born?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does the word **lunar** mean?",
+      "choices": [
+        "to do with the sun",
+        "a kind of lantern",
+        "to do with the moon",
+        "a new year"
+      ],
+      "answer": 2,
+      "explanation": "The text says lunar means \"to do with the moon\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the date of Lunar New Year change from year to year?",
+      "choices": [
+        "It follows a calendar based on the moon.",
+        "The festival is moved to a weekend each year.",
+        "Each country picks its own date.",
+        "It is held on the first hot day of the year."
+      ],
+      "answer": 0,
+      "explanation": "The text says it \"follows a calendar based on the moon, so its date changes from year to year\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is Lunar New Year called in Vietnam?",
+      "choices": [
+        "Seollal",
+        "Lunar",
+        "Hongbao",
+        "Tết"
+      ],
+      "answer": 3,
+      "explanation": "The text says \"In Vietnam, the festival is called Tết\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why are many families careful not to sweep on New Year's Day?",
+      "choices": [
+        "The floors are already clean.",
+        "They do not want to sweep away the new good luck.",
+        "Brooms are not allowed in the streets.",
+        "Everyone is too busy eating."
+      ],
+      "answer": 1,
+      "explanation": "The text says they don't sweep \"in case they sweep away the new good luck too\"."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which foods are said to have special meanings? Choose **two**.",
+      "choices": [
+        "dumplings",
+        "birthday cake",
+        "long noodles",
+        "red envelopes",
+        "lanterns"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Dumplings are \"a wish for wealth\" and long noodles \"stand for a long life\". Envelopes and lanterns are not foods."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should long noodles not be cut?",
+      "choices": [
+        "They are too hard to cut.",
+        "Short noodles cost more money.",
+        "Cutting them would spoil the wish for a long life.",
+        "Cut noodles are only eaten at lunchtime."
+      ],
+      "answer": 2,
+      "explanation": "Long noodles stand for a long life, so cutting them short would be like cutting the wish short."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many performers are inside each lion costume?",
+      "choices": [
+        "two",
+        "one",
+        "twelve",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "The text says \"Two performers work together inside each colourful lion costume\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would help you find out which animal goes with each year?",
+      "choices": [
+        "Getting ready",
+        "Family and food",
+        "Red envelopes",
+        "The animal years"
+      ],
+      "answer": 3,
+      "explanation": "The twelve animals are listed in the last part, under **The animal years**."
+    }
+  ]
+}

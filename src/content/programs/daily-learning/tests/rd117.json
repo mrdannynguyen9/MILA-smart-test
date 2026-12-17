@@ -1,0 +1,152 @@
+{
+  "id": "rd117",
+  "programId": "daily-learning",
+  "order": 1117,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Cyclones: Spinning Storms",
+  "blurb": "How giant spinning storms form over warm seas, and why their calm eye can fool you.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Cyclones: Spinning Storms",
+      "kind": "Information",
+      "body": "A tropical cyclone is one of the most powerful storms on Earth. It is a huge, spinning storm with howling winds, heavy rain and thick, swirling clouds. Cyclones can be hundreds of kilometres wide.\n\n**Where do cyclones form?**\n\nCyclones begin over warm ocean water in the tropics. The warm water heats the air above it, and the warm, wet air rises quickly. As it rises, it cools, and the water in it forms towering storm clouds. More air rushes in to take its place, and because the Earth is turning, the whole system begins to spin. If the ocean is warm enough, the storm keeps growing.\n\nIn Australia, cyclones mostly affect the northern coasts of Queensland, the Northern Territory and Western Australia. The cyclone season runs from November to April, when the seas are warmest.\n\n**Same storm, different names**\n\nIn our part of the world, these storms are called cyclones. Near North America, they are called hurricanes, and in parts of Asia, they are called typhoons. In the southern half of the world, including Australia, cyclones spin clockwise. In the northern half, they spin the other way.\n\n**The calm eye**\n\nFrom space, a cyclone looks like a giant white pinwheel. In the middle is a round hole called the eye. Inside the eye, the wind is light and the sky may even be clear. But the calm does not last. Around the eye is a ring of the strongest winds and heaviest rain. When the eye has passed over, the wild weather returns, with the wind blowing from the opposite direction.\n\n**Measuring cyclones**\n\nIn Australia, cyclones are rated in categories from 1 to 5. A category 1 cyclone can damage trees and caravans. A category 5 cyclone has the strongest winds of all and can destroy buildings. Each cyclone is also given a name from a list, which makes it easier for people to talk about it and to follow warnings.\n\n**Staying safe**\n\nOne of the most famous Australian cyclones was Cyclone Tracy, which struck Darwin on Christmas Day in 1974 and destroyed or badly damaged most of the city's houses. Since then, houses in cyclone areas have been built to be much stronger. Today, weather forecasters watch cyclones from satellites and send out warnings days ahead, so people have time to prepare."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do cyclones begin?",
+      "choices": [
+        "over cold mountains",
+        "in the middle of deserts",
+        "over warm ocean water in the tropics",
+        "over frozen seas"
+      ],
+      "answer": 2,
+      "explanation": "The text says \"Cyclones begin over warm ocean water in the tropics.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is the cyclone season in Australia from November to April?",
+      "choices": [
+        "Those are the months when the seas are warmest.",
+        "Those are the months with the most wind in Melbourne.",
+        "Forecasters only work in those months.",
+        "Those months have the longest nights."
+      ],
+      "answer": 0,
+      "explanation": "The text says the season is \"when the seas are warmest\", and cyclones need warm water to grow."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What are cyclones called near North America?",
+      "choices": [
+        "typhoons",
+        "pinwheels",
+        "tornadoes",
+        "hurricanes"
+      ],
+      "answer": 3,
+      "explanation": "The text says \"Near North America, they are called hurricanes\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"From space, a cyclone looks like a giant white **pinwheel**.\" Why does the author use this word?",
+      "choices": [
+        "to show that cyclones are toys",
+        "to help readers picture its spinning, swirling shape",
+        "to explain how fast cyclones travel",
+        "to tell readers that cyclones are small"
+      ],
+      "answer": 1,
+      "explanation": "A pinwheel is a toy that spins in a swirl. It helps you imagine the shape of a cyclone seen from above."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why could the eye of a cyclone trick people into thinking the storm is over?",
+      "choices": [
+        "The eye is the loudest part of the storm.",
+        "The eye only appears at night.",
+        "The wind is light and the sky may be clear, but the storm comes back.",
+        "The eye makes the rain warmer."
+      ],
+      "answer": 2,
+      "explanation": "Inside the eye \"the wind is light\", but \"When the eye has passed over, the wild weather returns\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are cyclones given names? Choose **two**.",
+      "choices": [
+        "It makes it easier for people to talk about them.",
+        "It makes them weaker.",
+        "It helps people follow warnings.",
+        "It tells you how wide they are.",
+        "It shows which way they spin."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Names make it \"easier for people to talk about it and to follow warnings\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What happened in Darwin on Christmas Day in 1974?",
+      "choices": [
+        "Cyclone Tracy destroyed or badly damaged most of the city's houses.",
+        "A cyclone was first seen from space.",
+        "The first cyclone warning was sent out.",
+        "The cyclone season was given its name."
+      ],
+      "answer": 0,
+      "explanation": "Cyclone Tracy \"struck Darwin on Christmas Day in 1974 and destroyed or badly damaged most of the city's houses\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out how people prepare for cyclones?",
+      "choices": [
+        "Where do cyclones form?",
+        "The calm eye",
+        "Same storm, different names",
+        "Staying safe"
+      ],
+      "answer": 3,
+      "explanation": "The part headed **Staying safe** explains stronger houses and early warnings."
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "sk119",
+  "programId": "daily-learning",
+  "order": 119,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Multi-Step Problems",
+  "blurb": "Today you'll solve problems with two or more steps and choose the right operation for each step.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Two steps",
+      "body": "Some problems need **two steps**. Work out what you need to know **first**.\n\nSam has **4 packs of 5** balloons. **7** pop. How many are left?\n\nStep 1: how many balloons? 4 × 5 = **20**.\n\nStep 2: take away the ones that pop: 20 − 7 = **13**.",
+      "image": "<svg viewBox='0 0 460 142' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='14' width='130' height='50' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='75' y='46' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 1</text><rect x='150' y='14' width='300' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='300' y='46' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4 × 5 = 20</text><rect x='10' y='78' width='130' height='50' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='75' y='110' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 2</text><rect x='150' y='78' width='300' height='50' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='300' y='110' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 − 7 = 13</text></svg>"
+    },
+    {
+      "title": "Choosing the operation",
+      "body": "**Groups of** the same size: multiply (×). **Share equally**: divide (÷). **Left** or **fewer**: subtract (−). **Altogether**: add (+).\n\nWhen you finish, ask: **does my answer make sense?**",
+      "image": "<svg viewBox='0 0 600 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='300' y='28' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4 × 5 = 20 balloons</text><path d='M20 48 L20 38 L580 38 L580 48' fill='none' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='58' width='364' height='60' rx='0' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='202' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>13 left</text><rect x='384' y='58' width='196' height='60' rx='0' fill='#F9D3D0' stroke='#1F2A44' stroke-width='2'/><text x='482' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7 pop</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "**18** apples are shared equally into **3** bags. Then **2** more apples go in each bag. Which operations do you use?",
+        "choices": [
+          "× then −",
+          "÷ then +",
+          "+ then ×",
+          "− then ÷"
+        ],
+        "answer": 1,
+        "explanation": "Sharing equally is **÷** (18 ÷ 3 = 6). Putting more in is **+** (6 + 2 = 8)."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A baker bakes **4** trays of **5** bread rolls. She sells **12** rolls. How many rolls are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "4 × 5 = 20 rolls. 20 − 12 = **8**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Kim has **3** packs of **10** stickers. She gives **6** stickers to her sister. Which number sentence shows how many she has left?",
+      "choices": [
+        "3 + 10 − 6",
+        "3 × 10 − 6",
+        "3 × 10 + 6",
+        "30 ÷ 6"
+      ],
+      "answer": 1,
+      "explanation": "Packs of 10 means multiply: 3 × 10 = 30. Giving away means take away: **3 × 10 − 6** = 24."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A book has **50** pages. Tom reads **15** pages on Monday and **15** pages on Tuesday. How many pages does he still have to read?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "15 + 15 = 30 pages read. 50 − 30 = **20**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "**5** boxes hold **4** pencils each. The class uses **7** pencils. How many are left? What should you do **first**?",
+      "choices": [
+        "Multiply 5 × 4 to find how many pencils there are",
+        "Take away 7 from 5",
+        "Add 5 + 4 + 7",
+        "Share 7 into 5 boxes"
+      ],
+      "answer": 0,
+      "explanation": "You need the total first: 5 × 4 = 20. Then 20 − 7 = 13."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**18** children make **3** equal teams. Then **2** more children join **each** team. How many children are in each team now?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "18 ÷ 3 = 6 in each team. 6 + 2 = **8**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Lily buys **2** books that cost **$8** each. She gets **$4** change. How much money did she hand over?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "20.00",
+        "20"
+      ],
+      "explanation": "2 × $8 = $16. She got $4 back, so she paid $16 + $4 = **$20**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bus has **40** seats. **26** people get on, then **9** people get off. How many people are on the bus now?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "The 40 seats do not matter here. 26 − 9 = **17**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Sam has **25** footy cards. He buys **3** packs with **5** cards in each. How many cards does he have now?",
+      "choices": [
+        "33",
+        "35",
+        "30",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "3 × 5 = 15 new cards. 25 + 15 = **40**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Mum buys **3** bags of **10** oranges. She shares them equally among **5** children. How many oranges does each child get?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "3 × 10 = 30 oranges. 30 ÷ 5 = **6** each."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Jai saves **$5** every week for **4** weeks. Then he spends **$12**. Which steps work out how much he has left?",
+      "choices": [
+        "5 + 4 = 9, then 12 − 9 = 3",
+        "12 − 5 = 7, then 7 × 4 = 28",
+        "5 × 4 = 20, then 20 + 12 = 32",
+        "5 × 4 = 20, then 20 − 12 = 8"
+      ],
+      "answer": 3,
+      "explanation": "He saves 4 lots of $5: 5 × 4 = $20. Spending is take away: 20 − 12 = **$8**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A school has **4** classes of **25** children. **18** children are away today. How many children are at school?",
+      "inputMode": "numeric",
+      "answer": [
+        "82"
+      ],
+      "explanation": "Split 25 into 20 and 5: 4 × 20 = 80 and 4 × 5 = 20, so 4 × 25 = 100 children. 100 − 18 = **82**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Eggs come in cartons of **10**. Dad needs **45** eggs for a cake stall. How many cartons must he buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "4 cartons give only 40 eggs, which is not enough. He needs **5** cartons (50 eggs)."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which story matches this bar model?",
+      "choices": [
+        "Mia has 50 beads. She uses 15 for a necklace and 15 for a bracelet. How many are left?",
+        "Mia has 15 beads and buys 50 more. How many now?",
+        "Mia shares 50 beads among 15 friends. How many each?",
+        "Mia has 50 beads and buys 15 more twice. How many now?"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 600 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='300' y='28' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><path d='M20 48 L20 38 L580 38 L580 48' fill='none' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='58' width='168' height='60' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='104' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='188' y='58' width='168' height='60' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='272' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='356' y='58' width='224' height='60' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='468' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "The whole bar is 50. Two parts of 15 are used up, and the **?** is the part left over."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Look at the bar model again. What number goes in the **?** part?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 600 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='300' y='28' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><path d='M20 48 L20 38 L580 38 L580 48' fill='none' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='58' width='168' height='60' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='104' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='188' y='58' width='168' height='60' rx='0' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='272' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='356' y='58' width='224' height='60' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='468' y='96' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "explanation": "15 + 15 = 30. 50 − 30 = **20**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Pencils cost **50c** each. Leo buys **4** pencils and a **$2** ruler. How much does he spend altogether?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.00",
+        "4"
+      ],
+      "explanation": "4 × 50c = $2. $2 + $2 = **$4**."
+    },
+    {
+      "id": "q16",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "There are **3** vases with **5** roses each and **2** vases with **4** tulips each. Choose **all** the ways to work out how many flowers there are.",
+      "choices": [
+        "3 × 5 + 2 × 4",
+        "15 + 8",
+        "5 + 5 + 5 + 4 + 4",
+        "3 + 5 + 2 + 4",
+        "5 × 4"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Roses: 3 × 5 = 15. Tulips: 2 × 4 = 8. 15 + 8 = **23**. Adding 3 + 5 + 2 + 4 mixes up vases and flowers."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A farmer collects **34** eggs on Monday and **26** eggs on Tuesday. She packs them in cartons of **10**. How many full cartons can she fill?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "34 + 26 = 60 eggs. 60 ÷ 10 = **6** cartons."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Five friends go to the pool. Each ticket costs **$5**. They pay with a **$50** note. Ella wrote **50 − 5 = 45**. What did she forget?",
+      "choices": [
+        "To add the $5 instead",
+        "To find the cost of all 5 tickets first (5 × 5 = 25)",
+        "To divide 50 by 10",
+        "Nothing, $45 is right"
+      ],
+      "answer": 1,
+      "explanation": "Five tickets cost 5 × $5 = $25. The change is $50 − $25 = **$25**, not $45."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**4** friends share **3** pizzas. Each pizza is cut into **4** slices. How many slices does each friend get?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 × 4 = 12 slices. 12 ÷ 4 = **3** slices each."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Sana has **3 times** as many shells as Leo. Leo has **8** shells. How many shells do they have **altogether**?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "explanation": "Sana has 3 × 8 = 24. Together: 24 + 8 = **32**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Ben is **9** years old. He walks his dog **2 km** each day for **5** days. Which fact do you **not** need to find how far he walks?",
+      "choices": [
+        "He walks 2 km each day",
+        "He walks for 5 days",
+        "Ben is 9 years old",
+        "You need all of them"
+      ],
+      "answer": 2,
+      "explanation": "Distance needs the km each day and the number of days. His age does not change the answer."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ben walks his dog **2 km** each day for **5** days. How many kilometres does he walk altogether?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "10"
+      ],
+      "explanation": "5 lots of 2 km: 5 × 2 = **10** km."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**24** children go to the zoo in groups of **4**, with **1** adult for each group. Child tickets cost **$5** and adult tickets cost **$10**. How much do all the tickets cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "180.00",
+        "180"
+      ],
+      "explanation": "24 ÷ 4 = 6 groups, so 6 adults. Children: split 24 into 20 and 4: 20 × $5 = $100 and 4 × $5 = $20, so $120. Adults: 6 × $10 = $60. $120 + $60 = **$180**."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.word-problems",
+      "prompt": "Zoe buys **3** packs of **4** batteries. She uses **2**, then shares the rest equally with her brother. Put the steps in order to find how many each gets.",
+      "items": [
+        "Find how many batteries she buys: 3 × 4 = 12",
+        "Take away the ones she used: 12 − 2 = 10",
+        "Share the rest between 2: 10 ÷ 2 = 5"
+      ],
+      "explanation": "First find the total (12), then take away the used ones (10), then share between 2: **5** each."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "pd120",
+  "programId": "daily-learning",
+  "order": 2120,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N03",
+    "VC2M3N07",
+    "VC2M3M03",
+    "VC2M3N08"
+  ],
+  "title": "Term 3 Challenge",
+  "blurb": "Use many skills together to solve each problem.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Three Year 3 classes each bake **45 cupcakes** and sell them all for **$2** each. They give **1/5** of the money to the canteen to pay for the ingredients. They keep the rest for a class garden. How much money is for the garden?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "216",
+        "216.00"
+      ],
+      "hint": "Find the number of cupcakes, then the money, then take away 1/5.",
+      "explanation": "1. Cupcakes: 3 × 45 = **135**.\n2. Money: 135 × $2 = **$270**.\n3. 1/5 of $270 = 270 ÷ 5 = **$54** for the canteen. Garden: $270 − $54 = **$216**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A sports carnival starts at **9:40 am** and lasts **2 hours**. Running races take the first **1/2** of the time, then relays take **1/4** of the time. The rest is tug-of-war: **3 rounds**, each the same length, one straight after another. What time does the **last** tug-of-war round start?",
+      "choices": [
+        "11:10 am",
+        "11:20 am",
+        "11:40 am",
+        "11:30 am"
+      ],
+      "answer": 3,
+      "hint": "Change 2 hours into minutes first. How many minutes are left for tug-of-war?",
+      "explanation": "1. 2 hours = **120 minutes**. Races: 1/2 of 120 = **60 minutes**. Relays: 1/4 of 120 = **30 minutes**.\n2. Tug-of-war gets 120 − 60 − 30 = **30 minutes**, so each round is 30 ÷ 3 = **10 minutes**.\n3. Tug-of-war starts at 9:40 + 90 minutes = **11:10 am**. Rounds start at 11:10, 11:20 and **11:30 am**."
+    }
+  ]
+}

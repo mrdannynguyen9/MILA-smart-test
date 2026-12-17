@@ -1,0 +1,153 @@
+{
+  "id": "rd115",
+  "programId": "daily-learning",
+  "order": 1115,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Mystery Knitters Wrap Town in Wool",
+  "blurb": "A town wakes up to find its trees, benches and statue dressed in wool, but who did it?",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mystery Knitters Wrap Town in Wool",
+      "kind": "News report",
+      "body": "**MYSTERY KNITTERS WRAP TOWN IN WOOL**\n\nThe people of Mallee Springs woke up to a colourful surprise on Monday morning after mystery knitters secretly covered the main street in wool overnight.\n\nTrees along Hopkins Street were wrapped in stripy knitted jackets. Park benches had cosy blankets tied across them, and the old bronze statue of a sheep dog outside the post office was wearing a bright red scarf and a matching beanie. Even the bike racks were dressed in rainbow sleeves.\n\n\"I opened the bakery at five o'clock and nearly dropped my trays,\" said baker Tony Russo. \"Every tree was a different colour. It looked like a birthday party.\"\n\nThis kind of street art is called yarn bombing. Knitters cover objects in public places with knitted or crocheted wool, and the work can usually be removed without leaving any damage.\n\nFor most of Monday, nobody knew who had done it. Children walking to Mallee Springs Primary School tried to solve the mystery. Some thought it was the work of a single, very fast knitter. Others suggested it was elves.\n\nThe mystery was finally solved on Monday afternoon when Mallee Springs Library posted a photograph online. It showed fourteen members of the library's Thursday knitting group, the youngest aged 9 and the oldest aged 91, holding up their needles.\n\n\"We have been knitting in secret since April,\" explained group leader Mrs Grace Owusu. \"We wanted to cheer up the town during the cold weather. We met at the library every week, and nobody guessed a thing.\"\n\nMrs Owusu said the group crept out at one o'clock on Monday morning with torches and a ladder. \"It took us three hours. We were giggling the whole time.\"\n\nMayor Jenny Callaghan said the council was delighted. \"This is the most cheerful thing that has happened in our town in years,\" she said. \"The knitting can stay up until spring.\"\n\nThe knitting group has already been asked to decorate the town's Christmas tree. In the meantime, they are looking for new members. \"You don't need to know how to knit,\" said Mrs Owusu. \"We will teach you. You just need to be able to keep a secret.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of this news report tell the reader?",
+      "choices": [
+        "the name of every knitter",
+        "the main facts: what happened, where and when",
+        "how to knit a scarf",
+        "what the mayor thought"
+      ],
+      "answer": 1,
+      "explanation": "News reports begin with the main facts. The first paragraph tells us mystery knitters covered the main street of Mallee Springs overnight, discovered on Monday morning."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things were covered in wool? Choose **three**.",
+      "choices": [
+        "the trees on Hopkins Street",
+        "the bakery's front door",
+        "the park benches",
+        "the statue of a sheep dog",
+        "the school gates"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The report mentions the trees, the park benches, the sheep dog statue and the bike racks."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is **yarn bombing**?",
+      "choices": [
+        "throwing balls of wool at buildings",
+        "a kind of firework",
+        "covering things in public places with knitted or crocheted wool",
+        "selling wool at a market"
+      ],
+      "answer": 2,
+      "explanation": "The report explains that in yarn bombing, knitters \"cover objects in public places with knitted or crocheted wool\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did baker Tony Russo nearly drop his trays?",
+      "choices": [
+        "He was very surprised by the colourful street.",
+        "His trays were very heavy.",
+        "He was frightened by a ladder.",
+        "He slipped on some wool."
+      ],
+      "answer": 0,
+      "explanation": "He opened the bakery early and saw that \"Every tree was a different colour\". He was amazed."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How was the mystery solved?",
+      "choices": [
+        "The children caught the knitters at school.",
+        "The mayor found a ladder in the park.",
+        "Tony Russo saw the knitters from the bakery.",
+        "The library posted a photograph of its knitting group."
+      ],
+      "answer": 3,
+      "explanation": "The report says \"Mallee Springs Library posted a photograph online\" showing the knitting group."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the knitters go out at one o'clock in the morning?",
+      "choices": [
+        "because the library opens at one o'clock",
+        "so that nobody would see them and the surprise would stay secret",
+        "because wool is easier to tie in the dark",
+        "because the mayor told them to"
+      ],
+      "answer": 1,
+      "explanation": "The group had been \"knitting in secret since April\" and wanted to surprise the town, so they worked while everyone slept."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include what the mayor said?",
+      "choices": [
+        "to show how the town's leaders felt about the knitting",
+        "to explain how knitting is done",
+        "to give the names of the knitters",
+        "to tell readers when the library opens"
+      ],
+      "answer": 0,
+      "explanation": "News reports often include quotes from important people. The mayor's words show the council was \"delighted\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mrs Owusu says new members \"just need to be able to keep a secret\". Why is this funny?",
+      "choices": [
+        "because knitting is a secret skill",
+        "because she wants people to stop talking",
+        "because nobody in the group can knit",
+        "because the group's surprise only worked because they kept it secret for months"
+      ],
+      "answer": 3,
+      "explanation": "The group knitted \"in secret since April\" and \"nobody guessed a thing\", so keeping secrets really is part of the job."
+    }
+  ]
+}

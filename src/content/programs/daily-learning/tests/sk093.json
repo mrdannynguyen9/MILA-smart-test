@@ -1,0 +1,343 @@
+{
+  "id": "sk093",
+  "programId": "daily-learning",
+  "order": 93,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03"
+  ],
+  "title": "Division Facts: Think Times",
+  "blurb": "Today you'll use the times facts you know to answer division facts quickly.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "A fact family",
+      "body": "These three numbers belong together: **4, 5 and 20**.\n\n4 × 5 = 20 and 5 × 4 = 20\n\n20 ÷ 4 = 5 and 20 ÷ 5 = 4\n\nKnow one fact, and you know all four!",
+      "image": "<svg viewBox='0 0 320 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='160,52 50,200 270,200' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><circle cx='160' cy='58' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='160' y='59' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><circle cx='60' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='60' y='193' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><circle cx='260' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='193' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='160' y='140' font-size='18' text-anchor='middle' fill='#8A93A3' font-weight='bold'>×  ÷</text></svg>"
+    },
+    {
+      "title": "Divide by thinking \"times\"",
+      "body": "To work out **27 ÷ 3**, ask: **3 times what makes 27?**\n\n3 × 9 = 27, so **27 ÷ 3 = 9**.\n\nThe picture shows 27 dots in 3 equal rows: 9 in each row.",
+      "image": "<svg viewBox='0 0 320 148' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='30' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='40' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='60' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='40' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='90' r='11' fill='#6FBF73' stroke='#1F2A44' stroke-width='1.5'/><text x='160' y='138' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>27 ÷ 3 = 9</text></svg>",
+      "check": {
+        "type": "input",
+        "skill": "y3.divide",
+        "prompt": "Think: 4 times what makes 28? So what is **28 ÷ 4**?",
+        "inputMode": "numeric",
+        "answer": [
+          "7"
+        ],
+        "explanation": "4 × 7 = 28, so 28 ÷ 4 = **7**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**18 ÷ 3** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "3 × 6 = 18, so 18 ÷ 3 = **6**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**40 ÷ 10** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "10 × 4 = 40, so 40 ÷ 10 = **4**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**15 ÷ 5** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "5 × 3 = 15, so 15 ÷ 5 = **3**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which division fact goes with this triangle?",
+      "choices": [
+        "7 ÷ 3 = 21",
+        "21 ÷ 7 = 3",
+        "21 ÷ 3 = 18",
+        "3 ÷ 21 = 7"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 320 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='160,52 50,200 270,200' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><circle cx='160' cy='58' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='160' y='59' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>21</text><circle cx='60' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='60' y='193' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><circle cx='260' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='193' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='160' y='140' font-size='18' text-anchor='middle' fill='#8A93A3' font-weight='bold'>×  ÷</text></svg>",
+      "explanation": "3 × 7 = 21, so **21 ÷ 7 = 3** (and 21 ÷ 3 = 7). Start with the big number when you divide."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "This triangle shows a fact family. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "image": "<svg viewBox='0 0 320 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='160,52 50,200 270,200' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2.5' stroke-linejoin='round'/><circle cx='160' cy='58' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='160' y='59' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>32</text><circle cx='60' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='60' y='193' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><circle cx='260' cy='184' r='26' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='260' y='193' font-size='22' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><text x='160' y='140' font-size='18' text-anchor='middle' fill='#8A93A3' font-weight='bold'>×  ÷</text></svg>",
+      "explanation": "4 × ? = 32. 4 × 8 = 32, so the missing number is **8**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**30 ÷ 5** = ☐ (Think: 5 times what makes 30?)",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "5 × 6 = 30, so 30 ÷ 5 = **6**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "To work out **24 ÷ 4**, which fact should you think of?",
+      "choices": [
+        "4 + 20 = 24",
+        "24 − 4 = 20",
+        "2 × 4 = 8",
+        "4 × 6 = 24"
+      ],
+      "answer": 3,
+      "explanation": "4 × 6 = 24, so 24 ÷ 4 = **6**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "These **36** dots are in **4** equal rows. How many dots are in each row?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "image": "<svg viewBox='0 0 320 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='40' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='30' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='40' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='60' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='40' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='90' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='40' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='70' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='100' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='130' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='160' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='190' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='220' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='250' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/><circle cx='280' cy='120' r='11' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "explanation": "4 × 9 = 36, so there are **9** in each row."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**24 ÷ 3** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "3 × 8 = 24, so 24 ÷ 3 = **8**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "**16 ÷ 4** = ?",
+      "choices": [
+        "12",
+        "8",
+        "64",
+        "4"
+      ],
+      "answer": 3,
+      "explanation": "4 × 4 = 16, so 16 ÷ 4 = **4**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Fill the gap: **35 ÷ ☐ = 7**",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "5 × 7 = 35, so 35 ÷ **5** = 7."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Fill the gap: **☐ ÷ 10 = 6**",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "explanation": "10 × 6 = 60, so **60** ÷ 10 = 6."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.divide",
+      "prompt": "Choose the **four** facts in the family of **5, 9 and 45**.",
+      "choices": [
+        "5 × 9 = 45",
+        "9 × 5 = 45",
+        "45 ÷ 5 = 9",
+        "45 ÷ 9 = 5",
+        "45 − 9 = 36",
+        "5 + 9 = 14"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "A fact family has two times facts and two division facts that use the same three numbers."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "**90 ÷ 10** = ?",
+      "choices": [
+        "9",
+        "80",
+        "900",
+        "100"
+      ],
+      "answer": 0,
+      "explanation": "10 × 9 = 90, so 90 ÷ 10 = **9**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "**20** children line up in relay teams of **4**. How many teams are there?",
+      "choices": [
+        "16",
+        "24",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "4 × 5 = 20, so there are **5** teams."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**27** shells are shared equally into **3** buckets. How many shells go in each bucket?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "3 × 9 = 27, so **9** shells go in each bucket."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which division is **wrong**?",
+      "choices": [
+        "20 ÷ 4 = 5",
+        "50 ÷ 10 = 5",
+        "18 ÷ 3 = 5",
+        "25 ÷ 5 = 5"
+      ],
+      "answer": 2,
+      "explanation": "3 × 5 is 15, not 18. So 18 ÷ 3 is **6**, not 5. The other three are right."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Fill the gap: **12 ÷ 3 = ☐ ÷ 5**",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "12 ÷ 3 = 4. Now 5 times 4 is 20, so **20** ÷ 5 = 4 too."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "Movie tickets cost **$5** each. Ben spends **$35** on tickets. How many tickets does he buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "5 × 7 = 35, so he buys **7** tickets."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "**4** friends share **$24** equally. How much does each friend get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6",
+        "6.00"
+      ],
+      "explanation": "4 × 6 = 24, so each friend gets **$6**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.divide",
+      "prompt": "Which division gives the **largest** answer?",
+      "choices": [
+        "36 ÷ 4",
+        "50 ÷ 5",
+        "24 ÷ 3",
+        "70 ÷ 10"
+      ],
+      "answer": 1,
+      "explanation": "The answers are 9, 10, 8 and 7. **50 ÷ 5 = 10** is the largest."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "A mystery number is split into **4** equal groups. There are **9** in each group. What is the mystery number?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "Work backwards: 4 × 9 = **36**."
+    },
+    {
+      "id": "q23",
+      "type": "order",
+      "skill": "y3.divide",
+      "prompt": "Put these in order from the **smallest** answer to the **largest**.",
+      "items": [
+        "12 ÷ 4",
+        "20 ÷ 5",
+        "50 ÷ 10",
+        "18 ÷ 3",
+        "28 ÷ 4"
+      ],
+      "explanation": "The answers are 3, 4, 5, 6 and 7."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.divide",
+      "prompt": "There are **40** muffins. Half go to the school fete. The rest are packed in boxes of **4**. How many boxes are needed?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Half of 40 is 20. 20 ÷ 4 = **5** boxes."
+    }
+  ]
+}

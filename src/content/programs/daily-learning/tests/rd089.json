@@ -1,0 +1,150 @@
+{
+  "id": "rd089",
+  "programId": "daily-learning",
+  "order": 1089,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Plant a Native, Feed a Neighbour",
+  "blurb": "Why should your garden be full of grevilleas, bottlebrushes and banksias? This writer explains.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Plant a Native, Feed a Neighbour",
+      "kind": "Persuasive text",
+      "body": "Walk down any street in your town and look at the gardens. You might see roses from England, palm trees from faraway islands, and lawns that need watering all summer long. But there is a better choice right under our noses. I believe every family that has a garden should plant Australian native plants.\n\nThe first reason is that native plants belong here. Over a very long time, they have adapted to Australia's weather, from scorching summers to long dry spells. Once they are settled in, many native plants need much less watering than plants from cooler, wetter countries. That saves water, and it saves time too.\n\nThe second reason is that native plants are a café for native animals. Grevilleas, bottlebrushes and banksias are packed with sweet nectar. Plant one, and before long you will have honeyeaters, wattlebirds and even rainbow lorikeets visiting every day. Native bees and butterflies will come too. A garden full of exotic plants can look pretty, but to many native animals it is like a shop with empty shelves.\n\nThe third reason is safety for small birds. Little birds such as fairy-wrens are often chased by cats and bigger birds. Thick, prickly native shrubs give them a place to hide and to build their nests. When you plant a prickly shrub, you are building a fortress for a wren.\n\nSome people say native plants look messy or boring. They cannot have seen a waratah in flower, as red as a fire engine, or a kangaroo paw in bright red and green. Native plants come in every shape, size and colour. There are ground covers, climbers, shrubs and towering trees. There is a native plant for every garden, even for a pot on a balcony.\n\nOthers worry that they do not know where to begin. That is easy. Visit a local nursery and ask which native plants grow well in your area. Many councils even give away free native plants to residents each year.\n\nIf every family planted just one native plant this spring, our streets would hum with birds and bees. So grab a shovel and give the locals a home!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the writer's main opinion?",
+      "choices": [
+        "Roses are the best garden plants.",
+        "Families with gardens should plant Australian native plants.",
+        "Gardens need more lawn.",
+        "People should not keep cats."
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says, \"I believe every family that has a garden should plant Australian native plants.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Native plants have **adapted** to Australia's weather. What does **adapted** mean?",
+      "choices": [
+        "been watered every day",
+        "been brought from another country",
+        "grown very tall",
+        "changed over time to suit a place"
+      ],
+      "answer": 3,
+      "explanation": "Over a very long time, native plants have changed in ways that help them live in Australia's hot, dry weather."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The writer calls native plants \"a café for native animals\". What does this mean?",
+      "choices": [
+        "Native plants give animals food, such as nectar.",
+        "Animals drink coffee in gardens.",
+        "Native plants are sold in cafés.",
+        "Animals sit under plants to rest."
+      ],
+      "answer": 0,
+      "explanation": "A café is a place to get food and drink. Native plants are \"packed with sweet nectar\" for birds and bees."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which reasons does the writer give for planting native plants? Choose **three**.",
+      "choices": [
+        "Many need less water once settled.",
+        "They feed native birds and insects.",
+        "They grow faster than any other plant.",
+        "They give small birds places to hide.",
+        "They never need any care."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The three reasons are: they need less watering, they are \"a café for native animals\", and they give small birds a place to hide."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer describe a waratah as \"as red as a fire engine\"?",
+      "choices": [
+        "to warn that waratahs are dangerous",
+        "to explain how fires start",
+        "to show that native plants can be bright and colourful",
+        "to describe a garden tool"
+      ],
+      "answer": 2,
+      "explanation": "The writer is answering people who think native plants are boring by showing how bright they can be."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What do the paragraphs that begin \"Some people say\" and \"Others worry\" do?",
+      "choices": [
+        "They answer reasons people might give for not planting natives.",
+        "They give the writer's three main reasons.",
+        "They describe the writer's own garden.",
+        "They explain how to plant a seed."
+      ],
+      "answer": 0,
+      "explanation": "These paragraphs give arguments against native plants and then show why those arguments are wrong."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means a **strong, safe place** that protects those inside.",
+      "sentence": "When you plant a prickly shrub, you are building a fortress for a wren.",
+      "answer": [
+        10
+      ],
+      "explanation": "A fortress is a strong building that keeps the people inside safe. A prickly shrub keeps a little wren safe."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "How does the writer finish the text?",
+      "choices": [
+        "with a list of plant names",
+        "with a question about cats",
+        "with a story about a fairy-wren",
+        "with a call to action: \"grab a shovel\""
+      ],
+      "answer": 3,
+      "explanation": "The writer ends by telling readers what to do: \"So grab a shovel and give the locals a home!\""
+    }
+  ]
+}

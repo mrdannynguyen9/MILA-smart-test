@@ -1,0 +1,43 @@
+{
+  "id": "pd085",
+  "programId": "daily-learning",
+  "order": 2085,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Carry On",
+  "blurb": "Column adding with lots of carrying.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A theatre has **400 seats**. The same show is on three nights. **387** tickets are sold for Friday, **459** for Saturday and **278** for Sunday. Altogether, how many seats are **empty** over the three nights?",
+      "inputMode": "numeric",
+      "suffix": "seats",
+      "answer": [
+        "76"
+      ],
+      "hint": "How many seats are there over three nights? How many tickets were sold?",
+      "explanation": "1. Seats over three nights: 400 + 400 + 400 = **1200**.\n2. Tickets: 387 + 459 = 846, then 846 + 278 = **1124**.\n3. Empty seats: 1200 − 1124 = **76**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A **palindrome** reads the same forwards and backwards, like 343. Start with **59**. Turn its digits around (**95**) and add the two numbers. Keep doing this with each new answer until you get a palindrome. What palindrome do you get?",
+      "inputMode": "numeric",
+      "answer": [
+        "1111"
+      ],
+      "hint": "The first sum is 59 + 95. Then turn that answer around and add again.",
+      "explanation": "1. 59 + 95 = **154**. Not a palindrome.\n2. 154 + 451 = **605**. Not a palindrome.\n3. 605 + 506 = **1111**. It reads the same both ways, so the answer is **1111**."
+    }
+  ]
+}

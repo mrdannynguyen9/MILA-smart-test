@@ -1,0 +1,45 @@
+{
+  "id": "pd094",
+  "programId": "daily-learning",
+  "order": 2094,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Array Ideas",
+  "blurb": "Arrays can be turned around.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella plants **24 seedlings** in an array: rows with the **same number** in each. She wants **at least 2 rows** and **at least 2 seedlings** in each row. **4 rows of 6** and **6 rows of 4** count as the **same** array (just turned around). How many different arrays can she make?",
+      "inputMode": "numeric",
+      "suffix": "arrays",
+      "answer": [
+        "3"
+      ],
+      "hint": "Which pairs of numbers multiply to make 24?",
+      "explanation": "1. Pairs that make 24: 1 × 24, **2 × 12**, **3 × 8**, **4 × 6**.\n2. 1 × 24 is not allowed (only 1 row). Turn-arounds like 6 × 4 are not new.\n3. That leaves 2 × 12, 3 × 8 and 4 × 6: **3** arrays."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A chocolate block is an array with **4 rows**. Kai snaps off **one whole row** and eats it. Then Ava snaps off **one whole column** from what is left and eats it. Now **15 pieces** are left. How many **columns** did the block have at the start?",
+      "inputMode": "numeric",
+      "suffix": "columns",
+      "answer": [
+        "6"
+      ],
+      "hint": "How many rows are left after Kai eats one?",
+      "explanation": "1. After Kai, there are **3** rows left.\n2. 15 pieces in 3 rows means 15 ÷ 3 = **5** columns after Ava ate one.\n3. So there were 5 + 1 = **6** columns at the start. Check: 4 × 6 = 24, then 24 − 6 = 18, then 18 − 3 = 15. ✓"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pd113",
+  "programId": "daily-learning",
+  "order": 2113,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP02",
+    "VC2M3N08"
+  ],
+  "title": "Map Detectives",
+  "blurb": "Use clues and routes on a grid map.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Find the treasure on the map. Clues: It is in an **empty** square. It is **next to** the tree (sharing a side). It is **not** in the same row as the hut. It is **not** in the same column as the tree. It is **further right** than the pond. Which square is it in?",
+      "image": "<svg viewBox='0 0 380 316' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='72.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><text x='136.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><text x='200.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><text x='264.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><text x='328.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>E</text><text x='24' y='78.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='24' y='142.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='24' y='206.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='24' y='270.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='40' y='40' width='320' height='256' fill='#EAF6E4' stroke='#1F2A44' stroke-width='2'/><line x1='104' y1='40' x2='104' y2='296' stroke='#1F2A44' stroke-width='1'/><line x1='168' y1='40' x2='168' y2='296' stroke='#1F2A44' stroke-width='1'/><line x1='232' y1='40' x2='232' y2='296' stroke='#1F2A44' stroke-width='1'/><line x1='296' y1='40' x2='296' y2='296' stroke='#1F2A44' stroke-width='1'/><line x1='40' y1='104' x2='360' y2='104' stroke='#1F2A44' stroke-width='1'/><line x1='40' y1='168' x2='360' y2='168' stroke='#1F2A44' stroke-width='1'/><line x1='40' y1='232' x2='360' y2='232' stroke='#1F2A44' stroke-width='1'/><rect x='197.0' y='138.0' width='6' height='14' fill='#A0522D'/><circle cx='200.0' cy='130.0' r='14' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><text x='200.0' y='164.0' font-size='12' text-anchor='middle' fill='#1F2A44'>tree</text><ellipse cx='136.0' cy='200.0' rx='22' ry='13' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='136.0' y='228.0' font-size='12' text-anchor='middle' fill='#1F2A44'>pond</text><path d='M313.0 72.0 L328.0 57.0 L343.0 72.0 Z' fill='#D64545' stroke='#1F2A44' stroke-width='1.5'/><rect x='317.0' y='72.0' width='22' height='14' fill='#F2C94C' stroke='#1F2A44' stroke-width='1.5'/><text x='328.0' y='100.0' font-size='12' text-anchor='middle' fill='#1F2A44'>hut</text><path d='M56.0 274.0 L64.0 254.0 L78.0 252.0 L88.0 274.0 Z' fill='#9AA3AF' stroke='#1F2A44' stroke-width='1.5'/><text x='72.0' y='292.0' font-size='12' text-anchor='middle' fill='#1F2A44'>rock</text><path d='M248.0 266.0 L280.0 266.0 L274.0 276.0 L254.0 276.0 Z' fill='#A0522D' stroke='#1F2A44' stroke-width='1.5'/><path d='M264.0 266.0 L264.0 248.0 L276.0 262.0 Z' fill='white' stroke='#1F2A44' stroke-width='1.5'/><text x='264.0' y='292.0' font-size='12' text-anchor='middle' fill='#1F2A44'>boat</text></svg>",
+      "choices": [
+        "D2",
+        "B2",
+        "C3",
+        "D1"
+      ],
+      "answer": 0,
+      "hint": "List the squares that share a side with the tree, then cross them out clue by clue.",
+      "explanation": "1. Squares next to the tree (C2): **C1, B2, D2, C3**.\n2. Not in row 1 (the hut's row): cross out C1. Not in column C: cross out C3. That leaves **B2 and D2**.\n3. Further right than the pond (column B): only **D2**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Lily walks from home (A1) to the park (D3). She only moves **right** or **down**, one square at a time, and she can't go into the square with the **rock**. How many **different** routes can she take?",
+      "image": "<svg viewBox='0 0 330 252' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='72.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>A</text><text x='136.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>B</text><text x='200.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>C</text><text x='264.0' y='28' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>D</text><text x='24' y='78.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='24' y='142.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='24' y='206.0' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='40' y='40' width='256' height='192' fill='#EAF6E4' stroke='#1F2A44' stroke-width='2'/><line x1='104' y1='40' x2='104' y2='232' stroke='#1F2A44' stroke-width='1'/><line x1='168' y1='40' x2='168' y2='232' stroke='#1F2A44' stroke-width='1'/><line x1='232' y1='40' x2='232' y2='232' stroke='#1F2A44' stroke-width='1'/><line x1='40' y1='104' x2='296' y2='104' stroke='#1F2A44' stroke-width='1'/><line x1='40' y1='168' x2='296' y2='168' stroke='#1F2A44' stroke-width='1'/><path d='M184.0 146.0 L192.0 126.0 L206.0 124.0 L216.0 146.0 Z' fill='#9AA3AF' stroke='#1F2A44' stroke-width='1.5'/><text x='200.0' y='164.0' font-size='12' text-anchor='middle' fill='#1F2A44'>rock</text><circle cx='72.0' cy='66.0' r='16' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='72.0' y='98.0' font-size='12' text-anchor='middle' fill='#1F2A44'>home</text><rect x='248.0' y='180.0' width='32' height='26' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='264.0' y='226.0' font-size='12' text-anchor='middle' fill='#1F2A44'>park</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Trace each route with your finger. Does a route go right first or down first?",
+      "explanation": "1. Every route needs **3 moves right** and **2 moves down**. The rock in C2 blocks some of them.\n2. Either go all the way along row 1: **A1-B1-C1-D1-D2-D3**, or get down to row 3 before column C: **A1-B1-B2-B3-C3-D3**, **A1-A2-B2-B3-C3-D3** and **A1-A2-A3-B3-C3-D3**.\n3. That is **4** routes."
+    }
+  ]
+}

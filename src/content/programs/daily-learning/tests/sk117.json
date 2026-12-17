@@ -1,0 +1,389 @@
+{
+  "id": "sk117",
+  "programId": "daily-learning",
+  "order": 117,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01",
+    "VC2M3P02"
+  ],
+  "title": "Chance in Everyday Life",
+  "blurb": "Today you'll describe chance with words like likely and impossible, and test your ideas with experiments.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Chance words",
+      "body": "**Impossible**: it can not happen. **Unlikely**: it probably won't happen. **Likely**: it probably will. **Certain**: it will happen for sure.\n\nIn this bag, picking **red** is **likely** (5 of the 6). Picking green is **unlikely**. Picking purple is **impossible**.",
+      "image": "<svg viewBox='0 0 180 202' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 40 Q20 30 40 30 L140 30 Q160 30 160 40 L170 140 Q170 160 150 160 L30 160 Q10 160 10 140 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='50' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='110' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='110' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='110' r='15' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='90' y='192' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5 red, 1 green</text></svg>"
+    },
+    {
+      "title": "Trying it out",
+      "body": "We can **test** our idea with an **experiment**. Pick a counter, write it down with a tally, put it back, and do it again lots of times.\n\nRed should come up **most** of the time, but the results will be a little different every time we try.",
+      "image": "<svg viewBox='0 0 420 211' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='210' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 picks from the bag</text><rect x='10' y='45' width='400' height='52' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='78' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Colour</text><text x='280' y='78' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='97' width='400' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='131' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><line x1='168' y1='106' x2='168' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='179' y1='106' x2='179' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='190' y1='106' x2='190' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='201' y1='106' x2='201' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='163' y1='136' x2='206' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='230' y1='106' x2='230' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='241' y1='106' x2='241' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='252' y1='106' x2='252' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='263' y1='106' x2='263' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='225' y1='136' x2='268' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='292' y1='106' x2='292' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='303' y1='106' x2='303' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='314' y1='106' x2='314' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='325' y1='106' x2='325' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='287' y1='136' x2='330' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='354' y1='106' x2='354' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='365' y1='106' x2='365' y2='140' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='149' width='400' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='183' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='168' y1='158' x2='168' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='179' y1='158' x2='179' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='190' y1='158' x2='190' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='201' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.chance",
+        "prompt": "A bag has **6 red** counters and **nothing else**. How likely is it to pick **red**?",
+        "choices": [
+          "Unlikely",
+          "Likely",
+          "Certain",
+          "Impossible"
+        ],
+        "answer": 2,
+        "explanation": "Every counter is red, so you will get red **for sure**: it is **certain**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "How likely is this? **\"It will get dark tonight.\"**",
+      "choices": [
+        "Impossible",
+        "Unlikely",
+        "Likely",
+        "Certain"
+      ],
+      "answer": 3,
+      "explanation": "Night always comes, so it is **certain**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "How likely is this? **\"A cat will drive the school bus tomorrow.\"**",
+      "choices": [
+        "Impossible",
+        "Unlikely",
+        "Likely",
+        "Certain"
+      ],
+      "answer": 0,
+      "explanation": "Cats can not drive, so it is **impossible**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Sam picks one counter from this bag without looking. How likely is he to pick **blue**?",
+      "choices": [
+        "Impossible",
+        "Unlikely",
+        "Likely",
+        "Certain"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 220 202' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 40 Q20 30 40 30 L180 30 Q200 30 200 40 L210 140 Q210 160 190 160 L30 160 Q10 160 10 140 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='110' r='15' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='110' y='192' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7 blue, 1 yellow</text></svg>",
+      "explanation": "Most of the counters (7 of the 8) are blue, so blue is **likely**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Sam picks one counter from the same bag. How likely is he to pick **yellow**?",
+      "choices": [
+        "Impossible",
+        "Unlikely",
+        "Likely",
+        "Certain"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 220 202' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 40 Q20 30 40 30 L180 30 Q200 30 200 40 L210 140 Q210 160 190 160 L30 160 Q10 160 10 140 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='110' r='15' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='110' y='192' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7 blue, 1 yellow</text></svg>",
+      "explanation": "Only 1 of the 8 counters is yellow. It could happen, but it is **unlikely**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "This spinner is half red and half blue. Which is true?",
+      "choices": [
+        "Red and blue are equally likely.",
+        "Red is more likely.",
+        "Blue is more likely.",
+        "Red is impossible."
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='170.984' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='49.016' y='115.6' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+      "explanation": "The two parts are the same size, so red and blue are **equally likely**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Ruby spun a spinner **30** times and kept a tally. How many times did it land on **blue**?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "image": "<svg viewBox='0 0 440 263' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='28' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Ruby's 30 spins</text><rect x='10' y='45' width='420' height='52' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='80' y='78' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Colour</text><text x='290' y='78' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tally</text><rect x='10' y='97' width='420' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='131' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><line x1='168' y1='106' x2='168' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='179' y1='106' x2='179' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='190' y1='106' x2='190' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='201' y1='106' x2='201' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='163' y1='136' x2='206' y2='110' stroke='#1F2A44' stroke-width='3'/><line x1='230' y1='106' x2='230' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='241' y1='106' x2='241' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='252' y1='106' x2='252' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='263' y1='106' x2='263' y2='140' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='149' width='420' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='183' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><line x1='168' y1='158' x2='168' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='179' y1='158' x2='179' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='190' y1='158' x2='190' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='201' y1='158' x2='201' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='163' y1='188' x2='206' y2='162' stroke='#1F2A44' stroke-width='3'/><line x1='230' y1='158' x2='230' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='241' y1='158' x2='241' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='252' y1='158' x2='252' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='263' y1='158' x2='263' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='225' y1='188' x2='268' y2='162' stroke='#1F2A44' stroke-width='3'/><line x1='292' y1='158' x2='292' y2='192' stroke='#1F2A44' stroke-width='3'/><line x1='303' y1='158' x2='303' y2='192' stroke='#1F2A44' stroke-width='3'/><rect x='10' y='201' width='420' height='52' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='80' y='235' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='168' y1='210' x2='168' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='179' y1='210' x2='179' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='190' y1='210' x2='190' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='201' y1='210' x2='201' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='163' y1='240' x2='206' y2='214' stroke='#1F2A44' stroke-width='3'/><line x1='230' y1='210' x2='230' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='241' y1='210' x2='241' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='252' y1='210' x2='252' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='263' y1='210' x2='263' y2='244' stroke='#1F2A44' stroke-width='3'/><line x1='150' y1='45' x2='150' y2='253' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "Two bundles of 5 (10) and 2 more: **12**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which of these is **likely**?",
+      "choices": [
+        "You will grow 1 metre taller tonight.",
+        "It will be cold in Melbourne in July.",
+        "A dog will read you a story.",
+        "It will snow on a Darwin beach tomorrow."
+      ],
+      "answer": 1,
+      "explanation": "July is winter in Melbourne, so cold weather is **likely**. The others are impossible or nearly so."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Which spinner gives the **best** chance of landing on **yellow**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "choiceImages": [
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>yellow</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+        "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M100 100 L100.0 16.0 A84 84 0 0 1 184.0 100.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L184.0 100.0 A84 84 0 0 1 100.0 184.0 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L100.0 184.0 A84 84 0 0 1 16.0 100.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M100 100 L16.0 100.0 A84 84 0 0 1 100.0 16.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><text x='139.202' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='139.202' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><text x='60.798' y='144.802' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><text x='60.798' y='66.398' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text></svg>"
+      ],
+      "explanation": "The spinner with **3 yellow parts out of 4** has the most yellow, so it gives the best chance."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Ali wants to pick a **red** counter without looking. Which bag should he choose?",
+      "choices": [
+        "Bag A",
+        "Bag B",
+        "Both bags give the same chance",
+        "Neither bag has red"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 500 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g><path d='M20 40 Q20 30 40 30 L180 30 Q200 30 200 40 L210 100 Q210 120 190 120 L30 120 Q10 120 10 100 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='152' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 red, 1 blue</text></g><g transform='translate(270 0)'><path d='M20 40 Q20 30 40 30 L180 30 Q200 30 200 40 L210 100 Q210 120 190 120 L30 120 Q10 120 10 100 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='70' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='70' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='152' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 red, 3 blue</text></g><text x='110' y='196' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>Bag A</text><text x='380' y='196' font-size='20' text-anchor='middle' fill='#4A7BD0' font-weight='bold'>Bag B</text></svg>",
+      "explanation": "Bag A has 3 red out of 4. Bag B has only 1 red out of 4. **Bag A** gives the better chance."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "y3.chance",
+      "prompt": "Put these from **impossible** to **certain**.",
+      "items": [
+        "The sun will rise in the west.",
+        "You roll a 6 on a normal dice.",
+        "A flipped coin lands on heads.",
+        "You pick blue from a bag of 9 blue and 1 red.",
+        "Tomorrow will come after today."
+      ],
+      "explanation": "The sun never rises in the west (impossible). A 6 is 1 of 6 numbers (unlikely). Heads is equally likely. Blue is 9 of 10 (likely). Tomorrow always comes (certain)."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Leo rolled a dice **24** times. He got an **odd** number **13** times. How many times did he get an **even** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "Every roll is either odd or even. 24 − 13 = **11**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Lucy flips a coin **20** times. She guesses she will get exactly **10** heads, but she gets **12**. What does this show?",
+      "choices": [
+        "Her coin must be broken.",
+        "Heads is certain.",
+        "Next time she will get 8 heads for sure.",
+        "Results can be a little different from what we expect."
+      ],
+      "answer": 3,
+      "explanation": "Heads and tails are equally likely, but real results **vary** a bit. 12 is close to 10, so it is quite normal."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "This bag has **6 red**, **2 blue** and **2 yellow** counters. Choose **all** the colours that are **unlikely** (but could still happen).",
+      "choices": [
+        "Red",
+        "Blue",
+        "Green",
+        "Yellow"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "image": "<svg viewBox='0 0 260 202' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M20 40 Q20 30 40 30 L220 30 Q240 30 240 40 L250 140 Q250 160 230 160 L30 160 Q10 160 10 140 Z' fill='#F3E9DA' stroke='#1F2A44' stroke-width='2.5'/><rect x='90' y='18' width='80' height='16' rx='6' fill='#D9C3A0' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='210' cy='70' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='50' cy='110' r='15' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><circle cx='90' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='130' cy='110' r='15' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><circle cx='170' cy='110' r='15' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><circle cx='210' cy='110' r='15' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='130' y='192' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6 red, 2 blue, 2 yellow</text></svg>",
+      "explanation": "Blue and yellow are only 2 of the 10 each: **unlikely**. Red is 6 of 10: likely. Green is not in the bag: impossible."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Jack's spinner is **three-quarters red** and **one-quarter blue**. He spins it **20** times. Which result is the most believable?",
+      "choices": [
+        "Red 15, blue 5",
+        "Red 5, blue 15",
+        "Red 10, blue 10",
+        "Red 20, blue 0"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 1 1 17.6 110.0 Z' fill='#F28B82' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><text x='153.122' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text></svg>",
+      "explanation": "Red is the much bigger part, so red should come up a lot more often. **Red 15, blue 5** fits best."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A bag has **8** counters. Some are red and the rest are blue. Picking red and picking blue are **equally likely**. How many counters are red?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "Equally likely means the same number of each. 8 shared into 2 equal groups is **4**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "The weather forecast says rain is **very likely** tomorrow. Which is true?",
+      "choices": [
+        "It will rain for sure.",
+        "It can not rain.",
+        "It will probably rain, but it might not.",
+        "It will rain all week."
+      ],
+      "answer": 2,
+      "explanation": "Likely means it **probably** will happen. It is not certain."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Bag A has **2 red** and **2 blue** counters. Bag B has **5 red** and **5 blue**. Which bag gives a better chance of picking **red**?",
+      "choices": [
+        "Bag A",
+        "They give the same chance.",
+        "Bag B",
+        "Neither bag can give red"
+      ],
+      "answer": 1,
+      "explanation": "In **both** bags, half the counters are red. Red and blue are equally likely in each bag, so the chance is the **same**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "A jar has **3 yellow** and **7 purple** lollies. What is the **smallest** number of yellow lollies to add so that picking yellow becomes **likely**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Yellow is likely when there are **more** yellow than purple. 7 purple, so we need 8 yellow. 8 − 3 = **5**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Tom rolled a normal dice **12** times and never got a **3**. He says rolling a 3 is **impossible**. What is wrong?",
+      "choices": [
+        "A 3 is on the dice, so it can happen; 12 rolls is not many.",
+        "Nothing, he is right.",
+        "A 3 is certain on the next roll.",
+        "His dice has no 3 on it."
+      ],
+      "answer": 0,
+      "explanation": "The dice has a 3, so it is possible. In only 12 rolls, a number may just not come up yet."
+    },
+    {
+      "id": "q20",
+      "type": "multi",
+      "skill": "y3.chance",
+      "prompt": "A spinner has 4 equal parts numbered **2, 4, 6 and 8**. Choose **all** the results that are **certain**.",
+      "choices": [
+        "It lands on an even number.",
+        "It lands on a number less than 10.",
+        "It lands on 8.",
+        "It lands on an odd number.",
+        "It lands on a number more than 1."
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110.0 17.6 A92.4 92.4 0 0 1 202.4 110.0 Z' fill='#FDD663' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L202.4 110.0 A92.4 92.4 0 0 1 110.0 202.4 Z' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L110.0 202.4 A92.4 92.4 0 0 1 17.6 110.0 Z' fill='#81C995' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 110 L17.6 110.0 A92.4 92.4 0 0 1 110.0 17.6 Z' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2.5'/><text x='153.122' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='153.122' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='66.8778' y='158.722' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='66.8778' y='72.4778' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text></svg>",
+      "explanation": "Every number on it is even, less than 10 and more than 1, so those are certain. Landing on 8 is unlikely, and an odd number is impossible."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.chance",
+      "prompt": "Class 3D flipped **two** coins together **40** times. How many times did they get **one of each**?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 320 234' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='160' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Flipping two coins 40 times</text><rect x='10' y='40' width='190' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='105' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><rect x='200' y='40' width='110' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='255' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Times</text><rect x='10' y='86' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Two heads</text><rect x='200' y='86' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>9</text><rect x='10' y='132' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Two tails</text><rect x='200' y='132' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>11</text><rect x='10' y='178' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>One of each</text><rect x='200' y='178' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='207.84' font-size='19' text-anchor='middle' fill='#E8504A'>?</text></svg>",
+      "explanation": "9 + 11 = 20. 40 − 20 = **20**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "In the two-coin experiment, \"one of each\" came up about **twice** as often as two heads. Why?",
+      "choices": [
+        "Coins like to be different.",
+        "Heads is impossible.",
+        "The class did not flip properly.",
+        "There are two ways to get one of each: heads-tails and tails-heads."
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 320 234' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='160' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Flipping two coins 40 times</text><rect x='10' y='40' width='190' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='105' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Result</text><rect x='200' y='40' width='110' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='255' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Times</text><rect x='10' y='86' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Two heads</text><rect x='200' y='86' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>9</text><rect x='10' y='132' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Two tails</text><rect x='200' y='132' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>11</text><rect x='10' y='178' width='190' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='105' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>One of each</text><rect x='200' y='178' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='255' y='207.84' font-size='19' text-anchor='middle' fill='#E8504A'>?</text></svg>",
+      "explanation": "List the ways the two coins can land. One of each can happen **two** ways: coin 1 heads and coin 2 tails, **or** coin 1 tails and coin 2 heads. Two heads can happen only **one** way: both heads."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "A drawer has **6 black** socks and **2 white** socks. Which change would make picking **white** more likely than black?",
+      "choices": [
+        "Add 3 white socks",
+        "Add 5 white socks",
+        "Take out 2 black socks",
+        "Add 4 black socks"
+      ],
+      "answer": 1,
+      "explanation": "White is more likely when there are more white than black. 2 + 5 = 7 white and 6 black. Adding 3 makes only 5 white; taking out 2 black still leaves 4 black and 2 white."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.chance",
+      "prompt": "Amy and Ben play a dice game. Amy wins if the dice shows **1 or 2**. Ben wins if it shows **3, 4, 5 or 6**. Is the game fair?",
+      "choices": [
+        "Yes, they both have the same chance.",
+        "No. Amy is more likely to win.",
+        "No. Ben is more likely to win.",
+        "Yes, because there are two players."
+      ],
+      "answer": 2,
+      "explanation": "Ben has 4 numbers and Amy has only 2, so **Ben** is more likely to win. A fair game would give them 3 numbers each."
+    }
+  ]
+}

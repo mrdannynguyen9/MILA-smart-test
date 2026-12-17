@@ -1,0 +1,45 @@
+{
+  "id": "pd086",
+  "programId": "daily-learning",
+  "order": 2086,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Zero Heroes",
+  "blurb": "Subtract across zeros.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Start at **1000**. Take away **236**. Keep taking away 236 from each answer, until the number is too small to take away 236 again. What number are you left with?",
+      "inputMode": "numeric",
+      "answer": [
+        "56"
+      ],
+      "hint": "Write down each answer: 1000 − 236 is the first step.",
+      "explanation": "1. 1000 − 236 = **764**.\n2. 764 − 236 = **528**, then 528 − 236 = **292**.\n3. 292 − 236 = **56**. 56 is smaller than 236, so you stop at **56**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Tank A held **2000 L** of water, and the farm used **1248 L** of it. Tank B held **1500 L**, and the farm used **685 L** of it. Which tank has **more** water left, and how much more?",
+      "choices": [
+        "Tank B, 63 L more",
+        "Tank A, 63 L more",
+        "Tank B, 73 L more",
+        "Tank A, 73 L more"
+      ],
+      "answer": 0,
+      "hint": "Work out what is left in each tank first. Watch out for the zeros!",
+      "explanation": "1. Tank A: 2000 − 1248 = **752 L** left.\n2. Tank B: 1500 − 685 = **815 L** left.\n3. 815 − 752 = **63**, so **Tank B** has **63 L** more."
+    }
+  ]
+}

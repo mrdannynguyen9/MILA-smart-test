@@ -1,0 +1,44 @@
+{
+  "id": "pd089",
+  "programId": "daily-learning",
+  "order": 2089,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01",
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Box Puzzles",
+  "blurb": "Find the missing number.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The **across** line and the **down** line both add up to the **same total**. The 60 in the middle is in both lines. What number goes in the **?** circle?",
+      "image": "<svg viewBox='0 0 320 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='40' y1='120' x2='280' y2='120' stroke='#1F2A44' stroke-width='3'/><line x1='160' y1='20' x2='160' y2='220' stroke='#1F2A44' stroke-width='3'/><circle cx='50' cy='120' r='28' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='50' y='127.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>125</text><circle cx='160' cy='120' r='28' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='160' y='127.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>60</text><circle cx='270' cy='120' r='28' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='270' y='127.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>240</text><circle cx='160' cy='30' r='28' fill='white' stroke='#1F2A44' stroke-width='2.5'/><text x='160' y='37.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>310</text><circle cx='160' cy='210' r='28' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2.5'/><text x='160' y='217.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "hint": "Add the across line first. The down line must make the same total.",
+      "explanation": "1. Across: 125 + 60 + 240 = **425**.\n2. Down: 310 + 60 + ? = 425, so 370 + ? = 425.\n3. ? = 425 − 370 = **55**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The **same number** goes in both boxes:\n\n**250 + ☐ = 1000 − ☐**\n\nWhat is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "375"
+      ],
+      "hint": "Try a number such as 300 and work out both sides. Which side is too big?",
+      "explanation": "1. Try **300**: 250 + 300 = 550, but 1000 − 300 = 700. The right side is bigger, so try a bigger number.\n2. The two boxes together must fill the gap from 250 to 1000: that is **750**.\n3. Half of 750 is **375**. Check: 250 + 375 = **625** and 1000 − 375 = **625**. ✓"
+    }
+  ]
+}

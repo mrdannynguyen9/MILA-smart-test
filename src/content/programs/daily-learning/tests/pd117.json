@@ -1,0 +1,42 @@
+{
+  "id": "pd117",
+  "programId": "daily-learning",
+  "order": 2117,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01",
+    "VC2M3N08"
+  ],
+  "title": "Certain or Not?",
+  "blurb": "Use chance words to solve puzzles.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bag has **4 red**, **3 blue** and **1 green** counter. Ivy takes counters out **without looking** and doesn't put them back. How many must she take out to be **sure** she has **2 counters of the same colour**? Give the **smallest** number.",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "hint": "Think of the unluckiest way it could go. How many could she take with every one a different colour?",
+      "explanation": "1. Unluckiest case: her first 3 counters are all different, **red, blue and green**.\n2. There are only 3 colours, so the **4th** counter must match one of them.\n3. With 3 counters it is possible to have no pair, so she needs **4**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A spinner has **10 equal parts** coloured red, blue and green. Landing on **red** is **just as likely** as **not** landing on red. Blue has **1 more** part than green. How many parts are **blue**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "hint": "If red and not-red are equally likely, how many of the 10 parts must be red?",
+      "explanation": "1. Red and not-red are equally likely, so red is half of the spinner: **5** parts.\n2. That leaves 10 − 5 = **5** parts for blue and green.\n3. Blue has 1 more than green: 3 + 2 = 5, so blue has **3** parts."
+    }
+  ]
+}

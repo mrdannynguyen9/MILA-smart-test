@@ -1,0 +1,151 @@
+{
+  "id": "rd097",
+  "programId": "daily-learning",
+  "order": 1097,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Velcro: An Idea from a Burr",
+  "blurb": "How a walk, a dog and some sticky seeds led to an invention used on shoes and in space.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Velcro: An Idea from a Burr",
+      "kind": "Information",
+      "body": "Have you ever pulled open a shoe strap and heard a loud R-R-RIP? That strap is held together by hook-and-loop tape, often called Velcro. It is used on shoes, bags, jackets and even in spacecraft. But it was not dreamed up in a laboratory. It was invented because of a dog, a walk and some very annoying seeds.\n\n**A sticky walk**\n\nOne day in the 1940s, a Swiss engineer named George de Mestral went for a walk in the mountains with his dog. When they got home, his trousers and his dog's fur were covered in burrs. Burrs are seed cases from a plant, and they cling to anything that brushes past them. This is how the plant spreads its seeds to new places.\n\nMost people would have just picked the burrs off and grumbled. George was curious. He looked at a burr under a microscope and saw that it was covered in hundreds of tiny hooks. The hooks caught on the tiny loops of thread in his trousers and on the hairs of his dog's fur.\n\n**From burrs to tape**\n\nGeorge had an idea. What if he could make two strips of fabric, one covered in tiny hooks and the other covered in tiny loops? Press them together and they would stick. Pull them apart and they would come undone.\n\nIt was much harder than it sounded. George spent years testing different materials before he found one that worked well. He finally used nylon, a strong, smooth material made by people.\n\nHe named his invention Velcro, by joining parts of two French words: velours, meaning velvet, and crochet, meaning hook.\n\n**Learning from nature**\n\nGeorge de Mestral is one of many inventors who have copied ideas from nature. In Japan, engineers gave a fast train a long, pointed nose shaped like a kingfisher's beak. A kingfisher can dive into water with hardly a splash, and the new shape helped the train zoom out of tunnels much more quietly.\n\nVelcro is now used all around the world. Astronauts have even used it to stop food packets and tools from floating away in space.\n\nSo next time you rip open a strap, think of a curious engineer, a dog covered in burrs and a walk in the mountains. Nature might be hiding the next great invention too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What gave George de Mestral the idea for Velcro?",
+      "choices": [
+        "a broken shoe strap",
+        "burrs that stuck to his trousers and his dog's fur",
+        "a book about space",
+        "a kingfisher diving into water"
+      ],
+      "answer": 1,
+      "explanation": "The section \"A sticky walk\" says his trousers and his dog's fur \"were covered in burrs\" after their walk."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Burrs **cling** to anything that brushes past them. What does **cling** mean?",
+      "choices": [
+        "fall off",
+        "grow taller",
+        "make a loud noise",
+        "hold on tightly"
+      ],
+      "answer": 3,
+      "explanation": "Cling means to hold on tightly. The burrs held on to George's trousers and his dog's fur."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What made George different from \"most people\"?",
+      "choices": [
+        "He was curious and looked closely at the burrs.",
+        "He liked burrs.",
+        "He did not mind messy trousers.",
+        "He owned a dog."
+      ],
+      "answer": 0,
+      "explanation": "Most people would just pick the burrs off, but \"George was curious\" and looked at a burr under a microscope."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did George see under the microscope?",
+      "choices": [
+        "hundreds of tiny loops",
+        "tiny seeds with wings",
+        "hundreds of tiny hooks",
+        "little drops of glue"
+      ],
+      "answer": 2,
+      "explanation": "He \"saw that it was covered in hundreds of tiny hooks\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did it take George many years to make Velcro?",
+      "choices": [
+        "He forgot about his idea.",
+        "He was busy walking his dog.",
+        "He could not think of a name.",
+        "He had to test many materials before he found one that worked well."
+      ],
+      "answer": 3,
+      "explanation": "The text says \"It was much harder than it sounded\" and he spent years \"testing different materials\"."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the text say Velcro has been used for? Choose **two**.",
+      "choices": [
+        "shoe straps",
+        "train noses",
+        "stopping things floating away in space",
+        "fishing hooks"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text mentions shoe straps and says astronauts used Velcro to stop things \"from floating away in space\". The train nose came from a kingfisher's beak."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **Learning from nature** mostly about?",
+      "choices": [
+        "how George named Velcro",
+        "other inventions that copied ideas from nature",
+        "how burrs spread their seeds",
+        "what a kingfisher eats"
+      ],
+      "answer": 1,
+      "explanation": "This section explains that many inventors copy nature, giving the example of the train shaped like a kingfisher's beak."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer end with \"Nature might be hiding the next great invention too\"?",
+      "choices": [
+        "to encourage readers to look closely at nature for ideas",
+        "to warn readers about burrs",
+        "to explain how nylon is made",
+        "to tell readers to buy Velcro"
+      ],
+      "answer": 0,
+      "explanation": "The writer wants readers to be curious like George and look at nature for new ideas."
+    }
+  ]
+}

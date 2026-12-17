@@ -1,0 +1,43 @@
+{
+  "id": "pd102",
+  "programId": "daily-learning",
+  "order": 2102,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Eggs and Marbles",
+  "blurb": "Find fractions of a group, forwards and backwards.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A tray holds **24 eggs**. Dad drops it, and **1/4** of the eggs crack. He uses **half** of the eggs that didn't crack to bake cakes. How many **uncracked** eggs are **left**?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "hint": "First find how many eggs cracked. Then work with the eggs that are still good.",
+      "explanation": "1. 1/4 of 24 = 24 ÷ 4 = **6** cracked eggs.\n2. Eggs that didn't crack: 24 − 6 = **18**.\n3. Half of 18 = **9** used for cakes, so 18 − 9 = **9** uncracked eggs are left."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jaz gave **1/5** of her marbles to Ben and **1/10** of her marbles to Cy. She gave away **9 marbles** altogether. How many marbles did Jaz have at the **start**?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "hint": "1/5 is the same as 2 tenths. How many tenths did she give away?",
+      "explanation": "1. 1/5 is the same as **2/10**. So she gave away 2/10 + 1/10 = **3/10** of her marbles.\n2. 3 tenths are 9 marbles, so 1 tenth is 9 ÷ 3 = **3** marbles.\n3. 10 tenths make the whole: 10 × 3 = **30** marbles. Check: 1/5 of 30 = 6, 1/10 of 30 = 3, and 6 + 3 = 9 ✓"
+    }
+  ]
+}

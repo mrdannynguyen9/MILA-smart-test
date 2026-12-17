@@ -1,0 +1,47 @@
+{
+  "id": "pd084",
+  "programId": "daily-learning",
+  "order": 2084,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04",
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Count Up",
+  "blurb": "Find the difference by counting up.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Priya's book has **512** pages. She has read the first **287** pages. From now on she reads **50 pages** every day. How many more days will she need to **finish** the book?",
+      "inputMode": "numeric",
+      "suffix": "days",
+      "answer": [
+        "5"
+      ],
+      "hint": "First count up from 287 to 512 to find how many pages are left.",
+      "explanation": "1. Count up from 287: +13 to 300, +200 to 500, +12 to 512. That is **225** pages left.\n2. 4 days × 50 = 200 pages, which is not enough. 25 pages are still left.\n3. She needs a 5th day, so **5** days."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At the start of a trip, the car's distance counter shows **38 765 km**. When the family gets to Grandma's house, it shows **39 012 km**. They drive home the **same way**. What will the counter show when they get home?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "39259",
+        "39 259"
+      ],
+      "hint": "Count up from 38 765 to 39 012 to find how far it is to Grandma's house.",
+      "explanation": "1. Count up: 38 765 + 35 = 38 800, + 200 = 39 000, + 12 = 39 012. So it is 35 + 200 + 12 = **247 km** to Grandma's.\n2. Going home adds another 247 km.\n3. 39 012 + 247 = **39 259 km**."
+    }
+  ]
+}

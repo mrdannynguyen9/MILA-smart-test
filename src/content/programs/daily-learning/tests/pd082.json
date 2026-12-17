@@ -1,0 +1,50 @@
+{
+  "id": "pd082",
+  "programId": "daily-learning",
+  "order": 2082,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06",
+    "VC2M3N04",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Estimate Detective",
+  "blurb": "Use rounding to work backwards and to check.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella rounds **three** numbers to the nearest 100 and adds the rounded numbers. Her estimate is **1200**. Two of the numbers are **348** and **412**. Which of these could the **third** number be?",
+      "choices": [
+        "395",
+        "470",
+        "552",
+        "612"
+      ],
+      "answer": 1,
+      "hint": "Round 348 and 412 first. What must the third number round to?",
+      "explanation": "1. 348 rounds to **300** and 412 rounds to **400**. 300 + 400 = 700.\n2. 1200 − 700 = **500**, so the third number must round to 500.\n3. 395 → 400, **470 → 500**, 552 → 600, 612 → 600. The answer is **470**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Aunty Rosa has **$1000**. She buys a fridge for **$689**. She also wants **one** of these: a TV for **$329**, a heater for **$318**, a vacuum for **$349** or a microwave for **$305**. Every price rounds to **$300**, so they all seem fine. Which one can she **really** buy?",
+      "choices": [
+        "The TV",
+        "The heater",
+        "The vacuum",
+        "The microwave"
+      ],
+      "answer": 3,
+      "hint": "The estimate is too close to $1000 to be sure. Add each price to $689 exactly.",
+      "explanation": "1. Estimate: $700 + $300 = $1000. That is right on the limit, so check exactly.\n2. $689 + $329 = **$1018**, $689 + $318 = **$1007**, $689 + $349 = **$1038**.\n3. $689 + $305 = **$994**, which is under $1000. She can buy the **microwave**."
+    }
+  ]
+}
