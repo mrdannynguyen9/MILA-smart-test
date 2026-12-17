@@ -1,0 +1,208 @@
+{
+  "id": "sequencing-9",
+  "programId": "practice",
+  "order": 24,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 9",
+  "blurb": "Real-test level: longer texts and up to five events. Watch out for \"before\" sentences, exciting events in the middle, and questions about the very next thing.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Honey Stall",
+      "kind": "Story",
+      "body": "Every Saturday, Nadia helps her grandfather, Yusuf, at his honey stall at the farmers' market. This Saturday was the busiest one ever.\n\nThey arrived while it was still dark. As soon as Grandpa had put up the blue umbrella, Nadia lined up the jars in rows, with light honey at the front and dark honey at the back. Then she wrote the prices on a little chalkboard.\n\nAt eight o'clock, the first customer, a man with a tiny dog, bought two jars. After that, people kept coming. By ten o'clock, there were only six jars left.\n\nThen disaster struck. A gust of wind lifted the umbrella and tipped it onto the table. Three jars rolled off the edge. Nadia dived and caught one, but the other two smashed on the ground. Before Nadia could say a word, Grandpa had grabbed a bucket of water and started washing the sticky mess away.\n\n\"Never mind,\" he said, smiling. \"The bees will make more.\"\n\nWhile Grandpa mopped, Nadia sold the last four jars. On the way home, they stopped for hot chips. Grandpa said Nadia had earned the biggest share, because she had saved a jar with a dive like a footy player."
+    },
+    {
+      "id": "p2",
+      "title": "Make a Pinch Pot",
+      "kind": "Instructions",
+      "body": "A pinch pot is a small bowl that you shape with your fingers. You will need air-dry clay, a cup of water and some paint. Cover your table with newspaper first, because clay can be messy.\n\n1. Take a lump of clay about the size of an orange. Squeeze and knead it for a minute until it feels soft.\n2. Roll the clay between your hands to make a smooth ball.\n3. Push your thumb into the middle of the ball. Stop before your thumb reaches the bottom.\n4. Keeping your thumb inside, gently pinch the clay between your thumb and fingers. Turn the ball a little after each pinch, so the walls get thinner all the way around.\n5. Tap the pot gently on the table to give it a flat base.\n6. Dip a finger in the water and smooth over any cracks.\n7. Leave the pot somewhere safe to dry for two days.\n8. Once the pot is completely dry, paint it with bright colours.\n\nTip: If the clay starts to crack while you are pinching, it is getting too dry. Wet your fingers and keep going."
+    },
+    {
+      "id": "p3",
+      "title": "Don Bradman: Cricket Legend",
+      "kind": "Biography",
+      "body": "Donald Bradman is often called the greatest cricket batsman of all time.\n\nDon was born in 1908 in Cootamundra, in New South Wales. When he was a small boy, his family moved to the town of Bowral. There, he invented his own game. Using a cricket stump as a bat, he hit a golf ball against the curved stand of a water tank, then tried to hit it again as it bounced back. Hitting such a small ball with such a thin stump made his eyes and feet very quick.\n\nAs a teenager, Don played for the Bowral team, and people soon noticed how many runs he made. In 1928, at the age of twenty, he played his first Test match for Australia.\n\nFor the next twenty years, Don scored runs faster and more often than anyone had before. His very last Test innings was in England in 1948. He needed only four runs to finish with an average of 100. The crowd stood and clapped as he walked out to bat, but he was out for a duck, which means zero runs! His Test average ended up as 99.94, which is still the highest ever.\n\nThe next year, in 1949, he became Sir Donald Bradman. He died in 2001, aged ninety-two."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Grandpa put up the blue umbrella.",
+        "Nadia wrote the prices on a chalkboard.",
+        "A man with a tiny dog bought two jars.",
+        "Two jars smashed on the ground.",
+        "Nadia and Grandpa stopped for hot chips."
+      ],
+      "explanation": "Grandpa put up the umbrella, and \"**Then**\" Nadia wrote the prices. The first customer came \"**At eight o'clock**\". The jars smashed after ten o'clock, when the wind came. Hot chips were \"**On the way home**\", at the end."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What did Nadia do just **after** she lined up the jars?",
+      "choices": [
+        "She sold two jars to a man with a tiny dog.",
+        "She helped put up the blue umbrella.",
+        "She wrote the prices on a chalkboard.",
+        "She stopped for hot chips."
+      ],
+      "answer": 2,
+      "explanation": "Just after means the **very next** thing. Find the jars being lined up, then read the next sentence: \"**Then** she wrote the prices on a little chalkboard.\" The customer came later, at eight o'clock."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "\"**Before** Nadia could say a word, Grandpa had grabbed a bucket of water.\" What does this sentence tell you?",
+      "choices": [
+        "Nadia spoke first, and then Grandpa grabbed a bucket.",
+        "Grandpa grabbed a bucket before Nadia said anything.",
+        "Grandpa grabbed a bucket before the jars fell.",
+        "Nadia sold the last jars before Grandpa grabbed a bucket."
+      ],
+      "answer": 1,
+      "explanation": "**Before** tells you the other part happened first. Nadia is named first in the sentence, but Grandpa grabbed the bucket **before** she could say a word. The jars had already smashed."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "A gust of wind lifted the umbrella.",
+        "Nadia caught a jar.",
+        "Grandpa started washing away the mess.",
+        "Grandpa said Nadia had earned the biggest share."
+      ],
+      "explanation": "The wind tipped the umbrella, so three jars rolled off. Nadia **dived and caught one**. Grandpa then washed the mess away. He talked about the biggest share on the way home, at the end."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "What did Nadia do **while** Grandpa mopped?",
+      "choices": [
+        "She caught a falling jar.",
+        "She wrote the prices on a chalkboard.",
+        "She ate hot chips.",
+        "She sold the last four jars."
+      ],
+      "answer": 3,
+      "explanation": "**While** means at the same time. \"**While** Grandpa mopped, Nadia sold the last four jars.\" The chalkboard was much earlier and the chips were later."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Take a lump of clay the size of an orange.",
+        "Roll the clay into a smooth ball.",
+        "Push your thumb into the middle.",
+        "Pinch the clay between your thumb and fingers."
+      ],
+      "explanation": "Use the step numbers: **1** take the clay, **2** roll a ball, **3** push your thumb in, **4** pinch. It makes sense too: you can't pinch the walls until there is a hole in the middle."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must **already be done** before you paint the pot?",
+      "choices": [
+        "The pot must be completely dry.",
+        "The pot must be put back in water.",
+        "The clay must be rolled into a ball again.",
+        "The paint must be mixed into the clay."
+      ],
+      "answer": 0,
+      "explanation": "Step **8** says \"**Once** the pot is completely dry, paint it\". You can't paint it until it has dried for two days (step 7). Nothing in the steps puts the pot back in water, rolls it into a ball again or mixes paint into the clay."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Tap the pot to give it a flat base.",
+        "Smooth over any cracks.",
+        "Leave the pot to dry for two days.",
+        "Paint the pot."
+      ],
+      "explanation": "Steps **5**, **6**, **7** and **8**. Painting is the end result, so it is last, and it can only happen once the pot is dry."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Which step comes just **after** you push your thumb into the ball?",
+      "choices": [
+        "Paint the pot.",
+        "Roll the clay into a ball.",
+        "Pinch the clay between your thumb and fingers.",
+        "Tap the pot to make a flat base."
+      ],
+      "answer": 2,
+      "explanation": "Pushing in your thumb is step **3**. The very next step, step **4**, is to pinch the clay. Tapping is step 5 (two steps later), and painting is the last step."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Don was born in Cootamundra.",
+        "Don's family moved to Bowral.",
+        "Don played for the Bowral team.",
+        "Don played his first Test match.",
+        "Don became Sir Donald Bradman."
+      ],
+      "explanation": "Use the years and ages: born **in 1908**, moved \"**When he was a small boy**\", played for Bowral \"**As a teenager**\", first Test **in 1928**, and became Sir Donald **in 1949**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "What happened just **before** Don was out for a duck?",
+      "choices": [
+        "He played his first Test match.",
+        "The crowd stood and clapped as he walked out to bat.",
+        "He became Sir Donald Bradman.",
+        "He hit a golf ball against a water tank."
+      ],
+      "answer": 1,
+      "explanation": "Just before means **right before**, not the first thing in his life. In his last innings, \"The crowd stood and clapped as he walked out to bat, **but** he was out for a duck\". His first Test and the water tank were years earlier."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Don practised with a golf ball and a stump.",
+        "People noticed how many runs Don made.",
+        "Don was out for a duck in England.",
+        "Don died aged ninety-two."
+      ],
+      "explanation": "He practised with the golf ball and stump as a **small boy**. People noticed his runs when he was a **teenager**. The duck was in his last Test, **in 1948**, and he died **in 2001**."
+    }
+  ]
+}

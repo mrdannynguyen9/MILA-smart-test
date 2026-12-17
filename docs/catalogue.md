@@ -672,7 +672,7 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ## Practice (`practice`)
 
-19 tests, 228 questions. Ongoing: add blocks over time.
+25 tests, 300 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
@@ -691,24 +691,24 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 - Measuring word problems (`measure.problems`): 5
 - Pattern tables (`pattern.table`): 5
 - Smallest to largest (`order.smallest-largest`): 6
-- Time words (first, next, then, after, finally) (`seq.time-words`): 6
 - Comparing two numbers (`order.compare`): 7
 - Using place value to order (`order.place-value`): 7
 - Numbers on a number line (`order.number-line`): 7
 - Taking-away word problems (`sub.problems`): 7
 - Growing shape patterns (`pattern.shapes`): 7
-- Before and after (`seq.before-after`): 7
 - Knowing coins and notes (`money.coins`): 8
 - Finding the rule (`pattern.rule`): 8
+- Time words (first, next, then, after, finally) (`seq.time-words`): 8
 - Counting money (`money.count`): 9
 - Borrowing from the tens (`sub.borrow-tens`): 9
 - Taking away across a zero (`sub.zeros`): 9
 - cm, m, mL, L, g, kg (`measure.units`): 9
-- Steps in instructions (`seq.instructions`): 11
 - Growing number patterns (`pattern.growing`): 12
-- Order of events in a story (`seq.story`): 12
-- Recounts, diaries and life stories (`seq.recount`): 12
 - Measuring when it doesn't start at 0 (`measure.not-zero`): 14
+- Order of events in a story (`seq.story`): 21
+- Before and after (`seq.before-after`): 22
+- Recounts, diaries and life stories (`seq.recount`): 34
+- Steps in instructions (`seq.instructions`): 35
 
 ### Passages used
 
@@ -724,10 +724,28 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 - sequencing-4: Amira's Big Jump (Story)
 - sequencing-4: How to Plant a Seedling (Instructions)
 - sequencing-4: Lost Kelpie Rides Home in Style (News report)
+- sequencing-5: Grandad's Glasses (Story)
+- sequencing-5: Fairy Bread (Instructions)
+- sequencing-5: Harmony Day (Recount)
+- sequencing-6: The Echidna on the Track (Story)
+- sequencing-6: Make a Leaf Rubbing (Instructions)
+- sequencing-6: Our Beach Clean-Up (Recount)
+- sequencing-7: Baby Kai Comes Home (Diary)
+- sequencing-7: The Wombat Lady (Life story)
+- sequencing-7: How to Wrap a Present (Instructions)
+- sequencing-8: The Muddy Grand Final (Story)
+- sequencing-8: Make a Pom-Pom (Instructions)
+- sequencing-8: Noah's Road Trip Diary (Diary)
+- sequencing-9: The Honey Stall (Story)
+- sequencing-9: Make a Pinch Pot (Instructions)
+- sequencing-9: Don Bradman: Cricket Legend (Biography)
+- sequencing-10: Picking Day at the Orchard (Recount)
+- sequencing-10: From Cane to Sugar (Information)
+- sequencing-10: A Letter from Canberra (Letter)
 
 ### Tests
 
-money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3 · sequencing-1 Putting Events in Order · Practice 1 · sequencing-2 Putting Events in Order · Practice 2 · sequencing-3 Putting Events in Order · Practice 3 · sequencing-4 Putting Events in Order · Practice 4
+money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3 · sequencing-1 Putting Events in Order · Practice 1 · sequencing-2 Putting Events in Order · Practice 2 · sequencing-3 Putting Events in Order · Practice 3 · sequencing-4 Putting Events in Order · Practice 4 · sequencing-5 Putting Events in Order · Practice 5 · sequencing-6 Putting Events in Order · Practice 6 · sequencing-7 Putting Events in Order · Practice 7 · sequencing-8 Putting Events in Order · Practice 8 · sequencing-9 Putting Events in Order · Practice 9 · sequencing-10 Putting Events in Order · Practice 10
 
 ## Selective Entry High School (`vic-selective`)
 

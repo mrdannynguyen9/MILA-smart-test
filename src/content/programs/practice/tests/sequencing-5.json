@@ -1,0 +1,206 @@
+{
+  "id": "sequencing-5",
+  "programId": "practice",
+  "order": 20,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 5",
+  "blurb": "Three texts with four events to order. When a question says \"just before\" or \"just after\", find that event and look right next to it.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Grandad's Glasses",
+      "kind": "Story",
+      "body": "On Sunday afternoon, Grandad sat down in his armchair to read the newspaper. He reached into his shirt pocket, but his glasses were not there.\n\n\"Has anyone seen my glasses?\" he called.\n\nMei and her little brother Jun started searching. First, Mei looked under the cushions of the armchair. She found two coins and a dusty sultana, but no glasses. Next, Jun checked the kitchen bench, where Grandad always left his keys. Then they both crawled under the dining table with a torch.\n\nWhile they were under the table, Grandma came in from the garden. She took one look at Grandad and started to giggle.\n\n\"What's so funny?\" Grandad asked.\n\nGrandma pointed at the top of his head. His glasses were sitting right there, pushed up into his white hair!\n\nGrandad laughed so hard that his newspaper slid onto the floor. Then he pulled his glasses down onto his nose and gave Mei and Jun a dollar each for being such good helpers."
+    },
+    {
+      "id": "p2",
+      "title": "Fairy Bread",
+      "kind": "Instructions",
+      "body": "Fairy bread is a favourite party food in Australia. It is quick to make and very colourful.\n\nYou will need: 4 slices of white bread, soft butter, a butter knife, a chopping board, two plates and some hundreds and thousands.\n\nSteps\n1. Wash and dry your hands.\n2. Lay the slices of bread on the chopping board.\n3. Spread butter all over one side of each slice, right to the edges.\n4. Tip the hundreds and thousands onto a plate.\n5. Press each slice, buttered side down, onto the hundreds and thousands.\n6. Lift the slice up and turn it over. The sprinkles will stick to the butter.\n7. Cut each slice into four triangles.\n8. Put the triangles on the other plate and share them!"
+    },
+    {
+      "id": "p3",
+      "title": "Harmony Day",
+      "kind": "Recount",
+      "body": "On Friday, our school celebrated Harmony Day. Everyone came to school wearing something orange, because orange is the colour of Harmony Day. I wore my orange soccer socks and Dad's orange cap.\n\nThe day started with a special assembly. Before the assembly began, our class practised a song in three languages. Then we sang it on the stage in front of the whole school. I was nervous, but nobody noticed when I forgot one word.\n\nAfter recess, every class made a giant paper chain. Each person wrote where their family came from on a strip of orange paper. My strip said Lebanon and Australia. Ms Kowalski joined all the chains together and hung them along the corridor.\n\nAt lunchtime, families brought food to share. I tried Filipino spring rolls, Greek honey puffs and Samoan coconut buns. Once I had finished eating, I helped to stack the chairs.\n\nWhen I got home, I told Mum it was the best Friday of the whole term."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mei looked under the cushions.",
+        "Jun checked the kitchen bench.",
+        "Mei and Jun crawled under the table.",
+        "Grandma came in from the garden."
+      ],
+      "explanation": "The time words show the order: **First** Mei looked under the cushions, **Next** Jun checked the bench, **Then** they crawled under the table. Grandma came in **while** they were under the table."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What happened **just after** Jun checked the kitchen bench?",
+      "choices": [
+        "Grandad called, \"Has anyone seen my glasses?\"",
+        "Mei looked under the cushions.",
+        "Mei and Jun crawled under the dining table.",
+        "Grandad gave Mei and Jun a dollar each."
+      ],
+      "answer": 2,
+      "explanation": "**Just after** means the very next thing. Find the kitchen bench in the text, then read the next sentence: \"**Then** they both crawled under the dining table.\" Grandad calling out came first, and the dollars came last."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p1",
+      "prompt": "What were Mei and Jun doing **while** Grandma came in from the garden?",
+      "choices": [
+        "They were under the dining table.",
+        "They were looking under the cushions.",
+        "They were checking the kitchen bench.",
+        "They were reading the newspaper."
+      ],
+      "answer": 0,
+      "explanation": "\"**While** they were under the table, Grandma came in.\" **While** means at the same time. The cushions and the bench were searched earlier."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Grandma pointed at the top of Grandad's head.",
+        "Grandad's newspaper slid onto the floor.",
+        "Grandad pulled his glasses down onto his nose.",
+        "Grandad gave each child a dollar."
+      ],
+      "explanation": "Grandma pointed, **so** Grandad laughed and his newspaper slid off. \"**Then** he pulled his glasses down\" **and** gave each child a dollar, at the very end."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Spread butter on each slice.",
+        "Tip the hundreds and thousands onto a plate.",
+        "Press each slice onto the hundreds and thousands.",
+        "Cut each slice into triangles."
+      ],
+      "explanation": "Use the step numbers: butter is step **3**, tipping out the sprinkles is step **4**, pressing is step **5** and cutting is step **7**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must already be done **before** you can press a slice onto the hundreds and thousands?",
+      "choices": [
+        "Cut the slice into triangles.",
+        "Spread butter on the slice.",
+        "Put the triangles on the other plate.",
+        "Turn the slice over."
+      ],
+      "answer": 1,
+      "explanation": "The sprinkles stick to the **butter**, so the butter must already be on (step **3**) before you press (step **5**). The other three come after pressing."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Wash and dry your hands.",
+        "Lay the bread on the chopping board.",
+        "Lift the slice up and turn it over.",
+        "Put the triangles on the other plate."
+      ],
+      "explanation": "Steps **1, 2, 6** and **8**. You can't turn a slice over until it has been pressed onto the sprinkles, and the triangles go on the plate last, because they are the finished fairy bread."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What do you do **just after** you tip the hundreds and thousands onto a plate?",
+      "choices": [
+        "Wash and dry your hands.",
+        "Spread butter on each slice.",
+        "Share the fairy bread.",
+        "Press each slice onto the hundreds and thousands."
+      ],
+      "answer": 3,
+      "explanation": "Tipping out the sprinkles is step **4**. **Just after** means the very next step: step **5**, press each slice onto them. Washing hands is the first step and sharing is the last."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "\"**Before** the assembly began, our class practised a song in three languages.\" Which happened **first**?",
+      "choices": [
+        "The assembly began.",
+        "The class practised the song.",
+        "The class sang on the stage.",
+        "Everyone made a paper chain."
+      ],
+      "answer": 1,
+      "explanation": "**Before** tells you the other part happened first. The class practised the song, and **then** the assembly began, even though the assembly is said first in the sentence."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The class sang on the stage.",
+        "Each person wrote on a strip of orange paper.",
+        "Ms Kowalski hung the chains along the corridor.",
+        "The writer tried Filipino spring rolls."
+      ],
+      "explanation": "The singing was at the assembly at the start of the day. The paper chains were \"**After recess**\": first the strips were written, then the chains were joined and hung. The food was \"**At lunchtime**\"."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "What did the writer do **just before** helping to stack the chairs?",
+      "choices": [
+        "Put on orange soccer socks.",
+        "Told Mum it was the best Friday.",
+        "Wrote on a strip of orange paper.",
+        "Finished eating the food."
+      ],
+      "answer": 3,
+      "explanation": "\"**Once** I had finished eating, I helped to stack the chairs.\" **Just before** means the one right next to it, so it is finishing the food. The socks were the start of the day, and telling Mum was the end."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The writer put on orange soccer socks.",
+        "The writer forgot one word of the song.",
+        "The writer helped to stack the chairs.",
+        "The writer told Mum about the day."
+      ],
+      "explanation": "The socks were put on to go to school. The song was at the assembly. The chairs were stacked after lunch, and Mum heard about it \"**When I got home**\"."
+    }
+  ]
+}

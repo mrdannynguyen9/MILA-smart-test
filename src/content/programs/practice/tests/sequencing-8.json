@@ -1,0 +1,206 @@
+{
+  "id": "sequencing-8",
+  "programId": "practice",
+  "order": 23,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 8",
+  "blurb": "These texts jump around in time. Find each event in the text, look for clues like \"The day had started\", \"Before\" and days of the week, and remember: just after means the very next thing.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Muddy Grand Final",
+      "kind": "Story",
+      "body": "When the final whistle blew, the Riverside Rockets had won the under-9s grand final, three goals to two. Mei threw her arms in the air, and the whole team piled on top of her in the mud.\n\nThe day had started badly. At breakfast, Mei realised she had left her soccer boots at Nonna's house. Dad drove all the way across town to get them, and they reached the ground just before the warm-up.\n\nIn the first half, it poured with rain. The Rockets slipped and slid, and the other team scored twice. At half-time, Coach Daniel handed out orange slices and said, \"Pass the ball. Don't just kick it and run.\"\n\nBefore the second half started, the rain stopped. Sami scored first, with a header from a corner kick. Then Mei passed to Jordan, who scored the next goal to make it two all. With one minute left, Mei found a gap and kicked the ball into the top corner of the net.\n\nAfter the trophy was presented, the team posed for a photo. Mei was so muddy that her mum said she looked like a chocolate frog."
+    },
+    {
+      "id": "p2",
+      "title": "Make a Pom-Pom",
+      "kind": "Instructions",
+      "body": "Fluffy pom-poms are easy to make, and they sell fast at a market stall. You will need some cardboard, scissors, a ball of wool and a piece of string.\n\nStart by cutting out two cardboard circles about the size of a biscuit. Cut a small hole in the middle of each one, so they look like doughnuts. Hold the two circles together, one on top of the other.\n\nNow wrap the wool around the cardboard rings, going in through the hole and out around the edge. Keep wrapping until the hole is completely full. This takes a while, so you might like to listen to music as you wrap.\n\nOnce the hole is full, push the tip of your scissors between the two cardboard rings and snip all the way around the edge of the wool. Hold the middle tightly while you do this, or the wool will fall apart!\n\nNext, slide the string between the two rings, wrap it around the middle of the wool and tie a tight double knot. Only then can you pull the cardboard rings off. Finally, fluff up your pom-pom and trim any long bits so that it is nice and round."
+    },
+    {
+      "id": "p3",
+      "title": "Noah's Road Trip Diary",
+      "kind": "Diary",
+      "body": "Saturday\nWe left Adelaide at six o'clock this morning. The car was so full that my sister Lily had to hold the esky on her lap. We are driving north to visit my cousins on their farm. Tonight we are staying in a cabin in a small town.\n\nSunday\nThis was the longest day of driving. Dad let me read the map. In the afternoon, a mob of emus raced beside our car, and Lily counted eleven of them.\n\nTuesday\nWe arrived at the farm on Monday at lunchtime, but I was too tired to write. That afternoon, my cousin Aisha showed me the shearing shed and her pet lamb, Clover. Today Uncle Raj let us ride in the ute to check the water troughs. On the way back, we got a flat tyre! Uncle Raj changed it while Aisha and I collected rocks.\n\nThursday\nIt is our last day. Before we said goodbye, Aisha gave me a rock shaped like a heart. I will keep it on my desk at home. We drive home tomorrow, and this time Dad says we will only stop once."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mei realised she had left her boots at Nonna's house.",
+        "The other team scored twice.",
+        "Sami scored with a header.",
+        "The team piled on top of Mei in the mud."
+      ],
+      "explanation": "The story **starts** with the win, but that happened last! \"**The day had started badly**\" takes us back to breakfast, when Mei realised her boots were at Nonna's. The other team scored in the **first half**, Sami scored in the **second half**, and the team piled on Mei when the **final whistle** blew."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "\"**Before** the second half started, the rain stopped.\" Which happened **first**?",
+      "choices": [
+        "The rain stopped.",
+        "The second half started.",
+        "Sami scored a header.",
+        "Mei kicked the winning goal."
+      ],
+      "answer": 0,
+      "explanation": "**Before** tells you the other part happened first. The second half is said first in the sentence, but the rain stopped **before** it started."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Coach Daniel handed out orange slices.",
+        "Jordan scored a goal.",
+        "Mei kicked the ball into the top corner of the net.",
+        "The team posed for a photo."
+      ],
+      "explanation": "Orange slices came at **half-time**. In the second half, Jordan scored \"**Then**\", after Sami. Mei's goal came \"**With one minute left**\". The photo was \"**After** the trophy was presented\", at the very end."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What happened just **after** Sami scored?",
+      "choices": [
+        "The final whistle blew.",
+        "The rain stopped.",
+        "Mei passed to Jordan, who scored.",
+        "Mei kicked the ball into the top corner."
+      ],
+      "answer": 2,
+      "explanation": "Just after means the **very next** thing. Find Sami's header, then read the next sentence: \"**Then** Mei passed to Jordan, who scored\". Mei's own goal and the final whistle came later, not next."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Cut a hole in the middle of each circle.",
+        "Wrap the wool until the hole is full.",
+        "Snip around the edge of the wool.",
+        "Tie the string tightly around the middle."
+      ],
+      "explanation": "There are no step numbers, so follow the text and ask \"what must already be done?\" You cut the holes first (\"**Start by**\"). You can't wrap through the hole until it is cut. \"**Once the hole is full**\" you snip, and \"**Next**\" you tie the string."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must **already be done** before you can snip around the edge of the wool?",
+      "choices": [
+        "The cardboard rings must be pulled off.",
+        "The hole must be full of wool.",
+        "The string must be tied.",
+        "The long bits must be trimmed."
+      ],
+      "answer": 1,
+      "explanation": "\"**Once the hole is full**, push the tip of your scissors between the two cardboard rings and snip.\" You can't snip until the hole is full. Tying, pulling off the rings and trimming all come **after** the snipping."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Hold the two cardboard circles together.",
+        "Tie a tight double knot.",
+        "Pull the cardboard rings off.",
+        "Trim any long bits."
+      ],
+      "explanation": "You hold the circles together before you wrap. After snipping, you tie the knot, and \"**Only then** can you pull the cardboard rings off\". Trimming is \"**Finally**\", the end result."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What should you do **while** you snip around the edge of the wool?",
+      "choices": [
+        "Fluff up the pom-pom.",
+        "Cut out the circles.",
+        "Pull off the cardboard rings.",
+        "Hold the middle tightly."
+      ],
+      "answer": 3,
+      "explanation": "**While** means at the same time. The text says \"Hold the middle tightly **while** you do this, or the wool will fall apart!\" The other jobs come before or after the snipping."
+    },
+    {
+      "id": "q9",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The family left Adelaide.",
+        "Noah read the map.",
+        "Aisha showed Noah her pet lamb.",
+        "Uncle Raj changed a flat tyre."
+      ],
+      "explanation": "Use the days: they left Adelaide on **Saturday**, Noah read the map on **Sunday**, Aisha showed him the lamb when they arrived \"**on Monday**\" (written in the Tuesday entry), and the flat tyre was \"**Today**\", which is **Tuesday**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "On which day did the family arrive at the farm?",
+      "choices": [
+        "Sunday",
+        "Tuesday",
+        "Monday",
+        "Thursday"
+      ],
+      "answer": 2,
+      "explanation": "It is written under **Tuesday**, but Noah says \"We arrived at the farm **on Monday** at lunchtime\". He is looking back because he was too tired to write on Monday."
+    },
+    {
+      "id": "q11",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Lily held the esky on her lap.",
+        "Lily counted eleven emus.",
+        "Uncle Raj let the children ride in the ute.",
+        "Aisha gave Noah a heart-shaped rock."
+      ],
+      "explanation": "Lily held the esky when they left on **Saturday**. She counted the emus on **Sunday** afternoon. The ute ride was on **Tuesday**, and the heart rock came on the last day, **Thursday**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "What happened just **before** they got a flat tyre?",
+      "choices": [
+        "The family left Adelaide.",
+        "They rode in the ute to check the water troughs.",
+        "Aisha gave Noah a heart-shaped rock.",
+        "Noah and Aisha collected rocks."
+      ],
+      "answer": 1,
+      "explanation": "Just before means the thing **right before** it, not the first thing. Find the flat tyre: it happened \"**On the way back**\" from checking the water troughs. Collecting rocks happened while the tyre was changed, after it went flat."
+    }
+  ]
+}

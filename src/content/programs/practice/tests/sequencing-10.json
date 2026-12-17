@@ -1,0 +1,209 @@
+{
+  "id": "sequencing-10",
+  "programId": "practice",
+  "order": 25,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 10",
+  "blurb": "Real-test level again. Go back to the text for every event, number them as you find them, and read your order back like a story to check it makes sense.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Picking Day at the Orchard",
+      "kind": "Recount",
+      "body": "Last Saturday, my family spent the day at Mr and Mrs Kowalski's apple orchard in the hills. They let visitors pick their own apples.\n\nWe got there at nine o'clock. Before we were allowed into the rows of trees, Mrs Kowalski showed us how to pick an apple properly. \"Lift it up and give it a little twist,\" she said. \"Never yank it, or you might snap off next year's buds.\"\n\nMy little brother Theo and I each had a bucket. Theo could only reach the low branches, so Dad lifted him onto his shoulders. While Theo picked from up high, I searched the grass for fallen apples to feed the farm's donkey, Pickles.\n\nBy eleven o'clock, our buckets were full. We tipped them into a big wooden crate, and then Mr Kowalski weighed the crate on a scale in the shed. We had picked eight kilograms!\n\nAfter we paid, we had a picnic under the biggest tree. Pickles came to the fence and ate every apple I had saved for him, cores and all. Then, just as we were packing up, it started to rain, so we raced to the car.\n\nThat night, Mum and I baked an apple crumble. Theo fell asleep before it came out of the oven, so he had his for breakfast."
+    },
+    {
+      "id": "p2",
+      "title": "From Cane to Sugar",
+      "kind": "Information",
+      "body": "Much of the sugar in your kitchen started its life as a tall grass called sugarcane. In Australia, most sugarcane is grown in Queensland, where the weather is warm and wet.\n\nFarmers plant short pieces of cane stalk in the ground. New shoots grow from them, and after a year or more the cane is taller than an adult. Then it is ready to be harvested.\n\nA big machine called a harvester drives along the rows. It cuts the cane stalks into short pieces called billets, and the billets are tipped into bins. In many places, small trains carry the bins along narrow railway tracks to the sugar mill.\n\nAt the mill, the billets are shredded and crushed between heavy rollers to squeeze out the sweet juice. The juice is cleaned and then boiled until most of the water is gone, leaving a thick, sticky syrup. The syrup is boiled again, and tiny sugar crystals start to grow in it.\n\nLast of all, the mixture is spun very fast in a machine that works like a washing machine on its spin cycle. A dark, sticky liquid called molasses is flung out, and the sugar crystals are left behind. This raw sugar is golden brown. Most of it is sold overseas, but some is sent to a refinery to be made into white sugar."
+    },
+    {
+      "id": "p3",
+      "title": "A Letter from Canberra",
+      "kind": "Letter",
+      "body": "Dear Grandma,\n\nWe are home from Canberra, and I have so much to tell you!\n\nWe drove down on Friday after Mum finished work and got to our hotel at bedtime. On Saturday morning we went to Questacon, the science centre. My favourite part was a huge slide that drops almost straight down. My brother Kofi was too scared to try it, so he watched me from the bottom.\n\nAfter lunch, we walked to Lake Burley Griffin. Dad hired bikes, and we rode around the lake until the sun went down.\n\nOn Sunday we visited Parliament House. Before we went inside, we stood on the grass and looked up at the giant flag on top of the building. Inside, a guide showed us a room where laws are made. We weren't allowed to sit in the green chairs, but I took a photo of them.\n\nThen we went to the Australian War Memorial. While Mum and Dad read about the ship Great-Grandpa sailed on, Kofi and I found his name on a long wall of names. Mum cried a little.\n\nWe drove home that afternoon. Kofi slept the whole way, and I finished my book.\n\nI'll show you all my photos when you visit next week.\n\nLove,\nAbena"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mrs Kowalski showed the family how to pick an apple.",
+        "Dad lifted Theo onto his shoulders.",
+        "Mr Kowalski weighed the crate.",
+        "The family had a picnic under the biggest tree.",
+        "It started to rain."
+      ],
+      "explanation": "Mrs Kowalski showed them how to pick **before** they went into the trees. Dad lifted Theo while they were picking. The crate was weighed after eleven o'clock, when the buckets were full. The picnic was \"**After** we paid\", and the rain came \"**just as we were packing up**\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "\"**Before** we were allowed into the rows of trees, Mrs Kowalski showed us how to pick an apple properly.\" Which happened **first**?",
+      "choices": [
+        "The family went into the rows of trees.",
+        "Theo climbed onto Dad's shoulders.",
+        "The family filled their buckets.",
+        "Mrs Kowalski showed them how to pick an apple."
+      ],
+      "answer": 3,
+      "explanation": "**Before** tells you the other part happened first. The rows of trees are said first in the sentence, but Mrs Kowalski's lesson came **before** the family went in. The buckets and Theo's climb came after that."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p1",
+      "prompt": "What did the writer do **while** Theo picked from up high?",
+      "choices": [
+        "Tipped a bucket into the crate",
+        "Baked an apple crumble",
+        "Searched the grass for fallen apples",
+        "Fed apples to Pickles at the fence"
+      ],
+      "answer": 2,
+      "explanation": "**While** means at the same time. \"**While** Theo picked from up high, I searched the grass for fallen apples.\" Pickles ate them later, after the picnic."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What happened just **after** the family tipped their buckets into the crate?",
+      "choices": [
+        "They had a picnic under the biggest tree.",
+        "Mr Kowalski weighed the crate.",
+        "They got to the orchard at nine o'clock.",
+        "Theo had apple crumble for breakfast."
+      ],
+      "answer": 1,
+      "explanation": "Just after means the **very next** thing. \"We tipped them into a big wooden crate, **and then** Mr Kowalski weighed the crate.\" The picnic came later, after they paid."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Pickles ate the apples, cores and all.",
+        "The family raced to the car.",
+        "Theo fell asleep.",
+        "Theo ate apple crumble."
+      ],
+      "explanation": "Pickles ate the apples during the picnic. \"**Then**\" it rained and they raced to the car. \"**That night**\" Theo fell asleep before the crumble was ready, so he ate his for **breakfast** the next morning."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the order they happen.",
+      "items": [
+        "Farmers plant pieces of cane stalk.",
+        "A harvester cuts the cane into billets.",
+        "Small trains carry the bins to the mill.",
+        "Rollers squeeze out the sweet juice.",
+        "The juice is boiled into a thick syrup."
+      ],
+      "explanation": "Follow the paragraphs, and think about what must happen first: the cane must **grow** before it is cut, it must be **cut** before the trains carry it, it must reach the **mill** before it is crushed, and you need the **juice** before you can boil it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must **already have happened** before sugar crystals can grow?",
+      "choices": [
+        "The raw sugar must be sent to a refinery.",
+        "The molasses must be spun out.",
+        "The juice must be boiled into a thick syrup.",
+        "The sugar must be made white."
+      ],
+      "answer": 2,
+      "explanation": "The crystals grow in the **syrup**, so the juice must be boiled into syrup first. Spinning out the molasses, going to the refinery and turning white all come **after** the crystals have grown."
+    },
+    {
+      "id": "q8",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the order they happen.",
+      "items": [
+        "The juice is cleaned.",
+        "Sugar crystals grow in the syrup.",
+        "Molasses is spun out of the mixture.",
+        "Raw sugar is sent to a refinery."
+      ],
+      "explanation": "The juice is cleaned and boiled into syrup. Crystals grow when the syrup is boiled **again**. \"**Last of all**\" the mixture is spun and the molasses flies out. Only then is there raw sugar to send to a refinery: that is the end result."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What happens just **before** the cane is carried to the mill?",
+      "choices": [
+        "The billets are tipped into bins.",
+        "Farmers plant short pieces of cane stalk.",
+        "The billets are crushed between rollers.",
+        "The raw sugar is sent to a refinery."
+      ],
+      "answer": 0,
+      "explanation": "Just before means **right before**, not the very first step. The trains carry the **bins**, so the cut billets must already be tipped into bins. Planting is much earlier, and crushing happens at the mill, after the trip."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The family got to their hotel.",
+        "Abena went down the huge slide.",
+        "The family rode bikes around the lake.",
+        "A guide showed them a room where laws are made.",
+        "Abena and Kofi found Great-Grandpa's name."
+      ],
+      "explanation": "Use the days: the hotel was **Friday** at bedtime. On **Saturday** morning came the slide, and \"**After lunch**\" the bikes. On **Sunday** they saw Parliament House, \"**Then**\" the War Memorial."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "\"**Before** we went inside, we stood on the grass and looked up at the giant flag.\" Which happened **first**?",
+      "choices": [
+        "The family went inside Parliament House.",
+        "The family looked up at the giant flag.",
+        "A guide showed them a room.",
+        "Abena took a photo of the green chairs."
+      ],
+      "answer": 1,
+      "explanation": "**Before** tells you the other part happened first. \"Went inside\" is said first in the sentence, but they looked at the flag **before** going in. The guide and the photo were inside, so they came later."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Kofi watched Abena from the bottom of the slide.",
+        "Dad hired bikes.",
+        "Abena took a photo of the green chairs.",
+        "Mum cried a little."
+      ],
+      "explanation": "Kofi watched the slide on **Saturday morning**. Dad hired bikes \"**After lunch**\" that day. The green chairs were inside Parliament House on **Sunday**, and Mum cried at the War Memorial, which they visited **after** Parliament House."
+    }
+  ]
+}

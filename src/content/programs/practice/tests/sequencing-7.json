@@ -1,0 +1,206 @@
+{
+  "id": "sequencing-7",
+  "programId": "practice",
+  "order": 22,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 7",
+  "blurb": "A diary, a life story and some instructions. These texts don't always tell things in the order they happened, so look for days, ages and \"before\".",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Baby Kai Comes Home",
+      "kind": "Diary",
+      "body": "Monday\nMum went to the hospital early this morning, before I woke up. Nana came to stay with me. At 4 o'clock, Dad rang to say I have a baby brother! His name is Kai.\n\nTuesday\nAfter school, Nana took me to the hospital to meet Kai. He is very small and very red. He held my finger with his whole hand. Before we left, I gave him the koala toy I had bought with my pocket money.\n\nWednesday\nNana and I made a banner that says WELCOME HOME KAI and hung it over the front door.\n\nThursday\nToday Mum, Dad and Kai came home! As soon as the car stopped, I ran outside. Kai was asleep, so he didn't even see the banner.\n\nFriday\nKai cried at 2 o'clock in the morning and woke everybody up. Nana went home this afternoon. I am a bit sad, but I am going to be the best big sister ever.\n\nSaturday\nThis morning I remembered something funny. On Sunday night, the day before Kai was born, I dreamed about a baby with red hair. Kai has red hair!"
+    },
+    {
+      "id": "p2",
+      "title": "The Wombat Lady",
+      "kind": "Life story",
+      "body": "Joan Walker is 70 years old, and she still gets up in the middle of the night to feed baby wombats. She has cared for more than 300 of them. It all started a long time ago.\n\nJoan grew up on a farm at the edge of the bush. When she was seven, she found a baby wombat beside the road. Its mother had been hit by a car. Joan's father drove the baby to a vet, and Joan cried all the way home because she couldn't keep it.\n\nWhen Joan was twelve, she joined a group that planted hundreds of trees along the creek.\n\nAt 25, Joan became a vet nurse. She learned how to feed tiny animals with a bottle and how to keep them warm in a cloth pouch.\n\nIn 1998, Joan bought a small block of bushland and started a wombat shelter. Her first wombat was a joey called Button. Joan fed Button every four hours, even at night, for months. When Button was big and strong enough, Joan let her go back into the bush.\n\n\"Every wombat is like Button,\" Joan says. \"In the end, each one goes home to the bush.\""
+    },
+    {
+      "id": "p3",
+      "title": "How to Wrap a Present",
+      "kind": "Instructions",
+      "body": "Here is how to wrap a birthday present for someone in your family.\n\nYou will need: a present in a box, wrapping paper, scissors, sticky tape, a ribbon and a gift card.\n\nBefore you do anything else, peel the price sticker off the box! Then roll out the wrapping paper on the floor, pattern side down, and put the box in the middle.\n\nBefore you cut the paper, check that it is big enough to go all the way around the box, with a little extra. Then cut along a straight line.\n\nWrap the paper around the box and tape it down along the middle. Next, fold in the sides at each end, like closing an envelope, and tape them down too.\n\nOnce the paper is taped down everywhere, tie the ribbon around the box and make a bow. Last of all, write the gift card and tuck it under the bow.\n\nNow hide your present until the big day!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Dad rang to say Kai was born.",
+        "The writer gave Kai a koala toy.",
+        "Nana and the writer made a banner.",
+        "Kai cried at 2 o'clock in the morning."
+      ],
+      "explanation": "Use the days: Dad rang on **Monday**, the koala was given on **Tuesday**, the banner was made on **Wednesday**, and Kai cried on **Friday**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What happened **just before** Nana went home?",
+      "choices": [
+        "Mum went to the hospital.",
+        "Kai cried and woke everybody up.",
+        "The writer remembered a dream.",
+        "Nana and the writer made a banner."
+      ],
+      "answer": 1,
+      "explanation": "Find Nana going home (**Friday**), then look at the sentence right before it: Kai cried at 2 o'clock that morning. Mum going to hospital was the start, and remembering the dream was on Saturday, at the end."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "\"**Before** we left, I gave him the koala toy.\" Which happened **first**?",
+      "choices": [
+        "They left the hospital.",
+        "Mum, Dad and Kai came home.",
+        "Nana went home.",
+        "The writer gave Kai the koala toy."
+      ],
+      "answer": 3,
+      "explanation": "**Before** tells you the other part happened first. The writer gave Kai the koala, **then** they left the hospital. Coming home and Nana leaving were later in the week."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The writer dreamed about a baby with red hair.",
+        "Dad rang to say Kai was born.",
+        "Mum, Dad and Kai came home.",
+        "The writer remembered the dream."
+      ],
+      "explanation": "The dream is told last, but it happened **first**: on \"Sunday night, the day **before** Kai was born\". Dad rang on Monday afternoon, they came home on Thursday, and the writer **remembered** the dream on Saturday."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Joan found a baby wombat beside the road.",
+        "Joan planted trees along the creek.",
+        "Joan became a vet nurse.",
+        "Joan started a wombat shelter."
+      ],
+      "explanation": "Use the ages and years: the wombat by the road was when she was **seven**, the trees when she was **twelve**, the vet nurse job at **25**, and the shelter in **1998**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "The text **begins** by telling us that Joan is 70 and still feeds baby wombats at night. When is this?",
+      "choices": [
+        "Before Joan found the wombat by the road.",
+        "When Joan was a vet nurse.",
+        "Now, after all the other events in the text.",
+        "Before Joan met Button."
+      ],
+      "answer": 2,
+      "explanation": "Joan **is** 70: that is **now**. The text starts at the end of the story, then goes back: \"It all started a long time ago.\" Everything else happened earlier."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Joan learned to feed tiny animals with a bottle.",
+        "Joan bought a block of bushland.",
+        "Joan fed Button every four hours.",
+        "Joan let Button go back into the bush."
+      ],
+      "explanation": "She learned bottle feeding as a vet nurse at **25**. She bought the bushland in **1998**, and Button was her first wombat there. Button was let go \"**When** Button was big and strong enough\", after months of feeding."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p2",
+      "prompt": "What did Joan do **just after** she planted trees along the creek?",
+      "choices": [
+        "She became a vet nurse.",
+        "She found a baby wombat beside the road.",
+        "She cared for more than 300 wombats.",
+        "She let Button go back into the bush."
+      ],
+      "answer": 0,
+      "explanation": "Find the trees (age **twelve**), then look at the very next part: \"At **25**, Joan became a vet nurse.\" Finding the wombat was before that, and 300 wombats is where she is now."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p3",
+      "prompt": "\"**Before** you cut the paper, check that it is big enough to go all the way around the box.\" Which do you do **first**?",
+      "choices": [
+        "Check that the paper is big enough.",
+        "Cut the paper.",
+        "Tape the paper along the middle.",
+        "Tie the ribbon around the box."
+      ],
+      "answer": 0,
+      "explanation": "**Before** tells you the other part comes first. You check the size, **then** you cut, even though cutting is said first in the sentence. If you cut first, the paper might be too small!"
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p3",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Put the box in the middle of the paper.",
+        "Cut the paper along a straight line.",
+        "Tape the paper along the middle.",
+        "Fold in the sides at each end."
+      ],
+      "explanation": "You can't cut the right size until the box is on the paper to check. You can't tape the paper until it is cut and wrapped around. \"**Next**, fold in the sides at each end.\""
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p3",
+      "prompt": "What must already be done **before** you tie the ribbon around the box?",
+      "choices": [
+        "Write the gift card.",
+        "Tuck the card under the bow.",
+        "Tape the paper down everywhere.",
+        "Hide the present."
+      ],
+      "answer": 2,
+      "explanation": "\"**Once** the paper is taped down everywhere, tie the ribbon.\" So the tape comes first. The card goes \"**Last of all**\", under the bow, and hiding the present is the very end."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p3",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Peel the price sticker off the box.",
+        "Tape down the sides at each end.",
+        "Make a bow with the ribbon.",
+        "Tuck the gift card under the bow."
+      ],
+      "explanation": "\"**Before you do anything else**\", peel off the sticker. The ends are taped before the ribbon goes on. The card is tucked under the bow, so the bow must be made first: \"**Last of all**\"."
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "sequencing-6",
+  "programId": "practice",
+  "order": 21,
+  "section": "sequencing",
+  "kind": "quiz",
+  "title": "Putting Events in Order · Practice 6",
+  "blurb": "An echidna, a leaf rubbing and a beach clean-up. Watch for \"just before\", \"just after\" and sentences that start with Before or Once.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Echidna on the Track",
+      "kind": "Story",
+      "body": "Sefa and his mum were walking along a bush track near their home. Kookaburras laughed in the tall gum trees above them.\n\nHalfway up the hill, Mum stopped suddenly and held out her arm. \"Shh! Look,\" she whispered.\n\nA spiky brown ball was shuffling across the track. It was an echidna! It pushed its long snout into a crack in a log, looking for ants.\n\nSefa wanted a closer look, so he crept forward. Snap! A twig broke under his shoe. At once, the echidna started to dig. Its strong claws scooped away the dirt so fast that, in a few seconds, only its spines were showing.\n\n\"It's scared,\" Mum said softly. \"Let's sit down and keep very still.\"\n\nThey sat on a rock and waited. After a long time, the echidna slowly lifted its head out of the dirt. It sniffed the air, then waddled away into the ferns.\n\nAs soon as they got home, Sefa drew a picture of the echidna and stuck it on the fridge."
+    },
+    {
+      "id": "p2",
+      "title": "Make a Leaf Rubbing",
+      "kind": "Instructions",
+      "body": "Our class made leaf rubbings in art. They are a fun way to see the patterns on leaves.\n\nYou will need: a few fallen leaves, thin white paper, crayons with their paper peeled off, and sticky tape.\n\nFirst, go outside and collect some leaves that have already fallen to the ground. Don't pull leaves off living plants. Choose leaves that are flat and not too dry, or they will crumble.\n\nBack inside, place your leaves on the table with the bumpy side facing up. The bumpy side has the veins that make the pattern. Lay the paper over the top, and tape the corners down so the paper can't slide around.\n\nHold a crayon on its side and rub it gently across the paper. Slowly, the shape of each leaf and its veins will appear, as if by magic!\n\nWhen you have finished, take off the tape and lift up your paper. Put the leaves back in the garden for the insects."
+    },
+    {
+      "id": "p3",
+      "title": "Our Beach Clean-Up",
+      "kind": "Recount",
+      "body": "Last Wednesday, our class went to the beach to pick up rubbish. Once everyone had put on sunscreen and a hat, our teacher, Mr Abara, gave each pair a bucket and some gloves.\n\nMy partner was Lily. We started near the rocks at the end of the beach. We found bottle caps, an old thong and lots of tiny pieces of plastic. Mr Abara told us that birds and turtles can think plastic is food.\n\nAfter an hour, we carried our buckets back to the picnic area. We tipped everything onto a big sheet and sorted it into piles: plastic, glass, metal and other. The plastic pile was the biggest by far!\n\nBefore we ate our lunch under the trees, we all washed our hands at the tap. While we were eating, a seagull stole half of Kenji's sandwich.\n\nAt the end of the day, Mr Abara took a photo of our class with all the rubbish we had collected. Lily and I are going to make a poster about it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mum held out her arm.",
+        "The echidna pushed its snout into a log.",
+        "A twig snapped under Sefa's shoe.",
+        "The echidna dug into the dirt."
+      ],
+      "explanation": "Mum stopped them **first**, so they saw the echidna looking for ants. **Then** Sefa crept forward and the twig snapped. The echidna dug \"**At once**\", because the snap scared it."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p1",
+      "prompt": "What did the echidna do **just after** the twig snapped?",
+      "choices": [
+        "It shuffled across the track.",
+        "It pushed its snout into a log.",
+        "It started to dig.",
+        "It waddled away into the ferns."
+      ],
+      "answer": 2,
+      "explanation": "Find the snap in the text, then read the very next sentence: \"**At once**, the echidna started to dig.\" Shuffling across the track was earlier, and waddling away was at the end."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "seq.time-words",
+      "passageId": "p1",
+      "prompt": "What were Sefa and Mum doing **while** they waited for the echidna?",
+      "choices": [
+        "Walking up the hill.",
+        "Sitting very still on a rock.",
+        "Drawing a picture of the echidna.",
+        "Looking for ants in a log."
+      ],
+      "answer": 1,
+      "explanation": "\"They sat on a rock and waited.\" Mum said to \"sit down and keep very still\". **While** means at the same time. The walk was earlier and the picture was later, at home."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "seq.story",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "The echidna lifted its head out of the dirt.",
+        "The echidna sniffed the air.",
+        "The echidna waddled into the ferns.",
+        "Sefa stuck a picture on the fridge."
+      ],
+      "explanation": "The echidna lifted its head \"**After a long time**\". It sniffed the air, \"**then** waddled away\". Sefa drew the picture \"**As soon as** they got home\", which was last."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Collect some fallen leaves.",
+        "Place the leaves bumpy side up.",
+        "Tape the corners of the paper down.",
+        "Rub a crayon across the paper."
+      ],
+      "explanation": "There are no step numbers, so use the clues: \"**First**, go outside and collect\". You can't put the paper over the leaves until the leaves are on the table, and you rub only when the paper is taped down."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What must already be done **before** you can rub the crayon across the paper?",
+      "choices": [
+        "Lift up your paper.",
+        "Lay the paper over the leaves.",
+        "Put the leaves back in the garden.",
+        "Take off the tape."
+      ],
+      "answer": 1,
+      "explanation": "You can't rub the leaf shapes onto the paper until the paper is lying over the leaves. The other three are done \"**When you have finished**\"."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "Put these steps in the right order.",
+      "items": [
+        "Lay the paper over the leaves.",
+        "Rub a crayon across the paper.",
+        "Take off the tape.",
+        "Put the leaves back in the garden."
+      ],
+      "explanation": "The paper goes over the leaves, then you rub. \"**When you have finished**\", take off the tape, and last of all the leaves go back for the insects."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "seq.instructions",
+      "passageId": "p2",
+      "prompt": "What do you do **just after** you place the leaves on the table bumpy side up?",
+      "choices": [
+        "Lay the paper over the top.",
+        "Collect leaves that have fallen.",
+        "Put the leaves back in the garden.",
+        "Lift up your paper."
+      ],
+      "answer": 0,
+      "explanation": "**Just after** means the very next step. Find \"bumpy side facing up\", then read on: \"Lay the paper over the top\". Collecting is the first step and putting the leaves back is the last."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "seq.before-after",
+      "passageId": "p3",
+      "prompt": "\"**Before** we ate our lunch under the trees, we all washed our hands at the tap.\" Which happened **first**?",
+      "choices": [
+        "The class ate lunch.",
+        "A seagull stole half a sandwich.",
+        "Mr Abara took a photo.",
+        "The class washed their hands."
+      ],
+      "answer": 3,
+      "explanation": "**Before** tells you the other part happened first. They washed their hands, and **then** they ate lunch, even though lunch is said first in the sentence."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Mr Abara gave out buckets and gloves.",
+        "Lily and the writer found an old thong.",
+        "The class sorted the rubbish into piles.",
+        "A seagull stole half of Kenji's sandwich."
+      ],
+      "explanation": "The buckets were given out at the start. The thong was found near the rocks. The rubbish was sorted \"**After an hour**\", and the seagull came \"**While** we were eating\" lunch."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "What did the class do **just after** they carried their buckets back to the picnic area?",
+      "choices": [
+        "They tipped the rubbish onto a big sheet.",
+        "They put on sunscreen and hats.",
+        "They washed their hands at the tap.",
+        "They had a class photo taken."
+      ],
+      "answer": 0,
+      "explanation": "Find the buckets being carried back, then read the very next sentence: \"We **tipped everything onto a big sheet**\". Sunscreen was the first thing, and the photo was the last."
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "skill": "seq.recount",
+      "passageId": "p3",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Everyone put on sunscreen and a hat.",
+        "Mr Abara gave each pair a bucket.",
+        "The class washed their hands at the tap.",
+        "Mr Abara took a photo of the class."
+      ],
+      "explanation": "\"**Once** everyone had put on sunscreen\" tells you the sunscreen came before the buckets. Hand washing was before lunch, and the photo was \"**At the end of the day**\"."
+    }
+  ]
+}
