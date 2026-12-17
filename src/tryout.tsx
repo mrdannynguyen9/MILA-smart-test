@@ -95,7 +95,8 @@ function TryoutShell({ path: rawPath, onExit }: { path: string; onExit: () => vo
           <Route path="/learn/:programId/:topicId" element={<LessonView />} />
           <Route path="/prep/:id" element={<PrepTryRoute />} />
           <Route path="/practice/:programId/:topicId" element={<PracticeTopic />} />
-          <Route path="/daily-learning" element={<LearningToday />} />
+          {/* The day list only when the whole day is being tried; from a single task, Stop / Done ends the tryout. */}
+          <Route path="/daily-learning" element={path === '/daily-learning' ? <LearningToday /> : <ExitNow onExit={onExit} />} />
           <Route path="/dl/:activity" element={<DoLearning />} />
           <Route path="/dl-review/:id" element={<LearningReview />} />
           {/* Anywhere else (Today, All tests, Stop for now, Done) ends the tryout. */}
