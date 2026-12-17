@@ -7,6 +7,7 @@ import { normalise } from '../../logic/grade'
 import { speak } from '../../logic/speech'
 import { LEARNING_PROGRAM, learningAttempt } from '../../logic/learning'
 import { ActHeader } from './NumberPractice'
+import { Rich } from '../../components/Rich'
 
 type Word = { word: string; given: string; correct: boolean }
 const words = (t: QuizTest) => t.questions.filter((q): q is SpellQuestion => q.type === 'spell')
@@ -110,9 +111,10 @@ function WordRun({ list, items, mode, step, onDone }: { list: QuizTest; items: S
       <ActHeader title={title} right={<span className="muted">Word {i + 1} of {items.length}</span>} />
       <main className={`learn-card center spell-card ${checked === true ? 'right' : checked === false ? 'wrong' : ''}`}>
         <div className="learn-tag">{list.title}</div>
+        {mode === 'learn' && <SpellSteps at={!covered ? 0 : checked === null ? 2 : 3} />}
         {mode === 'learn' && !covered && (
           <>
-            <p className="muted">👀 Look at the word and 🗣 say it.</p>
+            <p className="muted">👀 Look at the word and 🗣 say it. Then cover it and write it from memory.</p>
             <div className="spell-word">{q.word}</div>
             <p className="blurb">{q.sentence}</p>
             <div className="problem-buttons">
@@ -121,11 +123,21 @@ function WordRun({ list, items, mode, step, onDone }: { list: QuizTest; items: S
             </div>
           </>
         )}
+        {mode === 'learn' && covered && (
+          <>
+            {/* Same card: the word is hidden (that is the point), then shown again to check. */}
+            {checked === null && !again ? <div className="spell-word covered" aria-label="The word is covered">🙈</div> : <div className="spell-word">{q.word}</div>}
+            <p className="blurb">{checked === null && !again ? hideWord(q.sentence, q.word) : q.sentence}</p>
+            {checked === null && !again && (
+              <button className="mini-btn" onClick={() => speak([q.word, q.sentence, q.word])}>🔊 Hear it again</button>
+            )}
+          </>
+        )}
         {covered && (
           <>
             {again && checked === null && <p className="blurb">Now type <strong>{q.word}</strong> once more, the right way.</p>}
             {mode === 'practise' && <button className="big-btn listen" onClick={() => speak([q.word, q.sentence, q.word])}>🔊 Hear the word</button>}
-            {mode === 'learn' && !again && <p className="muted">✏️ Write the word. Then check it.</p>}
+            {mode === 'learn' && !again && checked === null && <p className="muted">✏️ The word is covered. Write it from memory, then press ✓ to check.</p>}
             <form className="input-row" onSubmit={(e) => { e.preventDefault(); if (given.trim() && checked === null) check() }}>
               <input
                 className="answer-input"
@@ -144,7 +156,7 @@ function WordRun({ list, items, mode, step, onDone }: { list: QuizTest; items: S
             {checked !== null && (
               <div className="num-feedback">
                 {checked ? <strong>✅ Right!</strong> : <strong>❌ It’s spelt <span className="spell-word small">{q.word}</span></strong>}
-                {!checked && <p className="muted">{q.explanation}</p>}
+                {!checked && <p className="muted"><Rich text={q.explanation} /></p>}
                 <button className="big-btn primary" onClick={next} autoFocus>
                   {checked === false && !again ? 'Type it again ▶' : i === items.length - 1 ? 'Finish ✓' : 'Next word ▶'}
                 </button>
@@ -155,4 +167,26 @@ function WordRun({ list, items, mode, step, onDone }: { list: QuizTest; items: S
       </main>
     </div>
   )
+}
+
+const STEPS = ['👀 Look', '🗣 Say', '🙈 Cover', '✏️ Write', '✓ Check']
+
+/** Look, Say, Cover, Write, Check (the way schools teach spelling): where the child is now. */
+function SpellSteps({ at }: { at: 0 | 2 | 3 }) {
+  // Look + Say are one screen; Cover + Write are one screen; Check after ✓.
+  const on = (n: number) => (at === 0 ? n <= 1 : at === 2 ? n === 2 || n === 3 : n === 4)
+  const past = (n: number) => (at === 2 ? n <= 1 : at === 3 ? n <= 3 : false)
+  return (
+    <ol className="spell-steps">
+      {STEPS.map((s, n) => (
+        <li key={s} className={on(n) ? 'on' : past(n) ? 'past' : ''}>{s}</li>
+      ))}
+    </ol>
+  )
+}
+
+/** The sentence with the word blanked out while it is covered. */
+function hideWord(sentence: string, word: string) {
+  const re = new RegExp(`\\b${word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
+  return sentence.replace(re, '_____')
 }

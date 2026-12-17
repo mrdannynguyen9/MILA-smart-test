@@ -209,6 +209,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-17** Parent 🧪 Try it follows the child selected at the top: only that child's programs (Settings), and for Daily Learning only the Prep tasks for a Prep child or only the school-year tasks otherwise (the "Or any test" list too).
 - **2026-12-17** Report (Numeracy Full Test): money answers typed as "$3. 50c", "$4 100c", "$5 .30c". Parent: keep the NAPLAN answer format (one $ box), practise more instead. Added **6 more 💰 Money sets** (money-4 … money-9, amounts to $10, $20 and $50: writing amounts with two cents digits, 100c = $1 when adding, change from $5–$50, 90c vs $90, price tags, enough/how much more; ×2, 3, 4, 5, 10 only) and a lesson slide **Writing money in a $ box** (check c5). 2 writers + 1 independent reviewer.
 - **2026-12-18** 🧪 Try it: Stop for now / Done in a single Daily Learning task goes straight back to the Try it tab (was: the child's day list, then ✕ Exit). "The whole day" still shows the day list.
+- **2026-12-18** Spelling "Learn the words" was confusing (pressing Cover it and write looked like a new screen). Kept the school method (Look, Say, Cover, Write, Check) but made it one card: a step trail shows where the child is, the word is shown as covered 🙈 with the sentence blanked (and Hear it again), then shown again at Check. Spelling explanations now show **bold** properly.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
