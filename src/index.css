@@ -592,3 +592,5 @@ button.timer { border: none; font: inherit; font-weight: 700; color: inherit; cu
 .know.mini { min-width: 0; padding: 2px 8px; font-size: 0.85rem; }
 /* A word under a picture choice (e.g. "afternoon") stays small enough to fit the tile. */
 .prep .choice .choice-image + .choice-text { font-size: 1.3rem; }
+.voice-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.voice-row select { max-width: 100%; font-size: 1rem; padding: 6px; }

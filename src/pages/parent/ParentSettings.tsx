@@ -6,6 +6,7 @@ import { useAppData } from '../../data/AppData'
 import { maskEmail } from '../../logic/util'
 import { LearningSettings } from './LearningSettings'
 import { AVATARS } from '../../logic/avatars'
+import { VoicePicker } from './VoicePicker'
 import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName, startsOn } from '../../logic/plan'
 
 export function ParentSettings() {
@@ -150,6 +151,8 @@ export function ParentSettings() {
           </button>
         )}
       </section>
+
+      <VoicePicker />
 
       <BackupPanel />
 
