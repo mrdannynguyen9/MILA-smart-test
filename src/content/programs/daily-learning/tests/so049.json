@@ -1,0 +1,135 @@
+{
+  "id": "so049",
+  "programId": "daily-learning",
+  "order": 4049,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "air",
+  "blurb": "Three letters, one sound: air, like in chair!",
+  "timeLimitMin": 5,
+  "sound": "air",
+  "lesson": [
+    {
+      "title": "air",
+      "body": "**a**, **i** and **r** together: **air**\n\n🪑 ch**air**   h**air**   f**air**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>air</text></svg>",
+      "say": "Here are three letters that work together: the letter A, the letter I and the letter R. They make the sound in chair, hair and fair. Say them with me: chair, hair, fair."
+    },
+    {
+      "title": "air words",
+      "body": "p**air**   st**air**s   **air**",
+      "say": "You can hear it in pair, stairs and air too. We breathe air!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Find the picture that rhymes with **chair**.",
+      "say": "Which one rhymes with chair? Bear, cat, sun or dog?",
+      "choices": [
+        "🐻",
+        "🐱",
+        "☀️",
+        "🐶"
+      ],
+      "answer": 0,
+      "explanation": "Bear rhymes with chair. They end the same way."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.air",
+      "prompt": "**Hair** ends with a sound. Which **two** pictures end with it too?",
+      "say": "Tap the two that end with the same sound as hair. Chair, bus, pear or fish?",
+      "choices": [
+        "🪑",
+        "🚌",
+        "🍐",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Chair and pear end with the same sound as hair."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.air",
+      "prompt": "🪑 Which letters are at the end of **chair**?",
+      "say": "Look at the chair. Which letters are at the end of chair?",
+      "choices": [
+        "ar",
+        "air",
+        "ai",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Chair ends with the letter A, the letter I and the letter R."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word chairs. Tap the letters in order.",
+      "items": [
+        "ch",
+        "air",
+        "s"
+      ],
+      "explanation": "Chairs is C H, then the letter A, the letter I and the letter R, then S."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Tap the letters in order to make the word.",
+      "say": "Build the word stair. Tap the letters in order.",
+      "items": [
+        "s",
+        "t",
+        "air"
+      ],
+      "explanation": "Stair is S, T, then the letter A, the letter I and the letter R."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **chair**",
+      "say": "Read the word. Which picture matches it? Cheese, chair, chick or bear?",
+      "choices": [
+        "🧀",
+        "🪑",
+        "🐤",
+        "🐻"
+      ],
+      "answer": 1,
+      "explanation": "The word says chair."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.air",
+      "prompt": "Find the **two** words with **air**.",
+      "say": "Find the two words with the letter A, the letter I and the letter R. Tap them.",
+      "sentence": "I sit on the chair and brush my hair",
+      "answer": [
+        4,
+        8
+      ],
+      "explanation": "Chair and hair have the letter A, the letter I and the letter R."
+    }
+  ]
+}

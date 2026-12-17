@@ -1,0 +1,135 @@
+{
+  "id": "so059",
+  "programId": "daily-learning",
+  "order": 4059,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "wh",
+  "blurb": "Two letters, one sound: wh, like in when!",
+  "timeLimitMin": 5,
+  "sound": "wh",
+  "lesson": [
+    {
+      "title": "wh",
+      "body": "**w** and **h** together: **wh**\n\n**wh**en   🐋 **wh**ale   **wh**ip",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>wh</text></svg>",
+      "say": "Here are two letters that work together at the start of a word: W and H. They sound just like the start of web. You hear them at the start of when, whale and whip. Say them with me: when, whale, whip."
+    },
+    {
+      "title": "asking words",
+      "body": "**wh**en   **wh**at   **wh**ere   **wh**ich",
+      "say": "Lots of asking words start with W and H: when, what, where and which."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.wh",
+      "prompt": "Which picture starts like **when**?",
+      "say": "Which one starts with the same sound as when? Dog, sun, whale or cat?",
+      "choices": [
+        "🐶",
+        "☀️",
+        "🐋",
+        "🐱"
+      ],
+      "answer": 2,
+      "explanation": "Whale starts with the same sound as when."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.wh",
+      "prompt": "Find the **two** that start like **whip**.",
+      "say": "Tap the two that start with the same sound as whip. Whale, bear, wheel or apple?",
+      "choices": [
+        "🐋",
+        "🐻",
+        "🛞",
+        "🍎"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Whale and wheel start with the same sound as whip."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.wh",
+      "prompt": "Which letters are at the start of **when**?",
+      "say": "Listen: when. Which letters are at the start of when?",
+      "choices": [
+        "w",
+        "wh",
+        "ch",
+        "th"
+      ],
+      "answer": 1,
+      "explanation": "When starts with W and H."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word whip. Tap the letters in order.",
+      "items": [
+        "wh",
+        "i",
+        "p"
+      ],
+      "explanation": "Whip is W and H, then I, then P."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Make the word: tap each part in order.",
+      "say": "Build the word wheel. Tap the letters in order.",
+      "items": [
+        "wh",
+        "ee",
+        "l"
+      ],
+      "explanation": "Wheel is W and H, then E E, then L."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Can you find **which**?",
+      "say": "Find the word which. Tap it.",
+      "choices": [
+        "wish",
+        "which",
+        "chip",
+        "when"
+      ],
+      "answer": 1,
+      "explanation": "Which is W and H, then I, then C H."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.wh",
+      "prompt": "Tap the **two** words that start with **wh**.",
+      "say": "Find the two words that start with W and H. Tap them.",
+      "sentence": "We whip the cream with a whisk",
+      "answer": [
+        1,
+        6
+      ],
+      "explanation": "Whip and whisk start with W and H."
+    }
+  ]
+}

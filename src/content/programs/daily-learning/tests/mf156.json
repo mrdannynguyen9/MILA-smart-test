@@ -1,0 +1,123 @@
+{
+  "id": "mf156",
+  "programId": "daily-learning",
+  "order": 6156,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01",
+    "VC2MFN03",
+    "VC2MFN05",
+    "VC2MFN06",
+    "VC2MFA01",
+    "VC2MFSP01",
+    "VC2MFM01"
+  ],
+  "title": "Maths Fun Party: Part 1",
+  "blurb": "A maths party! Count, add, share and more.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Maths Fun Party!",
+      "body": "Hooray! Let’s have a **maths party**!",
+      "image": "<svg viewBox='0 0 420 100' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='100' fill='#FFFFFF'/><text x='50' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='130' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='210' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='290' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎉</text><text x='370' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "say": "You have learnt so much maths in Prep! Let’s have a maths party. Today we will count, add, share, find patterns, look at shapes and measure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many balloons?",
+      "say": "Count the party balloons. How many balloons are there? Eleven, twelve or thirteen?",
+      "image": "<svg viewBox='0 0 310 194' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='310' height='194' fill='#FFFFFF'/><text x='39' y='39' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='97' y='39' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='155' y='39' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='213' y='39' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='271' y='39' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='39' y='97' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='97' y='97' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='155' y='97' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='213' y='97' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='271' y='97' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='39' y='155' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='97' y='155' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='155' y='155' font-size='46' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "choices": [
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "explanation": "There are thirteen balloons: ten in the first two rows, and three more."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many altogether?",
+      "say": "There are three cupcakes on the plate. Two more cupcakes come. How many cupcakes altogether? Three, four or five?",
+      "image": "<svg viewBox='0 0 362 88' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='362' height='88' fill='#FFFFFF'/><rect x='10' y='10' width='172' height='68' rx='12' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='44' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='96' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='148' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='207' y='44' font-size='40' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>+</text><rect x='232' y='10' width='120' height='68' rx='12' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='266' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='318' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Five cupcakes altogether. Three and two more make five."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many each?",
+      "say": "Share six cookies fairly between two children. How many cookies does each child get? Three, four or five?",
+      "image": "<svg viewBox='0 0 260 264' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='260' height='264' fill='#FFFFFF'/><text x='78' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='130' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='182' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='78' y='88' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='130' y='88' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='182' y='88' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='70' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='70' cy='224' rx='50' ry='22' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='190' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='190' cy='224' rx='50' ry='22' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Three each. Six cookies shared between two is three each."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which flag comes next?",
+      "say": "The party flags go red, yellow, red, yellow, red. Which flag comes next? Yellow, red or blue?",
+      "image": "<svg viewBox='0 0 390 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='120' fill='#FFFFFF'/><path d='M 5 22 Q 195 40 385 22' fill='none' stroke='#6D4C41' stroke-width='3'/><polygon points='20,28.6 70,28.6 45,98.6' fill='#E53935' stroke='#37474F' stroke-width='2.5' stroke-linejoin='round'/><polygon points='80,34.7 130,34.7 105,104.7' fill='#FDD835' stroke='#37474F' stroke-width='2.5' stroke-linejoin='round'/><polygon points='140,37.8 190,37.8 165,107.8' fill='#E53935' stroke='#37474F' stroke-width='2.5' stroke-linejoin='round'/><polygon points='200,37.8 250,37.8 225,107.8' fill='#FDD835' stroke='#37474F' stroke-width='2.5' stroke-linejoin='round'/><polygon points='260,34.7 310,34.7 285,104.7' fill='#E53935' stroke='#37474F' stroke-width='2.5' stroke-linejoin='round'/><rect x='321' y='33.6' width='48' height='62' rx='10' fill='#FFF8E1' stroke='#FB8C00' stroke-width='3' stroke-dasharray='7 5'/><text x='345' y='65.6' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E65100' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🟡",
+        "🔴",
+        "🔵"
+      ],
+      "answer": 0,
+      "explanation": "Yellow comes next. Red, yellow, red, yellow."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which shape has 4 corners?",
+      "say": "Which shape has four corners? The circle, the triangle or the rectangle?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><circle cx='70' cy='60' r='40.5' fill='#EC407A' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='25' y='35.2' width='90' height='49.5' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The rectangle. It has four corners and four sides."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which ribbon is longer?",
+      "say": "The party ribbons are lined up. Which ribbon is longer? Red or blue?",
+      "image": "<svg viewBox='0 0 420 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='150' fill='#FFFFFF'/><line x1='40' y1='8' x2='40' y2='142' stroke='#B0BEC5' stroke-width='3' stroke-dasharray='6 5'/><rect x='40' y='33' width='200' height='24' rx='12' fill='#E53935' stroke='#37474F' stroke-width='2'/><rect x='40' y='93' width='330' height='24' rx='12' fill='#1E88E5' stroke='#37474F' stroke-width='2'/></svg>",
+      "choices": [
+        "🟥",
+        "🟦"
+      ],
+      "answer": 1,
+      "explanation": "The blue ribbon is longer. It goes further."
+    }
+  ]
+}

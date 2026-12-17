@@ -1,0 +1,108 @@
+{
+  "id": "lr093",
+  "programId": "daily-learning",
+  "order": 5093,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "The Loud Cloud",
+  "blurb": "Boom! Tog does not like the loud cloud.",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "l",
+    "j",
+    "w",
+    "sh",
+    "th",
+    "ai",
+    "igh",
+    "oo",
+    "ar",
+    "er",
+    "ou"
+  ],
+  "needsWords": [
+    "I",
+    "a",
+    "the",
+    "is",
+    "and",
+    "to",
+    "he",
+    "you",
+    "said",
+    "like",
+    "do",
+    "her",
+    "out",
+    "from",
+    "very"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Loud Cloud",
+      "kind": "Story",
+      "body": "A black cloud is up high. Boom! The cloud is very loud.\n\nPip the ant runs to her den in the ground.\n\nTog the dog runs under the bed.\n\n\"I do not like that sound,\" said Tog.\n\nKit the cat sits with Tog. \"It is just a loud cloud,\" said Kit. \"It can not get you.\"\n\nThen the rain stops.\n\nTog pops out from under the bed. He runs round and round the garden.\n\n\"Shoo, loud cloud!\" said Tog.",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#CED4DA'/><ellipse cx='90' cy='40' rx='47.6' ry='19.6' fill='#495057'/><circle cx='73.2' cy='26' r='19.6' fill='#495057'/><circle cx='106.8' cy='23.2' r='23.8' fill='#495057'/><ellipse cx='230' cy='34' rx='37.4' ry='15.4' fill='#495057'/><circle cx='216.8' cy='23' r='15.4' fill='#495057'/><circle cx='243.2' cy='20.8' r='18.7' fill='#495057'/><polygon points='160,40 146,72 158,72 148,100 178,62 164,62 174,40' fill='#FFD43B'/><text x='270' y='80' font-family='sans-serif' font-size='18' font-weight='bold' fill='#343A40' text-anchor='middle'>BOOM!</text><rect x='0' y='0' width='320' height='0' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='0' y='120' width='320' height='80' fill='#FFF3DC'/><rect x='0' y='170' width='320' height='30' fill='#D9B48A'/><rect x='65' y='166' width='170' height='18' rx='4' fill='#74C0FC'/><rect x='65' y='144' width='8' height='48' fill='#A0703C'/><rect x='227' y='158' width='8' height='34' fill='#A0703C'/><ellipse cx='87' cy='162' rx='14' ry='6' fill='#FFF'/><line x1='135.7' y1='183.9' x2='130.2' y2='177.3' stroke='#B07A4A' stroke-width='2.8' stroke-linecap='round'/><ellipse cx='145.6' cy='186.1' rx='12.1' ry='7.2' fill='#B07A4A'/><rect x='135.7' y='190.5' width='3.3' height='5.5' fill='#B07A4A'/><rect x='142.3' y='190.5' width='3.3' height='5.5' fill='#B07A4A'/><rect x='150' y='190.5' width='3.3' height='5.5' fill='#B07A4A'/><rect x='154.4' y='190.5' width='3.3' height='5.5' fill='#B07A4A'/><circle cx='159.9' cy='177.3' r='7.2' fill='#B07A4A'/><ellipse cx='165.9' cy='179.5' rx='4.4' ry='3.3' fill='#D9A877'/><circle cx='169.2' cy='178.4' r='1.4' fill='#333'/><ellipse cx='154.4' cy='177.3' rx='2.8' ry='5.5' fill='#6E4A2C'/><circle cx='161' cy='175.1' r='1.1' fill='#333'/><path d='M205.6 177.6 Q196 168 199.6 159.6' fill='none' stroke='#F4A340' stroke-width='3' stroke-linecap='round'/><ellipse cx='215.2' cy='177.6' rx='12' ry='7.8' fill='#F4A340'/><rect x='206.8' y='181.2' width='3.6' height='4.8' fill='#F4A340'/><rect x='221.2' y='181.2' width='3.6' height='4.8' fill='#F4A340'/><polygon points='224.8,164.4 226,156 230.8,162' fill='#F4A340'/><polygon points='233.2,162 238,156 239.2,164.4' fill='#F4A340'/><circle cx='232' cy='168' r='7.8' fill='#F4A340'/><circle cx='229' cy='166.8' r='1.2' fill='#333'/><circle cx='235' cy='166.8' r='1.2' fill='#333'/><circle cx='232' cy='170.4' r='1.1' fill='#E86A8B'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who runs under the bed?",
+      "say": "Who runs under the bed? A cat, an ant, a dog or an owl?",
+      "choices": [
+        "🐱",
+        "🐜",
+        "🐶",
+        "🦉"
+      ],
+      "answer": 2,
+      "explanation": "Tog the dog runs under the bed."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What is very loud?",
+      "say": "What is very loud? A drum, a car, a train or a cloud?",
+      "choices": [
+        "🥁",
+        "🚗",
+        "🚂",
+        "☁️"
+      ],
+      "answer": 3,
+      "explanation": "The big black cloud is very loud."
+    }
+  ]
+}

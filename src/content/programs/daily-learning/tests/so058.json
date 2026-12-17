@@ -1,0 +1,136 @@
+{
+  "id": "so058",
+  "programId": "daily-learning",
+  "order": 4058,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ie",
+  "blurb": "Two letters, one sound: ie, like in pie!",
+  "timeLimitMin": 5,
+  "sound": "ie",
+  "lesson": [
+    {
+      "title": "ie",
+      "body": "**i** and **e** together: **ie**\n\n🥧 p**ie**   👔 t**ie**   l**ie**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ie</text></svg>",
+      "say": "Here are two letters that work together: the letter I and the letter E. They make the sound at the end of pie, tie and lie. Say them with me: pie, tie, lie."
+    },
+    {
+      "title": "ie and igh",
+      "body": "p**ie**   n**igh**t\n\ncr**ie**d   fr**ie**d",
+      "say": "Pie and night have the same sound. Night has the letters I, G and H, and pie has the letter I and the letter E. You can hear it in cried and fried too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Pick the picture that rhymes with **pie**.",
+      "say": "Which one rhymes with pie? Hat, tie, sock or bag?",
+      "choices": [
+        "🎩",
+        "👔",
+        "🧦",
+        "👜"
+      ],
+      "answer": 1,
+      "explanation": "Tie rhymes with pie. They end the same way."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ie",
+      "prompt": "Which **two** pictures share the sound in **tie**?",
+      "say": "Tap the two that have the same sound as tie. Kite, dog, lion or bee?",
+      "choices": [
+        "🪁",
+        "🐶",
+        "🦁",
+        "🐝"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Kite and lion have the same sound as tie."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ie",
+      "prompt": "🥧 Which letters are at the end of **pie**?",
+      "say": "Look at the pie. Which letters are at the end of pie?",
+      "choices": [
+        "i",
+        "ie",
+        "ee",
+        "ea"
+      ],
+      "answer": 1,
+      "explanation": "Pie ends with the letter I and the letter E."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Tap the letters in order to make the word.",
+      "say": "Build the word tied. Tap the letters in order.",
+      "items": [
+        "t",
+        "ie",
+        "d"
+      ],
+      "explanation": "Tied is T, then the letter I and the letter E, then D."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Put the letters in order to build the word.",
+      "say": "Build the word cried. Tap the letters in order.",
+      "items": [
+        "c",
+        "r",
+        "ie",
+        "d"
+      ],
+      "explanation": "Cried is C, R, then the letter I and the letter E, then D."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **pie**",
+      "say": "Read the word. Which picture matches it? Pizza, pie, cake or apple?",
+      "choices": [
+        "🍕",
+        "🥧",
+        "🎂",
+        "🍎"
+      ],
+      "answer": 1,
+      "explanation": "The word says pie."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ie",
+      "prompt": "Find the **two** words that have **ie**.",
+      "say": "Find the two words with the letter I and the letter E. Tap them.",
+      "sentence": "We tried the hot pie",
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Tried and pie have the letter I and the letter E."
+    }
+  ]
+}

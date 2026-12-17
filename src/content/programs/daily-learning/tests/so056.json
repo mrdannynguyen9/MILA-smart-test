@@ -1,0 +1,136 @@
+{
+  "id": "so056",
+  "programId": "daily-learning",
+  "order": 4056,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ew",
+  "blurb": "Two letters, one sound: ew, like in new!",
+  "timeLimitMin": 5,
+  "sound": "ew",
+  "lesson": [
+    {
+      "title": "ew",
+      "body": "**e** and **w** together: **ew**\n\nn**ew**   f**ew**   ch**ew**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ew</text></svg>",
+      "say": "Here are two letters that work together: the letter E and the letter W. They make the sound at the end of new, few and chew. Say them with me: new, few, chew."
+    },
+    {
+      "title": "ew words",
+      "body": "fl**ew**   gr**ew**   dr**ew**   scr**ew**",
+      "say": "You can hear it at the end of flew, grew, drew and screw too. The bird flew up to its nest!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which picture ends with the same sound as **chew**?",
+      "say": "Which one ends like chew? Cat, kangaroo, bed or fish?",
+      "choices": [
+        "🐱",
+        "🦘",
+        "🛏️",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Kangaroo ends like chew. They end with the same sound."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ew",
+      "prompt": "Listen to **new**. Tap the **two** pictures with that sound.",
+      "say": "Tap the two that have the same sound as new. Shoe, pig, moon or duck?",
+      "choices": [
+        "👞",
+        "🐷",
+        "🌙",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Shoe and moon have the same sound as new."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ew",
+      "prompt": "Which letters are at the end of **grew**?",
+      "say": "Listen: grew. Which letters are at the end of grew?",
+      "choices": [
+        "e",
+        "ew",
+        "ow",
+        "aw"
+      ],
+      "answer": 1,
+      "explanation": "Grew ends with the letter E and the letter W."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Put the letters in order to build the word.",
+      "say": "Build the word stew. Tap the letters in order.",
+      "items": [
+        "s",
+        "t",
+        "ew"
+      ],
+      "explanation": "Stew is S, T, then the letter E and the letter W."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word screw. Tap the letters in order.",
+      "items": [
+        "s",
+        "c",
+        "r",
+        "ew"
+      ],
+      "explanation": "Screw is S, C, R, then the letter E and the letter W."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Tap the word that says **flew**.",
+      "say": "Find the word flew. Tap it.",
+      "choices": [
+        "flew",
+        "few",
+        "flag",
+        "fell"
+      ],
+      "answer": 0,
+      "explanation": "Flew is F, L, then the letter E and the letter W."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ew",
+      "prompt": "Find **two** words with **ew**. Tap them.",
+      "say": "Find the two words with the letter E and the letter W. Tap them.",
+      "sentence": "The dog can chew the new mat",
+      "answer": [
+        3,
+        5
+      ],
+      "explanation": "Chew and new have the letter E and the letter W."
+    }
+  ]
+}

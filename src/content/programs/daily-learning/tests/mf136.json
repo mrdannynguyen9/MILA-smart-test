@@ -1,0 +1,108 @@
+{
+  "id": "mf136",
+  "programId": "daily-learning",
+  "order": 6136,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Adding or Taking Away?",
+  "blurb": "More come, or some go?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Adding or taking away?",
+      "body": "➕ More come: **adding**. ➖ Some go away: **taking away**.",
+      "image": "<svg viewBox='0 0 756 345' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='756' height='345' fill='#FFFFFF'/><rect x='5' y='5' width='746' height='160' rx='16' fill='#E8F5E9' stroke='#2E7D32' stroke-width='3'/><text x='60' y='85' font-size='64' text-anchor='middle' dominant-baseline='central'>➕</text><g transform='translate(115 10)'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><ellipse cx='160' cy='84' rx='146.0' ry='52' fill='#90CAF9' stroke='#1E88E5' stroke-width='4'/><text x='108' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='160' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='212' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='5' y='175' width='746' height='160' rx='16' fill='#FFEBEE' stroke='#C62828' stroke-width='3'/><text x='60' y='255' font-size='64' text-anchor='middle' dominant-baseline='central'>➖</text><g transform='translate(115 180)'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='16' y='120' width='288' height='10' rx='5' fill='#8D6E63'/><text x='108' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='160' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='212' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><line x1='322' y1='65' x2='408' y2='65' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,74 408,65 392.4,56' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+      "say": "At the top, two more ducks are coming to join the three on the pond. More come, so that is adding. There will be more. The plus sign means adding. At the bottom, two birds fly away from the branch. Some go away, so that is taking away. There will be fewer. The minus sign means taking away."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Four ducks are on the pond. Two more ducks swim over to join them. Is this adding or taking away? Tap the plus for adding, or the minus for taking away.",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><ellipse cx='160' cy='84' rx='146.0' ry='52' fill='#90CAF9' stroke='#1E88E5' stroke-width='4'/><text x='82' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='134' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='186' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='238' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 0,
+      "explanation": "Adding. More ducks come, so there will be more."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Six birds were on the branch. Two birds fly away. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='16' y='120' width='288' height='10' rx='5' fill='#8D6E63'/><text x='82' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='134' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='186' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='238' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><line x1='322' y1='65' x2='408' y2='65' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,74 408,65 392.4,56' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 1,
+      "explanation": "Taking away. Some birds go, so there will be fewer."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Five bees are on the flowers. Three more bees buzz over. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='14' y='38' width='292' height='92' rx='14' fill='#C5E1A5' stroke='#7CB342' stroke-width='4'/><circle cx='67' cy='84' r='8' fill='#F8BBD0'/><circle cx='59.4' cy='94.5' r='8' fill='#F8BBD0'/><circle cx='47.1' cy='90.5' r='8' fill='#F8BBD0'/><circle cx='47.1' cy='77.5' r='8' fill='#F8BBD0'/><circle cx='59.4' cy='73.5' r='8' fill='#F8BBD0'/><circle cx='56' cy='84' r='6' fill='#FFEB3B'/><circle cx='119' cy='84' r='8' fill='#F8BBD0'/><circle cx='111.4' cy='94.5' r='8' fill='#F8BBD0'/><circle cx='99.1' cy='90.5' r='8' fill='#F8BBD0'/><circle cx='99.1' cy='77.5' r='8' fill='#F8BBD0'/><circle cx='111.4' cy='73.5' r='8' fill='#F8BBD0'/><circle cx='108' cy='84' r='6' fill='#FFEB3B'/><circle cx='171' cy='84' r='8' fill='#F8BBD0'/><circle cx='163.4' cy='94.5' r='8' fill='#F8BBD0'/><circle cx='151.1' cy='90.5' r='8' fill='#F8BBD0'/><circle cx='151.1' cy='77.5' r='8' fill='#F8BBD0'/><circle cx='163.4' cy='73.5' r='8' fill='#F8BBD0'/><circle cx='160' cy='84' r='6' fill='#FFEB3B'/><circle cx='223' cy='84' r='8' fill='#F8BBD0'/><circle cx='215.4' cy='94.5' r='8' fill='#F8BBD0'/><circle cx='203.1' cy='90.5' r='8' fill='#F8BBD0'/><circle cx='203.1' cy='77.5' r='8' fill='#F8BBD0'/><circle cx='215.4' cy='73.5' r='8' fill='#F8BBD0'/><circle cx='212' cy='84' r='6' fill='#FFEB3B'/><circle cx='275' cy='84' r='8' fill='#F8BBD0'/><circle cx='267.4' cy='94.5' r='8' fill='#F8BBD0'/><circle cx='255.1' cy='90.5' r='8' fill='#F8BBD0'/><circle cx='255.1' cy='77.5' r='8' fill='#F8BBD0'/><circle cx='267.4' cy='73.5' r='8' fill='#F8BBD0'/><circle cx='264' cy='84' r='6' fill='#FFEB3B'/><text x='56' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='108' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='160' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='212' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='264' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='513' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='565' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐝</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 0,
+      "explanation": "Adding. More bees join in."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "There were seven cupcakes on the plate. Two cupcakes get eaten. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><ellipse cx='160' cy='84' rx='146.0' ry='52' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><text x='56' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='108' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='160' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='212' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='264' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><line x1='322' y1='65' x2='408' y2='65' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,74 408,65 392.4,56' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 1,
+      "explanation": "Taking away. Two cupcakes go, so there are fewer on the plate."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Eight sheep were in the paddock. Three sheep walk out through the gate. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='14' y='38' width='292' height='92' rx='14' fill='#C5E1A5' stroke='#7CB342' stroke-width='4'/><text x='56' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='108' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='160' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='212' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='264' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='513' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='565' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐑</text><line x1='322' y1='65' x2='408' y2='65' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,74 408,65 392.4,56' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 1,
+      "explanation": "Taking away. Three sheep leave the paddock."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Mia has five shells in her bucket. She finds two more and puts them in. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='14' y='38' width='292' height='92' rx='14' fill='#FFE0B2' stroke='#E0A060' stroke-width='4'/><text x='56' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='108' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='160' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='212' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='264' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='539' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 0,
+      "explanation": "Adding. Mia puts more shells in, so she has more."
+    }
+  ]
+}

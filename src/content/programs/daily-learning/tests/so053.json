@@ -1,0 +1,135 @@
+{
+  "id": "so053",
+  "programId": "daily-learning",
+  "order": 4053,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ir",
+  "blurb": "Two letters, one sound: ir, like in girl!",
+  "timeLimitMin": 5,
+  "sound": "ir",
+  "lesson": [
+    {
+      "title": "ir",
+      "body": "**i** and **r** together: **ir**\n\n👧 g**ir**l   🐦 b**ir**d   👕 sh**ir**t",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ir</text></svg>",
+      "say": "Here are two letters that work together: the letter I and the letter R. They make the sound in the middle of girl, bird and shirt. Say them with me: girl, bird, shirt."
+    },
+    {
+      "title": "ir and ur",
+      "body": "b**ir**d   b**ur**n\n\nf**ir**st   sk**ir**t   th**ir**d",
+      "say": "Bird and burn have the same sound. Burn has the letter U and the letter R, and bird has the letter I and the letter R. You can hear it in first, skirt and third too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ir",
+      "prompt": "Tap the picture with the same middle sound as **girl**.",
+      "say": "Which one has the same middle sound as girl? Dog, bird, cat or fish?",
+      "choices": [
+        "🐶",
+        "🐦",
+        "🐱",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Bird has the same middle sound as girl."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ir",
+      "prompt": "Listen to **shirt**. Find **two** pictures with its middle sound.",
+      "say": "Tap the two that have the same sound as the middle of shirt. Girl, burger, pig or duck?",
+      "choices": [
+        "👧",
+        "🍔",
+        "🐷",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Girl and burger have the same sound as shirt."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ir",
+      "prompt": "🐦 Which letters are in the middle of **bird**?",
+      "say": "Look at the bird. Which letters are in the middle of bird?",
+      "choices": [
+        "ir",
+        "i",
+        "ar",
+        "or"
+      ],
+      "answer": 0,
+      "explanation": "Bird has the letter I and the letter R in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "👧 Make the word: tap each part in order.",
+      "say": "Build the word girl. Tap the letters in order.",
+      "items": [
+        "g",
+        "ir",
+        "l"
+      ],
+      "explanation": "Girl is G, then the letter I and the letter R, then L."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "👕 Tap the letters in order to make the word.",
+      "say": "Build the word shirt. Tap the letters in order.",
+      "items": [
+        "sh",
+        "ir",
+        "t"
+      ],
+      "explanation": "Shirt is S H, then the letter I and the letter R, then T."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **bird**",
+      "say": "Read the word. Which picture matches it? Bed, bird, girl or bee?",
+      "choices": [
+        "🛏️",
+        "🐦",
+        "👧",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "The word says bird."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ir",
+      "prompt": "Find the **two** words with **ir** and tap them.",
+      "say": "Find the two words with the letter I and the letter R. Tap them.",
+      "sentence": "The girl has a red shirt",
+      "answer": [
+        1,
+        5
+      ],
+      "explanation": "Girl and shirt have the letter I and the letter R."
+    }
+  ]
+}

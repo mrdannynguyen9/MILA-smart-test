@@ -1,0 +1,139 @@
+{
+  "id": "so060",
+  "programId": "daily-learning",
+  "order": 4060,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ph",
+  "blurb": "Two letters, one sound: ph, like in phone!",
+  "timeLimitMin": 5,
+  "sound": "ph",
+  "lesson": [
+    {
+      "title": "ph",
+      "body": "**p** and **h** together: **ph**\n\n📱 **ph**one   **ph**oto   🐬 dol**ph**in",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ph</text></svg>",
+      "say": "Here are two letters that work together: P and H. They sound just like the start of fish. You hear them in phone, photo and dolphin. Say them with me: phone, photo, dolphin."
+    },
+    {
+      "title": "ph words",
+      "body": "gra**ph**   ele**ph**ant   al**ph**abet",
+      "say": "You can hear them in graph, elephant and alphabet too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ph",
+      "prompt": "Tap the picture that starts like **phone**.",
+      "say": "Which one starts with the same sound as phone? Dog, fish, pig or bee?",
+      "choices": [
+        "🐶",
+        "🐟",
+        "🐷",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "Fish starts with the same sound as phone."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ph",
+      "prompt": "**Photo** starts with P and H. Which **two** animals have P and H in them?",
+      "say": "Tap the two that have the sound from the start of photo. Dolphin, cat, elephant or bear?",
+      "choices": [
+        "🐬",
+        "🐱",
+        "🐘",
+        "🐻"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Dolphin and elephant have P and H in them."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ph",
+      "prompt": "📱 Which letters are at the start of **phone**?",
+      "say": "Look at the phone. Which letters are at the start of phone?",
+      "choices": [
+        "f",
+        "p",
+        "ph",
+        "sh"
+      ],
+      "answer": 2,
+      "explanation": "Phone starts with P and H."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🐬 Put the letters in order to build the word.",
+      "say": "Build the word dolphin. Tap the letters in order.",
+      "items": [
+        "d",
+        "o",
+        "l",
+        "ph",
+        "i",
+        "n"
+      ],
+      "explanation": "Dolphin is D, O, L, then P and H, then I, N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Tap the letters in order to make the word.",
+      "say": "Build the word graph. A graph is a picture that shows how many. Tap the letters in order.",
+      "items": [
+        "g",
+        "r",
+        "a",
+        "ph"
+      ],
+      "explanation": "Graph is G, R, the letter A, then P and H."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **dolphin**",
+      "say": "Read the word. Which picture matches it? Fish, dolphin, shark or whale?",
+      "choices": [
+        "🐟",
+        "🐬",
+        "🦈",
+        "🐋"
+      ],
+      "answer": 1,
+      "explanation": "The word says dolphin."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ph",
+      "prompt": "Which **two** words have **ph**? Tap them.",
+      "say": "Find the two words with P and H. Tap them.",
+      "sentence": "I can see an elephant and a dolphin",
+      "answer": [
+        4,
+        7
+      ],
+      "explanation": "Elephant and dolphin have P and H."
+    }
+  ]
+}

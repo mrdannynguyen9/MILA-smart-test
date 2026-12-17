@@ -247,7 +247,7 @@ function checkPrep(where, t, program) {
         err(where, `"${w}" uses a sound not taught in Prep (long vowel, vowel pair, ar/er/or or y): use it only as a Magic Word (needsWords)`)
     }
     const count = (t.passages[0].body.match(/[A-Za-z']+/g) ?? []).length
-    if (count < 8 || count > 80) warn.push(`${where}: story has ${count} words (aim for 15–60)`)
+    if (count < 8 || count > 80) warn.push(`${where}: story has ${count} words (aim for 15–80)`)
   }
   if (t.section === 'mathsfun') {
     const n = t.questions?.length ?? 0

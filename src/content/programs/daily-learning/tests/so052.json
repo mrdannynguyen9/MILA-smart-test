@@ -1,0 +1,132 @@
+{
+  "id": "so052",
+  "programId": "daily-learning",
+  "order": 4052,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "oy",
+  "blurb": "Two letters, one sound: oy, like in boy!",
+  "timeLimitMin": 5,
+  "sound": "oy",
+  "lesson": [
+    {
+      "title": "oy",
+      "body": "**o** and **y** together: **oy**\n\n👦 b**oy**   t**oy**   j**oy**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>oy</text></svg>",
+      "say": "Here are two letters that work together: the letter O and the letter Y. They make the sound at the end of boy, toy and joy. Say them with me: boy, toy, joy."
+    },
+    {
+      "title": "oi or oy?",
+      "body": "c**oi**n   b**oy**\n\n**oi**l   t**oy**",
+      "say": "Coin and boy have the same sound. The letter O and the letter I go in the middle of a word, like coin. The letter O and the letter Y go at the end, like boy and toy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.oy",
+      "prompt": "**Boy** ends with a sound. Which picture has that sound too?",
+      "say": "Which one has the same sound as boy? Frog, coin, bee or duck?",
+      "choices": [
+        "🐸",
+        "🪙",
+        "🐝",
+        "🦆"
+      ],
+      "answer": 1,
+      "explanation": "Coin has the same sound as boy."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Tap the one that rhymes with **toy**.",
+      "say": "Which one rhymes with toy? Boy, girl, dog or tree?",
+      "choices": [
+        "👦",
+        "👧",
+        "🐶",
+        "🌳"
+      ],
+      "answer": 0,
+      "explanation": "Boy rhymes with toy. They end the same way."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.oy",
+      "prompt": "Which letters come at the end of **toy**?",
+      "say": "Listen: toy. Which letters are at the end of toy?",
+      "choices": [
+        "oi",
+        "oy",
+        "ow",
+        "ay"
+      ],
+      "answer": 1,
+      "explanation": "Toy ends with the letter O and the letter Y."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Put the letters in order to build the word.",
+      "say": "Build the word boys. Tap the letters in order.",
+      "items": [
+        "b",
+        "oy",
+        "s"
+      ],
+      "explanation": "Boys is B, then the letter O and the letter Y, then S."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word toys. Tap the letters in order.",
+      "items": [
+        "t",
+        "oy",
+        "s"
+      ],
+      "explanation": "Toys is T, then the letter O and the letter Y, then S."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **boy**",
+      "say": "Read the word. Which picture matches it? Boy, girl, bee or teddy?",
+      "choices": [
+        "👦",
+        "👧",
+        "🐝",
+        "🧸"
+      ],
+      "answer": 0,
+      "explanation": "The word says boy."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.oy",
+      "prompt": "Tap **two** words with **oy** in them.",
+      "say": "Find the two words with the letter O and the letter Y. Tap them.",
+      "sentence": "The boy has a toy",
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Boy and toy have the letter O and the letter Y."
+    }
+  ]
+}

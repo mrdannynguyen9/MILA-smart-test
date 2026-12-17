@@ -131,13 +131,13 @@ Same formats and rules; writers plus independent reviewers.
   holds more and heavier (a balance); asking a yes/no question and showing the answers; review.
   Codes VC2MFN04–N06, VC2MFA01, VC2MFM01, VC2MFSP02, VC2MFST01.
 
-### Prep Term 4 (written 2026-12-17)
+### Prep Term 4 (written and reviewed 2026-12-17)
 
 Same formats and rules; writers plus independent reviewers.
 - **Sound of the Day** so049–so060 (order 4049–4060), in this order: **air, ay, ou, oy, ir, ue, aw, ew, ea, ie, wh, ph**
   (air *chair*, ay *day*, ou *cloud*, oy *boy*, ir *girl*, ue *blue*, aw *saw*, ew *new*, ea *eat* (only the sound in
   *eat*), ie *pie*, wh *when*, ph *phone*). Codes VC2EFLY03–06.
-- **Little Reader** lr091–lr120 (order 5091–5120): stories that bring in these sounds, 60–110 words, more dialogue,
+- **Little Reader** lr091–lr120 (order 5091–5120): stories that bring in these sounds, 60–80 words, more dialogue,
   Magic Words up to about number 85; the last few are end-of-Prep celebration stories.
 - **Magic Words**: 20 more (71–90): very, every, pretty, only, other, does, goes, done, great, know, these, those,
   eyes, laugh, half, buy, mother, father, brother, give.

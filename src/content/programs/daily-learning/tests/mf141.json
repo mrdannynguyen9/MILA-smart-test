@@ -1,0 +1,118 @@
+{
+  "id": "mf141",
+  "programId": "daily-learning",
+  "order": 6141,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Pattern Rules: What's the Rule?",
+  "blurb": "Find the part that repeats.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "The pattern rule",
+      "body": "The **rule** is the part that repeats: **apple, banana**.",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='452' height='92' fill='#FFFFFF'/><rect x='13' y='6' width='138' height='80' rx='14' fill='#E3F2FD' stroke='#90CAF9' stroke-width='2'/><rect x='157' y='6' width='138' height='80' rx='14' fill='#E3F2FD' stroke='#90CAF9' stroke-width='2'/><rect x='301' y='6' width='138' height='80' rx='14' fill='#E3F2FD' stroke='#90CAF9' stroke-width='2'/><text x='46' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='118' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='190' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='262' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='334' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='406' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🍌</text></svg>",
+      "say": "Every pattern has a rule. The rule is the part that goes again and again. Here the rule is apple, banana. Apple, banana, apple, banana, apple, banana."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is the rule?",
+      "say": "Dog, cat, dog, cat, dog, cat. What is the rule? Dog, dog? Dog, cat? Or cat, cat? Tap the card.",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='452' height='92' fill='#FFFFFF'/><text x='46' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='118' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='190' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='262' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='334' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='406' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The rule is dog, cat. Dog, cat goes again and again."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is the rule?",
+      "say": "Red, blue, blue, red, blue, blue. What is the rule? Red, blue? Red, red, blue? Or red, blue, blue?",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='452' height='92' fill='#FFFFFF'/><circle cx='46' cy='46' r='22.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='118' cy='46' r='22.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='190' cy='46' r='22.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='262' cy='46' r='22.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='334' cy='46' r='22.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='406' cy='46' r='22.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><circle cx='40' cy='40' r='18' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='96' cy='40' r='18' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><circle cx='40' cy='40' r='18' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='96' cy='40' r='18' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='152' cy='40' r='18' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><circle cx='40' cy='40' r='18' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='96' cy='40' r='18' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='152' cy='40' r='18' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The rule is red, blue, blue. It goes again and again."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is the rule?",
+      "say": "Star, moon, sun, star, moon, sun. What is the rule? Star, moon? Star, moon, sun? Or sun, moon, star?",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='452' height='92' fill='#FFFFFF'/><text x='46' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='118' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='190' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>☀️</text><text x='262' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='334' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='406' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>☀️</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🌙</text></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='152' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>☀️</text></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>☀️</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='152' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The rule is star, moon, sun. Star, moon, sun goes again and again."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which row follows the rule?",
+      "say": "The rule is big, small, small. Which row follows this rule? Look at each row and tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 320 70' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='70' fill='#FFFFFF'/><circle cx='35' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='85' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='135' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='185' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='285' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 320 70' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='70' fill='#FFFFFF'/><circle cx='35' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='85' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='135' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='185' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='285' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 320 70' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='70' fill='#FFFFFF'/><circle cx='35' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='85' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='135' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='185' cy='35' r='19.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='285' cy='35' r='9.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last row: big, small, small, big, small, small."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "One, two, three, one, two, three, one. What number comes next? One, two or three?",
+      "image": "<svg viewBox='0 0 516 82' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='516' height='82' fill='#FFFFFF'/><circle cx='41' cy='41' r='23.5' fill='#8E24AA' stroke='#37474F' stroke-width='2'/><text x='41' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>1</text><circle cx='103' cy='41' r='23.5' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><text x='103' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>2</text><circle cx='165' cy='41' r='23.5' fill='#43A047' stroke='#37474F' stroke-width='2'/><text x='165' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>3</text><circle cx='227' cy='41' r='23.5' fill='#8E24AA' stroke='#37474F' stroke-width='2'/><text x='227' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>1</text><circle cx='289' cy='41' r='23.5' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><text x='289' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>2</text><circle cx='351' cy='41' r='23.5' fill='#43A047' stroke='#37474F' stroke-width='2'/><text x='351' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>3</text><circle cx='413' cy='41' r='23.5' fill='#8E24AA' stroke='#37474F' stroke-width='2'/><text x='413' y='42' font-size='28' font-family='sans-serif' font-weight='bold' fill='#FFFFFF' text-anchor='middle' dominant-baseline='central'>1</text><rect x='449.8' y='15.8' width='50.4' height='50.4' rx='10' fill='#FFF8E1' stroke='#FB8C00' stroke-width='3' stroke-dasharray='7 5'/><text x='475' y='42' font-size='30.2' font-family='sans-serif' font-weight='bold' fill='#E65100' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Two comes next. The rule is one, two, three, so after one comes two."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "mf147",
+  "programId": "daily-learning",
+  "order": 6147,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Sort Shapes: Curved or Straight",
+  "blurb": "Curved sides or straight sides?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Curved or straight?",
+      "body": "**Curved**: circle, oval. **Straight**: triangle, square.",
+      "image": "<svg viewBox='0 0 534 130' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='534' height='130' fill='#FFFFFF'/><rect x='5' y='5' width='250' height='120' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='67.5' cy='65' r='25.2' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><ellipse cx='192.5' cy='65' rx='28' ry='16.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='279' y='5' width='250' height='120' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='341.5,38.7 368.2,84.9 314.8,84.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='444.7' y='43.2' width='43.7' height='43.7' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "Some shapes are curved, like a circle and an oval. They are round, with no corners. Some shapes have straight sides, like a triangle and a square. They have corners."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is curved?",
+      "say": "Which shape is curved, with no corners? The rectangle, the oval or the triangle?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='25' y='35.2' width='90' height='49.5' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><ellipse cx='70' cy='60' rx='45' ry='27' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The oval. It is curved all the way round, with no corners."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the two round things.",
+      "say": "Tap all the things that are round, like a circle. There are two. A cookie, a book, a doughnut and a door.",
+      "choices": [
+        "🍪",
+        "📕",
+        "🍩",
+        "🚪"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The cookie and the doughnut are round. The book and the door have straight sides."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one does not belong?",
+      "say": "Which one is the odd one out? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><circle cx='70' cy='60' r='40.5' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><ellipse cx='70' cy='60' rx='45' ry='27' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='34.9' y='24.9' width='70.2' height='70.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><circle cx='70' cy='60' r='40.5' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The square. It has straight sides and corners. The others are curved."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which group has a mistake?",
+      "say": "Each group should be all curved shapes, or all straight shapes. Which group has a shape that does not fit?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='43.3' cy='70' r='25.2' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><ellipse cx='120' cy='70' rx='28' ry='16.8' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='196.7' cy='70' r='25.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='21.5' y='48.2' width='43.7' height='43.7' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='120,43.7 146.7,89.9 93.3,89.9' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='168.7' y='54.6' width='56' height='30.8' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='43.3,43.7 70,89.9 16.7,89.9' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='92' y='54.6' width='56' height='30.8' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><ellipse cx='196.7' cy='70' rx='28' ry='16.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last group. The oval is curved, but the triangle and the rectangle have straight sides."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many corners?",
+      "say": "How many corners does an oval have? None, one or two?",
+      "image": "<svg viewBox='0 0 200 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='200' height='120' fill='#FFFFFF'/><ellipse cx='100' cy='60' rx='70' ry='42' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "None! An oval is curved all the way round, so it has no corners."
+    }
+  ]
+}

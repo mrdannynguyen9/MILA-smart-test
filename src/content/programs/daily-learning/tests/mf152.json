@@ -1,0 +1,98 @@
+{
+  "id": "mf152",
+  "programId": "daily-learning",
+  "order": 6152,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM02"
+  ],
+  "title": "Yesterday, Today, Tomorrow",
+  "blurb": "The day before and the day after.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Yesterday, today, tomorrow",
+      "body": "**Yesterday** was before today. **Tomorrow** is after today.",
+      "image": "<svg viewBox='0 0 580 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='580' height='110' fill='#FFFFFF'/><rect x='10' y='10' width='170' height='90' rx='16' fill='#F3F6FB' stroke='#37474F' stroke-width='2'/><text x='95' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>yesterday</text><text x='95' y='70' font-size='20' font-family='sans-serif' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>Tuesday</text><rect x='200' y='10' width='170' height='90' rx='16' fill='#FFF8E1' stroke='#37474F' stroke-width='5'/><text x='285' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>today</text><text x='285' y='70' font-size='20' font-family='sans-serif' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>Wednesday</text><rect x='390' y='10' width='170' height='90' rx='16' fill='#F3F6FB' stroke='#37474F' stroke-width='2'/><text x='475' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>tomorrow</text><text x='475' y='70' font-size='20' font-family='sans-serif' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>Thursday</text><line x1='183' y1='55' x2='197' y2='55' stroke='#78909C' stroke-width='3' stroke-linecap='round'/><polyline points='190.9,58.5 197,55 190.9,51.5' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><line x1='373' y1='55' x2='387' y2='55' stroke='#78909C' stroke-width='3' stroke-linecap='round'/><polyline points='380.9,58.5 387,55 380.9,51.5' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "say": "Today is the day we are in now. Yesterday was the day before today. Tomorrow is the day after today. If today is Wednesday, then yesterday was Tuesday, and tomorrow will be Thursday."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What day was yesterday?",
+      "say": "Today is Tuesday. What day was yesterday? Monday, Wednesday or Friday?",
+      "choices": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": 0,
+      "explanation": "Monday. Monday is the day before Tuesday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What day is tomorrow?",
+      "say": "Today is Thursday. What day will it be tomorrow? Wednesday, Saturday or Friday?",
+      "choices": [
+        "Wednesday",
+        "Saturday",
+        "Friday"
+      ],
+      "answer": 2,
+      "explanation": "Friday. Friday is the day after Thursday."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What was the weather yesterday?",
+      "say": "Yesterday it rained. Today it is sunny. Tomorrow it will be cloudy. What was the weather yesterday? Sunny, cloudy or rainy?",
+      "image": "<svg viewBox='0 0 580 190' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='580' height='190' fill='#FFFFFF'/><rect x='10' y='10' width='170' height='170' rx='16' fill='#F3F6FB' stroke='#37474F' stroke-width='2'/><text x='95' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>yesterday</text><text x='95' y='110' font-size='56' text-anchor='middle' dominant-baseline='central'>🌧️</text><rect x='200' y='10' width='170' height='170' rx='16' fill='#FFF8E1' stroke='#37474F' stroke-width='5'/><text x='285' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>today</text><text x='285' y='110' font-size='56' text-anchor='middle' dominant-baseline='central'>☀️</text><rect x='390' y='10' width='170' height='170' rx='16' fill='#F3F6FB' stroke='#37474F' stroke-width='2'/><text x='475' y='38' font-size='22' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>tomorrow</text><text x='475' y='110' font-size='56' text-anchor='middle' dominant-baseline='central'>☁️</text><line x1='183' y1='95' x2='197' y2='95' stroke='#78909C' stroke-width='3' stroke-linecap='round'/><polyline points='190.9,98.5 197,95 190.9,91.5' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/><line x1='373' y1='95' x2='387' y2='95' stroke='#78909C' stroke-width='3' stroke-linecap='round'/><polyline points='380.9,98.5 387,95 380.9,91.5' fill='none' stroke='#78909C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "☀️",
+        "☁️",
+        "🌧️"
+      ],
+      "answer": 2,
+      "explanation": "Rainy. Yesterday it rained."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "School day or home day?",
+      "say": "Today is Friday. Is tomorrow a school day, or a stay-at-home day?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='120' height='110' fill='#FFFFFF'/><g transform='translate(60,58) scale(1.6)'><line x1='0' y1='-14' x2='0' y2='-33' stroke='#37474F' stroke-width='2'/><rect x='0' y='-33' width='13' height='8' fill='#E53935' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-29' y='-4' width='58' height='32' fill='#D7CCC8' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><polygon points='-17,-4 0,-16 17,-4' fill='#8D6E63' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><circle cx='0' cy='-8' r='3.5' fill='#FFFFFF' stroke='#37474F' stroke-width='1'/><rect x='-25' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-25' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-15' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-15' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='7' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='7' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='17' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='17' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-5' y='13' width='10' height='15' fill='#5D4037' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/></g></svg>",
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='120' height='110' fill='#FFFFFF'/><g transform='translate(60,58) scale(1.6)'><rect x='10' y='-25' width='7' height='14' fill='#8D6E63' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-18' y='-2' width='36' height='30' fill='#FFFFFF' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><polygon points='-26,-1 0,-29 26,-1' fill='#E53935' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-13' y='5' width='10' height='10' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='3' y='10' width='10' height='18' fill='#1E88E5' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/></g></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A stay-at-home day. Tomorrow is Saturday, and Saturday is the weekend."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "When is it?",
+      "say": "Mia says: I am eating my breakfast right now. When is Mia eating breakfast? Yesterday, today or tomorrow?",
+      "choices": [
+        "yesterday",
+        "today",
+        "tomorrow"
+      ],
+      "answer": 1,
+      "explanation": "Today. Right now is today."
+    }
+  ]
+}

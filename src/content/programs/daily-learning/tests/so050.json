@@ -1,0 +1,136 @@
+{
+  "id": "so050",
+  "programId": "daily-learning",
+  "order": 4050,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ay",
+  "blurb": "Two letters, one sound: ay, like in day!",
+  "timeLimitMin": 5,
+  "sound": "ay",
+  "lesson": [
+    {
+      "title": "ay",
+      "body": "**a** and **y** together: **ay**\n\nd**ay**   pl**ay**   tr**ay**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ay</text></svg>",
+      "say": "Here are two letters that work together: the letter A and the letter Y. They make the sound at the end of day, play and tray. Say them with me: day, play, tray."
+    },
+    {
+      "title": "ai or ay?",
+      "body": "r**ai**n   d**ay**\n\nsn**ai**l   pl**ay**",
+      "say": "Rain and day have the same sound. The letter A and the letter I go in the middle of a word, like rain and snail. The letter A and the letter Y go at the end, like day and play."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ay",
+      "prompt": "Listen to **day**. Which picture has that sound?",
+      "say": "Listen: day. Which one has the same sound as day? Dog, cake, fish or bus?",
+      "choices": [
+        "🐶",
+        "🎂",
+        "🐟",
+        "🚌"
+      ],
+      "answer": 1,
+      "explanation": "Cake has the same sound as day."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ay",
+      "prompt": "**Tray** has a long sound. Tap the **two** pictures that have it too.",
+      "say": "Tap the two that have the same sound as tray. Train, pig, snail or frog?",
+      "choices": [
+        "🚆",
+        "🐷",
+        "🐌",
+        "🐸"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Train and snail have the same sound as tray."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ay",
+      "prompt": "Which letters are at the end of **play**?",
+      "say": "Listen: play. Which letters are at the end of play?",
+      "choices": [
+        "ay",
+        "ai",
+        "a",
+        "ar"
+      ],
+      "answer": 0,
+      "explanation": "Play ends with the letter A and the letter Y."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Make the word: tap each part in order.",
+      "say": "Build the word tray. Tap the letters in order.",
+      "items": [
+        "t",
+        "r",
+        "ay"
+      ],
+      "explanation": "Tray is T, R, then the letter A and the letter Y."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Put the letters in order to build the word.",
+      "say": "Build the word spray. Tap the letters in order.",
+      "items": [
+        "s",
+        "p",
+        "r",
+        "ay"
+      ],
+      "explanation": "Spray is S, P, R, then the letter A and the letter Y."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Which word is **stay**?",
+      "say": "Find the word stay. Tap it.",
+      "choices": [
+        "stay",
+        "stain",
+        "say",
+        "sat"
+      ],
+      "answer": 0,
+      "explanation": "Stay is S, T, then the letter A and the letter Y."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ay",
+      "prompt": "Tap the **two** words that have **ay**.",
+      "say": "Find the two words with the letter A and the letter Y. Tap them.",
+      "sentence": "Can we stay and play",
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "Stay and play have the letter A and the letter Y."
+    }
+  ]
+}

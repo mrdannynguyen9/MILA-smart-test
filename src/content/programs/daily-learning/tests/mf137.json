@@ -1,0 +1,111 @@
+{
+  "id": "mf137",
+  "programId": "daily-learning",
+  "order": 6137,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Think, Then Count",
+  "blurb": "Adding or taking away? Then find how many.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Think, then count",
+      "body": "Ask: do more come, or do some go? Then count.",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><rect x='16' y='120' width='288' height='8' fill='#A1887F'/><rect x='25' y='110' width='10' height='40' fill='#8D6E63'/><rect x='285' y='110' width='10' height='40' fill='#8D6E63'/><text x='108' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='160' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='212' y='98' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='513' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "say": "First think: do more come, or do some go away? Here, one more bird is flying over to the fence. More come, so we are adding. Now count them all: four birds."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Four fish are in the pond. Three more fish swim in. Is this taking away or adding? Tap the minus for taking away, or the plus for adding.",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><ellipse cx='160' cy='84' rx='146.0' ry='52' fill='#90CAF9' stroke='#1E88E5' stroke-width='4'/><text x='82' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='134' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='186' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='238' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='513' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='565' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➖ taking away",
+        "➕ adding"
+      ],
+      "answer": 1,
+      "explanation": "Adding. More fish swim in."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many fish now?",
+      "say": "Four fish are in the pond. Three more fish swim in. How many fish are in the pond now? Seven, six or one?",
+      "image": "<svg viewBox='0 0 616 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='150' fill='#FAFAF5'/><ellipse cx='160' cy='84' rx='146.0' ry='52' fill='#90CAF9' stroke='#1E88E5' stroke-width='4'/><text x='82' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='134' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='186' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='238' y='84' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><rect x='420' y='27' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='513' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='565' y='65' font-size='40' text-anchor='middle' dominant-baseline='central'>🐟</text><line x1='408' y1='65' x2='322' y2='65' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,56 322,65 337.6,74' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "7",
+        "6",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Seven fish. Four and three more make seven."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "There were nine strawberries on the plate. Four strawberries get eaten. Is this taking away or adding?",
+      "image": "<svg viewBox='0 0 616 194' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='194' fill='#FAFAF5'/><ellipse cx='160' cy='128' rx='146.0' ry='52' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><text x='56' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='108' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='160' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='212' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='264' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><rect x='420' y='23' width='186' height='128' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='513' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='565' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='513' y='113' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='322' y1='87' x2='408' y2='87' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,96 408,87 392.4,78' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➖ taking away",
+        "➕ adding"
+      ],
+      "answer": 0,
+      "explanation": "Taking away. Four strawberries get eaten, so there are fewer."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many are left?",
+      "say": "There were nine strawberries on the plate. Four get eaten. How many strawberries are left on the plate? Four, five or nine?",
+      "image": "<svg viewBox='0 0 616 194' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='194' fill='#FAFAF5'/><ellipse cx='160' cy='128' rx='146.0' ry='52' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><text x='56' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='108' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='160' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='212' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='264' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><rect x='420' y='23' width='186' height='128' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='461' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='513' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='565' y='61' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='513' y='113' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='322' y1='87' x2='408' y2='87' stroke='#C62828' stroke-width='7' stroke-linecap='round'/><polyline points='392.4,96 408,87 392.4,78' fill='none' stroke='#C62828' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "4",
+        "5",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Five strawberries are left. Nine, take away four, leaves five."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Adding or taking away?",
+      "say": "Six ladybirds are on the leaf. Two more ladybirds land on it. Is this adding or taking away?",
+      "image": "<svg viewBox='0 0 616 194' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='194' fill='#FAFAF5'/><ellipse cx='160' cy='102' rx='146.0' ry='78' fill='#A5D6A7' stroke='#2E7D32' stroke-width='4'/><text x='56' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='108' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='160' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='212' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='264' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='160' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><rect x='420' y='49' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='87' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='539' y='87' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><line x1='408' y1='87' x2='322' y2='87' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,78 322,87 337.6,96' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "➕ adding",
+        "➖ taking away"
+      ],
+      "answer": 0,
+      "explanation": "Adding. Two more ladybirds land on the leaf."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many ladybirds now?",
+      "say": "Six ladybirds are on the leaf. Two more land on it. How many ladybirds are on the leaf now? Four, eight or nine?",
+      "image": "<svg viewBox='0 0 616 194' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='616' height='194' fill='#FAFAF5'/><ellipse cx='160' cy='102' rx='146.0' ry='78' fill='#A5D6A7' stroke='#2E7D32' stroke-width='4'/><text x='56' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='108' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='160' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='212' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='264' y='76' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='160' y='128' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><rect x='420' y='49' width='186' height='76' rx='16' fill='#FFF8E1' stroke='#FFB74D' stroke-width='3' stroke-dasharray='8 6'/><text x='487' y='87' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><text x='539' y='87' font-size='40' text-anchor='middle' dominant-baseline='central'>🐞</text><line x1='408' y1='87' x2='322' y2='87' stroke='#2E7D32' stroke-width='7' stroke-linecap='round'/><polyline points='337.6,78 322,87 337.6,96' fill='none' stroke='#2E7D32' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "4",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Eight ladybirds. Six and two more make eight."
+    }
+  ]
+}

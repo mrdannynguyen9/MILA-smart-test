@@ -1,0 +1,108 @@
+{
+  "id": "mf159",
+  "programId": "daily-learning",
+  "order": 6159,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01",
+    "VC2MFN02",
+    "VC2MFN05",
+    "VC2MFSP01",
+    "VC2MFST01",
+    "VC2MFM01"
+  ],
+  "title": "Maths Fun Party: Part 4",
+  "blurb": "Party maths: tens, doubles and shapes.",
+  "timeLimitMin": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.count",
+      "prompt": "How many counters?",
+      "say": "One full ten frame, and some more. How many counters altogether? Twelve, thirteen or fourteen?",
+      "image": "<svg viewBox='0 0 490 108' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='490' height='108' fill='#FFFFFF'/><rect x='10' y='10' width='220' height='88' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><line x1='54' y1='10' x2='54' y2='98' stroke='#37474F' stroke-width='2'/><line x1='98' y1='10' x2='98' y2='98' stroke='#37474F' stroke-width='2'/><line x1='142' y1='10' x2='142' y2='98' stroke='#37474F' stroke-width='2'/><line x1='186' y1='10' x2='186' y2='98' stroke='#37474F' stroke-width='2'/><line x1='10' y1='54' x2='230' y2='54' stroke='#37474F' stroke-width='2'/><circle cx='32' cy='32' r='15' fill='#E53935'/><circle cx='76' cy='32' r='15' fill='#E53935'/><circle cx='120' cy='32' r='15' fill='#E53935'/><circle cx='164' cy='32' r='15' fill='#E53935'/><circle cx='208' cy='32' r='15' fill='#E53935'/><circle cx='32' cy='76' r='15' fill='#E53935'/><circle cx='76' cy='76' r='15' fill='#E53935'/><circle cx='120' cy='76' r='15' fill='#E53935'/><circle cx='164' cy='76' r='15' fill='#E53935'/><circle cx='208' cy='76' r='15' fill='#E53935'/><rect x='260' y='10' width='220' height='88' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><line x1='304' y1='10' x2='304' y2='98' stroke='#37474F' stroke-width='2'/><line x1='348' y1='10' x2='348' y2='98' stroke='#37474F' stroke-width='2'/><line x1='392' y1='10' x2='392' y2='98' stroke='#37474F' stroke-width='2'/><line x1='436' y1='10' x2='436' y2='98' stroke='#37474F' stroke-width='2'/><line x1='260' y1='54' x2='480' y2='54' stroke='#37474F' stroke-width='2'/><circle cx='282' cy='32' r='15' fill='#E53935'/><circle cx='326' cy='32' r='15' fill='#E53935'/><circle cx='370' cy='32' r='15' fill='#E53935'/><circle cx='414' cy='32' r='15' fill='#E53935'/></svg>",
+      "choices": [
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "Fourteen. Ten in the full frame and four more make fourteen."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many are left?",
+      "say": "Five ducks were in the pond. Two ducks walked away. How many ducks are left in the pond? Three, four or five?",
+      "image": "<svg viewBox='0 0 430 180' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='430' height='180' fill='#FFFFFF'/><ellipse cx='124' cy='90' rx='114' ry='60' fill='#81D4FA' stroke='#0288D1' stroke-width='3'/><text x='68' y='90' font-size='44' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='124' y='90' font-size='44' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='180' y='90' font-size='44' text-anchor='middle' dominant-baseline='central'>🦆</text><line x1='243' y1='90' x2='283' y2='90' stroke='#78909C' stroke-width='4' stroke-linecap='round'/><polyline points='272.6,96 283,90 272.6,84' fill='none' stroke='#78909C' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><text x='326' y='90' font-size='44' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='382' y='90' font-size='44' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Three ducks are left. Five take away two is three."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many dots altogether?",
+      "say": "A double! Four and four. How many dots altogether? Seven, eight or nine?",
+      "image": "<svg viewBox='0 0 320 170' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='170' fill='#FFFFFF'/><rect x='10' y='10' width='300' height='150' rx='18' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='160' y1='22' x2='160' y2='148' stroke='#37474F' stroke-width='3'/><circle cx='45' cy='45' r='13' fill='#37474F'/><circle cx='125' cy='45' r='13' fill='#37474F'/><circle cx='45' cy='125' r='13' fill='#37474F'/><circle cx='125' cy='125' r='13' fill='#37474F'/><circle cx='195' cy='45' r='13' fill='#37474F'/><circle cx='275' cy='45' r='13' fill='#37474F'/><circle cx='195' cy='125' r='13' fill='#37474F'/><circle cx='275' cy='125' r='13' fill='#37474F'/></svg>",
+      "choices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "Eight dots. Double four is eight."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many triangles?",
+      "say": "This picture is made of shapes. How many triangles can you find? One, two or three?",
+      "image": "<svg viewBox='0 0 420 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='260' fill='#E3F2FD'/><rect x='0' y='230' width='420' height='30' fill='#A5D6A7'/><rect x='60' y='110' width='120' height='120' fill='#FFCC80' stroke='#37474F' stroke-width='3'/><polygon points='45,110 120,45 195,110' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='75' y='130' width='36' height='36' fill='#BBDEFB' stroke='#37474F' stroke-width='3'/><rect x='128' y='160' width='34' height='70' fill='#8D6E63' stroke='#37474F' stroke-width='3'/><rect x='292' y='185' width='26' height='45' fill='#8D6E63' stroke='#37474F' stroke-width='3'/><polygon points='250,190 305,135 360,190' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='265,135 305,80 345,135' fill='#66BB6A' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='370' cy='45' r='26' fill='#FDD835' stroke='#37474F' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Three triangles: the roof of the house, and two in the tree."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Yes or no?",
+      "say": "We asked: do you like party cake? Look at the answers. Did more children say yes, or no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🍰</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='196' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='190.8' cy='97' r='1.8' fill='#333'/><circle cx='201.2' cy='97' r='1.8' fill='#333'/><path d='M 189.2 103 Q 196 109.8 202.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='242' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='236.8' cy='97' r='1.8' fill='#333'/><circle cx='247.2' cy='97' r='1.8' fill='#333'/><path d='M 235.2 103 Q 242 109.8 248.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='288' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='282.8' cy='97' r='1.8' fill='#333'/><circle cx='293.2' cy='97' r='1.8' fill='#333'/><path d='M 281.2 103 Q 288 109.8 294.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='334' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='328.8' cy='97' r='1.8' fill='#333'/><circle cx='339.2' cy='97' r='1.8' fill='#333'/><path d='M 327.2 103 Q 334 109.8 340.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><circle cx='150' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='196' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='190.8' cy='157' r='1.8' fill='#333'/><circle cx='201.2' cy='157' r='1.8' fill='#333'/><path d='M 189.2 163 Q 196 169.8 202.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "Yes. Five children said yes, and only two said no."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which holds more?",
+      "say": "Which holds more water: a bath, or a cup?",
+      "choices": [
+        "🛁",
+        "☕"
+      ],
+      "answer": 0,
+      "explanation": "The bath holds more water. A cup only holds a little."
+    }
+  ]
+}

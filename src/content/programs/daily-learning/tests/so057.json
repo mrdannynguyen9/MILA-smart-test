@@ -1,0 +1,135 @@
+{
+  "id": "so057",
+  "programId": "daily-learning",
+  "order": 4057,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ea",
+  "blurb": "Two letters, one sound: ea, like in eat!",
+  "timeLimitMin": 5,
+  "sound": "ea",
+  "lesson": [
+    {
+      "title": "ea",
+      "body": "**e** and **a** together: **ea**\n\n**ea**t   🌊 s**ea**   🫖 t**ea**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ea</text></svg>",
+      "say": "Here are two letters that work together: the letter E and the letter A. They make the sound in eat, sea and tea. Say them with me: eat, sea, tea."
+    },
+    {
+      "title": "ea and ee",
+      "body": "s**ea**   b**ee**\n\nl**ea**f   b**ea**ch   m**ea**t",
+      "say": "Sea and bee have the same sound. Bee has E and E, and sea has the letter E and the letter A. You can hear it in leaf, beach and meat too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ea",
+      "prompt": "Say **eat**. Find another picture with that sound.",
+      "say": "Which one has the same sound as eat? Cat, bee, dog or pig?",
+      "choices": [
+        "🐱",
+        "🐝",
+        "🐶",
+        "🐷"
+      ],
+      "answer": 1,
+      "explanation": "Bee has the same sound as eat."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ea",
+      "prompt": "Which **two** pictures share the sound in **sea**?",
+      "say": "Tap the two that have the same sound as sea. Leaf, fish, cheese or frog?",
+      "choices": [
+        "🍃",
+        "🐟",
+        "🧀",
+        "🐸"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Leaf and cheese have the same sound as sea."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ea",
+      "prompt": "🍃 Which letters are in the middle of **leaf**?",
+      "say": "Look at the leaf. Which letters are in the middle of leaf?",
+      "choices": [
+        "e",
+        "ai",
+        "ea",
+        "oa"
+      ],
+      "answer": 2,
+      "explanation": "Leaf has the letter E and the letter A in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🍃 Build the word. Tap the letters in order.",
+      "say": "Build the word leaf. Tap the letters in order.",
+      "items": [
+        "l",
+        "ea",
+        "f"
+      ],
+      "explanation": "Leaf is L, then the letter E and the letter A, then F."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Make the word: tap each part in order.",
+      "say": "Build the word beach. Tap the letters in order.",
+      "items": [
+        "b",
+        "ea",
+        "ch"
+      ],
+      "explanation": "Beach is B, then the letter E and the letter A, then C H."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **seal**",
+      "say": "Read the word. Which picture matches it? Snake, seal, snail or shark?",
+      "choices": [
+        "🐍",
+        "🦭",
+        "🐌",
+        "🦈"
+      ],
+      "answer": 1,
+      "explanation": "The word says seal."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ea",
+      "prompt": "Tap the **two** words that have **ea**.",
+      "say": "Find the two words with the letter E and the letter A. Tap them.",
+      "sentence": "We eat at the beach",
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Eat and beach have the letter E and the letter A."
+    }
+  ]
+}

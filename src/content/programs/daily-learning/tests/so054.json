@@ -1,0 +1,135 @@
+{
+  "id": "so054",
+  "programId": "daily-learning",
+  "order": 4054,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ue",
+  "blurb": "Two letters, one sound: ue, like in blue!",
+  "timeLimitMin": 5,
+  "sound": "ue",
+  "lesson": [
+    {
+      "title": "ue",
+      "body": "**u** and **e** together: **ue**\n\n🔵 bl**ue**   gl**ue**   cl**ue**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ue</text></svg>",
+      "say": "Here are two letters that work together: the letter U and the letter E. They make the sound at the end of blue, glue and clue. Say them with me: blue, glue, clue."
+    },
+    {
+      "title": "ue and oo",
+      "body": "bl**ue**   m**oo**n\n\ntr**ue**",
+      "say": "Blue and moon have the same sound. Moon has O and O, and blue has the letter U and the letter E. You can hear it at the end of true too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which picture rhymes with **blue**?",
+      "say": "Which one rhymes with blue? Shoe, sock, hat or cat?",
+      "choices": [
+        "👞",
+        "🧦",
+        "🎩",
+        "🐱"
+      ],
+      "answer": 0,
+      "explanation": "Shoe rhymes with blue. They end the same way."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ue",
+      "prompt": "**Glue** has a long sound. Which **two** pictures have it too?",
+      "say": "Tap the two that have the same sound as glue. Moon, pig, spoon or frog?",
+      "choices": [
+        "🌙",
+        "🐷",
+        "🥄",
+        "🐸"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Moon and spoon have the same sound as glue."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ue",
+      "prompt": "Which letters finish the word **clue**?",
+      "say": "Listen: clue. Which letters are at the end of clue?",
+      "choices": [
+        "u",
+        "ee",
+        "ue",
+        "oa"
+      ],
+      "answer": 2,
+      "explanation": "Clue ends with the letter U and the letter E."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔵 Build the word. Tap the letters in order.",
+      "say": "Build the word blue. Tap the letters in order.",
+      "items": [
+        "b",
+        "l",
+        "ue"
+      ],
+      "explanation": "Blue is B, L, then the letter U and the letter E."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Put the letters in order to build the word.",
+      "say": "Build the word true. Tap the letters in order.",
+      "items": [
+        "t",
+        "r",
+        "ue"
+      ],
+      "explanation": "True is T, R, then the letter U and the letter E."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **blue**",
+      "say": "Read the word. Which colour matches it? Red, blue, green or yellow?",
+      "choices": [
+        "🔴",
+        "🔵",
+        "🟢",
+        "🟡"
+      ],
+      "answer": 1,
+      "explanation": "The word says blue."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ue",
+      "prompt": "Tap the **two** words with **ue**.",
+      "say": "Find the two words with the letter U and the letter E. Tap them.",
+      "sentence": "The glue is blue",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Glue and blue have the letter U and the letter E."
+    }
+  ]
+}

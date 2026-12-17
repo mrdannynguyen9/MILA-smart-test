@@ -1,0 +1,130 @@
+{
+  "id": "mf160",
+  "programId": "daily-learning",
+  "order": 6160,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN01",
+    "VC2MFN05",
+    "VC2MFN06",
+    "VC2MFA01",
+    "VC2MFSP01",
+    "VC2MFM01"
+  ],
+  "title": "Maths Fun Party: Hooray for Prep!",
+  "blurb": "The last party: you did it!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Hooray for you!",
+      "body": "You finished **Prep Maths Fun**!",
+      "image": "<svg viewBox='0 0 420 100' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='100' fill='#FFFFFF'/><text x='50' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎉</text><text x='130' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='210' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🏆</text><text x='290' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='370' y='50' font-size='52.8' text-anchor='middle' dominant-baseline='central'>🎉</text></svg>",
+      "say": "Hooray! This is the last Maths Fun of Prep. You can count, add, take away, share, make patterns, sort shapes and measure. Let’s do one more party, then give yourself a big clap!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.order",
+      "prompt": "What number is missing?",
+      "say": "Seventeen, eighteen, something is missing, then twenty. What number is missing? Eighteen, nineteen or twenty-one?",
+      "image": "<svg viewBox='0 0 330 100' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='330' height='100' fill='#FFFFFF'/><rect x='10' y='15' width='70' height='70' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><text x='45' y='51' font-size='34' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>17</text><rect x='90' y='15' width='70' height='70' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><text x='125' y='51' font-size='34' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>18</text><rect x='170' y='15' width='70' height='70' rx='10' fill='#FFF8E1' stroke='#FB8C00' stroke-width='3' stroke-dasharray='7 5'/><text x='205' y='51' font-size='36' font-family='sans-serif' font-weight='bold' fill='#E65100' text-anchor='middle' dominant-baseline='central'>?</text><rect x='250' y='15' width='70' height='70' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><text x='285' y='51' font-size='34' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>20</text></svg>",
+      "choices": [
+        "18",
+        "19",
+        "21"
+      ],
+      "answer": 1,
+      "explanation": "Nineteen. It comes after eighteen and before twenty."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many presents?",
+      "say": "There are six presents. Three more presents arrive. How many presents altogether? Seven, eight or nine?",
+      "image": "<svg viewBox='0 0 516 82' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='516' height='82' fill='#FFFFFF'/><rect x='10' y='10' width='292' height='62' rx='12' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='41' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='87' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='133' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='179' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='225' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='271' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='327' y='41' font-size='40' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>+</text><rect x='352' y='10' width='154' height='62' rx='12' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='383' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='429' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='475' y='41' font-size='38' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>",
+      "choices": [
+        "7",
+        "8",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "Nine presents. Six and three more make nine."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which one is fair?",
+      "say": "Which plates are shared fairly, with the same on every plate? Tap it.",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 440 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='440' height='140' fill='#FFFFFF'/><ellipse cx='80' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='42' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='80' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='118' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='220' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='182' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='220' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='258' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='360' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='322' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='360' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='398' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>",
+        "<svg viewBox='0 0 440 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='440' height='140' fill='#FFFFFF'/><ellipse cx='80' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='42' y='52' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='80' y='52' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='118' y='52' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='80' y='88' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='220' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='201' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='239' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='360' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='322' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='360' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='398' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The first picture is fair. Every plate has three cupcakes."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is the rule?",
+      "say": "Balloon, balloon, present, balloon, balloon, present. What is the rule? Balloon, present? Balloon, present, present? Or balloon, balloon, present?",
+      "image": "<svg viewBox='0 0 452 92' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='452' height='92' fill='#FFFFFF'/><text x='46' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='118' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='190' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='262' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='334' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='406' y='46' font-size='49.6' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 136 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='136' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='128' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎁</text><text x='152' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>",
+        "<svg viewBox='0 0 192 80' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='192' height='80' fill='#FFFFFF'/><rect x='4' y='4' width='184' height='72' rx='14' fill='#E3F2FD' stroke='#64B5F6' stroke-width='3'/><text x='40' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='96' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='152' y='40' font-size='40' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The rule is balloon, balloon, present."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is the odd one out?",
+      "say": "Which shape is the odd one out? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='34.9' y='24.9' width='70.2' height='70.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='25' y='35.2' width='90' height='49.5' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,15 115,60 70,105 25,60' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><ellipse cx='70' cy='60' rx='45' ry='27' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 3,
+      "explanation": "The oval. It is curved. The others have four straight sides."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes longer?",
+      "say": "Which takes a longer time: a whole party, or opening one present?",
+      "choices": [
+        "🎉",
+        "🎁"
+      ],
+      "answer": 0,
+      "explanation": "A whole party takes longer. Opening one present is quick."
+    }
+  ]
+}

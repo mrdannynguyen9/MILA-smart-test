@@ -1,0 +1,114 @@
+{
+  "id": "mf155",
+  "programId": "daily-learning",
+  "order": 6155,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM02",
+    "VC2MFM01"
+  ],
+  "title": "Days and Times Review",
+  "blurb": "Days, times of day and how long.",
+  "timeLimitMin": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What day comes after Wednesday?",
+      "say": "Which day comes after Wednesday? Thursday, Tuesday or Sunday?",
+      "choices": [
+        "Thursday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "answer": 0,
+      "explanation": "Thursday comes after Wednesday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What day was yesterday?",
+      "say": "Today is Monday. What day was yesterday? Tuesday, Sunday or Saturday?",
+      "choices": [
+        "Tuesday",
+        "Sunday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "explanation": "Sunday. Sunday is the day before Monday."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "Which one is the morning?",
+      "say": "Which picture shows the morning? Look at the sun. Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#CDE6FF'/><line x1='140' y1='64' x2='147' y2='64' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='134.7' y1='76.7' x2='139.7' y2='81.7' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='122' y1='82' x2='122' y2='89' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='109.3' y1='76.7' x2='104.3' y2='81.7' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='104' y1='64' x2='97' y2='64' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='109.3' y1='51.3' x2='104.3' y2='46.3' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='122' y1='46' x2='122' y2='39' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='134.7' y1='51.3' x2='139.7' y2='46.3' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><circle cx='122' cy='64' r='14' fill='#FFC21A' stroke='#F5A300' stroke-width='2'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#7CC36B'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#1F2A5A'/><circle cx='100' cy='42' r='18' fill='#FFE680'/><circle cx='109' cy='35' r='16' fill='#1F2A5A'/><polygon points='30,18 31.5,21.9 35.7,22.1 32.5,24.8 33.5,28.9 30,26.6 26.5,28.9 27.5,24.8 24.3,22.1 28.5,21.9' fill='#FFF6B0'/><polygon points='60,43 61.5,46.9 65.7,47.1 62.5,49.8 63.5,53.9 60,51.6 56.5,53.9 57.5,49.8 54.3,47.1 58.5,46.9' fill='#FFF6B0'/><polygon points='135,63 136.5,66.9 140.7,67.1 137.5,69.8 138.5,73.9 135,71.6 131.5,73.9 132.5,69.8 129.3,67.1 133.5,66.9' fill='#FFF6B0'/><polygon points='45,71 46.5,74.9 50.7,75.1 47.5,77.8 48.5,81.9 45,79.6 41.5,81.9 42.5,77.8 39.3,75.1 43.5,74.9' fill='#FFF6B0'/><polygon points='140,15 141.5,18.9 145.7,19.1 142.5,21.8 143.5,25.9 140,23.6 136.5,25.9 137.5,21.8 134.3,19.1 138.5,18.9' fill='#FFF6B0'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#2E5E3A'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#FFD9A8'/><line x1='58' y1='100' x2='65' y2='100' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='52.1' y1='114.1' x2='57.1' y2='119.1' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='38' y1='120' x2='38' y2='127' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='23.9' y1='114.1' x2='18.9' y2='119.1' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='18' y1='100' x2='11' y2='100' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='23.9' y1='85.9' x2='18.9' y2='80.9' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='38' y1='80' x2='38' y2='73' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='52.1' y1='85.9' x2='57.1' y2='80.9' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><circle cx='38' cy='100' r='16' fill='#FFC21A' stroke='#F5A300' stroke-width='2'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#7CC36B'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last picture. In the morning, the sun is just coming up on the left."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "When is story time?",
+      "say": "Dad reads a bedtime story, and the sky outside is dark. When is it? Morning, afternoon or night?",
+      "choices": [
+        "morning",
+        "afternoon",
+        "night"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#FFD9A8'/><line x1='58' y1='100' x2='65' y2='100' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='52.1' y1='114.1' x2='57.1' y2='119.1' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='38' y1='120' x2='38' y2='127' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='23.9' y1='114.1' x2='18.9' y2='119.1' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='18' y1='100' x2='11' y2='100' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='23.9' y1='85.9' x2='18.9' y2='80.9' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='38' y1='80' x2='38' y2='73' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='52.1' y1='85.9' x2='57.1' y2='80.9' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><circle cx='38' cy='100' r='16' fill='#FFC21A' stroke='#F5A300' stroke-width='2'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#7CC36B'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#CDE6FF'/><line x1='140' y1='64' x2='147' y2='64' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='134.7' y1='76.7' x2='139.7' y2='81.7' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='122' y1='82' x2='122' y2='89' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='109.3' y1='76.7' x2='104.3' y2='81.7' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='104' y1='64' x2='97' y2='64' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='109.3' y1='51.3' x2='104.3' y2='46.3' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='122' y1='46' x2='122' y2='39' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><line x1='134.7' y1='51.3' x2='139.7' y2='46.3' stroke='#F5A300' stroke-width='3' stroke-linecap='round'/><circle cx='122' cy='64' r='14' fill='#FFC21A' stroke='#F5A300' stroke-width='2'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#7CC36B'/></svg>",
+        "<svg viewBox='0 0 160 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='160' height='120' rx='12' fill='#1F2A5A'/><circle cx='100' cy='42' r='18' fill='#FFE680'/><circle cx='109' cy='35' r='16' fill='#1F2A5A'/><polygon points='30,18 31.5,21.9 35.7,22.1 32.5,24.8 33.5,28.9 30,26.6 26.5,28.9 27.5,24.8 24.3,22.1 28.5,21.9' fill='#FFF6B0'/><polygon points='60,43 61.5,46.9 65.7,47.1 62.5,49.8 63.5,53.9 60,51.6 56.5,53.9 57.5,49.8 54.3,47.1 58.5,46.9' fill='#FFF6B0'/><polygon points='135,63 136.5,66.9 140.7,67.1 137.5,69.8 138.5,73.9 135,71.6 131.5,73.9 132.5,69.8 129.3,67.1 133.5,66.9' fill='#FFF6B0'/><polygon points='45,71 46.5,74.9 50.7,75.1 47.5,77.8 48.5,81.9 45,79.6 41.5,81.9 42.5,77.8 39.3,75.1 43.5,74.9' fill='#FFF6B0'/><polygon points='140,15 141.5,18.9 145.7,19.1 142.5,21.8 143.5,25.9 140,23.6 136.5,25.9 137.5,21.8 134.3,19.1 138.5,18.9' fill='#FFF6B0'/><path d='M 0 100 H 160 V 108 A 12 12 0 0 1 148 120 H 12 A 12 12 0 0 1 0 108 Z' fill='#2E5E3A'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "At night. Bedtime stories are at night, when it is dark."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which took longer?",
+      "say": "Count the claps. Which took longer: putting on socks, or brushing teeth?",
+      "image": "<svg viewBox='0 0 510 165' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='510' height='165' fill='#FFFFFF'/><rect x='5' y='13' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🧦</text><line x1='85' y1='19' x2='85' y2='71' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='5' y='88' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='120' font-size='44' text-anchor='middle' dominant-baseline='central'>🪥</text><line x1='85' y1='94' x2='85' y2='146' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='270' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='310' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text></svg>",
+      "choices": [
+        "🧦",
+        "🪥"
+      ],
+      "answer": 1,
+      "explanation": "Brushing teeth took longer: six claps. Socks took two claps."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "Is tomorrow a school day?",
+      "say": "Today is Saturday. Is tomorrow a school day, or a stay-at-home day?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='120' height='110' fill='#FFFFFF'/><g transform='translate(60,58) scale(1.6)'><line x1='0' y1='-14' x2='0' y2='-33' stroke='#37474F' stroke-width='2'/><rect x='0' y='-33' width='13' height='8' fill='#E53935' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-29' y='-4' width='58' height='32' fill='#D7CCC8' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><polygon points='-17,-4 0,-16 17,-4' fill='#8D6E63' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><circle cx='0' cy='-8' r='3.5' fill='#FFFFFF' stroke='#37474F' stroke-width='1'/><rect x='-25' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-25' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-15' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-15' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='7' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='7' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='17' y='1' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='17' y='14' width='8' height='8' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='-5' y='13' width='10' height='15' fill='#5D4037' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/></g></svg>",
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='120' height='110' fill='#FFFFFF'/><g transform='translate(60,58) scale(1.6)'><rect x='10' y='-25' width='7' height='14' fill='#8D6E63' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-18' y='-2' width='36' height='30' fill='#FFFFFF' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><polygon points='-26,-1 0,-29 26,-1' fill='#E53935' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/><rect x='-13' y='5' width='10' height='10' fill='#81D4FA' stroke='#37474F' stroke-width='1'/><rect x='3' y='10' width='10' height='18' fill='#1E88E5' stroke='#37474F' stroke-width='1.5' stroke-linejoin='round'/></g></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A stay-at-home day. Tomorrow is Sunday, and Sunday is the weekend."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "mf154",
+  "programId": "daily-learning",
+  "order": 6154,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "How Long Does It Take?",
+  "blurb": "Which takes longer? Which is quicker?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Count the claps",
+      "body": "More claps means it took **longer**.",
+      "image": "<svg viewBox='0 0 510 165' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='510' height='165' fill='#FFFFFF'/><rect x='5' y='13' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🧦</text><line x1='85' y1='19' x2='85' y2='71' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='5' y='88' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='120' font-size='44' text-anchor='middle' dominant-baseline='central'>🧩</text><line x1='85' y1='94' x2='85' y2='146' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='270' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='310' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='350' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='390' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='430' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text></svg>",
+      "say": "We can clap while we do something, to see how long it takes. Putting on socks took three claps. Doing a puzzle took nine claps. The puzzle took longer."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which takes longer?",
+      "say": "Which takes a longer time: baking a cake in the oven, or eating one strawberry?",
+      "choices": [
+        "🎂",
+        "🍓"
+      ],
+      "answer": 0,
+      "explanation": "Baking a cake takes longer. Eating one strawberry is quick."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Who took longer?",
+      "say": "Rabbit and Turtle went to the tree, and we clapped while they went. Count the claps. Who took a longer time? Rabbit or Turtle?",
+      "image": "<svg viewBox='0 0 510 165' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='510' height='165' fill='#FFFFFF'/><rect x='5' y='13' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐇</text><line x1='85' y1='19' x2='85' y2='71' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='5' y='88' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='120' font-size='44' text-anchor='middle' dominant-baseline='central'>🐢</text><line x1='85' y1='94' x2='85' y2='146' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='270' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='310' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='350' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text></svg>",
+      "choices": [
+        "🐇",
+        "🐢"
+      ],
+      "answer": 1,
+      "explanation": "Turtle took longer: seven claps. Rabbit only took three claps."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Quickest first.",
+      "say": "Put these in order, quickest first. Sleeping all night, eating a strawberry, and having a bath.",
+      "items": [
+        "🍓",
+        "🛁",
+        "🛌"
+      ],
+      "explanation": "Eating a strawberry is quickest, then a bath, and sleeping all night takes the longest."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which was the quickest?",
+      "say": "Count the claps. Which one was the quickest? The puzzle, the drawing or the book?",
+      "image": "<svg viewBox='0 0 510 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='510' height='240' fill='#FFFFFF'/><rect x='5' y='13' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🧩</text><line x1='85' y1='19' x2='85' y2='71' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='270' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='310' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='5' y='88' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='120' font-size='44' text-anchor='middle' dominant-baseline='central'>🖍️</text><line x1='85' y1='94' x2='85' y2='146' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='120' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='5' y='163' width='500' height='64' rx='12' fill='#F3F6FB'/><text x='45' y='195' font-size='44' text-anchor='middle' dominant-baseline='central'>📖</text><line x1='85' y1='169' x2='85' y2='221' stroke='#9AA3B2' stroke-width='2'/><text x='110' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='150' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='190' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='230' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='270' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='310' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='350' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text><text x='390' y='195' font-size='30' text-anchor='middle' dominant-baseline='central'>👏</text></svg>",
+      "choices": [
+        "🧩",
+        "🖍️",
+        "📖"
+      ],
+      "answer": 1,
+      "explanation": "The drawing was quickest. It took only four claps."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is quicker?",
+      "say": "Which is quicker: a whole day at school, or putting on your hat?",
+      "choices": [
+        "🏫",
+        "🧢"
+      ],
+      "answer": 1,
+      "explanation": "Putting on your hat is quicker. A day at school takes a long time."
+    }
+  ]
+}

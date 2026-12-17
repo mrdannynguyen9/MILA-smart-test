@@ -1,0 +1,136 @@
+{
+  "id": "so051",
+  "programId": "daily-learning",
+  "order": 4051,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ou",
+  "blurb": "Two letters, one sound: ou, like in cloud!",
+  "timeLimitMin": 5,
+  "sound": "ou",
+  "lesson": [
+    {
+      "title": "ou",
+      "body": "**o** and **u** together: **ou**\n\n☁️ cl**ou**d   m**ou**th   🏠 h**ou**se",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ou</text></svg>",
+      "say": "Here are two letters that work together: the letter O and the letter U. They make the sound in the middle of cloud, mouth and house. Say them with me: cloud, mouth, house."
+    },
+    {
+      "title": "ou and ow",
+      "body": "cl**ou**d   c**ow**\n\n**ou**t   sh**ou**t   l**ou**d",
+      "say": "Cloud and cow have the same sound. Cow has the letter O and the letter W, and cloud has the letter O and the letter U. You can hear it in out, shout and loud too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ou",
+      "prompt": "Say **mouth** slowly. Tap the picture with the same middle sound.",
+      "say": "Which one has the same middle sound as mouth? Cat, house, pig or bed?",
+      "choices": [
+        "🐱",
+        "🏠",
+        "🐷",
+        "🛏️"
+      ],
+      "answer": 1,
+      "explanation": "House has the same middle sound as mouth."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ou",
+      "prompt": "Which **two** pictures have the sound in **cloud**?",
+      "say": "Tap the two that have the same sound as cloud. Mouse, frog, house or bee?",
+      "choices": [
+        "🐭",
+        "🐸",
+        "🏠",
+        "🐝"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Mouse and house have the same sound as cloud."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ou",
+      "prompt": "☁️ Which letters are in the middle of **cloud**?",
+      "say": "Look at the cloud. Which letters are in the middle of cloud?",
+      "choices": [
+        "o",
+        "ou",
+        "oo",
+        "oa"
+      ],
+      "answer": 1,
+      "explanation": "Cloud has the letter O and the letter U in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "☁️ Tap the letters in order to make the word.",
+      "say": "Build the word cloud. Tap the letters in order.",
+      "items": [
+        "c",
+        "l",
+        "ou",
+        "d"
+      ],
+      "explanation": "Cloud is C, L, then the letter O and the letter U, then D."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Make the word: tap each part in order.",
+      "say": "Build the word shout. Tap the letters in order.",
+      "items": [
+        "sh",
+        "ou",
+        "t"
+      ],
+      "explanation": "Shout is S H, then the letter O and the letter U, then T."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **cloud**",
+      "say": "Read the word. Which picture matches it? Cow, cloud, clock or crab?",
+      "choices": [
+        "🐄",
+        "☁️",
+        "⏰",
+        "🦀"
+      ],
+      "answer": 1,
+      "explanation": "The word says cloud."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ou",
+      "prompt": "Which **two** words have **ou**? Tap them.",
+      "say": "Find the two words with the letter O and the letter U. Tap them.",
+      "sentence": "We go out and shout",
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "Out and shout have the letter O and the letter U."
+    }
+  ]
+}

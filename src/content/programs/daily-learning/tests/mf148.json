@@ -1,0 +1,109 @@
+{
+  "id": "mf148",
+  "programId": "daily-learning",
+  "order": 6148,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Sort Objects: Round or Flat?",
+  "blurb": "Sort things that roll and things that stack.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Roll or stack?",
+      "body": "Round things **roll**. Flat sides **stack**.",
+      "image": "<svg viewBox='0 0 474 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='474' height='120' fill='#FFFFFF'/><rect x='5' y='5' width='220' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='60' y='60' font-size='54.4' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='170' y='60' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🍊</text><rect x='249' y='5' width='220' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='304' y='60' font-size='54.4' text-anchor='middle' dominant-baseline='central'>📦</text><text x='414' y='60' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🎲</text></svg>",
+      "say": "We can sort things by how they move. Round things, like a ball and an orange, roll away. Things with flat sides, like a box and a dice, stay still, and we can stack them up."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Where does it go?",
+      "say": "Where does the basketball go? With the things that roll, or with the things that stack? Tap the group.",
+      "image": "<svg viewBox='0 0 130 130' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='130' height='130' fill='#FFFFFF'/><text x='65' y='65' font-size='72' text-anchor='middle' dominant-baseline='central'>🏀</text></svg>",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='62.5' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='177.5' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🍊</text></svg>",
+        "<svg viewBox='0 0 240 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='62.5' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>📦</text><text x='177.5' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🎲</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "With the things that roll. A basketball is round, so it rolls."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "prep.objects",
+      "prompt": "Tap the two things that stack.",
+      "say": "Tap all the things with flat sides that we can stack. There are two. A box, a soccer ball, a dice and an orange.",
+      "choices": [
+        "📦",
+        "⚽",
+        "🎲",
+        "🍊"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The box and the dice have flat sides, so they stack. The ball and the orange roll."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one does not roll?",
+      "say": "Three of these can roll. Which one does not roll? A basketball, a soccer ball, a present or an orange?",
+      "choices": [
+        "🏀",
+        "⚽",
+        "🎁",
+        "🍊"
+      ],
+      "answer": 2,
+      "explanation": "The present. It has flat sides, so it slides instead of rolling."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which toy is in the wrong box?",
+      "say": "Ben sorted his things. The first box is for things that roll. The second box is for things that stack. Which thing is in the wrong box? The soccer ball, the dice or the box?",
+      "image": "<svg viewBox='0 0 494 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='494' height='120' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='43.3' y='60' font-size='51' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='120' y='60' font-size='51' text-anchor='middle' dominant-baseline='central'>🏀</text><text x='196.7' y='60' font-size='51' text-anchor='middle' dominant-baseline='central'>🎲</text><rect x='259' y='5' width='230' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='316.5' y='60' font-size='51' text-anchor='middle' dominant-baseline='central'>📦</text><text x='431.5' y='60' font-size='51' text-anchor='middle' dominant-baseline='central'>🎁</text></svg>",
+      "choices": [
+        "⚽",
+        "🎲",
+        "📦"
+      ],
+      "answer": 1,
+      "explanation": "The dice is in the wrong box. It has flat sides, so it stacks. It does not roll."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Only flat sides?",
+      "say": "Which one has only flat sides, and nothing round? The ball, the can or the box?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='140' fill='#FFFFFF'/><circle cx='70' cy='74' r='48' fill='#E53935' stroke='#37474F' stroke-width='3'/><path d='M 22 74 Q 70 100.4 118 74' fill='none' stroke='#37474F' stroke-width='2' opacity='0.4'/><ellipse cx='53.2' cy='54.8' rx='10.6' ry='7.2' fill='#FFFFFF' opacity='0.6'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='140' fill='#FFFFFF'/><path d='M 32 32 L 32 114 A 38 12 0 0 0 108 114 L 108 32 Z' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><ellipse cx='70' cy='32' rx='38' ry='12' fill='#FFFFFF' fill-opacity='0.45' stroke='#37474F' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='140' fill='#FFFFFF'/><rect x='26' y='52' width='66' height='66' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='26,52 48,30 114,30 92,52' fill='#FFFFFF' fill-opacity='0.45' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='92,52 114,30 114,96 92,118' fill='#000000' fill-opacity='0.18' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='92,52 114,30 114,96 92,118' fill='none' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The box. All its sides are flat. The ball is round, and the can has a round side."
+    }
+  ]
+}

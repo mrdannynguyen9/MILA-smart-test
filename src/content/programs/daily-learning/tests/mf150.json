@@ -1,0 +1,108 @@
+{
+  "id": "mf150",
+  "programId": "daily-learning",
+  "order": 6150,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01",
+    "VC2MFST01"
+  ],
+  "title": "Which Group?",
+  "blurb": "Put each one in the right group.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sorting into groups",
+      "body": "Things that are the **same** go in a **group**.",
+      "image": "<svg viewBox='0 0 552 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='552' height='120' fill='#FFFFFF'/><rect x='5' y='5' width='170' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='47.5' cy='60' r='27' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='132.5' cy='60' r='27' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='191' y='5' width='170' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='233.5,31.8 262.1,81.3 204.9,81.3' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='318.5,31.8 347.1,81.3 289.9,81.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='377' y='5' width='170' height='110' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='396.1' y='36.6' width='46.8' height='46.8' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='481.1' y='36.6' width='46.8' height='46.8' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "When we sort, we put things that are the same into a group. Here are three groups: circles, triangles and squares."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Where does it go?",
+      "say": "Where does the purple triangle go? With the circles, the squares or the triangles?",
+      "image": "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='200' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='190' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='52.5' cy='55' r='27' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='147.5' cy='55' r='27' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='200' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='190' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='29.1' y='31.6' width='46.8' height='46.8' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='124.1' y='31.6' width='46.8' height='46.8' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='200' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='190' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='52.5,26.8 81.1,76.3 23.9,76.3' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='147.5,26.8 176.1,76.3 118.9,76.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "With the triangles. A triangle has three sides, like the others in that group."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many triangles?",
+      "say": "Here is a big mix of shapes. Find all the triangles. How many triangles are there? Three, four or five?",
+      "image": "<svg viewBox='0 0 520 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='300' fill='#FFFFFF'/><rect x='2' y='2' width='516' height='296' rx='18' fill='#FFFDE7' stroke='#E0C97A' stroke-width='3'/><circle cx='42' cy='67' r='27' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='162,40.8 190.6,90.3 133.4,90.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='237.6' y='47.6' width='46.8' height='46.8' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='360,44.8 388.6,94.3 331.4,94.3' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='459' cy='75' r='27' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='35.6' y='203.6' width='46.8' height='46.8' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='158,200.8 186.6,250.3 129.4,250.3' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='257' cy='231' r='27' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='332.6' y='209.6' width='46.8' height='46.8' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='476,189.8 504.6,239.3 447.4,239.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "There are four triangles."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which group has the most?",
+      "say": "Look at the three groups. Which group has the most? Balls, boxes or cans?",
+      "image": "<svg viewBox='0 0 642 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='642' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='200' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='55' y='70' font-size='42.5' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='155' y='70' font-size='42.5' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='221' y='5' width='200' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='254.3' y='37.5' font-size='42.5' text-anchor='middle' dominant-baseline='central'>📦</text><text x='321' y='37.5' font-size='42.5' text-anchor='middle' dominant-baseline='central'>📦</text><text x='387.7' y='37.5' font-size='42.5' text-anchor='middle' dominant-baseline='central'>📦</text><text x='287.7' y='102.5' font-size='42.5' text-anchor='middle' dominant-baseline='central'>📦</text><text x='354.3' y='102.5' font-size='42.5' text-anchor='middle' dominant-baseline='central'>📦</text><rect x='437' y='5' width='200' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='470.3' y='70' font-size='42.5' text-anchor='middle' dominant-baseline='central'>🥫</text><text x='537' y='70' font-size='42.5' text-anchor='middle' dominant-baseline='central'>🥫</text><text x='603.7' y='70' font-size='42.5' text-anchor='middle' dominant-baseline='central'>🥫</text></svg>",
+      "choices": [
+        "⚽",
+        "📦",
+        "🥫"
+      ],
+      "answer": 1,
+      "explanation": "The boxes. There are five boxes, more than the balls and the cans."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.objects",
+      "prompt": "Which one can join?",
+      "say": "This group is for things that roll. Which one can join the group? A present, a can or a dice?",
+      "image": "<svg viewBox='0 0 300 110' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='300' height='110' fill='#FFFFFF'/><rect x='5' y='5' width='290' height='100' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><text x='53.3' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='150' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🏀</text><text x='246.7' y='55' font-size='54.4' text-anchor='middle' dominant-baseline='central'>🍊</text></svg>",
+      "choices": [
+        "🎁",
+        "🥫",
+        "🎲"
+      ],
+      "answer": 1,
+      "explanation": "The can. It rolls on its round side, like the others."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Where does the square go?",
+      "say": "One group has shapes with four sides. One group has curved shapes. Where does the square go? Tap the group.",
+      "image": "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='34.9' y='24.9' width='70.2' height='70.2' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='15.3' y='54.6' width='56' height='30.8' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='106' y='43.4' width='28' height='53.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='196.7,42 224.7,70 196.7,98 168.7,70' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='140' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='130' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='43.3' cy='70' r='25.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><ellipse cx='120' cy='70' rx='28' ry='16.8' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='196.7' cy='70' r='25.2' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "With the shapes that have four sides. A square has four straight sides."
+    }
+  ]
+}

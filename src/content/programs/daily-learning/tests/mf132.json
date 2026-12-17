@@ -1,0 +1,99 @@
+{
+  "id": "mf132",
+  "programId": "daily-learning",
+  "order": 6132,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04"
+  ],
+  "title": "Some Are Hiding",
+  "blurb": "We know how many. Find the hidden part!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Some are hiding",
+      "body": "**8** birds. **5** in the tree. **3** behind the bush.",
+      "image": "<svg viewBox='0 0 644 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='260' fill='#FAFAF5'/><rect x='142' y='140' width='36' height='110' fill='#8D6E63'/><ellipse cx='160' cy='110' rx='145' ry='70' fill='#81C784' stroke='#388E3C' stroke-width='3'/><rect x='10' y='246' width='300' height='14' fill='#9CCC65'/><text x='56' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='108' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='160' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='212' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='264' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><rect x='334' y='246' width='300' height='14' fill='#9CCC65'/><circle cx='404' cy='191' r='55' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='459' cy='161' r='65' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='529' cy='166' r='62' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='579' cy='196' r='50' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='494' cy='201' r='60' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='484' cy='171' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='172' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "say": "There are eight birds. We can see five in the tree. The rest are hiding behind the bush. Start at five and count on to eight: six, seven, eight. That is three more, so three birds are hiding."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many behind the bush?",
+      "say": "There are seven birds. Four are in the tree. The rest are behind the bush. How many are behind the bush? Two, three or four?",
+      "image": "<svg viewBox='0 0 644 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='260' fill='#FAFAF5'/><rect x='142' y='140' width='36' height='110' fill='#8D6E63'/><ellipse cx='160' cy='110' rx='145' ry='70' fill='#81C784' stroke='#388E3C' stroke-width='3'/><rect x='10' y='246' width='300' height='14' fill='#9CCC65'/><text x='82' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='134' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='186' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='238' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🐦</text><rect x='334' y='246' width='300' height='14' fill='#9CCC65'/><circle cx='404' cy='191' r='55' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='459' cy='161' r='65' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='529' cy='166' r='62' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='579' cy='196' r='50' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='494' cy='201' r='60' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='484' cy='171' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='172' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Three birds are behind the bush. Four and three make seven."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many in the bag?",
+      "say": "There are nine apples. Six are on the plate. The rest are in the bag. How many apples are in the bag? Three, six or two?",
+      "image": "<svg viewBox='0 0 644 220' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='220' fill='#FAFAF5'/><ellipse cx='160' cy='128' rx='146.0' ry='78' fill='#FFFFFF' stroke='#90A4AE' stroke-width='4'/><text x='56' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='108' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='160' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='212' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='264' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='160' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><path d='M 404 206 L 414 56 L 554 56 L 564 206 Z' fill='#D7A86E' stroke='#8D6E63' stroke-width='4' stroke-linejoin='round'/><path d='M 414 56 L 424 40 L 544 40 L 554 56' fill='#C4945A' stroke='#8D6E63' stroke-width='3' stroke-linejoin='round'/><circle cx='484' cy='126' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='127' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "3",
+        "6",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Three apples are in the bag. Six and three make nine."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many behind the bush?",
+      "say": "There are six ducks. One duck is on the pond. The rest are behind the bush. How many ducks are hiding? Six, four or five?",
+      "image": "<svg viewBox='0 0 644 220' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='220' fill='#FAFAF5'/><ellipse cx='160' cy='154' rx='146.0' ry='52' fill='#90CAF9' stroke='#1E88E5' stroke-width='4'/><text x='160' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><rect x='334' y='206' width='300' height='14' fill='#9CCC65'/><circle cx='404' cy='151' r='55' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='459' cy='121' r='65' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='529' cy='126' r='62' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='579' cy='156' r='50' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='494' cy='161' r='60' fill='#43A047' stroke='#2E7D32' stroke-width='3'/><circle cx='484' cy='131' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='132' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "6",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Five ducks are hiding. One and five make six."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many in the box?",
+      "say": "There are ten toy cars. Six are on the rug. The rest are in the box. How many cars are in the box? Four, five or six?",
+      "image": "<svg viewBox='0 0 644 220' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='220' fill='#FAFAF5'/><rect x='14' y='56' width='292' height='144' rx='14' fill='#F8BBD0' stroke='#AD1457' stroke-width='4'/><text x='56' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='108' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='160' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='212' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='264' y='102' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='160' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🚗</text><rect x='389' y='86' width='190' height='120' fill='#D7A86E' stroke='#8D6E63' stroke-width='4'/><rect x='379' y='66' width='210' height='26' rx='4' fill='#C4945A' stroke='#8D6E63' stroke-width='4'/><circle cx='484' cy='146' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='147' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Four cars are in the box. Six and four make ten."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many in the bucket?",
+      "say": "There are nine shells. Two are on the sand. The rest are in the bucket. How many shells are in the bucket? Eight, seven or two?",
+      "image": "<svg viewBox='0 0 644 220' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='644' height='220' fill='#FAFAF5'/><rect x='14' y='108' width='292' height='92' rx='14' fill='#FFE0B2' stroke='#E0A060' stroke-width='4'/><text x='134' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><text x='186' y='154' font-size='40' text-anchor='middle' dominant-baseline='central'>🐚</text><path d='M 404 66 L 426 206 L 542 206 L 564 66 Z' fill='#FF8A65' stroke='#BF360C' stroke-width='4' stroke-linejoin='round'/><path d='M 404 66 Q 484 -9 564 66' fill='none' stroke='#37474F' stroke-width='4'/><ellipse cx='484' cy='66' rx='80' ry='12' fill='#BF360C'/><circle cx='484' cy='136' r='30' fill='#FFFFFF' stroke='#78909C' stroke-width='3'/><text x='484' y='137' font-size='40' font-family='sans-serif' font-weight='bold' fill='#546E7A' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "8",
+        "7",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Seven shells are in the bucket. Two and seven make nine."
+    }
+  ]
+}

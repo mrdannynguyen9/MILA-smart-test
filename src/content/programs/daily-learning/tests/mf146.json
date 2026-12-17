@@ -1,0 +1,114 @@
+{
+  "id": "mf146",
+  "programId": "daily-learning",
+  "order": 6146,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Sort Shapes: Sides and Corners",
+  "blurb": "Count the sides, then sort!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Count the sides",
+      "body": "Triangle: **3** sides. Square and rectangle: **4** sides. Circle: **no** corners.",
+      "image": "<svg viewBox='0 0 552 150' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='552' height='150' fill='#FFFFFF'/><rect x='5' y='5' width='170' height='140' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='90,37.4 128.1,103.4 51.9,103.4' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='191' y='5' width='170' height='140' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='202.3' y='43.8' width='62.4' height='62.4' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='278.5' y='53' width='80' height='44' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='377' y='5' width='170' height='140' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='462' cy='75' r='36' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "We can sort shapes by counting their sides. A triangle has three straight sides and three corners. A square and a rectangle have four sides and four corners. A circle has no corners at all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Where does the triangle go?",
+      "say": "One group has shapes with four sides. One group has shapes with three sides. Where does the green triangle go? Tap the group.",
+      "image": "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='170' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='160' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='40.7' y='23.2' width='43.7' height='43.7' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='149.5' y='29.6' width='56' height='30.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='48.5' y='98.4' width='28' height='53.2' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='155.7' y='103.2' width='43.7' height='43.7' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 240 170' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='170' fill='#FFFFFF'/><rect x='5' y='5' width='230' height='160' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='62.5,18.7 89.2,64.9 35.8,64.9' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='149.5,17 149.5,73 205.5,73' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='62.5,97 77.9,153 47.1,153' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='149.5,109.6 205.5,109.6 177.5,140.4' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The triangle goes with the other triangles. They all have three sides."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one does not belong?",
+      "say": "Three of these shapes belong together. Which one does not belong? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,15 94.8,105 45.2,105' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='25,15 25,105 115,105' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='34.9' y='24.9' width='70.2' height='70.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The square does not belong. It has four sides. The others are triangles, with three sides."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many sides?",
+      "say": "This square has been turned on its corner. How many sides does it have? Three, four or five?",
+      "image": "<svg viewBox='0 0 200 130' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='200' height='130' fill='#FFFFFF'/><polygon points='100,10 155,65 100,120 45,65' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Four sides. It is still a square, just turned around."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How were they sorted?",
+      "say": "Look at the two groups. How were these shapes sorted? By colour, or by shape?",
+      "image": "<svg viewBox='0 0 534 130' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='534' height='130' fill='#FFFFFF'/><rect x='5' y='5' width='250' height='120' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><circle cx='46.7' cy='65' r='25.2' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='130' cy='65' r='25.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='213.3' cy='65' r='25.2' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='279' y='5' width='250' height='120' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><polygon points='320.7,38.7 347.3,84.9 294,84.9' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='404,38.7 430.7,84.9 377.3,84.9' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='487.3,38.7 514,84.9 460.7,84.9' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "🎨 colour",
+        "🔷 shape"
+      ],
+      "answer": 1,
+      "explanation": "By shape. All the circles are in one group, and all the triangles are in the other group."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which shape is in the wrong group?",
+      "say": "This group is only for shapes with four sides. One shape is in the wrong group. Which one? Tap it.",
+      "image": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='300' height='200' fill='#FFFFFF'/><rect x='5' y='5' width='290' height='190' rx='18' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='3'/><rect x='55.7' y='30.7' width='43.7' height='43.7' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='222.5,26.2 249.2,72.4 195.8,72.4' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='49.5' y='132.1' width='56' height='30.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='208.5' y='120.9' width='28' height='53.2' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='34.9' y='24.9' width='70.2' height='70.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><polygon points='70,17.7 112.9,92 27.1,92' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='25' y='35.2' width='90' height='49.5' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='140' height='120' fill='#FFFFFF'/><rect x='47.5' y='17.2' width='45' height='85.5' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The triangle is in the wrong group. It has three sides, not four."
+    }
+  ]
+}
