@@ -1,0 +1,119 @@
+{
+  "id": "so021",
+  "programId": "daily-learning",
+  "order": 4021,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ff at the end",
+  "blurb": "Double f at the end, like in puff!",
+  "timeLimitMin": 5,
+  "sound": "ff",
+  "lesson": [
+    {
+      "title": "ff",
+      "body": "Two **f** letters together: **ff**\n\nThey make the same sound as **f**.",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ff</text></svg>",
+      "say": "Here are two f letters together. They make the same sound as the f in fish."
+    },
+    {
+      "title": "At the end",
+      "body": "Short words often end with **ff**.\n\n💨 pu**ff**   o**ff**   sni**ff**",
+      "say": "Short words often end with two f letters, like puff, off and sniff."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ff",
+      "prompt": "💨 Which letters are at the end of puff?",
+      "say": "Puff! Which letters are at the end of puff?",
+      "choices": [
+        "ck",
+        "ff",
+        "t",
+        "g"
+      ],
+      "answer": 1,
+      "explanation": "Puff ends with two f letters."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **puff**.",
+      "say": "Find the word puff. Tap it.",
+      "choices": [
+        "pup",
+        "huff",
+        "puff",
+        "pun"
+      ],
+      "answer": 2,
+      "explanation": "Puff is p, u, then f f at the end."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ff",
+      "prompt": "Find the word **off**, like turn the light off.",
+      "say": "Find the word off, like turn the light off. Tap it.",
+      "choices": [
+        "on",
+        "of",
+        "off"
+      ],
+      "answer": 2,
+      "explanation": "Off ends with two f letters. Of, with one f, is a different word."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **sniff**.",
+      "say": "Find the word sniff. Tap it.",
+      "choices": [
+        "sniff",
+        "snip",
+        "sit",
+        "stiff"
+      ],
+      "answer": 0,
+      "explanation": "Sniff is s, n, i, then f f at the end."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "sound.ff",
+      "prompt": "Tap the word that ends with **ff**.",
+      "say": "Find the word that ends with two f letters. Tap it.",
+      "sentence": "The pup can sniff",
+      "answer": [
+        3
+      ],
+      "explanation": "Sniff ends with two f letters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "sound.ff",
+      "prompt": "Which word ends with **ff**?",
+      "say": "Which word ends with two f letters? Tap it.",
+      "choices": [
+        "hug",
+        "hut",
+        "huff",
+        "hum"
+      ],
+      "answer": 2,
+      "explanation": "Huff ends with two f letters."
+    }
+  ]
+}

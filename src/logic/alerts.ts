@@ -1,3 +1,4 @@
+import { isPrep } from './prep'
 import type { Attempt, Child, FamilyDoc } from '../types'
 import { content } from '../content'
 import calendar from '../content/test-calendar.json'
@@ -52,7 +53,10 @@ export function parentAlerts(children: Child[], allAttempts: Attempt[], family: 
       }
       if (program.routine) {
         // Daily Learning: each written activity runs out on its own (spelling: 5 sessions per list).
-        for (const [section, name, per] of [['reading', 'Reading texts', 1], ['skill', 'Maths Skill of the Day lessons', 1], ['problem', 'Problems of the Day', 1], ['spelling', 'Spelling lists', 5]] as const) {
+        const sections: (readonly [string, string, number])[] = isPrep(child)
+          ? [['sound', 'Sound of the Day lessons', 2], ['reader', 'Little Reader stories', 1], ['mathsfun', 'Maths Fun activities', 1]]
+          : [['reading', 'Reading texts', 1], ['skill', 'Maths Skill of the Day lessons', 1], ['problem', 'Problems of the Day', 1], ['spelling', 'Spelling lists', 5]]
+        for (const [section, name, per] of sections) {
           const left = (content.testsByProgram[pid] ?? []).filter((t) => t.section === section && !mainAttempt(attempts, pid, t.id)).length
           if (left * per <= LOW_DAYS)
             out.push({ level: 'warn', childId: child.id, text: `Daily Learning: ${child.name} has ${left ? `${left} ${name} left` : `done all the ${name} written so far`}. Ask Claude to write the next block.` })

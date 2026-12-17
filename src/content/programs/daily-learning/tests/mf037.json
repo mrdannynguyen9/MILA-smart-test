@@ -1,0 +1,122 @@
+{
+  "id": "mf037",
+  "programId": "daily-learning",
+  "order": 6037,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Shape Spotters",
+  "blurb": "Find the shapes!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Our shapes",
+      "body": "Circle, square, triangle, rectangle.",
+      "image": "<svg viewBox='0 0 480 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='60' cy='60' r='35' fill='#3D7BE0' stroke='#333' stroke-width='2'/><text x='60' y='128' font-size='18' text-anchor='middle' fill='#333' font-weight='bold'>circle</text><rect x='145' y='25' width='70' height='70' fill='#E94B4B' stroke='#333' stroke-width='2'/><text x='180' y='128' font-size='18' text-anchor='middle' fill='#333' font-weight='bold'>square</text><polygon points='300,19.6 335,80.2 265,80.2' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/><text x='300' y='128' font-size='18' text-anchor='middle' fill='#333' font-weight='bold'>triangle</text><rect x='364' y='35.5' width='112' height='49' fill='#F28C28' stroke='#333' stroke-width='2'/><text x='420' y='128' font-size='18' text-anchor='middle' fill='#333' font-weight='bold'>rectangle</text></svg>",
+      "say": "Let’s remember our shapes. A circle is round. A square has four sides, all the same. A triangle has three sides. A rectangle has four sides, two long and two short."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a triangle?",
+      "say": "Which shape is a triangle?",
+      "choices": [
+        "blue",
+        "red",
+        "green",
+        "orange"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='60' r='35' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='35' y='25' width='70' height='70' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14' y='35.5' width='112' height='49' fill='#F28C28' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The green shape is the triangle: it has 3 sides and 3 corners."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which shape has no corners?",
+      "say": "Which shape is round and has no corners at all?",
+      "choices": [
+        "blue",
+        "red",
+        "green",
+        "orange"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='60' r='35' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='35' y='25' width='70' height='70' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14' y='35.5' width='112' height='49' fill='#F28C28' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The blue circle is round, with no corners."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "What shape is the slice?",
+      "say": "Look at the slice of pizza. What shape is it like?",
+      "image": "<svg viewBox='0 0 160 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🍕</text></svg>",
+      "choices": [
+        "circle",
+        "square",
+        "triangle",
+        "rectangle"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='60' r='35' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='35' y='25' width='70' height='70' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14' y='35.5' width='112' height='49' fill='#F28C28' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "A pizza slice is like a triangle."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many circles?",
+      "say": "Look at the robot. How many circles can you find? Two, four, three or five?",
+      "image": "<svg viewBox='0 0 220 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='70' y='30' width='80' height='60' fill='#9AA3B2' stroke='#333' stroke-width='2'/><circle cx='95' cy='60' r='10' fill='#F4C430' stroke='#333' stroke-width='2'/><circle cx='125' cy='60' r='10' fill='#F4C430' stroke='#333' stroke-width='2'/><polygon points='110,5.3 121,24.4 99,24.4' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/><rect x='55' y='100' width='110' height='90' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='92' y='127' width='36' height='36' fill='#F28C28' stroke='#333' stroke-width='2'/><circle cx='80' cy='215' r='22' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='140' cy='215' r='22' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>",
+      "choices": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "The robot has 2 circle eyes and 2 circle wheels: 4 circles."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the two triangles.",
+      "say": "Tap all the triangles. There are two. One is upside down!",
+      "choices": [
+        "🔺",
+        "⚪",
+        "🔻",
+        "🟩"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Both red shapes have 3 sides: they are triangles, even upside down."
+    }
+  ]
+}

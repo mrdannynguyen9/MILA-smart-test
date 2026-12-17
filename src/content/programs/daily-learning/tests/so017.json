@@ -1,0 +1,132 @@
+{
+  "id": "so017",
+  "programId": "daily-learning",
+  "order": 4017,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter h",
+  "blurb": "Today's sound: h, like in hat!",
+  "timeLimitMin": 5,
+  "sound": "h",
+  "lesson": [
+    {
+      "title": "h H",
+      "body": "**h** is the sound at the start of\n\n🎩 **h**at   🐴 **h**orse   🏠 **h**ouse",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>h H</text></svg>",
+      "say": "This is the letter h. It makes the sound at the start of hat, horse and house."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.h",
+      "prompt": "Which one starts like **hat**?",
+      "say": "Which one starts like hat? Cat, sun, house or dog?",
+      "choices": [
+        "🐱",
+        "☀️",
+        "🏠",
+        "🐶"
+      ],
+      "answer": 2,
+      "explanation": "Hat and house both start with h."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.h",
+      "prompt": "🐴 Which letter does horse start with?",
+      "say": "Look at the horse. Which letter does horse start with?",
+      "choices": [
+        "h",
+        "n",
+        "m",
+        "r"
+      ],
+      "answer": 0,
+      "explanation": "Horse starts with h."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.h",
+      "prompt": "Tap the **two** that start like **house**.",
+      "say": "Tap the two that start like house. Egg, hat, pig or horse?",
+      "choices": [
+        "🥚",
+        "🎩",
+        "🐷",
+        "🐴"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Hat and horse start with h, like house."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🎩 Build the word. Tap the letters in order.",
+      "say": "Build the word hat. Tap the letters in order.",
+      "items": [
+        "h",
+        "a",
+        "t"
+      ],
+      "explanation": "Hat is h, a, t."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word hop, like a rabbit can hop. Tap the letters in order.",
+      "items": [
+        "h",
+        "o",
+        "p"
+      ],
+      "explanation": "Hop is h, o, p."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **hat**",
+      "say": "Read the word. Which picture matches it? Cat, hat, house or rat?",
+      "choices": [
+        "🐱",
+        "🎩",
+        "🏠",
+        "🐀"
+      ],
+      "answer": 1,
+      "explanation": "The word says hat."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **hen**?",
+      "say": "Which one rhymes with hen? Hat, sock, duck or ten?",
+      "choices": [
+        "🎩",
+        "🧦",
+        "🦆",
+        "🔟"
+      ],
+      "answer": 3,
+      "explanation": "Hen and ten rhyme. They end the same way."
+    }
+  ]
+}

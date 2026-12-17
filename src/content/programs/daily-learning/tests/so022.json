@@ -1,0 +1,134 @@
+{
+  "id": "so022",
+  "programId": "daily-learning",
+  "order": 4022,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ll at the end",
+  "blurb": "Double l at the end, like in bell!",
+  "timeLimitMin": 5,
+  "sound": "ll",
+  "lesson": [
+    {
+      "title": "ll",
+      "body": "Two **l** letters together: **ll**\n\nThey make the same sound as **l**.",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ll</text></svg>",
+      "say": "Here are two l letters together. They make the same sound as the l in lion."
+    },
+    {
+      "title": "At the end",
+      "body": "Short words often end with **ll**.\n\n🔔 be**ll**   🐚 she**ll**   do**ll**",
+      "say": "Short words often end with two l letters, like bell, shell and doll."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ll",
+      "prompt": "🔔 Which letters are at the end of bell?",
+      "say": "Look at the bell. Which letters are at the end of bell?",
+      "choices": [
+        "t",
+        "ck",
+        "ff",
+        "ll"
+      ],
+      "answer": 3,
+      "explanation": "Bell ends with two l letters."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **bell**",
+      "say": "Read the word. Which picture matches it? Bed, bell, leg or shell?",
+      "choices": [
+        "🛏️",
+        "🔔",
+        "🦵",
+        "🐚"
+      ],
+      "answer": 1,
+      "explanation": "The word says bell."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **doll**.",
+      "say": "Find the word doll. Tap it.",
+      "choices": [
+        "dot",
+        "dog",
+        "dull",
+        "doll"
+      ],
+      "answer": 3,
+      "explanation": "Doll is d, o, then l l at the end."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **bell**?",
+      "say": "Which one rhymes with bell? Ball, bus, shell or fish?",
+      "choices": [
+        "⚽",
+        "🚌",
+        "🐚",
+        "🐟"
+      ],
+      "answer": 2,
+      "explanation": "Bell and shell rhyme. They end the same way."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "sound.ll",
+      "prompt": "Tap the word that ends with **ll**.",
+      "say": "Find the word that ends with two l letters. Tap it.",
+      "sentence": "The doll is red",
+      "answer": [
+        1
+      ],
+      "explanation": "Doll ends with two l letters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "sound.ll",
+      "prompt": "Which word ends with **ll**?",
+      "say": "Which word ends with two l letters? Tap it.",
+      "choices": [
+        "fill",
+        "fit",
+        "fig",
+        "fin"
+      ],
+      "answer": 0,
+      "explanation": "Fill ends with two l letters."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🍭 Clap the word **lollipop**. How many claps?",
+      "say": "Clap the word lollipop. Lol, li, pop. How many claps? One, two or three?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Lol-li-pop has three claps."
+    }
+  ]
+}

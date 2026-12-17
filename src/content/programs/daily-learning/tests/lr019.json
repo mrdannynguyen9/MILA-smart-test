@@ -1,0 +1,86 @@
+{
+  "id": "lr019",
+  "programId": "daily-learning",
+  "order": 5019,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Peg the Pup",
+  "blurb": "Peg the pup can run, dig and get things.",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "d",
+    "g",
+    "o",
+    "c",
+    "ck",
+    "e",
+    "u",
+    "r"
+  ],
+  "needsWords": [
+    "I",
+    "a",
+    "the",
+    "is",
+    "and",
+    "to",
+    "she",
+    "me"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Peg the Pup",
+      "kind": "Story",
+      "body": "Peg is a pup.\n\nShe can run. Run, Peg, run!\n\nShe can dig. Dig, Peg, dig!\n\nI drop a sock. Get it, Peg!\n\nPeg runs and gets it.\n\nPeg runs to me and sits on me!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='150' width='320' height='50' fill='#9BD27A'/><path d='M194.8 172.4 L226 172.4 L228.6 177.6' fill='none' stroke='#495057' stroke-width='7.8' stroke-linecap='round'/><line x1='211.7' y1='143.8' x2='223.4' y2='162' stroke='#F1C27D' stroke-width='6.5' stroke-linecap='round'/><rect x='187' y='136' width='26' height='36.4' rx='6.5' fill='#FFD43B'/><circle cx='200' cy='117.8' r='15.6' fill='#F1C27D'/><path d='M184.4 115.2 Q200 91.8 215.6 115.2 Q200 104.8 184.4 115.2 Z' fill='#7C4A1E'/><circle cx='194.8' cy='119.1' r='2.1' fill='#333'/><circle cx='205.2' cy='119.1' r='2.1' fill='#333'/><path d='M195.4 125.6 Q200 131.1 204.6 125.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><line x1='129.2' y1='160.4' x2='121.2' y2='150.8' stroke='#E8A317' stroke-width='4' stroke-linecap='round'/><ellipse cx='143.6' cy='163.6' rx='17.6' ry='10.4' fill='#E8A317'/><rect x='129.2' y='170' width='4.8' height='8' fill='#E8A317'/><rect x='138.8' y='170' width='4.8' height='8' fill='#E8A317'/><rect x='150' y='170' width='4.8' height='8' fill='#E8A317'/><rect x='156.4' y='170' width='4.8' height='8' fill='#E8A317'/><circle cx='164.4' cy='150.8' r='10.4' fill='#E8A317'/><ellipse cx='173.2' cy='154' rx='6.4' ry='4.8' fill='#D9A877'/><circle cx='178' cy='152.4' r='2' fill='#333'/><ellipse cx='156.4' cy='150.8' rx='4' ry='8' fill='#6E4A2C'/><circle cx='166' cy='147.6' r='1.6' fill='#333'/><path d='M114.8 164 L121.2 164 L121.2 175.2 L126.8 175.2 Q129.2 180 125.2 180 L116.4 180 Q114.8 180 114.8 177.6 Z' fill='#E03131'/><rect x='114.8' y='164' width='6.4' height='2.4' fill='#fff'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is Peg?",
+      "say": "Who is Peg? Is Peg a cat, a pig, a frog or a pup?",
+      "choices": [
+        "🐱",
+        "🐷",
+        "🐸",
+        "🐶"
+      ],
+      "answer": 3,
+      "explanation": "Peg is a pup."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Peg get?",
+      "say": "What does Peg get? A ball, a bone, a sock or a hat?",
+      "choices": [
+        "⚽",
+        "🦴",
+        "🧦",
+        "🎩"
+      ],
+      "answer": 2,
+      "explanation": "Peg gets the sock."
+    }
+  ]
+}

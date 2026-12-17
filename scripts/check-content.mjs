@@ -67,6 +67,8 @@ function checkTest(file, program) {
     const words = (t.passages?.[0]?.body ?? '').split(/\s+/).filter(Boolean).length
     if (words < 220 || words > 450) warn.push(`${where}: passage has ${words} words (aim for 250–400)`)
   }
+  // Prep (docs/PREP-LEARNING-PLAN.md): read aloud, tap answers only, every question spoken (`say`).
+  if (program.routine && ['sound', 'reader', 'mathsfun'].includes(t.section)) checkPrep(where, t, program)
   if (program.routine && t.section === 'spelling') {
     if (!t.curriculum?.length) err(where, 'Spelling list needs curriculum codes')
     if (!Number.isInteger(t.yearLevel)) err(where, 'Spelling list needs yearLevel')
@@ -178,6 +180,71 @@ function checkLesson(file, program) {
   checkSlides(where, l.slides, program)
 }
 
+// Prep: the sounds a word can be built from (longest first), and the Magic Words list.
+const PREP_TAP_TYPES = ['mc', 'multi', 'order', 'tapword']
+let magicWords
+function loadMagic(program) {
+  if (magicWords) return magicWords
+  try {
+    magicWords = JSON.parse(readFileSync(join(root, program.id, 'magicwords.json'), 'utf8')).words.map((w) => w.word.toLowerCase())
+  } catch {
+    magicWords = []
+  }
+  return magicWords
+}
+/** Can this word be built only from these sounds (e.g. "duck" from d, u, ck)? */
+function decodable(word, sounds) {
+  const w = word.toLowerCase()
+  const ok = (i) => i === w.length || sounds.some((s) => w.startsWith(s, i) && ok(i + s.length))
+  return ok(0)
+}
+function checkPrep(where, t, program) {
+  const name = { sound: 'Sound of the Day', reader: 'Little Reader', mathsfun: 'Maths Fun' }[t.section]
+  if (t.yearLevel !== 0) err(where, `${name} needs yearLevel 0 (Prep)`)
+  if (!t.curriculum?.length) err(where, `${name} needs curriculum codes`)
+  for (const q of t.questions ?? []) {
+    if (!PREP_TAP_TYPES.includes(q.type)) err(where, `${q.id}: Prep questions are tap only (mc, multi, order, tapword), not ${q.type}`)
+    if (!isStr(q.say)) err(where, `${q.id}: Prep questions need "say" (what the iPad voice reads)`)
+  }
+  for (const [i, sl] of (t.lesson ?? []).entries()) if (!isStr(sl.say)) err(`${where} slide ${i + 1}`, 'Prep slides need "say"')
+  if (t.section === 'sound') {
+    if (!isStr(t.sound)) err(where, 'Sound of the Day needs "sound" (e.g. "s", "ck")')
+    if (!(`sound.${t.sound}` in program.skills)) err(where, `skill "sound.${t.sound}" is missing from program.json`)
+    if (!Array.isArray(t.lesson) || t.lesson.length < 1 || t.lesson.length > 3) err(where, 'Sound of the Day needs a lesson of 1–3 slides')
+    const n = t.questions?.length ?? 0
+    if (n < 5 || n > 7) err(where, `Sound of the Day needs 5–7 questions (has ${n})`)
+    if (!(t.questions ?? []).some((q) => q.skill === `sound.${t.sound}`)) err(where, `at least one question needs skill "sound.${t.sound}"`)
+  }
+  if (t.section === 'reader') {
+    if (t.passages?.length !== 1) return err(where, 'Little Reader needs exactly 1 passage (the story)')
+    const n = t.questions?.length ?? 0
+    if (n < 2 || n > 3) err(where, `Little Reader needs 2–3 questions (has ${n})`)
+    for (const q of t.questions ?? []) if (q.passageId !== t.passages[0].id) err(where, `${q.id}: needs passageId of the story`)
+    const sounds = t.needsSounds
+    const words = (t.needsWords ?? []).map((w) => w.toLowerCase())
+    if (!Array.isArray(sounds) || !sounds.length) return err(where, 'Little Reader needs "needsSounds"')
+    const known = new Set((allTests.get(program.id) ?? []).filter((x) => x.section === 'sound').map((x) => x.sound))
+    for (const s of sounds) if (!known.has(s)) err(where, `needsSounds: no Sound of the Day lesson teaches "${s}"`)
+    const magic = loadMagic(program)
+    for (const w of words) if (!magic.includes(w)) err(where, `needsWords: "${w}" is not in magicwords.json`)
+    // Every word of the story must be decodable from its sounds, or one of its Magic Words.
+    const storyWords = (t.passages[0].title + ' ' + t.passages[0].body).replace(/\*\*|__/g, '').match(/[A-Za-z']+/g) ?? []
+    for (const w of new Set(storyWords)) {
+      const lw = w.toLowerCase()
+      if (words.includes(lw)) continue
+      if (!decodable(lw.replace(/'s$/, 's'), sounds)) err(where, `"${w}" can't be read with sounds [${sounds.join(' ')}] and isn't one of its Magic Words`)
+      // Short words ending in a vowel (go, me, he) have a long vowel sound, not taught in Prep Term 1.
+      else if (/^[^aeiou]+[aeiou]$/.test(lw)) err(where, `"${w}" has a long vowel sound: use it only as a Magic Word (needsWords)`)
+    }
+    const count = (t.passages[0].body.match(/[A-Za-z']+/g) ?? []).length
+    if (count < 8 || count > 80) warn.push(`${where}: story has ${count} words (aim for 15–60)`)
+  }
+  if (t.section === 'mathsfun') {
+    const n = t.questions?.length ?? 0
+    if (n < 4 || n > 6) err(where, `Maths Fun needs 4–6 questions (has ${n})`)
+  }
+}
+
 function checkSlides(where, slides, program) {
   if (!Array.isArray(slides) || !slides.length) return err(where, 'lesson slides must be a non-empty list')
   slides.forEach((sl, i) => {
@@ -194,6 +261,21 @@ function checkSlides(where, slides, program) {
     if (q.type === 'input' && (!Array.isArray(q.answer) || !q.answer.every(isStr))) err(w, 'check: input answer must be strings')
     if (q.type === 'order' && (!Array.isArray(q.items) || q.items.length < 3)) err(w, 'check: order needs 3+ items')
   })
+}
+
+// Every program's tests, read once up front (Prep stories check the sounds taught by the lessons).
+const allTests = new Map()
+for (const pid of readdirSync(root)) {
+  const tdir = join(root, pid, 'tests')
+  if (!existsSync(tdir)) continue
+  const list = []
+  for (const f of readdirSync(tdir).filter((f) => f.endsWith('.json')))
+    try {
+      list.push(JSON.parse(readFileSync(join(tdir, f), 'utf8')))
+    } catch {
+      /* reported by checkTest */
+    }
+  allTests.set(pid, list)
 }
 
 const only = process.argv.slice(2)

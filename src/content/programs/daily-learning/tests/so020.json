@@ -1,0 +1,132 @@
+{
+  "id": "so020",
+  "programId": "daily-learning",
+  "order": 4020,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter l",
+  "blurb": "Today's sound: l, like in lion!",
+  "timeLimitMin": 5,
+  "sound": "l",
+  "lesson": [
+    {
+      "title": "l L",
+      "body": "**l** is the sound at the start of\n\n🦁 **l**ion   🍋 **l**emon   🦵 **l**eg",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>l L</text></svg>",
+      "say": "This is the letter l. It makes the sound at the start of lion, lemon and leg."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.l",
+      "prompt": "Which one starts like **lion**?",
+      "say": "Which one starts like lion? Dog, fish, lemon or sun?",
+      "choices": [
+        "🐶",
+        "🐟",
+        "🍋",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "Lion and lemon both start with l."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.l",
+      "prompt": "🦵 Which letter does leg start with?",
+      "say": "Look at the leg. Which letter does leg start with?",
+      "choices": [
+        "t",
+        "l",
+        "i",
+        "f"
+      ],
+      "answer": 1,
+      "explanation": "Leg starts with l. It is a tall, straight line."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.l",
+      "prompt": "Tap the **two** that start like **lemon**.",
+      "say": "Tap the two that start like lemon. Ladder, cat, lollipop or bus?",
+      "choices": [
+        "🪜",
+        "🐱",
+        "🍭",
+        "🚌"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Ladder and lollipop start with l, like lemon."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🦵 Build the word. Tap the letters in order.",
+      "say": "Build the word leg. Tap the letters in order.",
+      "items": [
+        "l",
+        "e",
+        "g"
+      ],
+      "explanation": "Leg is l, e, g."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔒 Build the word. Tap the letters in order.",
+      "say": "Build the word lock. Tap the letters in order.",
+      "items": [
+        "l",
+        "o",
+        "ck"
+      ],
+      "explanation": "Lock is l, o, then c k at the end."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **lock**",
+      "say": "Read the word. Which picture matches it? Sock, duck, leg or lock?",
+      "choices": [
+        "🧦",
+        "🦆",
+        "🦵",
+        "🔒"
+      ],
+      "answer": 3,
+      "explanation": "The word says lock."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **leg**?",
+      "say": "Which one rhymes with leg? Lion, egg, cat or sun?",
+      "choices": [
+        "🦁",
+        "🥚",
+        "🐱",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "Leg and egg rhyme. They end the same way."
+    }
+  ]
+}

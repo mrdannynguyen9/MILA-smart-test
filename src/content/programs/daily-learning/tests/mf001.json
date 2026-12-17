@@ -1,0 +1,109 @@
+{
+  "id": "mf001",
+  "programId": "daily-learning",
+  "order": 6001,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Patterns: what comes next?",
+  "blurb": "Find what comes next in a pattern.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A pattern repeats",
+      "body": "Red, blue, red, blue… It goes again and again!",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='505' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "This is a pattern. Red, blue, red, blue, red, blue. A pattern says the same thing again and again. Let's find what comes next!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Apple, banana, apple, banana, apple. What comes next? Banana, apple or grapes?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🍌",
+        "🍎",
+        "🍇"
+      ],
+      "answer": 0,
+      "explanation": "Banana comes next. Apple, banana, apple, banana, apple, banana!"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Look at the colours. What comes next? A red circle, a blue circle or a yellow circle?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "red",
+        "blue",
+        "yellow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Blue comes next. Red, blue, red, blue, red, blue!"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Dog, cat, dog, cat, dog, cat. What comes next? Cat, mouse or dog?",
+      "image": "<svg viewBox='0 0 580 110' xmlns='http://www.w3.org/2000/svg'><text x='50' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='130' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='210' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='290' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='370' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='450' y='55' font-size='52' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='494' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='530' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🐱",
+        "🐭",
+        "🐶"
+      ],
+      "answer": 2,
+      "explanation": "Dog comes next. Dog, cat, dog, cat, dog, cat, dog!"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Look at the shapes. What comes next? A triangle, a circle or a square?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='60' height='60' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='205' y='25' width='60' height='60' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='385' y='25' width='60' height='60' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "triangle",
+        "circle",
+        "square"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A circle comes next. Square, circle, square, circle, square, circle!"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Star, star, moon. Star, star, moon. Star, star… What comes next? Star, moon or sun?",
+      "image": "<svg viewBox='0 0 668 110' xmlns='http://www.w3.org/2000/svg'><text x='46' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='118' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='190' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='262' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='334' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='406' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='478' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='550' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>⭐</text><rect x='586' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='622' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "⭐",
+        "🌙",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "Moon comes next. The pattern is star, star, moon, so after two stars comes a moon."
+    }
+  ]
+}

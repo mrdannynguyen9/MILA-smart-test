@@ -1,0 +1,119 @@
+{
+  "id": "mf027",
+  "programId": "daily-learning",
+  "order": 6027,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Sort by Shape",
+  "blurb": "Circles here, squares there!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sort by shape",
+      "body": "We can sort by **shape**. The circles go together, even if they are different colours.",
+      "image": "<svg viewBox='0 0 420 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='105' cy='85' rx='95' ry='75' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><ellipse cx='315' cy='85' rx='95' ry='75' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><circle cx='70' cy='60' r='20' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='135' cy='70' r='20' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='100' cy='120' r='20' fill='#F4C430' stroke='#333' stroke-width='2'/><polygon points='280,43.4 303,83.3 257,83.3' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='345,48.4 368,88.3 322,88.3' fill='#F28C28' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='315,98.4 338,138.3 292,138.3' fill='#9B6BD6' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "say": "We can sort things by their shape. All the circles go together, and all the triangles go together, even when they are different colours."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap all three circles.",
+      "say": "Tap all the circles. There are three. Look at the shape, not the colour!",
+      "choices": [
+        "🔴",
+        "🟦",
+        "🔺",
+        "🟢",
+        "🟨",
+        "🔵"
+      ],
+      "answer": [
+        0,
+        3,
+        5
+      ],
+      "explanation": "The red, green and blue circles are all round."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which one is in the wrong group?",
+      "say": "These shapes should all be triangles. Which one does not belong? The red one, the blue one, the green one, or the yellow one?",
+      "image": "<svg viewBox='0 0 340 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='170' cy='60' rx='160' ry='52' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><polygon points='55,36.1 80,79.4 30,79.4' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='130,36.1 155,79.4 105,79.4' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='210' cy='60' r='24' fill='#3FB067' stroke='#333' stroke-width='2'/><polygon points='285,36.1 310,79.4 260,79.4' fill='#F4C430' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "red",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='60' r='35' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 140 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='70,25.6 105,86.2 35,86.2' fill='#F4C430' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The green shape is a circle, not a triangle."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Where does the pink square go?",
+      "say": "Where should the pink square go? With the circles, or with the squares?",
+      "image": "<svg viewBox='0 0 140 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='25' width='60' height='60' fill='#F27BB0' stroke='#333' stroke-width='2'/></svg>",
+      "choices": [
+        "circles",
+        "squares"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><circle cx='70' cy='55' r='19' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='130' cy='55' r='19' fill='#F28C28' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><rect x='52' y='37' width='36' height='36' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='112' y='37' width='36' height='36' fill='#9B6BD6' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A square goes with the squares."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many triangles?",
+      "say": "Find all the triangles. How many triangles are there? Two, three, four or five?",
+      "image": "<svg viewBox='0 0 420 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='50,26.1 75,69.4 25,69.4' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='125' cy='50' r='23' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='179' y='29' width='42' height='42' fill='#3FB067' stroke='#333' stroke-width='2'/><polygon points='280,26.1 305,69.4 255,69.4' fill='#F4C430' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='360' cy='50' r='23' fill='#F28C28' stroke='#333' stroke-width='2'/><rect x='49' y='99' width='42' height='42' fill='#9B6BD6' stroke='#333' stroke-width='2'/><circle cx='160' cy='120' r='23' fill='#3FB067' stroke='#333' stroke-width='2'/><polygon points='250,96.1 275,139.4 225,139.4' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/><rect x='319' y='99' width='42' height='42' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "There are 3 triangles."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap the two squares.",
+      "say": "Tap all the squares. There are two. Look at the shape, not the colour!",
+      "choices": [
+        "🟩",
+        "🔵",
+        "🟥",
+        "🔺"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The green and red shapes are squares."
+    }
+  ]
+}

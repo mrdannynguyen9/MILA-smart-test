@@ -1,0 +1,136 @@
+{
+  "id": "so008",
+  "programId": "daily-learning",
+  "order": 4008,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "d",
+  "title": "Letter d",
+  "blurb": "New sound: d, like dog, duck and dolphin!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter d",
+      "body": "Small **d** and big **D**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>d</text><text x='180' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>D</text></svg>",
+      "say": "This is the letter D. Here is a small D, and here is a big D."
+    },
+    {
+      "title": "d words",
+      "body": "🐶 **d**og   🦆 **d**uck   🐬 **d**olphin",
+      "say": "The letter D makes the sound at the start of dog, duck and dolphin. Say them with me: dog, duck, dolphin."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.d",
+      "prompt": "Which one starts like **dog**?",
+      "say": "Which one starts like dog? Cat, donut, fish or moon?",
+      "choices": [
+        "🐱",
+        "🍩",
+        "🐟",
+        "🌙"
+      ],
+      "answer": 1,
+      "explanation": "Donut starts like dog. They both start with d."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.d",
+      "prompt": "Which one starts like **duck**?",
+      "say": "Which one starts like duck? Bee, apple, pig or dinosaur?",
+      "choices": [
+        "🐝",
+        "🍎",
+        "🐷",
+        "🦕"
+      ],
+      "answer": 3,
+      "explanation": "Dinosaur starts like duck. They both start with d."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.d",
+      "prompt": "Tap the **two** pictures that start like **dolphin**.",
+      "say": "Tap the two pictures that start like dolphin. Dog, cow, door or snake?",
+      "choices": [
+        "🐶",
+        "🐮",
+        "🚪",
+        "🐍"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Dog and door start like dolphin. They all start with d."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "sound.d",
+      "prompt": "🦆 Which letter does **duck** start with?",
+      "say": "Here is a duck. Which letter does duck start with?",
+      "choices": [
+        "p",
+        "t",
+        "d"
+      ],
+      "answer": 2,
+      "explanation": "Duck starts with d."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word dip. Dip your toes in the water. Tap the letters in order to make dip.",
+      "items": [
+        "d",
+        "i",
+        "p"
+      ],
+      "explanation": "d, i, p makes dip."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **sad**. Tap its face.",
+      "say": "Read the word. Which face matches it? Happy, sad or sleepy?",
+      "choices": [
+        "😀",
+        "😢",
+        "😴"
+      ],
+      "answer": 1,
+      "explanation": "The word says sad."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **frog**?",
+      "say": "Which one rhymes with frog? Dog, cat or fish?",
+      "choices": [
+        "🐶",
+        "🐱",
+        "🐟"
+      ],
+      "answer": 0,
+      "explanation": "Dog rhymes with frog. They sound the same at the end."
+    }
+  ]
+}

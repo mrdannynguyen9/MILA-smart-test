@@ -1,0 +1,110 @@
+{
+  "id": "mf030",
+  "programId": "daily-learning",
+  "order": 6030,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Our Picture Graph",
+  "blurb": "Which fruit do we like best?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A picture graph",
+      "body": "We asked: **Which fruit do you like best?** Each face is one child who chose that fruit.",
+      "image": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='15' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='36' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='95' y1='14' x2='95' y2='58' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='32.6' r='2' fill='#333'/><circle cx='130.9' cy='32.6' r='2' fill='#333'/><path d='M 117.3 39.4 Q 125 47 132.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='32.6' r='2' fill='#333'/><circle cx='176.9' cy='32.6' r='2' fill='#333'/><path d='M 163.3 39.4 Q 171 47 178.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='32.6' r='2' fill='#333'/><circle cx='222.9' cy='32.6' r='2' fill='#333'/><path d='M 209.3 39.4 Q 217 47 224.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='70' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='75' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='96' font-size='30' text-anchor='middle' dominant-baseline='central'>🍌</text><line x1='95' y1='74' x2='95' y2='118' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='92.6' r='2' fill='#333'/><circle cx='130.9' cy='92.6' r='2' fill='#333'/><path d='M 117.3 99.4 Q 125 107 132.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='92.6' r='2' fill='#333'/><circle cx='176.9' cy='92.6' r='2' fill='#333'/><path d='M 163.3 99.4 Q 171 107 178.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='92.6' r='2' fill='#333'/><circle cx='222.9' cy='92.6' r='2' fill='#333'/><path d='M 209.3 99.4 Q 217 107 224.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='263' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='257.1' cy='92.6' r='2' fill='#333'/><circle cx='268.9' cy='92.6' r='2' fill='#333'/><path d='M 255.3 99.4 Q 263 107 270.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='309' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='303.1' cy='92.6' r='2' fill='#333'/><circle cx='314.9' cy='92.6' r='2' fill='#333'/><path d='M 301.4 99.4 Q 309 107 316.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='130' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='135' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='156' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='95' y1='134' x2='95' y2='178' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='152.6' r='2' fill='#333'/><circle cx='130.9' cy='152.6' r='2' fill='#333'/><path d='M 117.3 159.4 Q 125 167.1 132.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='152.6' r='2' fill='#333'/><circle cx='176.9' cy='152.6' r='2' fill='#333'/><path d='M 163.3 159.4 Q 171 167.1 178.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "say": "We asked our class: which fruit do you like best? Apple, banana or strawberry? Each face is one child who chose that fruit. The longest row is the fruit most children like."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many chose banana?",
+      "say": "How many children like bananas best? Three, five, two or six?",
+      "image": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='15' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='36' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='95' y1='14' x2='95' y2='58' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='32.6' r='2' fill='#333'/><circle cx='130.9' cy='32.6' r='2' fill='#333'/><path d='M 117.3 39.4 Q 125 47 132.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='32.6' r='2' fill='#333'/><circle cx='176.9' cy='32.6' r='2' fill='#333'/><path d='M 163.3 39.4 Q 171 47 178.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='32.6' r='2' fill='#333'/><circle cx='222.9' cy='32.6' r='2' fill='#333'/><path d='M 209.3 39.4 Q 217 47 224.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='70' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='75' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='96' font-size='30' text-anchor='middle' dominant-baseline='central'>🍌</text><line x1='95' y1='74' x2='95' y2='118' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='92.6' r='2' fill='#333'/><circle cx='130.9' cy='92.6' r='2' fill='#333'/><path d='M 117.3 99.4 Q 125 107 132.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='92.6' r='2' fill='#333'/><circle cx='176.9' cy='92.6' r='2' fill='#333'/><path d='M 163.3 99.4 Q 171 107 178.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='92.6' r='2' fill='#333'/><circle cx='222.9' cy='92.6' r='2' fill='#333'/><path d='M 209.3 99.4 Q 217 107 224.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='263' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='257.1' cy='92.6' r='2' fill='#333'/><circle cx='268.9' cy='92.6' r='2' fill='#333'/><path d='M 255.3 99.4 Q 263 107 270.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='309' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='303.1' cy='92.6' r='2' fill='#333'/><circle cx='314.9' cy='92.6' r='2' fill='#333'/><path d='M 301.4 99.4 Q 309 107 316.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='130' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='135' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='156' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='95' y1='134' x2='95' y2='178' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='152.6' r='2' fill='#333'/><circle cx='130.9' cy='152.6' r='2' fill='#333'/><path d='M 117.3 159.4 Q 125 167.1 132.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='152.6' r='2' fill='#333'/><circle cx='176.9' cy='152.6' r='2' fill='#333'/><path d='M 163.3 159.4 Q 171 167.1 178.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Count the faces next to the banana: 5."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which fruit has the most?",
+      "say": "Which fruit did the most children choose? Apple, banana or strawberry?",
+      "image": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='15' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='36' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='95' y1='14' x2='95' y2='58' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='32.6' r='2' fill='#333'/><circle cx='130.9' cy='32.6' r='2' fill='#333'/><path d='M 117.3 39.4 Q 125 47 132.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='32.6' r='2' fill='#333'/><circle cx='176.9' cy='32.6' r='2' fill='#333'/><path d='M 163.3 39.4 Q 171 47 178.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='32.6' r='2' fill='#333'/><circle cx='222.9' cy='32.6' r='2' fill='#333'/><path d='M 209.3 39.4 Q 217 47 224.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='70' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='75' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='96' font-size='30' text-anchor='middle' dominant-baseline='central'>🍌</text><line x1='95' y1='74' x2='95' y2='118' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='92.6' r='2' fill='#333'/><circle cx='130.9' cy='92.6' r='2' fill='#333'/><path d='M 117.3 99.4 Q 125 107 132.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='92.6' r='2' fill='#333'/><circle cx='176.9' cy='92.6' r='2' fill='#333'/><path d='M 163.3 99.4 Q 171 107 178.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='92.6' r='2' fill='#333'/><circle cx='222.9' cy='92.6' r='2' fill='#333'/><path d='M 209.3 99.4 Q 217 107 224.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='263' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='257.1' cy='92.6' r='2' fill='#333'/><circle cx='268.9' cy='92.6' r='2' fill='#333'/><path d='M 255.3 99.4 Q 263 107 270.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='309' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='303.1' cy='92.6' r='2' fill='#333'/><circle cx='314.9' cy='92.6' r='2' fill='#333'/><path d='M 301.4 99.4 Q 309 107 316.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='130' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='135' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='156' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='95' y1='134' x2='95' y2='178' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='152.6' r='2' fill='#333'/><circle cx='130.9' cy='152.6' r='2' fill='#333'/><path d='M 117.3 159.4 Q 125 167.1 132.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='152.6' r='2' fill='#333'/><circle cx='176.9' cy='152.6' r='2' fill='#333'/><path d='M 163.3 159.4 Q 171 167.1 178.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "🍎",
+        "🍌",
+        "🍓"
+      ],
+      "answer": 1,
+      "explanation": "The banana row is the longest."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which fruit has the fewest?",
+      "say": "Which fruit did the fewest children choose? Strawberry, apple or banana?",
+      "image": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='15' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='36' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='95' y1='14' x2='95' y2='58' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='32.6' r='2' fill='#333'/><circle cx='130.9' cy='32.6' r='2' fill='#333'/><path d='M 117.3 39.4 Q 125 47 132.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='32.6' r='2' fill='#333'/><circle cx='176.9' cy='32.6' r='2' fill='#333'/><path d='M 163.3 39.4 Q 171 47 178.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='36' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='32.6' r='2' fill='#333'/><circle cx='222.9' cy='32.6' r='2' fill='#333'/><path d='M 209.3 39.4 Q 217 47 224.7 39.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='70' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='75' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='96' font-size='30' text-anchor='middle' dominant-baseline='central'>🍌</text><line x1='95' y1='74' x2='95' y2='118' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='92.6' r='2' fill='#333'/><circle cx='130.9' cy='92.6' r='2' fill='#333'/><path d='M 117.3 99.4 Q 125 107 132.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='92.6' r='2' fill='#333'/><circle cx='176.9' cy='92.6' r='2' fill='#333'/><path d='M 163.3 99.4 Q 171 107 178.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='217' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='211.1' cy='92.6' r='2' fill='#333'/><circle cx='222.9' cy='92.6' r='2' fill='#333'/><path d='M 209.3 99.4 Q 217 107 224.7 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='263' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='257.1' cy='92.6' r='2' fill='#333'/><circle cx='268.9' cy='92.6' r='2' fill='#333'/><path d='M 255.3 99.4 Q 263 107 270.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='309' cy='96' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='303.1' cy='92.6' r='2' fill='#333'/><circle cx='314.9' cy='92.6' r='2' fill='#333'/><path d='M 301.4 99.4 Q 309 107 316.6 99.4' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='130' width='350' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='135' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='156' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='95' y1='134' x2='95' y2='178' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119' cy='152.6' r='2' fill='#333'/><circle cx='130.9' cy='152.6' r='2' fill='#333'/><path d='M 117.3 159.4 Q 125 167.1 132.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='171' cy='156' r='17' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='165.1' cy='152.6' r='2' fill='#333'/><circle cx='176.9' cy='152.6' r='2' fill='#333'/><path d='M 163.3 159.4 Q 171 167.1 178.7 159.4' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "🍓",
+        "🍎",
+        "🍌"
+      ],
+      "answer": 0,
+      "explanation": "The strawberry row is the shortest."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap the three that can fly.",
+      "say": "Sort the animals. Which ones can fly? There are three. Bird, dog, butterfly, fish and bee.",
+      "choices": [
+        "🐦",
+        "🐶",
+        "🦋",
+        "🐟",
+        "🐝"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Birds, butterflies and bees have wings and can fly."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap the three cold things.",
+      "say": "Sort hot and cold. Tap all the cold things. There are three. Fire, ice cream, sun, ice cube and snowman.",
+      "choices": [
+        "🔥",
+        "🍦",
+        "☀️",
+        "🧊",
+        "⛄"
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Ice cream, ice cubes and snowmen are cold."
+    }
+  ]
+}

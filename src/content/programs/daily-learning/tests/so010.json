@@ -1,0 +1,134 @@
+{
+  "id": "so010",
+  "programId": "daily-learning",
+  "order": 4010,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "o",
+  "title": "Letter o",
+  "blurb": "New sound: o, like octopus, otter and orange!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter o",
+      "body": "Small **o** and big **O**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>o</text><text x='180' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>O</text></svg>",
+      "say": "This is the letter O. Here is a small O, and here is a big O."
+    },
+    {
+      "title": "o words",
+      "body": "🐙 **o**ctopus   🦦 **o**tter   🍊 **o**range",
+      "say": "The letter O makes the sound at the start of octopus, otter and orange. Say them with me: octopus, otter, orange."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.o",
+      "prompt": "Which one starts like **octopus**?",
+      "say": "Which one starts like octopus? Bee, otter, cat or moon?",
+      "choices": [
+        "🐝",
+        "🦦",
+        "🐱",
+        "🌙"
+      ],
+      "answer": 1,
+      "explanation": "Otter starts like octopus. They both start with o."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.o",
+      "prompt": "Which one starts like **otter**?",
+      "say": "Which one starts like otter? Orange, sun, pig or apple?",
+      "choices": [
+        "🍊",
+        "☀️",
+        "🐷",
+        "🍎"
+      ],
+      "answer": 0,
+      "explanation": "Orange starts like otter. They both start with o."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.o",
+      "prompt": "Say **dog** slowly. Which picture has the same sound in the middle?",
+      "say": "Listen to the middle of dog. Which one has the same middle sound as dog? Cat, pig, sock or bee?",
+      "choices": [
+        "🐱",
+        "🐷",
+        "🧦",
+        "🐝"
+      ],
+      "answer": 2,
+      "explanation": "Dog and sock both have o in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "sound.o",
+      "prompt": "🐙 Which letter does **octopus** start with?",
+      "say": "Here is an octopus. Which letter does octopus start with?",
+      "choices": [
+        "o",
+        "a",
+        "i"
+      ],
+      "answer": 0,
+      "explanation": "Octopus starts with o."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word dog. My dog likes to run. Tap the letters in order to make dog.",
+      "items": [
+        "d",
+        "o",
+        "g"
+      ],
+      "explanation": "d, o, g makes dog."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Listen, then build the word.",
+      "say": "Build the word stop. Stop at the red light. Tap the letters in order to make stop.",
+      "items": [
+        "s",
+        "t",
+        "o",
+        "p"
+      ],
+      "explanation": "s, t, o, p makes stop."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **dog**. Tap its picture.",
+      "say": "Read the word. Which picture matches it? Pig, dog, duck or cat?",
+      "choices": [
+        "🐷",
+        "🐶",
+        "🦆",
+        "🐱"
+      ],
+      "answer": 1,
+      "explanation": "The word says dog."
+    }
+  ]
+}

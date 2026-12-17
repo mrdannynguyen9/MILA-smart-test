@@ -1,0 +1,109 @@
+{
+  "id": "mf003",
+  "programId": "daily-learning",
+  "order": 6003,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Patterns: find the missing one",
+  "blurb": "One is missing. Can you find it?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Something is missing!",
+      "body": "Look before and after the gap.",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><rect x='289' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='325' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌸</text></svg>",
+      "say": "Oh no, a hole in the pattern! Look at what comes before the gap and after it. Then you can find what is missing."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Bee, flower, bee, something, bee, flower. What goes in the gap? Bee, flower or mushroom?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌸</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><rect x='289' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='325' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐝</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌸</text></svg>",
+      "choices": [
+        "🐝",
+        "🌸",
+        "🍄"
+      ],
+      "answer": 1,
+      "explanation": "A flower is missing. Bee, flower, bee, flower, bee, flower."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Look at the colours. What goes in the gap? Red, green or yellow?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='289' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='325' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><circle cx='415' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='505' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "red",
+        "green",
+        "yellow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Yellow is missing. Red, yellow, red, yellow, red, yellow."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Car, car, bus. Car, something, bus. What goes in the gap? Bus, car or bike?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🚌</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🚗</text><rect x='379' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='415' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🚌</text></svg>",
+      "choices": [
+        "🚌",
+        "🚗",
+        "🚲"
+      ],
+      "answer": 1,
+      "explanation": "A car is missing. The pattern is car, car, bus."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Look at the shapes. What goes in the gap? A square, a triangle or a circle?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,27.7 90,88.3 20,88.3' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='115' y='25' width='60' height='60' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='325,27.7 360,88.3 290,88.3' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='379' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='415' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><circle cx='505' cy='55' r='32' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "square",
+        "triangle",
+        "circle"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "A square is missing. Triangle, square, circle, then triangle, square, circle again."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Sun, moon, sun, moon, something, moon. What goes in the gap? Moon, star or sun?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>☀️</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>☀️</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌙</text><rect x='379' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='415' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🌙</text></svg>",
+      "choices": [
+        "🌙",
+        "⭐",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "The sun is missing. Sun, moon, sun, moon, sun, moon."
+    }
+  ]
+}

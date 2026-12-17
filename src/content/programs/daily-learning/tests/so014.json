@@ -1,0 +1,129 @@
+{
+  "id": "so014",
+  "programId": "daily-learning",
+  "order": 4014,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter e",
+  "blurb": "Today's sound: e, like in egg!",
+  "timeLimitMin": 5,
+  "sound": "e",
+  "lesson": [
+    {
+      "title": "e E",
+      "body": "**e** is the sound at the start of\n\n🥚 **e**gg   🐘 **e**lephant\n\nand in the middle of 🔟 t**e**n.",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>e E</text></svg>",
+      "say": "This is the letter e. It makes the sound at the start of egg and elephant, and the sound in the middle of ten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.e",
+      "prompt": "Which one starts like **egg**?",
+      "say": "Which one starts like egg? Apple, elephant, sun or dog?",
+      "choices": [
+        "🍎",
+        "🐘",
+        "☀️",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "Egg and elephant both start with e."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.e",
+      "prompt": "🥚 Which letter does egg start with?",
+      "say": "Look at the egg. Which letter does egg start with?",
+      "choices": [
+        "a",
+        "i",
+        "o",
+        "e"
+      ],
+      "answer": 3,
+      "explanation": "Egg starts with e."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.e",
+      "prompt": "🔟 Which letter is in the middle of ten?",
+      "say": "Ten. Which letter is in the middle of ten?",
+      "choices": [
+        "a",
+        "e",
+        "i",
+        "o"
+      ],
+      "answer": 1,
+      "explanation": "Ten is t, e, n. The e is in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🖊️ Build the word. Tap the letters in order.",
+      "say": "Build the word pen. Tap the letters in order.",
+      "items": [
+        "p",
+        "e",
+        "n"
+      ],
+      "explanation": "Pen is p, e, n."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **ten**",
+      "say": "Read the word. Which picture matches it? Cat, sock, ten or egg?",
+      "choices": [
+        "🐱",
+        "🧦",
+        "🔟",
+        "🥚"
+      ],
+      "answer": 2,
+      "explanation": "The word says ten."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **ten**?",
+      "say": "Which one rhymes with ten? Pen, cat, sock or bus?",
+      "choices": [
+        "🖊️",
+        "🐱",
+        "🧦",
+        "🚌"
+      ],
+      "answer": 0,
+      "explanation": "Ten and pen rhyme. They end the same way."
+    },
+    {
+      "id": "q7",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word get, like get your hat. Tap the letters in order.",
+      "items": [
+        "g",
+        "e",
+        "t"
+      ],
+      "explanation": "Get is g, e, t."
+    }
+  ]
+}

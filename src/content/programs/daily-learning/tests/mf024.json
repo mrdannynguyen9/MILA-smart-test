@@ -1,0 +1,99 @@
+{
+  "id": "mf024",
+  "programId": "daily-learning",
+  "order": 6024,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM02"
+  ],
+  "title": "Days of the Week",
+  "blurb": "Seven days, one week!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Seven days in a week",
+      "body": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. On **five** days we go to school. **Saturday** and **Sunday** are the weekend.",
+      "image": "<svg viewBox='0 0 685 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><text x='52.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><text x='147.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><text x='242.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><text x='337.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><text x='432.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><text x='527.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏠</text><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text><text x='622.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏠</text></svg>",
+      "say": "There are seven days in a week. Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday. From Monday to Friday, we go to school. Saturday and Sunday are the weekend, when we stay home and play. Then the week starts again!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "How many days are in a week?",
+      "say": "How many days are in one week? Five, seven, two or ten?",
+      "image": "<svg viewBox='0 0 685 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text></svg>",
+      "choices": [
+        "5",
+        "7",
+        "2",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "Monday to Sunday: there are 7 days in a week."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What does Mia do on Tuesday?",
+      "say": "This is Mia’s busy week. On Monday she goes swimming. Tuesday is the day after Monday. What does Mia do on Tuesday? Library books, painting, or pizza?",
+      "image": "<svg viewBox='0 0 685 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><text x='52.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏊</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><text x='147.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>📚</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><text x='242.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🎨</text><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><text x='337.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><text x='432.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🍕</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><text x='527.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🛝</text><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text><text x='622.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>👵</text></svg>",
+      "choices": [
+        "📚",
+        "🎨",
+        "🍕"
+      ],
+      "answer": 0,
+      "explanation": "Tuesday comes right after Monday: Mia goes to the library."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What does Mia do on Sunday?",
+      "say": "Sunday is the last day of the week. What does Mia do on Sunday? Soccer, visit Grandma, or swimming?",
+      "image": "<svg viewBox='0 0 685 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><text x='52.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏊</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><text x='147.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>📚</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><text x='242.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🎨</text><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><text x='337.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><text x='432.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🍕</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><text x='527.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🛝</text><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text><text x='622.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>👵</text></svg>",
+      "choices": [
+        "⚽",
+        "👵",
+        "🏊"
+      ],
+      "answer": 1,
+      "explanation": "Sunday is the last day: Mia visits Grandma."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "School or home?",
+      "say": "Saturday is part of the weekend. Do we go to school on Saturday, or stay home?",
+      "image": "<svg viewBox='0 0 685 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><text x='52.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><text x='147.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><text x='242.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><text x='337.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><text x='432.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏫</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><polygon points='527.5,138 530.4,146 538.9,146.3 532.3,151.5 534.6,159.7 527.5,155 520.4,159.7 522.7,151.5 516.1,146.3 524.6,146' fill='#E07B2E'/><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text></svg>",
+      "choices": [
+        "🏫",
+        "🏠"
+      ],
+      "answer": 1,
+      "explanation": "Saturday and Sunday are the weekend, so we stay home."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What will Mia do tomorrow?",
+      "say": "Today is Wednesday, and Mia is painting. Tomorrow is Thursday. What will Mia do tomorrow? Pizza, soccer or the park?",
+      "image": "<svg viewBox='0 0 685 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='85' height='120' rx='12' fill='#FFB3B3' stroke='#7A7F8C' stroke-width='2'/><text x='52.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Mon</text><text x='52.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🏊</text><rect x='105' y='10' width='85' height='120' rx='12' fill='#FFD19A' stroke='#7A7F8C' stroke-width='2'/><text x='147.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Tue</text><text x='147.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>📚</text><rect x='200' y='10' width='85' height='120' rx='12' fill='#FFF09A' stroke='#7A7F8C' stroke-width='2'/><text x='242.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Wed</text><text x='242.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🎨</text><polygon points='242.5,138 245.4,146 253.9,146.3 247.3,151.5 249.6,159.7 242.5,155 235.4,159.7 237.7,151.5 231.1,146.3 239.6,146' fill='#E07B2E'/><rect x='295' y='10' width='85' height='120' rx='12' fill='#BDEBA8' stroke='#7A7F8C' stroke-width='2'/><text x='337.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Thu</text><text x='337.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='390' y='10' width='85' height='120' rx='12' fill='#A8DDF0' stroke='#7A7F8C' stroke-width='2'/><text x='432.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Fri</text><text x='432.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🍕</text><rect x='485' y='10' width='85' height='120' rx='12' fill='#C9B8F0' stroke='#7A7F8C' stroke-width='2'/><text x='527.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sat</text><text x='527.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>🛝</text><rect x='580' y='10' width='85' height='120' rx='12' fill='#F5B8DE' stroke='#7A7F8C' stroke-width='2'/><text x='622.5' y='36' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>Sun</text><text x='622.5' y='88' font-size='44' text-anchor='middle' dominant-baseline='central'>👵</text></svg>",
+      "choices": [
+        "🍕",
+        "🛝",
+        "⚽"
+      ],
+      "answer": 2,
+      "explanation": "Thursday comes after Wednesday: Mia plays soccer."
+    }
+  ]
+}

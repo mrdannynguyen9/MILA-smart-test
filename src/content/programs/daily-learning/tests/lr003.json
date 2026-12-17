@@ -1,0 +1,96 @@
+{
+  "id": "lr003",
+  "programId": "daily-learning",
+  "order": 5003,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Ants in the Pants",
+  "blurb": "Two little ants. Where will they sit?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Ants in the Pants",
+      "kind": "Story",
+      "body": "Pip is an ant. Tip is an ant.\n\nPip sits in a pan. Tip sits in a tin.\n\nPip and Tip spin and spin.\n\nPip and Tip sit in Nat's pants!\n\nNat spins and spins!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='150' width='320' height='50' fill='#9BD27A'/><path d='M79.2 88 L140.8 88 L146.4 172 L118.4 172 L110 121.6 L101.6 172 L73.6 172 Z' fill='#4263EB'/><rect x='79.2' y='82.4' width='61.6' height='9.8' fill='#364FC7'/><line x1='95.6' y1='101.2' x2='90.1' y2='110' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><line x1='100' y1='101.2' x2='100' y2='110' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><line x1='104.4' y1='101.2' x2='109.9' y2='110' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><ellipse cx='87.9' cy='97.9' rx='7.7' ry='6.6' fill='#5B3A29'/><ellipse cx='100' cy='97.9' rx='5.5' ry='5' fill='#5B3A29'/><circle cx='111' cy='94.6' r='6.1' fill='#5B3A29'/><path d='M113.2 90.2 Q116.5 81.4 120.9 82.5' fill='none' stroke='#333' stroke-width='1.5'/><circle cx='113.2' cy='93.5' r='1.5' fill='#fff'/><line x1='121.6' y1='131.2' x2='116.1' y2='140' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><line x1='126' y1='131.2' x2='126' y2='140' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><line x1='130.4' y1='131.2' x2='135.9' y2='140' stroke='#333' stroke-width='1.8' stroke-linecap='round'/><ellipse cx='113.9' cy='127.9' rx='7.7' ry='6.6' fill='#5B3A29'/><ellipse cx='126' cy='127.9' rx='5.5' ry='5' fill='#5B3A29'/><circle cx='137' cy='124.6' r='6.1' fill='#5B3A29'/><path d='M139.2 120.2 Q142.5 111.4 146.9 112.5' fill='none' stroke='#333' stroke-width='1.5'/><circle cx='139.2' cy='123.5' r='1.5' fill='#fff'/><path d='M201.8 91.8 Q197.9 110 208.3 112.6 L231.7 112.6 Q242.1 110 238.2 91.8 A18.2 18.2 0 0 0 201.8 91.8 Z' fill='#E8A317'/><line x1='213.5' y1='146.4' x2='212.2' y2='175' stroke='#495057' stroke-width='7.8' stroke-linecap='round'/><line x1='226.5' y1='146.4' x2='227.8' y2='175' stroke='#495057' stroke-width='7.8' stroke-linecap='round'/><line x1='208.3' y1='117.8' x2='194' y2='97' stroke='#F1C27D' stroke-width='6.5' stroke-linecap='round'/><line x1='231.7' y1='117.8' x2='246' y2='97' stroke='#F1C27D' stroke-width='6.5' stroke-linecap='round'/><rect x='207' y='110' width='26' height='39' rx='6.5' fill='#F783AC'/><circle cx='220' cy='91.8' r='15.6' fill='#F1C27D'/><path d='M204.4 89.2 Q220 65.8 235.6 89.2 Q220 78.8 204.4 89.2 Z' fill='#E8A317'/><circle cx='214.8' cy='93.1' r='2.1' fill='#333'/><circle cx='225.2' cy='93.1' r='2.1' fill='#333'/><path d='M215.4 99.6 Q220 105.1 224.6 99.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><text x='220' y='50' font-family='sans-serif' font-size='18' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>spin!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where does Tip sit first?",
+      "say": "Where does Tip sit first? In a pan, a hat, a tin or a bed?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Tip sits in a tin.",
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='70' y='57' width='46' height='10' rx='5' fill='#333'/><ellipse cx='46' cy='64' rx='40' ry='16' fill='#555'/><ellipse cx='46' cy='60' rx='34' ry='11' fill='#7A7A7A'/><ellipse cx='40' cy='57' rx='14' ry='4' fill='#959595'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><text x='60' y='62' font-size='80' text-anchor='middle' dominant-baseline='central'>🎩</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='34' y='30' width='52' height='64' fill='#B8C2CC'/><ellipse cx='60' cy='94' rx='26' ry='8' fill='#9AA5B1'/><rect x='34' y='30' width='52' height='64' fill='#B8C2CC'/><line x1='34' y1='46' x2='86' y2='46' stroke='#8D99A6' stroke-width='3'/><line x1='34' y1='78' x2='86' y2='78' stroke='#8D99A6' stroke-width='3'/><rect x='40' y='34' width='7' height='56' fill='#DDE3E9'/><ellipse cx='60' cy='30' rx='26' ry='8' fill='#DDE3E9' stroke='#8D99A6' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><text x='60' y='62' font-size='80' text-anchor='middle' dominant-baseline='central'>🛏️</text></svg>"
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where do Pip and Tip sit at the end?",
+      "say": "Where do Pip and Tip sit at the end? In the pants, a sock, a shoe or a hat?",
+      "choices": [
+        "👖",
+        "🧦",
+        "👟",
+        "🎩"
+      ],
+      "answer": 0,
+      "explanation": "Pip and Tip sit in Nat's pants!"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "How many ants are in the story?",
+      "say": "How many ants are in the story? One ant, two ants, three ants or four ants?",
+      "choices": [
+        "🐜",
+        "🐜🐜",
+        "🐜🐜🐜",
+        "🐜🐜🐜🐜"
+      ],
+      "answer": 1,
+      "explanation": "There are two ants, Pip and Tip."
+    }
+  ]
+}

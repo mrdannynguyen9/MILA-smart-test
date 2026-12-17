@@ -1,0 +1,133 @@
+{
+  "id": "so009",
+  "programId": "daily-learning",
+  "order": 4009,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "g",
+  "title": "Letter g",
+  "blurb": "New sound: g, like goat, gorilla and guitar!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter g",
+      "body": "Small **g** and big **G**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='98' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>g</text><text x='180' y='98' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>G</text></svg>",
+      "say": "This is the letter G. Here is a small G, and here is a big G."
+    },
+    {
+      "title": "g words",
+      "body": "🐐 **g**oat   🦍 **g**orilla   🎸 **g**uitar",
+      "say": "The letter G makes the sound at the start of goat, gorilla and guitar. Say them with me: goat, gorilla, guitar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.g",
+      "prompt": "Which one starts like **goat**?",
+      "say": "Which one starts like goat? Cow, gorilla, apple or bee?",
+      "choices": [
+        "🐮",
+        "🦍",
+        "🍎",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "Gorilla starts like goat. They both start with g."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.g",
+      "prompt": "Which one starts like **guitar**?",
+      "say": "Which one starts like guitar? Fish, moon, goat or duck?",
+      "choices": [
+        "🐟",
+        "🌙",
+        "🐐",
+        "🦆"
+      ],
+      "answer": 2,
+      "explanation": "Goat starts like guitar. They both start with g."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.g",
+      "prompt": "🐐 Which letter does **goat** start with?",
+      "say": "Here is a goat. Which letter does goat start with?",
+      "choices": [
+        "d",
+        "a",
+        "p",
+        "g"
+      ],
+      "answer": 3,
+      "explanation": "Goat starts with g."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word dig. Dogs love to dig holes. Tap the letters in order to make dig.",
+      "items": [
+        "d",
+        "i",
+        "g"
+      ],
+      "explanation": "d, i, g makes dig."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **pig**. Tap its picture.",
+      "say": "Read the word. Which picture matches it? Dog, pin, pig or ant?",
+      "choices": [
+        "🐶",
+        "📌",
+        "🐷",
+        "🐜"
+      ],
+      "answer": 2,
+      "explanation": "The word says pig."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Hear the word, then tap its letters one by one.",
+      "say": "Build the word tag. Let's play tag in the park. Put the letters in order to make tag.",
+      "items": [
+        "t",
+        "a",
+        "g"
+      ],
+      "explanation": "T, A, G makes tag."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🦍 Clap **gorilla**. How many claps?",
+      "say": "Let's clap gorilla. Say gorilla and clap as you say it. How many claps?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Gorilla has three claps."
+    }
+  ]
+}

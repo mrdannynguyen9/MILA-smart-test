@@ -1,0 +1,107 @@
+{
+  "id": "mf033",
+  "programId": "daily-learning",
+  "order": 6033,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "How Many Altogether?",
+  "blurb": "Put groups together and count.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Altogether",
+      "body": "2 ducks are on the pond. 1 more duck comes. Now there are **3 altogether**.",
+      "image": "<svg viewBox='0 0 260 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='110' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='155' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='195' y='10' width='60' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "say": "Two ducks are swimming on the pond. One more duck comes to join them. Now there are three ducks altogether!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many fish altogether?",
+      "say": "Two fish in this bowl, and two fish in that bowl. How many fish altogether? Three, four, five or six?",
+      "image": "<svg viewBox='0 0 310 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='110' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐠</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐠</text><text x='155' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='195' y='10' width='110' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐠</text><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐠</text></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Two and two more make 4."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many balloons altogether?",
+      "say": "Three balloons here, and two more balloons there. How many balloons altogether? Five, four, six or three?",
+      "image": "<svg viewBox='0 0 360 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='160' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='135' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='205' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='245' y='10' width='110' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='325' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "choices": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Three and two more make 5."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many birds now?",
+      "say": "Four birds are sitting on the branch. One more bird flies in. How many birds now? Four, six, three or five?",
+      "image": "<svg viewBox='0 0 360 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='210' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='135' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='185' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='255' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='295' y='10' width='60' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='325' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+      "choices": [
+        "4",
+        "6",
+        "3",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Four and one more make 5."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Which one makes 3 altogether?",
+      "say": "Which picture has three stars altogether?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 310 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='110' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='155' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='195' y='10' width='110' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+        "<svg viewBox='0 0 210 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='60' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='105' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='145' y='10' width='60' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='175' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>",
+        "<svg viewBox='0 0 260 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='110' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='155' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='195' y='10' width='60' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>⭐</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Two stars and one more star make 3."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many cars now?",
+      "say": "Sam has two toy cars. Grandpa gives him three more. How many cars does Sam have now? Four, five, six or two?",
+      "image": "<svg viewBox='0 0 360 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='110' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='155' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='195' y='10' width='160' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='325' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🚗</text></svg>",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Two and three more make 5."
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 # Plan: Prep Daily Learning (the younger child, Prep in 2027)
 
-Status: **plan, decisions A, C, D, E open** (2026-12-17). Decided: he starts in **Prep (2027)**, and the app needs
-**no recordings** (section 4). Building starts once the remaining ❓ decisions are answered.
+Status: **built** (2026-12-17), with Prep Term 1 content written and reviewed: 24 Sound of the Day lessons
+(so001–so024), 30 Little Reader stories (lr001–lr030), 40 Maths Fun activities (mf001–mf040), 30 Magic Words; Prep
+Number Practice is generated. Decisions in section 10. Turn on Daily Learning for him (his own profile) when Prep starts.
 
 Goal: from the first week of Prep, a **short daily routine** that the child knows he finishes every day, like his
 brother's Daily Learning, built for a child who **cannot read yet**. It follows the Victorian Curriculum 2.0
@@ -101,9 +102,9 @@ Written by helper writers, checked by independent reviewers, `check-content` mus
 
 ## 8. How it is built (for the record)
 
-- A separate routine program **`prep-learning`** (`area: learning`, `routine: true`), using the same engine as his
-  brother's Daily Learning (checklist, order, review screens, records saved as attempts so they sync and back up).
-  The home tile is the same 🌱 **Daily Learning**; the app shows the Prep version to a Prep child.
+- The same **`daily-learning`** program and engine as his brother's (checklist, order, review screens, records saved as
+  attempts so they sync and back up). A child in Prep (worked out from the date of birth) gets the **Prep set of tasks**;
+  Prep content lives in its own sections (`sound`, `reader`, `mathsfun`) so it never mixes with Year 3 content.
 - New activity screens: Sound of the Day, Little Reader (word highlighting while reading aloud), Magic Words,
   Maths Fun, Letter Writing. Number Practice gains Prep levels.
 - New question styles for non-readers: tap the picture, tap the letter, drag sounds together (blending), and
@@ -123,8 +124,9 @@ Written by helper writers, checked by independent reviewers, `check-content` mus
 
 ## 10. Decisions (to fill in)
 
-A. Follow school's phonics order: ❓
+A. Follow the school's phonics order: **yes** (parent ticks "Sounds taught at school"; until then the app's own pace,
+   3 new sounds a week)
 B. No recordings; whole words and key words only: **decided 2026-12-17**
-C. Every day, weekends as review days: ❓
-D. Streak counts Sound of the Day + Number Practice: ❓
-E. Weekly summary for the parent: ❓
+C. Every day, weekends as review days: **yes**
+D. Streak counts Sound of the Day + Number Practice: **yes**
+E. Weekly summary for the parent: **yes** (on the Overview)

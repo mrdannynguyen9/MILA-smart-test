@@ -1,0 +1,116 @@
+{
+  "id": "mf028",
+  "programId": "daily-learning",
+  "order": 6028,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Big and Small",
+  "blurb": "Sort things by size.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sort by size",
+      "body": "We can sort by **size**. The big balls go together. The small balls go together.",
+      "image": "<svg viewBox='0 0 420 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='105' cy='85' rx='95' ry='75' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><ellipse cx='315' cy='85' rx='95' ry='75' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><circle cx='70' cy='65' r='28' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='140' cy='80' r='28' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='95' cy='125' r='25' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='285' cy='70' r='11' fill='#F4C430' stroke='#333' stroke-width='2'/><circle cx='340' cy='80' r='11' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='300' cy='115' r='11' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='350' cy='120' r='11' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>",
+      "say": "We can also sort things by their size. All the big balls go together, and all the small balls go together."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which bear is the biggest?",
+      "say": "Look at the three teddy bears. Which one is the biggest?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='70' font-size='40' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='70' font-size='110' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+        "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='70' y='70' font-size='70' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The bear in the middle is the biggest."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap the two small animals.",
+      "say": "Tap all the small animals. There are two. Mouse, elephant, ant, and whale.",
+      "choices": [
+        "🐁",
+        "🐘",
+        "🐜",
+        "🐳"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "A mouse and an ant are small. Elephants and whales are big."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Where does this ball go?",
+      "say": "Look at the orange ball, next to the big blue ball. Where should the orange ball go? With the big balls, or with the small balls?",
+      "image": "<svg viewBox='0 0 300 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='95' cy='70' r='12' fill='#F28C28' stroke='#333' stroke-width='2'/><circle cx='200' cy='48' r='34' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+      "choices": [
+        "big balls",
+        "small balls"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><circle cx='65' cy='55' r='28' fill='#9B6BD6' stroke='#333' stroke-width='2'/><circle cx='135' cy='55' r='28' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#7A7F8C' fill-opacity='0.15' stroke='#7A7F8C' stroke-width='4'/><circle cx='70' cy='55' r='11' fill='#9B6BD6' stroke='#333' stroke-width='2'/><circle cx='130' cy='55' r='11' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The orange ball is small, so it goes with the small balls."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which star is small?",
+      "say": "These should all be big stars. Which one is small? The red star, the blue star, the green star or the yellow star?",
+      "image": "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='50,15 60.2,40.9 88,42.6 66.5,60.4 73.5,87.4 50,72.4 26.5,87.4 33.5,60.4 12,42.6 39.8,40.9' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='140,15 150.2,40.9 178,42.6 156.5,60.4 163.5,87.4 140,72.4 116.5,87.4 123.5,60.4 102,42.6 129.8,40.9' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='230,15 240.2,40.9 268,42.6 246.5,60.4 253.5,87.4 230,72.4 206.5,87.4 213.5,60.4 192,42.6 219.8,40.9' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='320,43 324.3,54 336.2,54.7 327,62.3 330,73.8 320,67.4 310,73.8 313,62.3 303.8,54.7 315.7,54' fill='#F4C430' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "red",
+        "blue",
+        "green",
+        "yellow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='60,15 70.2,40.9 98,42.6 76.5,60.4 83.5,87.4 60,72.4 36.5,87.4 43.5,60.4 22,42.6 49.8,40.9' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='60,15 70.2,40.9 98,42.6 76.5,60.4 83.5,87.4 60,72.4 36.5,87.4 43.5,60.4 22,42.6 49.8,40.9' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='60,15 70.2,40.9 98,42.6 76.5,60.4 83.5,87.4 60,72.4 36.5,87.4 43.5,60.4 22,42.6 49.8,40.9' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='60,38 64.3,49 76.2,49.7 67,57.3 70,68.8 60,62.4 50,68.8 53,57.3 43.8,49.7 55.7,49' fill='#F4C430' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 3,
+      "explanation": "The yellow star is the small one."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which one goes with the small animals?",
+      "say": "Here are some small animals. Which one goes with them? Giraffe, ladybird, or elephant?",
+      "image": "<svg viewBox='0 0 350 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🐁</text><text x='175' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🐜</text><text x='285' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🐝</text></svg>",
+      "choices": [
+        "🦒",
+        "🐞",
+        "🐘"
+      ],
+      "answer": 1,
+      "explanation": "A ladybird is small, like the others."
+    }
+  ]
+}

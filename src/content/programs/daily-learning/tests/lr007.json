@@ -1,0 +1,76 @@
+{
+  "id": "lr007",
+  "programId": "daily-learning",
+  "order": 5007,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Is It Dad?",
+  "blurb": "Tap, tap, tap! Who is it?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Is It Dad?",
+      "kind": "Story",
+      "body": "Tap, tap, tap. Is it Sam? It is Sam and a map.\n\nTap, tap, tap. Is it Tim? It is Tim and a mat.\n\nTap, tap, tap. Is it Dad? It is Pip the ant!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='130' y='40' width='70' height='110' fill='#A0703C'/><circle cx='188' cy='98' r='4' fill='#FFD43B'/><line x1='55' y1='153' x2='54' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='65' y1='153' x2='66' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='51' y1='131' x2='44' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='69' y1='131' x2='76' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='50' y='125' width='20' height='30' rx='5' fill='#FFD43B'/><circle cx='60' cy='111' r='12' fill='#F1C27D'/><path d='M48 109 Q60 91 72 109 Q60 101 48 109 Z' fill='#7C4A1E'/><circle cx='56' cy='112' r='1.6' fill='#333'/><circle cx='64' cy='112' r='1.6' fill='#333'/><path d='M56.5 117 Q60 121.2 63.5 117' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M82 136 L94 133.6 L106 136 L118 133.6 L118 160 L106 162.4 L94 160 L82 162.4 Z' fill='#FFF3BF' stroke='#E8A317' stroke-width='1.5'/><path d='M86.8 156.4 Q96.4 140.8 107.2 148' fill='none' stroke='#E03131' stroke-width='2' stroke-dasharray='4 3'/><path d='M108.4 142 l4.8 4.8 M113.2 142 l-4.8 4.8' stroke='#E03131' stroke-width='2.5'/><line x1='245' y1='153' x2='244' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='255' y1='153' x2='256' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='241' y1='131' x2='234' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='259' y1='131' x2='266' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='240' y='125' width='20' height='30' rx='5' fill='#E03131'/><circle cx='250' cy='111' r='12' fill='#F1C27D'/><path d='M238 109 Q250 91 262 109 Q250 101 238 109 Z' fill='#343A40'/><circle cx='246' cy='112' r='1.6' fill='#333'/><circle cx='254' cy='112' r='1.6' fill='#333'/><path d='M246.5 117 Q250 121.2 253.5 117' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><rect x='220' y='174' width='60' height='16' rx='3' fill='#4DABF7'/><rect x='220' y='174' width='5' height='16' fill='#FFD8A8'/><rect x='230' y='174' width='5' height='16' fill='#FFD8A8'/><rect x='240' y='174' width='5' height='16' fill='#FFD8A8'/><rect x='250' y='174' width='5' height='16' fill='#FFD8A8'/><rect x='260' y='174' width='5' height='16' fill='#FFD8A8'/><rect x='270' y='174' width='5' height='16' fill='#FFD8A8'/><line x1='160.2' y1='162.4' x2='154.2' y2='172' stroke='#333' stroke-width='1.9' stroke-linecap='round'/><line x1='165' y1='162.4' x2='165' y2='172' stroke='#333' stroke-width='1.9' stroke-linecap='round'/><line x1='169.8' y1='162.4' x2='175.8' y2='172' stroke='#333' stroke-width='1.9' stroke-linecap='round'/><ellipse cx='151.8' cy='158.8' rx='8.4' ry='7.2' fill='#5B3A29'/><ellipse cx='165' cy='158.8' rx='6' ry='5.4' fill='#5B3A29'/><circle cx='177' cy='155.2' r='6.6' fill='#5B3A29'/><path d='M179.4 150.4 Q183 140.8 187.8 142' fill='none' stroke='#333' stroke-width='1.7'/><circle cx='179.4' cy='154' r='1.7' fill='#fff'/><text x='165' y='30' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>tap, tap!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is at the end?",
+      "say": "Who is it at the end? Is it Dad, a cat, an ant or a dog?",
+      "choices": [
+        "👨‍👦",
+        "🐱",
+        "🐜",
+        "🐶"
+      ],
+      "answer": 2,
+      "explanation": "It is not Dad. It is Pip the ant!"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Sam have?",
+      "say": "What does Sam have? A ball, a map, a cake or a hat?",
+      "choices": [
+        "⚽",
+        "🗺️",
+        "🎂",
+        "🎩"
+      ],
+      "answer": 1,
+      "explanation": "It is Sam and a map."
+    }
+  ]
+}

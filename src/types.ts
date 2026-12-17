@@ -97,6 +97,8 @@ interface QuestionBase {
   explanation: string
   /** Problem of the Day: a nudge shown when the child taps 💡 Hint (the explanation is the worked answer). */
   hint?: RichText
+  /** Prep: what the iPad voice says for this question (instead of the prompt), e.g. naming the pictures. */
+  say?: string
 }
 
 /** Pick one. `answer` is the index into choices. */
@@ -195,6 +197,11 @@ interface TestBase {
   curriculum?: string[]
   /** School year the content is written for (Daily Learning; 0 = Prep). */
   yearLevel?: number
+  /** Prep Sound of the Day: the sound (grapheme) this lesson teaches, e.g. "s", "ck". */
+  sound?: string
+  /** Prep Little Reader: sounds and Magic Words the child must know before this story. */
+  needsSounds?: string[]
+  needsWords?: string[]
   /**
    * Extra practice made on request. Not part of the daily sequence:
    * shown as a bonus card under today's task until finished.
@@ -236,6 +243,8 @@ export interface LessonSlide {
   image?: string // inline SVG
   /** Optional quick check with instant feedback (not scored). */
   check?: Question
+  /** Prep: what the iPad voice says for this slide (instead of the title and body). */
+  say?: string
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -352,7 +361,10 @@ export interface Settings extends FamilySettings, ChildPrefs {}
 // Daily Learning
 // ─────────────────────────────────────────────────────────────
 
-export type LearningActivity = 'reading' | 'numbers' | 'skill' | 'problem' | 'spelling' | 'quickwrite'
+export type LearningActivity =
+  | 'reading' | 'numbers' | 'skill' | 'problem' | 'spelling' | 'quickwrite'
+  // Prep
+  | 'sound' | 'reader' | 'words' | 'mathsfun' | 'letters'
 
 /** What one Daily Learning activity recorded. */
 export interface LearningRecord {
@@ -376,6 +388,27 @@ export interface LearningRecord {
   skillTip?: string
   /** Number Practice: every question, for the review. */
   items?: LearningItem[]
+  /** Prep: every tap question (Number Practice, Magic Words, sound review days). */
+  taps?: TapItem[]
+  /** Prep Sound of the Day: a review day (no new sound). */
+  review?: boolean
+  /** Prep: the new Magic Word or the letter written today. */
+  word?: string
+  letter?: string
+  /** Prep Little Reader: how the story was read. */
+  readAlone?: 'self' | 'help' | 'listened'
+}
+
+/** One Prep tap question, for reviews and reports. */
+export interface TapItem {
+  /** What was asked, e.g. "How many apples?" or "Tap the word: the". */
+  text: string
+  answer: string
+  given: string
+  /** Right on the first try. */
+  correct: boolean
+  /** What it practised: a sound ("sound.s"), a word ("word.the") or a number skill ("prep.count"). */
+  skill: string
 }
 
 /** One answered Number Practice question. */
@@ -412,4 +445,9 @@ export interface LearningState {
   mistakes?: (NumberItem & { at: number })[]
   /** Last book title (offered again next time). */
   lastBook?: string
+  /** Prep: sounds his class has done at school. Unset = the app's own pace (3 new sounds a week). */
+  schoolSounds?: string[]
+  /** Prep Number Practice level (1–5) and sessions in a row at 90%+. */
+  prepLevel?: number
+  prepUpStreak?: number
 }

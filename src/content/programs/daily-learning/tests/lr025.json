@@ -1,0 +1,87 @@
+{
+  "id": "lr025",
+  "programId": "daily-learning",
+  "order": 5025,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Jam!",
+  "blurb": "Jim and a jam bun. What a mess!",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "h",
+    "b",
+    "l",
+    "ss",
+    "j"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Jam!",
+      "kind": "Story",
+      "body": "Jim has jam on a bun.\n\nJim gets jam on his hand.\n\nJim gets jam on his hat.\n\nJim gets jam on his leg.\n\nJim is a jam mess!\n\nKit the cat licks Jim. Lick, lick, lick!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><line x1='113' y1='147.2' x2='111.6' y2='178' stroke='#495057' stroke-width='8.4' stroke-linecap='round'/><line x1='127' y1='147.2' x2='128.4' y2='178' stroke='#495057' stroke-width='8.4' stroke-linecap='round'/><line x1='107.4' y1='116.4' x2='97.6' y2='141.6' stroke='#F1C27D' stroke-width='7' stroke-linecap='round'/><line x1='132.6' y1='116.4' x2='142.4' y2='141.6' stroke='#F1C27D' stroke-width='7' stroke-linecap='round'/><rect x='106' y='108' width='28' height='42' rx='7' fill='#E03131'/><circle cx='120' cy='88.4' r='16.8' fill='#F1C27D'/><path d='M103.2 85.6 Q120 60.4 136.8 85.6 Q120 74.4 103.2 85.6 Z' fill='#343A40'/><ellipse cx='120' cy='76' rx='20' ry='4.4' fill='#4DABF7'/><path d='M108.6 75 Q108.6 58 120 58 Q131.4 58 131.4 75 Z' fill='#4DABF7'/><circle cx='125' cy='65' r='3.2' fill='#C2255C'/><circle cx='114.4' cy='89.8' r='2.2' fill='#333'/><circle cx='125.6' cy='89.8' r='2.2' fill='#333'/><path d='M115.1 96.8 Q120 102.7 124.9 96.8' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><circle cx='97.6' cy='143' r='3.6' fill='#C2255C'/><circle cx='112' cy='168' r='4' fill='#C2255C'/><ellipse cx='150' cy='134.4' rx='11.2' ry='6.4' fill='#E0A458'/><ellipse cx='150' cy='130.4' rx='6.4' ry='2.4' fill='#C2255C'/><path d='M196 168 Q180 152 186 138' fill='none' stroke='#F4A340' stroke-width='5' stroke-linecap='round'/><ellipse cx='212' cy='168' rx='20' ry='13' fill='#F4A340'/><rect x='198' y='174' width='6' height='8' fill='#F4A340'/><rect x='222' y='174' width='6' height='8' fill='#F4A340'/><polygon points='228,146 230,132 238,142' fill='#F4A340'/><polygon points='242,142 250,132 252,146' fill='#F4A340'/><circle cx='240' cy='152' r='13' fill='#F4A340'/><circle cx='235' cy='150' r='2' fill='#333'/><circle cx='245' cy='150' r='2' fill='#333'/><circle cx='240' cy='156' r='1.8' fill='#E86A8B'/><text x='250' y='110' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>lick!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who licks Jim?",
+      "say": "Who licks Jim? A dog, a cow, a cat or a frog?",
+      "choices": [
+        "🐶",
+        "🐮",
+        "🐱",
+        "🐸"
+      ],
+      "answer": 2,
+      "explanation": "Kit the cat licks Jim."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where does Jim get jam first?",
+      "say": "Where does Jim get jam first? On his hand, his hat, his leg or a sock?",
+      "choices": [
+        "✋",
+        "👒",
+        "🦵",
+        "🧦"
+      ],
+      "answer": 0,
+      "explanation": "Jim gets jam on his hand first."
+    }
+  ]
+}

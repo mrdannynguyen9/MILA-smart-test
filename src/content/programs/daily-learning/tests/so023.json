@@ -1,0 +1,120 @@
+{
+  "id": "so023",
+  "programId": "daily-learning",
+  "order": 4023,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ss at the end",
+  "blurb": "Double s at the end, like in dress!",
+  "timeLimitMin": 5,
+  "sound": "ss",
+  "lesson": [
+    {
+      "title": "ss",
+      "body": "Two **s** letters together: **ss**\n\nThey make the same sound as **s**.",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ss</text></svg>",
+      "say": "Here are two s letters together. They make the same sound as the s in sun."
+    },
+    {
+      "title": "At the end",
+      "body": "Short words often end with **ss**.\n\n👗 dre**ss**   hi**ss**   mi**ss**",
+      "say": "Short words often end with two s letters, like dress, hiss and miss."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ss",
+      "prompt": "👗 Which letters are at the end of dress?",
+      "say": "Look at the dress. Which letters are at the end of dress?",
+      "choices": [
+        "ff",
+        "ll",
+        "ss",
+        "ck"
+      ],
+      "answer": 2,
+      "explanation": "Dress ends with two s letters."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **dress**",
+      "say": "Read the word. Which picture matches it? Bell, duck, egg or dress?",
+      "choices": [
+        "🔔",
+        "🦆",
+        "🥚",
+        "👗"
+      ],
+      "answer": 3,
+      "explanation": "The word says dress."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **miss**.",
+      "say": "Find the word miss. Tap it.",
+      "choices": [
+        "mess",
+        "miss",
+        "mist",
+        "mill"
+      ],
+      "answer": 1,
+      "explanation": "Miss is m, i, then s s at the end."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "sound.ss",
+      "prompt": "Tap the word that ends with **ss**.",
+      "say": "Find the word that ends with two s letters. Tap it.",
+      "sentence": "The cat can hiss",
+      "answer": [
+        3
+      ],
+      "explanation": "Hiss ends with two s letters."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "sound.ss",
+      "prompt": "Which word ends with **ss**?",
+      "say": "Which word ends with two s letters? Tap it.",
+      "choices": [
+        "bun",
+        "bug",
+        "boss",
+        "bud"
+      ],
+      "answer": 2,
+      "explanation": "Boss ends with two s letters."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🦕 Clap the word **dinosaur**. How many claps?",
+      "say": "Clap the word dinosaur. Di, no, saur. How many claps? One, two, three or four?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "Di-no-saur has three claps."
+    }
+  ]
+}

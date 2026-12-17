@@ -1,0 +1,115 @@
+{
+  "id": "mf006",
+  "programId": "daily-learning",
+  "order": 6006,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Shapes: circle and square",
+  "blurb": "Meet the circle and the square.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Circle and square",
+      "body": "A circle is round. A square has 4 sides the same and 4 corners.",
+      "image": "<svg viewBox='0 0 300 140' xmlns='http://www.w3.org/2000/svg'><circle cx='80' cy='70' r='50' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='172' y='22' width='96' height='96' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "This is a circle. It is round, with no corners. This is a square. It has four straight sides, all the same, and four corners."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a circle?",
+      "say": "Which one is a circle? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The circle is the round one, with no corners."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a square?",
+      "say": "Which one is a square? Remember, all four sides are the same. Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The square has four sides that are all the same, and four corners."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is round like a circle?",
+      "say": "Which one is round like a circle? A box, a slice of pizza or a cookie?",
+      "choices": [
+        "📦",
+        "🍕",
+        "🍪"
+      ],
+      "answer": 2,
+      "explanation": "The cookie is round like a circle."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the three circles.",
+      "say": "Tap all three circles.",
+      "choices": [
+        "🔴",
+        "🟦",
+        "🟡",
+        "🟩",
+        "🔵"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The red, yellow and blue ones are round. They are circles. The others are squares."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many corners does a square have?",
+      "say": "Look at the dots on the corners. How many corners does a square have? Two, three or four?",
+      "image": "<svg viewBox='0 0 200 160' xmlns='http://www.w3.org/2000/svg'><rect x='45' y='25' width='110' height='110' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='45' cy='25' r='9' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='155' cy='25' r='9' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='155' cy='135' r='9' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='45' cy='135' r='9' fill='#FDD835' stroke='#37474F' stroke-width='2'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "explanation": "A square has four corners."
+    }
+  ]
+}

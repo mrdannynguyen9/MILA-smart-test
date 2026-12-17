@@ -1,0 +1,136 @@
+{
+  "id": "so003",
+  "programId": "daily-learning",
+  "order": 4003,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "t",
+  "title": "Letter t",
+  "blurb": "New sound: t, like tiger, tent and teddy!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter t",
+      "body": "Small **t** and big **T**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>t</text><text x='180' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>T</text></svg>",
+      "say": "This is the letter T. Here is a small T, and here is a big T."
+    },
+    {
+      "title": "t words",
+      "body": "🐯 **t**iger   ⛺ **t**ent   🧸 **t**eddy",
+      "say": "The letter T makes the sound at the start of tiger, tent and teddy. Say them with me: tiger, tent, teddy."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.t",
+      "prompt": "Which one starts like **tiger**?",
+      "say": "Which one starts like tiger? Tent, dog, apple or moon?",
+      "choices": [
+        "⛺",
+        "🐶",
+        "🍎",
+        "🌙"
+      ],
+      "answer": 0,
+      "explanation": "Tent starts like tiger. They both start with t."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.t",
+      "prompt": "Which one starts like **teddy**?",
+      "say": "Which one starts like teddy? Fish, bee, tomato or snake?",
+      "choices": [
+        "🐟",
+        "🐝",
+        "🍅",
+        "🐍"
+      ],
+      "answer": 2,
+      "explanation": "Tomato starts like teddy. They both start with t."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.t",
+      "prompt": "Tap the **two** pictures that start like **tent**.",
+      "say": "Tap the two pictures that start like tent. Tiger, cow, turtle or bus?",
+      "choices": [
+        "🐯",
+        "🐮",
+        "🐢",
+        "🚌"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Tiger and turtle start like tent. They all start with t."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "sound.t",
+      "prompt": "🐯 Which letter does **tiger** start with?",
+      "say": "Here is a tiger. Which letter does tiger start with?",
+      "choices": [
+        "s",
+        "t",
+        "a"
+      ],
+      "answer": 1,
+      "explanation": "Tiger starts with t."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Listen, then build the word.",
+      "say": "Build the word sat. The cat sat on a mat. Tap the letters in order to make sat.",
+      "items": [
+        "s",
+        "a",
+        "t"
+      ],
+      "explanation": "S, A, T makes sat."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **bee**?",
+      "say": "Which one rhymes with bee? Cat, tree or car?",
+      "choices": [
+        "🐱",
+        "🌳",
+        "🚗"
+      ],
+      "answer": 1,
+      "explanation": "Tree rhymes with bee. They sound the same at the end."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🍅 Clap **tomato**. How many claps?",
+      "say": "Let's clap tomato. Say tomato and clap as you say it. How many claps?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Tomato has three claps."
+    }
+  ]
+}

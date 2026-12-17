@@ -1,0 +1,99 @@
+{
+  "id": "mf029",
+  "programId": "daily-learning",
+  "order": 6029,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Yes or No?",
+  "blurb": "Ask a question and count the answers.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A survey",
+      "body": "We asked: **Do you have a pet?** Each face is one child. 5 said yes. 3 said no. More said yes!",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='97' r='1.8' fill='#333'/><circle cx='235.2' cy='97' r='1.8' fill='#333'/><path d='M 223.2 103 Q 230 109.8 236.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='97' r='1.8' fill='#333'/><circle cx='275.2' cy='97' r='1.8' fill='#333'/><path d='M 263.2 103 Q 270 109.8 276.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='310' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='304.8' cy='97' r='1.8' fill='#333'/><circle cx='315.2' cy='97' r='1.8' fill='#333'/><path d='M 303.2 103 Q 310 109.8 316.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='157' r='1.8' fill='#333'/><circle cx='195.2' cy='157' r='1.8' fill='#333'/><path d='M 183.2 163 Q 190 169.8 196.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='157' r='1.8' fill='#333'/><circle cx='235.2' cy='157' r='1.8' fill='#333'/><path d='M 223.2 163 Q 230 169.8 236.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "say": "A survey is when we ask lots of people the same question. We asked our friends: do you have a pet? Each face is one child. Five children said yes, and three said no. More children said yes!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many said yes?",
+      "say": "We asked: do you like rain? How many children said yes? Two, three, four or six?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🌧️</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='97' r='1.8' fill='#333'/><circle cx='235.2' cy='97' r='1.8' fill='#333'/><path d='M 223.2 103 Q 230 109.8 236.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='97' r='1.8' fill='#333'/><circle cx='275.2' cy='97' r='1.8' fill='#333'/><path d='M 263.2 103 Q 270 109.8 276.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='157' r='1.8' fill='#333'/><circle cx='195.2' cy='157' r='1.8' fill='#333'/><path d='M 183.2 163 Q 190 169.8 196.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Count the faces in the yes row: 4."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "More yes or more no?",
+      "say": "We asked: do you like ice cream? Did more children say yes, or more say no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🍦</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='97' r='1.8' fill='#333'/><circle cx='235.2' cy='97' r='1.8' fill='#333'/><path d='M 223.2 103 Q 230 109.8 236.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='97' r='1.8' fill='#333'/><circle cx='275.2' cy='97' r='1.8' fill='#333'/><path d='M 263.2 103 Q 270 109.8 276.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='310' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='304.8' cy='97' r='1.8' fill='#333'/><circle cx='315.2' cy='97' r='1.8' fill='#333'/><path d='M 303.2 103 Q 310 109.8 316.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='350' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='344.8' cy='97' r='1.8' fill='#333'/><circle cx='355.2' cy='97' r='1.8' fill='#333'/><path d='M 343.2 103 Q 350 109.8 356.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "The yes row is much longer, so more said yes."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many said no?",
+      "say": "We asked: can you swim? How many children said no? Three, five, eight or four?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🏊</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='97' r='1.8' fill='#333'/><circle cx='235.2' cy='97' r='1.8' fill='#333'/><path d='M 223.2 103 Q 230 109.8 236.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='157' r='1.8' fill='#333'/><circle cx='195.2' cy='157' r='1.8' fill='#333'/><path d='M 183.2 163 Q 190 169.8 196.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='157' r='1.8' fill='#333'/><circle cx='235.2' cy='157' r='1.8' fill='#333'/><path d='M 223.2 163 Q 230 169.8 236.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='157' r='1.8' fill='#333'/><circle cx='275.2' cy='157' r='1.8' fill='#333'/><path d='M 263.2 163 Q 270 169.8 276.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='310' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='304.8' cy='157' r='1.8' fill='#333'/><circle cx='315.2' cy='157' r='1.8' fill='#333'/><path d='M 303.2 163 Q 310 169.8 316.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "3",
+        "5",
+        "8",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Count the faces in the no row: 5."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which has fewer?",
+      "say": "We asked: do you have a dog? Which row has fewer children, yes or no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🐕</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='157' r='1.8' fill='#333'/><circle cx='195.2' cy='157' r='1.8' fill='#333'/><path d='M 183.2 163 Q 190 169.8 196.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='157' r='1.8' fill='#333'/><circle cx='235.2' cy='157' r='1.8' fill='#333'/><path d='M 223.2 163 Q 230 169.8 236.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='157' r='1.8' fill='#333'/><circle cx='275.2' cy='157' r='1.8' fill='#333'/><path d='M 263.2 163 Q 270 169.8 276.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "The yes row is shorter, so fewer said yes."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Yes, no, or the same?",
+      "say": "We asked: do you like carrots? Did more say yes, more say no, or is it the same?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='235' y='40' font-size='30' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='107' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='97' r='1.8' fill='#333'/><circle cx='195.2' cy='97' r='1.8' fill='#333'/><path d='M 183.2 103 Q 190 109.8 196.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='97' r='1.8' fill='#333'/><circle cx='235.2' cy='97' r='1.8' fill='#333'/><path d='M 223.2 103 Q 230 109.8 236.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='97' r='1.8' fill='#333'/><circle cx='275.2' cy='97' r='1.8' fill='#333'/><path d='M 263.2 103 Q 270 109.8 276.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='167' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>no</text><circle cx='150' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='190' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='184.8' cy='157' r='1.8' fill='#333'/><circle cx='195.2' cy='157' r='1.8' fill='#333'/><path d='M 183.2 163 Q 190 169.8 196.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='230' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='224.8' cy='157' r='1.8' fill='#333'/><circle cx='235.2' cy='157' r='1.8' fill='#333'/><path d='M 223.2 163 Q 230 169.8 236.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='270' cy='160' r='15' fill='#FFC4A8' stroke='#C9962B' stroke-width='1.5'/><circle cx='264.8' cy='157' r='1.8' fill='#333'/><circle cx='275.2' cy='157' r='1.8' fill='#333'/><path d='M 263.2 163 Q 270 169.8 276.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no",
+        "🟰 the same"
+      ],
+      "answer": 2,
+      "explanation": "Both rows have 4 faces: it is the same."
+    }
+  ]
+}

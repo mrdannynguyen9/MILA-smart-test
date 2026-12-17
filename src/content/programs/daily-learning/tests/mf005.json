@@ -1,0 +1,104 @@
+{
+  "id": "mf005",
+  "programId": "daily-learning",
+  "order": 6005,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Patterns: move and make",
+  "blurb": "Patterns with moves, sizes and colours.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Move in a pattern",
+      "body": "Clap, wave, clap, wave!",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👋</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👋</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👋</text></svg>",
+      "say": "You can make a pattern with your body. Clap, wave, clap, wave, clap, wave. Can you do it too?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Clap, wave, clap, wave, clap. What comes next? Clap, stomp or wave?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👋</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👋</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "👏",
+        "🦶",
+        "👋"
+      ],
+      "answer": 2,
+      "explanation": "A wave comes next. Clap, wave, clap, wave, clap, wave!"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which row is a pattern?",
+      "say": "Which row is a pattern? Look for the part that goes again and again. Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text></svg>",
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🍐</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last row is a pattern: apple, pear, apple, pear, again and again."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.patterns",
+      "prompt": "What comes next? Tap three, in order.",
+      "say": "Red, yellow, blue, red, yellow, blue. What comes next? Tap three colours in order.",
+      "image": "<svg viewBox='0 0 668 110' xmlns='http://www.w3.org/2000/svg'><text x='46' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🔴</text><text x='118' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🟡</text><text x='190' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🔵</text><text x='262' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🔴</text><text x='334' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🟡</text><text x='406' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🔵</text><rect x='442' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='478' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='514' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='550' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text><rect x='586' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='622' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "items": [
+        "🔴",
+        "🟡",
+        "🔵"
+      ],
+      "explanation": "Next comes red, then yellow, then blue, and the pattern starts again."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Big, small, big, small, big. What comes next? A big circle or a small circle?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='36' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='17' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='36' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='17' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='36' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "big",
+        "small"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='18' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A small circle comes next. Big, small, big, small, big, small."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Point up, point down, point up, point down, point up. What comes next? Up or down?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👆</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👇</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👆</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👇</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👆</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "👆",
+        "👇"
+      ],
+      "answer": 1,
+      "explanation": "Point down comes next. Up, down, up, down, up, down!"
+    }
+  ]
+}

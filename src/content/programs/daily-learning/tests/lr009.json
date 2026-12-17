@@ -1,0 +1,78 @@
+{
+  "id": "lr009",
+  "programId": "daily-learning",
+  "order": 5009,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Dig, Tog, Dig!",
+  "blurb": "Tog the dog digs and digs. What is in the sand?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "d",
+    "g",
+    "o"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "no"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Dig, Tog, Dig!",
+      "kind": "Story",
+      "body": "Tog is a dog.\n\nTog digs and digs. Dig, Tog, dig!\n\nTog digs in the sand. It is a pot!\n\nIs it a top? No. Is it a pin? No.\n\nIn the pot is Pip the ant!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='140' width='320' height='60' fill='#F4D58D'/><line x1='73.6' y1='144.2' x2='59.6' y2='127.4' stroke='#B07A4A' stroke-width='7' stroke-linecap='round'/><ellipse cx='98.8' cy='149.8' rx='30.8' ry='18.2' fill='#B07A4A'/><rect x='73.6' y='161' width='8.4' height='14' fill='#B07A4A'/><rect x='90.4' y='161' width='8.4' height='14' fill='#B07A4A'/><rect x='110' y='161' width='8.4' height='14' fill='#B07A4A'/><rect x='121.2' y='161' width='8.4' height='14' fill='#B07A4A'/><circle cx='135.2' cy='127.4' r='18.2' fill='#B07A4A'/><ellipse cx='150.6' cy='133' rx='11.2' ry='8.4' fill='#D9A877'/><circle cx='159' cy='130.2' r='3.5' fill='#333'/><ellipse cx='121.2' cy='127.4' rx='7' ry='14' fill='#6E4A2C'/><circle cx='138' cy='121.8' r='2.8' fill='#333'/><ellipse cx='210' cy='172' rx='45' ry='10' fill='#D9B25F'/><path d='M186 138 L234 138 L228 172 L192 172 Z' fill='#C8763C'/><rect x='182' y='132' width='56' height='8' rx='3' fill='#A85D2A'/><line x1='208.4' y1='128.8' x2='203.9' y2='136' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><line x1='212' y1='128.8' x2='212' y2='136' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><line x1='215.6' y1='128.8' x2='220.1' y2='136' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><ellipse cx='202.1' cy='126.1' rx='6.3' ry='5.4' fill='#5B3A29'/><ellipse cx='212' cy='126.1' rx='4.5' ry='4' fill='#5B3A29'/><circle cx='221' cy='123.4' r='5' fill='#5B3A29'/><path d='M222.8 119.8 Q225.5 112.6 229.1 113.5' fill='none' stroke='#333' stroke-width='1.3'/><circle cx='222.8' cy='122.5' r='1.3' fill='#fff'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is Tog?",
+      "say": "Who is Tog? Is Tog a cat, a dog, a pig or an ant?",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐷",
+        "🐜"
+      ],
+      "answer": 1,
+      "explanation": "Tog is a dog."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is in the pot?",
+      "say": "Who is in the pot? A pig, a frog, a cat or an ant?",
+      "choices": [
+        "🐷",
+        "🐸",
+        "🐱",
+        "🐜"
+      ],
+      "answer": 3,
+      "explanation": "In the pot is Pip the ant!"
+    }
+  ]
+}

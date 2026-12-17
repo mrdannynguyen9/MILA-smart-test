@@ -1,0 +1,131 @@
+{
+  "id": "so016",
+  "programId": "daily-learning",
+  "order": 4016,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter r",
+  "blurb": "Today's sound: r, like in rabbit!",
+  "timeLimitMin": 5,
+  "sound": "r",
+  "lesson": [
+    {
+      "title": "r R",
+      "body": "**r** is the sound at the start of\n\n🐰 **r**abbit   🚀 **r**ocket   🌈 **r**ainbow",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>r R</text></svg>",
+      "say": "This is the letter r. It makes the sound at the start of rabbit, rocket and rainbow."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.r",
+      "prompt": "Which one starts like **rabbit**?",
+      "say": "Which one starts like rabbit? Cat, rocket, sun or egg?",
+      "choices": [
+        "🐱",
+        "🚀",
+        "☀️",
+        "🥚"
+      ],
+      "answer": 1,
+      "explanation": "Rabbit and rocket both start with r."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.r",
+      "prompt": "Tap the **two** that start like **rocket**.",
+      "say": "Tap the two that start like rocket. Rainbow, dog, ring or cat?",
+      "choices": [
+        "🌈",
+        "🐶",
+        "💍",
+        "🐱"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Rainbow and ring start with r, like rocket."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.r",
+      "prompt": "🚀 Which letter does rocket start with?",
+      "say": "Look at the rocket. Which letter does rocket start with?",
+      "choices": [
+        "n",
+        "m",
+        "r",
+        "t"
+      ],
+      "answer": 2,
+      "explanation": "Rocket starts with r."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔴 Build the word. Tap the letters in order.",
+      "say": "Build the word red. Tap the letters in order.",
+      "items": [
+        "r",
+        "e",
+        "d"
+      ],
+      "explanation": "Red is r, e, d."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🏃 Build the word. Tap the letters in order.",
+      "say": "Build the word run. Tap the letters in order.",
+      "items": [
+        "r",
+        "u",
+        "n"
+      ],
+      "explanation": "Run is r, u, n."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **rock**",
+      "say": "Read the word. Which picture matches it? Sock, duck, rock or rocket?",
+      "choices": [
+        "🧦",
+        "🦆",
+        "🪨",
+        "🚀"
+      ],
+      "answer": 2,
+      "explanation": "The word says rock."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🐰 Clap the word **rabbit**. How many claps?",
+      "say": "Clap the word rabbit. Rab, bit. How many claps? One, two or three?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Rab-bit has two claps."
+    }
+  ]
+}

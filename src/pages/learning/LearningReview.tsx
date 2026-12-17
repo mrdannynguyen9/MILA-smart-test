@@ -5,8 +5,9 @@ import { content } from '../../content'
 import { Rich, RichParagraphs, Svg } from '../../components/Rich'
 import { correctAnswerText, givenAnswerText } from '../../logic/grade'
 import type { Attempt } from '../../types'
-import { ACTIVITIES, activityOf, doneToday, tasksToday } from '../../logic/learning'
+import { activityInfo, activityOf, doneToday, tasksToday } from '../../logic/learning'
 import { LEVEL_NAMES } from '../../logic/numbers'
+import { PREP_LEVEL_NAMES, skillName } from '../../logic/prep'
 import { fmtDuration } from '../../logic/util'
 
 const OPS: Record<string, string> = { '+': 'Adding', '-': 'Taking away', '×': 'Times', '÷': 'Sharing' }
@@ -27,7 +28,7 @@ export function LearningRecordView({ attempt, parent }: { attempt: Attempt; pare
     )
   }
   const r = attempt.learning
-  const info = ACTIVITIES.find((a) => a.id === r.activity)
+  const info = activityInfo(r.activity)
   const when = new Date(attempt.finishedAt!).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })
   if (r.activity === 'problem') {
     const t = content.getTest(attempt.programId, attempt.testId)
@@ -83,6 +84,45 @@ export function LearningRecordView({ attempt, parent }: { attempt: Attempt; pare
           </tbody>
         </table>
         {!parent && <p className="muted center">{wrong.length ? 'Words you missed come first next time.' : 'Every word right! 🌟'} The quiz on all 10 words is session 5.</p>}
+      </div>
+    )
+  }
+  if (['sound', 'reader', 'words', 'mathsfun', 'letters'].includes(r.activity) || (r.activity === 'numbers' && r.taps)) {
+    const t = content.getTest(attempt.programId, attempt.testId)
+    const taps = r.taps ?? []
+    const right = taps.filter((x) => x.correct).length
+    const READ = { self: '⭐ read it alone', help: '🤝 read it with help', listened: '👂 listened' } as const
+    return (
+      <div className="results">
+        <section className="score-hero">
+          <div className="big-emoji">{info?.icon}</div>
+          <h2>
+            {r.activity === 'letters' ? `Letter ${r.letter}` : t?.title ?? (r.review ? 'Review day' : info?.name)}
+            {r.word ? ` · New word: ${r.word}` : ''}
+          </h2>
+          <div className="summary-grid">
+            {taps.length > 0 && <div><span className="sum-num">{'⭐'.repeat(Math.min(right, 10))}</span><span className="muted">{right} of {taps.length} right first time</span></div>}
+            {r.activity === 'numbers' && <div><span className="sum-num">{r.level}</span><span className="muted">level: {PREP_LEVEL_NAMES[r.level ?? 1]}</span></div>}
+            {r.readAlone && <div><span className="sum-num small-num">{READ[r.readAlone]}</span><span className="muted">📖 reading</span></div>}
+            <div><span className="sum-num small-num">{when}</span><span className="muted">📅 done</span></div>
+          </div>
+          {r.activity === 'letters' && parent && <p className="muted">The writing is on paper: have a look at it together.</p>}
+        </section>
+        {parent && taps.length > 0 && (
+          <table className="num-review">
+            <tbody>
+              {taps.map((x, n) => (
+                <tr key={n} className={x.correct ? 'ok' : 'bad'}>
+                  <td>{x.correct ? '✅' : '❌'}</td>
+                  <td>{x.text}</td>
+                  <td>Tapped: <strong>{x.given || '—'}</strong></td>
+                  <td>{x.correct ? '' : <>Right: <strong>{x.answer}</strong></>}</td>
+                  <td className="muted">{skillName(x.skill)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
       </div>
     )
   }
@@ -166,7 +206,7 @@ export function LearningReview() {
   const { attempts, child, settings } = useReadyData()
   const a = attempts.find((x) => x.id === id && x.learning)
   if (!a) return <Navigate to="/daily-learning" replace />
-  const info = ACTIVITIES.find((x) => x.id === activityOf(a))
+  const info = activityInfo(activityOf(a), child)
   const next = tasksToday(child, attempts, settings).find((t) => !doneToday(attempts, t.id))
   return (
     <div className="page review learn-act">

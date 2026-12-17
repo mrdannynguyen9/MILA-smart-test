@@ -1,0 +1,108 @@
+{
+  "id": "mf035",
+  "programId": "daily-learning",
+  "order": 6035,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN06",
+    "VC2MFN05"
+  ],
+  "title": "Party Time!",
+  "blurb": "Share and count at the party.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Party time!",
+      "body": "At a party we **share** so everyone gets the same, and we **count** how many altogether.",
+      "image": "<svg viewBox='0 0 350 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🎉</text><text x='175' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🎂</text><text x='285' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "say": "It’s party time! At a party, we share things fairly so everyone gets the same. And we count how many there are altogether."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many lollipops each?",
+      "say": "Share four lollipops fairly between two friends. How many lollipops does each friend get? One, two, three or four?",
+      "image": "<svg viewBox='0 0 300 192' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(36,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍭</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍭</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍭</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍭</text></g><text x='80' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='220' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='220' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Four lollipops shared by two friends: 2 each."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many balloons altogether?",
+      "say": "One balloon here, and three more balloons there. How many balloons altogether? Three, five, four or two?",
+      "image": "<svg viewBox='0 0 310 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='60' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='105' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='145' y='10' width='160' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='175' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='225' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "choices": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "One and three more make 4."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which one is fair?",
+      "say": "Two friends share six cupcakes. Which one is fair, where both friends get the same?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='97' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='63' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='97' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='237' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>",
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='58' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='102' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='80' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='58' y='77' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='102' y='77' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='220' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>",
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='60' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='100' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='80' y='42' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='200' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='240' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='220' y='42' font-size='30' text-anchor='middle' dominant-baseline='central'>🧁</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Three each is fair."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many friends now?",
+      "say": "Three friends are at the party. Two more friends arrive. How many friends now? Five, four, six or three?",
+      "image": "<svg viewBox='0 0 360 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='10' width='160' height='80' rx='14' fill='#F3F6FB' stroke='#9AA3B2' stroke-width='2'/><text x='35' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><text x='85' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><text x='135' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><text x='205' y='64' font-size='44' text-anchor='middle' fill='#E07B2E' font-weight='bold'>+</text><rect x='245' y='10' width='110' height='80' rx='14' fill='#FFF6D6' stroke='#9AA3B2' stroke-width='2'/><text x='275' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><text x='325' y='50' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text></svg>",
+      "choices": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Three and two more make 5."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many strawberries each?",
+      "say": "Share six strawberries fairly between three friends. How many strawberries does each friend get? Three, one, six or two?",
+      "image": "<svg viewBox='0 0 440 192' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(54,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='244' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='296' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text></g><text x='80' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='220' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='220' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='360' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='360' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "3",
+        "1",
+        "6",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "Six strawberries shared by three friends: 2 each."
+    }
+  ]
+}

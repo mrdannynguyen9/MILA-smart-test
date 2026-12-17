@@ -1,0 +1,117 @@
+{
+  "id": "mf026",
+  "programId": "daily-learning",
+  "order": 6026,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Sort by Colour",
+  "blurb": "Put the same colours together.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sorting",
+      "body": "**Sorting** means putting things that are the same together. All the red things go here. All the blue things go there.",
+      "image": "<svg viewBox='0 0 420 170' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='105' cy='85' rx='95' ry='75' fill='#E94B4B' fill-opacity='0.15' stroke='#E94B4B' stroke-width='4'/><ellipse cx='315' cy='85' rx='95' ry='75' fill='#3D7BE0' fill-opacity='0.15' stroke='#3D7BE0' stroke-width='4'/><circle cx='70' cy='60' r='20' fill='#E94B4B' stroke='#333' stroke-width='2'/><rect x='116' y='46' width='38' height='38' fill='#E94B4B' stroke='#333' stroke-width='2'/><polygon points='100,94.6 122,132.7 78,132.7' fill='#E94B4B' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='280' cy='115' r='20' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='326' y='96' width='38' height='38' fill='#3D7BE0' stroke='#333' stroke-width='2'/><polygon points='315,32.6 337,70.7 293,70.7' fill='#3D7BE0' stroke='#333' stroke-width='2' stroke-linejoin='round'/></svg>",
+      "say": "Sorting means putting things that are the same together. Here, all the red things are in one group, and all the blue things are in the other group."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap all three red things.",
+      "say": "Tap all the red things. There are three. Apple, banana, strawberry, broccoli and fire truck.",
+      "choices": [
+        "🍎",
+        "🍌",
+        "🍓",
+        "🥦",
+        "🚒"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The apple, the strawberry and the fire truck are red."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap all three yellow things.",
+      "say": "Tap all the yellow things. There are three. Banana, chick, frog, corn and grapes.",
+      "choices": [
+        "🍌",
+        "🐥",
+        "🐸",
+        "🌽",
+        "🍇"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The banana, the chick and the corn are yellow."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which one is not green?",
+      "say": "These should all be green. Which one does not belong? Frog, broccoli, strawberry, or cucumber?",
+      "choices": [
+        "🐸",
+        "🥦",
+        "🍓",
+        "🥒"
+      ],
+      "answer": 2,
+      "explanation": "The strawberry is red, so it does not go with the green things."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Where does the blue ball go?",
+      "say": "Where should the blue ball go? In the red group, the blue group, or the yellow group?",
+      "image": "<svg viewBox='0 0 140 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='70' cy='55' r='35' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+      "choices": [
+        "red group",
+        "blue group",
+        "yellow group"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#E94B4B' fill-opacity='0.15' stroke='#E94B4B' stroke-width='4'/><circle cx='70' cy='55' r='18' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='130' cy='55' r='18' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#3D7BE0' fill-opacity='0.15' stroke='#3D7BE0' stroke-width='4'/><circle cx='70' cy='55' r='18' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='130' cy='55' r='18' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 200 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='100' cy='55' rx='90' ry='48' fill='#F4C430' fill-opacity='0.15' stroke='#F4C430' stroke-width='4'/><circle cx='70' cy='55' r='18' fill='#F4C430' stroke='#333' stroke-width='2'/><circle cx='130' cy='55' r='18' fill='#F4C430' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Blue goes with blue."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.data",
+      "prompt": "Tap the two blue things.",
+      "say": "Tap all the blue things. There are two. Heart, lemon, whale and cherries.",
+      "choices": [
+        "💙",
+        "🍋",
+        "🐳",
+        "🍒"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The heart and the whale are blue."
+    }
+  ]
+}

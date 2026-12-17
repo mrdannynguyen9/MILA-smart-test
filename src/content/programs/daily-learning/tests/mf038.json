@@ -1,0 +1,113 @@
+{
+  "id": "mf038",
+  "programId": "daily-learning",
+  "order": 6038,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP02"
+  ],
+  "title": "Where Is It?",
+  "blurb": "On, under, next to, in, behind.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Where is the cat?",
+      "body": "The cat is **under** the table.",
+      "image": "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><rect x='70' y='90' width='110' height='12' rx='3' fill='#B07A44'/><rect x='80' y='102' width='10' height='50' fill='#8B5A2B'/><rect x='160' y='102' width='10' height='50' fill='#8B5A2B'/><text x='125' y='128' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+      "say": "Words like on, under, next to, in, above and behind tell us where things are. Look! The cat is under the table."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Tap: the cat is on the table.",
+      "say": "Tap the picture where the cat is on the table.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><rect x='70' y='90' width='110' height='12' rx='3' fill='#B07A44'/><rect x='80' y='102' width='10' height='50' fill='#8B5A2B'/><rect x='160' y='102' width='10' height='50' fill='#8B5A2B'/><text x='125' y='66' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><rect x='70' y='90' width='110' height='12' rx='3' fill='#B07A44'/><rect x='80' y='102' width='10' height='50' fill='#8B5A2B'/><rect x='160' y='102' width='10' height='50' fill='#8B5A2B'/><text x='125' y='128' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><rect x='70' y='90' width='110' height='12' rx='3' fill='#B07A44'/><rect x='80' y='102' width='10' height='50' fill='#8B5A2B'/><rect x='160' y='102' width='10' height='50' fill='#8B5A2B'/><text x='210' y='128' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "On the table means on top of it."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Tap: the ball is in the box.",
+      "say": "Tap the picture where the ball is in the box.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><rect x='72' y='90' width='96' height='60' fill='#D9A066' stroke='#8B5A2B' stroke-width='3'/><line x1='120' y1='90' x2='120' y2='150' stroke='#B07A45' stroke-width='3'/><text x='120' y='67' font-size='42' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>",
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><polygon points='70,90 170,90 160,150 80,150' fill='#D9A066' stroke='#8B5A2B' stroke-width='3'/><polygon points='70,90 50,70 80,82' fill='#C48A50' stroke='#8B5A2B' stroke-width='2'/><polygon points='170,90 190,70 160,82' fill='#C48A50' stroke='#8B5A2B' stroke-width='2'/><text x='205' y='128' font-size='42' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>",
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#E8DCC8'/><text x='120' y='84' font-size='42' text-anchor='middle' dominant-baseline='central'>⚽</text><polygon points='70,90 170,90 160,150 80,150' fill='#D9A066' stroke='#8B5A2B' stroke-width='3'/><polygon points='70,90 50,70 80,82' fill='#C48A50' stroke='#8B5A2B' stroke-width='2'/><polygon points='170,90 190,70 160,82' fill='#C48A50' stroke='#8B5A2B' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "In the box means inside it."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Tap: the bird is above the tree.",
+      "say": "Tap the picture where the bird is above the tree.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='160' width='240' height='30' fill='#7CC36B'/><rect x='108' y='110' width='24' height='55' fill='#8B5A2B'/><circle cx='120' cy='95' r='45' fill='#3FB067'/><text x='120' y='92' font-size='34' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+        "<svg viewBox='0 0 240 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='160' width='240' height='30' fill='#7CC36B'/><rect x='108' y='110' width='24' height='55' fill='#8B5A2B'/><circle cx='120' cy='95' r='45' fill='#3FB067'/><text x='120' y='24' font-size='34' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+        "<svg viewBox='0 0 240 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='160' width='240' height='30' fill='#7CC36B'/><rect x='108' y='110' width='24' height='55' fill='#8B5A2B'/><circle cx='120' cy='95' r='45' fill='#3FB067'/><text x='205' y='95' font-size='34' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Above means up higher than the tree."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Tap: the dog is behind the fence.",
+      "say": "Tap the picture where the dog is behind the fence.",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#7CC36B'/><polygon points='35,150 35,90 45,80 55,90 55,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='65,150 65,90 75,80 85,90 85,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='95,150 95,90 105,80 115,90 115,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='125,150 125,90 135,80 145,90 145,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='155,150 155,90 165,80 175,90 175,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='185,150 185,90 195,80 205,90 205,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><rect x='30' y='100' width='190' height='8' fill='#E2CFA8'/><rect x='30' y='130' width='190' height='8' fill='#E2CFA8'/><text x='120' y='118' font-size='70' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+        "<svg viewBox='0 0 240 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='150' width='240' height='30' fill='#7CC36B'/><text x='120' y='80' font-size='70' text-anchor='middle' dominant-baseline='central'>🐶</text><polygon points='35,150 35,90 45,80 55,90 55,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='65,150 65,90 75,80 85,90 85,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='95,150 95,90 105,80 115,90 115,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='125,150 125,90 135,80 145,90 145,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='155,150 155,90 165,80 175,90 175,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><polygon points='185,150 185,90 195,80 205,90 205,150' fill='#F2E3C6' stroke='#A08660' stroke-width='2'/><rect x='30' y='100' width='190' height='8' fill='#E2CFA8'/><rect x='30' y='130' width='190' height='8' fill='#E2CFA8'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The dog is behind the fence: the fence is in front, so we only see part of the dog."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is in the middle?",
+      "say": "Who is in the middle, between the dog and the rabbit? The dog, the cat, or the rabbit?",
+      "image": "<svg viewBox='0 0 350 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='45' font-size='64' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='175' y='45' font-size='64' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='285' y='45' font-size='64' text-anchor='middle' dominant-baseline='central'>🐰</text></svg>",
+      "choices": [
+        "🐶",
+        "🐱",
+        "🐰"
+      ],
+      "answer": 1,
+      "explanation": "The cat is between the dog and the rabbit."
+    }
+  ]
+}

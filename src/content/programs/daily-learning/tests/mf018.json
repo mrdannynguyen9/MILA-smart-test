@@ -1,0 +1,92 @@
+{
+  "id": "mf018",
+  "programId": "daily-learning",
+  "order": 6018,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Measuring: heavier and lighter",
+  "blurb": "Weigh it on the balance!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Heavier and lighter",
+      "body": "The heavier side goes down. The lighter side goes up.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#FFFFFF'/><rect x='195' y='110' width='10' height='160' fill='#90A4AE'/><polygon points='150,285 250,285 225,265 175,265' fill='#78909C'/><line x1='73.9' y1='78.6' x2='326.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='200' cy='110' r='9' fill='#37474F'/><line x1='73.9' y1='78.6' x2='33.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='73.9' y1='78.6' x2='113.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 27.9 148.6 Q 73.9 178.6 119.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='73.9' y='122.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='326.1' y1='141.4' x2='286.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='326.1' y1='141.4' x2='366.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 280.1 211.4 Q 326.1 241.4 372.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='326.1' y='185.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🍉</text></svg>",
+      "say": "This is a balance. The heavier side goes down. The lighter side goes up. The watermelon is heavier than the strawberry."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which one is heavier?",
+      "say": "Look at the balance. Which one is heavier? The apple or the watermelon?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#FFFFFF'/><rect x='195' y='110' width='10' height='160' fill='#90A4AE'/><polygon points='150,285 250,285 225,265 175,265' fill='#78909C'/><line x1='73.9' y1='78.6' x2='326.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='200' cy='110' r='9' fill='#37474F'/><line x1='73.9' y1='78.6' x2='33.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='73.9' y1='78.6' x2='113.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 27.9 148.6 Q 73.9 178.6 119.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='73.9' y='122.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='326.1' y1='141.4' x2='286.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='326.1' y1='141.4' x2='366.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 280.1 211.4 Q 326.1 241.4 372.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='326.1' y='185.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🍉</text></svg>",
+      "choices": [
+        "🍎",
+        "🍉"
+      ],
+      "answer": 1,
+      "explanation": "The watermelon is heavier. Its side went down."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which one is lighter?",
+      "say": "Look at the balance. Which one is lighter? The book or the pencil?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#FFFFFF'/><rect x='195' y='110' width='10' height='160' fill='#90A4AE'/><polygon points='150,285 250,285 225,265 175,265' fill='#78909C'/><line x1='73.9' y1='141.4' x2='326.1' y2='78.6' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='200' cy='110' r='9' fill='#37474F'/><line x1='73.9' y1='141.4' x2='33.9' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='73.9' y1='141.4' x2='113.9' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 27.9 211.4 Q 73.9 241.4 119.9 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='73.9' y='185.4' font-size='50' text-anchor='middle' dominant-baseline='central'>📕</text><line x1='326.1' y1='78.6' x2='286.1' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='326.1' y1='78.6' x2='366.1' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 280.1 148.6 Q 326.1 178.6 372.1 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='326.1' y='122.6' font-size='50' text-anchor='middle' dominant-baseline='central'>✏️</text></svg>",
+      "choices": [
+        "📕",
+        "✏️"
+      ],
+      "answer": 1,
+      "explanation": "The pencil is lighter. Its side went up."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which one is heavier?",
+      "say": "Which one is heavier? A bike or a car?",
+      "choices": [
+        "🚲",
+        "🚗"
+      ],
+      "answer": 1,
+      "explanation": "A car is much heavier than a bike."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which one is heavier?",
+      "say": "The teddy is bigger. But look at the balance! Which one is heavier? The teddy or the rock?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#FFFFFF'/><rect x='195' y='110' width='10' height='160' fill='#90A4AE'/><polygon points='150,285 250,285 225,265 175,265' fill='#78909C'/><line x1='73.9' y1='78.6' x2='326.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='200' cy='110' r='9' fill='#37474F'/><line x1='73.9' y1='78.6' x2='33.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='73.9' y1='78.6' x2='113.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 27.9 148.6 Q 73.9 178.6 119.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='73.9' y='114.6' font-size='66' text-anchor='middle' dominant-baseline='central'>🧸</text><line x1='326.1' y1='141.4' x2='286.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='326.1' y1='141.4' x2='366.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 280.1 211.4 Q 326.1 241.4 372.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='326.1' y='193.4' font-size='34' text-anchor='middle' dominant-baseline='central'>🪨</text></svg>",
+      "choices": [
+        "🧸",
+        "🪨"
+      ],
+      "answer": 1,
+      "explanation": "The rock is heavier. Its side went down, even though the teddy is bigger."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Put them in order: lightest first.",
+      "say": "Put these animals in order, lightest first. A dog, an elephant and a mouse.",
+      "items": [
+        "🐭",
+        "🐶",
+        "🐘"
+      ],
+      "explanation": "The mouse is the lightest, then the dog, and the elephant is the heaviest."
+    }
+  ]
+}

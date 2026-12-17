@@ -1,0 +1,79 @@
+{
+  "id": "lr010",
+  "programId": "daily-learning",
+  "order": 5010,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Go, Dot, Go!",
+  "blurb": "Ready, set, go! Who will get to the top?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "d",
+    "g",
+    "o"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "to",
+    "go"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Go, Dot, Go!",
+      "kind": "Story",
+      "body": "Dot is a pig. Tog is a dog.\n\nGo, Dot, go! Go, Tog, go!\n\nDot and Tog go and go and go.\n\nDot stops. Tog stops.\n\nPip the ant did not stop. Pip got to the top!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><path d='M180 175 Q250 55 320 175 Z' fill='#69B34C'/><rect x='0' y='165' width='320' height='35' fill='#9BD27A'/><path d='M40 158 q-8 -2 -6 -8 q4 -4 2 4' fill='none' stroke='#F7A8C0' stroke-width='2.5'/><rect x='46' y='170' width='7' height='10' fill='#F7A8C0'/><rect x='58' y='170' width='7' height='10' fill='#F7A8C0'/><rect x='70' y='170' width='7' height='10' fill='#F7A8C0'/><rect x='80' y='170' width='7' height='10' fill='#F7A8C0'/><ellipse cx='64' cy='158' rx='26' ry='16' fill='#F7A8C0'/><circle cx='90' cy='152' r='13' fill='#F7A8C0'/><polygon points='82,142 84,132 91,140' fill='#EE8BA9'/><ellipse cx='101' cy='154' rx='5' ry='6' fill='#EE8BA9'/><circle cx='100' cy='153' r='1' fill='#333'/><circle cx='102.5' cy='155' r='1' fill='#333'/><circle cx='91' cy='148' r='2' fill='#333'/><line x1='124' y1='158' x2='114' y2='146' stroke='#B07A4A' stroke-width='5' stroke-linecap='round'/><ellipse cx='142' cy='162' rx='22' ry='13' fill='#B07A4A'/><rect x='124' y='170' width='6' height='10' fill='#B07A4A'/><rect x='136' y='170' width='6' height='10' fill='#B07A4A'/><rect x='150' y='170' width='6' height='10' fill='#B07A4A'/><rect x='158' y='170' width='6' height='10' fill='#B07A4A'/><circle cx='168' cy='146' r='13' fill='#B07A4A'/><ellipse cx='179' cy='150' rx='8' ry='6' fill='#D9A877'/><circle cx='185' cy='148' r='2.5' fill='#333'/><ellipse cx='158' cy='146' rx='5' ry='10' fill='#6E4A2C'/><circle cx='170' cy='142' r='2' fill='#333'/><line x1='250' y1='118' x2='250' y2='78' stroke='#495057' stroke-width='2.4'/><polygon points='250,78 270.8,84.4 250,90.8' fill='#FFD43B'/><line x1='236.8' y1='112.6' x2='232.8' y2='119' stroke='#333' stroke-width='1.3' stroke-linecap='round'/><line x1='240' y1='112.6' x2='240' y2='119' stroke='#333' stroke-width='1.3' stroke-linecap='round'/><line x1='243.2' y1='112.6' x2='247.2' y2='119' stroke='#333' stroke-width='1.3' stroke-linecap='round'/><ellipse cx='231.2' cy='110.2' rx='5.6' ry='4.8' fill='#5B3A29'/><ellipse cx='240' cy='110.2' rx='4' ry='3.6' fill='#5B3A29'/><circle cx='248' cy='107.8' r='4.4' fill='#5B3A29'/><path d='M249.6 104.6 Q252 98.2 255.2 99' fill='none' stroke='#333' stroke-width='1.1'/><circle cx='249.6' cy='107' r='1.1' fill='#fff'/><text x='70' y='60' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>go, go, go!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is Dot?",
+      "say": "Who is Dot? Is Dot a dog, a cat, an ant or a pig?",
+      "choices": [
+        "🐶",
+        "🐱",
+        "🐜",
+        "🐷"
+      ],
+      "answer": 3,
+      "explanation": "Dot is a pig."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who got to the top?",
+      "say": "Who got to the top? A pig, a dog, an ant or a cat?",
+      "choices": [
+        "🐷",
+        "🐶",
+        "🐜",
+        "🐱"
+      ],
+      "answer": 2,
+      "explanation": "Pip the ant did not stop, so Pip got to the top."
+    }
+  ]
+}

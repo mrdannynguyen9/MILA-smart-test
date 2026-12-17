@@ -1,0 +1,132 @@
+{
+  "id": "so019",
+  "programId": "daily-learning",
+  "order": 4019,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter f",
+  "blurb": "Today's sound: f, like in fish!",
+  "timeLimitMin": 5,
+  "sound": "f",
+  "lesson": [
+    {
+      "title": "f F",
+      "body": "**f** is the sound at the start of\n\n🐟 **f**ish   🦊 **f**ox   🐸 **f**rog",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>f F</text></svg>",
+      "say": "This is the letter f. It makes the sound at the start of fish, fox and frog."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.f",
+      "prompt": "Which one starts like **fish**?",
+      "say": "Which one starts like fish? Sock, fox, dog or bus?",
+      "choices": [
+        "🧦",
+        "🦊",
+        "🐶",
+        "🚌"
+      ],
+      "answer": 1,
+      "explanation": "Fish and fox both start with f."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.f",
+      "prompt": "🦊 Which letter does fox start with?",
+      "say": "Look at the fox. Which letter does fox start with?",
+      "choices": [
+        "t",
+        "h",
+        "f",
+        "b"
+      ],
+      "answer": 2,
+      "explanation": "Fox starts with f."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.f",
+      "prompt": "Tap the **two** that start like **fox**.",
+      "say": "Tap the two that start like fox. Fish, hat, foot or bed?",
+      "choices": [
+        "🐟",
+        "🎩",
+        "🦶",
+        "🛏️"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Fish and foot start with f, like fox."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word fan. Tap the letters in order.",
+      "items": [
+        "f",
+        "a",
+        "n"
+      ],
+      "explanation": "Fan is f, a, n."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word fun. Tap the letters in order.",
+      "items": [
+        "f",
+        "u",
+        "n"
+      ],
+      "explanation": "Fun is f, u, n."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **frog**",
+      "say": "Read the word. Which picture matches it? Dog, fox, fish or frog?",
+      "choices": [
+        "🐶",
+        "🦊",
+        "🐟",
+        "🐸"
+      ],
+      "answer": 3,
+      "explanation": "The word says frog."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **fox**?",
+      "say": "Which one rhymes with fox? Box, fish, hat or sun?",
+      "choices": [
+        "📦",
+        "🐟",
+        "🎩",
+        "☀️"
+      ],
+      "answer": 0,
+      "explanation": "Fox and box rhyme. They end the same way."
+    }
+  ]
+}

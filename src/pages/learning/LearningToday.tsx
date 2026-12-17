@@ -10,11 +10,11 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
   const nav = useNavigate()
   const { child, attempts, settings } = useReadyData()
   const tasks = tasksToday(child, attempts, settings)
-  const titleOf = (id: Parameters<typeof todayItem>[1]) => todayItem(attempts, id).title
+  const titleOf = (id: Parameters<typeof todayItem>[1]) => todayItem(attempts, id, child).title
   const soon = activitiesFor(child).filter((a) => !a.ready || !tasks.includes(a))
   const done = tasks.filter((t) => doneToday(attempts, t.id))
   const next = tasks.find((t) => !doneToday(attempts, t.id))
-  const streak = learningStreak(attempts)
+  const streak = learningStreak(attempts, Date.now(), child)
   const practiceOn = child.activePrograms.some((p) => content.programById[p]?.topics && !startsOn(child, p))
   const todayRecord = (id: string) => recordsOf(attempts, id as never).find((a) => dayKey(a.finishedAt!) === dayKey(Date.now()))
 
@@ -82,7 +82,7 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
             <span className="task-icon">{t.icon}</span>
             <span className="task-name">
               <strong>{t.name}</strong>
-              <small className="muted">Coming soon</small>
+              <small className="muted">{t.waiting ?? 'Coming soon'}</small>
             </span>
           </li>
         ))}

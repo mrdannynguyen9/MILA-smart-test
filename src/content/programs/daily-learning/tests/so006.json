@@ -1,0 +1,133 @@
+{
+  "id": "so006",
+  "programId": "daily-learning",
+  "order": 4006,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "n",
+  "title": "Letter n",
+  "blurb": "New sound: n, like nose, nest and nine!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter n",
+      "body": "Small **n** and big **N**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>n</text><text x='180' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>N</text></svg>",
+      "say": "This is the letter N. Here is a small N, and here is a big N."
+    },
+    {
+      "title": "n words",
+      "body": "👃 **n**ose   🪺 **n**est   9️⃣ **n**ine",
+      "say": "The letter N makes the sound at the start of nose, nest and nine. Say them with me: nose, nest, nine."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.n",
+      "prompt": "Which one starts like **nose**?",
+      "say": "Which one starts like nose? Nest, cat, apple or dog?",
+      "choices": [
+        "🪺",
+        "🐱",
+        "🍎",
+        "🐶"
+      ],
+      "answer": 0,
+      "explanation": "Nest starts like nose. They both start with n."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.n",
+      "prompt": "Which one starts like **nest**?",
+      "say": "Which one starts like nest? Moon, sun, nose or bee?",
+      "choices": [
+        "🌙",
+        "☀️",
+        "👃",
+        "🐝"
+      ],
+      "answer": 2,
+      "explanation": "Nose starts like nest. They both start with n."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.n",
+      "prompt": "9️⃣ Which letter does **nine** start with?",
+      "say": "Here is the number nine. Which letter does nine start with?",
+      "choices": [
+        "m",
+        "n",
+        "t",
+        "p"
+      ],
+      "answer": 1,
+      "explanation": "Nine starts with n."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word pin. A pin is sharp. Tap the letters in order to make pin.",
+      "items": [
+        "p",
+        "i",
+        "n"
+      ],
+      "explanation": "p, i, n makes pin."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **ant**. Tap its picture.",
+      "say": "Read the word. Which picture matches it? Apple, pig, ant or sun?",
+      "choices": [
+        "🍎",
+        "🐷",
+        "🐜",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "The word says ant."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Listen, then put the letters in order.",
+      "say": "Build the word nap. The baby is having a nap. Put the letters in order to make nap.",
+      "items": [
+        "n",
+        "a",
+        "p"
+      ],
+      "explanation": "N, A, P makes nap."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **moon**?",
+      "say": "Which one rhymes with moon? Spoon, dog or apple?",
+      "choices": [
+        "🥄",
+        "🐶",
+        "🍎"
+      ],
+      "answer": 0,
+      "explanation": "Spoon rhymes with moon. They sound the same at the end."
+    }
+  ]
+}

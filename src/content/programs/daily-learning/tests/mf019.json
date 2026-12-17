@@ -1,0 +1,93 @@
+{
+  "id": "mf019",
+  "programId": "daily-learning",
+  "order": 6019,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Measuring: holds more, holds less",
+  "blurb": "Fill it up!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Holds more",
+      "body": "Same jars. The red jar has more water. The blue jar has less.",
+      "image": "<svg viewBox='0 0 250 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='250' height='260' fill='#FFFFFF'/><rect x='34' y='116' width='72' height='120' fill='#64B5F6'/><rect x='30' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='26' y='76' width='88' height='16' rx='4' fill='#E53935' stroke='#37474F' stroke-width='2'/><rect x='144' y='196' width='72' height='40' fill='#64B5F6'/><rect x='140' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='136' y='76' width='88' height='16' rx='4' fill='#1E88E5' stroke='#37474F' stroke-width='2'/></svg>",
+      "say": "Some things hold more water than others. These jars are the same size. The red jar has more water in it. The blue jar has less."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which holds more water?",
+      "say": "Which holds more water? A bath or a cup?",
+      "choices": [
+        "🛁",
+        "☕"
+      ],
+      "answer": 0,
+      "explanation": "A bath holds much more water than a cup."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which jar has the most water?",
+      "say": "Which jar has the most water? Red, blue or green?",
+      "image": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='360' height='260' fill='#FFFFFF'/><rect x='34' y='176' width='72' height='60' fill='#64B5F6'/><rect x='30' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='26' y='76' width='88' height='16' rx='4' fill='#E53935' stroke='#37474F' stroke-width='2'/><rect x='144' y='141' width='72' height='95' fill='#64B5F6'/><rect x='140' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='136' y='76' width='88' height='16' rx='4' fill='#1E88E5' stroke='#37474F' stroke-width='2'/><rect x='254' y='106' width='72' height='130' fill='#64B5F6'/><rect x='250' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='246' y='76' width='88' height='16' rx='4' fill='#43A047' stroke='#37474F' stroke-width='2'/></svg>",
+      "choices": [
+        "🟥",
+        "🟦",
+        "🟩"
+      ],
+      "answer": 2,
+      "explanation": "The green jar has the most water. It is the fullest."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which jar has the least water?",
+      "say": "Which jar has the least water? Red, blue or green?",
+      "image": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='360' height='260' fill='#FFFFFF'/><rect x='34' y='126' width='72' height='110' fill='#64B5F6'/><rect x='30' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='26' y='76' width='88' height='16' rx='4' fill='#E53935' stroke='#37474F' stroke-width='2'/><rect x='144' y='206' width='72' height='30' fill='#64B5F6'/><rect x='140' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='136' y='76' width='88' height='16' rx='4' fill='#1E88E5' stroke='#37474F' stroke-width='2'/><rect x='254' y='161' width='72' height='75' fill='#64B5F6'/><rect x='250' y='90' width='80' height='150' rx='10' fill='none' stroke='#546E7A' stroke-width='4'/><rect x='246' y='76' width='88' height='16' rx='4' fill='#43A047' stroke='#37474F' stroke-width='2'/></svg>",
+      "choices": [
+        "🟥",
+        "🟦",
+        "🟩"
+      ],
+      "answer": 1,
+      "explanation": "The blue jar has the least water. It is nearly empty."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which holds less?",
+      "say": "Which holds less? A bucket or a spoon?",
+      "choices": [
+        "🪣",
+        "🥄"
+      ],
+      "answer": 1,
+      "explanation": "A spoon holds much less than a bucket."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Put them in order: holds the least first.",
+      "say": "Put these in order. Tap the one that holds the least first. A bath, a spoon and a bucket.",
+      "items": [
+        "🥄",
+        "🪣",
+        "🛁"
+      ],
+      "explanation": "A spoon holds the least, then a bucket, and a bath holds the most."
+    }
+  ]
+}

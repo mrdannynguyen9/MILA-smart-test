@@ -1,0 +1,100 @@
+{
+  "id": "mf014",
+  "programId": "daily-learning",
+  "order": 6014,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP02"
+  ],
+  "title": "Where is it? In front and behind",
+  "blurb": "Who is hiding at the back?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "In front and behind",
+      "body": "In front means closer to you. Behind means at the back.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='122' font-size='64' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><text x='215' y='258' font-size='60' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+      "say": "In front means closer to you. Behind means at the back, a bit hidden. The dog is in front of the fence. The cat is behind the fence. Peekaboo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is behind the fence?",
+      "say": "Who is behind the fence? The chicken or the rabbit?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='122' font-size='64' text-anchor='middle' dominant-baseline='central'>🐰</text><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><text x='215' y='258' font-size='60' text-anchor='middle' dominant-baseline='central'>🐔</text></svg>",
+      "choices": [
+        "🐔",
+        "🐰"
+      ],
+      "answer": 1,
+      "explanation": "The rabbit is behind the fence. We can only see the top of it."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is in front of the fence?",
+      "say": "Who is in front of the fence? The dog or the pig?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='122' font-size='64' text-anchor='middle' dominant-baseline='central'>🐷</text><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><text x='215' y='258' font-size='60' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+      "choices": [
+        "🐶",
+        "🐷"
+      ],
+      "answer": 0,
+      "explanation": "The dog is in front of the fence, closer to you."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Which picture shows the cat behind the fence?",
+      "say": "Which picture shows the cat behind the fence? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><text x='215' y='258' font-size='60' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='122' font-size='64' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='110' y='175' width='180' height='12' fill='#A1887F'/><rect x='110' y='225' width='180' height='12' fill='#A1887F'/><polygon points='112,250 112,152 125,140 138,152 138,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='142,250 142,152 155,140 168,152 168,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='172,250 172,152 185,140 198,152 198,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='202,250 202,152 215,140 228,152 228,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='232,250 232,152 245,140 258,152 258,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><polygon points='262,250 262,152 275,140 288,152 288,250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='2'/><text x='350' y='238' font-size='60' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "In the middle picture the cat is behind the fence, peeking over the top."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is behind the bush?",
+      "say": "Who is hiding behind the bush? The duck or the bear?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='145' font-size='64' text-anchor='middle' dominant-baseline='central'>🐻</text><ellipse cx='200' cy='212' rx='105' ry='44' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><circle cx='145' cy='188' r='30' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><circle cx='255' cy='188' r='30' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><ellipse cx='200' cy='214' rx='96' ry='38' fill='#66BB6A'/><text x='230' y='264' font-size='56' text-anchor='middle' dominant-baseline='central'>🦆</text></svg>",
+      "choices": [
+        "🦆",
+        "🐻"
+      ],
+      "answer": 1,
+      "explanation": "The bear is behind the bush. Only its head is peeking out."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is in front of the bush?",
+      "say": "Who is in front of the bush? The frog, the duck or the bear?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='145' font-size='64' text-anchor='middle' dominant-baseline='central'>🐻</text><ellipse cx='200' cy='212' rx='105' ry='44' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><circle cx='145' cy='188' r='30' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><circle cx='255' cy='188' r='30' fill='#66BB6A' stroke='#2E7D32' stroke-width='3'/><ellipse cx='200' cy='214' rx='96' ry='38' fill='#66BB6A'/><text x='230' y='264' font-size='56' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='360' y='242' font-size='56' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+      "choices": [
+        "🐸",
+        "🦆",
+        "🐻"
+      ],
+      "answer": 1,
+      "explanation": "The duck is in front of the bush. The bear is behind it and the frog is beside it."
+    }
+  ]
+}

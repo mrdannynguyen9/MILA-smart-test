@@ -1,0 +1,103 @@
+{
+  "id": "mf034",
+  "programId": "daily-learning",
+  "order": 6034,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN06",
+    "VC2MFN05"
+  ],
+  "title": "Share and Count",
+  "blurb": "More sharing fun!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Share one by one",
+      "body": "To share fairly, give **one to each**, then one to each again, until they are all gone.",
+      "image": "<svg viewBox='0 0 300 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='97' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='220' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><ellipse cx='220' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='237' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text></svg>",
+      "say": "Here is a trick for sharing fairly. Give one to each friend, then one more to each friend, again and again, until there are none left."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many does each rabbit get?",
+      "say": "Share six carrots fairly between two rabbits. How many carrots does each rabbit get? Two, three, four or six?",
+      "image": "<svg viewBox='0 0 332 192' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(0,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='244' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='296' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text></g><text x='96' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='96' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='236' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='236' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Six carrots shared by two rabbits: 3 each."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many bones each?",
+      "say": "Share eight bones fairly between four dogs. How many bones does each dog get? One, four, two or three?",
+      "image": "<svg viewBox='0 0 580 244' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(124,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='244' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='296' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='36' y='88' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text><text x='88' y='88' font-size='40' text-anchor='middle' dominant-baseline='central'>🦴</text></g><text x='80' y='152' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><ellipse cx='80' cy='209' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='220' y='152' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><ellipse cx='220' cy='209' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='360' y='152' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><ellipse cx='360' cy='209' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='500' y='152' font-size='40' text-anchor='middle' dominant-baseline='central'>🐶</text><ellipse cx='500' cy='209' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Eight bones shared by four dogs: 2 each."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many slices each?",
+      "say": "The pizza is cut into four slices. Two friends share it fairly. How many slices does each friend get? One, two, three or four?",
+      "image": "<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='100' cy='100' r='80' fill='#F4C430' stroke='#C98A1B' stroke-width='8'/><circle cx='70' cy='70' r='9' fill='#D9433B'/><circle cx='130' cy='75' r='9' fill='#D9433B'/><circle cx='75' cy='130' r='9' fill='#D9433B'/><circle cx='128' cy='128' r='9' fill='#D9433B'/><circle cx='100' cy='100' r='9' fill='#D9433B'/><line x1='100' y1='100' x2='100' y2='16' stroke='#8A5A12' stroke-width='3'/><line x1='100' y1='100' x2='184' y2='100' stroke='#8A5A12' stroke-width='3'/><line x1='100' y1='100' x2='100' y2='184' stroke='#8A5A12' stroke-width='3'/><line x1='100' y1='100' x2='16' y2='100' stroke='#8A5A12' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Four slices shared by two friends: 2 each."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Is this fair?",
+      "say": "Three friends have shared some biscuits. Is this a fair share? Yes or no?",
+      "image": "<svg viewBox='0 0 440 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='97' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='220' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><ellipse cx='220' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='237' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='360' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👦</text><ellipse cx='360' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='360' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='343' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='377' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "Every plate has 2, so it is fair."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many grapes altogether?",
+      "say": "Three children each have two grapes. How many grapes are there altogether? Five, six, three or seven?",
+      "image": "<svg viewBox='0 0 440 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='97' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='220' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><ellipse cx='220' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='237' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='360' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👦</text><ellipse cx='360' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='360' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='343' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><text x='377' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text></svg>",
+      "choices": [
+        "5",
+        "6",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "explanation": "Two, four, six: 6 grapes altogether."
+    }
+  ]
+}

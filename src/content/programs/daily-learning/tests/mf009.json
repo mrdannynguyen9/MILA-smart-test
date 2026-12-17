@@ -1,0 +1,109 @@
+{
+  "id": "mf009",
+  "programId": "daily-learning",
+  "order": 6009,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Shapes: sides and corners",
+  "blurb": "Count sides and corners.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sides and corners",
+      "body": "A side is a straight edge. A corner is where two sides meet.",
+      "image": "<svg viewBox='0 0 300 140' xmlns='http://www.w3.org/2000/svg'><rect x='30' y='20' width='100' height='100' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='30' cy='20' r='8' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='130' cy='20' r='8' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='130' cy='120' r='8' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='30' cy='120' r='8' fill='#FDD835' stroke='#37474F' stroke-width='2'/><circle cx='220' cy='70' r='50' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "A side is a straight edge. A corner is where two sides meet. Run your finger round a book: one side, a corner, another side! A circle has no sides and no corners. It is curved all the way round."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which shape has no corners?",
+      "say": "Which shape has no corners at all? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The circle has no corners. It is curved all the way round."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which shape has three corners?",
+      "say": "Which shape has three corners? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The triangle has three corners."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many sides does this rectangle have?",
+      "say": "Count the sides of the rectangle. How many sides does it have? Two, four or six?",
+      "image": "<svg viewBox='0 0 240 140' xmlns='http://www.w3.org/2000/svg'><rect x='24' y='22' width='192' height='96' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "A rectangle has four sides: two long and two short."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the two shapes with four corners.",
+      "say": "Tap the two shapes that have four corners.",
+      "choices": [
+        "🟥",
+        "🔺",
+        "🟦",
+        "⚪"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The red square and the blue square both have four corners."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is curved, with no straight sides?",
+      "say": "Which one is curved, with no straight sides? Tap it.",
+      "choices": [
+        "🔺",
+        "🟩",
+        "🟠"
+      ],
+      "answer": 2,
+      "explanation": "The orange circle is curved all the way round. It has no straight sides."
+    }
+  ]
+}

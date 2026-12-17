@@ -1,0 +1,92 @@
+{
+  "id": "mf022",
+  "programId": "daily-learning",
+  "order": 6022,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM02"
+  ],
+  "title": "First, Next, Last",
+  "blurb": "Put the things in the day in order.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "First, next, last",
+      "body": "Things happen **in order**. First we wake up. Next we get dressed. Last we eat breakfast.",
+      "image": "<svg viewBox='0 0 350 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='45' font-size='60' text-anchor='middle' dominant-baseline='central'>🛏️</text><text x='120' y='45' font-size='22' text-anchor='middle' dominant-baseline='central' fill='#999'>→</text><text x='175' y='45' font-size='60' text-anchor='middle' dominant-baseline='central'>👕</text><text x='230' y='45' font-size='22' text-anchor='middle' dominant-baseline='central' fill='#999'>→</text><text x='285' y='45' font-size='60' text-anchor='middle' dominant-baseline='central'>🥣</text></svg>",
+      "say": "Things happen in order. First, we wake up. Next, we get dressed. Last, we eat our breakfast. Let’s put things in order!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "prep.time",
+      "prompt": "Put Sam’s morning in order.",
+      "say": "Put Sam’s morning in order. Here is going to school, waking up in bed, and getting dressed. Tap what happens first, then next, then last.",
+      "items": [
+        "🛏️",
+        "👕",
+        "🏫"
+      ],
+      "explanation": "First Sam wakes up, next he gets dressed, then he goes to school."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "prep.time",
+      "prompt": "Put lunch in order.",
+      "say": "Put lunch in order. Here is eating a sandwich, putting the rubbish in the bin, and washing your hands. Tap what happens first, then next, then last.",
+      "items": [
+        "🧼",
+        "🥪",
+        "🗑️"
+      ],
+      "explanation": "First we wash our hands, then we eat, then we put the rubbish in the bin."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.time",
+      "prompt": "Put these in order.",
+      "say": "Put these in order. Here is a fluffy chick, an egg, and a chick hatching out of its egg. Tap what happens first, then next, then last.",
+      "items": [
+        "🥚",
+        "🐣",
+        "🐥"
+      ],
+      "explanation": "First there is an egg, then the chick hatches, then it is a fluffy chick."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What happens next?",
+      "say": "Ben ate his breakfast. Then he put on his school bag. What does Ben do next? Go to bed, go to school, or have a bath?",
+      "image": "<svg viewBox='0 0 350 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='45' font-size='60' text-anchor='middle' dominant-baseline='central'>🥣</text><text x='175' y='45' font-size='60' text-anchor='middle' dominant-baseline='central'>🎒</text><rect x='250' y='10' width='70' height='70' rx='10' fill='#FFF6D6' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='285' y='57' font-size='34' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text></svg>",
+      "choices": [
+        "🛏️",
+        "🏫",
+        "🛁"
+      ],
+      "answer": 1,
+      "explanation": "After breakfast and his school bag, Ben goes to school."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.time",
+      "prompt": "From youngest to oldest.",
+      "say": "People grow up in order. Here is a grown-up, a baby, a grandpa, and a child. Tap them in order, from the youngest to the oldest.",
+      "items": [
+        "👶",
+        "🧒",
+        "🧑",
+        "👴"
+      ],
+      "explanation": "A baby grows into a child, then a grown-up, then a grandpa."
+    }
+  ]
+}

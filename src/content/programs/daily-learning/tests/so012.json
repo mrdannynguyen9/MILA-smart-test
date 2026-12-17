@@ -1,0 +1,137 @@
+{
+  "id": "so012",
+  "programId": "daily-learning",
+  "order": 4012,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "k",
+  "title": "Letter k",
+  "blurb": "New sound: k, like kite, kangaroo and key!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter k",
+      "body": "Small **k** and big **K**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>k</text><text x='180' y='106' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>K</text></svg>",
+      "say": "This is the letter K. Here is a small K, and here is a big K."
+    },
+    {
+      "title": "k words",
+      "body": "🪁 **k**ite   🦘 **k**angaroo   🔑 **k**ey\n\n**k** makes the same sound as **c** in 🐱 **c**at.",
+      "say": "The letter K makes the same sound as the letter C at the start of cat. K starts kite, kangaroo and key. Say them with me: kite, kangaroo, key."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.k",
+      "prompt": "Which one starts like **kite**?",
+      "say": "Which one starts like kite? Kangaroo, dog, bee or moon?",
+      "choices": [
+        "🦘",
+        "🐶",
+        "🐝",
+        "🌙"
+      ],
+      "answer": 0,
+      "explanation": "Kangaroo starts like kite. They both start with k."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.k",
+      "prompt": "Which one starts like **kangaroo**?",
+      "say": "Which one starts like kangaroo? Fish, koala, pig or sun?",
+      "choices": [
+        "🐟",
+        "🐨",
+        "🐷",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "Koala starts like kangaroo. They both start with k."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.k",
+      "prompt": "Tap the **two** pictures that start like **key**.",
+      "say": "Tap the two pictures that start like key. Kite, mouse, kiwi fruit or duck?",
+      "choices": [
+        "🪁",
+        "🐭",
+        "🥝",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Kite and kiwi fruit start like key. They all start with k."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "sound.k",
+      "prompt": "🦘 Which letter does **kangaroo** start with?",
+      "say": "Here is a kangaroo. Which letter does kangaroo start with?",
+      "choices": [
+        "t",
+        "g",
+        "k",
+        "p"
+      ],
+      "answer": 2,
+      "explanation": "Kangaroo starts with k."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word kid. A baby goat is called a kid. Tap the letters in order to make kid.",
+      "items": [
+        "k",
+        "i",
+        "d"
+      ],
+      "explanation": "k, i, d makes kid."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Listen, then build the word.",
+      "say": "Build the word skip. I like to skip and hop. Tap the letters in order to make skip.",
+      "items": [
+        "s",
+        "k",
+        "i",
+        "p"
+      ],
+      "explanation": "s, k, i, p makes skip."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "🦘 Clap **kangaroo**. How many claps?",
+      "say": "Let's clap kangaroo. Say kangaroo and clap as you say it. How many claps?",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2,
+      "explanation": "Kangaroo has three claps."
+    }
+  ]
+}

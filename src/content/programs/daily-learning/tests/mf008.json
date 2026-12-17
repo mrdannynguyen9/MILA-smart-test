@@ -1,0 +1,122 @@
+{
+  "id": "mf008",
+  "programId": "daily-learning",
+  "order": 6008,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Shapes around us",
+  "blurb": "Spot shapes in things you know.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Shapes are everywhere!",
+      "body": "A clock is a circle. A door is a rectangle.",
+      "image": "<svg viewBox='0 0 350 110' xmlns='http://www.w3.org/2000/svg'><text x='65' y='55' font-size='72' text-anchor='middle' dominant-baseline='central'>🕒</text><text x='175' y='55' font-size='72' text-anchor='middle' dominant-baseline='central'>🚪</text><text x='285' y='55' font-size='72' text-anchor='middle' dominant-baseline='central'>🍕</text></svg>",
+      "say": "Shapes are everywhere! A clock is a circle. A door is a rectangle. A slice of pizza is a triangle. Look around your room. What shapes can you see?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "What shape is this slice of pizza?",
+      "say": "Look at the slice of pizza. What shape is it? A circle, a square or a triangle?",
+      "image": "<svg viewBox='0 0 140 110' xmlns='http://www.w3.org/2000/svg'><text x='70' y='55' font-size='90' text-anchor='middle' dominant-baseline='central'>🍕</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#FB8C00' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "A slice of pizza is a triangle shape. It has three sides."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "What shape is this door?",
+      "say": "Look at the door. What shape is it? A circle, a rectangle or a triangle?",
+      "image": "<svg viewBox='0 0 140 110' xmlns='http://www.w3.org/2000/svg'><text x='70' y='55' font-size='90' text-anchor='middle' dominant-baseline='central'>🚪</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='34' y='12' width='52' height='96' fill='#8E24AA' stroke='#37474F' stroke-width='3'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "A door is a rectangle: two long sides and two short sides."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the two round things.",
+      "say": "Tap the two things that are round like a circle. A cookie, a TV, a clock or a door?",
+      "choices": [
+        "🍪",
+        "📺",
+        "🕒",
+        "🚪"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The cookie and the clock are round like a circle."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "What shape is the roof?",
+      "say": "Look at the house. What shape is the roof? Tap the shape.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='140' y='150' width='120' height='120' fill='#FFE0B2' stroke='#8D6E3F' stroke-width='3'/><polygon points='128,152 200,92 272,152' fill='#E57373' stroke='#8D6E3F' stroke-width='3' stroke-linejoin='round'/><rect x='182' y='205' width='36' height='65' fill='#A1887F' stroke='#6D4C41' stroke-width='2'/><rect x='152' y='168' width='26' height='26' fill='#B3E5FC' stroke='#6D4C41' stroke-width='2'/><rect x='222' y='168' width='26' height='26' fill='#B3E5FC' stroke='#6D4C41' stroke-width='2'/><text x='200' y='46' font-size='46' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='345' y='222' font-size='96' text-anchor='middle' dominant-baseline='central'>🌳</text><text x='200' y='262' font-size='56' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#E57373' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#E57373' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#E57373' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The roof is a triangle. It has three sides."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "What shape are the windows?",
+      "say": "Look at the windows on the house. What shape are they? Tap the shape.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='140' y='150' width='120' height='120' fill='#FFE0B2' stroke='#8D6E3F' stroke-width='3'/><polygon points='128,152 200,92 272,152' fill='#E57373' stroke='#8D6E3F' stroke-width='3' stroke-linejoin='round'/><rect x='182' y='205' width='36' height='65' fill='#A1887F' stroke='#6D4C41' stroke-width='2'/><rect x='152' y='168' width='26' height='26' fill='#B3E5FC' stroke='#6D4C41' stroke-width='2'/><rect x='222' y='168' width='26' height='26' fill='#B3E5FC' stroke='#6D4C41' stroke-width='2'/><text x='200' y='46' font-size='46' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='345' y='222' font-size='96' text-anchor='middle' dominant-baseline='central'>🌳</text><text x='200' y='262' font-size='56' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#4FC3F7' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#4FC3F7' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#4FC3F7' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The windows are squares. All four sides are the same."
+    }
+  ]
+}

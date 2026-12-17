@@ -38,7 +38,7 @@ export function Today() {
   // Daily Learning progress.
   const tasks = tasksToday(child, attempts, settings)
   const learnDone = tasks.filter((t) => doneToday(attempts, t.id)).length
-  const lStreak = learningStreak(attempts)
+  const lStreak = learningStreak(attempts, Date.now(), child)
 
   return (
     <div className="page today home">

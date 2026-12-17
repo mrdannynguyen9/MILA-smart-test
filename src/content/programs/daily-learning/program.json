@@ -2,7 +2,7 @@
   "id": "daily-learning",
   "title": "Daily Learning",
   "shortTitle": "Daily Learning",
-  "description": "A short learning routine every day, following the Victorian Curriculum: reading, number practice, a maths skill, a problem to solve, spelling and a quick write.",
+  "description": "A short learning routine every day, following the Victorian Curriculum: reading, number practice, a maths skill, a problem to solve, spelling and a quick write. In Prep: a sound of the day, little stories, Magic Words, numbers, maths fun and letter writing, all read aloud.",
   "area": "learning",
   "routine": true,
   "sections": [
@@ -41,6 +41,27 @@
       "name": "Quick Write",
       "icon": "✏️",
       "color": "#9A55D6"
+    },
+    {
+      "id": "sound",
+      "name": "Sound of the Day",
+      "icon": "🔤",
+      "color": "#E07B2E",
+      "readAloud": true
+    },
+    {
+      "id": "reader",
+      "name": "Little Reader",
+      "icon": "📖",
+      "color": "#1E9E68",
+      "readAloud": true
+    },
+    {
+      "id": "mathsfun",
+      "name": "Maths Fun",
+      "icon": "🧩",
+      "color": "#7C3AED",
+      "readAloud": true
     }
   ],
   "skills": {
@@ -76,7 +97,48 @@
     "y3.read.vocab": "Reading: word meanings",
     "y3.read.purpose": "Reading: author's purpose and text type",
     "y3.read.structure": "Reading: how the text is organised",
-    "y3.read.character": "Reading: characters, feelings and mood"
+    "y3.read.character": "Reading: characters, feelings and mood",
+    "sound.s": "Sound: s",
+    "sound.a": "Sound: a",
+    "sound.t": "Sound: t",
+    "sound.p": "Sound: p",
+    "sound.i": "Sound: i",
+    "sound.n": "Sound: n",
+    "sound.m": "Sound: m",
+    "sound.d": "Sound: d",
+    "sound.g": "Sound: g",
+    "sound.o": "Sound: o",
+    "sound.c": "Sound: c",
+    "sound.k": "Sound: k",
+    "sound.ck": "Sound: ck",
+    "sound.e": "Sound: e",
+    "sound.u": "Sound: u",
+    "sound.r": "Sound: r",
+    "sound.h": "Sound: h",
+    "sound.b": "Sound: b",
+    "sound.f": "Sound: f",
+    "sound.l": "Sound: l",
+    "sound.ff": "Sound: ff",
+    "sound.ll": "Sound: ll",
+    "sound.ss": "Sound: ss",
+    "sound.j": "Sound: j",
+    "prep.listen": "Listening for sounds (first sounds, rhymes, syllables)",
+    "prep.blend": "Building and reading short words",
+    "prep.read": "Little Reader: understanding the story",
+    "prep.words": "Magic Words",
+    "prep.count": "Counting",
+    "prep.subitise": "How many without counting",
+    "prep.compare": "More and fewer",
+    "prep.order": "Numbers before and after",
+    "prep.partwhole": "Parts of a number (making 5 and 10)",
+    "prep.addsub": "Adding and taking away stories",
+    "prep.share": "Sharing equally",
+    "prep.patterns": "Patterns",
+    "prep.shapes": "Shapes",
+    "prep.position": "Where things are",
+    "prep.measure": "Longer, heavier, holds more",
+    "prep.time": "Days and times of day",
+    "prep.data": "Sorting and simple surveys"
   },
   "ongoing": true
 }

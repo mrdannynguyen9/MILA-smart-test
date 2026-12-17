@@ -1,0 +1,104 @@
+{
+  "id": "mf012",
+  "programId": "daily-learning",
+  "order": 6012,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP02"
+  ],
+  "title": "Where is it? Inside and outside",
+  "blurb": "In it or out of it?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Inside and outside",
+      "body": "Inside means in something. Outside means not in it.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='140' y='180' width='120' height='16' fill='#8D6E3F'/><text x='200' y='176' font-size='60' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='140' y='196' width='120' height='74' fill='#D7A86E' stroke='#8D6E3F' stroke-width='3'/><line x1='140' y1='196' x2='260' y2='196' stroke='#8D6E3F' stroke-width='5'/><text x='330' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🐶</text></svg>",
+      "say": "Inside means in something. The cat is inside the box. Outside means not in it. The dog is outside the box."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is inside the box?",
+      "say": "Who is inside the box? The cat or the dog?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='140' y='180' width='120' height='16' fill='#8D6E3F'/><text x='200' y='176' font-size='60' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='140' y='196' width='120' height='74' fill='#D7A86E' stroke='#8D6E3F' stroke-width='3'/><line x1='140' y1='196' x2='260' y2='196' stroke='#8D6E3F' stroke-width='5'/><text x='330' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+      "choices": [
+        "🐱",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "The dog is inside the box. The cat is outside."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Which picture shows the ball inside the jar?",
+      "say": "Which picture shows the ball inside the jar? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='150' y='124' width='100' height='146' rx='14' fill='#BBDEFB' fill-opacity='0.35' stroke='#64B5F6' stroke-width='4'/><rect x='144' y='110' width='112' height='16' rx='4' fill='#90A4AE' stroke='#607D8B' stroke-width='2'/><text x='330' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='222' font-size='56' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='150' y='124' width='100' height='146' rx='14' fill='#BBDEFB' fill-opacity='0.35' stroke='#64B5F6' stroke-width='4'/><rect x='144' y='110' width='112' height='16' rx='4' fill='#90A4AE' stroke='#607D8B' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='150' y='124' width='100' height='146' rx='14' fill='#BBDEFB' fill-opacity='0.35' stroke='#64B5F6' stroke-width='4'/><rect x='144' y='110' width='112' height='16' rx='4' fill='#90A4AE' stroke='#607D8B' stroke-width='2'/><text x='200' y='84' font-size='48' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "In the middle picture the ball is inside the jar."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Who is outside the fish bowl?",
+      "say": "Who is outside the fish bowl? The fish or the cat?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='205' font-size='50' text-anchor='middle' dominant-baseline='central'>🐟</text><circle cx='200' cy='200' r='68' fill='#81D4FA' fill-opacity='0.35' stroke='#4FC3F7' stroke-width='4'/><rect x='160' y='266' width='80' height='6' fill='#4FC3F7'/><text x='330' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+      "choices": [
+        "🐟",
+        "🐱"
+      ],
+      "answer": 1,
+      "explanation": "The cat is outside the bowl. The fish is inside, in the water."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "What is on top of the box?",
+      "say": "What is on top of the box? The ball or the teddy?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='150' y='180' width='100' height='90' fill='#D7A86E' stroke='#8D6E3F' stroke-width='3'/><rect x='192' y='180' width='16' height='90' fill='#C8955A'/><text x='200' y='152' font-size='52' text-anchor='middle' dominant-baseline='central'>🧸</text><text x='330' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>⚽</text></svg>",
+      "choices": [
+        "🧸",
+        "⚽"
+      ],
+      "answer": 0,
+      "explanation": "The teddy is on top of the box. The ball is beside it, on the ground."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "prep.position",
+      "prompt": "Tap the two animals inside the fence.",
+      "say": "Tap the two animals inside the fence. Sheep, pig, cow or chicken?",
+      "image": "<svg viewBox='0 0 480 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='480' height='300' fill='#EAF6FF'/><rect x='0' y='110' width='480' height='190' fill='#DCEDC8'/><ellipse cx='240' cy='200' rx='140' ry='70' fill='none' stroke='#8D6E3F' stroke-width='7'/><rect x='376' y='184' width='8' height='20' fill='#6D4C41'/><rect x='357.2' y='219' width='8' height='20' fill='#6D4C41'/><rect x='306' y='244.6' width='8' height='20' fill='#6D4C41'/><rect x='236' y='254' width='8' height='20' fill='#6D4C41'/><rect x='166' y='244.6' width='8' height='20' fill='#6D4C41'/><rect x='114.8' y='219' width='8' height='20' fill='#6D4C41'/><rect x='96' y='184' width='8' height='20' fill='#6D4C41'/><rect x='114.8' y='149' width='8' height='20' fill='#6D4C41'/><rect x='166' y='123.4' width='8' height='20' fill='#6D4C41'/><rect x='236' y='114' width='8' height='20' fill='#6D4C41'/><rect x='306' y='123.4' width='8' height='20' fill='#6D4C41'/><rect x='357.2' y='149' width='8' height='20' fill='#6D4C41'/><text x='195' y='200' font-size='48' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='285' y='200' font-size='48' text-anchor='middle' dominant-baseline='central'>🐮</text><text x='45' y='252' font-size='48' text-anchor='middle' dominant-baseline='central'>🐷</text><text x='435' y='252' font-size='48' text-anchor='middle' dominant-baseline='central'>🐔</text></svg>",
+      "choices": [
+        "🐑",
+        "🐷",
+        "🐮",
+        "🐔"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The sheep and the cow are inside the fence. The pig and the chicken are outside."
+    }
+  ]
+}

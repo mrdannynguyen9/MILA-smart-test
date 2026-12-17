@@ -1,0 +1,129 @@
+{
+  "id": "so015",
+  "programId": "daily-learning",
+  "order": 4015,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter u",
+  "blurb": "Today's sound: u, like in umbrella!",
+  "timeLimitMin": 5,
+  "sound": "u",
+  "lesson": [
+    {
+      "title": "u U",
+      "body": "**u** is the sound at the start of ☂️ **u**mbrella\n\nand in the middle of 🚌 b**u**s and ☀️ s**u**n.",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>u U</text></svg>",
+      "say": "This is the letter u. It makes the sound at the start of umbrella, and the sound in the middle of bus and sun."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.u",
+      "prompt": "Find the picture with the same sound in the middle as **bus**.",
+      "say": "Which one has the same middle sound as bus? Cat, dog, sun or pig?",
+      "choices": [
+        "🐱",
+        "🐶",
+        "☀️",
+        "🐷"
+      ],
+      "answer": 2,
+      "explanation": "Bus and sun both have u in the middle."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.u",
+      "prompt": "☂️ Which letter does umbrella start with?",
+      "say": "Look at the umbrella. Which letter does umbrella start with?",
+      "choices": [
+        "a",
+        "u",
+        "o",
+        "n"
+      ],
+      "answer": 1,
+      "explanation": "Umbrella starts with u."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.u",
+      "prompt": "☀️ Which letter is in the middle of sun?",
+      "say": "Sun. Which letter is in the middle of sun?",
+      "choices": [
+        "u",
+        "a",
+        "i",
+        "e"
+      ],
+      "answer": 0,
+      "explanation": "Sun is s, u, n. The u is in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🦆 Build the word. Tap the letters in order.",
+      "say": "Build the word duck. Tap the letters in order.",
+      "items": [
+        "d",
+        "u",
+        "ck"
+      ],
+      "explanation": "Duck is d, u, then c k at the end."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word nut. Tap the letters in order.",
+      "items": [
+        "n",
+        "u",
+        "t"
+      ],
+      "explanation": "Nut is n, u, t."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **sun**",
+      "say": "Read the word. Which picture matches it? Bus, duck, egg or sun?",
+      "choices": [
+        "🚌",
+        "🦆",
+        "🥚",
+        "☀️"
+      ],
+      "answer": 3,
+      "explanation": "The word says sun."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **duck**?",
+      "say": "Which one rhymes with duck? Dog, truck, egg or cat?",
+      "choices": [
+        "🐶",
+        "🚚",
+        "🥚",
+        "🐱"
+      ],
+      "answer": 1,
+      "explanation": "Duck and truck rhyme. They end the same way."
+    }
+  ]
+}

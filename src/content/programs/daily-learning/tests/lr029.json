@@ -1,0 +1,91 @@
+{
+  "id": "lr029",
+  "programId": "daily-learning",
+  "order": 5029,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "The Jet",
+  "blurb": "Oh no! The jet is stuck. Who can get it?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "ff",
+    "j"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "he",
+    "you"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Jet",
+      "kind": "Story",
+      "body": "Ben has a red jet. The jet gets up, up, up!\n\nThe jet is stuck on the big hut.\n\nBen jumps. He can not get it.\n\nDad jumps. He can not get it.\n\nFluff the cat runs up the hut and gets the jet.\n\nFluff! You got it!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='150' width='320' height='50' fill='#9BD27A'/><rect x='98' y='110' width='104' height='65' fill='#D9A066'/><polygon points='82.4,112.6 150,58 217.6,112.6' fill='#C2410C'/><rect x='134.4' y='133.4' width='31.2' height='41.6' fill='#7C4A1E'/><polygon points='146.4,48.4 138,34 152.4,48.4' fill='#E03131'/><polygon points='146.4,55.6 138,70 152.4,55.6' fill='#E03131'/><path d='M128.4 48.4 L166.8 48.4 Q175.2 52 166.8 55.6 L128.4 55.6 Z' fill='#E03131'/><polygon points='128.4,48.4 123.6,40 132,48.4' fill='#E03131'/><circle cx='164.4' cy='51.4' r='1.8' fill='#D0EBFF'/><path d='M155.6 61.6 Q146 52 149.6 43.6' fill='none' stroke='#ADB5BD' stroke-width='3' stroke-linecap='round'/><ellipse cx='165.2' cy='61.6' rx='12' ry='7.8' fill='#ADB5BD'/><rect x='156.8' y='65.2' width='3.6' height='4.8' fill='#ADB5BD'/><rect x='171.2' y='65.2' width='3.6' height='4.8' fill='#ADB5BD'/><polygon points='174.8,48.4 176,40 180.8,46' fill='#ADB5BD'/><polygon points='183.2,46 188,40 189.2,48.4' fill='#ADB5BD'/><circle cx='182' cy='52' r='7.8' fill='#ADB5BD'/><circle cx='179' cy='50.8' r='1.2' fill='#333'/><circle cx='185' cy='50.8' r='1.2' fill='#333'/><circle cx='182' cy='54.4' r='1.1' fill='#E86A8B'/><line x1='55' y1='156' x2='54' y2='178' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='65' y1='156' x2='66' y2='178' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='51' y1='134' x2='40' y2='118' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='69' y1='134' x2='80' y2='118' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='50' y='128' width='20' height='30' rx='5' fill='#4DABF7'/><circle cx='60' cy='114' r='12' fill='#F1C27D'/><path d='M48 112 Q60 94 72 112 Q60 104 48 112 Z' fill='#5B3A29'/><circle cx='56' cy='115' r='1.6' fill='#333'/><circle cx='64' cy='115' r='1.6' fill='#333'/><path d='M56.5 120 Q60 124.2 63.5 120' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><line x1='253.5' y1='149.4' x2='252.2' y2='178' stroke='#495057' stroke-width='7.8' stroke-linecap='round'/><line x1='266.5' y1='149.4' x2='267.8' y2='178' stroke='#495057' stroke-width='7.8' stroke-linecap='round'/><line x1='248.3' y1='120.8' x2='234' y2='100' stroke='#F1C27D' stroke-width='6.5' stroke-linecap='round'/><line x1='271.7' y1='120.8' x2='286' y2='100' stroke='#F1C27D' stroke-width='6.5' stroke-linecap='round'/><rect x='247' y='113' width='26' height='39' rx='6.5' fill='#40C057'/><circle cx='260' cy='94.8' r='15.6' fill='#F1C27D'/><path d='M244.4 92.2 Q260 68.8 275.6 92.2 Q260 81.8 244.4 92.2 Z' fill='#343A40'/><circle cx='254.8' cy='96.1' r='2.1' fill='#333'/><circle cx='265.2' cy='96.1' r='2.1' fill='#333'/><path d='M255.4 102.6 Q260 108.1 264.6 102.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What is Ben's toy?",
+      "say": "What is Ben's toy? A ball, a kite, a jet or a car?",
+      "choices": [
+        "⚽",
+        "🪁",
+        "✈️",
+        "🚗"
+      ],
+      "answer": 2,
+      "explanation": "Ben has a red jet."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who gets the jet?",
+      "say": "Who gets the jet? A dog, a frog, a hen or a cat?",
+      "choices": [
+        "🐶",
+        "🐸",
+        "🐔",
+        "🐱"
+      ],
+      "answer": 3,
+      "explanation": "Fluff the cat gets the jet."
+    }
+  ]
+}

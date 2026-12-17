@@ -1,0 +1,101 @@
+{
+  "id": "mf011",
+  "programId": "daily-learning",
+  "order": 6011,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP02"
+  ],
+  "title": "Where is it? Above and below",
+  "blurb": "Up high or down low?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Above and below",
+      "body": "Above means higher up. Below means lower down.",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='200' y='70' font-size='52' text-anchor='middle' dominant-baseline='central'>🐦</text><text x='200' y='236' font-size='56' text-anchor='middle' dominant-baseline='central'>🐱</text></svg>",
+      "say": "Above means higher up. Below means lower down. The bird is above the table. The cat is below the table."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "What is above the table?",
+      "say": "Look at the picture. What is above the table? The dog, the balloon or the teddy?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='200' y='70' font-size='52' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='200' y='236' font-size='56' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='345' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+      "choices": [
+        "🐶",
+        "🎈",
+        "🧸"
+      ],
+      "answer": 1,
+      "explanation": "The balloon is above the table. It is higher up."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "What is below the table?",
+      "say": "Look at the picture. What is below the table? The teddy, the balloon or the dog?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='200' y='70' font-size='52' text-anchor='middle' dominant-baseline='central'>🎈</text><text x='200' y='236' font-size='56' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='345' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+      "choices": [
+        "🧸",
+        "🎈",
+        "🐶"
+      ],
+      "answer": 2,
+      "explanation": "The dog is below the table. It is lower down, under the table."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "Which picture shows the bird below the table?",
+      "say": "Which picture shows the bird below the table? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='200' y='236' font-size='56' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='200' y='70' font-size='52' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+        "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><rect x='120' y='150' width='160' height='14' rx='3' fill='#A1887F' stroke='#6D4C41' stroke-width='3'/><rect x='132' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><rect x='258' y='164' width='10' height='106' fill='#8D6E63' stroke='#6D4C41' stroke-width='2'/><text x='345' y='238' font-size='56' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "In the first picture the bird is below the table, under it."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "What is below the car?",
+      "say": "Look at the shelves. What is below the car? The teddy or the books?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#FFF8E7'/><rect x='120' y='30' width='160' height='250' fill='#D7B98E' stroke='#8D6E3F' stroke-width='4'/><rect x='120' y='110' width='160' height='10' fill='#A1887F' stroke='#8D6E3F' stroke-width='2'/><rect x='120' y='190' width='160' height='10' fill='#A1887F' stroke='#8D6E3F' stroke-width='2'/><rect x='120' y='270' width='160' height='10' fill='#A1887F' stroke='#8D6E3F' stroke-width='2'/><text x='200' y='80' font-size='52' text-anchor='middle' dominant-baseline='central'>🧸</text><text x='200' y='160' font-size='52' text-anchor='middle' dominant-baseline='central'>🚗</text><text x='200' y='240' font-size='52' text-anchor='middle' dominant-baseline='central'>📚</text></svg>",
+      "choices": [
+        "🧸",
+        "📚"
+      ],
+      "answer": 1,
+      "explanation": "The books are below the car, on the bottom shelf."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.position",
+      "prompt": "What is above the cloud?",
+      "say": "Look up in the sky. What is above the cloud? The house or the sun?",
+      "image": "<svg viewBox='0 0 400 300' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='400' height='300' fill='#EAF6FF'/><rect x='0' y='270' width='400' height='30' fill='#C5E1A5'/><text x='200' y='52' font-size='60' text-anchor='middle' dominant-baseline='central'>☀️</text><text x='200' y='145' font-size='64' text-anchor='middle' dominant-baseline='central'>☁️</text><text x='200' y='232' font-size='70' text-anchor='middle' dominant-baseline='central'>🏠</text></svg>",
+      "choices": [
+        "🏠",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "The sun is above the cloud, high in the sky."
+    }
+  ]
+}

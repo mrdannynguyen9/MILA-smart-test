@@ -1,0 +1,132 @@
+{
+  "id": "mf007",
+  "programId": "daily-learning",
+  "order": 6007,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFSP01"
+  ],
+  "title": "Shapes: triangle and rectangle",
+  "blurb": "Meet the triangle and the rectangle.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Triangle and rectangle",
+      "body": "A triangle has 3 sides. A rectangle has 4 sides: 2 long and 2 short.",
+      "image": "<svg viewBox='0 0 300 140' xmlns='http://www.w3.org/2000/svg'><polygon points='75,30.4 130,125.6 20,125.6' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='151' y='38' width='128' height='64' fill='#8E24AA' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "say": "This is a triangle. It has three sides and three corners. This is a rectangle. It has four sides: two long sides and two short sides."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a triangle?",
+      "say": "Which one is a triangle? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The triangle has three sides and three corners."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a rectangle?",
+      "say": "Which one is a rectangle? It has two long sides and two short sides. Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='25' width='70' height='70' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,26.8 103,101.2 17,101.2' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 3,
+      "explanation": "The rectangle has two long sides and two short sides."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one is a triangle too?",
+      "say": "This triangle is upside down! Which one is a triangle too? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='38' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><rect x='7.2' y='33.6' width='105.6' height='52.8' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><polygon points='60,101.2 103,26.8 17,26.8' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "A triangle is still a triangle when it is turned around. It still has three sides."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "prep.shapes",
+      "prompt": "Tap the two triangles.",
+      "say": "Tap the two triangles.",
+      "choices": [
+        "🔺",
+        "🟦",
+        "🔻",
+        "⚪"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The two red ones are triangles, one pointing up and one pointing down."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "How many sides does a triangle have?",
+      "say": "How many sides does a triangle have? Three, four or five?",
+      "image": "<svg viewBox='0 0 200 170' xmlns='http://www.w3.org/2000/svg'><polygon points='100,27 175,157 25,157' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "A triangle has three sides."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.shapes",
+      "prompt": "Which one has a rectangle shape?",
+      "say": "Which one has a rectangle shape? A ball, a door or a slice of pizza?",
+      "choices": [
+        "⚽",
+        "🚪",
+        "🍕"
+      ],
+      "answer": 1,
+      "explanation": "A door is a rectangle: two long sides and two short sides."
+    }
+  ]
+}

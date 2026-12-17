@@ -1,0 +1,136 @@
+{
+  "id": "so004",
+  "programId": "daily-learning",
+  "order": 4004,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "sound": "p",
+  "title": "Letter p",
+  "blurb": "New sound: p, like pig, penguin and pizza!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Letter p",
+      "body": "Small **p** and big **P**.",
+      "image": "<svg viewBox='0 0 260 140' xmlns='http://www.w3.org/2000/svg'><rect x='4' y='4' width='252' height='132' rx='18' fill='#FFF7E0' stroke='#F2B84B' stroke-width='4'/><text x='82' y='98' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#2E6FD8'>p</text><text x='180' y='98' font-family='Andika, Chalkboard SE, Comic Sans MS, sans-serif' font-size='100' text-anchor='middle' fill='#D84A2E'>P</text></svg>",
+      "say": "This is the letter P. Here is a small P, and here is a big P."
+    },
+    {
+      "title": "p words",
+      "body": "🐷 **p**ig   🐧 **p**enguin   🍕 **p**izza",
+      "say": "The letter P makes the sound at the start of pig, penguin and pizza. Say them with me: pig, penguin, pizza."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.p",
+      "prompt": "Which one starts like **pig**?",
+      "say": "Which one starts like pig? Cat, pizza, sun or duck?",
+      "choices": [
+        "🐱",
+        "🍕",
+        "☀️",
+        "🦆"
+      ],
+      "answer": 1,
+      "explanation": "Pizza starts like pig. They both start with p."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.p",
+      "prompt": "Which one starts like **penguin**?",
+      "say": "Which one starts like penguin? Moon, dog, bee or panda?",
+      "choices": [
+        "🌙",
+        "🐶",
+        "🐝",
+        "🐼"
+      ],
+      "answer": 3,
+      "explanation": "Panda starts like penguin. They both start with p."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.p",
+      "prompt": "Tap the **two** pictures that start like **pizza**.",
+      "say": "Tap the two pictures that start like pizza. Penguin, fish, popcorn or cow?",
+      "choices": [
+        "🐧",
+        "🐟",
+        "🍿",
+        "🐮"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Penguin and popcorn start like pizza. They all start with p."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "sound.p",
+      "prompt": "🐷 Which letter does **pig** start with?",
+      "say": "Here is a pig. Which letter does pig start with?",
+      "choices": [
+        "t",
+        "a",
+        "p",
+        "s"
+      ],
+      "answer": 2,
+      "explanation": "Pig starts with p."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Build the word you hear.",
+      "say": "Build the word pat. Pat the dog gently. Tap the letters in order to make pat.",
+      "items": [
+        "p",
+        "a",
+        "t"
+      ],
+      "explanation": "P, A, T makes pat."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🔊 Listen, then put the letters in order.",
+      "say": "Build the word tap. Water comes out of the tap. Put the letters in order to make tap.",
+      "items": [
+        "t",
+        "a",
+        "p"
+      ],
+      "explanation": "T, A, P makes tap."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **car**?",
+      "say": "Which one rhymes with car? Dog, bee or star?",
+      "choices": [
+        "🐶",
+        "🐝",
+        "⭐"
+      ],
+      "answer": 2,
+      "explanation": "Star rhymes with car. They sound the same at the end."
+    }
+  ]
+}

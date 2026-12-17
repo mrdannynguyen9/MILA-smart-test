@@ -10,6 +10,8 @@ import type { Attempt, Child, Settings } from './types'
 import { DoTest } from './pages/DoTest'
 import { Review } from './pages/Review'
 import { LessonView, PracticeTopic } from './pages/Practice'
+import { PrepTry } from './pages/learning/Prep'
+import { useParams } from 'react-router-dom'
 
 /**
  * Parent tryout: runs the REAL test screens (same components, same content) with a pretend child,
@@ -18,7 +20,7 @@ import { LessonView, PracticeTopic } from './pages/Practice'
  */
 
 interface Tryout {
-  /** Start a tryout at a path such as "/do/naplan-y3/day01" or "/learn/practice/money". */
+  /** Start a tryout at a path such as "/do/naplan-y3/day01" or "/learn/practice/money". "prep:" in front = as a Prep child. */
   start: (path: string) => void
 }
 const TryoutCtx = createContext<Tryout>({ start: () => {} })
@@ -36,8 +38,10 @@ export function TryoutHost({ children }: { children: ReactNode }) {
   )
 }
 
-function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
+function TryoutShell({ path: rawPath, onExit }: { path: string; onExit: () => void }) {
   const real = useAppData()
+  const prep = rawPath.startsWith('prep:')
+  const path = prep ? rawPath.slice(5) : rawPath
   const [attempts, setAttempts] = useState<Attempt[]>([])
   // Must stay the same function between renders, like the real app's (the test screen saves on unmount).
   const saveAttempt = useCallback(async (a: Attempt) => setAttempts((as) => [...as.filter((x) => x.id !== a.id), a]), [])
@@ -50,7 +54,8 @@ function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
       avatar: '🧪',
       activePrograms: content.programs.map((p) => p.id),
       prefs: defaultPrefs(),
-      dob: real.child?.dob,
+      // A Prep tryout child is in Prep this year (born in January five years ago).
+      dob: prep ? `${new Date().getFullYear() - 5}-01-15` : real.child?.dob,
     }
     // Every test is allowed (as if retakes were on), so any test can be tried in any order.
     const settings: Settings = {
@@ -75,7 +80,7 @@ function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
       saveAttempt,
       deleteAttempt,
     }
-  }, [real, attempts, saveAttempt, deleteAttempt, noop])
+  }, [real, attempts, saveAttempt, deleteAttempt, noop, prep])
 
   return (
     <AppDataContext.Provider value={value}>
@@ -88,6 +93,7 @@ function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
           <Route path="/do/:programId/:testId" element={<DoTest />} />
           <Route path="/review/:attemptId" element={<Review />} />
           <Route path="/learn/:programId/:topicId" element={<LessonView />} />
+          <Route path="/prep/:id" element={<PrepTryRoute />} />
           <Route path="/practice/:programId/:topicId" element={<PracticeTopic />} />
           <Route path="/daily-learning" element={<LearningToday />} />
           <Route path="/dl/:activity" element={<DoLearning />} />
@@ -103,4 +109,9 @@ function TryoutShell({ path, onExit }: { path: string; onExit: () => void }) {
 function ExitNow({ onExit }: { onExit: () => void }) {
   useEffect(onExit, [onExit])
   return null
+}
+
+function PrepTryRoute() {
+  const { id = '' } = useParams()
+  return <PrepTry id={id} />
 }

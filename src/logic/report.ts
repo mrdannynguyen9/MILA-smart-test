@@ -148,7 +148,21 @@ function learningSection(recs: Attempt[]) {
     out.push(`### ${d}`, '')
     for (const a of recs.filter((x) => dayKey(x.finishedAt!) === d)) {
       const r = a.learning!
-      if (r.activity === 'reading') out.push(`- Reading: "${r.book?.title}", ${r.minutes} min${r.book?.pages ? `, ${r.book.pages} pages` : ''}. Child wrote: "${r.book?.note ?? ''}"`)
+      const PREP: Record<string, string> = { sound: 'Sound of the Day', reader: 'Little Reader', words: 'Magic Words', mathsfun: 'Maths Fun', letters: 'Letter Writing', numbers: 'Number Practice (Prep)' }
+      if (r.taps || r.activity === 'letters') {
+        const t = content.getTest(a.programId, a.testId)
+        const right = r.taps?.filter((x) => x.correct).length ?? 0
+        const bits = [
+          t?.title ?? (r.review ? 'review day' : ''),
+          r.word ? `new Magic Word "${r.word}"` : '',
+          r.letter && r.activity === 'letters' ? `wrote "${r.letter}" on paper` : '',
+          r.taps?.length ? `${right}/${r.taps.length} right first time` : '',
+          r.activity === 'numbers' ? `level ${r.level}` : '',
+          r.readAlone ? `story read: ${r.readAlone === 'self' ? 'alone' : r.readAlone === 'help' ? 'with help' : 'listened only'}` : '',
+        ].filter(Boolean)
+        out.push(`- ${PREP[r.activity] ?? r.activity}: ${bits.join('; ')}`)
+        for (const x of r.taps?.filter((y) => !y.correct) ?? []) out.push(`  - ✗ ${x.text} → tapped "${x.given}", correct "${x.answer}" (${x.skill})`)
+      } else if (r.activity === 'reading') out.push(`- Reading: "${r.book?.title}", ${r.minutes} min${r.book?.pages ? `, ${r.book.pages} pages` : ''}. Child wrote: "${r.book?.note ?? ''}"`)
       else if (r.activity === 'problem') {
         const t = content.getTest(a.programId, a.testId)
         out.push(`- Problem of the Day "${t?.title}": ${a.score}/${a.maxScore} right first time; hints used on ${r.hints?.length ?? 0}`)

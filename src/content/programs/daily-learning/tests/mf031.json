@@ -1,0 +1,108 @@
+{
+  "id": "mf031",
+  "programId": "daily-learning",
+  "order": 6031,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN06"
+  ],
+  "title": "Fair Shares",
+  "blurb": "Share so everyone gets the same.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sharing fairly",
+      "body": "**Fair** means everyone gets the same. 6 cookies, 2 friends: 3 each. That’s fair!",
+      "image": "<svg viewBox='0 0 300 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='60' y='122' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='100' y='122' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='80' y='92' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='220' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><ellipse cx='220' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='200' y='122' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='240' y='122' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='220' y='92' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "say": "Sharing fairly means everyone gets the same. Here are six cookies shared between two friends. Each friend gets three. That’s fair!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which one is fair?",
+      "say": "Two friends share strawberries. Which one is fair, where both friends get the same?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='60' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='100' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='80' y='42' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='220' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text></svg>",
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='97' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='237' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text></svg>",
+        "<svg viewBox='0 0 300 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='97' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='63' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='97' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Two each is fair: both plates have the same."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Is this fair?",
+      "say": "Look at the two plates of biscuits. Is this a fair share? Yes or no?",
+      "image": "<svg viewBox='0 0 300 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='80' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='95' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='97' y='95' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='63' y='125' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='97' y='125' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='220' y='28' font-size='38' text-anchor='middle' dominant-baseline='central'>👧</text><ellipse cx='220' cy='110' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='110' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='237' y='110' font-size='30' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "One plate has 4 and the other has 2, so it is not fair."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many does each bunny get?",
+      "say": "Share four carrots fairly between two bunnies. How many carrots does each bunny get? One, two, three or four?",
+      "image": "<svg viewBox='0 0 300 192' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(36,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text></g><text x='80' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='80' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='220' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='220' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Four carrots shared by two bunnies: 2 each."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many each?",
+      "say": "Share six cupcakes fairly between three children. How many cupcakes does each child get? Two, three, one or six?",
+      "image": "<svg viewBox='0 0 440 192' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(54,0)'><text x='36' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='88' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='140' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='192' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='244' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text><text x='296' y='36' font-size='40' text-anchor='middle' dominant-baseline='central'>🧁</text></g><text x='80' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='80' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='220' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='220' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><text x='360' y='100' font-size='40' text-anchor='middle' dominant-baseline='central'>🧒</text><ellipse cx='360' cy='157' rx='55' ry='22' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "1",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "Six cupcakes shared by three children: 2 each."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which one is fair?",
+      "say": "Three friends share six apples. Which one is fair, where everyone gets the same?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 440 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='60' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='100' y='72' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='80' y='42' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='237' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='360' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='360' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='360' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+        "<svg viewBox='0 0 440 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='97' y='45' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='63' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='97' y='75' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='220' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='360' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='360' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='360' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+        "<svg viewBox='0 0 440 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><ellipse cx='80' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='80' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='63' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='97' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='220' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='220' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='203' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='237' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><ellipse cx='360' cy='60' rx='58' ry='46.4' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='3'/><ellipse cx='360' cy='60' rx='45.2' ry='34.8' fill='none' stroke='#DDE2EA' stroke-width='2'/><text x='343' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='377' y='60' font-size='30' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Two each is fair: every plate has the same."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "lr013",
+  "programId": "daily-learning",
+  "order": 5013,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Kit the Cat",
+  "blurb": "Kit the cat gets in everything!",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "o",
+    "c",
+    "k",
+    "ck"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "my"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Kit the Cat",
+      "kind": "Story",
+      "body": "Kit is a cat.\n\nKit sits in my cap.\n\nKit naps in my cot.\n\nKit kicks my sock.\n\nKit sits in my pot! Kit! Not in the pot!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='50' y='150' width='80' height='14' fill='#91A7FF'/><rect x='50' y='146' width='20' height='8' rx='3' fill='#fff'/><rect x='46' y='136' width='5' height='44' fill='#A0703C'/><rect x='129' y='144' width='5' height='36' fill='#A0703C'/><rect x='46' y='162' width='88' height='5' fill='#A0703C'/><path d='M163.6 148 L176.4 148 L176.4 170.4 L187.6 170.4 Q192.4 180 184.4 180 L166.8 180 Q163.6 180 163.6 175.2 Z' fill='#4DABF7'/><rect x='163.6' y='148' width='12.8' height='4.8' fill='#fff'/><path d='M226.2 141.2 L283.8 141.2 L276.6 182 L233.4 182 Z' fill='#C8763C'/><rect x='221.4' y='134' width='67.2' height='9.6' rx='3.6' fill='#A85D2A'/><path d='M225.8 128.8 Q213 116 217.8 104.8' fill='none' stroke='#F4A340' stroke-width='4' stroke-linecap='round'/><ellipse cx='238.6' cy='128.8' rx='16' ry='10.4' fill='#F4A340'/><rect x='227.4' y='133.6' width='4.8' height='6.4' fill='#F4A340'/><rect x='246.6' y='133.6' width='4.8' height='6.4' fill='#F4A340'/><polygon points='251.4,111.2 253,100 259.4,108' fill='#F4A340'/><polygon points='262.6,108 269,100 270.6,111.2' fill='#F4A340'/><circle cx='261' cy='116' r='10.4' fill='#F4A340'/><circle cx='257' cy='114.4' r='1.6' fill='#333'/><circle cx='265' cy='114.4' r='1.6' fill='#333'/><circle cx='261' cy='119.2' r='1.4' fill='#E86A8B'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who is Kit?",
+      "say": "Who is Kit? Is Kit a dog, a pig, a cat or an ant?",
+      "choices": [
+        "🐶",
+        "🐷",
+        "🐱",
+        "🐜"
+      ],
+      "answer": 2,
+      "explanation": "Kit is a cat."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Kit kick?",
+      "say": "What does Kit kick? A sock, a ball, a cap or a hat?",
+      "choices": [
+        "🧦",
+        "⚽",
+        "🧢",
+        "🎩"
+      ],
+      "answer": 0,
+      "explanation": "Kit kicks my sock."
+    }
+  ]
+}

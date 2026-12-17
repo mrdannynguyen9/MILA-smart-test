@@ -1,0 +1,109 @@
+{
+  "id": "mf023",
+  "programId": "daily-learning",
+  "order": 6023,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM02"
+  ],
+  "title": "Yesterday, Today, Tomorrow",
+  "blurb": "Which day was it? Which day will it be?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Yesterday, today, tomorrow",
+      "body": "**Today** is now. **Yesterday** was the day before today. **Tomorrow** is the day after today.",
+      "image": "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#E8F1FF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFF3C4' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🛝</text><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#E6F7E6' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🦁</text><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+      "say": "Today is the day we are in right now. Yesterday was the day before today. Tomorrow is the day after today. Yesterday, Zoe went to the beach. Today, she is playing at the park. Tomorrow, she will go to the zoo!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What will Leo do tomorrow?",
+      "say": "Yesterday, Leo baked a cake. Today, he is reading a book. Tomorrow, he will ride his bike. What will Leo do tomorrow? Cake, book or bike?",
+      "image": "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#E8F1FF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🎂</text><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFF3C4' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>📚</text><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#E6F7E6' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>❓</text><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+      "choices": [
+        "🎂",
+        "📚",
+        "🚲"
+      ],
+      "answer": 2,
+      "explanation": "Tomorrow is the day after today: Leo will ride his bike."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What did Ava do yesterday?",
+      "say": "Yesterday, Ava went swimming. Today, she is painting. Tomorrow, she will play soccer. What did Ava do yesterday? Swimming, painting or soccer?",
+      "image": "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#E8F1FF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>❓</text><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFF3C4' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🎨</text><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#E6F7E6' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>⚽</text><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+      "choices": [
+        "🏊",
+        "🎨",
+        "⚽"
+      ],
+      "answer": 0,
+      "explanation": "Yesterday is the day before today: Ava went swimming."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "What is Max doing today?",
+      "say": "Yesterday, Max played with his bucket in the sandpit. Tomorrow, he will fly a kite. Today, he is playing the drum. What is Max doing today? Bucket, drum or kite?",
+      "image": "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#E8F1FF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🪣</text><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFF3C4' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>❓</text><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#E6F7E6' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='75' font-size='52' text-anchor='middle' dominant-baseline='central'>🪁</text><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+      "choices": [
+        "🪣",
+        "🥁",
+        "🪁"
+      ],
+      "answer": 1,
+      "explanation": "Today is the day we are in now: Max is playing the drum."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "When is the party?",
+      "say": "Mia’s party is on the day after today. When is the party? Yesterday, today or tomorrow?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🎉</text><text x='175' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🎈</text></svg>",
+      "choices": [
+        "yesterday",
+        "today",
+        "tomorrow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='85,46 91.5,63.1 109.7,64 95.5,75.4 100.3,93 85,83 69.7,93 74.5,75.4 60.3,64 78.5,63.1' fill='#E07B2E'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><polygon points='245,46 251.5,63.1 269.7,64 255.5,75.4 260.3,93 245,83 229.7,93 234.5,75.4 220.3,64 238.5,63.1' fill='#E07B2E'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='405,46 411.5,63.1 429.7,64 415.5,75.4 420.3,93 405,83 389.7,93 394.5,75.4 380.3,64 398.5,63.1' fill='#E07B2E'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The day after today is tomorrow."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.time",
+      "prompt": "When did we go to the farm?",
+      "say": "We went to the farm on the day before today. When did we go to the farm? Yesterday, today or tomorrow?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='65' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🐄</text><text x='175' y='65' font-size='80' text-anchor='middle' dominant-baseline='central'>🐑</text></svg>",
+      "choices": [
+        "yesterday",
+        "today",
+        "tomorrow"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='85,46 91.5,63.1 109.7,64 95.5,75.4 100.3,93 85,83 69.7,93 74.5,75.4 60.3,64 78.5,63.1' fill='#E07B2E'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><polygon points='245,46 251.5,63.1 269.7,64 255.5,75.4 260.3,93 245,83 229.7,93 234.5,75.4 220.3,64 238.5,63.1' fill='#E07B2E'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>",
+        "<svg viewBox='0 0 480 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='85' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>yesterday</text><path d='M 158 65 L 170 65 M 165 59 L 171 65 L 165 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='175' y='10' width='140' height='110' rx='14' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><polygon points='245,18 247.9,26 256.4,26.3 249.8,31.5 252.1,39.7 245,35 237.9,39.7 240.2,31.5 233.6,26.3 242.1,26' fill='#FFC21A'/><text x='245' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>today</text><path d='M 318 65 L 330 65 M 325 59 L 331 65 L 325 71' stroke='#9AA3B2' stroke-width='3' fill='none' stroke-linecap='round'/><rect x='335' y='10' width='140' height='110' rx='14' fill='#FFE9B8' stroke='#E07B2E' stroke-width='5'/><polygon points='405,46 411.5,63.1 429.7,64 415.5,75.4 420.3,93 405,83 389.7,93 394.5,75.4 380.3,64 398.5,63.1' fill='#E07B2E'/><text x='405' y='145' font-size='20' text-anchor='middle' fill='#333' font-weight='bold'>tomorrow</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The day before today is yesterday."
+    }
+  ]
+}

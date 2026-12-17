@@ -1,0 +1,97 @@
+{
+  "id": "mf004",
+  "programId": "daily-learning",
+  "order": 6004,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Patterns: listen and clap",
+  "blurb": "Patterns you can hear!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Sound patterns",
+      "body": "Clap, stomp, clap, stomp!",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='505' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🦶</text></svg>",
+      "say": "Patterns can be sounds too! Clap, stomp, clap, stomp, clap, stomp. Stand up and try it with me!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Clap, stomp, clap, stomp, clap. What comes next? A clap or a stomp?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>👏</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "👏",
+        "🦶"
+      ],
+      "answer": 1,
+      "explanation": "A stomp comes next. Clap, stomp, clap, stomp, clap, stomp!"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Moo, baa, moo, baa, moo. What comes next? Cow, duck or sheep?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐮</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐮</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐑</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐮</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🐮",
+        "🦆",
+        "🐑"
+      ],
+      "answer": 2,
+      "explanation": "Baa comes next, so it is the sheep. Moo, baa, moo, baa, moo, baa!"
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Woof, woof, meow. Woof, woof, meow. Woof, woof… What comes next? Dog, cat or pig?",
+      "image": "<svg viewBox='0 0 668 110' xmlns='http://www.w3.org/2000/svg'><text x='46' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='118' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='190' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='262' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='334' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='406' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='478' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='550' y='55' font-size='48' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='586' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='622' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🐶",
+        "🐱",
+        "🐷"
+      ],
+      "answer": 1,
+      "explanation": "Meow comes next, so it is the cat. Woof, woof, meow!"
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "The drum goes boom. The bell goes ding. Boom, ding, boom, ding, boom. What comes next? Bell, drum or trumpet?",
+      "image": "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🥁</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🔔</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🥁</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🔔</text><text x='415' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🥁</text><rect x='469' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='505' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🔔",
+        "🥁",
+        "🎺"
+      ],
+      "answer": 0,
+      "explanation": "Ding comes next, so it is the bell. Boom, ding, boom, ding, boom, ding!"
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Ribbit, ribbit, quack. Ribbit, ribbit, quack. Ribbit… What comes next? Duck or frog?",
+      "image": "<svg viewBox='0 0 628 110' xmlns='http://www.w3.org/2000/svg'><text x='48' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='124' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='200' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='276' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='352' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='428' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='504' y='55' font-size='50' text-anchor='middle' dominant-baseline='central'>🐸</text><rect x='544' y='19' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3' stroke-dasharray='8 6'/><text x='580' y='55' font-size='44' font-family='sans-serif' font-weight='bold' fill='#78909C' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🦆",
+        "🐸"
+      ],
+      "answer": 1,
+      "explanation": "Ribbit comes next, so it is the frog. The pattern is ribbit, ribbit, quack."
+    }
+  ]
+}

@@ -43,3 +43,38 @@ export function speak(parts: string[], rate = 0.85) {
 }
 
 export const stopSpeaking = () => canSpeak() && window.speechSynthesis.cancel()
+
+/**
+ * Prep: speak phrases one after another and report which one is being read (to light it up),
+ * then call onDone. Returns a function that stops it.
+ */
+export function speakEach(parts: string[], onIndex?: (i: number) => void, onDone?: () => void, rate = 0.8) {
+  if (!canSpeak() || !parts.length) {
+    onDone?.()
+    return () => {}
+  }
+  const s = window.speechSynthesis
+  s.cancel()
+  let stopped = false
+  const say = (i: number) => {
+    if (stopped) return
+    if (i >= parts.length) {
+      onIndex?.(-1)
+      onDone?.()
+      return
+    }
+    onIndex?.(i)
+    const u = new SpeechSynthesisUtterance(sayFractions(parts[i]))
+    if (voice) u.voice = voice
+    u.lang = voice?.lang ?? 'en-AU'
+    u.rate = rate
+    u.onend = () => say(i + 1)
+    u.onerror = () => say(i + 1)
+    s.speak(u)
+  }
+  say(0)
+  return () => {
+    stopped = true
+    s.cancel()
+  }
+}

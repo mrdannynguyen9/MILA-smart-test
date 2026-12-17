@@ -3,7 +3,7 @@ import { content, sectionOf } from '../../content'
 import { isRealMode } from '../../logic/layout'
 import { useTryout } from '../../tryout'
 import type { Test } from '../../types'
-import { ACTIVITIES } from '../../logic/learning'
+import { ACTIVITIES, PREP_ACTIVITIES } from '../../logic/learning'
 
 /** Samples, built from the programs themselves so new programs and topics appear automatically. */
 function samplesFor(programId: string) {
@@ -13,6 +13,14 @@ function samplesFor(programId: string) {
   if (p.routine) {
     out.push({ label: '🌱 The whole day', path: '/daily-learning', note: 'Today’s tasks in order, as the children see them' })
     for (const a of ACTIVITIES.filter((x) => x.ready)) out.push({ label: `${a.icon} ${a.name}`, path: `/dl/${a.id}`, note: `${a.minutes} · ${a.blurb}` })
+    // Prep: the same engine with the Prep tasks, tried as a child in Prep.
+    out.push({ label: '🌱 Prep: the whole day', path: 'prep:/daily-learning', note: 'A Prep child’s first day, read aloud, tap answers' })
+    const first = (section: string) => tests.filter((t) => t.section === section).sort((x, y) => x.order - y.order)[0]
+    for (const a of PREP_ACTIVITIES) {
+      const t = a.id === 'sound' ? first('sound') : a.id === 'reader' ? first('reader') : a.id === 'mathsfun' ? first('mathsfun') : undefined
+      if (['sound', 'reader', 'mathsfun'].includes(a.id) && !t) continue
+      out.push({ label: `Prep · ${a.icon} ${a.name}`, path: `prep:/prep/${t ? t.id : a.id}`, note: `${a.minutes} · ${t ? t.title : a.blurb}` })
+    }
     return out
   }
   for (const s of p.sections) {

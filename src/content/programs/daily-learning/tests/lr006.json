@@ -1,0 +1,74 @@
+{
+  "id": "lr006",
+  "programId": "daily-learning",
+  "order": 5006,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Pip Nips Dad",
+  "blurb": "Dad will not get up. Who can get him up?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d"
+  ],
+  "needsWords": [
+    "the",
+    "and"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Pip Nips Dad",
+      "kind": "Story",
+      "body": "Dad naps.\n\nSam taps Dad. Tap, tap! Dad naps and naps.\n\nMim taps Dad. Tap, tap! Dad naps and naps.\n\nPip the ant nips Dad. Nip!\n\nDad spins!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><rect x='0' y='150' width='320' height='50' fill='#9BD27A'/><rect x='131' y='146.8' width='52' height='18.2' rx='7.8' fill='#40C057'/><line x1='183' y1='155.9' x2='219.4' y2='155.9' stroke='#495057' stroke-width='10.4' stroke-linecap='round'/><circle cx='115.4' cy='152' r='14.3' fill='#F1C27D'/><path d='M101.1 149.4 Q105 131.2 123.2 139' fill='none' stroke='#343A40' stroke-width='7.8' stroke-linecap='round'/><path d='M110.2 150.7 q2.6 2.6 5.2 0' fill='none' stroke='#333' stroke-width='1.3'/><text x='131' y='131.2' font-family='sans-serif' font-size='18.2' fill='#5C7CFA' font-weight='bold'>z z</text><line x1='45' y1='153' x2='44' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='55' y1='153' x2='56' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='41' y1='131' x2='34' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='59' y1='131' x2='66' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='40' y='125' width='20' height='30' rx='5' fill='#FFD43B'/><circle cx='50' cy='111' r='12' fill='#F1C27D'/><path d='M38 109 Q50 91 62 109 Q50 101 38 109 Z' fill='#7C4A1E'/><circle cx='46' cy='112' r='1.6' fill='#333'/><circle cx='54' cy='112' r='1.6' fill='#333'/><path d='M46.5 117 Q50 121.2 53.5 117' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M256 111 Q253 125 261 127 L279 127 Q287 125 284 111 A14 14 0 0 0 256 111 Z' fill='#343A40'/><line x1='265' y1='153' x2='264' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='275' y1='153' x2='276' y2='175' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='261' y1='131' x2='254' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='279' y1='131' x2='286' y2='149' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='260' y='125' width='20' height='30' rx='5' fill='#20C997'/><circle cx='270' cy='111' r='12' fill='#F1C27D'/><path d='M258 109 Q270 91 282 109 Q270 101 258 109 Z' fill='#343A40'/><circle cx='266' cy='112' r='1.6' fill='#333'/><circle cx='274' cy='112' r='1.6' fill='#333'/><path d='M266.5 117 Q270 121.2 273.5 117' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><line x1='211.4' y1='140.8' x2='206.9' y2='148' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><line x1='215' y1='140.8' x2='215' y2='148' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><line x1='218.6' y1='140.8' x2='223.1' y2='148' stroke='#333' stroke-width='1.4' stroke-linecap='round'/><ellipse cx='205.1' cy='138.1' rx='6.3' ry='5.4' fill='#5B3A29'/><ellipse cx='215' cy='138.1' rx='4.5' ry='4' fill='#5B3A29'/><circle cx='224' cy='135.4' r='5' fill='#5B3A29'/><path d='M225.8 131.8 Q228.5 124.6 232.1 125.5' fill='none' stroke='#333' stroke-width='1.3'/><circle cx='225.8' cy='134.5' r='1.3' fill='#fff'/><text x='225' y='110' font-family='sans-serif' font-size='16' font-weight='bold' fill='#E03131' text-anchor='middle'>nip!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who naps?",
+      "say": "Who naps? Is it a baby, a cat, a dog or Dad?",
+      "choices": [
+        "👶",
+        "🐱",
+        "🐶",
+        "👨‍👦"
+      ],
+      "answer": 3,
+      "explanation": "Dad naps and naps."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who nips Dad?",
+      "say": "Who nips Dad? A bee, an ant, a crab or a dog?",
+      "choices": [
+        "🐝",
+        "🐜",
+        "🦀",
+        "🐶"
+      ],
+      "answer": 1,
+      "explanation": "Pip the ant nips Dad."
+    }
+  ]
+}

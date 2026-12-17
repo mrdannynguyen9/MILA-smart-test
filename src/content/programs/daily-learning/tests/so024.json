@@ -1,0 +1,132 @@
+{
+  "id": "so024",
+  "programId": "daily-learning",
+  "order": 4024,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "Letter j",
+  "blurb": "Today's sound: j, like in juice!",
+  "timeLimitMin": 5,
+  "sound": "j",
+  "lesson": [
+    {
+      "title": "j J",
+      "body": "**j** is the sound at the start of\n\n🧃 **j**uice   👖 **j**eans   🫙 **j**ar",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>j J</text></svg>",
+      "say": "This is the letter j. It makes the sound at the start of juice, jeans and jar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.j",
+      "prompt": "Which one starts like **juice**?",
+      "say": "Which one starts like juice? Goat, jeans, fish or bee?",
+      "choices": [
+        "🐐",
+        "👖",
+        "🐟",
+        "🐝"
+      ],
+      "answer": 1,
+      "explanation": "Juice and jeans both start with j."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.j",
+      "prompt": "🫙 Which letter does jar start with?",
+      "say": "Look at the jar. Which letter does jar start with?",
+      "choices": [
+        "g",
+        "i",
+        "d",
+        "j"
+      ],
+      "answer": 3,
+      "explanation": "Jar starts with j. It has a hook at the bottom and a dot on top."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.j",
+      "prompt": "Tap the **two** that start like **jeans**.",
+      "say": "Tap the two that start like jeans. Juice, dog, jar or cat?",
+      "choices": [
+        "🧃",
+        "🐶",
+        "🫙",
+        "🐱"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Juice and jar start with j, like jeans."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word jam. Tap the letters in order.",
+      "items": [
+        "j",
+        "a",
+        "m"
+      ],
+      "explanation": "Jam is j, a, m."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word jet, a very fast plane. Tap the letters in order.",
+      "items": [
+        "j",
+        "e",
+        "t"
+      ],
+      "explanation": "Jet is j, e, t."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **jump**.",
+      "say": "Find the word jump. Tap it.",
+      "choices": [
+        "bump",
+        "jump",
+        "just",
+        "dump"
+      ],
+      "answer": 1,
+      "explanation": "Jump is j, u, m, p."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **jog**?",
+      "say": "Which one rhymes with jog? Cat, dog, sun or bed?",
+      "choices": [
+        "🐱",
+        "🐶",
+        "☀️",
+        "🛏️"
+      ],
+      "answer": 1,
+      "explanation": "Jog and dog rhyme. They end the same way."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "mf039",
+  "programId": "daily-learning",
+  "order": 6039,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Measure It!",
+  "blurb": "Longer, taller, heavier, holds more.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Compare",
+      "body": "**Longer** and **shorter**. **Taller**. **Heavier** and **lighter**. **Holds more**.",
+      "image": "<svg viewBox='0 0 280 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(0,0)'><rect x='15' y='18.0' width='220' height='24' rx='12' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='225' cy='26.0' r='3' fill='#fff'/><circle cx='225' cy='26.0' r='1.5' fill='#000'/><path d='M 235 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></g><g transform='translate(0,60)'><rect x='15' y='18.0' width='130' height='24' rx='12' fill='#F28C28' stroke='#333' stroke-width='2'/><circle cx='135' cy='26.0' r='3' fill='#fff'/><circle cx='135' cy='26.0' r='1.5' fill='#000'/><path d='M 145 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></g></svg>",
+      "say": "We can compare things. Which is longer, and which is shorter? Which is taller? Which is heavier? Which holds more? Line things up at the start to compare them fairly."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which snake is the longest?",
+      "say": "Which snake is the longest? The green snake, the orange snake, or the purple snake?",
+      "image": "<svg viewBox='0 0 280 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(0,5)'><rect x='15' y='18.0' width='150' height='24' rx='12' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='155' cy='26.0' r='3' fill='#fff'/><circle cx='155' cy='26.0' r='1.5' fill='#000'/><path d='M 165 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></g><g transform='translate(0,65)'><rect x='15' y='18.0' width='230' height='24' rx='12' fill='#F28C28' stroke='#333' stroke-width='2'/><circle cx='235' cy='26.0' r='3' fill='#fff'/><circle cx='235' cy='26.0' r='1.5' fill='#000'/><path d='M 245 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></g><g transform='translate(0,125)'><rect x='15' y='18.0' width='190' height='24' rx='12' fill='#9B6BD6' stroke='#333' stroke-width='2'/><circle cx='195' cy='26.0' r='3' fill='#fff'/><circle cx='195' cy='26.0' r='1.5' fill='#000'/><path d='M 205 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></g></svg>",
+      "choices": [
+        "green",
+        "orange",
+        "purple"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 280 60' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='18.0' width='150' height='24' rx='12' fill='#3FB067' stroke='#333' stroke-width='2'/><circle cx='155' cy='26.0' r='3' fill='#fff'/><circle cx='155' cy='26.0' r='1.5' fill='#000'/><path d='M 165 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></svg>",
+        "<svg viewBox='0 0 280 60' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='18.0' width='230' height='24' rx='12' fill='#F28C28' stroke='#333' stroke-width='2'/><circle cx='235' cy='26.0' r='3' fill='#fff'/><circle cx='235' cy='26.0' r='1.5' fill='#000'/><path d='M 245 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></svg>",
+        "<svg viewBox='0 0 280 60' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='15' y='18.0' width='190' height='24' rx='12' fill='#9B6BD6' stroke='#333' stroke-width='2'/><circle cx='195' cy='26.0' r='3' fill='#fff'/><circle cx='195' cy='26.0' r='1.5' fill='#000'/><path d='M 205 32.0 l 10 0 m -4 -4 l 4 4 l -4 4' stroke='#D9433B' stroke-width='2' fill='none'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The orange snake goes the furthest: it is the longest."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is heavier?",
+      "say": "Look at the seesaw. Which is heavier, the brick or the teddy?",
+      "image": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='175' width='300' height='15' fill='#E8DCC8'/><polygon points='150,122 125,175 175,175' fill='#8A8F9C'/><line x1='30' y1='150' x2='270' y2='90' stroke='#B07A44' stroke-width='10' stroke-linecap='round'/><text x='55' y='113.8' font-size='50' text-anchor='middle' dominant-baseline='central'>🧱</text><text x='245' y='66.2' font-size='50' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+      "choices": [
+        "🧸",
+        "🧱"
+      ],
+      "answer": 1,
+      "explanation": "The heavier thing makes its side go down: the brick."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which holds more water?",
+      "say": "Which one holds the most water? A spoon, a bucket, or a cup?",
+      "choices": [
+        "🥄",
+        "🪣",
+        "☕"
+      ],
+      "answer": 1,
+      "explanation": "A bucket holds much more water than a cup or a spoon."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which tower is the tallest?",
+      "say": "Which block tower is the tallest? The red tower, the blue tower, or the green tower?",
+      "choices": [
+        "red",
+        "blue",
+        "green"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 100 210' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='200' width='100' height='10' fill='#C9CED8'/><rect x='30.0' y='170' width='40' height='30' fill='#E94B4B' stroke='#333' stroke-width='2'/><rect x='30.0' y='140' width='40' height='30' fill='#E94B4B' stroke='#333' stroke-width='2'/><rect x='30.0' y='110' width='40' height='30' fill='#E94B4B' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 100 210' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='200' width='100' height='10' fill='#C9CED8'/><rect x='30.0' y='170' width='40' height='30' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='30.0' y='140' width='40' height='30' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='30.0' y='110' width='40' height='30' fill='#3D7BE0' stroke='#333' stroke-width='2'/><rect x='30.0' y='80' width='40' height='30' fill='#3D7BE0' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 100 210' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='200' width='100' height='10' fill='#C9CED8'/><rect x='30.0' y='170' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='30.0' y='140' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='30.0' y='110' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='30.0' y='80' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='30.0' y='50' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='30.0' y='20' width='40' height='30' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The green tower has the most blocks and is the tallest."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which pencil is shorter?",
+      "say": "Which pencil is shorter? The yellow pencil, or the blue pencil?",
+      "image": "<svg viewBox='0 0 260 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(0,5)'><rect x='10' y='16.0' width='90' height='18' fill='#F4C430' stroke='#333' stroke-width='2'/><polygon points='100,16.0 130,25.0 100,34.0' fill='#F2D3A0' stroke='#333' stroke-width='2'/><polygon points='121,22.0 130,25.0 121,28.0' fill='#333'/><rect x='10' y='16.0' width='10' height='18' fill='#F4A6B8' stroke='#333' stroke-width='2'/></g><g transform='translate(0,55)'><rect x='10' y='16.0' width='190' height='18' fill='#3D7BE0' stroke='#333' stroke-width='2'/><polygon points='200,16.0 230,25.0 200,34.0' fill='#F2D3A0' stroke='#333' stroke-width='2'/><polygon points='221,22.0 230,25.0 221,28.0' fill='#333'/><rect x='10' y='16.0' width='10' height='18' fill='#F4A6B8' stroke='#333' stroke-width='2'/></g></svg>",
+      "choices": [
+        "yellow",
+        "blue"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 260 50' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='16.0' width='90' height='18' fill='#F4C430' stroke='#333' stroke-width='2'/><polygon points='100,16.0 130,25.0 100,34.0' fill='#F2D3A0' stroke='#333' stroke-width='2'/><polygon points='121,22.0 130,25.0 121,28.0' fill='#333'/><rect x='10' y='16.0' width='10' height='18' fill='#F4A6B8' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 260 50' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='16.0' width='190' height='18' fill='#3D7BE0' stroke='#333' stroke-width='2'/><polygon points='200,16.0 230,25.0 200,34.0' fill='#F2D3A0' stroke='#333' stroke-width='2'/><polygon points='221,22.0 230,25.0 221,28.0' fill='#333'/><rect x='10' y='16.0' width='10' height='18' fill='#F4A6B8' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The yellow pencil does not reach as far: it is shorter."
+    }
+  ]
+}

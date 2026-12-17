@@ -1,0 +1,103 @@
+{
+  "id": "mf036",
+  "programId": "daily-learning",
+  "order": 6036,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Pattern Party",
+  "blurb": "What comes next?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Patterns repeat",
+      "body": "A **pattern** repeats again and again. Clap, stamp, clap, stamp...",
+      "image": "<svg viewBox='0 0 440 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='45' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>👏</text><text x='115' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='185' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>👏</text><text x='255' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🦶</text><text x='325' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>👏</text><text x='395' y='45' font-size='46' text-anchor='middle' dominant-baseline='central'>🦶</text></svg>",
+      "say": "A pattern is something that repeats, again and again. Clap, stamp, clap, stamp, clap, stamp. Can you hear the pattern? Let’s find what comes next!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Apple, banana, apple, banana, apple. What comes next? Apple, banana or grapes?",
+      "image": "<svg viewBox='0 0 404 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='42' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='106' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='170' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='234' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='298' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🍎</text><rect x='335' y='18' width='54' height='54' rx='10' fill='#FFF6D6' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='362' y='57' font-size='34' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text></svg>",
+      "choices": [
+        "🍎",
+        "🍌",
+        "🍇"
+      ],
+      "answer": 1,
+      "explanation": "Apple, banana repeats, so banana comes next."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Look at the colours: red, blue, blue, red, blue, blue, red. What comes next? Red, blue or yellow?",
+      "image": "<svg viewBox='0 0 532 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='42' cy='45' r='22' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='106' cy='45' r='22' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='170' cy='45' r='22' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='234' cy='45' r='22' fill='#E94B4B' stroke='#333' stroke-width='2'/><circle cx='298' cy='45' r='22' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='362' cy='45' r='22' fill='#3D7BE0' stroke='#333' stroke-width='2'/><circle cx='426' cy='45' r='22' fill='#E94B4B' stroke='#333' stroke-width='2'/><rect x='463' y='18' width='54' height='54' rx='10' fill='#FFF6D6' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='490' y='57' font-size='32' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text></svg>",
+      "choices": [
+        "🔴",
+        "🔵",
+        "🟡"
+      ],
+      "answer": 1,
+      "explanation": "Red, blue, blue repeats, so blue comes next."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What comes next?",
+      "say": "Dog, cat, mouse, dog, cat. What comes next? Cat, dog or mouse?",
+      "image": "<svg viewBox='0 0 404 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='42' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='106' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='170' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐭</text><text x='234' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='298' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='335' y='18' width='54' height='54' rx='10' fill='#FFF6D6' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='362' y='57' font-size='34' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text></svg>",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐭"
+      ],
+      "answer": 2,
+      "explanation": "Dog, cat, mouse repeats, so mouse comes next."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "What is missing?",
+      "say": "Star, moon, star, something is missing, star, moon. What goes in the gap? Sun, star or moon?",
+      "image": "<svg viewBox='0 0 420 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='45' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='111' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🌙</text><text x='177' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='309' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='375' y='45' font-size='44' text-anchor='middle' dominant-baseline='central'>🌙</text><rect x='216' y='18' width='54' height='54' rx='10' fill='#FFF6D6' stroke='#E07B2E' stroke-width='3' stroke-dasharray='6 4'/><text x='243' y='57' font-size='32' text-anchor='middle' fill='#E07B2E' font-weight='bold'>?</text></svg>",
+      "choices": [
+        "☀️",
+        "⭐",
+        "🌙"
+      ],
+      "answer": 2,
+      "explanation": "Star, moon repeats, so the moon is missing."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which one is a pattern?",
+      "say": "Which row is a pattern that repeats? The green row, the orange row, or the purple row?",
+      "choices": [
+        "green",
+        "orange",
+        "purple"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 340 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='42' cy='45' r='22' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='84' y='23' width='44' height='44' fill='#3FB067' stroke='#333' stroke-width='2'/><rect x='148' y='23' width='44' height='44' fill='#3FB067' stroke='#333' stroke-width='2'/><polygon points='234,19.6 256,57.7 212,57.7' fill='#3FB067' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='298' cy='45' r='22' fill='#3FB067' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 340 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='42,19.6 64,57.7 20,57.7' fill='#F28C28' stroke='#333' stroke-width='2' stroke-linejoin='round'/><circle cx='106' cy='45' r='22' fill='#F28C28' stroke='#333' stroke-width='2'/><polygon points='170,19.6 192,57.7 148,57.7' fill='#F28C28' stroke='#333' stroke-width='2' stroke-linejoin='round'/><polygon points='234,19.6 256,57.7 212,57.7' fill='#F28C28' stroke='#333' stroke-width='2' stroke-linejoin='round'/><rect x='276' y='23' width='44' height='44' fill='#F28C28' stroke='#333' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 340 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='23' width='44' height='44' fill='#9B6BD6' stroke='#333' stroke-width='2'/><polygon points='106,19.6 128,57.7 84,57.7' fill='#9B6BD6' stroke='#333' stroke-width='2' stroke-linejoin='round'/><rect x='148' y='23' width='44' height='44' fill='#9B6BD6' stroke='#333' stroke-width='2'/><polygon points='234,19.6 256,57.7 212,57.7' fill='#9B6BD6' stroke='#333' stroke-width='2' stroke-linejoin='round'/><rect x='276' y='23' width='44' height='44' fill='#9B6BD6' stroke='#333' stroke-width='2'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The purple row goes square, triangle, square, triangle: that is a pattern."
+    }
+  ]
+}

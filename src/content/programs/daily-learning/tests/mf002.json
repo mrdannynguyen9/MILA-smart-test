@@ -1,0 +1,115 @@
+{
+  "id": "mf002",
+  "programId": "daily-learning",
+  "order": 6002,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01"
+  ],
+  "title": "Patterns: copy it",
+  "blurb": "Find the pattern that is just the same.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Copy a pattern",
+      "body": "Same things, same order.",
+      "image": "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "say": "To copy a pattern, make it again with the same things in the same order. Frog, fish, frog, fish. Let's find the copies!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which one is the same as this pattern?",
+      "say": "Look at the pattern at the top. Which one below is exactly the same? Look carefully at the colours.",
+      "image": "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,27.7 90,88.3 20,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='145,27.7 180,88.3 110,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='235,27.7 270,88.3 200,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='325,27.7 360,88.3 290,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,27.7 90,88.3 20,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='145,27.7 180,88.3 110,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='235,27.7 270,88.3 200,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='325,27.7 360,88.3 290,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,27.7 90,88.3 20,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='145,27.7 180,88.3 110,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='235,27.7 270,88.3 200,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='325,27.7 360,88.3 290,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><polygon points='55,27.7 90,88.3 20,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='145,27.7 180,88.3 110,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='235,27.7 270,88.3 200,88.3' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='325,27.7 360,88.3 290,88.3' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last one is the same: red, yellow, red, yellow, in the same order."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which one is the same as this pattern?",
+      "say": "Frog, fish, frog, fish. Which one below is exactly the same?",
+      "image": "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text></svg>",
+        "<svg viewBox='0 0 380 110' xmlns='http://www.w3.org/2000/svg'><text x='55' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='145' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='235' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text><text x='325' y='55' font-size='58' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The first one is the same: frog, fish, frog, fish."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which row is a pattern?",
+      "say": "Which row is a pattern? Look for the part that goes again and again. Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='505' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='505' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 560 110' xmlns='http://www.w3.org/2000/svg'><circle cx='55' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='145' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='235' cy='55' r='32' fill='#FDD835' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='325' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='415' cy='55' r='32' fill='#E53935' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='505' cy='55' r='32' fill='#43A047' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The middle row is a pattern: yellow, green, yellow, green, again and again."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.patterns",
+      "prompt": "Which one is the same as this pattern?",
+      "say": "Circle, square, triangle, circle, square, triangle. Which one below is exactly the same?",
+      "image": "<svg viewBox='0 0 470 110' xmlns='http://www.w3.org/2000/svg'><circle cx='47.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='92.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='197.5,27.7 232.5,88.3 162.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='272.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='317.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='422.5,27.7 457.5,88.3 387.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 470 110' xmlns='http://www.w3.org/2000/svg'><circle cx='47.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='122.5,27.7 157.5,88.3 87.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='167.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='272.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='347.5,27.7 382.5,88.3 312.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='392.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 470 110' xmlns='http://www.w3.org/2000/svg'><circle cx='47.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='92.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='197.5,27.7 232.5,88.3 162.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='272.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='317.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='422.5,27.7 457.5,88.3 387.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>",
+        "<svg viewBox='0 0 470 110' xmlns='http://www.w3.org/2000/svg'><rect x='17.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='122.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='197.5,27.7 232.5,88.3 162.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><rect x='242.5' y='25' width='60' height='60' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><circle cx='347.5' cy='55' r='32' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/><polygon points='422.5,27.7 457.5,88.3 387.5,88.3' fill='#1E88E5' stroke='#37474F' stroke-width='3' stroke-linejoin='round'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The middle one is the same: circle, square, triangle, then again."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "prep.patterns",
+      "prompt": "Oops! Tap the one that is wrong.",
+      "say": "Strawberry, lemon, strawberry, lemon… Oops! One is wrong. Tap the one that breaks the pattern.",
+      "sentence": "🍓 🍋 🍓 🍋 🍋 🍋 🍓 🍋",
+      "answer": [
+        4
+      ],
+      "explanation": "After strawberry, lemon comes strawberry again. The fifth one should be a strawberry."
+    }
+  ]
+}
