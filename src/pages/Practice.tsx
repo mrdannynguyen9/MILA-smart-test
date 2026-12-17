@@ -31,6 +31,17 @@ function skillPct(attempts: Attempt[], skills: string[], types?: string[]) {
   return total >= 3 ? Math.round((100 * right) / total) : undefined
 }
 
+/** How many topics are marked "Good to practise" (weak on the related skills in other tests). */
+export function topicsToPractise(programs: Program[], attempts: Attempt[]) {
+  let n = 0
+  for (const p of programs)
+    for (const s of p.sections) {
+      const pct = s.relatedSkills ? skillPct(attempts, s.relatedSkills, s.relatedTypes) : undefined
+      if (pct !== undefined && pct < 70) n++
+    }
+  return n
+}
+
 const best = (attempts: Attempt[], programId: string, testId: string) =>
   attempts
     .filter((a) => a.programId === programId && a.testId === testId && a.status === 'done')
@@ -44,7 +55,7 @@ export function PracticeHome() {
     <div className="page practice">
       <header className="top-bar">
         <span className="hello">🧩 Practice</span>
-        <Link to="/" className="small-link">◀ Today</Link>
+        <Link to="/" className="small-link">◀ Home</Link>
       </header>
       <p className="muted">Pick something to get better at. Learn it first, then practise as many times as you like.</p>
       {programs.length === 0 && <p className="muted center">No practice topics turned on yet. Ask Mum or Dad!</p>}

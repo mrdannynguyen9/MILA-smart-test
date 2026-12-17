@@ -7,6 +7,7 @@ import { testKey } from '../logic/util'
 import { countdown, fmtLongDay, startsOn, yearName } from '../logic/plan'
 import { doneToday, learningStreak, tasksToday } from '../logic/learning'
 import { LearningToday } from './learning/LearningToday'
+import { practicePrograms, topicsToPractise } from './Practice'
 
 function greeting() {
   const h = new Date().getHours()
@@ -20,8 +21,8 @@ function areas(child: ReturnType<typeof useReadyData>['child']) {
 }
 
 /**
- * Home: two tiles, 📝 Daily Test and 🌱 Daily Learning. With only one of them turned on,
- * it opens that one directly.
+ * Home: 📝 Daily Test, 🌱 Daily Learning and 🧩 Learn & practise (topics to work on what the tests show is
+ * tricky). With only one of Daily Test / Daily Learning turned on, it opens that one directly (with practice as a card).
  */
 export function Today() {
   const { child, children, attempts, settings, deviceRole } = useReadyData()
@@ -39,6 +40,8 @@ export function Today() {
   const tasks = tasksToday(child, attempts, settings)
   const learnDone = tasks.filter((t) => doneToday(attempts, t.id)).length
   const lStreak = learningStreak(attempts, Date.now(), child)
+  const practice = practicePrograms(child.activePrograms, child)
+  const toPractise = topicsToPractise(practice, attempts)
 
   return (
     <div className="page today home">
@@ -77,6 +80,15 @@ export function Today() {
             </span>
           </Link>
         )}
+        {practice.length > 0 && (
+          <Link to="/practice" className="home-tile practise">
+            <span className="home-icon">🧩</span>
+            <strong>Learn & practise</strong>
+            <span className="home-status">
+              {toPractise > 0 ? `⭐ ${toPractise} topic${toPractise > 1 ? 's' : ''} to practise` : 'Work on tricky topics'}
+            </span>
+          </Link>
+        )}
       </div>
     </div>
   )
@@ -91,8 +103,8 @@ export function TestToday({ showHome }: { showHome?: boolean }) {
   // Daily programs get today's task; on-demand ones (practice exams) are an optional card underneath.
   const daily = programs.filter((p) => !p.onDemand)
   const optional = programs.filter((p) => p.onDemand && !p.topics)
-  // Practice topics sit in Daily Learning; without the Daily Learning routine they stay here.
-  const hasPractice = !learning.some((p) => p.routine) && learning.some((p) => p.topics)
+  // Practice topics have their own home tile; when this page is the home screen they are a card here.
+  const hasPractice = !showHome && learning.some((p) => p.topics)
 
   // Bonus practice and retakes the parent allowed — shown under today's task.
   const extras: { test: Test; label: string }[] = []

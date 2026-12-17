@@ -95,7 +95,7 @@ export function LearningToday({ showHome }: { showHome?: boolean }) {
         ))}
       </ol>
 
-      {practiceOn && (
+      {practiceOn && !showHome && (
         <Link to="/practice" className="ondemand-card practice-card">
           <div>
             <strong>🧩 Learn & practise</strong>
