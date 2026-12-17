@@ -31,8 +31,9 @@ export function VoicePicker() {
       </div>
       {natural.length === 0 && (
         <p className="muted">
-          No natural voice on this device yet. <strong>On the iPad:</strong> Settings → Accessibility → Spoken Content →
-          Voices → English → pick <em>Karen</em> or <em>Lee</em> (Australia) and download the <em>Enhanced</em> or{' '}
+          No natural voice on this device yet. <strong>On the iPad:</strong> open Settings and search for{' '}
+          <em>Voices</em> (it is under Accessibility → <em>Read &amp; Speak</em> on newer iPads, <em>Spoken Content</em> on
+          older ones) → English → pick <em>Karen</em> or <em>Lee</em> (Australia) and download the <em>Enhanced</em> or{' '}
           <em>Premium</em> version, then come back and press ▶ Test. On a computer, Microsoft Edge has natural voices
           (e.g. “Natasha Online (Natural)”).
         </p>

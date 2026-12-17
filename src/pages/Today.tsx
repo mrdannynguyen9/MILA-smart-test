@@ -100,8 +100,8 @@ export function TestToday({ showHome }: { showHome?: boolean }) {
   const days = streak(attempts)
   // Programs whose start date hasn't come yet stay hidden from the child; Daily Learning programs live on their own page.
   const { test: programs, learning } = areas(child)
-  // Daily programs get today's task; on-demand ones (practice exams) are an optional card underneath.
-  const daily = programs.filter((p) => !p.onDemand)
+  // Daily programs get today's task (Full Tests first, the real-test practice); on-demand ones are a card underneath.
+  const daily = programs.filter((p) => !p.onDemand).sort((a, b) => Number(!!b.realMode) - Number(!!a.realMode))
   const optional = programs.filter((p) => p.onDemand && !p.topics)
   // Practice topics have their own home tile; when this page is the home screen they are a card here.
   const hasPractice = !showHome && learning.some((p) => p.topics)
