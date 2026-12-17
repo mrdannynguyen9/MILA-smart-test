@@ -15,6 +15,9 @@ export function TestsList() {
   const [filter, setFilter] = useState<'all' | 'done' | 'todo'>('all')
   // A test counts as finished once any attempt at it is finished (retakes and practice included).
   const finished = (pid: string, tid: string) => attempts.some((x) => x.programId === pid && x.testId === tid && isFinished(x))
+  // When it was last finished (retakes included), to list finished tests latest first.
+  const lastDone = (pid: string, tid: string) =>
+    Math.max(0, ...attempts.filter((x) => x.programId === pid && x.testId === tid && isFinished(x)).map((x) => x.finishedAt ?? 0))
   const programs = child.activePrograms.filter((pid) => content.programById[pid] && !content.programById[pid].routine)
   const all = programs.flatMap((pid) => content.testsByProgram[pid].map((t) => ({ pid, t })))
   const doneCount = all.filter(({ pid, t }) => finished(pid, t.id)).length
@@ -28,6 +31,7 @@ export function TestsList() {
       {programs.map((pid) => {
         const p = content.programById[pid]
         const tests = content.testsByProgram[pid].filter((t) => filter === 'all' || (filter === 'done') === finished(pid, t.id))
+        if (filter === 'done') tests.sort((x, y) => lastDone(pid, y.id) - lastDone(pid, x.id))
         const done = content.testsByProgram[pid].filter((t) => finished(pid, t.id)).length
         return (
           <details key={pid} className="panel tests-group" open>
