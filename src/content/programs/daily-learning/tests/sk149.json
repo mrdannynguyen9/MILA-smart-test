@@ -1,0 +1,388 @@
+{
+  "id": "sk149",
+  "programId": "daily-learning",
+  "order": 149,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01"
+  ],
+  "title": "Guess the Object",
+  "blurb": "Today you'll use clues about faces, edges and vertices to work out mystery objects.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Faces, edges and vertices",
+      "body": "Objects have **faces** (flat surfaces), **edges** (where two faces meet) and **vertices** (corners, where edges meet).\n\nA **cube** has **6** faces, **12** edges and **8** vertices.\n\nSome objects also have **curved** surfaces, so they can roll.",
+      "image": "<svg viewBox='0 0 300 270' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(20,20) scale(1.6)'><polygon points='20,50 100,50 100,130 20,130' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 100,50 138,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='100,50 100,130 138,102 138,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='102' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='138' y2='102' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='20' y2='130' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><circle cx='52' cy='100' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><line x1='52' y1='100' x2='20' y2='60' stroke='#E8504A' stroke-width='2'/><text x='30' y='50' font-size='18' text-anchor='middle' fill='#E8504A' font-weight='bold'>vertex</text><line x1='52' y1='228' x2='180' y2='228' stroke='#F0A030' stroke-width='6'/><text x='116' y='256' font-size='18' text-anchor='middle' fill='#C07800' font-weight='bold'>edge</text><text x='148' y='152' font-size='20' text-anchor='middle' fill='#1F5FD0' font-weight='bold'>face</text></svg>"
+    },
+    {
+      "title": "Use the clues",
+      "body": "Read each clue and cross out the objects that do not fit.\n\n\"I have **5 faces**. **4** of them are **triangles**. My base is a **square**.\"\n\nA triangular prism has 5 faces too, but only 2 triangles. So it is a **square pyramid**.",
+      "image": "<svg viewBox='0 0 360 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(15.0,29.2) scale(0.698)'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='90' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>triangular prism</text><g transform='translate(195.0,22.2) scale(0.811)'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='270' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>square pyramid</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.objects",
+        "prompt": "I have **2 flat faces** that are circles and **1 curved surface**. What am I?",
+        "choices": [
+          "a cone",
+          "a sphere",
+          "a cube",
+          "a cylinder"
+        ],
+        "answer": 3,
+        "explanation": "A **cylinder** has a circle at each end and a curved surface around the side."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **6** faces and they are **all squares**.\"",
+      "choices": [
+        "a cube",
+        "a rectangular prism",
+        "a square pyramid",
+        "a cylinder"
+      ],
+      "answer": 0,
+      "explanation": "All 6 faces of a **cube** are squares. A rectangular prism has some faces that are not squares."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **one** curved surface and **no** edges. I can roll in **any** direction.\"",
+      "choices": [
+        "a cylinder",
+        "a cone",
+        "a sphere",
+        "a cube"
+      ],
+      "answer": 2,
+      "explanation": "A **sphere** (like a ball) is curved all over, with no edges."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **one** flat face that is a **circle**, and I come to a **point** at the top.\"",
+      "choices": [
+        "a cylinder",
+        "a cone",
+        "a sphere",
+        "a square pyramid"
+      ],
+      "answer": 1,
+      "explanation": "A **cone** has one circle face, a curved surface and a point."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at the cube. How many **vertices** (corners) does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "image": "<svg viewBox='0 0 158 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,50 100,50 100,130 20,130' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 100,50 138,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='100,50 100,130 138,102 138,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='102' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='138' y2='102' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='20' y2='130' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+      "explanation": "A cube has 4 corners at the top and 4 at the bottom: **8** vertices."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Which object has **2 triangle faces** and **3 rectangle faces**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "choiceImages": [
+        "<svg viewBox='0 0 185 155' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 198 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,50 140,50 140,110 20,110' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 140,50 178,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='140,50 140,110 178,82 178,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='82' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='82' x2='178' y2='82' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='82' x2='20' y2='110' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 160 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 25 35 L 25 145 A 55 18 0 0 0 135 145 L 135 35 Z' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 25 145 A 55 18 0 0 1 135 145' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='80' cy='35' rx='55' ry='18' fill='#C4D4FA' stroke='#1F2937' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 215 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>"
+      ],
+      "explanation": "A **triangular prism** has a triangle at each end and 3 rectangles joining them."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at the square pyramid. How many **faces** does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "image": "<svg viewBox='0 0 185 155' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+      "explanation": "It has 1 square at the bottom and 4 triangles: **5** faces."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I can **roll**, and I can also **stack** on top of another one like me.\"",
+      "choices": [
+        "a cylinder",
+        "a sphere",
+        "a cube",
+        "a square pyramid"
+      ],
+      "answer": 0,
+      "explanation": "A **cylinder** rolls on its curved side and stacks on its flat circle faces."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "How many **flat faces** does a **cylinder** have?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 160 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 25 35 L 25 145 A 55 18 0 0 0 135 145 L 135 35 Z' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 25 145 A 55 18 0 0 1 135 145' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='80' cy='35' rx='55' ry='18' fill='#C4D4FA' stroke='#1F2937' stroke-width='2'/></svg>",
+      "explanation": "A cylinder has a flat circle at each end: **2** flat faces."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **6** faces. **2** are squares and **4** are rectangles that are not squares.\"",
+      "choices": [
+        "a cube",
+        "a rectangular prism",
+        "a square pyramid",
+        "a triangular prism"
+      ],
+      "answer": 1,
+      "explanation": "A long box with square ends is a **rectangular prism**. A cube has all squares."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at the triangular prism. How many **vertices** does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 215 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+      "explanation": "There are 3 corners on each triangle end. 3 + 3 = **6** vertices."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **5** vertices. One of them is at the top, above my **square** base.\"",
+      "choices": [
+        "a cube",
+        "a triangular prism",
+        "a square pyramid",
+        "a cone"
+      ],
+      "answer": 2,
+      "explanation": "A **square pyramid** has 4 corners on its square base and 1 at the top: 5 vertices."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.objects",
+      "prompt": "Choose **all** the objects that have **no vertices** (no corners).",
+      "choices": [
+        "sphere",
+        "cylinder",
+        "cube",
+        "triangular prism",
+        "square pyramid"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "image": "<svg viewBox='0 0 900 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(15.0,10.0) scale(0.938)'><circle cx='80' cy='80' r='62' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 18 80 A 62 18 0 0 0 142 80' fill='none' stroke='#1F2937' stroke-width='1.5'/><path d='M 18 80 A 62 18 0 0 1 142 80' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='58' cy='55' rx='14' ry='9' fill='white' opacity='0.6'/></g><text x='90' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>sphere</text><g transform='translate(201.4,10.0) scale(0.857)'><path d='M 25 35 L 25 145 A 55 18 0 0 0 135 145 L 135 35 Z' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 25 145 A 55 18 0 0 1 135 145' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='80' cy='35' rx='55' ry='18' fill='#C4D4FA' stroke='#1F2937' stroke-width='2'/></g><text x='270' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cylinder</text><g transform='translate(375.0,13.8) scale(0.949)'><polygon points='20,50 100,50 100,130 20,130' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 100,50 138,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='100,50 100,130 138,102 138,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='102' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='138' y2='102' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='20' y2='130' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='450' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cube</text><g transform='translate(555.0,29.2) scale(0.698)'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='630' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tri. prism</text><g transform='translate(735.0,22.2) scale(0.811)'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='810' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>sq. pyramid</text></svg>",
+      "explanation": "A **sphere** and a **cylinder** have no corners. The cube, prism and pyramid all have vertices."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Look at the triangular pyramid. How many **edges** does it have?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 175 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='95.0,15.0 20.0,140.0 150.0,145.0' fill='#DCE6FD' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><polygon points='95.0,15.0 150.0,145.0 115.0,100.0' fill='#9DB6F0' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><line x1='20.0' y1='140.0' x2='115.0' y2='100.0' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+      "explanation": "3 edges around the bottom and 3 going up to the top: **6** edges."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "How many **faces** does a **triangular prism** have altogether?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "2 triangle faces and 3 rectangle faces. 2 + 3 = **5** faces."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "A camping tent has a **triangle** at the front and the back, and **rectangles** on the sides and floor. Which object is it most like?",
+      "choices": [
+        "a square pyramid",
+        "a cube",
+        "a cone",
+        "a triangular prism"
+      ],
+      "answer": 3,
+      "explanation": "Two triangle ends joined by rectangles make a **triangular prism**."
+    },
+    {
+      "id": "q16",
+      "type": "order",
+      "skill": "y3.objects",
+      "prompt": "Put these objects in order from the **fewest vertices** (corners) to the **most vertices**.",
+      "items": [
+        "triangular pyramid",
+        "square pyramid",
+        "triangular prism",
+        "rectangular prism"
+      ],
+      "image": "<svg viewBox='0 0 720 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(15.0,29.2) scale(0.698)'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='90' y='190' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>triangular prism</text><g transform='translate(195.0,22.2) scale(0.811)'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='270' y='190' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>square pyramid</text><g transform='translate(375.0,14.3) scale(0.857)'><polygon points='95.0,15.0 20.0,140.0 150.0,145.0' fill='#DCE6FD' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><polygon points='95.0,15.0 150.0,145.0 115.0,100.0' fill='#9DB6F0' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><line x1='20.0' y1='140.0' x2='115.0' y2='100.0' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='450' y='190' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>triangular pyramid</text><g transform='translate(555.0,35.8) scale(0.758)'><polygon points='20,50 140,50 140,110 20,110' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 140,50 178,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='140,50 140,110 178,82 178,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='82' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='82' x2='178' y2='82' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='82' x2='20' y2='110' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='630' y='190' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>rectangular prism</text></svg>",
+      "explanation": "Triangular pyramid 4, square pyramid 5, triangular prism 6, rectangular prism 8."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **9** edges and **6** vertices.\"",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "choiceImages": [
+        "<svg viewBox='0 0 158 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,50 100,50 100,130 20,130' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 100,50 138,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='100,50 100,130 138,102 138,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='102' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='138' y2='102' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='20' y2='130' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 215 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 185 155' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 175 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='95.0,15.0 20.0,140.0 150.0,145.0' fill='#DCE6FD' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><polygon points='95.0,15.0 150.0,145.0 115.0,100.0' fill='#9DB6F0' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><line x1='20.0' y1='140.0' x2='115.0' y2='100.0' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='6 5'/></svg>"
+      ],
+      "explanation": "A **triangular prism** has 3 edges on each triangle and 3 joining them (9), and 6 corners."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **8** edges. **4** of my edges meet at the vertex at the top.\"",
+      "choices": [
+        "a triangular pyramid",
+        "a cube",
+        "a square pyramid",
+        "a triangular prism"
+      ],
+      "answer": 2,
+      "explanation": "A **square pyramid** has 4 edges around the square base and 4 going up to the top: 8 edges."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Mia makes a **cube** using straws for the **edges**. How many straws does she need?",
+      "inputMode": "numeric",
+      "suffix": "straws",
+      "answer": [
+        "12"
+      ],
+      "explanation": "4 edges on top, 4 on the bottom and 4 going up the sides: **12** straws."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "Mia makes a **square pyramid** with straws and balls of clay. Each **vertex** needs one ball of clay. How many balls of clay does she need?",
+      "inputMode": "numeric",
+      "suffix": "balls",
+      "answer": [
+        "5"
+      ],
+      "explanation": "4 corners on the square base and 1 at the top: **5** balls of clay."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Guess the object. \"I have **4** faces, and **every** face is a **triangle**.\"",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "choiceImages": [
+        "<svg viewBox='0 0 175 165' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='95.0,15.0 20.0,140.0 150.0,145.0' fill='#DCE6FD' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><polygon points='95.0,15.0 150.0,145.0 115.0,100.0' fill='#9DB6F0' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><line x1='20.0' y1='140.0' x2='115.0' y2='100.0' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 185 155' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>",
+        "<svg viewBox='0 0 160 175' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M 25 35 L 25 145 A 55 18 0 0 0 135 145 L 135 35 Z' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 25 145 A 55 18 0 0 1 135 145' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='80' cy='35' rx='55' ry='18' fill='#C4D4FA' stroke='#1F2937' stroke-width='2'/></svg>",
+        "<svg viewBox='0 0 215 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></svg>"
+      ],
+      "explanation": "A **triangular pyramid** has a triangle at the bottom and 3 triangles going up to the top: 4 triangle faces. A square pyramid has a square base."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.objects",
+      "prompt": "Jai says a cylinder has **3 flat faces**. What is wrong?",
+      "choices": [
+        "Nothing, he is right",
+        "It has 4 flat faces",
+        "It has no flat faces",
+        "It has only 2 flat faces; the side is a curved surface"
+      ],
+      "answer": 3,
+      "explanation": "The two ends are flat circles, but the side is **curved**. So a cylinder has only **2** flat faces."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.objects",
+      "prompt": "How many **more edges** does a **cube** have than a **triangular prism**?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "A cube has 12 edges and a triangular prism has 9. 12 − 9 = **3**."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.objects",
+      "prompt": "Clue: \"I have **at least one triangle** face.\" Choose **all** the objects that fit this clue.",
+      "choices": [
+        "triangular prism",
+        "square pyramid",
+        "triangular pyramid",
+        "cube",
+        "cylinder"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "image": "<svg viewBox='0 0 900 205' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(15.0,29.2) scale(0.698)'><polygon points='20,140 120,140 70,60' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='70,60 120,140 190,105 140,25' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='90' y1='105' x2='190' y2='105' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='140' y2='25' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='90' y1='105' x2='20' y2='140' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='90' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tri. prism</text><g transform='translate(195.0,22.2) scale(0.811)'><polygon points='90,15 25,135 115,135' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='90,15 115,135 160,100' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='70' y1='100' x2='25' y2='135' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='160' y2='100' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='70' y1='100' x2='90' y2='15' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='270' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>sq. pyramid</text><g transform='translate(375.0,14.3) scale(0.857)'><polygon points='95.0,15.0 20.0,140.0 150.0,145.0' fill='#DCE6FD' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><polygon points='95.0,15.0 150.0,145.0 115.0,100.0' fill='#9DB6F0' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><line x1='20.0' y1='140.0' x2='115.0' y2='100.0' stroke='#1F2A44' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='450' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>tri. pyramid</text><g transform='translate(555.0,13.8) scale(0.949)'><polygon points='20,50 100,50 100,130 20,130' fill='#9DB8F7' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='20,50 100,50 138,22 58,22' fill='#C4D4FA' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><polygon points='100,50 100,130 138,102 138,22' fill='#7A9CF0' stroke='#1F2937' stroke-width='2' stroke-linejoin='round'/><line x1='58' y1='102' x2='58' y2='22' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='138' y2='102' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><line x1='58' y1='102' x2='20' y2='130' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/></g><text x='630' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cube</text><g transform='translate(741.4,10.0) scale(0.857)'><path d='M 25 35 L 25 145 A 55 18 0 0 0 135 145 L 135 35 Z' fill='#9DB8F7' stroke='#1F2937' stroke-width='2'/><path d='M 25 145 A 55 18 0 0 1 135 145' fill='none' stroke='#1F2937' stroke-width='1.5' stroke-dasharray='6 5'/><ellipse cx='80' cy='35' rx='55' ry='18' fill='#C4D4FA' stroke='#1F2937' stroke-width='2'/></g><text x='810' y='190' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cylinder</text></svg>",
+      "explanation": "The triangular prism, square pyramid and triangular pyramid all have triangle faces. A cube has squares, and a cylinder has circles."
+    }
+  ]
+}

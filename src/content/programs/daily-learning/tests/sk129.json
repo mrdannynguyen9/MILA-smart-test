@@ -1,0 +1,367 @@
+{
+  "id": "sk129",
+  "programId": "daily-learning",
+  "order": 129,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06"
+  ],
+  "title": "Is the Answer Reasonable?",
+  "blurb": "Today you will round big numbers to estimate answers and spot mistakes.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Estimate first",
+      "body": "**3880 + 2140**\n\nRound each number to the nearest **1000**:\n\n3880 → **4000**, 2140 → **2000**\n\n4000 + 2000 = **6000**\n\nSo the answer should be **about 6000**. (It is 6020.)",
+      "image": "<svg viewBox='0 0 560 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='50' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='280' y='44' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3880 + 2140</text><rect x='10' y='70' width='540' height='50' rx='10' fill='#FFF4D6' stroke='#F0A030' stroke-width='2'/><text x='30' y='103' font-size='20' text-anchor='start' fill='#F0A030' font-weight='bold'>Estimate:</text><text x='330' y='103' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000 + 2000 = 6000</text><rect x='10' y='130' width='540' height='50' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='30' y='163' font-size='20' text-anchor='start' fill='#3DB36B' font-weight='bold'>Answer:</text><text x='330' y='163' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6020 ✓</text></svg>"
+    },
+    {
+      "title": "Does the answer make sense?",
+      "body": "Zara worked out **7210 − 2950** and got **5740**.\n\nEstimate: 7000 − 3000 = **4000**.\n\n5740 is far from 4000, so she should check again. The real answer is **4260**.\n\nAn estimate helps you **catch mistakes**.",
+      "image": "<svg viewBox='0 0 560 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='50' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='280' y='44' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7210 − 2950</text><rect x='10' y='70' width='540' height='50' rx='10' fill='#FFF4D6' stroke='#F0A030' stroke-width='2'/><text x='30' y='103' font-size='20' text-anchor='start' fill='#F0A030' font-weight='bold'>Estimate:</text><text x='330' y='103' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7000 − 3000 = 4000</text><rect x='10' y='130' width='540' height='50' rx='10' fill='#FBE3E1' stroke='#E8504A' stroke-width='2.5'/><text x='30' y='163' font-size='20' text-anchor='start' fill='#E8504A' font-weight='bold'>Answer:</text><text x='330' y='163' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5740 ✗</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.estimate",
+        "prompt": "About how much is **4920 + 3110**?",
+        "choices": [
+          "about 6000",
+          "about 7000",
+          "about 8000",
+          "about 9000"
+        ],
+        "answer": 2,
+        "explanation": "4920 → 5000 and 3110 → 3000. 5000 + 3000 = **about 8000**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **5870** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "6000"
+      ],
+      "explanation": "The hundreds digit is 8, so round up: **6000**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "About how much is **2950 + 4080**?",
+      "choices": [
+        "about 6000",
+        "about 7000",
+        "about 8000",
+        "about 3000"
+      ],
+      "answer": 1,
+      "explanation": "2950 → 3000 and 4080 → 4000. 3000 + 4000 = **about 7000**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "About how much is **8930 − 5060**?",
+      "choices": [
+        "about 3000",
+        "about 13 000",
+        "about 5000",
+        "about 4000"
+      ],
+      "answer": 3,
+      "explanation": "8930 → 9000 and 5060 → 5000. 9000 − 5000 = **about 4000**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **3349** to the nearest 100.",
+      "inputMode": "numeric",
+      "answer": [
+        "3300"
+      ],
+      "explanation": "The tens digit is 4, so round down: **3300**."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round each number to the nearest **100**. Which estimate do you get for **618 + 289**?",
+      "choices": [
+        "600 + 300",
+        "600 + 200",
+        "700 + 300",
+        "610 + 280"
+      ],
+      "answer": 0,
+      "explanation": "Round to the nearest 100: 618 → 600 and 289 → 300. So 600 + 300 = 900."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Kiri adds **4120 + 1890** and gets **6010**. Is that reasonable?",
+      "choices": [
+        "No, it should be about 5000",
+        "No, it should be about 3000",
+        "Yes, it is close to 4000 + 2000 = 6000",
+        "Yes, because it is a big number"
+      ],
+      "answer": 2,
+      "explanation": "Estimate: 4000 + 2000 = 6000. 6010 is very close, so it is **reasonable**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **7500** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "8000"
+      ],
+      "explanation": "Halfway numbers round **up**: 7500 → **8000**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "About how much is **409 + 198 + 302**?",
+      "choices": [
+        "about 700",
+        "about 800",
+        "about 900",
+        "about 1000"
+      ],
+      "answer": 2,
+      "explanation": "409 → 400, 198 → 200, 302 → 300. 400 + 200 + 300 = **about 900**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "The red dot is at **4380**. Which thousand is it closest to?",
+      "inputMode": "numeric",
+      "answer": [
+        "4000"
+      ],
+      "image": "<svg viewBox='0 0 600 160' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='35' y1='90' x2='565' y2='90' stroke='#1F2A44' stroke-width='3'/><line x1='50' y1='74' x2='50' y2='106' stroke='#1F2A44' stroke-width='3'/><line x1='100' y1='82' x2='100' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='150' y1='82' x2='150' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='200' y1='82' x2='200' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='250' y1='82' x2='250' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='300' y1='78' x2='300' y2='102' stroke='#1F2A44' stroke-width='2'/><line x1='350' y1='82' x2='350' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='400' y1='82' x2='400' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='450' y1='82' x2='450' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='500' y1='82' x2='500' y2='98' stroke='#1F2A44' stroke-width='2'/><line x1='550' y1='74' x2='550' y2='106' stroke='#1F2A44' stroke-width='3'/><text x='50' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='550' y='132' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><text x='300' y='130' font-size='16' text-anchor='middle' fill='#8A94A6' font-weight='bold'>4500</text><text x='300' y='148' font-size='15' text-anchor='middle' fill='#8A94A6'>halfway</text><circle cx='240' cy='90' r='9' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='240' y='68' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>4380</text></svg>",
+      "explanation": "4380 is before halfway (4500), so it is closest to **4000**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Leon worked out **6180 − 2970** and got **4210**. What does an estimate tell you?",
+      "choices": [
+        "It should be about 3000, so 4210 is wrong",
+        "It should be about 4000, so 4210 is right",
+        "It should be about 9000, so 4210 is wrong",
+        "You can’t estimate a take-away"
+      ],
+      "answer": 0,
+      "explanation": "6000 − 3000 = 3000. 4210 is too far away. (The real answer is 3210.)"
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which answer is **reasonable** for **2875 + 3960**?",
+      "choices": [
+        "5835",
+        "7835",
+        "4835",
+        "6835"
+      ],
+      "answer": 3,
+      "explanation": "Estimate: 3000 + 4000 = 7000. Only **6835** is close to 7000. (It is the right answer.)"
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.estimate",
+      "prompt": "Choose **all** the sums that are **close to 6000**.",
+      "choices": [
+        "3100 + 2950",
+        "4800 + 1300",
+        "1990 + 3990",
+        "5600 + 2400",
+        "2020 + 1980"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "3100 + 2950 ≈ 3000 + 3000, 4800 + 1300 ≈ 5000 + 1000, 1990 + 3990 ≈ 2000 + 4000: all about 6000. 5600 + 2400 = 8000 and 2020 + 1980 = 4000."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A school has **1985** students. About **480** go home by bus. About how many do **not** go by bus?",
+      "choices": [
+        "about 2500",
+        "about 1500",
+        "about 1000",
+        "about 500"
+      ],
+      "answer": 1,
+      "explanation": "2000 − 500 = **about 1500**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Round to the nearest 100 to estimate **745 + 382**.",
+      "choices": [
+        "700 + 300 = 1000",
+        "700 + 400 = 1100",
+        "800 + 400 = 1200",
+        "750 + 380 = 1130"
+      ],
+      "answer": 1,
+      "explanation": "745 → 700 (tens digit 4) and 382 → 400 (tens digit 8). 700 + 400 = **1100**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A car costs **$9850**. A trailer costs **$2190**. About how much for both?",
+      "choices": [
+        "about $11 000",
+        "about $7000",
+        "about $10 000",
+        "about $12 000"
+      ],
+      "answer": 3,
+      "explanation": "$9850 → $10 000 and $2190 → $2000. Together **about $12 000**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "Round **9620** to the nearest 1000.",
+      "inputMode": "numeric",
+      "answer": [
+        "10000"
+      ],
+      "explanation": "9620 is between 9000 and 10 000. The hundreds digit is 6, so round up: **10 000**."
+    },
+    {
+      "id": "q17",
+      "type": "order",
+      "skill": "y3.estimate",
+      "prompt": "Without working them out exactly, put these in order from the **smallest** to the **largest** answer.",
+      "items": [
+        "2010 + 990",
+        "3950 + 1080",
+        "5020 + 1980",
+        "6970 + 2010"
+      ],
+      "explanation": "Estimates: 2000 + 1000 = 3000, 4000 + 1000 = 5000, 5000 + 2000 = 7000, 7000 + 2000 = 9000."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Jin found **5120 + 2960**. Look at his estimate and answer. What can you say?",
+      "choices": [
+        "The answer is close to the estimate, so it is reasonable",
+        "The answer is too big, so it is wrong",
+        "The estimate should be 7000",
+        "The estimate should be 2000"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 560 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='540' height='50' rx='10' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='280' y='44' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5120 + 2960</text><rect x='10' y='70' width='540' height='50' rx='10' fill='#FFF4D6' stroke='#F0A030' stroke-width='2'/><text x='30' y='103' font-size='20' text-anchor='start' fill='#F0A030' font-weight='bold'>Estimate:</text><text x='330' y='103' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000 + 3000 = 8000</text><rect x='10' y='130' width='540' height='50' rx='10' fill='#E3F5EA' stroke='#3DB36B' stroke-width='2.5'/><text x='30' y='163' font-size='20' text-anchor='start' fill='#3DB36B' font-weight='bold'>Answer:</text><text x='330' y='163' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8080</text></svg>",
+      "explanation": "5000 + 3000 = 8000, and 8080 is very close. (It is the right answer.)"
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Ruby estimated **4460 + 3480** by rounding to the nearest 1000 and got 4000 + 3000 = 7000. The real answer is **7940**. Why is her estimate so far off?",
+      "choices": [
+        "She added wrongly",
+        "You can’t round 4460",
+        "Both numbers were rounded down by nearly 500",
+        "She should have rounded to 10"
+      ],
+      "answer": 2,
+      "explanation": "4460 → 4000 and 3480 → 3000 both drop almost 500. Rounding to the nearest 100 gives 4500 + 3500 = 8000, much closer."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which is the **closest** estimate for **5089 − 1912**?",
+      "choices": [
+        "5000 − 1000 = 4000",
+        "6000 − 2000 = 4000",
+        "5100 − 1900 = 3200",
+        "5000 − 2900 = 2100"
+      ],
+      "answer": 2,
+      "explanation": "Rounding to the nearest 100 gives 5100 − 1900 = 3200. The real answer is 3177, so that is very close."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "A tank holds **6000 L**. Jo has used **2950 L** and then **2120 L**. About how much is left?",
+      "choices": [
+        "about 1000 L",
+        "about 2000 L",
+        "about 3000 L",
+        "about 5000 L"
+      ],
+      "answer": 0,
+      "explanation": "Used: about 3000 + 2000 = 5000 L. 6000 − 5000 = **about 1000 L** left."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Which of these answers **must be wrong**, just by estimating?",
+      "choices": [
+        "5010 − 1980 = 3030",
+        "1490 + 1520 = 3010",
+        "7930 − 3940 = 3990",
+        "3020 + 2890 = 6910"
+      ],
+      "answer": 3,
+      "explanation": "3000 + 3000 is about 6000, not nearly 7000. The others are all close to their estimates (3000, 3000 and 4000)."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.estimate",
+      "prompt": "A whole number rounds to **7000** (nearest 1000). What is the **smallest** it could be?",
+      "inputMode": "numeric",
+      "answer": [
+        "6500"
+      ],
+      "explanation": "Halfway, 6500, rounds up to 7000. So the smallest is **6500**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.estimate",
+      "prompt": "Nadia buys a fridge for **$1249** and a washing machine for **$698**. She has **$2000**. Is that enough?",
+      "choices": [
+        "No, it is about $2500",
+        "Yes, it is less than $2000",
+        "No, it is about $3000",
+        "Yes, it is exactly $2000"
+      ],
+      "answer": 1,
+      "explanation": "$1249 + $698 = $1947, which is just under **$2000**. An estimate of 1200 + 700 = 1900 shows it too."
+    }
+  ]
+}

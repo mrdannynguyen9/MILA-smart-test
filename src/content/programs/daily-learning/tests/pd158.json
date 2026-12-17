@@ -1,0 +1,49 @@
+{
+  "id": "pd158",
+  "programId": "daily-learning",
+  "order": 2158,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N04",
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Year 3 Review: Numbers",
+  "blurb": "Bring your number skills together.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Kai's secret number is **350 more** than the number the arrow points to. What is Kai's number?",
+      "image": "<svg viewBox='0 0 600 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='25' y1='90' x2='575' y2='90' stroke='#1F2A44' stroke-width='3'/><line x1='40' y1='76' x2='40' y2='104' stroke='#1F2A44' stroke-width='3'/><text x='40' y='128' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2000</text><line x1='92' y1='81' x2='92' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='144' y1='81' x2='144' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='196' y1='81' x2='196' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='248' y1='81' x2='248' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='300' y1='76' x2='300' y2='104' stroke='#1F2A44' stroke-width='3'/><text x='300' y='128' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2500</text><line x1='352' y1='81' x2='352' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='404' y1='81' x2='404' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='456' y1='81' x2='456' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='508' y1='81' x2='508' y2='99' stroke='#1F2A44' stroke-width='2'/><line x1='560' y1='76' x2='560' y2='104' stroke='#1F2A44' stroke-width='3'/><text x='560' y='128' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><line x1='352' y1='30' x2='352' y2='70' stroke='#D64545' stroke-width='4'/><path d='M343 62 L352 76 L361 62 Z' fill='#D64545'/></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "2950"
+      ],
+      "hint": "Each small step on the line is the same size. How many steps are there from 2000 to 2500?",
+      "explanation": "1. From 2000 to 2500 there are 5 steps, so each step is **100**.\n2. The arrow is 1 step past 2500: it points to **2600**.\n3. 2600 + 350 = **2950**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A garden centre has **6 trays** of seedlings with **24** seedlings in each tray. It sells them in punnets of **4** seedlings for **$3** a punnet. How much money does it get if it sells **all** of them?",
+      "choices": [
+        "$108",
+        "$36",
+        "$72",
+        "$144"
+      ],
+      "answer": 0,
+      "hint": "How many punnets can be made from one tray?",
+      "explanation": "1. One tray: 24 ÷ 4 = **6 punnets**.\n2. 6 trays: 6 × 6 = **36 punnets**.\n3. 36 × $3 = **$108**."
+    }
+  ]
+}

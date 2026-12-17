@@ -1,0 +1,43 @@
+{
+  "id": "pd157",
+  "programId": "daily-learning",
+  "order": 2157,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "List All the Ways",
+  "blurb": "Make a careful list so you don't miss any.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A dart board has rings worth **2**, **5** and **10** points. Nia throws **2 darts** and both hit the board. How many **different totals** could she score?",
+      "inputMode": "numeric",
+      "suffix": "totals",
+      "answer": [
+        "6"
+      ],
+      "hint": "List the pairs in order: start with 2 + 2, 2 + 5, 2 + 10, then pairs starting with 5 …",
+      "explanation": "1. Pairs: 2 + 2 = 4, 2 + 5 = 7, 2 + 10 = 12, 5 + 5 = 10, 5 + 10 = 15, 10 + 10 = 20.\n2. (5 + 2 is the same as 2 + 5, so don't count it twice.)\n3. The totals 4, 7, 10, 12, 15, 20 are all different: **6** totals."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Five friends (Ava, Ben, Cal, Dev and Eli) go camping with a **3-person tent** and a **2-person tent**. Every tent is full. **Ava and Ben** want to be in the **same** tent. How many different ways can the friends split up?",
+      "inputMode": "numeric",
+      "suffix": "ways",
+      "answer": [
+        "4"
+      ],
+      "hint": "Ava and Ben could be in the small tent or the big tent. List the ways for each.",
+      "explanation": "1. Ava and Ben in the **2-person** tent: Cal, Dev and Eli fill the big tent. That is **1** way.\n2. Ava and Ben in the **3-person** tent with one more friend: Cal, Dev or Eli. That is **3** ways.\n3. Altogether 1 + 3 = **4** ways."
+    }
+  ]
+}

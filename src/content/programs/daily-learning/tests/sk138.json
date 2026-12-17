@@ -1,0 +1,347 @@
+{
+  "id": "sk138",
+  "programId": "daily-learning",
+  "order": 138,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09"
+  ],
+  "title": "Algorithms: Follow the Steps",
+  "blurb": "Today you'll follow step-by-step instructions and spot the patterns they make.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "An algorithm is a list of steps",
+      "body": "An **algorithm** is a set of steps you follow in order, like a recipe.\n\nStart with 4, add 5, write it down, and repeat until you pass 30: **9, 14, 19, 24, 29, 34**.\n\nSpot the pattern: the numbers end in **4 or 9**.",
+      "image": "<svg viewBox='0 0 343 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='331' height='248' rx='12' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='24' y='36' font-size='18' text-anchor='start' fill='#9B7EDE' font-weight='bold'>Steps</text><circle cx='36' cy='66' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='72' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='60' y='72' font-size='18' text-anchor='start' fill='#1F2A44'>Start with 4.</text><circle cx='36' cy='106' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='112' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='60' y='112' font-size='18' text-anchor='start' fill='#1F2A44'>Add 5.</text><circle cx='36' cy='146' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='152' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='60' y='152' font-size='18' text-anchor='start' fill='#1F2A44'>Write the number down.</text><circle cx='36' cy='186' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='192' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='60' y='192' font-size='18' text-anchor='start' fill='#1F2A44'>More than 30? Stop.</text><circle cx='36' cy='226' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='232' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='60' y='232' font-size='18' text-anchor='start' fill='#1F2A44'>If not, go back to step 2.</text></svg>"
+    },
+    {
+      "title": "Flowcharts are algorithms too",
+      "body": "Follow the arrows. Start at 1 and double: **2, 4, 8, 16, 32**.\n\nIs 32 more than 30? **Yes**, so stop at 32.\n\nThe numbers double each time, so they grow faster and faster.",
+      "image": "<svg viewBox='0 0 420 384' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='90' y='11' width='240' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='41' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start at 1</text><line x1='210' y1='57' x2='210' y2='95' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,103 204.5,93 215.5,93' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='125' y='103' width='170' height='46' rx='6' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='210' y='134' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 2</text><line x1='210' y1='149' x2='210' y2='178' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,186 204.5,176 215.5,176' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='210,186 355,234 210,282 65,234' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><text x='210' y='241' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>More than 30?</text><line x1='65' y1='234' x2='22' y2='234' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='234' x2='22' y2='126' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='126' x2='117' y2='126' stroke='#1F2A44' stroke-width='2.2'/><polygon points='125,126 115,131.5 115,120.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='43.5' y='224' font-size='18' text-anchor='middle' fill='#D64545' font-weight='bold'>No</text><line x1='210' y1='282' x2='210' y2='318' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,326 204.5,316 215.5,316' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='222' y='310' font-size='18' text-anchor='start' fill='#2E7D32' font-weight='bold'>Yes</text><rect x='60' y='327' width='300' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='357' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Stop. Say your number.</text></svg>",
+      "check": {
+        "type": "input",
+        "skill": "y3.patterns",
+        "prompt": "Start at **10** and add 4 three times. What number do you end on?",
+        "inputMode": "numeric",
+        "answer": [
+          "22"
+        ],
+        "explanation": "10 → 14 → 18 → **22**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the steps. What number do you say?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "image": "<svg viewBox='0 0 300 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='288' height='208' rx='12' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='24' y='36' font-size='18' text-anchor='start' fill='#9B7EDE' font-weight='bold'>Steps</text><circle cx='36' cy='66' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='72' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='60' y='72' font-size='18' text-anchor='start' fill='#1F2A44'>Start at 7.</text><circle cx='36' cy='106' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='112' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='60' y='112' font-size='18' text-anchor='start' fill='#1F2A44'>Add 4.</text><circle cx='36' cy='146' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='152' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='60' y='152' font-size='18' text-anchor='start' fill='#1F2A44'>Add 4 again.</text><circle cx='36' cy='186' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='192' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='60' y='192' font-size='18' text-anchor='start' fill='#1F2A44'>Say the number.</text></svg>",
+      "explanation": "7 + 4 = 11, and 11 + 4 = **15**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the steps: **Start at 50. Take away 5. Do it 4 times.** What number do you end on?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "explanation": "50 → 45 → 40 → 35 → **30**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Follow the steps. Which numbers do you write down?",
+      "choices": [
+        "3, 6, 9, 12",
+        "6, 9, 12, 15",
+        "6, 9, 12, 15, 18",
+        "4, 5, 6, 7"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 406 180' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='394' height='168' rx='12' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='24' y='36' font-size='18' text-anchor='start' fill='#9B7EDE' font-weight='bold'>Steps</text><circle cx='36' cy='66' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='72' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='60' y='72' font-size='18' text-anchor='start' fill='#1F2A44'>Start at 3.</text><circle cx='36' cy='106' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='112' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='60' y='112' font-size='18' text-anchor='start' fill='#1F2A44'>Add 3 and write the number.</text><circle cx='36' cy='146' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='152' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='60' y='152' font-size='18' text-anchor='start' fill='#1F2A44'>Do step 2 four times altogether.</text></svg>",
+      "explanation": "Add 3 first, then write: 6. Then 9, 12, 15. That is 4 numbers."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "What number comes out of this machine?",
+      "inputMode": "numeric",
+      "answer": [
+        "23"
+      ],
+      "image": "<svg viewBox='0 0 494 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='90' height='60' rx='8' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='65' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='65' y='30' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>In</text><line x1='112' y1='70' x2='152' y2='70' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,70 150,75.5 150,64.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='162' y='30' width='170' height='80' rx='10' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2.5'/><text x='247' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 4, then − 1</text><line x1='334' y1='70' x2='374' y2='70' stroke='#1F2A44' stroke-width='2.2'/><polygon points='382,70 372,75.5 372,64.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='384' y='40' width='90' height='60' rx='8' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='429' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='429' y='30' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Out</text></svg>",
+      "explanation": "6 × 4 = 24, then 24 − 1 = **23**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Go round the loop. What number do you stop on?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "image": "<svg viewBox='0 0 420 384' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='90' y='11' width='240' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='41' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start at 5</text><line x1='210' y1='57' x2='210' y2='95' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,103 204.5,93 215.5,93' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='125' y='103' width='170' height='46' rx='6' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='210' y='134' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 10</text><line x1='210' y1='149' x2='210' y2='178' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,186 204.5,176 215.5,176' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='210,186 355,234 210,282 65,234' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><text x='210' y='241' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>More than 40?</text><line x1='65' y1='234' x2='22' y2='234' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='234' x2='22' y2='126' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='126' x2='117' y2='126' stroke='#1F2A44' stroke-width='2.2'/><polygon points='125,126 115,131.5 115,120.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='43.5' y='224' font-size='18' text-anchor='middle' fill='#D64545' font-weight='bold'>No</text><line x1='210' y1='282' x2='210' y2='318' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,326 204.5,316 215.5,316' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='222' y='310' font-size='18' text-anchor='start' fill='#2E7D32' font-weight='bold'>Yes</text><rect x='60' y='327' width='300' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='357' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Stop. Say your number.</text></svg>",
+      "explanation": "5 → 15 → 25 → 35 → 45. 45 is more than 40, so stop at **45**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "These steps make a pattern: **Start at 1, then keep adding 2.** What kind of numbers do you get?",
+      "choices": [
+        "Odd numbers",
+        "Even numbers",
+        "Tens",
+        "Fives"
+      ],
+      "answer": 0,
+      "explanation": "1, 3, 5, 7, 9 … are all **odd** numbers."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Step 1: Write **20**. Step 2: Halve it. Step 3: Add 4. What is your answer?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "Half of 20 is 10. 10 + 4 = **14**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Start at **100**. Take away 10 again and again until you reach **40**. How many times did you take away 10?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "100 → 90 → 80 → 70 → 60 → 50 → 40. That is **6** times."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Follow the flowchart. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "image": "<svg viewBox='0 0 520 400' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='9' width='260' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='160' y='39' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start with 5</text><line x1='160' y1='55' x2='160' y2='74' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,82 154.5,72 165.5,72' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='85' y='82' width='150' height='44' rx='6' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='160' y='112' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 3</text><line x1='160' y1='126' x2='160' y2='132' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,140 154.5,130 165.5,130' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='160,140 300,188 160,236 20,188' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><text x='160' y='195' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Is it even?</text><line x1='300' y1='188' x2='362' y2='188' stroke='#1F2A44' stroke-width='2.2'/><polygon points='370,188 360,193.5 360,182.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='335' y='178' font-size='18' text-anchor='middle' fill='#2E7D32' font-weight='bold'>Yes</text><rect x='370' y='165' width='120' height='46' rx='6' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='430' y='196' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>÷ 2</text><line x1='430' y1='211' x2='430' y2='284' stroke='#1F2A44' stroke-width='2.2'/><polygon points='430,292 424.5,282 435.5,282' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='360' y='292' width='140' height='44' rx='22' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='430' y='321' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer</text><text x='172' y='260' font-size='18' text-anchor='start' fill='#D64545' font-weight='bold'>No</text><line x1='160' y1='236' x2='160' y2='268' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,276 154.5,266 165.5,266' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='85' y='276' width='150' height='46' rx='6' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='160' y='307' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 1</text><line x1='160' y1='322' x2='160' y2='340' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,348 154.5,338 165.5,338' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='90' y='348' width='140' height='44' rx='22' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='160' y='377' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer</text></svg>",
+      "explanation": "5 × 3 = 15. 15 is not even, so No: 15 + 1 = **16**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "This time the flowchart starts with **8**. What number do you end with?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "image": "<svg viewBox='0 0 520 400' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='9' width='260' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='160' y='39' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start with 8</text><line x1='160' y1='55' x2='160' y2='74' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,82 154.5,72 165.5,72' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='85' y='82' width='150' height='44' rx='6' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='160' y='112' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 3</text><line x1='160' y1='126' x2='160' y2='132' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,140 154.5,130 165.5,130' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='160,140 300,188 160,236 20,188' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><text x='160' y='195' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Is it even?</text><line x1='300' y1='188' x2='362' y2='188' stroke='#1F2A44' stroke-width='2.2'/><polygon points='370,188 360,193.5 360,182.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='335' y='178' font-size='18' text-anchor='middle' fill='#2E7D32' font-weight='bold'>Yes</text><rect x='370' y='165' width='120' height='46' rx='6' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='430' y='196' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>÷ 2</text><line x1='430' y1='211' x2='430' y2='284' stroke='#1F2A44' stroke-width='2.2'/><polygon points='430,292 424.5,282 435.5,282' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='360' y='292' width='140' height='44' rx='22' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='430' y='321' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer</text><text x='172' y='260' font-size='18' text-anchor='start' fill='#D64545' font-weight='bold'>No</text><line x1='160' y1='236' x2='160' y2='268' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,276 154.5,266 165.5,266' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='85' y='276' width='150' height='46' rx='6' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='160' y='307' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 1</text><line x1='160' y1='322' x2='160' y2='340' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,348 154.5,338 165.5,338' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='90' y='348' width='140' height='44' rx='22' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='160' y='377' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer</text></svg>",
+      "explanation": "8 × 3 = 24. 24 is even, so Yes: 24 ÷ 2 = **12**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Go round the loop. What number do you stop on?",
+      "choices": [
+        "50",
+        "32",
+        "64",
+        "128"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 420 384' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='90' y='11' width='240' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='41' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start at 1</text><line x1='210' y1='57' x2='210' y2='95' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,103 204.5,93 215.5,93' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='125' y='103' width='170' height='46' rx='6' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='210' y='134' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 2</text><line x1='210' y1='149' x2='210' y2='178' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,186 204.5,176 215.5,176' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><polygon points='210,186 355,234 210,282 65,234' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2' stroke-linejoin='round'/><text x='210' y='241' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>More than 50?</text><line x1='65' y1='234' x2='22' y2='234' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='234' x2='22' y2='126' stroke='#1F2A44' stroke-width='2.2'/><line x1='22' y1='126' x2='117' y2='126' stroke='#1F2A44' stroke-width='2.2'/><polygon points='125,126 115,131.5 115,120.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='43.5' y='224' font-size='18' text-anchor='middle' fill='#D64545' font-weight='bold'>No</text><line x1='210' y1='282' x2='210' y2='318' stroke='#1F2A44' stroke-width='2.2'/><polygon points='210,326 204.5,316 215.5,316' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='222' y='310' font-size='18' text-anchor='start' fill='#2E7D32' font-weight='bold'>Yes</text><rect x='60' y='327' width='300' height='46' rx='23' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='210' y='357' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Stop. Say your number.</text></svg>",
+      "explanation": "1 → 2 → 4 → 8 → 16 → 32 → 64. 64 is the first number more than 50, so stop at **64**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.patterns",
+      "prompt": "Steps: **Start at 0. Add 4 and write the number. Keep going until you write 40.** Choose **all** the numbers you write.",
+      "choices": [
+        "12",
+        "18",
+        "24",
+        "30",
+        "36",
+        "40"
+      ],
+      "answer": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "explanation": "You write 4, 8, 12, 16, 20, 24, 28, 32, 36, 40. 18 and 30 are not in the fours."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Steps: **Start at 2. Add 5 each time.** 2 is the 1st number, 7 is the 2nd. What is the **8th** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "37"
+      ],
+      "explanation": "The numbers go 2, 7, 12, 17, 22, 27, 32, **37**. They always end in 2 or 7."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Robot steps: **Start at 30. Take away 4 again and again until you can't.** What number is left at the end?",
+      "choices": [
+        "2",
+        "0",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "30 → 26 → 22 → 18 → 14 → 10 → 6 → **2**. You can't take 4 from 2."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A machine does **× 5, then + 2**. Out came **37**. What number went in?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 494 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='90' height='60' rx='8' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='65' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><text x='65' y='30' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>In</text><line x1='112' y1='70' x2='152' y2='70' stroke='#1F2A44' stroke-width='2.2'/><polygon points='160,70 150,75.5 150,64.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='162' y='30' width='170' height='80' rx='10' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2.5'/><text x='247' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 5, then + 2</text><line x1='334' y1='70' x2='374' y2='70' stroke='#1F2A44' stroke-width='2.2'/><polygon points='382,70 372,75.5 372,64.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><rect x='384' y='40' width='90' height='60' rx='8' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='429' y='78' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>37</text><text x='429' y='30' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Out</text></svg>",
+      "explanation": "Work backwards: 37 − 2 = 35, and 35 ÷ 5 = **7**. Check: 7 × 5 + 2 = 37."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which steps make the pattern **5, 8, 11, 14**?",
+      "choices": [
+        "Start at 5. Add 5 each time.",
+        "Start at 3. Add 5 each time.",
+        "Start at 5. Double each time.",
+        "Start at 5. Add 3 each time."
+      ],
+      "answer": 3,
+      "explanation": "5 + 3 = 8, 8 + 3 = 11, 11 + 3 = 14."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "How many times do you **double** before you stop?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 343 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='6' y='6' width='331' height='208' rx='12' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='24' y='36' font-size='18' text-anchor='start' fill='#9B7EDE' font-weight='bold'>Steps</text><circle cx='36' cy='66' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='72' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='60' y='72' font-size='18' text-anchor='start' fill='#1F2A44'>Start with 3.</text><circle cx='36' cy='106' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='112' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='60' y='112' font-size='18' text-anchor='start' fill='#1F2A44'>Double it.</text><circle cx='36' cy='146' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='152' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='60' y='152' font-size='18' text-anchor='start' fill='#1F2A44'>More than 40? Stop.</text><circle cx='36' cy='186' r='13' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='36' y='192' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='60' y='192' font-size='18' text-anchor='start' fill='#1F2A44'>If not, go back to step 2.</text></svg>",
+      "explanation": "3 → 6 → 12 → 24 → 48. That is **4** doubles, and 48 is more than 40."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Steps: **Start at 6. Add 10 each time.** Which number will **never** appear?",
+      "choices": [
+        "56",
+        "71",
+        "96",
+        "116"
+      ],
+      "answer": 1,
+      "explanation": "Adding 10 keeps the ones digit the same, so every number ends in 6. **71** ends in 1."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Start with **12**. **If it is even, halve it. If it is odd, times 3 and add 1.** Keep going until you reach 1. What is the **biggest** number you reach?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "12 → 6 → 3 → 10 → 5 → **16** → 8 → 4 → 2 → 1. The biggest is 16."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Each step: **add 3, then take away 1**. Start at **10**. What number do you have after **5** steps?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "Each step really adds 2. Five steps add 10: 10 + 10 = **20**."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Maya's steps: **Start at 4. Add 4. Add 4. Add 4.** Which is a quicker way to get the same answer?",
+      "choices": [
+        "4 + 3",
+        "4 × 3",
+        "4 × 4",
+        "4 + 4"
+      ],
+      "answer": 2,
+      "explanation": "She has four 4s: 4 + 4 + 4 + 4 = 16 = **4 × 4**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A dance repeats: **clap, clap, stamp, clap, clap, stamp …** How many **stamps** are in the first **20** moves?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Every 3rd move is a stamp: moves 3, 6, 9, 12, 15, 18. That is **6** stamps."
+    },
+    {
+      "id": "q23",
+      "type": "order",
+      "skill": "y3.patterns",
+      "prompt": "Each machine has an **In** number and a rule. Put them in order of their **Out** number, smallest first.",
+      "items": [
+        "In 6 → × 3",
+        "In 40 → ÷ 2",
+        "In 9 → + 12",
+        "In 7 → × 4",
+        "In 50 → − 20"
+      ],
+      "explanation": "The Out numbers are 18, 20, 21, 28 and 30."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Start at **1**. At step 1 add 1, at step 2 add 2, at step 3 add 3, and so on. What number do you have after step **5**?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "explanation": "1 → 2 → 4 → 7 → 11 → **16**."
+    }
+  ]
+}

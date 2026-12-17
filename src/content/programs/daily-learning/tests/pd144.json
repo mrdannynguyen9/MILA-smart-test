@@ -1,0 +1,49 @@
+{
+  "id": "pd144",
+  "programId": "daily-learning",
+  "order": 2144,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Days, Weeks and Hours",
+  "blurb": "Change between time units to compare.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Three cousins go camping.\n\n**Ali** camps for **2 weeks and 4 days**.\n**Sara** camps for **20 days**.\n**Ben** camps for **3 weeks less 2 days**.\n\nWho camps for the **longest** time?",
+      "choices": [
+        "Ali",
+        "Ben",
+        "Sara",
+        "They all camp for the same time"
+      ],
+      "answer": 2,
+      "hint": "Change every time into days. How many days are in 1 week?",
+      "explanation": "1. Ali: 2 weeks = 14 days, and 14 + 4 = **18 days**.\n2. Ben: 3 weeks = 21 days, and 21 − 2 = **19 days**. Sara: **20 days**.\n3. 20 is the most, so **Sara** camps longest."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A garden sprinkler runs for **15 minutes** every day in **April**. April has **30 days**. How long does it run altogether in April?",
+      "choices": [
+        "4 hours 50 minutes",
+        "7 hours 30 minutes",
+        "45 hours",
+        "7 hours 50 minutes"
+      ],
+      "answer": 1,
+      "hint": "How many days of watering add up to exactly 1 hour?",
+      "explanation": "1. 4 days × 15 minutes = 60 minutes = **1 hour**.\n2. 28 days is 7 lots of 4 days, so **7 hours**.\n3. The last 2 days add 2 × 15 = **30 minutes**. Total: **7 hours 30 minutes** (450 minutes)."
+    }
+  ]
+}

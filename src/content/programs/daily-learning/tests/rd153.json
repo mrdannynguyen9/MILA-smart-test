@@ -1,0 +1,143 @@
+{
+  "id": "rd153",
+  "programId": "daily-learning",
+  "order": 1153,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Gold Rush Diary",
+  "blurb": "A three-day diary of panning, lollies and a real gold pour in a town from the 1850s.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Gold Rush Diary",
+      "kind": "Diary",
+      "body": "**Friday**\n\nWe drove to Ballarat today for our school holiday trip. Mum said we were going back in time, and I said that was impossible. Then we arrived at Sovereign Hill, and I changed my mind.\n\nSovereign Hill is an outdoor museum built to look like a town from the gold rush in the 1850s. There are wooden shops, dirt roads and people dressed in long skirts, bonnets, waistcoats and top hats. A horse and coach rattled past us, and a man rang a bell and shouted the news.\n\nOur guide told us that gold was found in Victoria in 1851. After that, people came from all over the world, including England, Ireland, America and China, hoping to get rich.\n\nIn the afternoon, we tried panning for gold in the creek. You scoop up gravel and water in a shallow metal pan, then swirl and swirl it so the light stones wash away. Gold is heavy, so it stays at the bottom. My arms ached, but at last I saw three tiny specks of gold, smaller than sesame seeds. Dad put them in a little bottle for me. I am officially a gold miner!\n\n**Saturday**\n\nThis morning, we went on a tour underground into a mine. It was dark and chilly, with wooden beams holding up the roof. The guide told us that miners worked by candlelight for long hours. I was glad to come back up into the sunshine.\n\nAfter that, we visited the lolly shop, where they still make boiled lollies the old way. We watched a man stretch a big, hot rope of red and white lolly mixture, then cut it into tiny pieces. The whole shop smelled like raspberries. My little sister Bao spent all her pocket money in one go.\n\n**Sunday**\n\nToday was the best part. We watched a real gold pour. A worker melted gold in a furnace until it glowed orange like lava, then poured it into a mould to make a shiny gold bar. Everyone gasped. The man said the bar was worth more than a car, but I am pretty sure that is still less than my three specks are worth to me.\n\nOn the way home, I thought about the miners who came here long ago. They lived in tents, worked so hard and many of them never found much gold at all. I only had to swirl a pan for one afternoon. I think I would rather be a gold miner now than back then."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is Sovereign Hill, according to the diary?",
+      "choices": [
+        "an outdoor museum built to look like a gold rush town",
+        "a real gold mine that is still working",
+        "a hotel in the middle of Ballarat",
+        "a town where people live in tents today"
+      ],
+      "answer": 0,
+      "explanation": "The writer says, \"Sovereign Hill is an outdoor museum built to look like a town from the gold rush in the 1850s.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Mum said we were going back in time.\" What did Mum mean?",
+      "choices": [
+        "They would drive home very early.",
+        "They would watch a film about the future.",
+        "They would visit a place that shows what life was like long ago.",
+        "They would arrive late for the trip."
+      ],
+      "answer": 2,
+      "explanation": "At Sovereign Hill, the shops, roads and costumes look like the 1850s, so it feels like going back in time."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these parts of the panning for gold in order.",
+      "items": [
+        "Scoop up gravel and water in a pan.",
+        "Swirl the pan so the light stones wash away.",
+        "See the gold specks left at the bottom.",
+        "Put the gold specks in a little bottle."
+      ],
+      "explanation": "The writer scooped, swirled until the light stones washed away, saw the specks at the bottom, and Dad put them in a bottle."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the gold stay at the bottom of the pan?",
+      "choices": [
+        "Gold is sticky and clings to the metal.",
+        "Gold is heavy, so the water does not wash it away.",
+        "Gold sinks only in cold water.",
+        "The pan has a magnet in it."
+      ],
+      "answer": 1,
+      "explanation": "The diary explains, \"Gold is heavy, so it stays at the bottom.\""
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did the writer feel about being underground in the mine?",
+      "choices": [
+        "bored, because nothing happened",
+        "so excited that they wanted to stay all day",
+        "angry with the guide",
+        "a little uncomfortable, and glad to get back out"
+      ],
+      "answer": 3,
+      "explanation": "The mine was \"dark and chilly\", and the writer says, \"I was glad to come back up into the sunshine.\""
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the people watching the gold pour **breathed in suddenly in surprise**.",
+      "sentence": "Everyone gasped.",
+      "answer": [
+        1
+      ],
+      "explanation": "To gasp is to breathe in quickly because you are amazed or surprised."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The writer thinks the three specks of gold are worth more to them than the gold bar. Why?",
+      "choices": [
+        "The specks are special because the writer found them all by themselves.",
+        "The specks are much bigger than the bar.",
+        "The writer can sell the specks for lots of money.",
+        "The gold bar was not real gold."
+      ],
+      "answer": 0,
+      "explanation": "The writer worked hard to find the specks and is proud to be \"officially a gold miner\". That makes them precious."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "In the last paragraph, what does the writer think about?",
+      "choices": [
+        "what to buy at the lolly shop next time",
+        "how to make a gold bar at home",
+        "how much harder life was for the real gold miners long ago",
+        "why Mrs Lam did not come on the trip"
+      ],
+      "answer": 2,
+      "explanation": "The writer remembers the miners \"lived in tents, worked so hard\" and many \"never found much gold at all\"."
+    }
+  ]
+}

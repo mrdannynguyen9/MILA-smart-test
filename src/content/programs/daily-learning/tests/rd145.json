@@ -1,0 +1,162 @@
+{
+  "id": "rd145",
+  "programId": "daily-learning",
+  "order": 1145,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Mozart: The Boy Who Lived for Music",
+  "blurb": "Meet the child who played for kings and grew up to write more than 600 pieces of music.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mozart: The Boy Who Lived for Music",
+      "kind": "Biography",
+      "body": "Some people say that Wolfgang Amadeus Mozart was the most talented musician who ever lived. More than 230 years after he died, his music is still played in concert halls, films and even ringtones all over the world.\n\n**A musical family**\n\nMozart was born in 1756 in Salzburg, a city in the country now called Austria. His father, Leopold, was a musician and music teacher. His older sister, Maria Anna, whom everyone called Nannerl, was a brilliant keyboard player.\n\nWhen Wolfgang was about three, he would sit and watch Nannerl's lessons. Soon he was climbing onto the stool and picking out tunes himself. By the age of five, he was making up his own short pieces of music. His father wrote them down, because Wolfgang was too young to write music neatly.\n\n**The travelling children**\n\nLeopold knew his children were special. When Wolfgang was six, the family began travelling around Europe so the children could perform. They played for kings, queens and princes in cities such as Vienna, Paris and London. One of their trips lasted more than three years, bumping along rough roads in a horse-drawn carriage.\n\nAudiences were amazed. Little Wolfgang could play the keyboard with a cloth laid over the keys so he could not see them. He could hear a tune once and play it straight back.\n\n**A grown-up composer**\n\nAs an adult, Mozart moved to Vienna, a city full of music. He worked very hard. He wrote music for orchestras, for pianos, for choirs and for small groups of players. He also wrote operas, which are plays where the actors sing their words. One of the best known, The Magic Flute, has a bird catcher dressed in feathers and a queen who sings very high notes.\n\nMozart even wrote a set of twelve variations on a French song. You probably know the tune, because it is the same one we use for \"Twinkle, Twinkle, Little Star\".\n\n**A short life, a long story**\n\nMozart died in 1791, when he was only 35 years old. In that short life, he wrote more than 600 pieces of music.\n\nToday, children around the world learn to play his pieces, just as Wolfgang once learnt by watching his sister. His music has been listened to by more people than he could ever have imagined."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where was Mozart born?",
+      "choices": [
+        "Salzburg",
+        "Vienna",
+        "Paris",
+        "London"
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"Mozart was born in 1756 in Salzburg\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Leopold write down Wolfgang's first pieces of music?",
+      "choices": [
+        "Wolfgang did not like music.",
+        "Leopold wanted to say he wrote them.",
+        "Wolfgang was too young to write music neatly himself.",
+        "Nannerl asked him to."
+      ],
+      "answer": 2,
+      "explanation": "The text says his father wrote them down \"because Wolfgang was too young to write music neatly\"."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Mozart's life in order.",
+      "items": [
+        "Wolfgang watched Nannerl's lessons.",
+        "He made up his own short pieces.",
+        "The family began travelling around Europe.",
+        "He moved to Vienna as an adult.",
+        "He died in 1791."
+      ],
+      "explanation": "The biography tells his life in time order: watching lessons at about three, making up music by five, travelling from six, moving to Vienna as an adult, and dying in 1791."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How old was Wolfgang when the family began travelling around Europe?",
+      "choices": [
+        "three",
+        "six",
+        "five",
+        "thirty-five"
+      ],
+      "answer": 1,
+      "explanation": "The text says, \"When Wolfgang was six, the family began travelling around Europe\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Wolfgang play with a cloth over the keys?",
+      "choices": [
+        "to keep the keys clean",
+        "because the room was cold",
+        "because he was shy",
+        "to show audiences how well he knew the keyboard without looking"
+      ],
+      "answer": 3,
+      "explanation": "This trick amazed audiences. He could play without seeing the keys because he knew them so well."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The text explains that **operas** are",
+      "choices": [
+        "songs for very young children.",
+        "books about music.",
+        "plays where the actors sing their words.",
+        "pieces for one piano."
+      ],
+      "answer": 2,
+      "explanation": "The text says operas \"are plays where the actors sing their words\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention \"Twinkle, Twinkle, Little Star\"?",
+      "choices": [
+        "to connect Mozart's music to a tune most readers know",
+        "to say that Mozart wrote all nursery rhymes",
+        "to teach readers to sing in French",
+        "to explain how stars twinkle"
+      ],
+      "answer": 0,
+      "explanation": "Most children know the tune. Mentioning it helps readers feel connected to music written long ago."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **The travelling children** mostly about?",
+      "choices": [
+        "the music Mozart wrote as an adult",
+        "the trips Wolfgang and Nannerl made to perform for royal audiences",
+        "how Mozart learnt to read",
+        "the house where Mozart lived"
+      ],
+      "answer": 1,
+      "explanation": "This section tells how the family travelled around Europe and the children played for kings, queens and princes."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How does the last paragraph link back to the start of Mozart's life?",
+      "choices": [
+        "He moved back to Salzburg as an old man.",
+        "His sister became more famous than him.",
+        "He stopped writing music when he grew up.",
+        "Children today learn his music, just as he learnt by watching his sister."
+      ],
+      "answer": 3,
+      "explanation": "The last paragraph says children learn his pieces \"just as Wolfgang once learnt by watching his sister\", which links to the section about Nannerl's lessons."
+    }
+  ]
+}

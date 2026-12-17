@@ -1,0 +1,347 @@
+{
+  "id": "sk136",
+  "programId": "daily-learning",
+  "order": 136,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Times or Share?",
+  "blurb": "Today you'll decide whether a story needs times or division, then solve it.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Ask: what is missing?",
+      "body": "**Times (×)**: you know how many groups and how many in each. The **total** is missing.\n\n**Divide (÷)**: you know the **total**. You need how many in each group, or how many groups.\n\nClue words: *each*, *equally*, *share*, *groups of*. Think about the story, not just the words!",
+      "image": "<svg viewBox='0 0 440 132' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='400' height='44' rx='4' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='220' y='49' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Total: 30 apples</text><rect x='20' y='74' width='80' height='44' rx='4' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='60' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='100' y='74' width='80' height='44' rx='4' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='140' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='180' y='74' width='80' height='44' rx='4' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='220' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='260' y='74' width='80' height='44' rx='4' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='300' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='340' y='74' width='80' height='44' rx='4' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='380' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text></svg>"
+    },
+    {
+      "title": "Same numbers, two stories",
+      "body": "\"**5** bags with **6** apples in each. How many apples?\" The total is missing: **5 × 6 = 30**.\n\n\"**30** apples shared equally into **5** bags. How many in each?\" The total is known: **30 ÷ 5 = 6**.",
+      "image": "<svg viewBox='0 0 440 132' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='400' height='44' rx='4' fill='#E3F4E4' stroke='#1F2A44' stroke-width='2'/><text x='220' y='49' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Total: ?</text><rect x='20' y='74' width='80' height='44' rx='4' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='60' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='100' y='74' width='80' height='44' rx='4' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='140' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='180' y='74' width='80' height='44' rx='4' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='220' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='260' y='74' width='80' height='44' rx='4' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='300' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='340' y='74' width='80' height='44' rx='4' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='380' y='103' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text></svg>",
+      "check": {
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "\"**8** boxes with **4** pens in each box. How many pens?\" Which do you use?",
+        "choices": [
+          "Times: 8 × 4",
+          "Share: 8 ÷ 4",
+          "Add: 8 + 4",
+          "Take away: 8 − 4"
+        ],
+        "answer": 0,
+        "explanation": "The total is missing, so times: 8 × 4 = **32** pens.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "**6** boxes have **5** crayons in each box. How do you find how many crayons there are?",
+      "choices": [
+        "6 × 5",
+        "6 + 5",
+        "6 − 5",
+        "6 ÷ 5"
+      ],
+      "answer": 0,
+      "explanation": "You know the groups and how many in each. The total is missing, so times: 6 × 5 = **30**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**4** shelves hold **9** books each. How many books are on the shelves?",
+      "inputMode": "numeric",
+      "answer": [
+        "36"
+      ],
+      "explanation": "4 × 9: double 9 is 18, double 18 is **36**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "**20** cherries are shared equally between **4** children. Which number sentence tells how many each child gets?",
+      "choices": [
+        "20 × 4",
+        "20 ÷ 4",
+        "20 − 4",
+        "20 + 4"
+      ],
+      "answer": 1,
+      "explanation": "The total is shared equally, so divide: 20 ÷ 4 = **5** each."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**18** paintbrushes are shared equally between **3** tables. How many paintbrushes go on each table?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "18 ÷ 3 = **6**, because 3 × 6 = 18."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Times or share? \"There are **7** vases with **3** roses in each.\" How many roses are there?",
+      "choices": [
+        "Share: 7",
+        "Times: 10",
+        "Times: 21",
+        "Share: 4"
+      ],
+      "answer": 2,
+      "explanation": "The total is missing, so times: 7 × 3 = **21** roses."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**10** cars each have **4** wheels. How many wheels is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "10 × 4 = **40** wheels."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**35** stickers are stuck in rows of **5**. How many rows are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "35 ÷ 5 = **7**, because 7 × 5 = 35."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which one is a **sharing** story?",
+      "choices": [
+        "3 bags with 5 lollies in each",
+        "3 kids each eat 5 lollies",
+        "5 jars with 3 lollies in each",
+        "15 lollies split equally among 3 kids"
+      ],
+      "answer": 3,
+      "explanation": "In the sharing story the total (15) is known and is split equally: 15 ÷ 3 = 5 each."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A pack of cards is dealt out equally to **5** players. Each player gets **8** cards. How many cards were dealt?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "The story says \"equally\", but the **total** is missing! So times: 5 × 8 = **40** cards."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ms Kaur has **28** markers. She puts **4** on each table. How many tables get markers?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "You know the total and the size of each group: 28 ÷ 4 = **7** tables."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**24** kids get into teams of **4**. How many teams are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "24 ÷ 4 = **6** teams, because 6 × 4 = 24."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A bike rack has **18** bike wheels in it. Each bike has **2** wheels. How many bikes are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "18 ÷ 2 = **9** bikes."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Choose **all** the stories you would solve with **×**.",
+      "choices": [
+        "8 vans with 5 seats each. How many seats?",
+        "40 seats, 5 in each van. How many vans?",
+        "3 weeks of 7 days. How many days?",
+        "21 days. How many weeks?",
+        "10 packs of 4 batteries. How many batteries?"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Times when the total is missing: 8 × 5 = 40 seats, 3 × 7 = 21 days, 10 × 4 = 40 batteries. The others already know the total."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Hamid buys **3** tickets to the pool. Each ticket costs **$7**. How much does he pay?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "21",
+        "21.00"
+      ],
+      "explanation": "3 × 7 = **$21**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which sign goes in the box? **45 ☐ 5 = 9**",
+      "choices": [
+        "×",
+        "÷",
+        "+",
+        "−"
+      ],
+      "answer": 1,
+      "explanation": "45 ÷ 5 = **9**. (45 × 5, 45 + 5 and 45 − 5 are all much more than 9.)"
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A farmer plants **4** rows of tomatoes with **8** plants in each row. How many plants is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "explanation": "4 × 8: double 8 is 16, double 16 is **32**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "**5** friends share the cost of a **$45** picnic hamper equally. How much does each friend pay?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "9",
+        "9.00"
+      ],
+      "explanation": "$45 ÷ 5 = **$9**, because 9 × 5 = 45."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "There are **3** packs of **10** balloons. **6** balloons pop. The rest are shared equally between **4** tables. How many balloons does each table get?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "3 × 10 = 30 balloons. 30 − 6 = 24. Then 24 ÷ 4 = **6** for each table."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "The story: \"**24** pencils, **4** in each cup. How many cups?\" Tia wrote **24 × 4 = 96**. What should she have done?",
+      "choices": [
+        "24 ÷ 4 = 6 cups",
+        "24 + 4 = 28 cups",
+        "24 − 4 = 20 cups",
+        "4 × 4 = 16 cups"
+      ],
+      "answer": 0,
+      "explanation": "The total (24) is known, so divide: 24 ÷ 4 = **6** cups. 96 cups would be far too many!"
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A minibus does **5** trips with **10** people each trip. All those people are then put into tour groups of **5**. How many tour groups are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "5 × 10 = 50 people. 50 ÷ 5 = **10** groups."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which question has the answer **8**?",
+      "choices": [
+        "4 teams of 32 kids. How many kids?",
+        "8 kids with 4 pens each. How many pens?",
+        "32 kids in teams of 8. How many teams?",
+        "32 kids in 4 equal teams. How many in each team?"
+      ],
+      "answer": 3,
+      "explanation": "32 ÷ 4 = **8** in each team. The others are 128, 32 and 4."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Daniela bakes **3** trays of **10** cookies. She packs them into bags of **5**. How many bags does she fill?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "3 × 10 = 30 cookies. 30 ÷ 5 = **6** bags."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Each table in a café seats **4** people. There are **9** tables. **27** people are sitting down. How many seats are empty?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "9 × 4 = 36 seats. 36 − 27 = **9** empty seats."
+    },
+    {
+      "id": "q24",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Choose **all** the number sentences that match: \"**6** plates with **5** dumplings on each plate. How many dumplings?\"",
+      "choices": [
+        "6 × 5 = 30",
+        "5 + 5 + 5 + 5 + 5 + 5 = 30",
+        "6 + 5 = 11",
+        "6 × 6 = 36",
+        "5 × 5 = 25"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Six groups of 5 is 6 × 5 = 30, which is the same as adding six 5s."
+    }
+  ]
+}

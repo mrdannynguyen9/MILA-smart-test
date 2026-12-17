@@ -1,0 +1,162 @@
+{
+  "id": "rd160",
+  "programId": "daily-learning",
+  "order": 1160,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "Mary Anderson: Clearing the Way",
+  "blurb": "The story of the woman who invented the windscreen wiper after one snowy tram ride.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mary Anderson: Clearing the Way",
+      "kind": "Biography",
+      "body": "Next time you ride in a car on a rainy day, watch the windscreen wipers swish back and forth. It is hard to imagine driving without them. But about 120 years ago, nobody had invented them yet. The woman who thought of them was Mary Anderson.\n\n**A cold day in New York**\n\nMary Anderson was born in 1866 in Alabama, in the United States. She grew up to be a businesswoman who looked after buildings and land.\n\nIn the winter of 1902, Mary visited New York City. One day she rode on a streetcar, a kind of tram. It was snowing and sleeting, and the front window kept getting covered. Mary watched as the driver opened the window to wipe the glass, and sometimes stopped the streetcar to get out and clear it. Every time he opened the window, icy air blew in on the shivering passengers.\n\nMary thought there must be a better way.\n\n**The idea**\n\nBack home, Mary began to draw. Her idea was simple but clever. A handle inside the streetcar would be joined to an arm outside, with a rubber blade on it. When the driver turned the handle, the blade would sweep across the glass and push away the rain and snow. The driver could clear the window without opening it or leaving his seat. When it was not needed, the arm could be taken off.\n\nIn 1903, Mary was given a patent for her invention. A patent is an official paper that says an invention belongs to the person who thought of it.\n\n**Nobody was interested**\n\nMary tried to sell her idea to a company, but they said no. They did not think it would ever make money. Some people even thought a moving blade would distract drivers.\n\nAt that time, there were very few cars on the roads. But as the years went by, more and more people bought cars. Soon, windscreen wipers became something every car needed. By then, Mary's patent had run out, so she never earned money from her idea.\n\n**Remembered today**\n\nOther inventors later improved the design. One woman, Charlotte Bridgwood, invented a wiper that was powered by electricity, so the driver did not have to turn a handle.\n\nMary Anderson died in 1953. Today, she is remembered as the inventor of the windscreen wiper. Her story shows that a good idea can start with noticing a small problem, like a cold, wet tram driver, and thinking, \"There must be a better way.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where was Mary when she had the idea for windscreen wipers?",
+      "choices": [
+        "riding a streetcar in New York City",
+        "driving a car in Alabama",
+        "sailing on a ship",
+        "working in a car factory"
+      ],
+      "answer": 0,
+      "explanation": "The section **A cold day in New York** tells how she rode on a streetcar in New York in the winter of 1902."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "In this text, a **streetcar** is",
+      "choices": [
+        "a car parked on the street.",
+        "a type of taxi.",
+        "a toy car.",
+        "a kind of tram."
+      ],
+      "answer": 3,
+      "explanation": "The text explains: \"she rode on a streetcar, a kind of tram.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why were the passengers \"shivering\"?",
+      "choices": [
+        "The streetcar had no roof.",
+        "They had forgotten their coats.",
+        "Icy air blew in every time the driver opened the window.",
+        "The driver turned on a fan."
+      ],
+      "answer": 2,
+      "explanation": "The text says, \"Every time he opened the window, icy air blew in on the shivering passengers.\""
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Mary's life in order.",
+      "items": [
+        "Mary was born in Alabama.",
+        "She rode on a streetcar in the snow.",
+        "She drew her idea for a wiper.",
+        "She was given a patent.",
+        "A company said no to her idea."
+      ],
+      "explanation": "The biography follows the order of her life: born in 1866, a trip to New York in 1902, drawing the idea, a patent in 1903, then a company saying no."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Mary's wiper work?",
+      "choices": [
+        "It used electricity to melt the snow.",
+        "The driver turned a handle inside to move a rubber blade across the glass.",
+        "It sprayed hot water onto the window.",
+        "The passengers pushed it by hand."
+      ],
+      "answer": 1,
+      "explanation": "The section **The idea** says that when the driver turned the handle, the rubber blade would \"sweep across the glass\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "A **patent** is",
+      "choices": [
+        "an official paper saying an invention belongs to the person who thought of it.",
+        "a type of rubber.",
+        "a drawing of a car.",
+        "money paid to an inventor."
+      ],
+      "answer": 0,
+      "explanation": "The text gives the meaning: \"A patent is an official paper that says an invention belongs to the person who thought of it.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Mary never earn money from windscreen wipers?",
+      "choices": [
+        "She gave her idea away for free.",
+        "Her wiper did not work.",
+        "Cars were never built with wipers.",
+        "By the time cars were common, her patent had run out."
+      ],
+      "answer": 3,
+      "explanation": "The text says that when wipers became something every car needed, \"Mary's patent had run out\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want readers to learn from Mary's story?",
+      "choices": [
+        "Riding on trams is dangerous.",
+        "Inventors always become rich.",
+        "Good ideas can come from noticing a small problem and looking for a better way.",
+        "Only famous people can invent things."
+      ],
+      "answer": 2,
+      "explanation": "The last paragraph says a good idea \"can start with noticing a small problem\"."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The text says Mary thought \"there must be a better way\", and the last sentence repeats these words. Why?",
+      "choices": [
+        "because the writer forgot it was already written",
+        "to link the end back to the moment her invention began",
+        "to show Mary was still cold",
+        "to start a new story about trams"
+      ],
+      "answer": 1,
+      "explanation": "Repeating Mary's thought at the end reminds readers that her whole invention started with that one idea on the snowy streetcar."
+    }
+  ]
+}

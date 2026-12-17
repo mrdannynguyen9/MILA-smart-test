@@ -1,0 +1,149 @@
+{
+  "id": "rd158",
+  "programId": "daily-learning",
+  "order": 1158,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Haul Away! A Sea Shanty",
+  "blurb": "Sing along with the crew of the Silver Petrel on their long voyage south.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Haul Away! A Sea Shanty",
+      "kind": "Poem",
+      "body": "We sailed from the grey old harbour,\nwith the gulls crying out from the shore,\nand the ship was the Silver Petrel,\nand the sea was a wide open door.\nSo it's heave away, haul away, pull, crew, pull,\nwith the wind in the sails and the hold all full!\n\nThe captain stood at the wheel, mates,\nwith a beard like a tangle of rope.\nHe said, \"We're bound for the south lands,\nwith a cargo of tools and of hope.\"\nSo it's heave away, haul away, pull, crew, pull,\nwith the wind in the sails and the hold all full!\n\nThe cook made porridge for breakfast,\nand porridge for lunch and for tea,\ntill we dreamed every night of a pudding\nand a peach from a real peach tree.\nSo it's heave away, haul away, pull, crew, pull,\nwith the wind in the sails and the hold all full!\n\nWe sang as we hauled on the ropes, mates,\nso we'd all pull together as one,\nfor a rope may be heavy for one sailor,\nbut with twenty, the job's quickly done.\nSo it's heave away, haul away, pull, crew, pull,\nwith the wind in the sails and the hold all full!\n\nWe were rocked by the wild green rollers,\nwe were soaked by the cold white spray.\nWe saw whales, and an albatross gliding,\nand the stars that showed us the way.\nSo it's heave away, haul away, pull, crew, pull,\nwith the wind in the sails and the hold all full!\n\nThen one morning a sailor shouted,\n\"I can see it! There's land ahead!\"\nAnd we cheered till the cook dropped his porridge,\nand the captain stood on his head!\nSo it's heave away, haul away, pull, crew, pull,\nwe have crossed the wide ocean, and our hearts are full!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was the name of the ship?",
+      "choices": [
+        "the Grey Harbour",
+        "the Silver Petrel",
+        "the Albatross",
+        "the Red Captain"
+      ],
+      "answer": 1,
+      "explanation": "The first verse says, \"the ship was the Silver Petrel\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The captain had \"a beard like a tangle of rope\". This tells you his beard was",
+      "choices": [
+        "short and neat.",
+        "made of real rope.",
+        "thick, rough and messy.",
+        "bright red."
+      ],
+      "answer": 2,
+      "explanation": "A tangle of rope is twisted and messy, so the captain's beard must have been wild and bushy."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the sailors dream \"of a pudding / and a peach from a real peach tree\"?",
+      "choices": [
+        "They were tired of eating porridge at every meal.",
+        "They had never eaten a peach before.",
+        "The cook made puddings every night.",
+        "Peach trees grew on the ship."
+      ],
+      "answer": 0,
+      "explanation": "The cook made \"porridge for breakfast, / and porridge for lunch and for tea\", so the sailors longed for something different."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "According to the poem, why did the sailors sing as they hauled the ropes?",
+      "choices": [
+        "to keep the captain awake",
+        "to scare away the whales",
+        "to call the gulls",
+        "so they would all pull together at the same time"
+      ],
+      "answer": 3,
+      "explanation": "The fourth verse says they sang \"so we'd all pull together as one\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "The lines \"So it's heave away, haul away, pull, crew, pull\" come back after every verse. This kind of repeated part is called",
+      "choices": [
+        "a chorus.",
+        "a title.",
+        "a heading.",
+        "a question."
+      ],
+      "answer": 0,
+      "explanation": "A chorus is a part of a song or poem that is repeated after each verse, so everyone can join in."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things did the sailors see on the journey? Choose **three**.",
+      "choices": [
+        "whales",
+        "an albatross",
+        "a lighthouse",
+        "the stars",
+        "a pirate ship"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The fifth verse says, \"We saw whales, and an albatross gliding, / and the stars that showed us the way.\""
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that rhymes with **spray**.",
+      "sentence": "and the stars that showed us the way.",
+      "answer": [
+        7
+      ],
+      "explanation": "Spray and way end with the same sound, \"ay\". They rhyme at the ends of two lines in the fifth verse."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How do the sailors feel in the last verse?",
+      "choices": [
+        "sad that the journey is over",
+        "overjoyed that they have reached land",
+        "worried about the weather",
+        "cross with the cook"
+      ],
+      "answer": 1,
+      "explanation": "They \"cheered till the cook dropped his porridge\", and the last line says \"our hearts are full\"."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "rd123",
+  "programId": "daily-learning",
+  "order": 1123,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Grampians Camping Diary",
+  "blurb": "A diary of a family camping trip to the Grampians: kangaroos, a tight squeeze and a waterfall rainbow.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Grampians Camping Diary",
+      "kind": "Diary",
+      "body": "**Friday**\n\nWe finally arrived at Halls Gap just before dark, after a long drive from Melbourne. Halls Gap is a little town right at the bottom of the Grampians, a huge range of rocky sandstone mountains. The Grampians also have an Aboriginal name, Gariwerd. While Papa and Mum put up the tent, my little sister Ines and I walked to the big grassy oval in town. There were about fifty kangaroos on it, munching the grass like a flock of sheep! One had a joey poking its head out of her pouch.\n\n**Saturday**\n\nToday we climbed to the Pinnacle. The track went up through a steep rocky gully called the Grand Canyon. Then we had to squeeze sideways through Silent Street, a narrow gap between two tall rock walls. It was cool and shady in there, and our voices sounded strange and hollow. Ines held Papa's hand the whole way, but she didn't complain once.\n\nAt the top, the Pinnacle sticks out from the cliff like the front of a ship. We could see the whole town below us, tiny as a toy village, and the lake glittering in the distance. My legs were wobbly, but it was worth it.\n\n**Sunday**\n\nIt rained all morning, so we played cards in the tent and listened to the drops drumming on the roof. Ines won four games in a row, which is very annoying.\n\nAfter lunch the sun came out, and we drove to MacKenzie Falls. The track down has lots of steps, and Mum counted every one out loud. At the bottom, the falls thundered into a dark pool, and the spray blew into our faces. When the sun shone through the mist, a rainbow appeared.\n\nLate in the afternoon, we visited a rock shelter where Aboriginal people made art on the rock a very long time ago. There were rows of small red hand shapes on the rock. Papa said we must never touch them, because they are precious and belong to the Aboriginal people of this Country.\n\n**Monday**\n\nWe packed up early. As we drove out of the park, an emu strolled across the road in front of our car, as if it owned the place. Papa had to stop and wait.\n\nMy favourite part was Silent Street. Ines says hers was winning at cards."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did the children see on the oval in Halls Gap?",
+      "choices": [
+        "a flock of sheep",
+        "a cricket match",
+        "a big group of kangaroos eating grass",
+        "emus building nests"
+      ],
+      "answer": 2,
+      "explanation": "The diary says \"There were about fifty kangaroos on it, munching the grass\"."
+    },
+    {
+      "id": "q2",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **push through a tight space**.",
+      "sentence": "Then we had to squeeze sideways through Silent Street, a narrow gap between two tall rock walls.",
+      "answer": [
+        4
+      ],
+      "explanation": "To squeeze through something means to push your body through a very tight space."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Ines \"held Papa's hand the whole way, but she didn't complain once.\" What does this show about Ines?",
+      "choices": [
+        "She was a bit nervous but still brave.",
+        "She was bored of walking.",
+        "She was angry with Papa.",
+        "She had been there many times before."
+      ],
+      "answer": 0,
+      "explanation": "Holding Papa's hand shows she felt unsure, but not complaining shows she was brave."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"We could see the whole town below us, tiny as a toy village.\" What does this tell you?",
+      "choices": [
+        "The town was full of toy shops.",
+        "They were so high up that the town looked very small.",
+        "Halls Gap is the smallest town in Australia.",
+        "The town was made of toys."
+      ],
+      "answer": 1,
+      "explanation": "From high on the Pinnacle, the real town looked as small as a toy one."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the trip in order.",
+      "items": [
+        "They saw kangaroos on the oval.",
+        "They squeezed through Silent Street.",
+        "They played cards in the tent.",
+        "They saw a rainbow at MacKenzie Falls.",
+        "An emu walked across the road."
+      ],
+      "explanation": "The diary goes day by day: Friday (kangaroos), Saturday (Silent Street), Sunday (cards, then the falls) and Monday (the emu)."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is this diary organised?",
+      "choices": [
+        "in parts for each day of the trip, in order",
+        "by the animals they saw, from biggest to smallest",
+        "as a list of steps to follow",
+        "with the most exciting day first"
+      ],
+      "answer": 0,
+      "explanation": "Each part starts with the name of a day: Friday, Saturday, Sunday and Monday."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Papa say they must never touch the hand shapes on the rock?",
+      "choices": [
+        "The paint was still wet.",
+        "The rock was too hot.",
+        "Touching them would make the rain come.",
+        "The paintings are very old, precious and belong to the Aboriginal people of that Country."
+      ],
+      "answer": 3,
+      "explanation": "Papa said \"they are precious and belong to the Aboriginal people of this Country\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Ines won four games in a row, which is very annoying.\" What does this tell you about the writer?",
+      "choices": [
+        "The writer doesn't know how to play cards.",
+        "The writer wanted the rain to keep going.",
+        "The writer doesn't like losing to a younger sister.",
+        "The writer helped Ines to win."
+      ],
+      "answer": 2,
+      "explanation": "Calling it \"very annoying\" is a funny way of saying the writer didn't enjoy losing to Ines."
+    }
+  ]
+}

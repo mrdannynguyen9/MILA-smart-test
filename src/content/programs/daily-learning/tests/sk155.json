@@ -1,0 +1,338 @@
+{
+  "id": "sk155",
+  "programId": "daily-learning",
+  "order": 155,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Strategy: Guess, Check and Improve",
+  "blurb": "Today you'll solve problems by guessing, checking your guess, and making a better one.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Guess, check, improve",
+      "body": "**Two numbers add up to 30. One is 6 more than the other.**\n\n**Guess** two numbers, **check** them, then make a **better** guess.\n\n10 and 20 are 10 apart: too far. 13 and 17 are only 4 apart: too close. **12 and 18** work!",
+      "image": "<svg viewBox='0 0 510 202' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='8' width='150' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='85' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Guess</text><rect x='160' y='8' width='170' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='245' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Add up to 30?</text><rect x='330' y='8' width='170' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='415' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6 apart?</text><rect x='10' y='54' width='150' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 and 20</text><rect x='160' y='54' width='170' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='245' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44'>yes</text><rect x='330' y='54' width='170' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='415' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44'>no, 10 apart</text><rect x='10' y='100' width='150' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>13 and 17</text><rect x='160' y='100' width='170' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='245' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44'>yes</text><rect x='330' y='100' width='170' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='415' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44'>no, 4 apart</text><rect x='10' y='146' width='150' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='85' y='175.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12 and 18</text><rect x='160' y='146' width='170' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='245' y='175.48' font-size='18' text-anchor='middle' fill='#1F2A44'>yes</text><rect x='330' y='146' width='170' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='415' y='175.48' font-size='18' text-anchor='middle' fill='#1F2A44'>yes!</text></svg>"
+    },
+    {
+      "title": "Use a table",
+      "body": "A farm has **chickens** (2 legs) and **dogs** (4 legs). There are **5 animals** and **14 legs**.\n\nGuess 2 chickens and 3 dogs: 16 legs, too many. Swap a dog for a chicken: **3 chickens and 2 dogs** make 14 legs.",
+      "image": "<svg viewBox='0 0 500 156' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='8' width='110' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='65' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Chickens</text><rect x='120' y='8' width='90' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='165' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Dogs</text><rect x='210' y='8' width='160' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='290' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Legs</text><rect x='370' y='8' width='120' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='430' y='37.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Check</text><rect x='10' y='54' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='120' y='54' width='90' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='165' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44'>3</text><rect x='210' y='54' width='160' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='290' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44'>4 + 12 = 16</text><rect x='370' y='54' width='120' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='430' y='83.48' font-size='18' text-anchor='middle' fill='#1F2A44'>too many</text><rect x='10' y='100' width='110' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='65' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='120' y='100' width='90' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='165' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44'>2</text><rect x='210' y='100' width='160' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='290' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44'>6 + 8 = 14</text><rect x='370' y='100' width='120' height='46' rx='0' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2'/><text x='430' y='129.48' font-size='18' text-anchor='middle' fill='#1F2A44'>yes!</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "Two numbers add up to **10**. One is **4 more** than the other. What are they?",
+        "choices": [
+          "5 and 5",
+          "4 and 6",
+          "3 and 7",
+          "2 and 8"
+        ],
+        "answer": 2,
+        "explanation": "3 + 7 = 10, and 7 is **4 more** than 3."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **20**. One is **4 more** than the other. What is the **bigger** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "12"
+      ],
+      "explanation": "Try 8 and 12: 8 + 12 = 20, and 12 is 4 more than 8. The bigger number is **12**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **22**. One is **2 more** than the other. Which pair is it?",
+      "choices": [
+        "11 and 11",
+        "10 and 12",
+        "9 and 13",
+        "10 and 14"
+      ],
+      "answer": 1,
+      "explanation": "10 + 12 = 22, and 12 is 2 more than 10. (9 and 13 are 4 apart, and 10 + 14 is 24.)"
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Tom is **3 years older** than his sister. Their ages add up to **15**. How old is **Tom**?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "explanation": "Try Tom 9, sister 6: 9 + 6 = 15, and 9 is 3 more than 6. Tom is **9**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Pens cost **$3** and rulers cost **$2**. Lily bought **5** things and spent **$13**. How many **pens** did she buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 pens and 2 rulers: $9 + $4 = $13. So **3** pens."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A yard has **chickens** (2 legs) and **dogs** (4 legs). There are **4** animals and **12** legs. How many **dogs** are there?",
+      "choices": [
+        "1",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 3,
+      "explanation": "2 chickens and 2 dogs: 4 + 8 = **12** legs."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **25**. One is **5 more** than the other. What is the **smaller** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "10 and 15: 10 + 15 = 25, and 15 is 5 more than 10. The smaller number is **10**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Apples come in bags of **3** and bags of **5**. Ava bought **2** bags and got **8** apples. Which bags did she buy?",
+      "choices": [
+        "One bag of 3 and one bag of 5",
+        "Two bags of 3",
+        "Two bags of 5",
+        "Three bags of 3"
+      ],
+      "answer": 0,
+      "explanation": "3 + 5 = **8**. Two bags of 3 make 6 and two bags of 5 make 10."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Mum is **4 times** as old as Ana. Their ages add up to **40**. How old is **Ana**?",
+      "inputMode": "numeric",
+      "answer": [
+        "8"
+      ],
+      "explanation": "Try Ana 8: Mum is 4 × 8 = 32, and 8 + 32 = 40. Ana is **8**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Adult tickets cost **$10** and child tickets cost **$5**. A family bought **5** tickets for **$35**. How many **adult** tickets did they buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "2 adults and 3 children: $20 + $15 = $35. So **2** adult tickets."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A farm has **chickens** and **cows**: **6** animals with **16** legs. Leo guessed 3 chickens and 3 cows, but that makes **18** legs. What should he try next?",
+      "choices": [
+        "More cows and fewer chickens",
+        "The same guess again",
+        "More chickens and fewer cows",
+        "More of both animals"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 430 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='8' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='75' y='37.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Chickens</text><rect x='140' y='8' width='110' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='195' y='37.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cows</text><rect x='250' y='8' width='170' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='335' y='37.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Legs</text><rect x='10' y='54' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='75' y='83.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='140' y='54' width='110' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='195' y='83.84' font-size='19' text-anchor='middle' fill='#1F2A44'>3</text><rect x='250' y='54' width='170' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='335' y='83.84' font-size='19' text-anchor='middle' fill='#1F2A44'>6 + 12 = 18</text></svg>",
+      "explanation": "18 legs is **too many**. Cows have more legs, so he should swap a cow for a chicken."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Finish Leo's problem: chickens and cows, **6** animals, **16** legs. How many **cows** are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "4 chickens and 2 cows: 8 + 8 = **16** legs. So **2** cows."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Jai has **6 more** stickers than Remy. Together they have **30**. How many stickers does **Jai** have?",
+      "inputMode": "numeric",
+      "answer": [
+        "18"
+      ],
+      "explanation": "Remy 12, Jai 18: 12 + 18 = 30, and 18 is 6 more than 12. Jai has **18**."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **15**. One number is **double** the other. What are they?",
+      "choices": [
+        "7 and 8",
+        "4 and 11",
+        "5 and 10",
+        "3 and 12"
+      ],
+      "answer": 2,
+      "explanation": "5 + 10 = 15, and 10 is double 5."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Mia has **7** coins. They are all **10c** and **20c** coins, and they make **$1**. How many **20c** coins does she have?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 coins of 20c = 60c and 4 coins of 10c = 40c. 60c + 40c = $1, and 3 + 4 = 7 coins. So **3**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.word-problems",
+      "prompt": "Posters cost **$5** and stickers cost **$2**. Choose **all** the ways to spend **exactly $30**.",
+      "choices": [
+        "2 posters and 10 stickers",
+        "3 posters and 7 stickers",
+        "4 posters and 5 stickers",
+        "5 posters and 2 stickers"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "2 posters + 10 stickers = $10 + $20 = $30. 4 posters + 5 stickers = $20 + $10 = $30. The other two make $29."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **50**. One is **20 more** than the other. What is the **bigger** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "35"
+      ],
+      "explanation": "15 and 35: 15 + 35 = 50, and 35 is 20 more than 15. The bigger number is **35**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A park has bikes (2 wheels) and trikes (3 wheels). There are **9** of them with **22** wheels. How many **trikes** are there?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "5 bikes and 4 trikes: 10 + 12 = **22** wheels. So **4** trikes."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "For the bikes and trikes problem, Ella guessed 6 bikes and 3 trikes. That makes 12 + 9 = **21** wheels, just **1** short. What should she change?",
+      "choices": [
+        "Swap one bike for a trike",
+        "Swap one trike for a bike",
+        "Add one more bike",
+        "Take away one trike"
+      ],
+      "answer": 0,
+      "explanation": "A trike has **1 more** wheel than a bike. Swapping one bike for a trike adds 1 wheel and keeps 9 of them."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "A café packs muffins in boxes of **4** and boxes of **5**. It filled **7** boxes with **31** muffins. How many boxes of **5** did it fill?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "4 boxes of 4 = 16 and 3 boxes of 5 = 15. 16 + 15 = 31. So **3** boxes of 5."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Three numbers **in a row** (like 4, 5, 6) add up to **36**. What is the **smallest** of the three numbers?",
+      "inputMode": "numeric",
+      "answer": [
+        "11"
+      ],
+      "explanation": "11 + 12 + 13 = 36. The smallest is **11**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "In a quiz, a right answer scores **5** points and a wrong answer scores **2** points for trying. Zac answered **8** questions and scored **31** points. How many did he get **right**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "5 right = 25 points and 3 wrong = 6 points. 25 + 6 = 31. So **5** right."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "I am a number **between 20 and 30**. You say me when you count by **3s**, and also when you count by **4s**. What number am I?",
+      "choices": [
+        "21",
+        "28",
+        "27",
+        "24"
+      ],
+      "answer": 3,
+      "explanation": "Counting by 3s: 21, 24, 27. Counting by 4s: 24, 28. Only **24** is in both."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Hats cost **$4** and scarves cost **$5**. Saanvi spent **exactly $23** and bought at least one of each. How many **scarves** did she buy?",
+      "inputMode": "numeric",
+      "answer": [
+        "3"
+      ],
+      "explanation": "3 scarves = $15 and 2 hats = $8. $15 + $8 = $23. So **3** scarves."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Two numbers add up to **40**. One number is **3 times** the other. What are they?",
+      "choices": [
+        "20 and 20",
+        "10 and 30",
+        "13 and 27",
+        "8 and 32"
+      ],
+      "answer": 1,
+      "explanation": "10 + 30 = 40, and 30 is 3 × 10. (32 is 4 times 8, not 3 times.)"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "rd147",
+  "programId": "daily-learning",
+  "order": 1147,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Tides: Why the Sea Comes and Goes",
+  "blurb": "Find out why the sea creeps up and down the beach every day.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Tides: Why the Sea Comes and Goes",
+      "kind": "Information",
+      "body": "If you spend a whole day at the beach, you may notice something strange. In the morning, the waves might reach almost to your towel. By the afternoon, the water has crept far away, leaving wet sand, shells and rock pools behind. The sea has not gone anywhere. It has simply changed its level. These changes are called tides.\n\n**High tide and low tide**\n\nWhen the sea comes up the beach to its highest point, it is high tide. When it drops back to its lowest point, it is low tide. At most beaches, there are usually two high tides and two low tides each day. Each day, the tides happen a little later than the day before, so the times keep changing.\n\n**The Moon's pull**\n\nTides are caused mainly by the Moon. The Moon is a long way away, but it still pulls on Earth. Its pull makes the ocean bulge out a little on the side of Earth facing the Moon. There is also a bulge of water on the opposite side of Earth. As Earth spins, each beach moves through the bulges and the dips between them. When your beach passes through a bulge, the water rises. When it passes through a dip, the water falls.\n\nThe Sun pulls on the oceans too, but less strongly. When the Sun and the Moon line up, at full moon and new moon, they pull together. Then the high tides are higher and the low tides are lower than usual. These are called spring tides, even though they have nothing to do with the season of spring.\n\n**Big tides and small tides**\n\nTides are not the same size everywhere. At some beaches, the water only rises and falls a little. In parts of the Kimberley, in Western Australia, the sea can rise and fall more than 10 metres. The biggest tides in the world are in the Bay of Fundy in Canada.\n\n**Tides and people**\n\nPeople have watched the tides for thousands of years. Fishers use them to know when fish will come close to shore. Ships wait for high tide so they can sail into shallow harbours safely. Children who love exploring know that low tide is the best time to peer into rock pools.\n\nTides can also be dangerous. A sandbar or a rocky island that is easy to walk to at low tide can be cut off by water a few hours later. That is why it is smart to check the tide times before you explore."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "In this text, **tides** are",
+      "choices": [
+        "big waves made by storms.",
+        "the rising and falling of the sea's level.",
+        "small pools left on the rocks.",
+        "currents that pull swimmers out to sea."
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says the sea \"has simply changed its level. These changes are called tides.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "At most beaches, how many high tides are there each day?",
+      "choices": [
+        "two",
+        "one",
+        "four",
+        "twelve"
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"At most beaches, there are usually two high tides and two low tides each day.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What mainly causes the tides?",
+      "choices": [
+        "the wind blowing the water",
+        "rain filling up the sea",
+        "whales moving through the water",
+        "the pull of the Moon"
+      ],
+      "answer": 3,
+      "explanation": "The heading **The Moon's pull** is followed by \"Tides are caused mainly by the Moon.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why are spring tides bigger than usual tides?",
+      "choices": [
+        "It always rains more in spring.",
+        "The Moon comes closer to the beach.",
+        "The Sun and the Moon pull together at the same time.",
+        "The Sun stops pulling on the ocean."
+      ],
+      "answer": 2,
+      "explanation": "The text says when the Sun and Moon line up, \"they pull together\", so high tides are higher and low tides are lower."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"These are called spring tides, even though they have nothing to do with the season of spring.\" Why does the writer add the last part?",
+      "choices": [
+        "so readers don't think spring tides only happen in spring",
+        "to tell readers spring is the best season for swimming",
+        "to explain why flowers grow by the sea",
+        "to show the writer's favourite season"
+      ],
+      "answer": 0,
+      "explanation": "The word \"spring\" might trick readers. The writer explains that spring tides can happen at any time of year."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How do tides help people, according to the text? Choose **three**.",
+      "choices": [
+        "Fishers know when fish come close to shore.",
+        "Ships can sail into shallow harbours at high tide.",
+        "Tides make the water warmer for swimmers.",
+        "Children can explore rock pools at low tide.",
+        "Tides make sandcastles last longer."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The section **Tides and people** talks about fishers, ships waiting for high tide and children exploring rock pools at low tide."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why should you check the tide times before walking out to a rocky island?",
+      "choices": [
+        "The island might float away at high tide.",
+        "Rock pools disappear at low tide.",
+        "The Moon is too bright at low tide.",
+        "The water could rise and stop you getting back."
+      ],
+      "answer": 3,
+      "explanation": "The last paragraph says a rocky island that is easy to reach at low tide \"can be cut off by water a few hours later\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **Big tides and small tides** mostly about?",
+      "choices": [
+        "why the tides change times each day",
+        "how the size of tides is different in different places",
+        "how the Sun pulls on the ocean",
+        "when to look in rock pools"
+      ],
+      "answer": 1,
+      "explanation": "This section compares beaches where the water \"only rises and falls a little\" with places like the Kimberley and the Bay of Fundy."
+    }
+  ]
+}

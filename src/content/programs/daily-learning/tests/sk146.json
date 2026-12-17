@@ -1,0 +1,371 @@
+{
+  "id": "sk146",
+  "programId": "daily-learning",
+  "order": 146,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02"
+  ],
+  "title": "Balances, Grams and Kilograms",
+  "blurb": "Today you'll read balances and compare masses in grams and kilograms.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "The heavier side goes down",
+      "body": "A **balance** shows which thing is **heavier**. The heavier side goes **down**. The lighter side goes **up**.\n\nHere the pineapple side is down, so the pineapple is **heavier than 1 kg**.\n\nIf the balance is **level**, both sides have the **same mass**.",
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 260.1471951685751 Q98.16859789359819 286.1471951685751 183.1685978935982 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='98.1686' cy='218.747' r='41.4' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='224.747' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>pineapple</text><line x1='311.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 199.8528048314249 Q381.8314021064018 225.8528048314249 466.8314021064018 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='352.8,199.8528048314249 410.8,199.8528048314249 402.8,159.8528048314249 360.8,159.8528048314249' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='185.853' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 kg</text><line x1='98.1686' y1='180.147' x2='381.831' y2='119.853' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>"
+    },
+    {
+      "title": "Grams and kilograms",
+      "body": "Light things are measured in **grams (g)**. Heavy things are measured in **kilograms (kg)**.\n\n**1 kg = 1000 g**, so **2 kg = 2000 g** and half a kilogram is **500 g**.\n\nThe balance is level, so the bag of rice is **500 g**.",
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='65' y='186' width='60' height='44' rx='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='95' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>rice</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='356.0,230.0 414.0,230.0 406.0,190.0 364.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='385' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>500 g</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.measure",
+        "prompt": "Look at the balance. Which is **heavier**?",
+        "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 260.1471951685751 Q98.16859789359819 286.1471951685751 183.1685978935982 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='98.1686' cy='234.147' r='26' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='240.147' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>apple</text><line x1='311.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 199.8528048314249 Q381.8314021064018 225.8528048314249 466.8314021064018 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='381.831' cy='172.253' r='27.6' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='178.253' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>orange</text><line x1='98.1686' y1='180.147' x2='381.831' y2='119.853' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+        "choices": [
+          "The orange",
+          "The apple",
+          "They are the same",
+          "You can not tell"
+        ],
+        "answer": 1,
+        "explanation": "The **apple** side is lower, so the apple is heavier."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Look at the balance. Which is **heavier**?",
+      "choices": [
+        "The book",
+        "The pencil case",
+        "They are the same",
+        "You can not tell"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 260.1471951685751 Q98.16859789359819 286.1471951685751 183.1685978935982 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='68.1686' y='216.147' width='60' height='44' rx='6' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='244.147' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>book</text><line x1='311.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 199.8528048314249 Q381.8314021064018 225.8528048314249 466.8314021064018 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='324.331' y='155.853' width='115' height='44' rx='6' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='183.853' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>pencil case</text><line x1='98.1686' y1='180.147' x2='381.831' y2='119.853' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "The **book** side has gone down, so the book is heavier."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Look at the balance. What does it show?",
+      "choices": [
+        "The shoe is heavier",
+        "The teddy is heavier",
+        "The shoe is bigger",
+        "The shoe and the teddy have the same mass"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='65' y='186' width='60' height='44' rx='6' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='95' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>shoe</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='385' cy='204' r='26' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='385' y='210' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>teddy</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "The balance is **level**, so both things have the **same mass**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "How many **grams** make **1 kilogram**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "1000"
+      ],
+      "explanation": "1 kg = **1000 g**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use for the mass of a **strawberry**?",
+      "choices": [
+        "grams",
+        "kilograms",
+        "metres",
+        "litres"
+      ],
+      "answer": 0,
+      "explanation": "A strawberry is very light, so use **grams**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "The balance is level. What is the mass of the **box**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "300"
+      ],
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='65' y='186' width='60' height='44' rx='6' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='95' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>box</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='292.0,230.0 350.0,230.0 342.0,190.0 300.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='321' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100 g</text><polygon points='356.0,230.0 414.0,230.0 406.0,190.0 364.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='385' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100 g</text><polygon points='420.0,230.0 478.0,230.0 470.0,190.0 428.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='449' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100 g</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "The box balances three 100 g weights. 100 + 100 + 100 = **300 g**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which unit would you use for the mass of a **dog**?",
+      "choices": [
+        "grams",
+        "centimetres",
+        "kilograms",
+        "millilitres"
+      ],
+      "answer": 2,
+      "explanation": "A dog is heavy, so use **kilograms**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "How many **grams** are in **2 kg**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "2000"
+      ],
+      "explanation": "1 kg is 1000 g, so 2 kg is **2000 g**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Look at the balance. What can you say about the **cabbage**?",
+      "choices": [
+        "It is heavier than 2 kg",
+        "It is lighter than 2 kg",
+        "It is exactly 2 kg",
+        "It is 20 kg"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='199.853' x2='98.1686' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='199.853' x2='98.1686' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 199.8528048314249 Q98.16859789359819 225.8528048314249 183.1685978935982 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='98.1686' cy='165.853' r='34' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='170.853' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cabbage</text><line x1='311.831' y1='260.147' x2='381.831' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='260.147' x2='381.831' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 260.1471951685751 Q381.8314021064018 286.1471951685751 466.8314021064018 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='352.8,260.1471951685751 410.8,260.1471951685751 402.8,220.14719516857508 360.8,220.14719516857508' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='246.147' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2 kg</text><line x1='98.1686' y1='119.853' x2='381.831' y2='180.147' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "The cabbage side is **up**, so it is **lighter** than the 2 kg weight."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "The balance is level. What is the mass of the **pear**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "150"
+      ],
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='63' cy='204' r='26' fill='#81C995' stroke='#1F2A44' stroke-width='2'/><text x='63' y='210' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>pear</text><polygon points='95.0,230.0 153.0,230.0 145.0,190.0 103.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='124' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50 g</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='356.0,230.0 414.0,230.0 406.0,190.0 364.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='385' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>200 g</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "Pear + 50 g = 200 g. 200 − 50 = **150 g**."
+    },
+    {
+      "id": "q10",
+      "type": "order",
+      "skill": "y3.measure",
+      "prompt": "Put these masses in order from **lightest** to **heaviest**.",
+      "items": [
+        "750 g",
+        "1 kg",
+        "1200 g",
+        "2 kg"
+      ],
+      "explanation": "1 kg = 1000 g and 2 kg = 2000 g. So 750 g, 1000 g, 1200 g, 2000 g."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which is heavier: **1 kg of feathers** or **1 kg of rocks**?",
+      "choices": [
+        "The feathers",
+        "The rocks",
+        "They are the same",
+        "You can not tell"
+      ],
+      "answer": 2,
+      "explanation": "Both are **1 kg**, so they have the same mass. The feathers just take up more space."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "How many **grams** are in **half a kilogram**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "500"
+      ],
+      "explanation": "1 kg is 1000 g. Half of 1000 is **500 g**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.measure",
+      "prompt": "Choose **all** the masses that are **more than 1 kg**.",
+      "choices": [
+        "1500 g",
+        "900 g",
+        "2 kg",
+        "1 kg 10 g",
+        "999 g"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "1 kg is 1000 g. 1500 g, 2 kg (2000 g) and 1 kg 10 g (1010 g) are more. 900 g and 999 g are less."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "The balance is level. The **3 balls** are all the same. What is the mass of **one** ball?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "200"
+      ],
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='37' cy='204' r='26' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='37' y='210' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>ball</text><circle cx='95' cy='204' r='26' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='95' y='210' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>ball</text><circle cx='153' cy='204' r='26' fill='#F28B82' stroke='#1F2A44' stroke-width='2'/><text x='153' y='210' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>ball</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='324.0,230.0 382.0,230.0 374.0,190.0 332.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='353' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>500 g</text><polygon points='388.0,230.0 446.0,230.0 438.0,190.0 396.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='417' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100 g</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "3 balls balance 600 g. 600 ÷ 3 = **200 g**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "What is the best estimate for the mass of a **loaf of bread**?",
+      "choices": [
+        "7 g",
+        "700 g",
+        "7 kg",
+        "70 kg"
+      ],
+      "answer": 1,
+      "explanation": "A loaf of bread is light enough to carry in one hand, but heavier than an apple: about **700 g**."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "**1 kg 250 g** is the same as how many **grams**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "1250"
+      ],
+      "explanation": "1 kg is 1000 g. 1000 + 250 = **1250 g**."
+    },
+    {
+      "id": "q17",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Look at both balances. Which is the **lightest**?",
+      "choices": [
+        "The ball",
+        "The cup",
+        "They are all the same",
+        "The toy car"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 480 760' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 260.1471951685751 Q98.16859789359819 286.1471951685751 183.1685978935982 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><circle cx='98.1686' cy='234.147' r='26' fill='#8AB4F8' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='240.147' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>ball</text><line x1='311.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 199.8528048314249 Q381.8314021064018 225.8528048314249 466.8314021064018 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='351.831' y='155.853' width='60' height='44' rx='6' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='183.853' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cup</text><line x1='98.1686' y1='180.147' x2='381.831' y2='119.853' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='240' y='360' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Balance 1</text><g transform='translate(0,380)'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='28.1686' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><line x1='168.169' y1='260.147' x2='98.1686' y2='180.147' stroke='#8C95A8' stroke-width='2'/><path d='M13.16859789359819 260.1471951685751 Q98.16859789359819 286.1471951685751 183.1685978935982 260.1471951685751' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='68.1686' y='216.147' width='60' height='44' rx='6' fill='#F7B6D2' stroke='#1F2A44' stroke-width='2'/><text x='98.1686' y='244.147' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cup</text><line x1='311.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><line x1='451.831' y1='199.853' x2='381.831' y2='119.853' stroke='#8C95A8' stroke-width='2'/><path d='M296.8314021064018 199.8528048314249 Q381.8314021064018 225.8528048314249 466.8314021064018 199.8528048314249' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='342.331' y='155.853' width='79' height='44' rx='6' fill='#FDD663' stroke='#1F2A44' stroke-width='2'/><text x='381.831' y='183.853' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>toy car</text><line x1='98.1686' y1='180.147' x2='381.831' y2='119.853' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/><text x='240' y='360' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Balance 2</text></g></svg>",
+      "explanation": "The ball is heavier than the cup, and the cup is heavier than the toy car. So the **toy car** is the lightest."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "A bag of flour has **2 kg** in it. Dad uses **750 g** for baking. How many **grams** are left?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "1250"
+      ],
+      "explanation": "2 kg = 2000 g. 2000 − 750 = **1250 g**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Which of these has a mass of **about 1 kg**?",
+      "choices": [
+        "a pineapple",
+        "a grape",
+        "a car",
+        "a shoelace"
+      ],
+      "answer": 0,
+      "explanation": "A pineapple is about **1 kg**. A grape and a shoelace are only a few grams, and a car is much heavier."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "The balance is level. The **2 cubes** are the same. What is the mass of **one** cube?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "500"
+      ],
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='32' y='186' width='60' height='44' rx='6' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='62' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cube</text><rect x='98' y='186' width='60' height='44' rx='6' fill='#C58AF9' stroke='#1F2A44' stroke-width='2'/><text x='128' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>cube</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><polygon points='356.0,230.0 414.0,230.0 406.0,190.0 364.0,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='385' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 kg</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "2 cubes balance 1 kg, which is 1000 g. Half of 1000 is **500 g**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "Each apple has a mass of **200 g**. **4 apples** balance a rockmelon. What is the mass of the **rockmelon**?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "800"
+      ],
+      "explanation": "4 × 200 = **800 g**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "Kim says **800 g** is heavier than **1 kg** because 800 is bigger than 1. What is wrong?",
+      "choices": [
+        "Nothing, she is right",
+        "1 kg is 100 g",
+        "1 kg is 1000 g, which is more than 800 g",
+        "You can not compare g and kg"
+      ],
+      "answer": 2,
+      "explanation": "Change to the same unit. 1 kg = **1000 g**, and 1000 g is heavier than 800 g."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.measure",
+      "prompt": "A box holds **5** tins. Each tin is **400 g**. What is the mass of all the tins in **kilograms**?",
+      "inputMode": "numeric",
+      "suffix": "kg",
+      "answer": [
+        "2"
+      ],
+      "explanation": "5 × 400 = 2000 g, and 2000 g is **2 kg**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.measure",
+      "prompt": "The balance is level. All the blocks are the same. What is the mass of **one** block?",
+      "choices": [
+        "150 g",
+        "300 g",
+        "600 g",
+        "100 g"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 480 340' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='240,150 200,320 280,320' fill='#C9B79C' stroke='#1F2A44' stroke-width='2.5'/><rect x='160' y='320' width='160' height='14' rx='4' fill='#A8916E' stroke='#1F2A44' stroke-width='2'/><line x1='25' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='165' y1='230' x2='95' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M10.0 230.0 Q95.0 256.0 180.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='31' y='186' width='61' height='44' rx='6' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='61.5' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>block</text><rect x='98' y='186' width='61' height='44' rx='6' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='128.5' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>block</text><line x1='315' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><line x1='455' y1='230' x2='385' y2='150' stroke='#8C95A8' stroke-width='2'/><path d='M300.0 230.0 Q385.0 256.0 470.0 230.0' fill='#E5E7EB' stroke='#1F2A44' stroke-width='2.5'/><rect x='322.5' y='186' width='61' height='44' rx='6' fill='#FCAD70' stroke='#1F2A44' stroke-width='2'/><text x='353' y='214' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>block</text><polygon points='389.5,230.0 447.5,230.0 439.5,190.0 397.5,190.0' fill='#AEB6C4' stroke='#1F2A44' stroke-width='2'/><text x='418.5' y='216' font-size='14' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300 g</text><line x1='95' y1='150' x2='385' y2='150' stroke='#1F2A44' stroke-width='7'/><circle cx='240' cy='150' r='8' fill='#E8504A' stroke='#1F2A44' stroke-width='2'/></svg>",
+      "explanation": "Take one block off each side and it stays level. Then 1 block balances **300 g**."
+    }
+  ]
+}

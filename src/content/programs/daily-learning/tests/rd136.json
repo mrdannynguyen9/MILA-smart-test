@@ -1,0 +1,144 @@
+{
+  "id": "rd136",
+  "programId": "daily-learning",
+  "order": 1136,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Orange and White Flags",
+  "blurb": "Ava is the fastest runner in Year 3, but on orienteering day speed isn't everything.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Orange and White Flags",
+      "kind": "Story",
+      "body": "\"Ready, set, go!\" called Mr Petrovic, and the Year 3 orienteering teams raced off into Banksia Reserve.\n\nAva sprinted ahead, her ponytail bouncing. Her partner, Hamid, trotted behind her, holding the map flat with both hands and frowning at it.\n\nThe job was simple. Somewhere in the reserve were eight orange and white flags, called controls. Each one had a little punch hanging from it. When you squeezed the punch onto your card, it made its own pattern of tiny holes, so the teachers would know you had really found it. The team that found all eight and got back first would win.\n\nAva was the fastest runner in Year 3, and she was sure they would win easily. She charged down the first track she saw.\n\n\"Ava, wait!\" puffed Hamid. \"I think it's the other way.\"\n\n\"No time to stop!\" Ava shouted over her shoulder.\n\nFive minutes later, they reached a fence. There was no flag. There was nothing at all, except a magpie, who stared at them as if they were very silly.\n\nAva bent over, panting. \"Okay,\" she admitted. \"Where is it?\"\n\nHamid turned the map so that the creek on the paper lined up with the real creek. He ran his finger along the blue line. \"The first flag is near where the creek bends, next to the big rock. We went the wrong way at the start.\"\n\nThis time Ava walked beside him. Hamid read the map and pointed. Ava spotted things with her sharp eyes: the wooden bridge, the burnt stump, the tall gum with the twisted trunk. Every time Hamid said, \"It should be near here,\" Ava found the flag. Punch, punch, punch. Their card filled with holes.\n\nThe last control was the trickiest. The map showed it by a fallen tree, but there were fallen trees everywhere. Hamid counted the paths. Ava climbed onto a log to look around. There, peeking out from under a branch, was a flash of orange and white.\n\nThey ran back to the finish together. They weren't first. Three teams were already there, drinking water and laughing.\n\nBut when Mr Petrovic checked the cards, two of those teams had missed a control. Only one team had all eight, and it wasn't the fastest. It was Ava and Hamid.\n\n\"Fast legs,\" said Mr Petrovic, \"and a sharp brain. That's what orienteering needs.\"\n\nAva grinned at Hamid. \"Next time,\" she said, \"you're in charge of the map from the start.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did teams prove they had found each control?",
+      "choices": [
+        "They took a photo of the flag.",
+        "They brought the flag back with them.",
+        "They squeezed the punch onto their card to make a pattern of holes.",
+        "They wrote the flag's number on their hand."
+      ],
+      "answer": 2,
+      "explanation": "Each punch made \"its own pattern of tiny holes, so the teachers would know you had really found it\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "At the start of the race, what did Ava think?",
+      "choices": [
+        "She was sure they would win easily because she was so fast.",
+        "She was worried she couldn't read the map.",
+        "She wanted Hamid to lead the way.",
+        "She didn't want to take part."
+      ],
+      "answer": 0,
+      "explanation": "The story says Ava \"was sure they would win easily\" because she was the fastest runner."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the author say the magpie \"stared at them as if they were very silly\"?",
+      "choices": [
+        "because magpies are scared of children",
+        "to show in a funny way that they had gone the wrong way",
+        "to show that the magpie was hungry",
+        "because the magpie was guarding the flag"
+      ],
+      "answer": 1,
+      "explanation": "Ava and Hamid had run to a fence with no flag. The staring magpie adds humour to their mistake."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Hamid turn the map so the creek on the paper lined up with the real creek?",
+      "choices": [
+        "so the map would dry out in the sun",
+        "because he was holding it upside down on purpose",
+        "so Ava could not see it",
+        "so the map would face the same way as the land around them"
+      ],
+      "answer": 3,
+      "explanation": "Lining up the map with real things, like the creek, helps you see which way to go."
+    },
+    {
+      "id": "q5",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **breathing fast and hard**.",
+      "sentence": "Ava bent over, panting.",
+      "answer": [
+        3
+      ],
+      "explanation": "Panting means breathing quickly and loudly after running hard."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Ava raced down the first track she saw.",
+        "They reached a fence with no flag.",
+        "Hamid lined up the map with the creek.",
+        "Ava climbed a log and spotted the last flag.",
+        "Mr Petrovic checked the cards."
+      ],
+      "explanation": "The story moves from Ava's mistake, to using the map, to finding the last flag and then the results."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Ava and Hamid win, even though they were not first back?",
+      "choices": [
+        "They were the only team that found all eight controls.",
+        "The teacher liked them best.",
+        "The other teams were disqualified for running.",
+        "They had the neatest card."
+      ],
+      "answer": 0,
+      "explanation": "Mr Petrovic found that other teams had missed a control. \"Only one team had all eight\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What lesson does Ava learn in this story?",
+      "choices": [
+        "Running fast is all you need to win.",
+        "Maps are not useful in the bush.",
+        "It is better to do things by yourself.",
+        "Working together and thinking carefully can be better than just rushing."
+      ],
+      "answer": 3,
+      "explanation": "Ava rushed and got lost. When she and Hamid used both his map skills and her sharp eyes, they won."
+    }
+  ]
+}

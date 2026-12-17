@@ -1,0 +1,149 @@
+{
+  "id": "rd126",
+  "programId": "daily-learning",
+  "order": 1126,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Slow but Sure",
+  "blurb": "Minh always loses at chess to his grandmother, until he learns her secret.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Slow but Sure",
+      "kind": "Story",
+      "body": "Every Sunday afternoon, after lunch, Bà Nội cleared the kitchen table and set out the chessboard. She always played the black pieces. Minh always played white, because white moves first, and Minh liked to be first.\n\nMinh played chess the way he did everything: fast. He zoomed his pieces across the board, snatching any of Bà's pieces he could reach. Bà played the opposite way. She sat very still, with her hands folded in her lap, and looked at the board for a long, long time before she moved. Sometimes Minh had time to fetch a drink, check on the cat and come back before she touched a piece.\n\nAnd every Sunday, Bà won.\n\n\"How do you always beat me?\" Minh grumbled one afternoon, after Bà had trapped his king in the corner yet again. \"You hardly even move.\"\n\nBà smiled and tapped the side of her head. \"Chậm mà chắc,\" she said. \"Slow but sure. You move with your hands, Minh. I move with my head.\"\n\nMinh frowned. He didn't like slow. Slow was boring. But he didn't like losing either, and losing was starting to feel very boring too.\n\nSo the next Sunday, he tried something new. Before each move, he sat on his hands. He made himself look at the whole board, not just the piece he wanted to grab. He asked himself two questions: What is Bà trying to do? And if I move here, what can she take?\n\nIt was hard. His fingers itched. Twice he nearly pounced on one of Bà's pieces, then noticed just in time that it was a trap. Bà raised her eyebrows, but she said nothing.\n\nThe game went on and on. The afternoon light slid across the kitchen floor. The cat gave up and fell asleep on the windowsill. At last, Minh slid his queen forward, one quiet square, and Bà's king had nowhere left to go.\n\n\"Checkmate,\" Minh whispered. He could hardly believe it.\n\nBà Nội looked at the board for a long moment. Then she clapped her hands, three times, slowly.\n\n\"Did you let me win?\" Minh asked.\n\n\"Never,\" said Bà, already setting up the pieces again. \"But next week, I will be slower.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which pieces did Minh always play with?",
+      "choices": [
+        "the white pieces",
+        "the black pieces",
+        "the red pieces",
+        "Bà's favourite pieces"
+      ],
+      "answer": 0,
+      "explanation": "\"Minh always played white, because white moves first, and Minh liked to be first.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How was Bà Nội's way of playing different from Minh's?",
+      "choices": [
+        "She moved fast, but Minh moved slowly.",
+        "She talked the whole time, but Minh was quiet.",
+        "She thought for a long time before moving, but Minh moved fast.",
+        "She never took pieces, but Minh did."
+      ],
+      "answer": 2,
+      "explanation": "Minh \"zoomed his pieces across the board\", while Bà \"looked at the board for a long, long time before she moved\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Bà says, \"Chậm mà chắc.\" What do these words mean?",
+      "choices": [
+        "move with your hands",
+        "checkmate",
+        "I always win",
+        "slow but sure"
+      ],
+      "answer": 3,
+      "explanation": "Straight after saying the words, Bà explains them: \"Slow but sure.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What did Bà mean when she said, \"You move with your hands, Minh. I move with my head\"?",
+      "choices": [
+        "Minh used his hands to cheat.",
+        "Minh moved without thinking, but she thought carefully first.",
+        "Bà could move pieces just by looking at them.",
+        "Minh should wear gloves to play."
+      ],
+      "answer": 1,
+      "explanation": "Moving \"with your head\" means thinking before you act, which Minh wasn't doing."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Minh do to change the way he played? Choose **three**.",
+      "choices": [
+        "He sat on his hands before each move.",
+        "He looked at the whole board.",
+        "He asked himself what Bà was trying to do.",
+        "He played the black pieces.",
+        "He asked the cat for help."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Minh \"sat on his hands\", made himself \"look at the whole board\" and asked, \"What is Bà trying to do?\""
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **jumped on suddenly to grab**.",
+      "sentence": "Twice he nearly pounced on one of Bà's pieces, then noticed just in time that it was a trap.",
+      "answer": [
+        3
+      ],
+      "explanation": "Pounced means jumped forward suddenly to grab something, like a cat catching a mouse."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"The afternoon light slid across the kitchen floor. The cat gave up and fell asleep on the windowsill.\" What do these sentences tell you?",
+      "choices": [
+        "The game went on for a very long time.",
+        "It was getting cold in the kitchen.",
+        "The cat wanted to play chess too.",
+        "Minh was about to give up."
+      ],
+      "answer": 0,
+      "explanation": "The light moving across the floor and the cat falling asleep both show that a lot of time passed."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Bà says, \"next week, I will be slower.\" What does she mean?",
+      "choices": [
+        "She is feeling tired and old.",
+        "She does not want to play any more.",
+        "She will let Minh win again.",
+        "She will think even harder, because Minh has become a better player."
+      ],
+      "answer": 3,
+      "explanation": "Bà says she never let him win. Being \"slower\" means she will think more carefully now that Minh is a real challenge."
+    }
+  ]
+}

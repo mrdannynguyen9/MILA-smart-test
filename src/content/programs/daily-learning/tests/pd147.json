@@ -1,0 +1,46 @@
+{
+  "id": "pd147",
+  "programId": "daily-learning",
+  "order": 2147,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "Water at Camp",
+  "blurb": "Use millilitres and litres to share out water.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "The camp water container holds **10 L**. Each mug holds **250 mL**. **6 campers** each drink **3 mugs** of water. How much water is **left** in the container?",
+      "choices": [
+        "5 L 500 mL",
+        "4 L 500 mL",
+        "5 L 250 mL",
+        "8 L 500 mL"
+      ],
+      "answer": 0,
+      "hint": "How many mugs make 1 L?",
+      "explanation": "1. 6 campers × 3 mugs = **18 mugs**.\n2. 4 mugs of 250 mL = 1 L, so 16 mugs = 4 L, and 2 more mugs = 500 mL. They drink **4 L 500 mL**.\n3. 10 L − 4 L 500 mL = **5 L 500 mL** left."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Every evening Mo gives **3 pot plants 500 mL** each and **4 tomato plants 750 mL** each. His watering can holds **2 L**. It starts empty, and he fills it **to the top** at the tap each time. How many times must he fill it?",
+      "inputMode": "numeric",
+      "suffix": "times",
+      "answer": [
+        "3"
+      ],
+      "hint": "Find how much water all the plants need. How many litres is that?",
+      "explanation": "1. Pot plants: 3 × 500 mL = **1500 mL**. Tomatoes: 4 × 750 mL = **3000 mL**.\n2. Altogether: 1500 + 3000 = **4500 mL** = 4 L 500 mL.\n3. 2 cans give only 4 L, not enough. 3 cans give 6 L, enough. He fills it **3** times."
+    }
+  ]
+}

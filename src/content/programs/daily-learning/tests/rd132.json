@@ -1,0 +1,153 @@
+{
+  "id": "rd132",
+  "programId": "daily-learning",
+  "order": 1132,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Netball: A Game of Quick Passes",
+  "blurb": "How netball is played: seven players, no running with the ball and a ring with no backboard.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Netball: A Game of Quick Passes",
+      "kind": "Information",
+      "body": "Netball is a fast team game where players pass the ball quickly up and down the court and try to throw it through a high hoop. It is one of the most popular team sports in Australia, played by children and adults in almost every town.\n\n**How netball began**\n\nNetball started in England in the 1890s, as a version of the game of basketball. Over time it grew into a different sport with rules of its own. Today it is played in many countries around the world.\n\n**The court and the teams**\n\nA netball court is a rectangle divided into three parts, called thirds. There is a goal ring at each end, standing just over 3 metres high. Unlike a basketball ring, a netball ring has no backboard behind it, so the ball must go straight through.\n\nEach team has seven players on the court. Every player wears a bib with letters on it that show their position, such as GS for Goal Shooter, C for Centre and GK for Goal Keeper. Each position is only allowed in certain parts of the court. For example, the Centre can go almost anywhere, but not inside the two goal circles.\n\n**No running with the ball**\n\nThe biggest rule in netball is that you cannot run with the ball. When you catch it, you may turn on the foot you landed on, but you cannot step along the court. You must pass or shoot within three seconds. This means players need to think fast and move into space so a teammate can pass to them.\n\nA defending player must stand at least 0.9 metres away from the player holding the ball. Defenders can still jump and stretch their arms up to block a pass, but they are not allowed to touch the ball while it is in another player's hands.\n\n**Scoring goals**\n\nOnly two players in each team, the Goal Shooter and the Goal Attack, are allowed to score. They must be inside the goal circle when they shoot. Each goal is worth one point, and the team with the most goals at the end wins.\n\n**Netball in Australia**\n\nAustralia's national netball team is called the Diamonds. They have won the world championship more times than any other country. Many young players start with a smaller ball and a lower ring, and learn the rules step by step."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How many players does each netball team have on the court?",
+      "choices": [
+        "seven",
+        "five",
+        "eleven",
+        "three"
+      ],
+      "answer": 0,
+      "explanation": "The text says \"Each team has seven players on the court.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How is a netball ring different from a basketball ring?",
+      "choices": [
+        "It is much lower.",
+        "It is shaped like a square.",
+        "It has no backboard behind it.",
+        "It has a net that catches the ball."
+      ],
+      "answer": 2,
+      "explanation": "The text says \"Unlike a basketball ring, a netball ring has no backboard behind it\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is the **bib** that each player wears?",
+      "choices": [
+        "a cloth to keep food off their shirt",
+        "a kind of sports shoe",
+        "a card that shows the score",
+        "a piece of clothing with letters showing their position"
+      ],
+      "answer": 3,
+      "explanation": "The text says players wear \"a bib with letters on it that show their position\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do netball players need to \"think fast and move into space\"?",
+      "choices": [
+        "The court is very small.",
+        "The player with the ball must pass within three seconds, so teammates must be ready to catch.",
+        "Running with the ball is the best way to score.",
+        "The game only lasts three seconds."
+      ],
+      "answer": 1,
+      "explanation": "Because you \"must pass or shoot within three seconds\", teammates have to get free quickly."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these are netball rules? Choose **three**.",
+      "choices": [
+        "You cannot run with the ball.",
+        "Any player can shoot for goal.",
+        "You must pass or shoot within three seconds.",
+        "Defenders must stand at least 0.9 metres away from the ball holder.",
+        "Each goal is worth three points."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The text says you cannot run with the ball, must pass within three seconds and defenders must stand 0.9 metres away."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Who is allowed to score a goal?",
+      "choices": [
+        "only the Goal Shooter and the Goal Attack",
+        "only the Centre",
+        "any player in the goal third",
+        "the Goal Keeper and the Centre"
+      ],
+      "answer": 0,
+      "explanation": "The text says \"Only two players in each team, the Goal Shooter and the Goal Attack, are allowed to score.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out how many points a goal is worth?",
+      "choices": [
+        "How netball began",
+        "The court and the teams",
+        "No running with the ball",
+        "Scoring goals"
+      ],
+      "answer": 3,
+      "explanation": "The part headed **Scoring goals** says each goal is worth one point."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main purpose of this text?",
+      "choices": [
+        "to persuade readers to join the Diamonds",
+        "to tell a story about a netball game",
+        "to explain how netball is played",
+        "to compare netball with football"
+      ],
+      "answer": 2,
+      "explanation": "It is an information text with headings that explain the court, the teams and the rules."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "pd137",
+  "programId": "daily-learning",
+  "order": 2137,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "Growing Patterns",
+  "blurb": "Find the rule and make the pattern grow.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Jaya makes a pattern with tiles. **Step 1** uses 5 tiles, **step 2** uses 9 and **step 3** uses 13. How many tiles will **step 10** use?",
+      "image": "<svg viewBox='0 0 500 200' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='60' y='100' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='60' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='80' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='60' y='60' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='70' y='185' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 1</text><rect x='210' y='100' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='210' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='250' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='210' y='40' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='190' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='170' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='210' y='120' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='230' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='210' y='60' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='220' y='185' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 2</text><rect x='400' y='100' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='20' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='140' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='440' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='340' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='40' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='460' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='380' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='360' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='120' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='420' y='80' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><rect x='400' y='60' width='20' height='20' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='410' y='185' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Step 3</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "tiles",
+      "answer": [
+        "41"
+      ],
+      "hint": "Each step adds one tile to each of the four arms. How many tiles does each step add?",
+      "explanation": "1. Each step adds **4** tiles (one on each arm): 5, 9, 13, …\n2. Step 10 has 10 tiles on each of the 4 arms: 4 × 10 = **40**, plus the 1 tile in the middle.\n3. 40 + 1 = **41** tiles."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Rafi makes a row of triangles with sticks, like the picture. He has **50 sticks**. What is the **most** triangles he can make in one row?",
+      "image": "<svg viewBox='0 60 470 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='120' x2='74' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='30' y1='120' x2='52' y2='82' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='52' y1='82' x2='74' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><text x='52' y='158' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1 triangle</text><text x='52' y='180' font-size='16' text-anchor='middle' fill='#1F2A44'>3 sticks</text><line x1='150' y1='120' x2='194' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='150' y1='120' x2='172' y2='82' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='172' y1='82' x2='194' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='172' y1='82' x2='216' y2='82' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='216' y1='82' x2='194' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><text x='183' y='158' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2 triangles</text><text x='183' y='180' font-size='16' text-anchor='middle' fill='#1F2A44'>5 sticks</text><line x1='320' y1='120' x2='364' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='320' y1='120' x2='342' y2='82' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='342' y1='82' x2='364' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='342' y1='82' x2='386' y2='82' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='386' y1='82' x2='364' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='364' y1='120' x2='408' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><line x1='386' y1='82' x2='408' y2='120' stroke='#B5651D' stroke-width='5' stroke-linecap='round'/><text x='364' y='158' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3 triangles</text><text x='364' y='180' font-size='16' text-anchor='middle' fill='#1F2A44'>7 sticks</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "triangles",
+      "answer": [
+        "24"
+      ],
+      "hint": "Each new triangle needs 2 more sticks. The first one needs 3.",
+      "explanation": "1. Sticks needed: 1 triangle 3, then **2 more** for each new triangle. So sticks = 2 × triangles + 1.\n2. 24 triangles need 2 × 24 + 1 = **49** sticks. 25 triangles would need **51**, which is too many.\n3. The most is **24** triangles (1 stick is left over)."
+    }
+  ]
+}

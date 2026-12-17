@@ -1,0 +1,43 @@
+{
+  "id": "pd127",
+  "programId": "daily-learning",
+  "order": 2127,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Big Adds",
+  "blurb": "Add 4-digit numbers in columns.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A farm's hens laid **2468** eggs in March, **1857** eggs in April and **2675** eggs in May. The farmer wanted **8000** eggs over the three months. How many **more** eggs did she need?",
+      "inputMode": "numeric",
+      "suffix": "eggs",
+      "answer": [
+        "1000"
+      ],
+      "hint": "Add the three months in columns first.",
+      "explanation": "1. 2468 + 1857 = **4325**.\n2. 4325 + 2675 = **7000**.\n3. 8000 − 7000 = **1000** more eggs."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In this pattern, each number is the **sum of the two numbers before it**:\n\n1234, 2345, 3579, ?, ?\n\nWhat is the **5th** number?",
+      "inputMode": "numeric",
+      "answer": [
+        "9503"
+      ],
+      "hint": "First find the 4th number: add 2345 and 3579.",
+      "explanation": "1. 4th number: 2345 + 3579 = **5924**.\n2. 5th number: 3579 + 5924 = **9503**.\n3. Check: about 3600 + 5900 = 9500. ✓"
+    }
+  ]
+}

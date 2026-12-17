@@ -1,0 +1,148 @@
+{
+  "id": "rd137",
+  "programId": "daily-learning",
+  "order": 1137,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Wattle: Australia's Golden Flower",
+  "blurb": "Fluffy flowers, seeds carried by ants and a national day: all about the wattle.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Wattle: Australia's Golden Flower",
+      "kind": "Information",
+      "body": "At the end of winter, many parts of Australia suddenly turn gold. Roadsides, parks and bushland are splashed with bright yellow flowers. This is the wattle, one of Australia's best-loved plants.\n\n**What is a wattle?**\n\nWattles are trees and shrubs that belong to a large group of plants called acacias. Australia has around a thousand different kinds of wattle, more than any other country. Some are small, prickly bushes. Others grow into tall trees. Wattles grow in almost every part of Australia, from rainforests to dry deserts.\n\n**Fluffy flowers**\n\nWattle flowers usually look like soft, fluffy balls, or like long, thin fingers. But look closely with a magnifying glass, and you will see that each fluffy ball is not one flower at all. It is a bunch of dozens of tiny flowers packed tightly together. Most wattle flowers are yellow or cream. Many wattles flower in late winter and spring, and bees and other insects visit them to collect pollen.\n\n**Tough little seeds**\n\nAfter flowering, wattles grow seed pods, a bit like the pods of peas and beans. Inside are hard, shiny seeds. Many wattle seeds have a small, soft, oily part attached to them. Ants love this part, so they carry the seeds back to their nests underground. There, the seeds are safe from birds and other hungry animals.\n\nWattle seeds have such tough coats that they can lie in the soil for many years without sprouting. When a bushfire passes over, the heat cracks the hard coats open. Then, when rain comes, the seeds sprout, and new wattles are often some of the first plants to grow back.\n\n**A useful plant**\n\nFor thousands of years, Aboriginal people have used wattles. Some kinds of seeds were ground into flour and cooked. The gum that oozes from the bark was eaten, and the hard wood of some wattles was used to make tools such as spears and boomerangs.\n\n**Australia's flower**\n\nThe golden wattle is Australia's national flower. It appears on Australia's coat of arms, and every year on 1 September, people celebrate National Wattle Day. Australia's national colours, green and gold, are the same colours as the wattle: green leaves and golden flowers.\n\nSo next time you see a burst of yellow by the road, take a closer look. You are looking at a true Australian."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What group of plants do wattles belong to?",
+      "choices": [
+        "banksias",
+        "acacias",
+        "eucalypts",
+        "grasses"
+      ],
+      "answer": 1,
+      "explanation": "The text says wattles \"belong to a large group of plants called acacias\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"Look closely with a magnifying glass.\" Why would you need a magnifying glass?",
+      "choices": [
+        "Wattle flowers only open in the dark.",
+        "The flowers are hidden under the leaves.",
+        "A magnifying glass makes wattle grow faster.",
+        "The tiny flowers in each ball are too small to see clearly with just your eyes."
+      ],
+      "answer": 3,
+      "explanation": "Each fluffy ball is made of \"dozens of tiny flowers\", and they are very small."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why do ants carry wattle seeds to their nests?",
+      "choices": [
+        "They like the soft, oily part attached to the seed.",
+        "They want to plant a garden.",
+        "They use the seeds to build walls.",
+        "Birds pay them to hide the seeds."
+      ],
+      "answer": 0,
+      "explanation": "The text says \"Ants love this part, so they carry the seeds back to their nests\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How does being carried by ants help the seeds?",
+      "choices": [
+        "The ants eat the hard coats off.",
+        "The seeds sprout straight away in the nest.",
+        "The seeds are kept safe underground from birds and other animals.",
+        "The ants water the seeds."
+      ],
+      "answer": 2,
+      "explanation": "In the nests, \"the seeds are safe from birds and other hungry animals\"."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these stages in the life of a wattle seed in order.",
+      "items": [
+        "A wattle flowers.",
+        "Seed pods grow.",
+        "The seeds lie in the soil for years.",
+        "A bushfire cracks the hard seed coats.",
+        "Rain comes and the seeds sprout."
+      ],
+      "explanation": "The text explains flowers first, then pods, then how seeds wait in the soil until fire cracks them and rain makes them sprout."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The gum that **oozes** from the bark was eaten.\" What does **oozes** mean?",
+      "choices": [
+        "falls off quickly",
+        "flows out slowly",
+        "is cut out with a knife",
+        "dries up and blows away"
+      ],
+      "answer": 1,
+      "explanation": "Oozes means slowly seeps or flows out, like a sticky liquid coming from the bark."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out about National Wattle Day?",
+      "choices": [
+        "Fluffy flowers",
+        "Tough little seeds",
+        "A useful plant",
+        "Australia's flower"
+      ],
+      "answer": 3,
+      "explanation": "The part headed **Australia's flower** tells you about 1 September, National Wattle Day."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author end with \"You are looking at a true Australian\"?",
+      "choices": [
+        "to remind readers that the wattle is a special Australian plant",
+        "to tell readers that wattles can talk",
+        "to explain how to grow a wattle",
+        "to persuade readers to pick wattle flowers"
+      ],
+      "answer": 0,
+      "explanation": "The ending sums up the text: the wattle grows all over Australia and is the national flower."
+    }
+  ]
+}

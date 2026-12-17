@@ -262,7 +262,7 @@ Same program (`daily-learning`), each activity its own sequence, one a day (see 
 problems 2001+, spelling 3001+. All have `yearLevel` and Victorian Curriculum 2.0 `curriculum` codes.
 
 - **Reading** `rdNNN.json` (`section: reading`): 1 passage (250–400 words, text type rotating story →
-  information → poem/letter/diary → persuasive → instructions/biography/news) + 8 questions with `passageId`,
+  information → poem/letter/diary → persuasive → instructions/biography/news) + 8 questions (9 on every fifth text from rd125: one links ideas across paragraphs) with `passageId`,
   15 minutes, played in the normal question player (text beside questions), review after. Texts are written for
   SmartTest — reading happens in the app, no outside books.
 - **Problem of the Day** `pdNNN.json` (`section: problem`): exactly 2 `mc`/`input` problems, each with a `hint`

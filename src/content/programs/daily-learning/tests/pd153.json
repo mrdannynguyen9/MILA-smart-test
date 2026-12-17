@@ -1,0 +1,46 @@
+{
+  "id": "pd153",
+  "programId": "daily-learning",
+  "order": 2153,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P01",
+    "VC2M3N08"
+  ],
+  "title": "Impossible to Certain",
+  "blurb": "Put chance events in order and change how likely they are.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Four children each make a rule for a game with **one normal dice** (1 to 6).\n\n**Ana** wins if she rolls a number **less than 7**.\n**Ben** wins if he rolls a **7**.\n**Cy** wins if he rolls an **even** number.\n**Dee** wins if she rolls a **6**.\n\nWhich list goes from **impossible** to **certain**?",
+      "choices": [
+        "Ben, Cy, Dee, Ana",
+        "Dee, Ben, Cy, Ana",
+        "Ben, Dee, Cy, Ana",
+        "Ana, Cy, Dee, Ben"
+      ],
+      "answer": 2,
+      "hint": "For each child, count how many of the 6 numbers would make them win.",
+      "explanation": "1. Ben: no dice number is 7, so **impossible** (0 numbers). Ana: every number is less than 7, so **certain** (6 numbers).\n2. Dee wins with 1 number (6). Cy wins with 3 numbers (2, 4, 6).\n3. From impossible to certain: **Ben, Dee, Cy, Ana**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bag has **3 red** and **7 blue** counters. Mia adds some **yellow** counters and some more **red** counters. Now picking red is **more likely** than picking blue, and picking yellow is **just as likely** as picking red. What is the **smallest** number of counters she could have added?",
+      "inputMode": "numeric",
+      "suffix": "counters",
+      "answer": [
+        "13"
+      ],
+      "hint": "How many red counters must there be for red to be more likely than blue? What does that mean for yellow?",
+      "explanation": "1. Red must be more than 7 blue, so at least **8 red**. She adds 8 − 3 = **5 red**.\n2. Yellow must be just as likely as red, so **8 yellow**, all added.\n3. Smallest number added: 5 + 8 = **13** counters."
+    }
+  ]
+}

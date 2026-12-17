@@ -1,0 +1,353 @@
+{
+  "id": "sk122",
+  "programId": "daily-learning",
+  "order": 122,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02"
+  ],
+  "title": "Numbers to 10 000 on a Number Line",
+  "blurb": "Today you will find where numbers up to 10 000 go on a number line.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Find the size of each step",
+      "body": "This line goes from **0** to **10 000**. There are **10 steps**, so each step is **1000**.\n\nCount the steps to the arrow: 1000, 2000, … **7000**.\n\nAlways work out what **one step** is worth before you count.",
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='67' x2='320' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='320' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><line x1='430' y1='18' x2='430' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='430,62 422,48 438,48' fill='#E8504A'/></svg>"
+    },
+    {
+      "title": "Zoom in",
+      "body": "This line goes from **4000** to **5000**: 10 steps again, so each step is **100**.\n\nThe arrow is 3 steps past 4000: **4300**.\n\nThe middle mark is **4500**, halfway.",
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='67' x2='320' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='320' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4500</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><line x1='210' y1='18' x2='210' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='210,62 202,48 218,48' fill='#E8504A'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.place-value",
+        "prompt": "What number is the arrow pointing to?",
+        "inputMode": "numeric",
+        "answer": [
+          "4800"
+        ],
+        "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><line x1='485' y1='18' x2='485' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='485,62 477,48 493,48' fill='#E8504A'/></svg>",
+        "explanation": "Each step is 100. The arrow is 8 steps past 4000: **4800**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "6000"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><line x1='375' y1='18' x2='375' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='375,62 367,48 383,48' fill='#E8504A'/></svg>",
+      "explanation": "Each step is 1000. Count 6 steps from 0: **6000**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "4500"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='72.5' y1='71' x2='72.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='127.5' y1='71' x2='127.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='182.5' y1='71' x2='182.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='237.5' y1='71' x2='237.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='292.5' y1='71' x2='292.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='67' x2='320' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='347.5' y1='71' x2='347.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='402.5' y1='71' x2='402.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='457.5' y1='71' x2='457.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='512.5' y1='71' x2='512.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='567.5' y1='71' x2='567.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='320' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><line x1='292.5' y1='18' x2='292.5' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='292.5,62 284.5,48 300.5,48' fill='#E8504A'/></svg>",
+      "explanation": "From 0 to 5000 there are 10 steps, so each step is 500. The arrow is 9 steps from 0: **4500**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "Which letter shows **7000**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><circle cx='210' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='210' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>A</text><circle cx='430' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='430' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>B</text><circle cx='485' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='485' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>C</text><circle cx='375' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='375' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>D</text></svg>",
+      "explanation": "Each step is 1000. Count 7 steps from 0 to reach **B**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "2400"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><line x1='265' y1='18' x2='265' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='265,62 257,48 273,48' fill='#E8504A'/></svg>",
+      "explanation": "From 2000 to 3000 there are 10 steps, so each step is 100. 4 steps: **2400**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is **halfway** between **6000** and **7000**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6500"
+      ],
+      "explanation": "Halfway between 6000 and 7000 is **6500** (500 from each)."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "What number is halfway between **0** and **10 000**?",
+      "choices": [
+        "1000",
+        "5000",
+        "500",
+        "50 000"
+      ],
+      "answer": 1,
+      "explanation": "Half of 10 000 is **5000**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "5800"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6000</text><line x1='485' y1='18' x2='485' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='485,62 477,48 493,48' fill='#E8504A'/></svg>",
+      "explanation": "Each step is 100. The arrow is 2 steps before 6000: **5800**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "9400"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><line x1='430' y1='18' x2='430' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='430,62 422,48 438,48' fill='#E8504A'/></svg>",
+      "explanation": "From 8000 to 10 000 is 2000 in 10 steps, so each step is 200. 7 steps from 8000: **9400**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "3570"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3500</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3600</text><line x1='430' y1='18' x2='430' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='430,62 422,48 438,48' fill='#E8504A'/></svg>",
+      "explanation": "From 3500 to 3600 there are 10 steps of **10**. 7 steps: **3570**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "Which letter is closest to **6750**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7000</text><circle cx='182.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='182.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>A</text><circle cx='358.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='358.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>B</text><circle cx='457.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='457.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>C</text><circle cx='567.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='567.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>D</text></svg>",
+      "explanation": "6750 is halfway between 6700 and 6800, and that is where **C** is."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "The line goes from 2000 to 4000. How much is **each step** worth?",
+      "inputMode": "numeric",
+      "answer": [
+        "200"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text></svg>",
+      "explanation": "There are 10 steps covering 2000, so each step is **200**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "About what number is the red dot on?",
+      "choices": [
+        "5200",
+        "250",
+        "7500",
+        "2500"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><circle cx='182.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='182.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'></text></svg>",
+      "explanation": "The dot is halfway between 2000 and 3000, so it is about **2500**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "8600"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='67' x2='320' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7000</text><text x='320' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9000</text><line x1='485' y1='18' x2='485' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='485,62 477,48 493,48' fill='#E8504A'/></svg>",
+      "explanation": "Each step is 200. From 8000, go 3 more steps: 8200, 8400, **8600**."
+    },
+    {
+      "id": "q14",
+      "type": "multi",
+      "skill": "y3.place-value",
+      "prompt": "Choose **all** the numbers that sit between **4500** and **5500** on a number line.",
+      "choices": [
+        "4050",
+        "4950",
+        "5050",
+        "5505",
+        "5499"
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "4950, 5050 and 5499 are between 4500 and 5500. 4050 is smaller than 4500 and 5505 is bigger than 5500."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "9930"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9900</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><line x1='210' y1='18' x2='210' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='210,62 202,48 218,48' fill='#E8504A'/></svg>",
+      "explanation": "From 9900 to 10 000 there are 10 steps of 10. 3 steps: **9930**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "Which number is **closest** to **6000** on a number line?",
+      "choices": [
+        "5880",
+        "6150",
+        "6200",
+        "5750"
+      ],
+      "answer": 0,
+      "explanation": "5880 is 120 away from 6000. 6150 is 150 away, 6200 is 200 away and 5750 is 250 away."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the red dot on?",
+      "inputMode": "numeric",
+      "answer": [
+        "7500"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='100' y1='71' x2='100' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='210' y1='71' x2='210' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='430' y1='71' x2='430' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='540' y1='71' x2='540' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10 000</text><circle cx='457.5' cy='80' r='7' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/><text x='457.5' y='60' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'></text></svg>",
+      "explanation": "Each step is 1000. The dot is halfway between 7000 and 8000: **7500**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "Ali says the arrow is at **4300**. He counted each step as 100. Where is the arrow really?",
+      "choices": [
+        "4600",
+        "4300",
+        "4060",
+        "4500"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='155' y1='71' x2='155' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='265' y1='71' x2='265' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='375' y1='71' x2='375' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='485' y1='71' x2='485' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><line x1='375' y1='18' x2='375' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='375,62 367,48 383,48' fill='#E8504A'/></svg>",
+      "explanation": "There are only 5 steps from 4000 to 5000, so each step is **200**. 3 steps: 4200, 4400, **4600**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number is the arrow pointing to?",
+      "inputMode": "numeric",
+      "answer": [
+        "3750"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='113.75' y1='71' x2='113.75' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='182.5' y1='71' x2='182.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='251.25' y1='71' x2='251.25' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='320' y1='67' x2='320' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='388.75' y1='71' x2='388.75' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='457.5' y1='71' x2='457.5' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='526.25' y1='71' x2='526.25' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><text x='320' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4000</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5000</text><line x1='251.25' y1='18' x2='251.25' y2='52' stroke='#E8504A' stroke-width='4'/><polygon points='251.25,62 243.25,48 259.25,48' fill='#E8504A'/></svg>",
+      "explanation": "From 3000 to 5000 there are 8 steps, so each step is 250. 3 steps: 3250, 3500, **3750**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "What number belongs in the box?",
+      "inputMode": "numeric",
+      "answer": [
+        "2800"
+      ],
+      "image": "<svg viewBox='0 0 640 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='33' y1='80' x2='607' y2='80' stroke='#1F2A44' stroke-width='3'/><line x1='45' y1='67' x2='45' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='136.667' y1='71' x2='136.667' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='228.333' y1='67' x2='228.333' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='320' y1='71' x2='320' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='411.667' y1='67' x2='411.667' y2='93' stroke='#1F2A44' stroke-width='2.5'/><line x1='503.333' y1='71' x2='503.333' y2='89' stroke='#1F2A44' stroke-width='1.8'/><line x1='595' y1='67' x2='595' y2='93' stroke='#1F2A44' stroke-width='2.5'/><text x='45' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2400</text><text x='228.333' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2600</text><text x='595' y='120' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3000</text><rect x='381.667' y='98' width='60' height='30' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='411.667' y='120' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text></svg>",
+      "explanation": "The labels go up by 200: 2400, 2600, **2800**, 3000."
+    },
+    {
+      "id": "q21",
+      "type": "order",
+      "skill": "y3.place-value",
+      "prompt": "These numbers are on a number line. Put them in order from **left** to **right**.",
+      "items": [
+        "6099",
+        "6909",
+        "6990",
+        "9066"
+      ],
+      "explanation": "Numbers get bigger to the right. 6099 < 6909 < 6990 < 9066."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "Point **P** is at **3800**. Point **Q** is **5 steps of 100** to the right of P. Where is Q?",
+      "inputMode": "numeric",
+      "answer": [
+        "4300"
+      ],
+      "explanation": "5 steps of 100 is 500. 3800 + 500 = **4300**."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.place-value",
+      "prompt": "A bike trail is **8000 m** long. There is a drink tap every **1000 m**, and the first tap is at **1000 m**. Jun is at the **4th** tap. How far is it from there to the end?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "4000"
+      ],
+      "explanation": "The 4th tap is at 4000 m. 8000 − 4000 = **4000 m** to go."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.place-value",
+      "prompt": "Which number is **not** between **7600** and **7700**?",
+      "choices": [
+        "7650",
+        "7699",
+        "7610",
+        "7076"
+      ],
+      "answer": 3,
+      "explanation": "7076 is only seven thousand and seventy-six, far less than 7600. The others are all between 7600 and 7700."
+    }
+  ]
+}

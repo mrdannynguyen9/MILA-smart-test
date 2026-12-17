@@ -1,0 +1,50 @@
+{
+  "id": "pd154",
+  "programId": "daily-learning",
+  "order": 2154,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3P02",
+    "VC2M3P01",
+    "VC2M3N08"
+  ],
+  "title": "Spin and Roll",
+  "blurb": "Think about what to expect in chance experiments.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Jo spins this spinner **40 times**. About how many times would you **expect** it to land on **red**?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110 20 A90 90 0 0 1 200 110 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='149.5' y='76.5' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><path d='M110 110 L200 110 A90 90 0 0 1 110 200 Z' fill='#D64545' stroke='#1F2A44' stroke-width='2'/><text x='149.5' y='155.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>red</text><path d='M110 110 L110 200 A90 90 0 0 1 20 110 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='70.5' y='155.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>blue</text><path d='M110 110 L20 110 A90 90 0 0 1 110 20 Z' fill='#27AE60' stroke='#1F2A44' stroke-width='2'/><text x='70.5' y='76.5' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>green</text><line x1='110' y1='110' x2='121.7' y2='74.1' stroke='#1F2A44' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1F2A44'/></svg>",
+      "choices": [
+        "about 10",
+        "about 20",
+        "about 30",
+        "about 40"
+      ],
+      "answer": 1,
+      "hint": "What part of the spinner is red?",
+      "explanation": "1. The spinner has 4 equal parts and **2** of them are red: that is **half** the spinner.\n2. Red should come up about half the time.\n3. Half of 40 is 20, so **about 20** times. (It may not be exactly 20.)"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ari and Bo play a game with **one dice**. Ari scores a point when it shows **1 or 2**. Bo scores a point when it shows **3, 4, 5 or 6**. After 30 rolls, Ari has **9** points and Bo has **21**. Which change would make the game **fair**?",
+      "choices": [
+        "Roll the dice 60 times instead of 30.",
+        "Ari goes first every time.",
+        "Bo also scores on a 1.",
+        "A 3 scores for Ari instead of Bo."
+      ],
+      "answer": 3,
+      "hint": "A fair game gives both players the same number of ways to score.",
+      "explanation": "1. Now Ari has **2** scoring numbers (1, 2) and Bo has **4** (3, 4, 5, 6), so Bo is more likely to win.\n2. Rolling more times or going first doesn't change the numbers. Giving Bo the 1 makes it 1 against 5: worse.\n3. If **a 3 scores for Ari instead of Bo**, Ari has 1, 2, 3 and Bo has 4, 5, 6: **3** numbers each, so the game is fair."
+    }
+  ]
+}

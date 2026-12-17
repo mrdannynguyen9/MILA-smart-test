@@ -1,0 +1,150 @@
+{
+  "id": "rd124",
+  "programId": "daily-learning",
+  "order": 1124,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Give Beach Birds Some Space",
+  "blurb": "Why the little hooded plover needs beach visitors to share the sand.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Give Beach Birds Some Space",
+      "kind": "Persuasive text",
+      "body": "Picture a sunny summer day at the beach. Families are building sandcastles, dogs are chasing balls and children are racing into the waves. Now picture a tiny bird, about the size of your hand, trying to keep its eggs safe in the middle of all that. This is the hooded plover, and it badly needs our help. I believe everyone who visits the beach should give these birds some space.\n\nHooded plovers are small shorebirds with a black head, a red ring around each eye and a sandy-coloured back. Unlike most birds, they do not build their nests in trees. They lay their eggs in a shallow scrape in the dry sand, above where the waves reach. The eggs are speckled and camouflaged, so they look just like the pebbles and shells around them. That is good for hiding from hungry gulls and ravens, but it also means people can step on them without even noticing.\n\nHooded plovers nest in spring and summer, which is exactly when the beaches are at their busiest. Every time a person or a dog comes too close, the parents run away from the nest. While they are gone, the eggs can get too hot in the sun or too cold in the wind. If this happens again and again, the eggs may never hatch.\n\nOnce the chicks hatch, they face another problem. The fluffy chicks cannot fly for about five weeks. When danger comes, they crouch down low and keep perfectly still. A dog off its lead can easily chase or hurt them, and the chicks also waste precious time hiding when they should be feeding at the water's edge.\n\nThe good news is that helping is easy. Volunteers put up small fences and signs around nests to show where the birds are. Please stay out of these areas. Walk on the wet sand near the water instead of the soft, dry sand. Keep your dog on a lead, and take your rubbish home so it does not attract gulls and foxes.\n\nThe beach belongs to everyone, including the birds who were there first. If we all share it, hooded plovers will still be raising their chicks on our beaches when we are grown up. So next time you visit, give the little birds some space."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where do hooded plovers lay their eggs?",
+      "choices": [
+        "in a shallow scrape in the dry sand",
+        "in nests high in the trees",
+        "in holes in the cliffs",
+        "on rocks in the water"
+      ],
+      "answer": 0,
+      "explanation": "The text says \"They lay their eggs in a shallow scrape in the dry sand\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The eggs are **camouflaged**. What does this mean?",
+      "choices": [
+        "They are very big and bright.",
+        "They are hidden under the water.",
+        "They are painted by volunteers.",
+        "They blend in with what is around them, so they are hard to see."
+      ],
+      "answer": 3,
+      "explanation": "The text says the eggs \"look just like the pebbles and shells around them\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is spring and summer a hard time for hooded plovers?",
+      "choices": [
+        "The sand is too cold for the eggs.",
+        "They are nesting just when the beaches are busiest with people and dogs.",
+        "There is no food on the beach.",
+        "The gulls have all flown away."
+      ],
+      "answer": 1,
+      "explanation": "The birds \"nest in spring and summer, which is exactly when the beaches are at their busiest\"."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the author ask beach visitors to do? Choose **three**.",
+      "choices": [
+        "Keep dogs on a lead.",
+        "Feed the chicks bread.",
+        "Walk on the wet sand near the water.",
+        "Stay out of fenced areas around nests.",
+        "Move the eggs to a safer place."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The author asks people to stay out of the fenced areas, walk on the wet sand and keep dogs on a lead."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why might the eggs not hatch if people keep coming close?",
+      "choices": [
+        "The noise breaks the eggs.",
+        "People take the eggs home.",
+        "The parents keep running away, so the eggs get too hot or too cold.",
+        "The chicks are scared to come out."
+      ],
+      "answer": 2,
+      "explanation": "When the parents leave the nest, \"the eggs can get too hot in the sun or too cold in the wind\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the main job of the fifth paragraph (\"The good news is ...\")?",
+      "choices": [
+        "to tell readers simple ways they can help",
+        "to describe what hooded plovers look like",
+        "to explain why chicks cannot fly",
+        "to tell a story about a dog"
+      ],
+      "answer": 0,
+      "explanation": "This paragraph starts \"helping is easy\" and then lists things readers can do."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the author is **asking politely**.",
+      "sentence": "Please stay out of these areas.",
+      "answer": [
+        0
+      ],
+      "explanation": "Please is a polite word. Persuasive writers use it to ask readers to do something."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the author want readers to believe?",
+      "choices": [
+        "Dogs should never go to the beach.",
+        "Beaches should be closed in summer.",
+        "Hooded plovers should live in zoos.",
+        "Beach visitors should share the beach and give hooded plovers space."
+      ],
+      "answer": 3,
+      "explanation": "The author says \"everyone who visits the beach should give these birds some space\" and repeats it at the end."
+    }
+  ]
+}

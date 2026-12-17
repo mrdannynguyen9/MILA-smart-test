@@ -1,0 +1,47 @@
+{
+  "id": "pd123",
+  "programId": "daily-learning",
+  "order": 2123,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01",
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Odd One In",
+  "blurb": "Use odd and even rules with bigger numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana multiplies **5** by a number. Her answer is **odd** and between **20 and 50**. Which number did she multiply by?",
+      "choices": [
+        "4",
+        "6",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "hint": "Five times an even number is always even. Which choices are odd?",
+      "explanation": "1. 5 × an **even** number is even, so 4, 6 and 10 can't be right (5 × 4 = 20, 5 × 6 = 30, 5 × 10 = 50).\n2. 7 is odd: 5 × 7 = **35**.\n3. 35 is odd and between 20 and 50, so the number is **7**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At the school fair, raffle tickets are numbered **1001 to 1100**. Every **odd** ticket wins a lolly. Every ticket ending in **0** wins a badge. All other tickets win nothing. How many tickets win **nothing**?",
+      "inputMode": "numeric",
+      "suffix": "tickets",
+      "answer": [
+        "40"
+      ],
+      "hint": "How many tickets are there? How many are odd? How many end in 0?",
+      "explanation": "1. From 1001 to 1100 there are **100** tickets. Half of them are odd: **50** win a lolly.\n2. Tickets ending in 0: 1010, 1020, … 1100 = **10** win a badge (they are even, so they are not counted twice).\n3. 100 − 50 − 10 = **40** tickets win nothing."
+    }
+  ]
+}

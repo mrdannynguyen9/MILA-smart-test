@@ -1,0 +1,144 @@
+{
+  "id": "rd151",
+  "programId": "daily-learning",
+  "order": 1151,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Nana and the Maze",
+  "blurb": "Two cousins are sure they can beat Nana through a hedge maze. Nana has a plan.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Nana and the Maze",
+      "kind": "Story",
+      "body": "The sign at the gate said: HOLLYHILL HEDGE MAZE. ENTER HERE. FIND THE EXIT.\n\nBehind it stood walls of dark green hedge, taller than Dad, with narrow paths disappearing in every direction.\n\n\"Race you!\" said Sione to his cousin Mele. \"Last one out has to carry the picnic basket.\"\n\nNana adjusted her sun hat. \"I'll race you both,\" she said calmly.\n\nSione and Mele looked at each other and tried not to laugh. Nana walked with a stick. She stopped to smell every rose. There was no way she could beat them.\n\n\"I have a secret trick,\" Nana added, resting her right hand against the hedge. \"And I'm going to walk.\"\n\n\"Good luck, Nana!\" called Mele, and the two cousins sprinted into the maze.\n\nAt first it was thrilling. They raced left, then right, then left again, sneakers skidding on the gravel. Then they hit a dead end. They ran back and tried another path. Dead end. They tried a third path and came out exactly where they had started, next to a stone birdbath they were sure they had seen twice already.\n\n\"This birdbath is following us,\" panted Sione.\n\nMele climbed onto a bench and stood on her tiptoes, but the hedges were too high to see over. Somewhere in the distance, they could hear Nana humming.\n\nThey split up. They joined up again. They argued about whether they had turned left or right at the bench with the bird poo on it. Sione found a path he was sure was new, ran down it with a whoop, and arrived at the birdbath for the fourth time.\n\nHalf an hour later, red-faced and puffing, the cousins finally stumbled through the exit gate.\n\nNana was sitting on a picnic rug in the shade. She had poured herself a cup of tea from her thermos and was halfway through a jam scone.\n\n\"What took you so long?\" she asked sweetly.\n\nSione's mouth fell open. \"How did you do it?\"\n\n\"I put my right hand on the hedge at the start,\" said Nana, \"and I never let go. Wherever the hedge turned, I turned. I went into a few dead ends, but I followed the hedge out again. In this maze, the way in and the way out are both in the outside hedge, so following one hedge always leads you out. It doesn't work in every maze, mind you.\"\n\n\"That's not fair,\" said Mele. \"That's clever.\"\n\n\"Clever is allowed,\" said Nana, brushing crumbs from her lap. Then she pointed to the basket. \"Now, who's carrying that home?\"\n\nSione and Mele each took a handle, and grumbled all the way to the car."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Sione and Mele try not to laugh when Nana said she would race them?",
+      "choices": [
+        "Nana's sun hat looked funny.",
+        "They were sure Nana was too slow to beat them.",
+        "They knew Nana had been in the maze before.",
+        "Nana told a joke."
+      ],
+      "answer": 1,
+      "explanation": "The next sentences say Nana walked with a stick and stopped to smell every rose, so \"There was no way she could beat them.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was Nana's secret trick?",
+      "choices": [
+        "keeping her right hand on the hedge the whole way",
+        "running as fast as she could",
+        "climbing on a bench to look over",
+        "following the sound of humming"
+      ],
+      "answer": 0,
+      "explanation": "Nana says, \"I put my right hand on the hedge at the start ... and I never let go.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"This birdbath is following us,\" panted Sione. What does he really mean?",
+      "choices": [
+        "The birdbath is moving around the maze.",
+        "A bird is chasing them.",
+        "He wants to stop and have a drink.",
+        "They keep getting lost and ending up back at the same place."
+      ],
+      "answer": 3,
+      "explanation": "The cousins keep coming back to the birdbath. Sione jokes that it is following them, but really they are going in circles."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Sione challenged Mele to a race.",
+        "The cousins hit their first dead end.",
+        "Mele climbed onto a bench to look over the hedges.",
+        "The cousins stumbled through the exit gate.",
+        "Nana explained her trick."
+      ],
+      "explanation": "Sione started the race, they hit a dead end, Mele tried to see over the hedges, they finally came out, and then Nana explained."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Nana asks \"What took you so long?\" sweetly. How do you think she is feeling?",
+      "choices": [
+        "worried that they were hurt",
+        "cross that they were late",
+        "pleased with herself and teasing them a little",
+        "too tired to talk"
+      ],
+      "answer": 2,
+      "explanation": "Nana is relaxing with tea and a scone after winning. Asking \"sweetly\" shows she is enjoying teasing them."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that shows the cousins **walked unsteadily, nearly tripping**.",
+      "sentence": "Half an hour later, red-faced and puffing, the cousins finally stumbled through the exit gate.",
+      "answer": [
+        10
+      ],
+      "explanation": "To stumble is to walk in a wobbly way, almost falling. The cousins were tired out from running."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mele says, \"That's not fair ... That's clever.\" What does she realise?",
+      "choices": [
+        "Nana won by thinking, not by running fast.",
+        "Nana must have cheated.",
+        "Nana had a map of the maze.",
+        "The maze was too easy."
+      ],
+      "answer": 0,
+      "explanation": "Mele starts to complain, then sees that Nana's trick was smart. Nana replies, \"Clever is allowed.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What lesson could readers take from this story?",
+      "choices": [
+        "Always carry a picnic basket.",
+        "Grandparents never play games.",
+        "Mazes are too dangerous for children.",
+        "Thinking carefully can be better than rushing."
+      ],
+      "answer": 3,
+      "explanation": "The cousins rushed and got lost again and again. Nana walked slowly with a plan and finished first."
+    }
+  ]
+}

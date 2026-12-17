@@ -1,0 +1,48 @@
+{
+  "id": "pd151",
+  "programId": "daily-learning",
+  "order": 2151,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST02",
+    "VC2M3N08"
+  ],
+  "title": "Carnival and Garden Graphs",
+  "blurb": "Read column graphs to find how many more and how many altogether.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "The graph shows the house points at the sport carnival so far. The **last** event is the relay. The house that **wins** the relay gets **20 points**, and no other house gets points. Which house can **not** finish first, even if it wins the relay?",
+      "image": "<svg viewBox='0 0 400 290' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200.0' y='22' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Carnival points so far</text><line x1='60' y1='240' x2='390' y2='240' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='245' font-size='14' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='215.1' x2='390' y2='215.1' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='220.1' font-size='14' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='190.3' x2='390' y2='190.3' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='195.3' font-size='14' text-anchor='end' fill='#1F2A44'>20</text><line x1='60' y1='165.4' x2='390' y2='165.4' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='170.4' font-size='14' text-anchor='end' fill='#1F2A44'>30</text><line x1='60' y1='140.6' x2='390' y2='140.6' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='145.6' font-size='14' text-anchor='end' fill='#1F2A44'>40</text><line x1='60' y1='115.7' x2='390' y2='115.7' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='120.7' font-size='14' text-anchor='end' fill='#1F2A44'>50</text><line x1='60' y1='90.9' x2='390' y2='90.9' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='95.9' font-size='14' text-anchor='end' fill='#1F2A44'>60</text><line x1='60' y1='66' x2='390' y2='66' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='71' font-size='14' text-anchor='end' fill='#1F2A44'>70</text><line x1='60' y1='66' x2='60' y2='240' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='240' x2='390' y2='240' stroke='#1F2A44' stroke-width='2'/><text x='20' y='48' font-size='13' text-anchor='start' fill='#1F2A44'>Points</text><rect x='80' y='128.1' width='44' height='111.9' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='102' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Red</text><rect x='160' y='90.9' width='44' height='149.1' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='182' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Blue</text><rect x='240' y='153' width='44' height='87' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='262' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Green</text><rect x='320' y='115.7' width='44' height='124.3' fill='#5B8DEF' stroke='#1F2A44' stroke-width='1.5'/><text x='342' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Gold</text></svg>",
+      "choices": [
+        "Red",
+        "Blue",
+        "Gold",
+        "Green"
+      ],
+      "answer": 3,
+      "hint": "Some columns stop halfway between two lines. Then add 20 to each house and compare it with the leader.",
+      "explanation": "1. Read the graph: Red **45**, Blue **60**, Green **35**, Gold **50**.\n2. Blue is leading. With 20 more: Red 65, Gold 70, Green **55**. Red and Gold could pass Blue's 60.\n3. Green would have only 55, less than 60, so **Green** can't finish first."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The graph shows the vegetables picked from the school garden in weeks 1 to 4. In **week 5** they picked **twice as many** as in week 4. How many vegetables did they pick in **all 5 weeks**?",
+      "image": "<svg viewBox='0 0 400 290' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='200.0' y='22' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Vegetables picked</text><line x1='60' y1='240' x2='390' y2='240' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='245' font-size='14' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='182' x2='390' y2='182' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='187' font-size='14' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='124' x2='390' y2='124' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='129' font-size='14' text-anchor='end' fill='#1F2A44'>20</text><line x1='60' y1='66' x2='390' y2='66' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='71' font-size='14' text-anchor='end' fill='#1F2A44'>30</text><line x1='60' y1='66' x2='60' y2='240' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='240' x2='390' y2='240' stroke='#1F2A44' stroke-width='2'/><text x='20' y='48' font-size='13' text-anchor='start' fill='#1F2A44'>Vegetables</text><rect x='80' y='153' width='44' height='87' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><text x='102' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Week 1</text><rect x='160' y='95' width='44' height='145' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><text x='182' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Week 2</text><rect x='240' y='124' width='44' height='116' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><text x='262' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Week 3</text><rect x='320' y='182' width='44' height='58' fill='#27AE60' stroke='#1F2A44' stroke-width='1.5'/><text x='342' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Week 4</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "vegetables",
+      "answer": [
+        "90"
+      ],
+      "hint": "Halfway between 10 and 20 is 15. Read every week first.",
+      "explanation": "1. Read the graph: week 1 **15**, week 2 **25**, week 3 **20**, week 4 **10**.\n2. Week 5: double 10 = **20**.\n3. Total: 15 + 25 + 20 + 10 + 20 = **90** vegetables."
+    }
+  ]
+}

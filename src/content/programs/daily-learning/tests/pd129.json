@@ -1,0 +1,48 @@
+{
+  "id": "pd129",
+  "programId": "daily-learning",
+  "order": 2129,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N06",
+    "VC2M3N08"
+  ],
+  "title": "Good Estimates",
+  "blurb": "Round big numbers to check answers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A stadium has 4 stands. They have **2980**, **3015**, **1990** and **2010** seats. **About** how many seats are there altogether?",
+      "choices": [
+        "about 1000",
+        "about 5000",
+        "about 10 000",
+        "about 100 000"
+      ],
+      "answer": 2,
+      "hint": "Round each number to the nearest thousand.",
+      "explanation": "1. Round to the nearest 1000: 3000, 3000, 2000 and 2000.\n2. 3000 + 3000 + 2000 + 2000 = **10 000**.\n3. So there are **about 10 000** seats."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Jo adds **2104 + 3897 + 1998** on a calculator. She presses one wrong key and gets 25 999. Use **rounding** to find the answer that should be on the screen.",
+      "choices": [
+        "25 999",
+        "7999",
+        "5999",
+        "9999"
+      ],
+      "answer": 1,
+      "hint": "Round each number to the nearest thousand and add.",
+      "explanation": "1. Round: 2104 → 2000, 3897 → 4000, 1998 → 2000.\n2. 2000 + 4000 + 2000 = **8000**, so the answer is close to 8000.\n3. The only choice close to 8000 is **7999**. (Check: 2104 + 3897 + 1998 = 7999.)"
+    }
+  ]
+}

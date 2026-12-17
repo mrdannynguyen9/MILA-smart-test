@@ -1,0 +1,144 @@
+{
+  "id": "rd141",
+  "programId": "daily-learning",
+  "order": 1141,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Busker's Hat",
+  "blurb": "When Abuelo loses his voice at the markets, Mateo has to find his own.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Busker's Hat",
+      "kind": "Story",
+      "body": "Every Saturday morning, Mateo's grandfather, Abuelo Rafa, played his red accordion on the corner outside the city markets. He squeezed the bellows, his fingers danced over the buttons, and he sang old songs from Chile in a deep, rumbling voice. Mateo's job was to sit beside him and look after the hat.\n\nThe hat was a battered straw one with a ribbon around it. People dropped coins into it as they passed, and sometimes a folded note. Mateo loved counting it at the end of the morning, stacking the gold coins in neat little towers.\n\nBut one Saturday, Abuelo opened his mouth to sing and only a squeak came out. He tried again. This time it sounded like a rusty gate.\n\n\"My voice,\" he croaked, pointing at his throat. \"It has gone on holiday.\"\n\nMateo's stomach sank. Without the singing, people just hurried past. After twenty minutes, the hat held exactly one coin and a lolly wrapper.\n\nAbuelo looked at Mateo with his eyebrows raised. Mateo knew that look. He shook his head hard. He knew every word of every song, because he had heard them a hundred times, but singing in front of strangers was different. What if his voice wobbled? What if people laughed?\n\nAbuelo played the first notes of their favourite song, the one about a little boat on a big river. He played it once. He played it twice. On the third time, Mateo stood up, closed his eyes and began to sing.\n\nHis voice came out small and shaky at first. Then, as the music carried him along, it grew stronger. When he opened his eyes, a crowd had gathered. A woman with a pram was tapping her foot. A man in a suit had stopped eating his sandwich. A tiny girl in gumboots was twirling in circles until she fell over, giggling.\n\nWhen the song ended, everyone clapped. Coins clinked into the hat, one after another.\n\n\"Again!\" called the girl in gumboots.\n\nThey played until lunchtime. Mateo sang every song he knew, and one he mostly made up. At one point a pigeon landed in the hat and sat there as if it owned the money. Mateo had to shoo it away without missing a note, which made the crowd laugh even harder.\n\nAt the end of the morning, Mateo counted the coins into towers. There were more towers than ever before.\n\nAbuelo patted him on the back. \"Next week,\" he whispered, \"my voice might still be on holiday.\"\n\nMateo grinned. He was rather hoping it would be."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was Mateo's usual job on Saturday mornings?",
+      "choices": [
+        "playing the accordion",
+        "looking after the hat",
+        "selling food at the markets",
+        "singing the songs"
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph says, \"Mateo's job was to sit beside him and look after the hat.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Abuelo's voice sounded \"like a rusty gate\". This tells you his voice was",
+      "choices": [
+        "creaky and croaky.",
+        "loud and strong.",
+        "sweet and gentle.",
+        "fast and cheerful."
+      ],
+      "answer": 0,
+      "explanation": "A rusty gate makes a creaky, scratchy sound. Abuelo had lost his voice, so he could only croak."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the hat hold only one coin after twenty minutes?",
+      "choices": [
+        "Abuelo had forgotten to put the hat out.",
+        "It was raining and nobody came to the markets.",
+        "Without singing, people did not stop to listen.",
+        "The pigeon had taken the coins."
+      ],
+      "answer": 2,
+      "explanation": "The story says, \"Without the singing, people just hurried past.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Why did Mateo shake his head hard when Abuelo raised his eyebrows?",
+      "choices": [
+        "He did not know the words of the songs.",
+        "He wanted to go home for lunch.",
+        "He thought Abuelo should keep playing alone.",
+        "He was nervous about singing in front of strangers."
+      ],
+      "answer": 3,
+      "explanation": "Mateo knew all the words, but \"singing in front of strangers was different\". He worried his voice would wobble or people would laugh."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do you think Abuelo played the first song three times?",
+      "choices": [
+        "He was giving Mateo time to feel brave enough to join in.",
+        "He had forgotten how the song ended.",
+        "A customer asked him to.",
+        "He was practising for a concert."
+      ],
+      "answer": 0,
+      "explanation": "Abuelo kept playing the song Mateo knew best until, \"On the third time\", Mateo stood up and sang."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Abuelo's voice only squeaked.",
+        "Mateo began to sing with his eyes closed.",
+        "A crowd gathered to listen.",
+        "A pigeon landed in the hat.",
+        "Mateo counted the coins into towers."
+      ],
+      "explanation": "Abuelo lost his voice, Mateo began to sing, a crowd gathered, a pigeon sat in the hat, and at the end Mateo counted the coins."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that tells you the girl was **spinning around**.",
+      "sentence": "A tiny girl in gumboots was twirling in circles until she fell over, giggling.",
+      "answer": [
+        6
+      ],
+      "explanation": "To twirl is to spin round and round. The girl was twirling to the music."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "At the end, Mateo was \"rather hoping\" Abuelo's voice would still be on holiday. This shows that Mateo",
+      "choices": [
+        "wanted Abuelo to stay sick.",
+        "wanted to keep all the money for himself.",
+        "had found out that he enjoyed singing for people.",
+        "did not like the accordion."
+      ],
+      "answer": 2,
+      "explanation": "Mateo began the day too scared to sing. By the end he had loved it, so he hoped he would get to sing again next week."
+    }
+  ]
+}

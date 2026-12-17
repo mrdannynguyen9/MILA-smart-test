@@ -1,0 +1,46 @@
+{
+  "id": "pd126",
+  "programId": "daily-learning",
+  "order": 2126,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Nearly Hundreds",
+  "blurb": "Use a tidy number, then adjust.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tom has saved **$245**. He buys a bike for **$99** and a helmet for **$19**. How much money does he have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "127"
+      ],
+      "hint": "Taking away 99 is like taking away 100 and giving 1 back.",
+      "explanation": "1. $245 − $99: take away $100 to get $145, then add $1 back: **$146**.\n2. $146 − $19: take away $20 to get $126, then add $1 back: **$127**.\n3. Tom has **$127** left."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Notebooks cost **$1.99** each. Lia buys **5** notebooks and pays with a **$20** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "10.05"
+      ],
+      "hint": "$1.99 is 1 cent less than $2. What would 5 notebooks cost at $2?",
+      "explanation": "1. At $2 each, 5 notebooks would cost **$10**.\n2. Each one is 1c cheaper, so take away 5c: $10 − 5c = **$9.95**.\n3. Change: $20 − $9.95 = **$10.05**."
+    }
+  ]
+}

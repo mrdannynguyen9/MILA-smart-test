@@ -1,0 +1,145 @@
+{
+  "id": "rd133",
+  "programId": "daily-learning",
+  "order": 1133,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Letter from Kangaroo Island",
+  "blurb": "Chloe writes to her class about sleepy sea lions, a bushland growing back and the Remarkable Rocks.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Letter from Kangaroo Island",
+      "kind": "Letter",
+      "body": "Penneshaw, Kangaroo Island\nWednesday\n\nDear Ms Novak and everyone in 3N,\n\nGreetings from Kangaroo Island! I promised I would write and tell you about our holiday, so here is my letter. I hope you are not doing too many times tables without me.\n\nKangaroo Island is off the coast of South Australia. It is the third-biggest island in Australia, which surprised me, because I thought it would be tiny. To get here, we drove our car onto a huge ferry at Cape Jervis. The trip took less than an hour, but the sea was bumpy, and my brother Leo turned a bit green.\n\nOn our first day we went to Seal Bay. A ranger took us down onto the beach, where dozens of Australian sea lions were sleeping on the sand. We had to stay with the ranger and keep well back, so we didn't frighten them. One big male lifted his head and gave a loud, grumpy bark, as if to say, \"Do you mind? I'm trying to sleep!\" A pup was wriggling over to its mum for a drink of milk.\n\nYesterday we drove all the way to the other end of the island to Flinders Chase National Park. Big bushfires burnt a lot of this park a few years ago. You can still see black tree trunks, but now they are covered in fuzzy green shoots, and the bush is growing back.\n\nThe best part was the Remarkable Rocks. They are enormous granite boulders sitting on top of a rocky dome, high above the sea. Wind, rain and salty spray have worn them into strange shapes over a very, very long time. One looks like a giant wave, and one has a hole you can stand inside. Lots of them are covered in orange lichen, so they look like they have been sprinkled with paprika.\n\nThen we walked down a boardwalk to Admirals Arch, a huge rock arch by the sea. Fur seals were lying on the rocks underneath, and some were playing in the waves.\n\nWe have also seen lots of kangaroos. Dad says Kangaroo Island kangaroos are darker and browner than the ones at home, and I think he is right.\n\nSee you all next week. I will bring my photos for news time!\n\nFrom Chloe"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Chloe's family get to Kangaroo Island?",
+      "choices": [
+        "They flew in a small plane.",
+        "They drove their car onto a ferry.",
+        "They drove across a long bridge.",
+        "They sailed their own boat."
+      ],
+      "answer": 1,
+      "explanation": "Chloe writes, \"we drove our car onto a huge ferry at Cape Jervis\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Leo \"turn a bit green\" on the ferry?",
+      "choices": [
+        "The bumpy sea made him feel sick.",
+        "He was painted for a game.",
+        "He was cold from the wind.",
+        "He was jealous of Chloe."
+      ],
+      "answer": 0,
+      "explanation": "Chloe says \"the sea was bumpy\". Turning green is a way of saying someone looks seasick."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the family have to stay with the ranger and keep well back at Seal Bay?",
+      "choices": [
+        "because the sand was too hot",
+        "because the sea lions were in the water",
+        "so they could hear the ranger's jokes",
+        "so they wouldn't frighten the sea lions"
+      ],
+      "answer": 3,
+      "explanation": "Chloe writes that they had to keep back \"so we didn't frighten them\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The big male sea lion gave \"a loud, grumpy bark, as if to say, 'Do you mind? I'm trying to sleep!'\" Why does Chloe write this?",
+      "choices": [
+        "because sea lions can really talk",
+        "to explain how sea lions feed their pups",
+        "to show in a funny way that the sea lion seemed annoyed at being woken",
+        "to show that the ranger was grumpy"
+      ],
+      "answer": 2,
+      "explanation": "Chloe imagines what the sea lion might say. It is a funny way to describe its grumpy bark."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What shows that the bush in Flinders Chase is growing back after the fires?",
+      "choices": [
+        "The rocks are covered in orange lichen.",
+        "The fur seals are playing in the waves.",
+        "The kangaroos are darker and browner.",
+        "The black trunks are covered in fuzzy green shoots."
+      ],
+      "answer": 3,
+      "explanation": "Chloe writes that the black tree trunks \"are covered in fuzzy green shoots, and the bush is growing back\"."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **very large**.",
+      "sentence": "They are enormous granite boulders sitting on top of a rocky dome, high above the sea.",
+      "answer": [
+        2
+      ],
+      "explanation": "Enormous means very, very large, like the giant Remarkable Rocks."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Chloe say the rocks look \"sprinkled with paprika\"?",
+      "choices": [
+        "Somebody cooked dinner on the rocks.",
+        "The orange lichen looks like the orange-red spice.",
+        "The rocks smell spicy.",
+        "The rocks are hot to touch."
+      ],
+      "answer": 1,
+      "explanation": "Paprika is an orange-red spice. The orange lichen on the rocks reminded Chloe of it."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does Chloe start her letter with \"Penneshaw, Kangaroo Island\" and \"Wednesday\"?",
+      "choices": [
+        "to show where and when she wrote the letter",
+        "to give the name of her school",
+        "to tell the class when she will be back",
+        "to show which day was the best"
+      ],
+      "answer": 0,
+      "explanation": "Letters often begin with the place and date of writing, so the reader knows where they came from."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "pd133",
+  "programId": "daily-learning",
+  "order": 2133,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Hidden Numbers",
+  "blurb": "Find the missing numbers in times and sharing facts.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The **same number** goes in both boxes:\n\n☐ × 5 = ☐ + 20\n\nWhat is the number?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "hint": "Guess a number, check both sides, then improve your guess.",
+      "explanation": "1. Try 4: 4 × 5 = 20 and 4 + 20 = 24. Not equal.\n2. Try 5: 5 × 5 = **25** and 5 + 20 = **25**. Equal!\n3. The number is **5**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ms Day sets out chairs in **5 rows**, with the same number in each row. Later she takes **3 chairs** away from **every row**. Now there are **35 chairs** altogether. How many chairs did she set out at the start?",
+      "inputMode": "numeric",
+      "suffix": "chairs",
+      "answer": [
+        "50"
+      ],
+      "hint": "How many chairs are in each row now?",
+      "explanation": "1. Now: 35 ÷ 5 = **7** chairs in each row.\n2. At the start each row had 3 more: 7 + 3 = **10** chairs.\n3. 5 rows × 10 = **50** chairs."
+    }
+  ]
+}

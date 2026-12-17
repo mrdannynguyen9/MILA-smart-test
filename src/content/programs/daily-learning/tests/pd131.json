@@ -1,0 +1,46 @@
+{
+  "id": "pd131",
+  "programId": "daily-learning",
+  "order": 2131,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03",
+    "VC2M3N08"
+  ],
+  "title": "Times Table Puzzles",
+  "blurb": "Use your 2, 3, 4, 5 and 10 facts like a detective.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Kemal thinks of two numbers. Both are **10 or less**. When he **multiplies** them he gets **40**. When he **adds** them he gets **14**. What are his numbers?",
+      "choices": [
+        "5 and 8",
+        "4 and 10",
+        "5 and 9",
+        "3 and 10"
+      ],
+      "answer": 1,
+      "hint": "List the pairs that multiply to 40. Then check which pair adds to 14.",
+      "explanation": "1. Pairs that multiply to 40 (10 or less): **4 and 10**, **5 and 8**.\n2. 4 + 10 = **14** ✓. 5 + 8 = 13 ✗.\n3. His numbers are **4 and 10**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "This is a times grid. Each number inside is the **row number × the column number**. The row and column numbers are hidden (each is from 2 to 10). What number goes in the **★** square?",
+      "image": "<svg viewBox='0 0 280 280' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='80' height='80' rx='0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='60' y='70.1' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>×</text><rect x='100' y='20' width='80' height='80' rx='0' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='140' y='69.4' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><rect x='180' y='20' width='80' height='80' rx='0' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='220' y='69.4' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><rect x='20' y='100' width='80' height='80' rx='0' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='60' y='149.4' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><rect x='20' y='180' width='80' height='80' rx='0' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='60' y='229.4' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><rect x='100' y='100' width='80' height='80' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='140' y='148.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text><rect x='180' y='100' width='80' height='80' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='220' y='148.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='100' y='180' width='80' height='80' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='140' y='228.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><rect x='180' y='180' width='80' height='80' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='220' y='229.4' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>★</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "hint": "12 and 15 are in the same row. Which number goes into both 12 and 15?",
+      "explanation": "1. 12 and 15 share a row number. The only number from 2 to 10 that goes into both is **3**: 3 × 4 = 12 and 3 × 5 = 15. So the columns are **4** and **5**.\n2. 20 is in the column with 4: ? × 4 = 20, so the second row is **5**.\n3. ★ = 5 × 5 = **25**."
+    }
+  ]
+}

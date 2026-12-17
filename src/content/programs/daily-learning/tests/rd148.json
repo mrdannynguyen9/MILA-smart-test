@@ -1,0 +1,152 @@
+{
+  "id": "rd148",
+  "programId": "daily-learning",
+  "order": 1148,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "A Diwali Letter from Jaipur",
+  "blurb": "Anika writes to her cousin about lamps, colours, sweets and a very small dinosaur.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Diwali Letter from Jaipur",
+      "kind": "Letter",
+      "body": "Jaipur, India\nThe day after Diwali\n\nDear Riya,\n\nHappy Diwali! I wish you could have been here with us this year. Mum says you are celebrating in Perth with your family, but I still want to tell you about every single thing, so get comfortable. This is going to be a long letter.\n\nFor a whole week before Diwali, our house was as busy as a beehive. Grandma said the house must be spotless before the festival, so we swept, scrubbed and polished everything. I even had to clean under my bed, where I found two socks, a marble and the library book I thought I had lost. Diwali is already bringing good luck!\n\nOn the big day, I woke up early and put on my new clothes. My kurta is orange with tiny gold mirrors sewn onto it. When I walk in the sun, it sparkles like a disco ball.\n\nIn the afternoon, my cousins and I made a rangoli at the front door. A rangoli is a pattern you make on the ground with coloured powder. Ours was a giant flower with pink, yellow and green petals. My little brother, Kabir, kept trying to add a purple dinosaur. In the end, we let him put a very small one in the corner.\n\nWhen it got dark, we lit the diyas. These are little clay lamps filled with oil, with a cotton wick that you light. We placed them along every windowsill, every step and the top of the garden wall. Grandma told us the story of how lights are lit to welcome good things into the home, and to show that light is stronger than darkness. When I looked down our street, every house was glowing.\n\nLater, we took boxes of sweets to all our neighbours. My favourites are ladoos, which are round, sweet balls that crumble in your mouth. I may have eaten six. Okay, eight. There were fireworks across the city too, which Kabir watched from Dad's shoulders with his hands over his ears.\n\nPlease write back and tell me how you celebrated. Did you make a rangoli? Did your diyas blow out in the Perth wind? Next year, I hope we can celebrate together.\n\nYour loving cousin,\nAnika\n\nP.S. I am sending you a photo of our rangoli. The purple blob in the corner is the dinosaur."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is Anika when she writes this letter?",
+      "choices": [
+        "Perth, Australia",
+        "Melbourne, Australia",
+        "Jaipur, India",
+        "Delhi, India"
+      ],
+      "answer": 2,
+      "explanation": "The top of the letter shows where it was written: \"Jaipur, India\". Riya is in Perth."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Our house was as busy as a beehive.\" This means",
+      "choices": [
+        "everyone in the house was working hard.",
+        "there were bees in the house.",
+        "the house was very quiet.",
+        "the family was making honey."
+      ],
+      "answer": 0,
+      "explanation": "Bees are always busy in a hive. Anika's family was busy sweeping, scrubbing and polishing."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does Anika say \"Diwali is already bringing good luck!\"?",
+      "choices": [
+        "She won a prize for the best rangoli.",
+        "Cleaning helped her find the library book she thought she had lost.",
+        "Her cousin came to visit.",
+        "Grandma gave her some money."
+      ],
+      "answer": 1,
+      "explanation": "Under her bed she found \"the library book I thought I had lost\", which felt lucky."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is a **diya**?",
+      "choices": [
+        "a pattern made with coloured powder",
+        "a sweet round ball",
+        "an orange shirt with mirrors",
+        "a little clay lamp filled with oil"
+      ],
+      "answer": 3,
+      "explanation": "The letter says diyas \"are little clay lamps filled with oil, with a cotton wick that you light\"."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which things did Anika's family do for Diwali? Choose **three**.",
+      "choices": [
+        "cleaned the house",
+        "made a rangoli at the front door",
+        "went to the beach",
+        "lit diyas when it got dark",
+        "planted a tree"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Anika tells how they cleaned the house, made a rangoli and lit diyas along the windowsills, steps and wall."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "What does the purple dinosaur tell you about Anika's family?",
+      "choices": [
+        "They were angry with Kabir for spoiling the rangoli.",
+        "They thought dinosaurs were part of Diwali.",
+        "They were kind and let Kabir join in his own way.",
+        "They did not like the colour purple."
+      ],
+      "answer": 2,
+      "explanation": "Kabir kept trying to add a dinosaur, and \"In the end, we let him put a very small one in the corner.\""
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "\"I may have eaten six. Okay, eight.\" Why does Anika write this?",
+      "choices": [
+        "She is being honest in a funny way about eating lots of ladoos.",
+        "She cannot count properly.",
+        "She is sad that she ate too many.",
+        "She wants Riya to send her more sweets."
+      ],
+      "answer": 0,
+      "explanation": "Anika corrects herself from six to eight. This is a joke that shows how much she loves ladoos."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does Anika ask questions near the end of her letter?",
+      "choices": [
+        "to test Riya on facts about India",
+        "to explain how to make a rangoli",
+        "to complain about the Perth wind",
+        "to encourage Riya to write back and share her own Diwali"
+      ],
+      "answer": 3,
+      "explanation": "Just before the questions, Anika says, \"Please write back and tell me how you celebrated.\""
+    }
+  ]
+}

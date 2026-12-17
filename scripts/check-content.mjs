@@ -62,7 +62,9 @@ function checkTest(file, program) {
     if (!t.curriculum?.length) err(where, 'Reading needs curriculum codes')
     if (!Number.isInteger(t.yearLevel)) err(where, 'Reading needs yearLevel')
     if (t.passages?.length !== 1) err(where, 'Reading needs exactly 1 passage')
-    if (t.questions?.length !== 8) err(where, `Reading needs 8 questions (has ${t.questions?.length})`)
+    // Year 3 Term 4: every fifth text (rd125, rd130, …) has a 9th question linking ideas across paragraphs.
+    const nRead = t.order >= 1121 && (t.order - 1000) % 5 === 0 ? 9 : 8
+    if (t.questions?.length !== nRead) err(where, `Reading needs ${nRead} questions (has ${t.questions?.length})`)
     for (const q of t.questions ?? []) if (q.passageId !== t.passages?.[0]?.id) err(where, `${q.id}: needs passageId of the passage`)
     const words = (t.passages?.[0]?.body ?? '').split(/\s+/).filter(Boolean).length
     if (words < 220 || words > 450) warn.push(`${where}: passage has ${words} words (aim for 250–400)`)

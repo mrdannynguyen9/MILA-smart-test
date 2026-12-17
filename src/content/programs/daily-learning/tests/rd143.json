@@ -1,0 +1,149 @@
+{
+  "id": "rd143",
+  "programId": "daily-learning",
+  "order": 1143,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "When I Grow Up",
+  "blurb": "A child dreams up six different jobs, until Grandpa asks a very good question.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "When I Grow Up",
+      "kind": "Poem",
+      "body": "When I grow up, I'd like to be\na baker, up at half past three,\nwith flour on my nose and chin,\nand racks of rolls to slide right in.\nThe ovens hum, the crusts go crack,\nand warm, sweet smells come drifting back.\n\nOr maybe I'll go into space,\nan astronaut with a shining face,\nand float around without a care,\nmy sandwich drifting through the air.\nI'd wave at Earth, so blue and round,\nand never, ever touch the ground.\n\nOr I could drive a garbage truck,\nwith clang and bang and grind and chuck,\nand every bin along the street\nwould wait for me, all lined up neat.\nI'd toot my horn at kids I know,\nthen rumble off to the next row.\n\nOr I'll be a deep-sea diver, down\nwhere fish wear stripes of gold and brown,\nwhere whales sing songs and turtles glide,\nand crabs go scuttling side to side.\nI'd write it all in a waterproof book\nfor anyone who'd like to look.\n\nOr I could be a builder, too,\nwith a yellow hat and boots of blue.\nI'd hammer, measure, saw and drill,\nand build a cubby on a hill,\nwith a rope to climb instead of stairs,\nand a flag on top that flaps and flares.\n\nOr I could paint the city walls\nwith dragons, waves and waterfalls,\nwith parrots perched on every pipe\nand zebras in a rainbow stripe.\nThe people walking down the lane\nwould stop to look, and look again.\n\nI told my grandpa all of these.\nHe leaned back slowly, hands on knees.\n\"That's quite a list,\" he said. \"It's great.\nBut what will you be now, at eight?\"\n\nI thought, and then I gave a shout:\n\"An eight-year-old who's finding out!\"\nAnd Grandpa laughed. \"A fine job, mate!\"\nThen off I ran to the old front gate,\nto swing and climb and run and skate,\nbecause I'm busy being eight."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which jobs does the child think about in the poem? Choose **three**.",
+      "choices": [
+        "astronaut",
+        "teacher",
+        "garbage truck driver",
+        "deep-sea diver",
+        "doctor"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The child dreams of being a baker, an astronaut, a garbage truck driver, a deep-sea diver, a builder and a painter of walls."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "In the baker verse, what time would the baker get up?",
+      "choices": [
+        "six o'clock",
+        "midnight",
+        "half past three",
+        "lunchtime"
+      ],
+      "answer": 2,
+      "explanation": "The first verse says the baker is \"up at half past three\"."
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that is a **sound** the garbage truck makes.",
+      "sentence": "with clang and bang and grind and chuck,",
+      "answer": [
+        1
+      ],
+      "explanation": "Clang is a sound word. It sounds like metal bins hitting the truck."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why would the astronaut's sandwich be \"drifting through the air\"?",
+      "choices": [
+        "The astronaut threw it away.",
+        "In space, things float instead of falling.",
+        "It was too windy on the rocket.",
+        "The sandwich was made of air."
+      ],
+      "answer": 1,
+      "explanation": "The verse says the astronaut would \"float around\". Things float in space, so the sandwich would too."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "How is most of this poem organised?",
+      "choices": [
+        "Each verse is about a different day of the week.",
+        "The verses tell the steps to get a job.",
+        "Each verse is about a different person in the family.",
+        "Each verse is about a different job."
+      ],
+      "answer": 3,
+      "explanation": "The first six verses each describe one job: baker, astronaut, garbage truck driver, deep-sea diver, builder and wall painter."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "What does Grandpa think of the child's list?",
+      "choices": [
+        "He thinks it is great, but he wants the child to enjoy being eight now.",
+        "He thinks the jobs are all too hard.",
+        "He wants the child to choose one job today.",
+        "He is cross because the list is too long."
+      ],
+      "answer": 0,
+      "explanation": "Grandpa says, \"That's quite a list ... It's great.\" Then he asks what the child will be \"now, at eight\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The child says they are \"An eight-year-old who's finding out\". What do they mean?",
+      "choices": [
+        "They are looking for something they lost.",
+        "They are still learning and discovering what they like.",
+        "They want to find out Grandpa's age.",
+        "They are trying to find the swing."
+      ],
+      "answer": 1,
+      "explanation": "The child has many ideas about jobs and has not decided yet. Right now they are busy learning and finding things out."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of this poem?",
+      "choices": [
+        "Everyone should become a baker.",
+        "Grown-up jobs are boring.",
+        "It is fun to dream about the future, but enjoy being a kid right now.",
+        "You must choose a job when you are eight."
+      ],
+      "answer": 2,
+      "explanation": "The child dreams of many jobs, then decides they are \"busy being eight\" and goes out to play."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "pd130",
+  "programId": "daily-learning",
+  "order": 2130,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01",
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "Balancing Act",
+  "blurb": "Keep the scales level to find the missing number.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The scales are **level**, so both sides are worth the same. What number goes in the **?** box?",
+      "image": "<svg viewBox='0 135 600 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300,150 270,250 330,250' fill='#C9D3E0' stroke='#1F2A44' stroke-width='2'/><rect x='230' y='250' width='140' height='12' rx='4' fill='#C9D3E0' stroke='#1F2A44' stroke-width='2'/><line x1='90' y1='150' x2='510' y2='150' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><circle cx='300' cy='150' r='7' fill='#1F2A44'/><line x1='150' y1='150' x2='55' y2='205' stroke='#1F2A44' stroke-width='1.5'/><line x1='150' y1='150' x2='245' y2='205' stroke='#1F2A44' stroke-width='1.5'/><path d='M40,205 L260,205 L240,222 L60,222 Z' fill='#AAB6C6' stroke='#1F2A44' stroke-width='2'/><rect x='76' y='160' width='80' height='44' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='116' y='189.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>650</text><rect x='162' y='160' width='62' height='44' rx='6' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='193' y='189.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='450' y1='150' x2='355' y2='205' stroke='#1F2A44' stroke-width='1.5'/><line x1='450' y1='150' x2='545' y2='205' stroke='#1F2A44' stroke-width='1.5'/><path d='M340,205 L560,205 L540,222 L360,222 Z' fill='#AAB6C6' stroke='#1F2A44' stroke-width='2'/><rect x='374' y='160' width='80' height='44' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='414' y='189.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1200</text><rect x='460' y='160' width='66' height='44' rx='6' fill='white' stroke='#1F2A44' stroke-width='2'/><text x='493' y='189.2' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>375</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "925"
+      ],
+      "hint": "Find the total on the right side first.",
+      "explanation": "1. Right side: 1200 + 375 = **1575**.\n2. Left side must also be 1575: 650 + ? = 1575.\n3. 1575 − 650 = **925**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "All the bags of rice weigh the **same**. The scales are **level**. How heavy is **one bag**?",
+      "image": "<svg viewBox='0 135 600 135' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300,150 270,250 330,250' fill='#C9D3E0' stroke='#1F2A44' stroke-width='2'/><rect x='230' y='250' width='140' height='12' rx='4' fill='#C9D3E0' stroke='#1F2A44' stroke-width='2'/><line x1='90' y1='150' x2='510' y2='150' stroke='#1F2A44' stroke-width='6' stroke-linecap='round'/><circle cx='300' cy='150' r='7' fill='#1F2A44'/><line x1='150' y1='150' x2='55' y2='205' stroke='#1F2A44' stroke-width='1.5'/><line x1='150' y1='150' x2='245' y2='205' stroke='#1F2A44' stroke-width='1.5'/><path d='M40,205 L260,205 L240,222 L60,222 Z' fill='#AAB6C6' stroke='#1F2A44' stroke-width='2'/><path d='M48,178 Q62,160 76,178 L84,204 L40,204 Z' fill='#D9B98C' stroke='#1F2A44' stroke-width='2'/><line x1='54' y1='170' x2='70' y2='170' stroke='#1F2A44' stroke-width='2'/><path d='M98,178 Q112,160 126,178 L134,204 L90,204 Z' fill='#D9B98C' stroke='#1F2A44' stroke-width='2'/><line x1='104' y1='170' x2='120' y2='170' stroke='#1F2A44' stroke-width='2'/><path d='M148,178 Q162,160 176,178 L184,204 L140,204 Z' fill='#D9B98C' stroke='#1F2A44' stroke-width='2'/><line x1='154' y1='170' x2='170' y2='170' stroke='#1F2A44' stroke-width='2'/><path d='M200,168 L250,168 L260,204 L190,204 Z' fill='#8C97A8' stroke='#1F2A44' stroke-width='2'/><text x='225' y='194' font-size='15' text-anchor='middle' fill='white' font-weight='bold'>200 g</text><line x1='450' y1='150' x2='355' y2='205' stroke='#1F2A44' stroke-width='1.5'/><line x1='450' y1='150' x2='545' y2='205' stroke='#1F2A44' stroke-width='1.5'/><path d='M340,205 L560,205 L540,222 L360,222 Z' fill='#AAB6C6' stroke='#1F2A44' stroke-width='2'/><path d='M393,178 Q407,160 421,178 L429,204 L385,204 Z' fill='#D9B98C' stroke='#1F2A44' stroke-width='2'/><line x1='399' y1='170' x2='415' y2='170' stroke='#1F2A44' stroke-width='2'/><path d='M445,168 L505,168 L515,204 L435,204 Z' fill='#8C97A8' stroke='#1F2A44' stroke-width='2'/><text x='475' y='194' font-size='15' text-anchor='middle' fill='white' font-weight='bold'>1000 g</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "400"
+      ],
+      "hint": "Take one bag off each side. The scales stay level.",
+      "explanation": "1. Take 1 bag off each side. Now **2 bags + 200 g** balance **1000 g**.\n2. Take 200 g off: 2 bags weigh 1000 − 200 = **800 g**.\n3. One bag weighs 800 ÷ 2 = **400 g**."
+    }
+  ]
+}

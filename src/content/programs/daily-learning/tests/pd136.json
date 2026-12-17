@@ -1,0 +1,45 @@
+{
+  "id": "pd136",
+  "programId": "daily-learning",
+  "order": 2136,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Times or Share?",
+  "blurb": "Choose the right operation for each step.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A pet shop shares **40 fish** equally between **4 tanks**. Then it buys **3 more tanks** and **new fish** for them, with the same number of fish in each new tank as in the old ones. How many fish are there now?",
+      "inputMode": "numeric",
+      "suffix": "fish",
+      "answer": [
+        "70"
+      ],
+      "hint": "Share first: how many fish are in one tank?",
+      "explanation": "1. Share: 40 ÷ 4 = **10** fish in each tank.\n2. Now there are 4 + 3 = **7** tanks.\n3. Times: 7 × 10 = **70** fish."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Year 3 sells cupcakes for **$2** each. They sell **7 trays of 10** cupcakes and **6 more** cupcakes. They share the money **equally** among **4 charities**. How much does each charity get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "38"
+      ],
+      "hint": "How many cupcakes were sold? Then times, then share.",
+      "explanation": "1. Cupcakes sold: 7 × 10 + 6 = **76**.\n2. Money: 76 × $2 = **$152**.\n3. Share by 4 (halve, then halve again): 152 → 76 → **$38** each."
+    }
+  ]
+}

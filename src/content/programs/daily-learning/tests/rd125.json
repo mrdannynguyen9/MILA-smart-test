@@ -1,0 +1,167 @@
+{
+  "id": "rd125",
+  "programId": "daily-learning",
+  "order": 1125,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Cardboard Boats Make a Splash",
+  "blurb": "A news report about a Year 3 race across the pool in boats made only of cardboard, tape and paint.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Cardboard Boats Make a Splash",
+      "kind": "News report",
+      "body": "**CARDBOARD BOATS MAKE A SPLASH**\n\nThirty Year 3 students from Riverglen Primary School raced homemade boats across the Riverglen swimming pool on Friday afternoon, and the only things they were allowed to use were cardboard, tape and paint.\n\nThe Great Cardboard Boat Race was the final part of a science project about floating and sinking. Working in teams of three, the students spent four weeks designing and building their boats. Each boat had to carry one student, wearing a life jacket, across the width of the pool. Lifeguards watched from the edge the whole time.\n\nSome boats were long and thin, like canoes. Others were wide and flat, like rafts. One team built a tall pirate ship with a cardboard flag, while another made a boat shaped like a giant shoe.\n\nTeacher Mr Daniel Okoro said the students had learnt a lot by testing their ideas. \"A wide, flat bottom spreads the weight out, so the boat sits higher in the water,\" he explained. \"Tall, narrow boats tip over more easily. And cardboard soaks up water like a sponge, so the smart teams painted every surface to keep it dry for longer.\"\n\nThe race was won by a wide, flat raft called The Soggy Biscuit, paddled by eight-year-old Amira Haddad. Her team had covered every corner in three coats of paint. \"We tested it in my bath first,\" Amira said. \"It only leaked a tiny bit.\"\n\nThe pirate ship was not so lucky. It wobbled at the starting line, leaned sideways and slowly sank, while its captain, Jack Pham, climbed out laughing. \"At least the flag looked good,\" he said.\n\nOnly four boats made it all the way across, but every student received a certificate. Parents and grandparents packed the stands to cheer.\n\nPool manager Ms Rosa Ferreira said she had never seen so much cardboard in the water. \"We fished out a lot of soggy pieces afterwards,\" she said, \"but it was worth it. The kids had so much fun.\"\n\nThe school is already planning next year's race. This time, the teachers say they would like to build a boat of their own."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of the news report tell you?",
+      "choices": [
+        "what the pool manager thought",
+        "who won the race",
+        "who raced, where and when it happened, and what the boats were made of",
+        "how to paint a boat"
+      ],
+      "answer": 2,
+      "explanation": "News reports start with the main facts. The first paragraph says Year 3 students raced cardboard boats across the pool on Friday."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did the students build the boats?",
+      "choices": [
+        "It was the last part of a science project about floating and sinking.",
+        "They were raising money for the pool.",
+        "It was a pirate party.",
+        "They wanted to break a record."
+      ],
+      "answer": 0,
+      "explanation": "The race \"was the final part of a science project about floating and sinking\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How were students kept safe during the race?",
+      "choices": [
+        "The pool was empty.",
+        "Teachers sat in every boat.",
+        "The boats were tied to the edge.",
+        "They wore life jackets and lifeguards watched."
+      ],
+      "answer": 3,
+      "explanation": "Each student was \"wearing a life jacket\" and \"Lifeguards watched from the edge\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Cardboard soaks up water like a sponge.\" What does this mean?",
+      "choices": [
+        "Cardboard is used for washing up.",
+        "Cardboard takes in water and goes soft and soggy.",
+        "Cardboard floats better than wood.",
+        "Cardboard pushes water away."
+      ],
+      "answer": 1,
+      "explanation": "A sponge sucks up water. Cardboard does the same, which is why it goes soggy."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Amira's team test their boat in her bath?",
+      "choices": [
+        "to check it floated and didn't leak before the race",
+        "because the pool was closed",
+        "to give it a wash",
+        "because the teacher said to paddle it there"
+      ],
+      "answer": 0,
+      "explanation": "Amira said, \"We tested it in my bath first ... It only leaked a tiny bit.\" They wanted to find problems early."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Jack Pham feel when his pirate ship sank?",
+      "choices": [
+        "He was furious and stormed off.",
+        "He was frightened of the water.",
+        "He blamed his team.",
+        "He took it cheerfully and laughed."
+      ],
+      "answer": 3,
+      "explanation": "Jack \"climbed out laughing\" and joked, \"At least the flag looked good.\""
+    },
+    {
+      "id": "q7",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did every boat have to follow? Choose **two**.",
+      "choices": [
+        "It could only be made from cardboard, tape and paint.",
+        "It had to be shaped like a shoe.",
+        "It had to carry one student across the pool.",
+        "It had to have a flag.",
+        "It had to be built in one day."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The rules were that boats used only \"cardboard, tape and paint\" and had to carry \"one student ... across the width of the pool\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include what Ms Rosa Ferreira said?",
+      "choices": [
+        "to explain how boats float",
+        "to tell readers who won",
+        "to show what the pool staff thought of the day",
+        "to give the rules of the race"
+      ],
+      "answer": 2,
+      "explanation": "News reports include quotes from people who were there. The pool manager says it was worth the mess."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Mr Okoro explains that wide, flat boats sit higher in the water and tall, narrow boats tip over more easily. Which part of the report shows his idea was right?",
+      "choices": [
+        "Every student received a certificate.",
+        "The Soggy Biscuit, a wide, flat raft, won, but the tall pirate ship tipped and sank.",
+        "One team built a boat shaped like a giant shoe.",
+        "Parents and grandparents packed the stands."
+      ],
+      "answer": 1,
+      "explanation": "Mr Okoro says wide, flat boats sit higher and tall ones tip. Later, the report shows the wide, flat raft winning and the tall pirate ship leaning sideways and sinking."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "rd149",
+  "programId": "daily-learning",
+  "order": 1149,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Every Family Should Visit a Museum",
+  "blurb": "A writer argues that museums are time machines everyone should try.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Family Should Visit a Museum",
+      "kind": "Persuasive text",
+      "body": "When was the last time you stood face to face with a dinosaur skeleton? Or looked at a coin that was held in someone's hand two thousand years ago? If the answer is \"never\", it is time to change that. I believe every family should visit a museum at least once each school holidays.\n\nFirst, museums let you see real things. A book can show you a photo of a giant whale skeleton, but standing underneath one is completely different. You can see how enormous it is and imagine it swimming through the ocean. Real objects make history and science feel true in a way that a screen never can.\n\nSecond, museums are like time machines. In one afternoon, you can walk from the age of the dinosaurs to the days of the gold rush and on to the first computers. You can see the tools people used, the clothes they wore and the toys they played with. You might discover that children long ago played games that were surprisingly like yours.\n\nThird, a museum is a great place to learn about your own family and community. Many museums have displays about the people who came to Australia from all over the world, and about the First Nations people who have lived here for many thousands of years. You might find a display about the country your grandparents came from, or learn the story of the land under your own street.\n\nSome people say museums are boring, full of dusty glass cases and signs telling you not to touch anything. That was true once, but not anymore. Today, many museums have hands-on rooms where you can dig for fossils, dress up in old-fashioned clothes, press buttons and solve puzzles. Some even hold sleepovers.\n\nOther people say museums cost too much. However, many museums and galleries are free to enter, or free for children. A visit can cost less than a trip to the cinema, and it lasts much longer.\n\nFinally, museums are perfect for rainy days. Instead of being stuck inside at home, you can explore a building full of surprises while the rain pours down outside.\n\nSo next holidays, ask your family to visit a museum. Wander slowly, ask questions and read the signs. You never know what amazing thing you might find around the next corner."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want families to do?",
+      "choices": [
+        "read more books about dinosaurs",
+        "build a museum at home",
+        "visit a museum at least once each school holidays",
+        "go to the cinema instead"
+      ],
+      "answer": 2,
+      "explanation": "The first paragraph says, \"I believe every family should visit a museum at least once each school holidays.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The writer says \"museums are like time machines\". What does this mean?",
+      "choices": [
+        "Museums have real machines that travel through time.",
+        "In a museum you can see things from many different times in the past.",
+        "Museums make the time go faster.",
+        "Museums are open late at night."
+      ],
+      "answer": 1,
+      "explanation": "The paragraph explains you can \"walk from the age of the dinosaurs to the days of the gold rush and on to the first computers\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer compare a photo of a whale skeleton with standing underneath one?",
+      "choices": [
+        "to show that seeing real objects is more amazing than seeing pictures",
+        "to say that photos are better than museums",
+        "to explain how whales swim",
+        "to warn that skeletons can fall"
+      ],
+      "answer": 0,
+      "explanation": "The writer says standing underneath one \"is completely different\" because you see \"how enormous it is\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "In the paragraph that begins \"Some people say museums are boring\", what does the writer do?",
+      "choices": [
+        "lists the opening times of museums",
+        "tells a story about a sleepover",
+        "describes a dinosaur skeleton",
+        "gives an argument against museums and then answers it"
+      ],
+      "answer": 3,
+      "explanation": "The writer first says what \"Some people say\", then explains why it is no longer true: museums now have hands-on rooms."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What can you do in hands-on rooms at many museums today? Choose **three**.",
+      "choices": [
+        "dig for fossils",
+        "dress up in old-fashioned clothes",
+        "ride a real dinosaur",
+        "solve puzzles",
+        "take objects home"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The text lists that you can \"dig for fossils, dress up in old-fashioned clothes, press buttons and solve puzzles\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How does the writer answer people who say museums cost too much?",
+      "choices": [
+        "Museums give you money back at the end.",
+        "Everyone should save up for a whole year.",
+        "Many museums are free to enter or free for children.",
+        "Only adults have to pay to go to the cinema."
+      ],
+      "answer": 2,
+      "explanation": "The writer says \"many museums and galleries are free to enter, or free for children\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer suggest museums are \"perfect for rainy days\"?",
+      "choices": [
+        "You can have an adventure indoors while it rains outside.",
+        "Museums give out free umbrellas.",
+        "Rain makes the displays shine.",
+        "Museums are closed on sunny days."
+      ],
+      "answer": 0,
+      "explanation": "The writer says that \"Instead of being stuck inside at home\", you can explore a building \"while the rain pours down outside\"."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **walk around slowly without hurrying**.",
+      "sentence": "Wander slowly, ask questions and read the signs.",
+      "answer": [
+        0
+      ],
+      "explanation": "To wander is to walk around in a relaxed way, looking at things as you go."
+    }
+  ]
+}

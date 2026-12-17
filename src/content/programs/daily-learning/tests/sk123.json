@@ -1,0 +1,367 @@
+{
+  "id": "sk123",
+  "programId": "daily-learning",
+  "order": 123,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N01"
+  ],
+  "title": "Odd and Even with Bigger Numbers",
+  "blurb": "Today you will tell odd from even in big numbers and in times facts.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Only the ones digit matters",
+      "body": "Is **4737** odd or even? Look only at the **ones** digit: **7** is odd, so 4737 is **odd**.\n\n**Even** numbers end in 0, 2, 4, 6 or 8. **Odd** numbers end in 1, 3, 5, 7 or 9.\n\nHowever big the number is, the ones digit tells you.",
+      "image": "<svg viewBox='0 0 498 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='132' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='187' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><rect x='254' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='309' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='376' y='10' width='110' height='70' rx='10' fill='#FFF4D6' stroke='#F0A030' stroke-width='3'/><text x='431' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text></svg>"
+    },
+    {
+      "title": "Odd and even answers",
+      "body": "**3 × 5 = 15** is odd: put 15 counters in pairs and one is left over.\n\nAny number **× 2** (or × 4 or × 10) is **even**.\n\n**odd × odd = odd**\n\n**even × anything = even**\n\nAnd for adding: odd + odd = even, odd + even = odd.",
+      "image": "<svg viewBox='0 0 332 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='30' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='30' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='50' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='64' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='64' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='84' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='98' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='98' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='118' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='132' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='132' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='152' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='166' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='166' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='186' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='200' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='200' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><rect x='220' y='12' width='28' height='66' rx='12' fill='#EEF2F8' stroke='#8A94A6' stroke-width='1.5'/><circle cx='234' cy='30' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='234' cy='60' r='10' fill='#3DB36B' stroke='#1F2A44' stroke-width='1.5'/><circle cx='268' cy='30' r='10' fill='#E8504A' stroke='#1F2A44' stroke-width='1.5'/></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.odd-even",
+        "prompt": "Is the answer to **5 × 4** odd or even?",
+        "choices": [
+          "odd",
+          "even"
+        ],
+        "answer": 1,
+        "explanation": "5 × 4 = 20. Anything × 4 is **even**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which number is **odd**?",
+      "choices": [
+        "3576",
+        "6283",
+        "9014",
+        "7450"
+      ],
+      "answer": 1,
+      "explanation": "6283 ends in **3**, an odd digit. The others end in 6, 4 and 0."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "To tell if **5836** is odd or even, which digit do you look at?",
+      "choices": [
+        "the 5 (thousands)",
+        "the 8 (hundreds)",
+        "the 3 (tens)",
+        "the 6 (ones)"
+      ],
+      "answer": 3,
+      "explanation": "Only the **ones** digit matters. 6 is even, so 5836 is even."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Count back by ones from **3000**. What is the first **even** number you say after 3000?",
+      "inputMode": "numeric",
+      "answer": [
+        "2998"
+      ],
+      "explanation": "2999 ends in 9, so it is odd. The next one, **2998**, ends in 8, so it is even."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the next **odd** number after **6999**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7001"
+      ],
+      "explanation": "7000 is even, so the next odd number is **7001**."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the **even** numbers.",
+      "choices": [
+        "1004",
+        "2350",
+        "7777",
+        "8916",
+        "4441"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "1004, 2350 and 8916 end in 4, 0 and 6. 7777 and 4441 end in odd digits."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Is the answer to **5 × 7** odd or even?",
+      "choices": [
+        "odd, because odd × odd is odd",
+        "even, because 5 × 7 is a big number",
+        "even, because odd × odd is even",
+        "odd, because 7 is bigger than 5"
+      ],
+      "answer": 0,
+      "explanation": "5 × 7 = 35, which is **odd**. Odd × odd is always odd."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "What is the even number between **6391** and **6393**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6392"
+      ],
+      "explanation": "The number between them is 6392. It ends in 2, so it is **even**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which answer is **even**?",
+      "choices": [
+        "5 × 3",
+        "3 × 9",
+        "3 × 6",
+        "5 × 7"
+      ],
+      "answer": 2,
+      "explanation": "3 × 6 = 18, which is even (any number × an even number is even). The others are odd × odd, so they are odd."
+    },
+    {
+      "id": "q9",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the facts with an **odd** answer.",
+      "choices": [
+        "2 × 7",
+        "5 × 5",
+        "3 × 3",
+        "10 × 3",
+        "4 × 5"
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "5 × 5 = 25 and 3 × 3 = 9 are odd. Anything × 2, × 10 or × 4 is even."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "What do you get when you add **two odd numbers**?",
+      "choices": [
+        "always an odd number",
+        "sometimes odd, sometimes even",
+        "always an even number",
+        "always a number ending in 1"
+      ],
+      "answer": 2,
+      "explanation": "The two spare ones join up into a pair, so odd + odd is always **even** (like 3 + 5 = 8)."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "How many **even** numbers are there between **4001** and **4011**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "They are 4002, 4004, 4006, 4008 and 4010: **5** numbers."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Without working it out, is **2457 + 3186** odd or even?",
+      "choices": [
+        "odd, because 7 + 6 = 13 is odd",
+        "even, because both numbers are big",
+        "even, because 7 + 6 = 13",
+        "odd, because 2457 starts with 2"
+      ],
+      "answer": 0,
+      "explanation": "Only the ones matter: odd (7) + even (6) gives an **odd** answer. (2457 + 3186 = 5643.)"
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "The houses on one side of a street have odd numbers: **101, 103, 105** … What is the number of the **8th** house?",
+      "inputMode": "numeric",
+      "answer": [
+        "115"
+      ],
+      "explanation": "Count on in 2s from 101: 103, 105, 107, 109, 111, 113, **115**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "I am an **even** number between **7240** and **7250**. My ones digit is more than 6. What number am I?",
+      "choices": [
+        "7246",
+        "7249",
+        "7247",
+        "7248"
+      ],
+      "answer": 3,
+      "explanation": "Even numbers between 7240 and 7250 end in 2, 4, 6 or 8. The only ones digit more than 6 is 8: **7248**."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "**3458** runners line up in pairs. Is anyone left without a partner?",
+      "choices": [
+        "Yes, 3458 is odd",
+        "No, 3458 is even",
+        "Yes, one runner is left",
+        "No, 3458 is odd"
+      ],
+      "answer": 1,
+      "explanation": "3458 ends in 8, so it is **even**. Every runner has a partner."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Use each card once: **3, 8, 6, 1**. What is the **largest odd** number you can make?",
+      "inputMode": "numeric",
+      "answer": [
+        "8631"
+      ],
+      "image": "<svg viewBox='0 0 498 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='132' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='187' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><rect x='254' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='309' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='376' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='431' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text></svg>",
+      "explanation": "An odd number must end in 1 or 3. End with 1 and put the rest biggest first: **8631**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Use each card once: **5, 2, 9, 7**. What is the **smallest even** number you can make?",
+      "inputMode": "numeric",
+      "answer": [
+        "5792"
+      ],
+      "image": "<svg viewBox='0 0 498 90' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='65' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='132' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='187' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='254' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='309' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><rect x='376' y='10' width='110' height='70' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='431' y='55' font-size='28' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text></svg>",
+      "explanation": "It must end in **2** (the only even card). Put the others smallest first: 5, 7, 9. The number is **5792**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Leo says **3 × 5 × 2** is odd because 3 and 5 are odd. What is right?",
+      "choices": [
+        "It is odd, Leo is right",
+        "It is even, because anything × 2 is even",
+        "It is odd, because 3 × 5 = 15",
+        "It is even, because 3 + 5 + 2 is even"
+      ],
+      "answer": 1,
+      "explanation": "3 × 5 × 2 = 30. Once you multiply by 2, the answer is always **even**."
+    },
+    {
+      "id": "q19",
+      "type": "multi",
+      "skill": "y3.odd-even",
+      "prompt": "Choose **all** the rules that are **always true**.",
+      "choices": [
+        "even × even = even",
+        "odd × odd = odd",
+        "odd + odd = odd",
+        "even + odd = odd",
+        "odd × even = odd"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Even × even and odd × odd keep their kind, and even + odd is odd. But odd + odd is **even**, and odd × even is **even**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "How many **odd** numbers are there from **3001** to **3020**?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Every second number is odd: 3001, 3003, … 3019. That is **10** odd numbers."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "I am an **even** number in the **5 times table**. I am between **31** and **49**. What am I?",
+      "choices": [
+        "35",
+        "45",
+        "30",
+        "40"
+      ],
+      "answer": 3,
+      "explanation": "5 times table numbers between 31 and 49 are 35, 40 and 45. Only **40** is even."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.odd-even",
+      "prompt": "Sara has an **odd** number of shells. It is between **70** and **80**, and it is in the **3 times table**. How many shells?",
+      "inputMode": "numeric",
+      "suffix": "shells",
+      "answer": [
+        "75"
+      ],
+      "explanation": "The 3 times table between 70 and 80 is 72, 75 and 78. Only **75** is odd."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Which of these will **always** give an **odd** answer?",
+      "choices": [
+        "an odd number + an odd number",
+        "an even number + 1",
+        "an even number × 3",
+        "5 × an even number"
+      ],
+      "answer": 1,
+      "explanation": "One more than an even number is always **odd**. The others are always even."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.odd-even",
+      "prompt": "Kai adds **three odd numbers**, like 1 + 3 + 5. Is the answer odd or even?",
+      "choices": [
+        "always odd",
+        "always even",
+        "odd only if the numbers are small",
+        "even only if the numbers are big"
+      ],
+      "answer": 0,
+      "explanation": "Two odds make an even, and even + one more odd is **odd**. (1 + 3 + 5 = 9.)"
+    }
+  ]
+}

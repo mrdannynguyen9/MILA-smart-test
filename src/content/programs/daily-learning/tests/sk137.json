@@ -1,0 +1,354 @@
+{
+  "id": "sk137",
+  "programId": "daily-learning",
+  "order": 137,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09"
+  ],
+  "title": "Growing Patterns",
+  "blurb": "Today you'll find how shape patterns grow and use a table to predict what comes next.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Watch it grow",
+      "body": "Shape 1 is one square made of **4** sticks. Each new square shares a side, so it only needs **3** more sticks.\n\nSticks: **4, 7, 10** … The pattern grows by **3** each time.",
+      "image": "<svg viewBox='0 0 354 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='34' y1='22' x2='64' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='52' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='22' x2='34' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='64' y1='22' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><text x='49' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='124' y1='22' x2='154' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='52' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='22' x2='124' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='184' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='52' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='184' y1='22' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><text x='154' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='224' y1='22' x2='254' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='52' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='22' x2='224' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='284' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='52' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='314' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='52' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='314' y1='22' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><text x='269' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>"
+    },
+    {
+      "title": "Use a table",
+      "body": "A table helps you keep track. Write the shape number on top and the count underneath.\n\nFind how much it grows each time (+3), then keep going: 10 + 3 = **13**, 13 + 3 = **16**.",
+      "image": "<svg viewBox='0 0 394 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shape</text><rect x='94' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='152' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='210' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='268' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='297' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='326' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='355' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='10' y='54' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Sticks</text><rect x='94' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='152' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><rect x='210' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><rect x='268' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='297' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>13</text><rect x='326' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='355' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>16</text></svg>",
+      "check": {
+        "type": "input",
+        "skill": "y3.patterns",
+        "prompt": "The numbers go **4, 7, 10, 13**. What comes next?",
+        "inputMode": "numeric",
+        "answer": [
+          "16"
+        ],
+        "explanation": "It grows by 3: 13 + 3 = **16**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "How many sticks will **Shape 4** need?",
+      "inputMode": "numeric",
+      "answer": [
+        "13"
+      ],
+      "image": "<svg viewBox='0 0 354 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='34' y1='22' x2='64' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='52' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='22' x2='34' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='64' y1='22' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><text x='49' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='124' y1='22' x2='154' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='52' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='22' x2='124' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='184' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='52' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='184' y1='22' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><text x='154' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='224' y1='22' x2='254' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='52' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='22' x2='224' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='284' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='52' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='314' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='52' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='314' y1='22' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><text x='269' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "Each new square adds 3 sticks: 4, 7, 10, **13**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Look at the table. How many tiles are in **Shape 5**?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "image": "<svg viewBox='0 0 384 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shape</text><rect x='84' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='142' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='200' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='258' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='316' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='345' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='10' y='54' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tiles</text><rect x='84' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='142' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='200' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='258' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><rect x='316' y='54' width='58' height='44' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='345' y='83' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "explanation": "It grows by 2 each time: 8 + 2 = **10**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "This pattern grows by the same amount each time: **5, 9, 13, 17 …** How much does it grow by?",
+      "choices": [
+        "4",
+        "5",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "5 + 4 = 9, 9 + 4 = 13, 13 + 4 = 17. It grows by **4**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "How many tiles will **Shape 4** have?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "image": "<svg viewBox='0 0 322 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='40' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='20' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='40' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><rect x='114' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='134' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='154' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='114' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='114' y='36' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='144' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><rect x='208' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='228' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='248' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='268' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='36' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='16' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='248' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "The shapes have 3, 5, 7 tiles. Each one adds 2 tiles, so Shape 4 has **9**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Tables are pushed together in a row, with chairs around them. How many chairs fit around **4** tables?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "image": "<svg viewBox='0 0 336 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tables</text><rect x='94' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='152' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='210' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='268' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='297' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='10' y='54' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Chairs</text><rect x='94' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='152' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='210' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><rect x='268' y='54' width='58' height='44' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='297' y='83' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "explanation": "Each extra table adds 2 chairs: 4, 6, 8, **10**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Each shape has **3** more triangles than the one before: **3, 6, 9, 12, ☐**. What comes next?",
+      "choices": [
+        "14",
+        "15",
+        "13",
+        "18"
+      ],
+      "answer": 1,
+      "explanation": "12 + 3 = **15**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "How many sticks are needed for **4** triangles in a row?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "image": "<svg viewBox='0 0 316 91.2' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='20' y1='51.2' x2='56' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='56' y1='51.2' x2='38' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='38' y1='20' x2='20' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='38' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='110' y1='51.2' x2='146' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='146' y1='51.2' x2='128' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='128' y1='20' x2='110' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='128' y1='20' x2='164' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='164' y1='20' x2='146' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='146' y1='51.2' x2='128' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='137' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='204' y1='51.2' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='222' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='222' y1='20' x2='204' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='222' y1='20' x2='258' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='258' y1='20' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='222' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='276' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='276' y1='51.2' x2='258' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='258' y1='20' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='240' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "The shapes use 3, 5, 7 sticks. Each new triangle adds 2 sticks, so 4 triangles need **9**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A tower has **2** blocks. Each day Sam adds **3** more blocks. How many blocks are in the tower after **4** days?",
+      "inputMode": "numeric",
+      "answer": [
+        "14"
+      ],
+      "explanation": "2, then 5, 8, 11, **14**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "This table shows a growing pattern. What number belongs under **Shape 6**?",
+      "inputMode": "numeric",
+      "answer": [
+        "16"
+      ],
+      "image": "<svg viewBox='0 0 442 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shape</text><rect x='84' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='142' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='200' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='258' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='316' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='345' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='374' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='403' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='10' y='54' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Dots</text><rect x='84' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='142' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='200' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><rect x='258' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><rect x='316' y='54' width='58' height='44' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='345' y='83' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><rect x='374' y='54' width='58' height='44' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='403' y='83' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "explanation": "It grows by 3: 1, 4, 7, 10, 13, **16**."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "How many dots will **Shape 4** have?",
+      "choices": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 290 102' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='29' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='29' y='92' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><circle cx='119' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='137' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='119' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='128' y='92' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><circle cx='209' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='227' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='245' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='227' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='23' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='227' y='92' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "The shapes have 1, 3, 6 dots. Each new shape adds a longer row: + 2, + 3, then + 4. 6 + 4 = **10**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Keep the square pattern going. How many sticks will **Shape 6** need?",
+      "inputMode": "numeric",
+      "answer": [
+        "19"
+      ],
+      "image": "<svg viewBox='0 0 354 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='34' y1='22' x2='64' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='52' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='22' x2='34' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='64' y1='22' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><text x='49' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='124' y1='22' x2='154' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='52' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='22' x2='124' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='184' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='52' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='184' y1='22' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><text x='154' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='224' y1='22' x2='254' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='52' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='22' x2='224' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='284' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='52' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='314' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='52' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='314' y1='22' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><text x='269' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "4, 7, 10, 13, 16, **19**. Each square adds 3 sticks."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.patterns",
+      "prompt": "Choose **all** the true sentences about this pattern.",
+      "choices": [
+        "It grows by 5 each time",
+        "Shape 5 has 25",
+        "Shape 10 has 50",
+        "Shape 6 has 26",
+        "Every number is odd"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "image": "<svg viewBox='0 0 326 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shape</text><rect x='84' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='142' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='200' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='258' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='10' y='54' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Beads</text><rect x='84' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='142' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><rect x='200' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='258' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text></svg>",
+      "explanation": "It goes 5, 10, 15, 20, so it grows by 5. Each Shape number times 5 gives the beads: Shape 5 has 25, Shape 6 has 30, Shape 10 has 50."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A tile pattern has **7** tiles in Shape 1, **11** in Shape 2 and **15** in Shape 3. How many tiles are in **Shape 5**?",
+      "inputMode": "numeric",
+      "answer": [
+        "23"
+      ],
+      "explanation": "It grows by 4: 7, 11, 15, 19, **23**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which number is missing from the table?",
+      "choices": [
+        "12",
+        "16",
+        "15",
+        "14"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 384 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Shape</text><rect x='84' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='142' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='200' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='229' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='258' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='316' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='345' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><rect x='10' y='54' width='74' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='47' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tiles</text><rect x='84' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='113' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='142' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='171' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><rect x='200' y='54' width='58' height='44' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='229' y='83' font-size='20' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><rect x='258' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='287' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text><rect x='316' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='345' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>22</text></svg>",
+      "explanation": "It grows by 4: 6, 10, **14**, 18, 22."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Look at the L shapes again. Which **Shape number** will have **15** tiles?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 322 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='40' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='20' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='40' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><rect x='114' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='134' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='154' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='114' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='114' y='36' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='144' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><rect x='208' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='228' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='248' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='268' y='76' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='56' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='36' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><rect x='208' y='16' width='20' height='20' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><text x='248' y='120' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "3, 5, 7, 9, 11, 13, 15. The 7th number is 15, so **Shape 7**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Which pattern grows by **4** each time?",
+      "choices": [
+        "3, 7, 11, 15",
+        "4, 8, 16, 32",
+        "4, 5, 6, 7",
+        "2, 4, 6, 8"
+      ],
+      "answer": 0,
+      "explanation": "3 + 4 = 7, 7 + 4 = 11, 11 + 4 = 15. The others grow by doubling, by 1 and by 2."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Ruby has **31** sticks. She uses all of them to make one shape in this pattern. How many squares are in her shape?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "image": "<svg viewBox='0 0 354 96' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='34' y1='22' x2='64' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='52' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='34' y1='22' x2='34' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='64' y1='22' x2='64' y2='52' stroke='#F2994A' stroke-width='5'/><text x='49' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='124' y1='22' x2='154' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='52' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='124' y1='22' x2='124' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='184' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='52' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='154' y1='22' x2='154' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='184' y1='22' x2='184' y2='52' stroke='#F2994A' stroke-width='5'/><text x='154' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='224' y1='22' x2='254' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='52' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='224' y1='22' x2='224' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='284' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='52' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='254' y1='22' x2='254' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='314' y2='22' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='52' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='284' y1='22' x2='284' y2='52' stroke='#F2994A' stroke-width='5'/><line x1='314' y1='22' x2='314' y2='52' stroke='#F2994A' stroke-width='5'/><text x='269' y='80' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "The sticks go 4, 7, 10, 13, 16, 19, 22, 25, 28, 31. That is the 10th shape, so **10** squares."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Look at the tables-and-chairs pattern: 1 table has 4 chairs, 2 tables have 6, 3 tables have 8. How many chairs fit around **10** tables?",
+      "choices": [
+        "20",
+        "22",
+        "40",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "Each table adds 2 chairs. From 1 table to 10 tables is 9 more tables: 4 + 9 × 2 = **22**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "How many sticks are needed for **10** triangles in a row?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "image": "<svg viewBox='0 0 316 91.2' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='20' y1='51.2' x2='56' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='56' y1='51.2' x2='38' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='38' y1='20' x2='20' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='38' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><line x1='110' y1='51.2' x2='146' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='146' y1='51.2' x2='128' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='128' y1='20' x2='110' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='128' y1='20' x2='164' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='164' y1='20' x2='146' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='146' y1='51.2' x2='128' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='137' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><line x1='204' y1='51.2' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='222' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='222' y1='20' x2='204' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='222' y1='20' x2='258' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='258' y1='20' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='222' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='240' y1='51.2' x2='276' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='276' y1='51.2' x2='258' y2='20' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><line x1='258' y1='20' x2='240' y2='51.2' stroke='#F2994A' stroke-width='5' stroke-linecap='round'/><text x='240' y='79.2' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text></svg>",
+      "explanation": "Start with 3 sticks, then add 2 for each of the other 9 triangles: 3 + 18 = **21**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Mai says the pattern **2, 5, 8, 11 …** will have **20** in it. Is she right?",
+      "choices": [
+        "No: it goes 11, 14, 17, 21",
+        "No: the numbers are all odd",
+        "Yes: 2, 5, 8, 11, 14, 17, 20",
+        "No: it grows by 2"
+      ],
+      "answer": 2,
+      "explanation": "It grows by 3. Keep going: 11, 14, 17, **20**. So Mai is right."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "Keep the staircase pattern going. How many dots will **Shape 6** have?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "image": "<svg viewBox='0 0 396 120' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='29' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='29' y='110' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 1</text><circle cx='119' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='137' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='119' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='128' y='110' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 2</text><circle cx='209' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='227' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='245' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='227' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='227' y='110' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 3</text><circle cx='299' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='317' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='335' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='353' cy='77' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='299' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='317' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='335' cy='59' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='299' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='317' cy='41' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><circle cx='299' cy='23' r='6.8' fill='#9B7EDE' stroke='#1F2A44' stroke-width='1.2'/><text x='326' y='110' font-size='14' text-anchor='middle' fill='#8A93A3' font-weight='bold'>Shape 4</text></svg>",
+      "explanation": "The dots go 1, 3, 6, 10, 15, **21**. Each time the new row is one longer."
+    },
+    {
+      "id": "q22",
+      "type": "order",
+      "skill": "y3.patterns",
+      "prompt": "Put these patterns in order by their **5th** number, smallest first.",
+      "items": [
+        "1, 3, 5, 7 …",
+        "2, 4, 6, 8 …",
+        "0, 3, 6, 9 …",
+        "4, 7, 10, 13 …",
+        "5, 10, 15, 20 …"
+      ],
+      "explanation": "The 5th numbers are 9, 10, 12, 16 and 25."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.patterns",
+      "prompt": "A tile pattern starts with **4** tiles in Shape 1. Each new shape adds **4** tiles. How many tiles are in **Shape 8**?",
+      "inputMode": "numeric",
+      "answer": [
+        "32"
+      ],
+      "explanation": "Shape 8 has 8 lots of 4 tiles: 8 × 4 = **32**."
+    },
+    {
+      "id": "q24",
+      "type": "mc",
+      "skill": "y3.patterns",
+      "prompt": "Look at this table. Which rule tells you the number of **legs**?",
+      "choices": [
+        "Add 3 to the number of stools",
+        "Add 2 each time, starting at 3",
+        "Times the number of stools by 4",
+        "Times the number of stools by 3"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 336 108' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='10' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='38' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Stools</text><rect x='94' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><rect x='152' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><rect x='210' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='268' y='10' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='297' y='39' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><rect x='10' y='54' width='84' height='44' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='52' y='82' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Legs</text><rect x='94' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='123' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><rect x='152' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='181' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><rect x='210' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='239' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><rect x='268' y='54' width='58' height='44' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='297' y='83' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text></svg>",
+      "explanation": "1 stool has 3 legs, 2 have 6, 3 have 9: each stool adds 3 legs, so legs = stools × 3. Check: 4 × 3 = 12."
+    }
+  ]
+}

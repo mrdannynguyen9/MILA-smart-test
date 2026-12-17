@@ -1,0 +1,144 @@
+{
+  "id": "rd128",
+  "programId": "daily-learning",
+  "order": 1128,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Hide and Seek",
+  "blurb": "A rhyming poem about the perfect hiding spot, a tickly sneeze and a cat who can't keep a secret.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Hide and Seek",
+      "kind": "Poem",
+      "body": "\"Ready or not, I'm coming!\" calls Jess.\nShe's counted to twenty (well, more or less).\nI'm squashed in the cupboard, behind the brooms,\nthe quietest kid in a house of rooms.\n\nThe mop is tickling the back of my knee,\na bucket is pressing my elbow, and me?\nI'm holding my breath and holding it tight,\nI'm still as a statue, I'm out of sight.\n\nThud, thud, thud go her feet down the hall.\nCreak goes the door to the bathroom. That's all.\n\"Not in the bath. Not under the bed.\nNot in the wardrobe,\" I hear her say instead.\n\nShe checks in the laundry, she checks behind chairs,\nshe checks in the shower and under the stairs.\nI hear her come closer, then further away.\nI could stay in this cupboard for the rest of the day!\n\nMy nose has an itch. Oh no, not now!\nA sneeze is coming, I don't know how.\nI wiggle my nose and I squeeze my eyes,\nand swallow that sneeze down. What a surprise!\n\nA giggle comes bubbling up from my toes,\nit fizzes like lemonade up to my nose.\nI clamp my hand on my mouth and stay\nas Jess goes clomping the other way.\n\nThen something is scratching right down by my feet,\na soft little mew and a purr, very sweet.\nIt's Pepper the cat! She has followed me in,\nand her purr is as loud as a motorbike's din.\n\n\"Pepper!\" calls Jess. \"Now where did you go?\"\nAnd Pepper meows, so Jess will know.\nThe door swings open. The light pours in.\n\"Found you!\" yells Jess with an enormous grin.\n\n\"That isn't fair, you had help!\" I say.\n\"The cat gave me clues. That's the way to play!\"\nSo now it's my turn to count to ten,\nand Jess will hide... and I'll find her again.\n\nI'll count very slowly, I'll count really loud,\nI'll search every corner, I'll make myself proud.\nAnd as for that Pepper, that sneaky cat,\nshe's sitting on my seat. Imagine that!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where is the speaker hiding?",
+      "choices": [
+        "in a cupboard behind the brooms",
+        "under the bed",
+        "in the bath",
+        "in the wardrobe"
+      ],
+      "answer": 0,
+      "explanation": "The first verse says \"I'm squashed in the cupboard, behind the brooms\"."
+    },
+    {
+      "id": "q2",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the **sound word** for a door opening slowly.",
+      "sentence": "Creak goes the door to the bathroom. That's all.",
+      "answer": [
+        0
+      ],
+      "explanation": "Creak is a sound word. It sounds like the noise an old door makes when it opens slowly."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"I'm still as a statue.\" What does this tell you about the speaker?",
+      "choices": [
+        "The speaker is made of stone.",
+        "The speaker is very cold.",
+        "The speaker is not moving at all.",
+        "The speaker is standing in the garden."
+      ],
+      "answer": 2,
+      "explanation": "A statue never moves. The speaker is keeping perfectly still so Jess won't hear."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How is the speaker feeling while hiding?",
+      "choices": [
+        "bored and wanting to go to sleep",
+        "angry with Jess for counting too fast",
+        "sad because nobody is looking",
+        "excited and trying very hard not to laugh or make a noise"
+      ],
+      "answer": 3,
+      "explanation": "The speaker holds their breath, swallows a sneeze and feels \"A giggle comes bubbling up\"."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the poem in order.",
+      "items": [
+        "Jess finishes counting.",
+        "The speaker swallows a sneeze.",
+        "Pepper the cat scratches near the speaker's feet.",
+        "Jess opens the cupboard door.",
+        "The speaker gets ready to count."
+      ],
+      "explanation": "The poem follows the game: counting, hiding, the sneeze, the cat, being found and then swapping turns."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How did Jess find the speaker?",
+      "choices": [
+        "She heard the speaker sneeze.",
+        "She heard Pepper the cat meow from the cupboard.",
+        "She saw the speaker's feet.",
+        "She counted every room."
+      ],
+      "answer": 1,
+      "explanation": "Jess called the cat, \"And Pepper meows, so Jess will know\" where to look."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the speaker say, \"That isn't fair, you had help!\"?",
+      "choices": [
+        "The cat gave away the hiding spot.",
+        "Jess counted to ten instead of twenty.",
+        "Jess's mum told her where to look.",
+        "Jess peeked while counting."
+      ],
+      "answer": 0,
+      "explanation": "Pepper meowed from inside the cupboard, which showed Jess where to look."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the mood of this poem?",
+      "choices": [
+        "sad and lonely",
+        "scary and dark",
+        "calm and sleepy",
+        "playful and funny"
+      ],
+      "answer": 3,
+      "explanation": "The poem is about a game, with a sneeze, a giggle and a cheeky cat. It is playful and funny."
+    }
+  ]
+}

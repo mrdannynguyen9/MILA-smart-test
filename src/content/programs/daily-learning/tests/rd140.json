@@ -1,0 +1,168 @@
+{
+  "id": "rd140",
+  "programId": "daily-learning",
+  "order": 1140,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Young Detective Finds Lost Ring",
+  "blurb": "A news report about a nine-year-old with a metal detector who finds a grandfather's lost wedding ring.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Young Detective Finds Lost Ring",
+      "kind": "News report",
+      "body": "**YOUNG DETECTIVE FINDS LOST RING ON BEACH**\n\nA wedding ring lost in the sand at Shelly Point beach has been found by a nine-year-old girl and a team of metal-detecting volunteers, just in time for its owners' 50th wedding anniversary.\n\nGeorge Papadakis, 78, lost the gold ring on Sunday afternoon while playing beach cricket with his grandchildren. \"I dived to take a catch, and when I stood up, the ring was gone,\" he said. \"My fingers were cold from the water, and it must have slipped straight off.\"\n\nThe family searched for hours. They raked the sand with their fingers and sifted it through a sieve, but they found nothing except shells and seaweed. That night, his granddaughter posted a message on the town's online noticeboard asking for help.\n\nThe message was seen by Ruby Tran, a member of the Shelly Point Metal Detecting Club. On Monday morning, Ruby, her dad and three other club members arrived at the beach with their metal detectors.\n\nRuby explained how the machines work. \"The detector sends a signal down into the sand. When it passes over something made of metal, it beeps,\" she said. \"The trouble is, it beeps for everything metal, not just treasure.\"\n\nThe group used string and pegs to mark out the area where Mr Papadakis had been playing. Then they walked slowly up and down in straight lines, so they would not miss a single patch of sand.\n\nIn the first hour, they dug up fourteen bottle caps, three coins, a teaspoon and a rusty key. Then Ruby's detector gave a loud, clear beep. She dug down with a small scoop, and about 20 centimetres under the sand, something gold glinted in the sunlight.\n\n\"I yelled so loudly that the seagulls flew away,\" Ruby said.\n\nMr Papadakis's wife, Eleni, said she had cried happy tears. \"That ring has been on his finger for nearly fifty years,\" she said. \"We thought it was gone forever.\"\n\nThe club fills in every hole it digs and takes home all the rubbish it finds. The bottle caps and key went into the bin, and the coins went into Ruby's money box.\n\nMr and Mrs Papadakis will celebrate their anniversary on Saturday. Ruby has been invited, and so has her metal detector."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "News reports begin with the most important facts. What does the opening paragraph of this report tell you?",
+      "choices": [
+        "how a metal detector works",
+        "the score of the cricket game",
+        "the main facts: what was found, where, by whom and why it mattered",
+        "what the club found in the first hour"
+      ],
+      "answer": 2,
+      "explanation": "News reports begin with the most important facts. The first paragraph says a lost wedding ring was found on Shelly Point beach."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Mr Papadakis lose his ring?",
+      "choices": [
+        "It slipped off his cold finger when he dived for a catch.",
+        "He took it off to go swimming.",
+        "A seagull snatched it.",
+        "He dropped it in the car park."
+      ],
+      "answer": 0,
+      "explanation": "He said, \"I dived to take a catch ... My fingers were cold from the water, and it must have slipped straight off.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How did Ruby find out that the ring was missing?",
+      "choices": [
+        "She saw it fall off.",
+        "She saw a message on the town's online noticeboard.",
+        "Mr Papadakis rang the club.",
+        "She read about it in the newspaper."
+      ],
+      "answer": 1,
+      "explanation": "His granddaughter \"posted a message on the town's online noticeboard\", and \"The message was seen by Ruby Tran\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Ruby says, \"it beeps for everything metal, not just treasure.\" What does she mean?",
+      "choices": [
+        "The detector is broken.",
+        "Treasure is never made of metal.",
+        "The detector only finds gold.",
+        "The detector can't tell the ring apart from other metal things, like bottle caps."
+      ],
+      "answer": 3,
+      "explanation": "The group dug up bottle caps, coins, a teaspoon and a key before finding the ring, because all of them made it beep."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did the group dig up **before** they found the ring? Choose **three**.",
+      "choices": [
+        "bottle caps",
+        "a teaspoon",
+        "a cricket ball",
+        "a rusty key",
+        "a gold necklace"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "\"In the first hour, they dug up fourteen bottle caps, three coins, a teaspoon and a rusty key.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"something gold **glinted** in the sunlight.\" What does **glinted** mean?",
+      "choices": [
+        "made a loud noise",
+        "sank deeper",
+        "gave a small, quick flash of light",
+        "turned green"
+      ],
+      "answer": 2,
+      "explanation": "Glinted means flashed or sparkled as light shone on it."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Eleni Papadakis feel when the ring was found?",
+      "choices": [
+        "so happy and relieved that she cried",
+        "angry that it took so long",
+        "worried that it was broken",
+        "sad that she had to buy a new one"
+      ],
+      "answer": 0,
+      "explanation": "Eleni \"said she had cried happy tears\" because they thought the ring \"was gone forever\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the reporter include the last paragraph about the anniversary party?",
+      "choices": [
+        "to explain how to use a metal detector",
+        "to tell readers where to buy rings",
+        "to give the rules of beach cricket",
+        "to finish the report on a happy, friendly note"
+      ],
+      "answer": 3,
+      "explanation": "Ending with Ruby (and her metal detector) invited to the party gives the report a warm, fun finish."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The family searched for hours but found nothing. Which detail later in the report best explains why?",
+      "choices": [
+        "The club walked in straight lines.",
+        "The ring was about 20 centimetres under the sand.",
+        "Ruby's coins went into her money box.",
+        "The anniversary is on Saturday."
+      ],
+      "answer": 1,
+      "explanation": "The ring was buried about 20 centimetres deep, too far down to find by raking with fingers, but not too deep for a metal detector."
+    }
+  ]
+}

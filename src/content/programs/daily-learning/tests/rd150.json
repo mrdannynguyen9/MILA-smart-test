@@ -1,0 +1,168 @@
+{
+  "id": "rd150",
+  "programId": "daily-learning",
+  "order": 1150,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Mystery Box Falls from the Sky",
+  "blurb": "Twins on a sheep farm watch a strange box float down from the sky.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Mystery Box Falls from the Sky",
+      "kind": "News report",
+      "body": "**MYSTERY BOX FALLS FROM THE SKY**\n\nTwo young farmers from Corella Creek had a surprise on Saturday when a small white box fell from the sky into their family's sheep paddock.\n\nTwins Ava and Jai Hollis, aged 9, were checking the water troughs with their dad when they spotted something bright orange drifting down above the hill.\n\n\"At first we thought it was a giant butterfly,\" said Jai. \"Then we thought it might be a parachute from a spaceship.\"\n\nThe object landed gently near a gum tree. When the twins ran over, they found a white box not much bigger than a mobile phone, tied to a crumpled orange parachute and a long string. On the side was a sticker that read: \"Harmless weather instrument. If found, please contact the weather office.\"\n\nThe box turned out to be a radiosonde, an instrument that is carried high into the sky by a weather balloon.\n\nWeather scientist Dr Lena Novak explained that weather balloons are sent up from weather stations around Australia every day. \"The balloon carries the radiosonde up through the air,\" she said. \"As it rises, it measures things like how warm the air is, how wet it is and how fast the wind is blowing. It sends that information back by radio. Forecasters use it to help predict the weather.\"\n\nThe balloon keeps rising for more than an hour. As the air around it gets thinner, the balloon slowly grows bigger and bigger until it bursts. Then the little parachute opens, and the radiosonde floats back down to Earth.\n\n\"Most of them land in the sea or in the bush, where nobody ever sees them,\" said Dr Novak. \"It's quite rare for children to watch one land.\"\n\nThe twins called the number on the sticker, and they were thrilled to hear they could keep the box.\n\nOn Monday, they took it to Corella Creek Primary School. Their teacher, Mr Okafor, said the class had spent the whole morning talking about weather.\n\n\"We're going to start our own weather station,\" he said. \"We'll measure the rain and the wind every day, just like the real scientists.\"\n\nAva said the box now sits on a shelf in their bedroom. \"It's been higher than any passenger plane,\" she said proudly. \"It's the most travelled thing in our house.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the first paragraph of this news report tell the reader?",
+      "choices": [
+        "how a radiosonde works",
+        "who found the box, where and when",
+        "what the teacher said",
+        "where the box is now"
+      ],
+      "answer": 1,
+      "explanation": "The first paragraph gives the main facts: two young farmers, Corella Creek, Saturday, a box in the paddock."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did the twins first think they could see?",
+      "choices": [
+        "a plane",
+        "a bird",
+        "a kite",
+        "a giant butterfly"
+      ],
+      "answer": 3,
+      "explanation": "Jai said, \"At first we thought it was a giant butterfly\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was written on the sticker on the box?",
+      "choices": [
+        "that it was a harmless weather instrument",
+        "that it belonged to a spaceship",
+        "that it must not be touched",
+        "that it was a present for the finder"
+      ],
+      "answer": 0,
+      "explanation": "The sticker read: \"Harmless weather instrument. If found, please contact the weather office.\""
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does a radiosonde measure as it rises? Choose **three**.",
+      "choices": [
+        "how warm the air is",
+        "how high the clouds are",
+        "how wet the air is",
+        "how fast the wind is blowing",
+        "how many birds fly past"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Dr Novak said it measures \"how warm the air is, how wet it is and how fast the wind is blowing\"."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put the radiosonde's journey in order.",
+      "items": [
+        "The balloon carries the radiosonde up through the air.",
+        "The balloon grows bigger as the air gets thinner.",
+        "The balloon bursts.",
+        "The parachute opens.",
+        "The radiosonde floats down to Earth."
+      ],
+      "explanation": "The report explains that the balloon rises and grows bigger until it bursts. Then the parachute opens and the radiosonde floats down."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why is it \"quite rare\" for children to see a radiosonde land?",
+      "choices": [
+        "Radiosondes are invisible.",
+        "They only land at night.",
+        "Most of them come down in the sea or the bush, far from people.",
+        "Only one balloon has ever been sent up."
+      ],
+      "answer": 2,
+      "explanation": "Dr Novak said, \"Most of them land in the sea or in the bush, where nobody ever sees them\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "The twins were **thrilled** to hear they could keep the box. **Thrilled** means",
+      "choices": [
+        "a little worried.",
+        "very excited and pleased.",
+        "confused.",
+        "bored."
+      ],
+      "answer": 1,
+      "explanation": "Being allowed to keep the box was great news, so the twins were very excited."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the reporter include what Dr Novak said?",
+      "choices": [
+        "to explain to readers what the box was and how it works",
+        "to show that the twins were in trouble",
+        "to tell readers how to build a balloon",
+        "to give the weather forecast"
+      ],
+      "answer": 0,
+      "explanation": "Dr Novak is a weather scientist, so her words explain what a radiosonde does and why it fell from the sky."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Jai first thought the box might be from a spaceship. How does the end of the report link to this idea?",
+      "choices": [
+        "The box was really from a spaceship after all.",
+        "The twins sent the box back into space.",
+        "Mr Okafor said spaceships use parachutes.",
+        "Ava says the box has been higher than any passenger plane, so it really did travel very high."
+      ],
+      "answer": 3,
+      "explanation": "Early on Jai jokes about a spaceship. At the end Ava says the box has \"been higher than any passenger plane\". It didn't come from space, but it did go very high."
+    }
+  ]
+}

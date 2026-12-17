@@ -1,0 +1,357 @@
+{
+  "id": "sk130",
+  "programId": "daily-learning",
+  "order": 130,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A01"
+  ],
+  "title": "Missing Numbers on a Balance",
+  "blurb": "Today you will use balance pictures to find missing numbers in adding and take-away.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "A level balance",
+      "body": "A level balance means **both sides are worth the same**, just like the = sign.\n\n**48 + 30 = ? + 18**\n\nLeft side: 48 + 30 = **78**.\n\nThe right side must be 78 too: ? + 18 = 78, so ? = 78 − 18 = **60**.",
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>48</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>"
+    },
+    {
+      "title": "Take away on one side",
+      "body": "**250 − ? = 120 + 50**\n\nRight side: 120 + 50 = **170**.\n\nSo 250 − ? = 170. What do you take from 250 to leave 170? 250 − 170 = **80**.\n\nCheck: 250 − 80 = 170 ✓",
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='80' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>250 − ?</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='291' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='366' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>120</text><rect x='449' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='524' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.inverse",
+        "prompt": "The balance is level. What is the missing number?",
+        "inputMode": "numeric",
+        "answer": [
+          "30"
+        ],
+        "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>25</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+        "explanation": "25 + 15 = 40. ? + 10 = 40, so ? = **30**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='100' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='386' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='504' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "15 + ? must make 40. 40 − 15 = **25**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='386' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>35</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='504' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "30 + 20 = 50. 35 + ? = 50, so ? = **15**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='96' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>60</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='390' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='445' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "60 + ? = 100, so ? = **40**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which number makes the balance **level**?",
+      "choices": [
+        "50",
+        "70",
+        "30",
+        "120"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='390' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='445' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "50 + 20 = 70, so the box is **70**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. **12 + 8 = ☐ + 5**. What is ☐?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "explanation": "12 + 8 = 20. ? + 5 = 20, so ? = **15**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "400"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>200</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>300</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "200 + 300 = 500. ? + 100 = 500, so ? = **400**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Which side is **heavier**?",
+      "choices": [
+        "the left side",
+        "the right side",
+        "they are the same",
+        "you can’t tell"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='60' y1='166' x2='540' y2='118' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='130' y1='159' x2='130' y2='139' stroke='#1F2A44' stroke-width='4'/><rect x='40' y='131' width='180' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='50' y='79' width='160' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='113' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>45 + 30</text><line x1='470' y1='125' x2='470' y2='105' stroke='#1F2A44' stroke-width='4'/><rect x='380' y='97' width='180' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='390' y='45' width='160' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='470' y='79' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>70</text></svg>",
+      "explanation": "The left side goes **down**, so it is heavier. 45 + 30 = 75 is more than 70."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. **☐ − 20 = 30**. What is ☐?",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "Undo the take-away by adding: 30 + 20 = **50**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>135</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>65</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>150</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "135 + 65 = 200. ? + 150 = 200, so ? = **50**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "30"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='80' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>120 − ?</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='291' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='366' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text><rect x='449' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='524' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "The right side is 50 + 40 = 90. 120 − ? = 90, so ? = 120 − 90 = **30**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>400</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>250</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='386' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>600</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='504' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "400 + 250 = 650. 600 + ? = 650, so ? = **50**."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "The left side of a balance has **100**. Choose **all** the pairs that would make it **level** on the right.",
+      "choices": [
+        "70 and 30",
+        "60 and 40",
+        "55 and 35",
+        "80 and 20",
+        "45 and 50"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='100' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>100</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='504' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "70 + 30, 60 + 40 and 80 + 20 make 100. 55 + 35 = 90 and 45 + 50 = 95."
+    },
+    {
+      "id": "q13",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "What makes this balance **level**?",
+      "choices": [
+        "75",
+        "125",
+        "15",
+        "25"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>25</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "75 + 25 = 100 on the left. ? + 75 = 100, so ? = **25**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. **1500 + ☐ = 2000 + 300**. What is ☐?",
+      "inputMode": "numeric",
+      "answer": [
+        "800"
+      ],
+      "explanation": "2000 + 300 = 2300. 1500 + ? = 2300, so ? = **800**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "46"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='80' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>? − 18</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='370' y='62' width='150' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='445' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>64 − 36</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "The right side is 64 − 36 = 28. ? − 18 = 28, so ? = 28 + 18 = **46**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "The balance tips down on the right. Which number could be on the left?",
+      "choices": [
+        "80",
+        "95",
+        "100",
+        "110"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='60' y1='118' x2='540' y2='166' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='130' y1='125' x2='130' y2='105' stroke='#1F2A44' stroke-width='4'/><rect x='40' y='97' width='180' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='50' y='45' width='160' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='130' y='79' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='470' y1='159' x2='470' y2='139' stroke='#1F2A44' stroke-width='4'/><rect x='380' y='131' width='180' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='390' y='79' width='160' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='470' y='113' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>90</text></svg>",
+      "explanation": "The right (90) is heavier, so the left must be **less than 90**. Only **80** is less."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "300"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>350</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>450</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>500</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "350 + 450 = 800. ? + 500 = 800, so ? = **300**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Sam says the box in **45 + 25 = ☐ + 30** is **70**, because 45 + 25 = 70. What is the right answer?",
+      "choices": [
+        "70",
+        "40",
+        "100",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "Both sides must be the same. 45 + 25 = 70, so ☐ + 30 = 70 and ☐ = **40**. Sam forgot the + 30."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "Both sides are equal. **☐ + ☐ = 50 + 30**. The two boxes are the same number. What is it?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "50 + 30 = 80. Two equal numbers make 80, so each is half of 80: **40**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The three ? boxes on the left all weigh the **same**. The balance is level. How much does **one** box weigh?",
+      "inputMode": "numeric",
+      "suffix": "g",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='34' y='62' width='75.3333' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='71.6667' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='117.333' y='62' width='75.3333' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='155' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='200.667' y='62' width='75.3333' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='238.333' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='386' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40 g</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20 g</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "The right side is 40 + 20 = 60 g. Three boxes make 60 g, so one is 60 ÷ 3 = **20 g**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "550"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='65' y='62' width='180' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='155' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>? − 200</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='355' y='62' width='180' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='445' y='95' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1000 − 650</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "The right side is 1000 − 650 = 350. ? − 200 = 350, so ? = 350 + 200 = **550**."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.inverse",
+      "prompt": "Choose **all** the number sentences where ☐ = **40**.",
+      "choices": [
+        "☐ + 60 = 100",
+        "80 − ☐ = 40",
+        "☐ + 15 = 25 + 30",
+        "☐ − 10 = 20",
+        "200 = ☐ + 150"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "40 + 60 = 100, 80 − 40 = 40 and 40 + 15 = 55 = 25 + 30. In ☐ − 10 = 20 the box is 30, and in 200 = ☐ + 150 it is 50."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.inverse",
+      "prompt": "Mum has **$85** in her purse. Dad has **$50** and some more in his wallet. They have the **same** amount. How much more is in Dad’s wallet?",
+      "choices": [
+        "$135",
+        "$45",
+        "$35",
+        "$30"
+      ],
+      "answer": 2,
+      "explanation": "50 + ? = 85, so ? = 85 − 50 = **$35**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.inverse",
+      "prompt": "The balance is level. What is the missing number?",
+      "inputMode": "numeric",
+      "answer": [
+        "2500"
+      ],
+      "image": "<svg viewBox='0 0 600 216' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><polygon points='300.0,142 266.0,206 334.0,206' fill='#C9D3E3' stroke='#1F2A44' stroke-width='2.5'/><line x1='30' y1='142' x2='570' y2='142' stroke='#1F2A44' stroke-width='6'/><circle cx='300' cy='142' r='7' fill='#1F2A44' stroke='#1F2A44' stroke-width='1'/><line x1='155' y1='142' x2='155' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='25' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='41' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='96' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2400</text><rect x='159' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='214' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1600</text><line x1='445' y1='142' x2='445' y2='122' stroke='#1F2A44' stroke-width='4'/><rect x='315' y='114' width='260' height='9' rx='4' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><rect x='331' y='62' width='110' height='50' rx='8' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='386' y='96' font-size='26' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='449' y='62' width='110' height='50' rx='8' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='504' y='95' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1500</text><text x='300' y='30' font-size='16' text-anchor='middle' fill='#8A94A6'>level: both sides are worth the same</text></svg>",
+      "explanation": "2400 + 1600 = 4000. ? + 1500 = 4000, so ? = **2500**."
+    }
+  ]
+}

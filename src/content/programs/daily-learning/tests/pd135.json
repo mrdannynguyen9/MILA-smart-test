@@ -1,0 +1,46 @@
+{
+  "id": "pd135",
+  "programId": "daily-learning",
+  "order": 2135,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Up or Down?",
+  "blurb": "Decide what to do with the leftovers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Each story works out **50 ÷ 4** = 12 remainder 2. In which story do you need to **round up** to **13**?",
+      "choices": [
+        "50 cupcakes go in boxes of 4. How many boxes can be filled?",
+        "Ella has $50. Books cost $4 each. How many books can she buy?",
+        "50 people go on a trip. Each car takes 4 people. How many cars are needed so everyone can go?",
+        "50 stickers are shared equally among 4 friends. How many stickers does each friend get?"
+      ],
+      "answer": 2,
+      "hint": "Ask: what happens to the 2 left over? Do they still need something?",
+      "explanation": "1. Cupcakes: only **12** full boxes. Books: she can only buy **12**. Stickers: each friend gets **12**.\n2. Cars: 12 cars take 48 people, but **2 people** are still waiting.\n3. They need one more car: **13** cars. So the **cars** story rounds up."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A lift can carry **5 people** at a time. **23 people** are waiting at the bottom, and the lift is there too. A trip **up** takes 1 minute and coming back **down empty** takes 1 minute. How many minutes until **everyone** is at the top?",
+      "inputMode": "numeric",
+      "suffix": "minutes",
+      "answer": [
+        "9"
+      ],
+      "hint": "How many trips up are needed? Does the lift need to come down after the last trip?",
+      "explanation": "1. 23 ÷ 5 = 4 remainder 3, so the lift goes up **5** times (the last trip takes 3 people).\n2. It comes down between trips: **4** times (not after the last trip).\n3. 5 + 4 = **9** minutes."
+    }
+  ]
+}

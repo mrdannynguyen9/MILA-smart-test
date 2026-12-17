@@ -1,0 +1,149 @@
+{
+  "id": "rd131",
+  "programId": "daily-learning",
+  "order": 1131,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Case of the Missing Socks",
+  "blurb": "Socks keep vanishing from the Haddad house, so Zara grabs her notebook and turns detective.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Case of the Missing Socks",
+      "kind": "Story",
+      "body": "Socks were disappearing from the Nassar house.\n\nIt started with one of Zara's school socks. Then one of Mum's stripy ones vanished. By the end of the week, there were eleven odd socks lying on the laundry bench, all waiting for partners that had disappeared into thin air.\n\n\"It's the washing machine,\" said Dad. \"It eats them. Everybody knows that.\"\n\nBut then Dad's lucky green footy socks went missing, both of them, the night before his big game. Dad was not laughing any more.\n\n\"Right,\" said Zara, grabbing a notebook and a pencil. \"This is a job for a detective.\"\n\nShe began by writing down the facts. Fact one: the socks always disappeared from the washing basket in the laundry, never from the drawers. Fact two: they went missing at night. Fact three: on Tuesday morning, she had found a single grey hair caught on the edge of the basket.\n\nZara chewed her pencil. Nobody in the family had grey hair. Not even Dad, although he said he would soon, if his footy socks didn't turn up.\n\nThat night, Zara crept down the hall in her pyjamas and hid behind the laundry door with a torch. She waited. The house creaked. The fridge hummed. Her eyelids grew heavy.\n\nThen she heard it: a soft thump, and a rustle.\n\nZara switched on her torch. There, balanced on the edge of the washing basket, was Pickle, the little grey kitten they had brought home from the animal shelter three weeks ago. In her mouth was one of Mum's stripy socks. She froze in the torchlight, then leapt down and scampered off down the hall.\n\nZara followed. Pickle squeezed under the couch in the lounge room. When Zara peered underneath, she gasped. There was a whole nest of socks: school socks, stripy socks, a fluffy bed sock and, right in the middle, two green footy socks. Pickle was curled up on top of them, purring like a tiny engine.\n\nAt breakfast, Zara laid the evidence on the table.\n\n\"The case of the missing socks,\" she announced, \"is solved.\"\n\nDad held up his footy socks and kissed them. Then he looked at Pickle and sighed. \"Fine. She can keep one old pair,\" he said. \"But not these.\""
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What did Dad first say was taking the socks?",
+      "choices": [
+        "the new kitten",
+        "the washing machine",
+        "Zara's brother",
+        "the wind"
+      ],
+      "answer": 1,
+      "explanation": "Dad said, \"It's the washing machine ... It eats them.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Dad stop laughing about the missing socks?",
+      "choices": [
+        "He had to buy eleven new socks.",
+        "Zara blamed him for taking them.",
+        "The washing machine broke.",
+        "His lucky footy socks went missing the night before his big game."
+      ],
+      "answer": 3,
+      "explanation": "When \"Dad's lucky green footy socks went missing\", the problem wasn't funny to him any more."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Which word best describes Zara in this story?",
+      "choices": [
+        "lazy, because she slept all day",
+        "unkind, because she blamed Dad",
+        "clever, because she used clues to solve the mystery",
+        "scared, because she would not go near the laundry"
+      ],
+      "answer": 2,
+      "explanation": "Zara wrote down the facts, studied the clues and waited at night to catch the thief."
+    },
+    {
+      "id": "q4",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which facts did Zara write in her notebook? Choose **three**.",
+      "choices": [
+        "The socks went missing at night.",
+        "The washing machine was making a noise.",
+        "The socks went missing from the washing basket.",
+        "A grey hair was caught on the basket.",
+        "Dad had grey hair."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Her facts were that the socks went from the washing basket, at night, and that she found a grey hair on the basket."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was the grey hair an important clue?",
+      "choices": [
+        "Nobody in the family had grey hair, but the kitten did.",
+        "It showed the washing machine was old.",
+        "It belonged to Dad's footy team.",
+        "It proved the socks were stolen by a mouse."
+      ],
+      "answer": 0,
+      "explanation": "Zara noticed \"Nobody in the family had grey hair\". Later we find out Pickle is a little grey kitten."
+    },
+    {
+      "id": "q6",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **ran off quickly with small steps**.",
+      "sentence": "She froze in the torchlight, then leapt down and scampered off down the hall.",
+      "answer": [
+        9
+      ],
+      "explanation": "Scampered means ran quickly with small, light steps, like a small animal."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Pickle was \"purring like a tiny engine\". What does this help you imagine?",
+      "choices": [
+        "a loud car horn",
+        "a kitten driving a car",
+        "a kitten that was broken",
+        "a steady, rumbling purr"
+      ],
+      "answer": 3,
+      "explanation": "An engine makes a steady humming rumble. The comparison helps you hear Pickle's purr."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "At the end, Dad says Pickle can keep one old pair, \"But not these.\" What does this show?",
+      "choices": [
+        "He is happy to share with the kitten, but his lucky socks are too special.",
+        "He is very angry with Pickle.",
+        "He wants to give Pickle away.",
+        "He doesn't like his footy socks any more."
+      ],
+      "answer": 0,
+      "explanation": "Dad kisses his footy socks, so they are precious to him, but he still lets Pickle keep an old pair."
+    }
+  ]
+}

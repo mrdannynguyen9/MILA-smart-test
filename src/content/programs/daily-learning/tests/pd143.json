@@ -1,0 +1,51 @@
+{
+  "id": "pd143",
+  "programId": "daily-learning",
+  "order": 2143,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M03",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Coast Line Trains",
+  "blurb": "Read a train timetable to plan a trip.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Nina must be at **Bay Town** by **10:50 am**. She gets on at **Pine Creek**. Her walk to Pine Creek station takes **15 minutes**. What is the **latest** time she can leave home?",
+      "image": "<svg viewBox='0 0 440 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='24' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Coast Line: morning trains (am)</text><rect x='20' y='38' width='400' height='190' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='38' width='400' height='38' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='20' y1='76' x2='420' y2='76' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='114' x2='420' y2='114' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='152' x2='420' y2='152' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='190' x2='420' y2='190' stroke='#1F2A44' stroke-width='1.2'/><text x='85' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Station</text><text x='85' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Seaview</text><text x='85' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pine Creek</text><text x='85' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Hilltop</text><text x='85' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bay Town</text><line x1='150' y1='38' x2='150' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='195' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train A</text><text x='195' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:05</text><text x='195' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:22</text><text x='195' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:41</text><text x='195' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:10</text><line x1='240' y1='38' x2='240' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='285' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train B</text><text x='285' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:35</text><text x='285' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:52</text><text x='285' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:11</text><text x='285' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:40</text><line x1='330' y1='38' x2='330' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='375' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train C</text><text x='375' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:50</text><text x='375' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:07</text><text x='375' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:26</text><text x='375' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:55</text></svg>",
+      "choices": [
+        "9:37 am",
+        "9:52 am",
+        "8:07 am",
+        "10:35 am"
+      ],
+      "answer": 0,
+      "hint": "First find the last train that reaches Bay Town by 10:50. When does it leave Pine Creek?",
+      "explanation": "1. Train B gets to Bay Town at **10:40**, in time. Train C gets there at 11:55, too late.\n2. Train B leaves Pine Creek at **9:52 am**.\n3. 15 minutes before 9:52 is **9:37 am**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Leo catches **Train A** at Seaview. He gets off at **Hilltop** and visits the market for **at least 2 hours**. Then he catches the **next** train to Bay Town. What time does he get to **Bay Town**?",
+      "image": "<svg viewBox='0 0 440 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='220' y='24' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Coast Line: morning trains (am)</text><rect x='20' y='38' width='400' height='190' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='38' width='400' height='38' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2'/><line x1='20' y1='76' x2='420' y2='76' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='114' x2='420' y2='114' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='152' x2='420' y2='152' stroke='#1F2A44' stroke-width='1.2'/><line x1='20' y1='190' x2='420' y2='190' stroke='#1F2A44' stroke-width='1.2'/><text x='85' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Station</text><text x='85' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Seaview</text><text x='85' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pine Creek</text><text x='85' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Hilltop</text><text x='85' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bay Town</text><line x1='150' y1='38' x2='150' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='195' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train A</text><text x='195' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:05</text><text x='195' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:22</text><text x='195' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>8:41</text><text x='195' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:10</text><line x1='240' y1='38' x2='240' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='285' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train B</text><text x='285' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:35</text><text x='285' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>9:52</text><text x='285' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:11</text><text x='285' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:40</text><line x1='330' y1='38' x2='330' y2='228' stroke='#1F2A44' stroke-width='1.2'/><text x='375' y='63.0' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Train C</text><text x='375' y='101.0' font-size='15' text-anchor='middle' fill='#1F2A44'>10:50</text><text x='375' y='139.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:07</text><text x='375' y='177.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:26</text><text x='375' y='215.0' font-size='15' text-anchor='middle' fill='#1F2A44'>11:55</text></svg>",
+      "choices": [
+        "10:40 am",
+        "11:26 am",
+        "10:11 am",
+        "11:55 am"
+      ],
+      "answer": 3,
+      "hint": "When does Leo reach Hilltop? Add 2 hours. Which train leaves Hilltop after that?",
+      "explanation": "1. Train A reaches Hilltop at **8:41**. 2 hours later is **10:41**.\n2. Train B leaves Hilltop at 10:11, too early. Train C leaves Hilltop at **11:26**.\n3. Train C gets to Bay Town at **11:55 am**."
+    }
+  ]
+}

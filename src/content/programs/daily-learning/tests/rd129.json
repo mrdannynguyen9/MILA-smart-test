@@ -1,0 +1,149 @@
+{
+  "id": "rd129",
+  "programId": "daily-learning",
+  "order": 1129,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Every Player Deserves a Game",
+  "blurb": "Why every child in a junior sports team should get a fair go on the field.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Every Player Deserves a Game",
+      "kind": "Persuasive text",
+      "body": "It is Saturday morning, and the under-nines footy team is running onto the ground. Well, most of the team is. Three players are sitting on the bench, swinging their legs. They will sit there for almost the whole game, because the coach wants to win. I think this is wrong. In junior sport, every player should get a fair go on the field.\n\nMy first reason is that children play sport to have fun. Ask any kid why they joined a team, and they will say things like \"to play with my friends\" or \"because I love running around\". Nobody says \"to sit on a cold bench and watch\". When children spend game after game on the bench, many of them stop enjoying sport. Some even give up altogether.\n\nSecondly, the only way to get better at a sport is to play it. You can practise kicking or passing at training, but a real game is different. It is faster, it is harder, and you have to make quick decisions. Players who never get a game never learn these skills, so they stay on the bench, and the problem keeps going round and round.\n\nThirdly, sharing game time makes the whole team stronger. When everyone plays, every player improves. A team where only the best five players get a run has five good players. A team where everybody plays might have ten or eleven. By the end of the season, that team could be the one holding the trophy.\n\nSome people say that the best players should play the most, so the team wins more games. But winning is not the most important thing when you are eight. Learning, being part of a team and feeling proud of yourself matter much more. Many junior clubs already have rules that every child must play a fair share of each game, and their players still have plenty of fun and success.\n\nImagine how it feels to put on your team jumper every Saturday and never get to play. Now imagine how it feels to run out, get a kick and hear your team cheer for you. Coaches, parents and clubs, please give every player a game. Everyone deserves that feeling."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are three players sitting on the bench at the start of the text?",
+      "choices": [
+        "They are injured.",
+        "They forgot their boots.",
+        "The coach wants to win, so the best players get most of the game.",
+        "They are too young to play."
+      ],
+      "answer": 2,
+      "explanation": "The text says \"They will sit there for almost the whole game, because the coach wants to win.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the author's main opinion?",
+      "choices": [
+        "Every player in junior sport should get a fair go on the field.",
+        "Only the best players should play.",
+        "Junior sport should not have coaches.",
+        "Footy is the best sport for children."
+      ],
+      "answer": 0,
+      "explanation": "The first paragraph ends: \"In junior sport, every player should get a fair go on the field.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"every player should get a fair **go** on the field.\" What does **go** mean here?",
+      "choices": [
+        "leaving the game",
+        "a green traffic light",
+        "running very fast",
+        "a turn or chance"
+      ],
+      "answer": 3,
+      "explanation": "A fair go means a fair turn or chance to play."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the author say \"the problem keeps going round and round\"?",
+      "choices": [
+        "The players run in circles at training.",
+        "Players on the bench don't improve, so they keep being left on the bench.",
+        "The bench is shaped like a circle.",
+        "The coach keeps changing teams."
+      ],
+      "answer": 1,
+      "explanation": "Players who never get a game \"never learn these skills, so they stay on the bench\". It goes round like a circle."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which words does the author use to begin each new reason? Choose **two**.",
+      "choices": [
+        "Secondly",
+        "Imagine",
+        "Thirdly",
+        "Some people say",
+        "Well"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The author numbers the reasons: \"My first reason\", \"Secondly\" and \"Thirdly\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What does the author do in the paragraph that begins \"Some people say\"?",
+      "choices": [
+        "gives the rules of footy",
+        "tells a story about a trophy",
+        "describes what people who disagree think, then answers them",
+        "lists the players in the team"
+      ],
+      "answer": 2,
+      "explanation": "The author explains the other side (the best should play most) and then says why winning matters less at eight."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "According to the author, how could sharing game time help a team win a trophy?",
+      "choices": [
+        "More players would improve, so the team would have more good players.",
+        "The other teams would feel sorry for them.",
+        "The best players would be less tired.",
+        "The coach would get a prize."
+      ],
+      "answer": 0,
+      "explanation": "The author says a team where everyone plays \"might have ten or eleven\" good players by the end of the season."
+    },
+    {
+      "id": "q8",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **completely**.",
+      "sentence": "Some even give up altogether.",
+      "answer": [
+        4
+      ],
+      "explanation": "Altogether means completely. Some children give up sport completely, not just for one game."
+    }
+  ]
+}

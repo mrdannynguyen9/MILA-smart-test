@@ -1,0 +1,144 @@
+{
+  "id": "rd121",
+  "programId": "daily-learning",
+  "order": 1121,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "The Back End of the Dinosaur",
+  "blurb": "Kofi is cast as the back half of a dinosaur, but on the big night the tail becomes the star.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Back End of the Dinosaur",
+      "kind": "Story",
+      "body": "When Ms Tran pinned the cast list to the classroom door, Kofi squeezed to the front of the crowd. He ran his finger down the page, past Narrator (Jasmine), past Queen of the Volcano (Arjun), past Rainforest Trees 1, 2 and 3. At the very bottom, he found his name.\n\nDinosaur (back end): Kofi Mensah.\n\nKofi's shoulders sagged. \"The back end?\" he groaned. \"Nobody even sees the back end.\"\n\n\"You'll be in the costume with me,\" said Lucia, who had been given the front end. \"I get the head. You get the tail. We're a team.\"\n\nFor three weeks they practised. The dinosaur costume was a long green tunnel of fabric with a foam head at one end and a stuffed tail at the other. Inside, it was hot and dark and smelled like an old gym bag. Kofi couldn't see anything except Lucia's sneakers, so he learnt to follow them: two steps forward, stop, turn left, swish the tail. By the last rehearsal, he could make the tail wag, droop or curl just by twisting his hips.\n\nOn the night of the concert, the school hall was packed. Kofi could hear chairs scraping, babies babbling and somebody's grandpa coughing. Then the music started, and the dinosaur lumbered onto the stage.\n\nHalfway across, Lucia's sneakers stopped. Kofi waited. They didn't move.\n\n\"Lucia?\" he whispered.\n\n\"There are so many people,\" came a tiny voice from the front. \"I can't remember my roar.\"\n\nKofi's heart thumped. The hall had gone completely quiet. He had to do something, and the only thing he had was a tail.\n\nSo he wiggled it. He wagged it left and right, then curled it up high and gave it a little shake, like a happy puppy. Someone in the front row giggled. Then the whole hall burst out laughing.\n\n\"They like us,\" Kofi whispered. \"Take a big breath. You know this.\"\n\nHe felt Lucia stand up straighter. The foam head lifted, and she let out the loudest, wildest ROAR that Kofi had ever heard. The audience clapped and cheered.\n\nAfter the show, Ms Tran found them backstage, still sweaty from the costume. \"That tail wag wasn't in the script,\" she said, raising one eyebrow. Then she smiled. \"It was the best part of the whole play.\"\n\nKofi grinned at Lucia. Maybe the back end wasn't so bad after all."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which part was Kofi given in the play?",
+      "choices": [
+        "the narrator",
+        "the Queen of the Volcano",
+        "a rainforest tree",
+        "the back end of the dinosaur"
+      ],
+      "answer": 3,
+      "explanation": "The cast list says \"Dinosaur (back end): Kofi Mensah.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "How did Kofi feel when he first read the cast list?",
+      "choices": [
+        "disappointed, because he thought nobody would see him",
+        "proud, because he had the biggest part",
+        "scared, because he had to roar",
+        "excited, because he loved costumes"
+      ],
+      "answer": 0,
+      "explanation": "His \"shoulders sagged\" and he groaned, \"Nobody even sees the back end.\""
+    },
+    {
+      "id": "q3",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **walked slowly and heavily**.",
+      "sentence": "Then the music started, and the dinosaur lumbered onto the stage.",
+      "answer": [
+        7
+      ],
+      "explanation": "Lumbered means moved in a slow, heavy, clumsy way, just like a big dinosaur."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How did Kofi know where to walk inside the costume?",
+      "choices": [
+        "He looked through a hole in the tail.",
+        "Ms Tran called out the steps.",
+        "He followed Lucia's sneakers.",
+        "He counted the boards on the stage."
+      ],
+      "answer": 2,
+      "explanation": "Kofi \"couldn't see anything except Lucia's sneakers, so he learnt to follow them\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did the dinosaur stop halfway across the stage?",
+      "choices": [
+        "Kofi tripped over the tail.",
+        "Lucia was frightened by the big crowd and forgot her roar.",
+        "The music stopped playing.",
+        "Ms Tran told them to wait."
+      ],
+      "answer": 1,
+      "explanation": "Lucia whispered, \"There are so many people ... I can't remember my roar.\""
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Kofi found his name at the bottom of the cast list.",
+        "Kofi and Lucia practised for three weeks.",
+        "Lucia's sneakers stopped in the middle of the stage.",
+        "Kofi wiggled and wagged the tail.",
+        "Lucia let out a huge roar."
+      ],
+      "explanation": "The story moves from the cast list, to practice, to the concert, where Lucia freezes, Kofi wags the tail and Lucia finally roars."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Inside, it was hot and dark and smelled like an old gym bag.\" What does this help you imagine?",
+      "choices": [
+        "that the costume was made from a gym bag",
+        "that Kofi had been playing sport",
+        "that the costume was cold and wet",
+        "that it was stuffy and smelly inside the costume"
+      ],
+      "answer": 3,
+      "explanation": "Comparing the smell to an old gym bag helps you picture how stuffy and sweaty the costume was."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What is the main message of this story?",
+      "choices": [
+        "The front end is always the best part.",
+        "Plays should not have dinosaurs in them.",
+        "Every member of a team matters, even the ones nobody sees.",
+        "It is better to work on your own."
+      ],
+      "answer": 2,
+      "explanation": "Kofi thought the back end didn't matter, but his tail saved the show. Lucia said, \"We're a team.\""
+    }
+  ]
+}

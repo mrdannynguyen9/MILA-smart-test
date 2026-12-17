@@ -1,0 +1,48 @@
+{
+  "id": "pd148",
+  "programId": "daily-learning",
+  "order": 2148,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M05",
+    "VC2M3M04",
+    "VC2M3N08"
+  ],
+  "title": "Corners and Clock Hands",
+  "blurb": "Spot right angles and use turns of the clock hands.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Zoe has a **square** of paper. She cuts it along the dashed line to make **2 triangles**. How many angles **smaller than a right angle** are there in the **two triangles** altogether?",
+      "image": "<svg viewBox='0 0 520 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='20' width='160' height='160' fill='#CFE3FF' stroke='#1F2A44' stroke-width='3'/><line x1='40' y1='20' x2='200' y2='180' stroke='#D64545' stroke-width='3' stroke-dasharray='10 7'/><text x='130' y='208' font-size='15' text-anchor='middle' fill='#1F2A44'>Cut on the dashed line.</text><path d='M262 100 L300 100' stroke='#1F2A44' stroke-width='3' marker-end=''/><path d='M300 100 L290 92 M300 100 L290 108' stroke='#1F2A44' stroke-width='3' fill='none'/><path d='M330 30 L330 180 L480 180 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='3'/><path d='M350 20 L500 20 L500 170 Z' fill='#CFE3FF' stroke='#1F2A44' stroke-width='3'/><text x='415' y='208' font-size='15' text-anchor='middle' fill='#1F2A44'>2 triangles</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "angles",
+      "answer": [
+        "4"
+      ],
+      "hint": "The cut goes through two corners of the square. What happens to those corners?",
+      "explanation": "1. A square has **4 right angles**. The cut goes through **2** of the corners.\n2. Each cut corner is split into **2** smaller angles, so 2 × 2 = **4** angles smaller than a right angle.\n3. The other 2 corners stay right angles: each triangle has 1 right angle and 2 smaller angles. Total smaller: **4**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "A sport carnival starts at **9:00 am**. While it runs, the **hour hand** of the clock makes exactly a **quarter turn**. Lunch starts **exactly halfway** through the carnival. When does lunch start?",
+      "choices": [
+        "9:45 am",
+        "12 noon",
+        "10:30 am",
+        "10:00 am"
+      ],
+      "answer": 2,
+      "hint": "How many hours does the hour hand take to make a quarter turn? Think about where it points at 12, 3, 6 and 9.",
+      "explanation": "1. A quarter turn takes the hour hand from 9 to **12**: that is **3 hours**, so the carnival ends at 12 noon.\n2. Halfway through 3 hours is **1 hour 30 minutes**.\n3. 9:00 am + 1 hour 30 minutes = **10:30 am**."
+    }
+  ]
+}

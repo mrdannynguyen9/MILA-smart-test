@@ -1,0 +1,339 @@
+{
+  "id": "sk134",
+  "programId": "daily-learning",
+  "order": 134,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N05"
+  ],
+  "title": "Split the Array to Multiply",
+  "blurb": "Today you'll split arrays into tens and ones to multiply 2-digit numbers.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Cut the array in two",
+      "body": "This array has **3** rows of **14**. Cut it after **10** columns.\n\nThe blue part is **3 × 10 = 30**. The orange part is **3 × 4 = 12**.\n\nAdd the parts: 30 + 12 = **42**. So 3 × 14 = 42.",
+      "image": "<svg viewBox='0 0 442 126' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='53' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='383' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='409' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='383' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='409' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='383' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='409' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><line x1='309' y1='28' x2='309' y2='118' stroke='#D64545' stroke-width='2.5' stroke-dasharray='6 4'/><text x='170' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='370' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='22' y='79' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text></svg>"
+    },
+    {
+      "title": "Bigger numbers, same idea",
+      "body": "**47 × 4**: split 47 into **40** and **7**.\n\n40 × 4 = **160** (4 × 4 = 16, so 40 × 4 = 160). 7 × 4 = **28**.\n\n160 + 28 = **188**. So 47 × 4 = 188.",
+      "image": "<svg viewBox='0 0 366 138' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='36' width='200' height='90' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='140' y='26' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40</text><rect x='240' y='36' width='110' height='90' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='295' y='26' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='24' y='89' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='140' y='89' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>40 × 4 = 160</text><text x='295' y='89' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7 × 4 = 28</text></svg>",
+      "check": {
+        "type": "input",
+        "skill": "y3.multiply",
+        "prompt": "Split 23 into 20 and 3. What is **23 × 3**?",
+        "inputMode": "numeric",
+        "answer": [
+          "69"
+        ],
+        "explanation": "20 × 3 = 60 and 3 × 3 = 9. 60 + 9 = **69**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "How many dots are in this array?",
+      "inputMode": "numeric",
+      "answer": [
+        "26"
+      ],
+      "image": "<svg viewBox='0 0 416 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='53' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='383' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='383' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><line x1='309' y1='28' x2='309' y2='92' stroke='#D64545' stroke-width='2.5' stroke-dasharray='6 4'/><text x='170' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='357' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='22' y='66' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text></svg>",
+      "explanation": "2 × 10 = 20 and 2 × 3 = 6. 20 + 6 = **26**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Split 15 into 10 and 5. 10 × 3 = 30 and 5 × 3 = 15. What is **15 × 3**?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "30 + 15 = **45**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which number sentence matches this split array?",
+      "choices": [
+        "4 × 10 + 2",
+        "10 + 2 × 4",
+        "4 × 10 + 4 × 2",
+        "4 + 12"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 390 152' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><circle cx='53' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='47' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='47' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='73' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='73' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='99' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='99' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='53' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='79' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='105' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='131' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='157' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='183' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='209' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='235' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='261' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='287' cy='125' r='9' fill='#3B82C4' stroke='#1F2A44' stroke-width='1.2'/><circle cx='331' cy='125' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><circle cx='357' cy='125' r='9' fill='#F2994A' stroke='#1F2A44' stroke-width='1.2'/><line x1='309' y1='28' x2='309' y2='144' stroke='#D64545' stroke-width='2.5' stroke-dasharray='6 4'/><text x='170' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>10</text><text x='344' y='22' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='22' y='92' font-size='18' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text></svg>",
+      "explanation": "There are 4 rows. The blue part is 4 × 10 and the orange part is 4 × 2. Altogether 40 + 8 = 48."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**42 × 2** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "84"
+      ],
+      "explanation": "40 × 2 = 80 and 2 × 2 = 4. 80 + 4 = **84**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Add the two parts. What is **32 × 4**?",
+      "inputMode": "numeric",
+      "answer": [
+        "128"
+      ],
+      "image": "<svg viewBox='0 0 366 138' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='40' y='36' width='200' height='90' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='140' y='26' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><rect x='240' y='36' width='110' height='90' fill='#FBE3E3' stroke='#1F2A44' stroke-width='2'/><text x='295' y='26' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='24' y='89' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='140' y='89' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30 × 4 = 120</text><text x='295' y='89' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2 × 4 = 8</text></svg>",
+      "explanation": "30 × 4 = 120 and 2 × 4 = 8. 120 + 8 = **128**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**11 × 5** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "10 × 5 = 50 and 1 × 5 = 5. 50 + 5 = **55**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**41 × 3** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "123"
+      ],
+      "explanation": "40 × 3 = 120 and 1 × 3 = 3. 120 + 3 = **123**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "**53 × 2** = ?",
+      "choices": [
+        "106",
+        "103",
+        "1006",
+        "55"
+      ],
+      "answer": 0,
+      "explanation": "50 × 2 = 100 and 3 × 2 = 6. 100 + 6 = **106**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Each row shows **34**. How many blocks are in the **3** rows?",
+      "inputMode": "numeric",
+      "answer": [
+        "102"
+      ],
+      "image": "<svg viewBox='0 0 450 92' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='14' y='10' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='25' y1='10' x2='25' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='36' y1='10' x2='36' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='47' y1='10' x2='47' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='58' y1='10' x2='58' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='69' y1='10' x2='69' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='80' y1='10' x2='80' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='91' y1='10' x2='91' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='102' y1='10' x2='102' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='113' y1='10' x2='113' y2='25' stroke='#1F2A44' stroke-width='0.6'/><rect x='132' y='10' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='143' y1='10' x2='143' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='154' y1='10' x2='154' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='165' y1='10' x2='165' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='176' y1='10' x2='176' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='187' y1='10' x2='187' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='198' y1='10' x2='198' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='209' y1='10' x2='209' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='220' y1='10' x2='220' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='231' y1='10' x2='231' y2='25' stroke='#1F2A44' stroke-width='0.6'/><rect x='250' y='10' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='261' y1='10' x2='261' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='272' y1='10' x2='272' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='283' y1='10' x2='283' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='294' y1='10' x2='294' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='305' y1='10' x2='305' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='316' y1='10' x2='316' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='327' y1='10' x2='327' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='338' y1='10' x2='338' y2='25' stroke='#1F2A44' stroke-width='0.6'/><line x1='349' y1='10' x2='349' y2='25' stroke='#1F2A44' stroke-width='0.6'/><rect x='376' y='10' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='391' y='10' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='406' y='10' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='421' y='10' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='14' y='36' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='25' y1='36' x2='25' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='36' y1='36' x2='36' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='47' y1='36' x2='47' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='58' y1='36' x2='58' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='69' y1='36' x2='69' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='80' y1='36' x2='80' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='91' y1='36' x2='91' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='102' y1='36' x2='102' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='113' y1='36' x2='113' y2='51' stroke='#1F2A44' stroke-width='0.6'/><rect x='132' y='36' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='143' y1='36' x2='143' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='154' y1='36' x2='154' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='165' y1='36' x2='165' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='176' y1='36' x2='176' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='187' y1='36' x2='187' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='198' y1='36' x2='198' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='209' y1='36' x2='209' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='220' y1='36' x2='220' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='231' y1='36' x2='231' y2='51' stroke='#1F2A44' stroke-width='0.6'/><rect x='250' y='36' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='261' y1='36' x2='261' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='272' y1='36' x2='272' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='283' y1='36' x2='283' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='294' y1='36' x2='294' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='305' y1='36' x2='305' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='316' y1='36' x2='316' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='327' y1='36' x2='327' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='338' y1='36' x2='338' y2='51' stroke='#1F2A44' stroke-width='0.6'/><line x1='349' y1='36' x2='349' y2='51' stroke='#1F2A44' stroke-width='0.6'/><rect x='376' y='36' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='391' y='36' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='406' y='36' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='421' y='36' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='14' y='62' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='25' y1='62' x2='25' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='36' y1='62' x2='36' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='47' y1='62' x2='47' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='58' y1='62' x2='58' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='69' y1='62' x2='69' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='80' y1='62' x2='80' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='91' y1='62' x2='91' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='102' y1='62' x2='102' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='113' y1='62' x2='113' y2='77' stroke='#1F2A44' stroke-width='0.6'/><rect x='132' y='62' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='143' y1='62' x2='143' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='154' y1='62' x2='154' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='165' y1='62' x2='165' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='176' y1='62' x2='176' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='187' y1='62' x2='187' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='198' y1='62' x2='198' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='209' y1='62' x2='209' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='220' y1='62' x2='220' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='231' y1='62' x2='231' y2='77' stroke='#1F2A44' stroke-width='0.6'/><rect x='250' y='62' width='110' height='15' fill='#7FB3E8' stroke='#1F2A44' stroke-width='1.5'/><line x1='261' y1='62' x2='261' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='272' y1='62' x2='272' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='283' y1='62' x2='283' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='294' y1='62' x2='294' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='305' y1='62' x2='305' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='316' y1='62' x2='316' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='327' y1='62' x2='327' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='338' y1='62' x2='338' y2='77' stroke='#1F2A44' stroke-width='0.6'/><line x1='349' y1='62' x2='349' y2='77' stroke='#1F2A44' stroke-width='0.6'/><rect x='376' y='62' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='391' y='62' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='406' y='62' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/><rect x='421' y='62' width='11' height='15' fill='#F2A65A' stroke='#1F2A44' stroke-width='1.2'/></svg>",
+      "explanation": "30 × 3 = 90 and 4 × 3 = 12. 90 + 12 = **102**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**26 × 4** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "104"
+      ],
+      "explanation": "20 × 4 = 80 and 6 × 4 = 24. 80 + 24 = **104**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which split helps with **58 × 5**?",
+      "choices": [
+        "5 × 5 and 8 × 5",
+        "50 × 5 and 8",
+        "58 + 5",
+        "50 × 5 and 8 × 5"
+      ],
+      "answer": 3,
+      "explanation": "Split 58 into 50 and 8, and times **both** parts by 5: 250 + 40 = 290."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Each row in the school hall has **18** seats. There are **5** rows. How many seats is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "90"
+      ],
+      "explanation": "10 × 5 = 50 and 8 × 5 = 40. 50 + 40 = **90**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**37 × 3 = 90 + ☐**. What number goes in the box?",
+      "inputMode": "numeric",
+      "answer": [
+        "21"
+      ],
+      "explanation": "Split 37 into 30 and 7. 30 × 3 = 90 and 7 × 3 = **21**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "A train has **4** carriages. Each carriage has **64** seats. How many seats altogether?",
+      "choices": [
+        "244",
+        "256",
+        "68",
+        "2416"
+      ],
+      "answer": 1,
+      "explanation": "60 × 4 = 240 and 4 × 4 = 16. 240 + 16 = **256**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "Choose **all** that give the same answer as **72 × 3**.",
+      "choices": [
+        "70 × 3 + 2 × 3",
+        "210 + 6",
+        "216",
+        "7 × 3 + 2 × 3",
+        "72 + 3"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "72 × 3 = 70 × 3 + 2 × 3 = 210 + 6 = **216**. \"7 × 3 + 2 × 3\" forgets that the 7 is really 70."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**95 × 2** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "190"
+      ],
+      "explanation": "90 × 2 = 180 and 5 × 2 = 10. 180 + 10 = **190**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Eggs come in cartons of **12**. A café uses **5** cartons on Saturday and **4** cartons on Sunday. How many eggs is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "108"
+      ],
+      "explanation": "12 × 5 = 60 and 12 × 4 = 48. 60 + 48 = **108** eggs."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Amira worked out **46 × 3**: 40 × 3 = 120 and 6 × 3 = 18. Then she wrote 120 + 18 = 128. What is the right answer?",
+      "choices": [
+        "128",
+        "148",
+        "138",
+        "1218"
+      ],
+      "answer": 2,
+      "explanation": "Her parts are right, but 120 + 18 = **138**, not 128."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**89 × 4** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "356"
+      ],
+      "explanation": "80 × 4 = 320 and 9 × 4 = 36. 320 + 36 = **356**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Ms Rahman buys **3** boxes of **75** paper plates. She uses **200** plates at the school fete. How many plates are left?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "explanation": "70 × 3 = 210 and 5 × 3 = 15, so 225 plates. 225 − 200 = **25** left."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which is the best estimate for **68 × 5**?",
+      "choices": [
+        "350",
+        "35",
+        "3500",
+        "120"
+      ],
+      "answer": 0,
+      "explanation": "68 is close to 70, and 70 × 5 = 350. So the answer is about **350** (it is 340)."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "What number times 4 makes **96**? **☐ × 4 = 96**",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "20 × 4 = 80 and 4 × 4 = 16. 80 + 16 = 96, so ☐ = **24**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which has the **smallest** answer?",
+      "choices": [
+        "23 × 5",
+        "39 × 3",
+        "29 × 4",
+        "56 × 2"
+      ],
+      "answer": 3,
+      "explanation": "56 × 2 = 112, 23 × 5 = 115, 39 × 3 = 117 and 29 × 4 = 116. **56 × 2** is smallest."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "The school buys **4** soccer balls at **$23** each and **2** basketballs at **$35** each. How much does it spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "162",
+        "162.00"
+      ],
+      "explanation": "23 × 4 = 92 and 35 × 2 = 70. 92 + 70 = **$162**."
+    }
+  ]
+}

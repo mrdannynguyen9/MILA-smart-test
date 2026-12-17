@@ -1,0 +1,44 @@
+{
+  "id": "pd128",
+  "programId": "daily-learning",
+  "order": 2128,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3N08"
+  ],
+  "title": "Take It Away",
+  "blurb": "Subtract 4-digit numbers with trading.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mount Wombat is **2745 m** high. A climber starts at a camp **1380 m** up the mountain. On the first day she climbs **960 m** higher. How much higher must she climb to reach the top?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "405"
+      ],
+      "hint": "How high is the climber after the first day?",
+      "explanation": "1. After the first day she is 1380 + 960 = **2340 m** up.\n2. The top is 2745 m.\n3. 2745 − 2340 = **405 m** to go."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A school wants to raise **$5000** for new library books. The fun run raises **$3275**. Then the school fair raises some more. After the fair, the school still needs **$860**. How much did the **school fair** raise?",
+      "inputMode": "numeric",
+      "answer": [
+        "865"
+      ],
+      "hint": "How much did the school still need after the fun run?",
+      "explanation": "1. After the fun run the school still needed $5000 − $3275 = **$1725**.\n2. After the fair it only needed **$860**, so the fair raised the difference.\n3. $1725 − $860 = **$865**. Check: 3275 + 865 + 860 = 5000 ✓.",
+      "prefix": "$"
+    }
+  ]
+}

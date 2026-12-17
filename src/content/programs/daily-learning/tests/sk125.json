@@ -1,0 +1,338 @@
+{
+  "id": "sk125",
+  "programId": "daily-learning",
+  "order": 125,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02"
+  ],
+  "title": "Adding Three or More Numbers",
+  "blurb": "Today you will add lots of numbers at once by finding tens and hundreds first.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Look for friends first",
+      "body": "**36 + 48 + 64**\n\nYou don’t have to add from left to right.\n\nLook for numbers that make a **ten** or a **hundred**: 36 + 64 = **100**.\n\nThen add the last one: 100 + 48 = **148**.",
+      "image": "<svg viewBox='0 0 398 142' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='68' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>36</text><text x='131' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='146' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='194' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>48</text><text x='257' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='272' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='320' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>64</text><path d='M68 68 Q194 -4 320 68' fill='none' stroke='#3DB36B' stroke-width='3.5'/><rect x='160' y='6' width='68' height='28' rx='6' fill='#FFFFFF' stroke='#3DB36B' stroke-width='2'/><text x='194' y='27' font-size='19' text-anchor='middle' fill='#3DB36B' font-weight='bold'>100</text></svg>"
+    },
+    {
+      "title": "Four numbers, two pairs",
+      "body": "**250 + 170 + 750 + 30**\n\n250 + 750 = **1000**\n\n170 + 30 = **200**\n\n1000 + 200 = **1200**\n\nMaking tens, hundreds and thousands first makes big adding easy.",
+      "image": "<svg viewBox='0 0 524 142' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='68' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>250</text><text x='131' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='146' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='194' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>170</text><text x='257' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='272' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='320' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>750</text><text x='383' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='398' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='446' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>30</text><path d='M68 68 Q194 -4 320 68' fill='none' stroke='#3DB36B' stroke-width='3.5'/><rect x='160' y='6' width='68' height='28' rx='6' fill='#FFFFFF' stroke='#3DB36B' stroke-width='2'/><text x='194' y='27' font-size='19' text-anchor='middle' fill='#3DB36B' font-weight='bold'>1000</text><path d='M194 68 Q320 -4 446 68' fill='none' stroke='#F0A030' stroke-width='3.5'/><rect x='286' y='6' width='68' height='28' rx='6' fill='#FFFFFF' stroke='#F0A030' stroke-width='2'/><text x='320' y='27' font-size='19' text-anchor='middle' fill='#F0A030' font-weight='bold'>200</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "Find the friends first: **45 + 27 + 55** = ?",
+        "inputMode": "numeric",
+        "answer": [
+          "127"
+        ],
+        "explanation": "45 + 55 = 100. 100 + 27 = **127**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **17 + 9 + 3**?",
+      "inputMode": "numeric",
+      "answer": [
+        "29"
+      ],
+      "explanation": "17 + 3 = 20. 20 + 9 = **29**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **6 + 28 + 4 + 2**?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "6 + 4 = 10. 28 + 2 = 30. 10 + 30 = **40**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "In **38 + 15 + 62**, which two numbers make **100**?",
+      "choices": [
+        "38 and 15",
+        "38 and 62",
+        "15 and 62",
+        "15 and 85"
+      ],
+      "answer": 1,
+      "explanation": "38 + 62 = **100**. Then add 15 to get 115."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Add the friends first. What is **25 + 49 + 75**?",
+      "inputMode": "numeric",
+      "answer": [
+        "149"
+      ],
+      "image": "<svg viewBox='0 0 398 142' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='68' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>25</text><text x='131' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='146' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='194' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>49</text><text x='257' y='110' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+</text><rect x='272' y='70' width='96' height='60' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='320' y='110' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>75</text><path d='M68 68 Q194 -4 320 68' fill='none' stroke='#3DB36B' stroke-width='3.5'/></svg>",
+      "explanation": "25 + 75 = 100. 100 + 49 = **149**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **300 + 450 + 700**?",
+      "inputMode": "numeric",
+      "answer": [
+        "1450"
+      ],
+      "explanation": "300 + 700 = 1000. 1000 + 450 = **1450**."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which pair makes a **ten** in **7 + 5 + 3 + 8**?",
+      "choices": [
+        "7 and 5",
+        "5 and 8",
+        "3 and 8",
+        "7 and 3"
+      ],
+      "answer": 3,
+      "explanation": "7 + 3 = 10. (Then 5 + 8 = 13, and 10 + 13 = 23.)"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **14 + 20 + 16**?",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "14 + 16 = 30. 30 + 20 = **50**."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **400 + 250 + 600 + 50**?",
+      "inputMode": "numeric",
+      "answer": [
+        "1300"
+      ],
+      "explanation": "400 + 600 = 1000 and 250 + 50 = 300. 1000 + 300 = **1300**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **47 + 35 + 53**?",
+      "inputMode": "numeric",
+      "answer": [
+        "135"
+      ],
+      "explanation": "47 + 53 = 100. 100 + 35 = **135**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **125 + 260 + 375**?",
+      "inputMode": "numeric",
+      "answer": [
+        "760"
+      ],
+      "explanation": "125 + 375 = 500. 500 + 260 = **760**."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **19 + 44 + 81 + 56**?",
+      "choices": [
+        "200",
+        "190",
+        "100",
+        "210"
+      ],
+      "answer": 0,
+      "explanation": "19 + 81 = 100 and 44 + 56 = 100. 100 + 100 = **200**."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ella’s family drives **600 km**, then **350 km**, then **400 km**, then **650 km**. How far is that altogether?",
+      "inputMode": "numeric",
+      "suffix": "km",
+      "answer": [
+        "2000"
+      ],
+      "explanation": "600 + 400 = 1000 and 350 + 650 = 1000. 1000 + 1000 = **2000 km**."
+    },
+    {
+      "id": "q13",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose **all** the sums where the **first two** numbers make **100**.",
+      "choices": [
+        "63 + 37 + 12",
+        "28 + 72 + 9",
+        "55 + 45 + 6",
+        "64 + 26 + 8",
+        "81 + 19 + 10"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "63 + 37, 28 + 72, 55 + 45 and 81 + 19 all make 100. 64 + 26 only makes 90."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **2500 + 1300 + 7500**?",
+      "inputMode": "numeric",
+      "answer": [
+        "11300"
+      ],
+      "explanation": "2500 + 7500 = 10 000. Add 1300: **11 300**."
+    },
+    {
+      "id": "q15",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Find the total: **8 + 13 + 12 + 7 + 10**",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "8 + 12 = 20 and 13 + 7 = 20. 20 + 20 + 10 = **50**."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which pairs would you add first for **140 + 290 + 60 + 10**?",
+      "choices": [
+        "140 + 60 and 290 + 10",
+        "140 + 290 and 60 + 10",
+        "140 + 10 and 290 + 60",
+        "290 + 60 and 140 + 10"
+      ],
+      "answer": 0,
+      "explanation": "140 + 60 = 200 and 290 + 10 = 300. Then 200 + 300 = **500**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Mr Tran buys a lamp for **$45**, a rug for **$38** and a chair for **$55**. How much does he spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "138"
+      ],
+      "explanation": "45 + 55 = 100. 100 + 38 = **$138**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A shop sold **128** pies on Friday, **215** on Saturday and **172** on Sunday. How many pies is that?",
+      "inputMode": "numeric",
+      "suffix": "pies",
+      "answer": [
+        "515"
+      ],
+      "explanation": "128 + 172 = 300. 300 + 215 = **515** pies."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Noah adds **36 + 29 + 64 + 71**. He gets **190**. What is the right answer?",
+      "choices": [
+        "190",
+        "210",
+        "100",
+        "200"
+      ],
+      "answer": 3,
+      "explanation": "36 + 64 = 100 and 29 + 71 = 100. 100 + 100 = **200**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A school collected **1250** cans in Term 1, **980** in Term 2, **750** in Term 3 and **20** in Term 4. How many cans altogether?",
+      "inputMode": "numeric",
+      "suffix": "cans",
+      "answer": [
+        "3000"
+      ],
+      "explanation": "1250 + 750 = 2000 and 980 + 20 = 1000. 2000 + 1000 = **3000** cans."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "45"
+      ],
+      "explanation": "Make tens: 1 + 9, 2 + 8, 3 + 7 and 4 + 6 are four tens (40). Add the 5: **45**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which list of numbers adds up to **exactly 200**?",
+      "choices": [
+        "33 + 67 + 41 + 59",
+        "33 + 41 + 67 + 58",
+        "32 + 68 + 41 + 58",
+        "34 + 67 + 41 + 59"
+      ],
+      "answer": 0,
+      "explanation": "33 + 67 = 100 and 41 + 59 = 100, so the first list makes **200**. The others make 199, 199 and 201."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What number goes in the box? **35 + ☐ + 65 = 150**",
+      "inputMode": "numeric",
+      "answer": [
+        "50"
+      ],
+      "explanation": "35 + 65 = 100. 100 + **50** = 150."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Put these sums in order from the **smallest** total to the **largest**.",
+      "items": [
+        "46 + 54 + 18",
+        "75 + 30 + 25",
+        "62 + 38 + 33",
+        "91 + 9 + 45"
+      ],
+      "explanation": "Make 100 first in each: 46 + 54 + 18 = 118, 75 + 25 + 30 = 130, 62 + 38 + 33 = 133, 91 + 9 + 45 = 145."
+    }
+  ]
+}

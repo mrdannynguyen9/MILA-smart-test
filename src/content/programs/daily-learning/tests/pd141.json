@@ -1,0 +1,48 @@
+{
+  "id": "pd141",
+  "programId": "daily-learning",
+  "order": 2141,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Fewest Coins and Notes",
+  "blurb": "Pay the exact amount with as few coins and notes as you can.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ravi buys a pot plant for **$8.65** at the garden market. He pays the **exact** amount using the **fewest** notes and coins he can. Which notes and coins does he use?",
+      "choices": [
+        "$5, $1, $1, $1, 50c, 10c, 5c",
+        "$5, $2, $1, 20c, 20c, 20c, 5c",
+        "$5, $2, $1, 50c, 10c, 5c",
+        "$5, $2, $1, 50c, 20c, 5c"
+      ],
+      "answer": 2,
+      "hint": "First check which choices really add up to $8.65. Then count the pieces.",
+      "explanation": "1. Start with the biggest: $5, then $2, then $1 makes **$8**.\n2. For 65c use the biggest coins: 50c + 10c + 5c = **65c**.\n3. That is **6 pieces**: $5, $2, $1, 50c, 10c, 5c. Choices A and B also make $8.65 but use 7 pieces. Choice D makes $8.75."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "At the games stall, Ivy always pays with the **fewest coins** she can (no notes). Some amounts need just 1 coin, like 50c. Which is the **smallest** amount that needs **5 coins**?",
+      "choices": [
+        "85c",
+        "$1.85",
+        "$1.65",
+        "$1.95"
+      ],
+      "answer": 1,
+      "hint": "First find the smallest amount that needs 4 coins. Which coin could you add to it?",
+      "explanation": "1. Under $1, every amount needs 4 coins or fewer. The smallest amount that needs 4 coins is **85c** = 50c + 20c + 10c + 5c.\n2. So an amount that needs 5 coins must be more than $1. Add a $1 coin to 85c: **$1.85** = $1 + 50c + 20c + 10c + 5c, and there is no way with fewer coins.\n3. Check the others: 85c needs 4 coins, $1.65 = $1 + 50c + 10c + 5c needs 4, and $1.95 needs 5 but is bigger. The answer is **$1.85**."
+    }
+  ]
+}

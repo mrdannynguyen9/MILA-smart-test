@@ -1,0 +1,44 @@
+{
+  "id": "pd156",
+  "programId": "daily-learning",
+  "order": 2156,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08",
+    "VC2M3N03"
+  ],
+  "title": "Work It Backwards",
+  "blurb": "Start at the end and undo each step.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tia plays three rounds of marbles. In round 1 she **wins 8**. In round 2 she **loses half** of the marbles she has. In round 3 she **loses 5**. She finishes with **10** marbles. How many did she have at the **start**?",
+      "inputMode": "numeric",
+      "suffix": "marbles",
+      "answer": [
+        "22"
+      ],
+      "hint": "Start with 10 and undo round 3, then round 2, then round 1.",
+      "explanation": "1. Undo round 3: before losing 5 she had 10 + 5 = **15**.\n2. Undo round 2: 15 was half, so she had 15 × 2 = **30**.\n3. Undo round 1: before winning 8 she had 30 − 8 = **22**. Check: 22 + 8 = 30, half is 15, 15 − 5 = 10 ✓"
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At the market, a farmer sells **1/3** of her strawberry punnets in the morning. At lunch she sells **12** more. In the afternoon she sells **half** of the punnets that are left. She has **9** punnets at the end. How many punnets did she have at the **start**?",
+      "inputMode": "numeric",
+      "suffix": "punnets",
+      "answer": [
+        "45"
+      ],
+      "hint": "Work backwards from 9. If she sold half and kept 9, how many did she have before the afternoon?",
+      "explanation": "1. Afternoon: she kept half, so before it she had 9 × 2 = **18**.\n2. Before lunch: 18 + 12 = **30**. That is what was left after selling 1/3, so 30 is **2/3** of the start.\n3. 1/3 is 30 ÷ 2 = 15, so the start was 3 × 15 = **45**. Check: 45 − 15 = 30, 30 − 12 = 18, half of 18 is 9 ✓"
+    }
+  ]
+}

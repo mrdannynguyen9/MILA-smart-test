@@ -1,0 +1,45 @@
+{
+  "id": "pd145",
+  "programId": "daily-learning",
+  "order": 2145,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M01",
+    "VC2M3M02",
+    "VC2M3N08"
+  ],
+  "title": "Laps and Signposts",
+  "blurb": "Work with kilometres and metres.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "At the sport carnival, Amir runs **4 laps** of the **400 m** track. Then he walks **350 m** to the canteen. How many **more metres** must he go to make **2 km** altogether?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "50"
+      ],
+      "hint": "How many metres are in 2 km?",
+      "explanation": "1. 4 laps: 4 × 400 m = **1600 m**.\n2. With the walk: 1600 m + 350 m = **1950 m**.\n3. 2 km = 2000 m, so he needs 2000 − 1950 = **50 m** more."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bush walking track is **6 km** long. There is a signpost at the **start**, then one every **500 m**. The last signpost is right at the **end** of the track. How many signposts are there altogether?",
+      "inputMode": "numeric",
+      "suffix": "signposts",
+      "answer": [
+        "13"
+      ],
+      "hint": "How many 500 m pieces make 1 km? Draw a short track with only 1 km first and count its signposts.",
+      "explanation": "1. 2 lots of 500 m make 1 km, so 6 km has 6 × 2 = **12** pieces of 500 m.\n2. Each piece ends with a signpost: that is 12 signposts.\n3. Add the one at the **start**: 12 + 1 = **13** signposts."
+    }
+  ]
+}

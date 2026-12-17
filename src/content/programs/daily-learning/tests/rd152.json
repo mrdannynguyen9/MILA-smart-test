@@ -1,0 +1,153 @@
+{
+  "id": "rd152",
+  "programId": "daily-learning",
+  "order": 1152,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Castles: Homes Built for Battle",
+  "blurb": "Moats, drawbridges, giant teeth and some very unusual toilets: step inside a castle.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Castles: Homes Built for Battle",
+      "kind": "Information",
+      "body": "Long ago, in the Middle Ages, powerful lords and kings in Europe built castles. Most were built between about 1000 and 500 years ago. A castle was a home, a fort and a small town, all inside one set of walls.\n\n**From wood to stone**\n\nMany of the first castles were made of wood. They were often built on a tall mound of earth, with a wooden fence around the bottom. Wood could be built quickly, but it could also rot or catch fire. Over time, builders began to use stone instead. Stone castles took many years to build, but they were much stronger.\n\n**Keeping enemies out**\n\nEverything about a castle was designed to keep attackers out. Its stone walls could be several metres thick. Around the walls there was often a moat, a deep ditch that was sometimes filled with water.\n\nTo cross the moat, visitors used a drawbridge. If enemies came, the drawbridge could be pulled up. Behind it hung a portcullis, a heavy gate of wood and iron that could be dropped down to block the entrance.\n\nThe tops of the walls had battlements, which look like a row of giant teeth. Soldiers could hide behind the high parts and fire arrows through the gaps. Narrow windows called arrow slits let archers shoot out, while making it very hard for anyone to shoot in.\n\n**Life inside**\n\nThe strongest tower was called the keep. This was where the lord and his family usually lived. Inside the castle walls, many other people lived and worked too: cooks, servants, blacksmiths, soldiers and stable hands looking after the horses.\n\nThe great hall was where everyone ate together, and where feasts were held. Castles were often cold and draughty, so people hung big woven pictures called tapestries on the walls to help keep the warmth in.\n\nEven the toilets were part of the castle's design. They were small rooms built into the walls, with a hole in a stone seat. Everything dropped straight down the outside wall, often into the moat. That was one more reason not to swim across it!\n\n**The end of the castle age**\n\nWhen armies began using cannons, even thick stone walls could be knocked down. Lords started building grand houses instead.\n\nToday, many castles are ruins, but some are still lived in. Windsor Castle in England has been lived in by kings and queens for more than 900 years."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What were many of the first castles made of?",
+      "choices": [
+        "stone",
+        "brick",
+        "wood",
+        "iron"
+      ],
+      "answer": 2,
+      "explanation": "The section **From wood to stone** says, \"Many of the first castles were made of wood.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did builders change from wood to stone?",
+      "choices": [
+        "Stone was much stronger and would not rot or burn easily.",
+        "Stone was quicker to build with.",
+        "There were no trees left in Europe.",
+        "Wood was too expensive."
+      ],
+      "answer": 0,
+      "explanation": "The text says wood \"could also rot or catch fire\", but stone castles \"were much stronger\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "A **portcullis** is",
+      "choices": [
+        "a bridge across the moat.",
+        "a narrow window for archers.",
+        "the tallest tower of the castle.",
+        "a heavy gate that could be dropped to block the entrance."
+      ],
+      "answer": 3,
+      "explanation": "The text says a portcullis was \"a heavy gate of wood and iron that could be dropped down to block the entrance\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Battlements \"look like a row of giant teeth\". This helps you picture",
+      "choices": [
+        "a wall covered in sharp spikes.",
+        "a wall top with high parts and gaps in between.",
+        "a smiling face carved into stone.",
+        "a row of soldiers standing close together."
+      ],
+      "answer": 1,
+      "explanation": "Like teeth with spaces between them, battlements have high parts to hide behind and gaps to shoot through."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which people lived and worked inside castle walls? Choose **three**.",
+      "choices": [
+        "cooks",
+        "blacksmiths",
+        "pilots",
+        "stable hands",
+        "shop assistants"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The text lists \"cooks, servants, blacksmiths, soldiers and stable hands\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why did people hang tapestries on castle walls?",
+      "choices": [
+        "to hide secret doors",
+        "to block arrows",
+        "to help keep the warmth in",
+        "to show the way to the keep"
+      ],
+      "answer": 2,
+      "explanation": "The text says castles were \"cold and draughty, so people hung big woven pictures called tapestries on the walls\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer say the toilets were \"one more reason not to swim across\" the moat?",
+      "choices": [
+        "The toilet waste often dropped into the moat.",
+        "The moat was full of crocodiles.",
+        "The water was too cold for swimming.",
+        "Swimming in the moat was against the law."
+      ],
+      "answer": 0,
+      "explanation": "The writer explains that everything from the toilets \"dropped straight down the outside wall, often into the moat\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **The end of the castle age** mostly about?",
+      "choices": [
+        "how to build a stone wall",
+        "what people ate at feasts",
+        "how drawbridges worked",
+        "why castles stopped being built and what they are like today"
+      ],
+      "answer": 3,
+      "explanation": "This section explains that cannons could knock down walls, so lords built houses instead, and tells what has happened to castles now."
+    }
+  ]
+}

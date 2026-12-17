@@ -1,0 +1,48 @@
+{
+  "id": "pd149",
+  "programId": "daily-learning",
+  "order": 2149,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3SP01",
+    "VC2M3N08"
+  ],
+  "title": "Mystery Objects",
+  "blurb": "Use faces, edges and corners to find the object.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "At the craft table, Jo dips **every face** of a wooden block in paint and stamps it **once** on paper. She gets **2 triangles** and **3 rectangles**. Which block did she use?",
+      "choices": [
+        "square pyramid",
+        "triangular prism",
+        "triangular pyramid",
+        "rectangular prism"
+      ],
+      "answer": 1,
+      "hint": "Count the faces: how many stamps did she make altogether? Which object has 2 triangles at its ends?",
+      "explanation": "1. She made 2 + 3 = **5** stamps, so the block has **5 faces**.\n2. A square pyramid has 4 triangles and 1 square. A triangular pyramid has 4 triangles. A rectangular prism has 6 rectangles.\n3. A **triangular prism** has 2 triangle ends and 3 rectangle sides. ✓"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ravi has a cube, a triangular prism, a cylinder and a square pyramid. He hides one in a bag and gives clues.\n\n- It has corners, but **fewer than 8**.\n- It has **more edges than faces**.\n- It has an **odd** number of corners.\n\nWhich object is in the bag?",
+      "choices": [
+        "cube",
+        "triangular prism",
+        "cylinder",
+        "square pyramid"
+      ],
+      "answer": 3,
+      "hint": "Make a table: faces, edges and corners for each object. Then cross them out clue by clue.",
+      "explanation": "1. Corners: cube **8**, triangular prism **6**, cylinder **0**, square pyramid **5**. Clue 1 rules out the cube (8) and the cylinder (no corners).\n2. Clue 3: of the two left, only the square pyramid has an odd number of corners (5).\n3. Check clue 2: the square pyramid has **8 edges** and **5 faces**, and 8 > 5. ✓ It is the **square pyramid**."
+    }
+  ]
+}

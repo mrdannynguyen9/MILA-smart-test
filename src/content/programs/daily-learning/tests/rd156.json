@@ -1,0 +1,144 @@
+{
+  "id": "rd156",
+  "programId": "daily-learning",
+  "order": 1156,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LE04",
+    "VC2E3LA11"
+  ],
+  "title": "Upside Down at the Gallery",
+  "blurb": "On a gallery excursion, Hamid spots something that the experts have missed.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Upside Down at the Gallery",
+      "kind": "Story",
+      "body": "The art gallery was so quiet that Hamid could hear his own shoes squeak. His class shuffled from room to room behind their guide, Ms Fontaine, who spoke in a soft voice and wore glasses on a long gold chain.\n\n\"This next painting,\" she said, stopping in front of a huge canvas, \"is called Morning Over the Bay. The artist painted it more than fifty years ago.\"\n\nHamid stared. The painting was full of swirls and blobs. There was a band of deep blue across the top, a yellow circle near the bottom, and some wavy white lines that seemed to drip upwards. It made his neck feel funny just looking at it.\n\n\"What do you notice?\" asked Ms Fontaine.\n\n\"It looks like a bat,\" said Olivia, tilting her head.\n\n\"It looks like a spilled smoothie,\" said Kai.\n\nHamid didn't say anything. He was looking at the bottom right-hand corner, where a tiny word had been painted in black. It was the artist's name. And it was upside down.\n\nHe looked at the yellow circle. Then at the blue band. Then at the dripping white lines. Slowly, an idea grew inside him, like a bubble rising in a glass of water.\n\nHe put up his hand. \"Ms Fontaine? I think it might be upside down.\"\n\nA few kids giggled. Ms Fontaine smiled politely. \"Why do you think that?\"\n\n\"The artist's name is upside down,\" Hamid said. \"And if you flip it, the yellow circle would be the sun at the top, the blue would be the sea at the bottom, and those white lines would be waves, not drips. Morning over the bay.\"\n\nThe room went very quiet. Ms Fontaine bent forward and peered at the corner. She took off her glasses, wiped them on her scarf, put them back on and peered again. Then she turned her own head completely sideways, which made the whole class laugh.\n\n\"Excuse me for one moment,\" she said, and hurried off.\n\nTen minutes later, two gallery workers in white gloves carefully lifted the painting off the wall, turned it the other way up and hung it again.\n\nEveryone gasped. Now it was clearly a sunrise. The yellow sun glowed above a deep blue bay, and little white waves curled towards the shore.\n\n\"Well,\" said Ms Fontaine, a little pink in the cheeks, \"it seems this painting has been standing on its head for quite some time. Thank you, young man. You have very good eyes.\"\n\nOn the bus home, Kai nudged Hamid. \"I still think it looks like a smoothie.\"\n\nBut Hamid just smiled. He couldn't wait to tell Mum he had fixed a painting without touching it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What was the name of the painting?",
+      "choices": [
+        "Sunrise at Sea",
+        "Morning Over the Bay",
+        "The Spilled Smoothie",
+        "Bat in the Blue"
+      ],
+      "answer": 1,
+      "explanation": "Ms Fontaine says the painting \"is called Morning Over the Bay\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Hamid think the painting was upside down?",
+      "choices": [
+        "Ms Fontaine told him it was.",
+        "Olivia said it looked like a bat.",
+        "The painting had fallen off the wall.",
+        "The artist's name in the corner was upside down."
+      ],
+      "answer": 3,
+      "explanation": "Hamid noticed that the tiny word in the corner was the artist's name, \"And it was upside down.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"An idea grew inside him, like a bubble rising in a glass of water.\" This tells you the idea",
+      "choices": [
+        "came slowly and gently until it was clear.",
+        "burst and disappeared.",
+        "was about drinks.",
+        "made him feel sick."
+      ],
+      "answer": 0,
+      "explanation": "A bubble rises slowly to the top. Hamid's idea grew bit by bit as he looked at each part of the painting."
+    },
+    {
+      "id": "q4",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that means **looked closely, as if it was hard to see**.",
+      "sentence": "Ms Fontaine bent forward and peered at the corner.",
+      "answer": [
+        5
+      ],
+      "explanation": "To peer is to look very carefully at something that is hard to see, like the tiny name in the corner."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "When Hamid first said the painting might be upside down, some kids giggled. Hamid was",
+      "choices": [
+        "embarrassed and stopped talking.",
+        "angry with his classmates.",
+        "brave enough to explain his idea anyway.",
+        "joking to make everyone laugh."
+      ],
+      "answer": 2,
+      "explanation": "Even though kids giggled, Hamid explained his reasons about the name, the sun, the sea and the waves."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events in the order they happened.",
+      "items": [
+        "Ms Fontaine told the class the painting's name.",
+        "Hamid noticed the upside-down name.",
+        "Ms Fontaine turned her head sideways.",
+        "Gallery workers turned the painting around.",
+        "Kai nudged Hamid on the bus."
+      ],
+      "explanation": "Ms Fontaine named the painting, Hamid spotted the upside-down name, Ms Fontaine checked by turning her head, the workers turned the painting the right way up, and then Kai nudged Hamid on the bus home."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was Ms Fontaine \"a little pink in the cheeks\"?",
+      "choices": [
+        "She felt embarrassed that the gallery had hung the painting wrongly.",
+        "She had been running.",
+        "The gallery was too hot.",
+        "She had a cold."
+      ],
+      "answer": 0,
+      "explanation": "Blushing shows embarrassment. She admits the painting \"has been standing on its head for quite some time\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the writer end the story with Kai's joke about the smoothie?",
+      "choices": [
+        "to show Kai was right all along",
+        "to explain how smoothies are made",
+        "to show Hamid was upset",
+        "to finish with a funny moment"
+      ],
+      "answer": 3,
+      "explanation": "Even after the painting is fixed, Kai still thinks it looks like a smoothie. This gives the story a light, funny ending."
+    }
+  ]
+}

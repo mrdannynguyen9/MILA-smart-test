@@ -1,0 +1,148 @@
+{
+  "id": "rd138",
+  "programId": "daily-learning",
+  "order": 1138,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LE03",
+    "VC2E3LA03",
+    "VC2E3LA11"
+  ],
+  "title": "My Sunflower Diary",
+  "blurb": "Oscar records his sunflowers from tiny seeds to flowers as big as dinner plates.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "My Sunflower Diary",
+      "kind": "Diary",
+      "body": "**Saturday 5 October**\n\nToday Nana and I planted five sunflower seeds along the back fence, where the sun shines nearly all day. We poked holes 2 cm deep with our fingers, dropped in the stripy seeds and covered them up. Then I watered them and made a sign that says OSCAR'S SUNFLOWERS. Nana says it will be summer before they flower. That is ages away.\n\n**Friday 11 October**\n\nTwo shoots have popped up! Each one has two smooth, round leaves. One still has the stripy seed shell stuck on top, like a tiny hat. I took it off very gently.\n\n**Monday 21 October**\n\nDisaster! A snail ate one of my seedlings in the night. All that was left was a stump and a shiny, silvery trail. Nana helped me sprinkle crushed eggshells around the others, because she says snails don't like sliding over sharp bits. Now there are four left.\n\n**Saturday 9 November**\n\nMy tallest sunflower is up to my knee. I measured it: 45 cm. The new leaves are big and heart-shaped, and they feel rough, like sandpaper.\n\nMr Hassan told our class that young sunflowers turn to follow the sun across the sky. I didn't believe him, so I checked before school and after school. In the morning, the tops of my plants were facing the back fence, towards where the sun comes up. In the afternoon, they were facing the house, towards where it goes down. He was right!\n\n**Saturday 7 December**\n\nMy tallest sunflower is now taller than me! I am 128 cm, and it is 140 cm. At the very top, there is a bud, green and tight like a fist.\n\n**Sunday 22 December**\n\nIT OPENED! The first flower is as big as a dinner plate, with bright yellow petals all around a big brown middle. Nana says the brown middle is made of hundreds of tiny flowers, and every one of them can turn into a seed.\n\nThree bees were crawling over it, covered in yellow pollen. Mr Hassan was right again, too. Now that it has opened, my sunflower has stopped turning. It just faces the morning sun all day.\n\n**Tuesday 24 December**\n\nNana and I sat on the back step and counted the flowers. Four sunflowers, four flowers. When the seeds are ready, I am going to save some to plant next spring, and leave the rest for the birds."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where did Oscar and Nana plant the seeds?",
+      "choices": [
+        "in pots inside the house",
+        "in the shade under a tree",
+        "along the back fence, where it is sunny nearly all day",
+        "next to the front door"
+      ],
+      "answer": 2,
+      "explanation": "The first entry says they planted them \"along the back fence, where the sun shines nearly all day\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"One still has the stripy seed shell stuck on top, **like a tiny hat**.\" What does this help you picture?",
+      "choices": [
+        "the shell sitting on top of the shoot, the way a hat sits on a head",
+        "a shoot wearing real clothes",
+        "a very small sunflower flower",
+        "a seed that is too big to grow"
+      ],
+      "answer": 0,
+      "explanation": "Comparing the shell to a tiny hat helps you see it perched on top of the new shoot."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why did Oscar write \"Disaster!\" on 21 October?",
+      "choices": [
+        "His sunflower grew taller than him.",
+        "A snail had eaten one of his seedlings.",
+        "It rained for the whole day.",
+        "He lost his sign."
+      ],
+      "answer": 1,
+      "explanation": "That entry says \"A snail ate one of my seedlings in the night.\""
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.character",
+      "passageId": "p1",
+      "prompt": "Oscar \"didn't believe\" Mr Hassan, so he checked before and after school. What does this show about Oscar?",
+      "choices": [
+        "He doesn't like his teacher.",
+        "He forgot to water his plants.",
+        "He was too busy to look.",
+        "He likes to find things out for himself."
+      ],
+      "answer": 3,
+      "explanation": "Instead of just believing it, Oscar tested the idea by watching his own plants, like a scientist."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "How tall was the tallest sunflower on 7 December?",
+      "choices": [
+        "140 cm",
+        "128 cm",
+        "45 cm",
+        "2 cm"
+      ],
+      "answer": 0,
+      "explanation": "Oscar writes, \"I am 128 cm, and it is 140 cm.\""
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from the diary in order.",
+      "items": [
+        "Oscar made a sign for his sunflowers.",
+        "A snail ate one seedling.",
+        "Oscar checked which way his plants faced.",
+        "A bud appeared at the top of the tallest plant.",
+        "Three bees crawled over the first flower."
+      ],
+      "explanation": "The diary is written in date order, from planting in October to the first flower in December."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "What changed about the sunflower once its flower had opened?",
+      "choices": [
+        "It started to follow the moon.",
+        "It shrank back to 45 cm.",
+        "It stopped turning and faced the morning sun all day.",
+        "Its petals turned brown."
+      ],
+      "answer": 2,
+      "explanation": "Oscar writes, \"Now that it has opened, my sunflower has stopped turning. It just faces the morning sun all day.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Why does each part of the text begin with a date?",
+      "choices": [
+        "The dates are when the seeds were bought.",
+        "The dates show when it rained.",
+        "The dates are the days Oscar went to school.",
+        "Each part is a diary entry, so the dates show when each one was written."
+      ],
+      "answer": 3,
+      "explanation": "A diary is written over time. The dates show how the sunflowers grew from October to December."
+    }
+  ]
+}

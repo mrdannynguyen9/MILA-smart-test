@@ -1,0 +1,149 @@
+{
+  "id": "rd159",
+  "programId": "daily-learning",
+  "order": 1159,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Put Down the Phone, Pick Up a Map",
+  "blurb": "A writer argues that every child should learn to find the way with a paper map.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Put Down the Phone, Pick Up a Map",
+      "kind": "Persuasive text",
+      "body": "These days, most people find their way with a phone. A friendly voice says, \"In 200 metres, turn left,\" and off they go. It is quick and easy. But I believe every child should also learn to read a paper map, and here is why.\n\nFirst, phones are not always there when you need them. Batteries go flat. In the bush, in the mountains and on long country roads, there is often no signal at all. A paper map never runs out of battery, and it works just as well in a gully as it does in the city. If you know how to read one, you will never be completely lost.\n\nSecond, a map shows you the whole picture. A phone usually shows you a small part of the world and tells you what to do next. A map lets you see where you are, where you are going and everything in between: rivers, hills, towns, beaches, campgrounds and lookouts. You might spot a waterfall just off the road that you would never have known about.\n\nThird, reading maps helps you build a sense of direction. When you follow a map, you start to notice where north is, which way the sun rises and how one street joins another. People who use maps learn to understand the places around them, instead of just following instructions.\n\nFourth, maps make an adventure more exciting. Spreading a map across the kitchen table and planning a trip is half the fun. You can trace the route with your finger, count the bridges you will cross and choose a picnic spot by a lake. When you arrive, you feel like a real explorer.\n\nSome people say paper maps are old-fashioned. It is true that people have been making maps for thousands of years. But a skill does not stop being useful just because it is old. People have been swimming for thousands of years too, and we still teach every child to swim.\n\nLearning to read a map is not hard. You need to know the compass points, understand the key that explains the symbols, and practise a little. Start with a map of your own suburb, a park or a zoo.\n\nSo next time your family goes on a trip, ask for a paper map. Be the navigator. Your phone can stay in your pocket, just in case."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "What does the writer want every child to learn?",
+      "choices": [
+        "how to use a phone to find the way",
+        "how to swim",
+        "how to read a paper map",
+        "how to draw a map of their house"
+      ],
+      "answer": 2,
+      "explanation": "The first paragraph says, \"I believe every child should also learn to read a paper map\"."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why might a phone not help you find your way? Choose **two**.",
+      "choices": [
+        "The battery can go flat.",
+        "Phones only work in the bush.",
+        "There may be no signal in the bush or mountains.",
+        "Phones cannot show rivers.",
+        "Phones are too heavy to carry."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The writer says \"Batteries go flat\" and in the bush and mountains \"there is often no signal at all\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the writer mention spotting \"a waterfall just off the road\"?",
+      "choices": [
+        "to show that a map can help you find interesting places nearby",
+        "to warn readers that waterfalls are dangerous",
+        "to explain how waterfalls are made",
+        "to show that phones work near water"
+      ],
+      "answer": 0,
+      "explanation": "A map shows \"everything in between\", so you might notice a waterfall that a phone would not tell you about."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "A **sense of direction** means",
+      "choices": [
+        "being able to see very far.",
+        "always choosing the shortest road.",
+        "being good at giving instructions to others.",
+        "knowing which way to go and where things are."
+      ],
+      "answer": 3,
+      "explanation": "The writer explains that map readers \"notice where north is\" and how streets join, so they understand where they are."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "In the paragraph about maps being \"old-fashioned\", how does the writer answer this argument?",
+      "choices": [
+        "by agreeing that maps should be thrown away",
+        "by comparing map reading to swimming, an old skill we still teach",
+        "by explaining how phones were invented",
+        "by listing the oldest maps in the world"
+      ],
+      "answer": 1,
+      "explanation": "The writer says \"People have been swimming for thousands of years too, and we still teach every child to swim.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the writer say you need to know to read a map?",
+      "choices": [
+        "the names of every town in Australia",
+        "how to fold the map perfectly",
+        "the compass points and the key that explains the symbols",
+        "how to charge a phone"
+      ],
+      "answer": 2,
+      "explanation": "The writer says, \"You need to know the compass points, understand the key that explains the symbols, and practise a little.\""
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Tap the word that names **the person who reads the map and shows the way**.",
+      "sentence": "Be the navigator.",
+      "answer": [
+        2
+      ],
+      "explanation": "A navigator works out the route and tells the driver or group which way to go."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "The writer ends by saying your phone can stay in your pocket \"just in case\". What does this show?",
+      "choices": [
+        "The writer wants people to throw their phones away.",
+        "The writer has lost their phone.",
+        "The writer thinks phones are better than maps.",
+        "The writer thinks phones can still be useful, but maps should come first."
+      ],
+      "answer": 3,
+      "explanation": "The writer does not say phones are bad. They suggest using a map and keeping the phone as a back-up."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": "rd157",
+  "programId": "daily-learning",
+  "order": 1157,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Comets: Icy Travellers",
+  "blurb": "Find out why comets grow tails, and why the tail is sometimes in front.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Comets: Icy Travellers",
+      "kind": "Information",
+      "body": "Every so often, a strange visitor appears in the night sky. It looks like a fuzzy star with a long, glowing tail. Night after night it hangs there, moving only a little, and then, after a few weeks or months, it fades away. This visitor is a comet.\n\n**Dirty snowballs**\n\nA comet is a lump of ice, dust and rock. Scientists sometimes call comets \"dirty snowballs\". The solid middle part of a comet is usually only a few kilometres across, smaller than many cities.\n\nComets travel around the Sun, just as Earth does. But instead of moving in a path that is nearly a circle, most comets follow a long, stretched path shaped like an egg. They spend most of their time very far away, out in the freezing dark beyond the planets. Only now and then do they swing in close to the Sun.\n\n**Growing a tail**\n\nOut in the cold, a comet has no tail at all. As it travels closer to the Sun, it begins to warm up. Some of its ice turns into gas, and dust is set free. This makes a fuzzy, glowing cloud around the comet, and a tail streaming out behind it.\n\nA comet's tail can stretch for millions of kilometres. Strangely, the tail does not always trail behind the comet. Light and particles from the Sun push it, so the tail always points away from the Sun. When a comet is heading back out into space, its tail is actually in front of it.\n\n**Famous comets**\n\nThe most famous comet is Halley's Comet. It comes back close enough to be seen from Earth about every 76 years. It was last seen in 1986, and it is due to return in 2061. Many people only get one chance in their life to see it.\n\nLong ago, people did not know what comets were. Some thought they were warnings that something bad was going to happen. Today, we know they are simply icy travellers following their paths around the Sun.\n\n**Visiting a comet**\n\nIn 2014, a spacecraft called Rosetta caught up with a comet after a journey of ten years. It dropped a small lander called Philae onto the comet's surface. It was the first time a spacecraft had ever made a landing on a comet.\n\n**Not shooting stars**\n\nComets are not shooting stars. But when Earth passes through the dusty trail a comet has left behind, tiny bits of dust burn up in our sky. Then we see a meteor shower: lots of shooting stars on the same night."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What is a comet made of?",
+      "choices": [
+        "ice, dust and rock",
+        "fire and gas",
+        "metal and glass",
+        "snow and water only"
+      ],
+      "answer": 0,
+      "explanation": "The text says, \"A comet is a lump of ice, dust and rock.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "Why do scientists call comets \"dirty snowballs\"?",
+      "choices": [
+        "They fall to Earth as snow.",
+        "They look grey and muddy in the sky.",
+        "They are made of ice mixed with dust and rock.",
+        "They are only seen in winter."
+      ],
+      "answer": 2,
+      "explanation": "A comet has ice like a snowball, but it also has dust and rock in it, like dirt."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What shape is the path that most comets follow around the Sun?",
+      "choices": [
+        "a perfect circle",
+        "a straight line",
+        "a zigzag",
+        "a long, stretched shape like an egg"
+      ],
+      "answer": 3,
+      "explanation": "The text says most comets \"follow a long, stretched path shaped like an egg\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does a comet have no tail when it is far from the Sun?",
+      "choices": [
+        "Its tail falls off in deep space.",
+        "It is too cold for its ice to turn into gas.",
+        "The planets block its tail.",
+        "It only grows a tail on its birthday."
+      ],
+      "answer": 1,
+      "explanation": "The tail forms when the comet warms up near the Sun and \"Some of its ice turns into gas\". Far away, it stays frozen."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "When a comet is heading back out into space, why is its tail in front of it?",
+      "choices": [
+        "The tail always points away from the Sun.",
+        "The comet is travelling backwards.",
+        "The tail is heavier than the comet.",
+        "The wind on Earth blows it forward."
+      ],
+      "answer": 0,
+      "explanation": "The text explains that light and particles from the Sun push the tail, so \"the tail always points away from the Sun\"."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these parts of a comet's trip in order.",
+      "items": [
+        "The comet travels in the freezing dark beyond the planets.",
+        "It travels closer to the Sun and warms up.",
+        "Some of its ice turns to gas and a tail forms.",
+        "It heads back out into space with its tail in front."
+      ],
+      "explanation": "The comet starts far out in the cold, warms up as it comes near the Sun, grows a tail, then heads away again with its tail in front."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "When is Halley's Comet due to return?",
+      "choices": [
+        "1986",
+        "2014",
+        "2061",
+        "2076"
+      ],
+      "answer": 2,
+      "explanation": "The text says Halley's Comet \"was last seen in 1986, and it is due to return in 2061\"."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "What is the section **Not shooting stars** mostly about?",
+      "choices": [
+        "how to take photos of comets",
+        "the spacecraft that landed on a comet",
+        "why comets have tails",
+        "how comets are linked to meteor showers"
+      ],
+      "answer": 3,
+      "explanation": "This section explains that dust left behind by comets burns up in our sky and makes a meteor shower."
+    }
+  ]
+}

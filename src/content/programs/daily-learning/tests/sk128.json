@@ -1,0 +1,335 @@
+{
+  "id": "sk128",
+  "programId": "daily-learning",
+  "order": 128,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04"
+  ],
+  "title": "Column Subtracting with 4-Digit Numbers",
+  "blurb": "Today you will subtract 4-digit numbers in columns, trading when you need to.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Trade when the top digit is too small",
+      "body": "**5243 − 1728**\n\n**Ones:** 3 − 8? Can’t. Trade 1 ten: **13 − 8 = 5**.\n\n**Tens:** 3 − 2 = **1**.\n\n**Hundreds:** 2 − 7? Trade 1 thousand: **12 − 7 = 5**.\n\n**Thousands:** 4 − 1 = **3**.\n\nAnswer: **3515**.",
+      "image": "<svg viewBox='0 0 268 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='221' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>O</text><text x='175' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>T</text><text x='129' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>H</text><text x='83' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Th</text><text x='221' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='208' y1='102' x2='234' y2='74' stroke='#E8504A' stroke-width='3'/><text x='221' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>13</text><text x='175' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><line x1='162' y1='102' x2='188' y2='74' stroke='#E8504A' stroke-width='3'/><text x='175' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>3</text><text x='129' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='116' y1='102' x2='142' y2='74' stroke='#E8504A' stroke-width='3'/><text x='129' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>12</text><text x='83' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='70' y1='102' x2='96' y2='74' stroke='#E8504A' stroke-width='3'/><text x='83' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>4</text><text x='221' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='175' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='129' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='83' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='39' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='19' y1='166' x2='250' y2='166' stroke='#1F2A44' stroke-width='3'/><text x='221' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>5</text><text x='175' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>1</text><text x='129' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>5</text><text x='83' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>3</text></svg>"
+    },
+    {
+      "title": "Trading across zeros",
+      "body": "**4003 − 1568**\n\nThe ones need a ten, but there are **no tens or hundreds**.\n\nGo to the thousands: 4000 = 3 thousands, 9 hundreds, 9 tens and 10 ones. So 4003 becomes **3 | 9 | 9 | 13**.\n\nNow subtract: 13 − 8 = 5, 9 − 6 = 3, 9 − 5 = 4, 3 − 1 = 2. Answer: **2435**.",
+      "image": "<svg viewBox='0 0 268 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='221' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>O</text><text x='175' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>T</text><text x='129' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>H</text><text x='83' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Th</text><text x='221' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><line x1='208' y1='102' x2='234' y2='74' stroke='#E8504A' stroke-width='3'/><text x='221' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>13</text><text x='175' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><line x1='162' y1='102' x2='188' y2='74' stroke='#E8504A' stroke-width='3'/><text x='175' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>9</text><text x='129' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>0</text><line x1='116' y1='102' x2='142' y2='74' stroke='#E8504A' stroke-width='3'/><text x='129' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>9</text><text x='83' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><line x1='70' y1='102' x2='96' y2='74' stroke='#E8504A' stroke-width='3'/><text x='83' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>3</text><text x='221' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='175' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='129' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='83' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='39' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='19' y1='166' x2='250' y2='166' stroke='#1F2A44' stroke-width='3'/><text x='221' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>5</text><text x='175' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>3</text><text x='129' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>4</text><text x='83' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>2</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.written-sub",
+        "prompt": "Subtract in columns: **6372 − 2145** = ?",
+        "inputMode": "numeric",
+        "answer": [
+          "4227"
+        ],
+        "explanation": "2 − 5? Trade: 12 − 5 = 7. 6 − 4 = 2. 3 − 1 = 2. 6 − 2 = 4. **4227**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **8657 − 3425** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "5232"
+      ],
+      "image": "<svg viewBox='0 0 268 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='221' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>O</text><text x='175' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>T</text><text x='129' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>H</text><text x='83' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Th</text><text x='221' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='175' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='129' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='83' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='221' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='175' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='129' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='83' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='39' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='19' y1='166' x2='250' y2='166' stroke='#1F2A44' stroke-width='3'/><rect x='203' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='221' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='157' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='175' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='111' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='129' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><rect x='65' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='83' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text></svg>",
+      "explanation": "No trading: 7 − 5 = 2, 5 − 2 = 3, 6 − 4 = 2, 8 − 3 = 5. **5232**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **5482 − 2357** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "3125"
+      ],
+      "explanation": "2 − 7? Trade: 12 − 7 = 5. 7 − 5 = 2. 4 − 3 = 1. 5 − 2 = 3. **3125**."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "In **7340 − 1225**, the ones are 0 − 5. What do you do?",
+      "choices": [
+        "Trade 1 ten, so it is 10 − 5",
+        "Write 5, because 5 − 0 = 5",
+        "Write 0",
+        "Trade 1 thousand"
+      ],
+      "answer": 0,
+      "explanation": "You can’t take 5 from 0, so trade 1 ten: the tens become 3 and the ones 10. 10 − 5 = **5**."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **6934 − 4718** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "2216"
+      ],
+      "explanation": "4 − 8? Trade: 14 − 8 = 6. 2 − 1 = 1. 9 − 7 = 2. 6 − 4 = 2. **2216**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A trade has been made. What is the answer in the **ones**?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 268 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='221' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>O</text><text x='175' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>T</text><text x='129' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>H</text><text x='83' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Th</text><text x='221' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><line x1='208' y1='102' x2='234' y2='74' stroke='#E8504A' stroke-width='3'/><text x='221' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>15</text><text x='175' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><line x1='162' y1='102' x2='188' y2='74' stroke='#E8504A' stroke-width='3'/><text x='175' y='64' font-size='22' text-anchor='middle' fill='#E8504A' font-weight='bold'>1</text><text x='129' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='83' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='221' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>9</text><text x='175' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='129' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='83' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='39' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='19' y1='166' x2='250' y2='166' stroke='#1F2A44' stroke-width='3'/><rect x='203' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='221' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text></svg>",
+      "explanation": "The ones are now 15. 15 − 9 = **6**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **4568 − 1293** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "3275"
+      ],
+      "explanation": "8 − 3 = 5. 6 − 9? Trade: 16 − 9 = 7. 4 − 2 = 2. 4 − 1 = 3. **3275**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Which subtraction needs **no trading**?",
+      "choices": [
+        "7856 − 4392",
+        "7396 − 4852",
+        "7891 − 4356",
+        "7896 − 4352"
+      ],
+      "answer": 3,
+      "explanation": "In 7896 − 4352 each top digit is bigger: 7 − 4, 8 − 3, 9 − 5, 6 − 2. The others need a trade."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **9045 − 3021** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "6024"
+      ],
+      "explanation": "5 − 1 = 4, 4 − 2 = 2, 0 − 0 = 0, 9 − 3 = 6. **6024**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **6213 − 2867** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "3346"
+      ],
+      "explanation": "Three trades: 13 − 7 = 6, 10 − 6 = 4, 11 − 8 = 3, 5 − 2 = 3. **3346**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **5000 − 2364** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "2636"
+      ],
+      "explanation": "5000 becomes 4 | 9 | 9 | 10. 10 − 4 = 6, 9 − 6 = 3, 9 − 3 = 6, 4 − 2 = 2. **2636**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **7208 − 3549** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "3659"
+      ],
+      "explanation": "8 − 9? Trade across the 0: 18 − 9 = 9. 9 − 4 = 5. 11 − 5 = 6. 6 − 3 = 3. **3659**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "After trading, what does **6005** become?",
+      "choices": [
+        "6 | 9 | 9 | 15",
+        "5 | 9 | 9 | 15",
+        "5 | 10 | 10 | 15",
+        "5 | 0 | 0 | 15"
+      ],
+      "answer": 1,
+      "explanation": "Take 1 thousand and break it down: 5 thousands, 9 hundreds, 9 tens, and 10 + 5 = **15** ones."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A farmer had **3150** kg of apples. She sold **1475** kg. How many kilograms are left?",
+      "inputMode": "numeric",
+      "suffix": "kg",
+      "answer": [
+        "1675"
+      ],
+      "explanation": "0 − 5? Trade: 10 − 5 = 5. 4 − 7? Trade: 14 − 7 = 7. 10 − 4 = 6. 2 − 1 = 1. **1675 kg**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A plane can fly **8000 m** high. It is at **5735 m**. How much higher can it go?",
+      "inputMode": "numeric",
+      "suffix": "m",
+      "answer": [
+        "2265"
+      ],
+      "explanation": "8000 becomes 7 | 9 | 9 | 10. 10 − 5 = 5, 9 − 3 = 6, 9 − 7 = 2, 7 − 5 = 2. **2265 m**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.written-sub",
+      "prompt": "Choose **all** the subtractions with an answer **less than 2100**.",
+      "choices": [
+        "5432 − 1234",
+        "3000 − 1001",
+        "8765 − 4321",
+        "6100 − 4099",
+        "4404 − 2202"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "3000 − 1001 = 1999 and 6100 − 4099 = 2001. The others: 4198, 4444 and 2202."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "What is the missing digit in the answer?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 268 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='221' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>O</text><text x='175' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>T</text><text x='129' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>H</text><text x='83' y='36' font-size='18' text-anchor='middle' fill='#8A94A6' font-weight='bold'>Th</text><text x='221' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>6</text><text x='175' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>1</text><text x='129' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>3</text><text x='83' y='100' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>7</text><text x='221' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>4</text><text x='175' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>8</text><text x='129' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>5</text><text x='83' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>2</text><text x='39' y='150' font-size='34' text-anchor='middle' fill='#1F2A44' font-weight='bold'>−</text><line x1='19' y1='166' x2='250' y2='166' stroke='#1F2A44' stroke-width='3'/><text x='221' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>2</text><text x='175' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>3</text><rect x='111' y='178' width='36' height='42' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='129' y='210' font-size='28' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><text x='83' y='210' font-size='34' text-anchor='middle' fill='#5B8DEF' font-weight='bold'>4</text></svg>",
+      "explanation": "6 − 4 = 2. 1 − 8? Trade: 11 − 8 = 3. Hundreds: 2 − 5? Trade: 12 − 5 = **7**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Subtract in columns: **8406 − 2753** = ?",
+      "inputMode": "numeric",
+      "answer": [
+        "5653"
+      ],
+      "explanation": "6 − 3 = 3. 0 − 5? Trade: 10 − 5 = 5. 3 − 7? Trade: 13 − 7 = 6. 7 − 2 = 5. **5653**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Josh worked out **5304 − 1826** and got **4522**. What went wrong?",
+      "choices": [
+        "He took the smaller digit from the bigger one instead of trading",
+        "He forgot to line up the ones",
+        "He added instead",
+        "Nothing, 4522 is right"
+      ],
+      "answer": 0,
+      "explanation": "In the ones he did 6 − 4 instead of 14 − 6. The right answer is **3478**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "Check by adding: **4615 − 2738 = 1877**. What is **1877 + 2738**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4615"
+      ],
+      "explanation": "1877 + 2738 = **4615**, the number we started with, so the subtraction is right."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "What digit goes in the box? **6☐52 − 3684 = 2468**",
+      "inputMode": "numeric",
+      "answer": [
+        "1"
+      ],
+      "explanation": "Check with adding: 2468 + 3684 = **6152**, so the box is **1**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A school needs **$9000** for new computers. It has raised **$6485**. How much more does it need?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2515"
+      ],
+      "explanation": "9000 becomes 8 | 9 | 9 | 10. 10 − 5 = 5, 9 − 8 = 1, 9 − 4 = 5, 8 − 6 = 2. **$2515**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.written-sub",
+      "prompt": "Which subtraction has the **biggest** answer?",
+      "choices": [
+        "8210 − 3990",
+        "7432 − 2999",
+        "9001 − 4565",
+        "9100 − 4705"
+      ],
+      "answer": 2,
+      "explanation": "9001 − 4565 = 4436. The others are 4220, 4433 and 4395."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.written-sub",
+      "prompt": "A book series has **1250** pages altogether. Sam has read **786** pages. How many pages are left?",
+      "inputMode": "numeric",
+      "suffix": "pages",
+      "answer": [
+        "464"
+      ],
+      "explanation": "Line up the ones. 0 − 6? Trade: 10 − 6 = 4. 4 − 8? Trade: 14 − 8 = 6. 1 − 7? Trade: 11 − 7 = 4. 0 − 0 = 0. **464** pages."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.written-sub",
+      "prompt": "Put these in order from the **smallest** answer to the **largest**.",
+      "items": [
+        "4000 − 2999",
+        "6350 − 5125",
+        "3402 − 2075",
+        "7010 − 5555"
+      ],
+      "explanation": "4000 − 2999 = 1001, 6350 − 5125 = 1225, 3402 − 2075 = 1327, 7010 − 5555 = 1455."
+    }
+  ]
+}

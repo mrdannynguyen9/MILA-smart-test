@@ -1,0 +1,46 @@
+{
+  "id": "pd121",
+  "programId": "daily-learning",
+  "order": 2121,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N02",
+    "VC2M3N08"
+  ],
+  "title": "Hundreds in Disguise",
+  "blurb": "Swap thousands for hundreds and hundreds for tens.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A lolly factory makes **4700** lollies and packs **all** of them in bags of **100**. So far it has filled **18 bags**. How many **more** bags will it fill?",
+      "inputMode": "numeric",
+      "suffix": "bags",
+      "answer": [
+        "29"
+      ],
+      "hint": "How many hundreds are in 4700?",
+      "explanation": "1. 4700 is **47 hundreds**, so the lollies fill **47 bags** of 100.\n2. 18 bags are already filled.\n3. 47 − 18 = **29** more bags."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Which of these is **NOT** the same as **4 thousands and 6 tens**?",
+      "choices": [
+        "40 hundreds and 60 ones",
+        "406 tens",
+        "46 hundreds",
+        "3 thousands and 106 tens"
+      ],
+      "answer": 2,
+      "hint": "First write 4 thousands and 6 tens as a number. Then work out each choice.",
+      "explanation": "1. 4 thousands and 6 tens is **4060**.\n2. 40 hundreds and 60 ones = 4000 + 60 = 4060. 406 tens = 4060. 3 thousands and 106 tens = 3000 + 1060 = 4060.\n3. 46 hundreds = **4600**, so **46 hundreds** is NOT the same."
+    }
+  ]
+}

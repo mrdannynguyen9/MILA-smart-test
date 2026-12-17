@@ -1,0 +1,341 @@
+{
+  "id": "sk132",
+  "programId": "daily-learning",
+  "order": 132,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A03"
+  ],
+  "title": "Double and Halve to Multiply",
+  "blurb": "Today you'll use doubling and halving to multiply bigger numbers in your head.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Times 4 is double, double",
+      "body": "Four groups is two groups, doubled. So to times by **4**, double the number, then double again.\n\n**4 × 16**: double 16 is **32**. Double 32 is **64**.\n\nSo 4 × 16 = 64.",
+      "image": "<svg viewBox='0 0 444 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='54' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>16</text><line x1='96' y1='57' x2='172' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='180,57 170,62.5 170,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='138' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='184' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='222' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>32</text><line x1='264' y1='57' x2='340' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='348,57 338,62.5 338,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='306' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='352' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='390' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>64</text></svg>"
+    },
+    {
+      "title": "Times 5 is half of times 10",
+      "body": "Five groups is half of ten groups. So to times by **5**, times by 10, then halve.\n\n**5 × 18**: 10 × 18 = **180**. Half of 180 is **90**.\n\nSo 5 × 18 = 90.",
+      "image": "<svg viewBox='0 0 444 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='54' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text><line x1='96' y1='57' x2='172' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='180,57 170,62.5 170,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='138' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>× 10</text><rect x='184' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='222' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>180</text><line x1='264' y1='57' x2='340' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='348,57 338,62.5 338,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='306' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>halve</text><rect x='352' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='390' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>90</text></svg>",
+      "check": {
+        "type": "input",
+        "skill": "y3.multiply",
+        "prompt": "Double, double: what is **4 × 12**?",
+        "inputMode": "numeric",
+        "answer": [
+          "48"
+        ],
+        "explanation": "Double 12 is 24. Double 24 is **48**.",
+        "id": "c1"
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "What is **double 14**?",
+      "inputMode": "numeric",
+      "answer": [
+        "28"
+      ],
+      "explanation": "14 + 14 = **28**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "What is **half of 50**?",
+      "choices": [
+        "20",
+        "100",
+        "52",
+        "25"
+      ],
+      "answer": 3,
+      "explanation": "50 shared into 2 equal parts is **25** each."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**4 × 11**: double 11 is 22. What is double 22?",
+      "inputMode": "numeric",
+      "answer": [
+        "44"
+      ],
+      "explanation": "22 + 22 = **44**. So 4 × 11 = 44."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which steps work out **4 × 9**?",
+      "choices": [
+        "Double 9, then double again",
+        "Double 9, then add 4",
+        "Halve 9, then double",
+        "Add 9 and 4"
+      ],
+      "answer": 0,
+      "explanation": "Times 4 is double, double: 9 → 18 → **36**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Follow the steps. What number comes out at the end?",
+      "inputMode": "numeric",
+      "answer": [
+        "60"
+      ],
+      "image": "<svg viewBox='0 0 444 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='54' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text><line x1='96' y1='57' x2='172' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='180,57 170,62.5 170,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='138' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='184' y='30' width='76' height='54' rx='8' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='222' y='66' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text><line x1='264' y1='57' x2='340' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='348,57 338,62.5 338,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='306' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='352' y='30' width='76' height='54' rx='8' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='390' y='66' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "explanation": "Double 15 is 30. Double 30 is **60**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**10 × 8 = 80**. Half of that is **5 × 8**. What is 5 × 8?",
+      "inputMode": "numeric",
+      "answer": [
+        "40"
+      ],
+      "explanation": "Half of 80 is **40**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "What is **double 35**?",
+      "inputMode": "numeric",
+      "answer": [
+        "70"
+      ],
+      "explanation": "Double 30 is 60 and double 5 is 10. 60 + 10 = **70**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Halving is the opposite of …",
+      "choices": [
+        "adding",
+        "doubling",
+        "counting on",
+        "rounding"
+      ],
+      "answer": 1,
+      "explanation": "Double 6 is 12, and half of 12 is 6 again. Halving undoes **doubling**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Use double, double to find **4 × 13**.",
+      "inputMode": "numeric",
+      "answer": [
+        "52"
+      ],
+      "explanation": "Double 13 is 26. Double 26 is **52**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Use times 10, then halve, to find **5 × 16**.",
+      "inputMode": "numeric",
+      "answer": [
+        "80"
+      ],
+      "explanation": "10 × 16 = 160. Half of 160 is **80**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "**4 × 25** = ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "100"
+      ],
+      "explanation": "Double 25 is 50. Double 50 is **100**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Kai is working out **4 × 17** by doubling. Double 17 is 34. What should he do next?",
+      "choices": [
+        "Add 4 to get 38",
+        "Halve 34 to get 17",
+        "Double 34 to get 68",
+        "Stop: the answer is 34"
+      ],
+      "answer": 2,
+      "explanation": "Times 4 needs **two** doubles. Double 34 is **68**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A packet has **12** coloured pencils. How many pencils are in **4** packets?",
+      "inputMode": "numeric",
+      "answer": [
+        "48"
+      ],
+      "explanation": "Double 12 is 24. Double 24 is **48**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Pool tickets cost **$14** each. How much do **5** tickets cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "70",
+        "70.00"
+      ],
+      "explanation": "10 × 14 = 140. Half of 140 is **$70**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.multiply",
+      "prompt": "Choose **all** the ways that work out **4 × 15**.",
+      "choices": [
+        "Double 15, then double again",
+        "15 + 15 + 15 + 15",
+        "10 × 15, then halve",
+        "Double 30",
+        "15 + 4"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "4 × 15 = 60. Double 15 is 30 and double 30 is 60. \"10 × 15, then halve\" gives 75, which is 5 × 15."
+    },
+    {
+      "id": "q16",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "What is **half of 86**?",
+      "choices": [
+        "48",
+        "43",
+        "172",
+        "34"
+      ],
+      "answer": 1,
+      "explanation": "Half of 80 is 40 and half of 6 is 3. 40 + 3 = **43**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Use double, double to find **4 × 37**: 37 → 74 → ☐",
+      "inputMode": "numeric",
+      "answer": [
+        "148"
+      ],
+      "image": "<svg viewBox='0 0 444 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='16' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='54' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>37</text><line x1='96' y1='57' x2='172' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='180,57 170,62.5 170,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='134' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='184' y='30' width='76' height='54' rx='8' fill='#DCEBFA' stroke='#1F2A44' stroke-width='2'/><text x='222' y='66' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>74</text><line x1='264' y1='57' x2='340' y2='57' stroke='#1F2A44' stroke-width='2.2'/><polygon points='348,57 338,62.5 338,51.5' fill='#1F2A44' stroke='#1F2A44' stroke-width='1' stroke-linejoin='round'/><text x='302' y='44' font-size='15' text-anchor='middle' fill='#9B7EDE' font-weight='bold'>double</text><rect x='352' y='30' width='76' height='54' rx='8' fill='#FFF4CC' stroke='#1F2A44' stroke-width='2'/><text x='390' y='66' font-size='24' text-anchor='middle' fill='#D64545' font-weight='bold'>?</text></svg>",
+      "explanation": "Double 70 is 140 and double 4 is 8, so double 74 is **148**. So 4 × 37 = 148."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which is the same as **5 × 22**?",
+      "choices": [
+        "Double 220",
+        "22 + 22",
+        "22 + 5",
+        "Half of 220"
+      ],
+      "answer": 3,
+      "explanation": "10 × 22 = 220, and 5 × 22 is half of that: **110**."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A minibus holds **16** children. How many children fit in **4** minibuses?",
+      "inputMode": "numeric",
+      "answer": [
+        "64"
+      ],
+      "explanation": "Double 16 is 32. Double 32 is **64**."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Leah says **4 × 18 = 36**, because double 18 is 36. What did she forget?",
+      "choices": [
+        "To double again, so the answer is 72",
+        "To halve, so the answer is 18",
+        "To add 4, so the answer is 40",
+        "Nothing, she is right"
+      ],
+      "answer": 0,
+      "explanation": "Double 18 is only 2 × 18. For 4 × 18 you double again: 36 + 36 = **72**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "Halve one number and double the other: **4 × 35** is the same as **2 × 70**. What is the answer?",
+      "inputMode": "numeric",
+      "answer": [
+        "140"
+      ],
+      "explanation": "2 × 70 is double 70 = **140**."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "A tray holds **24** eggs. How many eggs are on **4** trays?",
+      "inputMode": "numeric",
+      "answer": [
+        "96"
+      ],
+      "explanation": "Double 24 is 48. Double 48 is **96**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.multiply",
+      "prompt": "Which has the **largest** answer?",
+      "choices": [
+        "4 × 19",
+        "2 × 37",
+        "5 × 16",
+        "10 × 7"
+      ],
+      "answer": 2,
+      "explanation": "5 × 16 = 80, 4 × 19 = 76, 2 × 37 = 74 and 10 × 7 = 70. So **5 × 16** is largest."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.multiply",
+      "prompt": "One batch of pancakes needs **340 mL** of milk. How much milk do **4** batches need?",
+      "inputMode": "numeric",
+      "suffix": "mL",
+      "answer": [
+        "1360"
+      ],
+      "explanation": "Double 340 is 680. Double 680 is **1360 mL**."
+    }
+  ]
+}

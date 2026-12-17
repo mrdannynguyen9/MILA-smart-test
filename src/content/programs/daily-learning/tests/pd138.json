@@ -1,0 +1,42 @@
+{
+  "id": "pd138",
+  "programId": "daily-learning",
+  "order": 2138,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N09",
+    "VC2M3N08"
+  ],
+  "title": "Follow the Steps",
+  "blurb": "Follow the rule and spot the pattern.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Start with **2**. Each step: **double** the number, then **take away 1**.\n\n2, 3, 5, 9, …\n\nWhat is the first number in the pattern that is **bigger than 100**?",
+      "inputMode": "numeric",
+      "answer": [
+        "129"
+      ],
+      "hint": "Keep going: double 9, then take away 1.",
+      "explanation": "1. 9 → 18 − 1 = **17**. 17 → 34 − 1 = **33**.\n2. 33 → 66 − 1 = **65**. 65 → 130 − 1 = **129**.\n3. 65 is not bigger than 100, so the first one is **129**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ten children stand in a circle, numbered **1 to 10** in order. Child 1 has the ball. Each throw goes **3 places** around the circle: 1 → 4 → 7 → 10 → 3 → … Which child has the ball after **12 throws**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "hint": "Write the first few throws in a list. When does the ball get back to child 1?",
+      "explanation": "1. The ball goes 1, 4, 7, 10, 3, 6, 9, 2, 5, 8, then **1** again after **10 throws**.\n2. After 10 throws child 1 has it. Two more throws: 1 → 4 → **7**.\n3. After 12 throws, child **7** has the ball."
+    }
+  ]
+}

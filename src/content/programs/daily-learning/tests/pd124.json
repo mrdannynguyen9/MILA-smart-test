@@ -1,0 +1,45 @@
+{
+  "id": "pd124",
+  "programId": "daily-learning",
+  "order": 2124,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N04",
+    "VC2M3A01",
+    "VC2M3N08"
+  ],
+  "title": "Split It Up",
+  "blurb": "Split numbers into parts to add and subtract in your head.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "The town library has **3456** books. It buys **1230** new books. Then it gives away **1104** old books. How many books does the library have now?",
+      "inputMode": "numeric",
+      "suffix": "books",
+      "answer": [
+        "3582"
+      ],
+      "hint": "Split the numbers into thousands, hundreds, tens and ones and work part by part.",
+      "explanation": "1. Add 1230: 3456 + 1000 + 200 + 30 = **4686**.\n2. Take away 1104: 4686 − 1000 − 100 − 4 = **3582**.\n3. The library has **3582** books."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Nadia wears a step counter. On **Tuesday** she walks **2400 more** steps than on Monday. On **Wednesday** she walks **350 fewer** steps than on Tuesday. On Wednesday she walks **6080** steps. How many steps did she walk on **Monday**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4030"
+      ],
+      "hint": "Work backwards: start with Wednesday and find Tuesday first.",
+      "explanation": "1. Tuesday had 350 **more** than Wednesday: 6080 + 300 + 50 = **6430** steps.\n2. Monday had 2400 **fewer** than Tuesday: 6430 − 2000 − 400 = **4030** steps.\n3. Check: 4030 + 2400 = 6430, and 6430 − 350 = 6080 ✓.",
+      "suffix": "steps"
+    }
+  ]
+}

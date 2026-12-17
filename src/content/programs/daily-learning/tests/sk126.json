@@ -1,0 +1,336 @@
+{
+  "id": "sk126",
+  "programId": "daily-learning",
+  "order": 126,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N04"
+  ],
+  "title": "Adjusting: Adding and Subtracting 9, 19 and 99",
+  "blurb": "Today you will add and take away 9, 19 and 99 by using 10, 20 and 100, then fixing up.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Adding 99: add 100, take 1",
+      "body": "**457 + 99**\n\n99 is just 1 less than 100.\n\nAdd **100**: 457 + 100 = **557**.\n\nYou added 1 too many, so take **1** away: 557 − 1 = **556**.\n\nThe same trick works for 9 (add 10, take 1) and 19 (add 20, take 1).",
+      "image": "<svg viewBox='0 0 620 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='130' x2='590' y2='130' stroke='#1F2A44' stroke-width='3'/><line x1='60' y1='120' x2='60' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='540' y1='120' x2='540' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='420' y1='120' x2='420' y2='140' stroke='#1F2A44' stroke-width='3'/><text x='60' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>457</text><text x='540' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>557</text><text x='420' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>556</text><path d='M60 122 Q300.0 -50 540 122' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='540.0,121.0 525.1,117.7 532.1,108.0' fill='#3DB36B'/><text x='300.0' y='26' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+100</text><path d='M540 122 Q480.0 60 420 122' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='420.0,121.0 425.4,106.8 434.0,115.1' fill='#F0A030'/><text x='480.0' y='118' font-size='18' text-anchor='middle' fill='#F0A030' font-weight='bold'>−1</text></svg>"
+    },
+    {
+      "title": "Taking away 19: take 20, give 1 back",
+      "body": "**632 − 19**\n\nTake away **20**: 632 − 20 = **612**.\n\nYou took 1 too many, so **add 1 back**: 612 + 1 = **613**.\n\nAdding: take 1 off at the end. Taking away: put 1 back at the end.",
+      "image": "<svg viewBox='0 0 620 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='130' x2='590' y2='130' stroke='#1F2A44' stroke-width='3'/><line x1='560' y1='120' x2='560' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='80' y1='120' x2='80' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='200' y1='120' x2='200' y2='140' stroke='#1F2A44' stroke-width='3'/><text x='560' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>632</text><text x='80' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>612</text><text x='200' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>613</text><path d='M560 122 Q320.0 -50 80 122' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='80.0,121.0 87.9,108.0 94.9,117.7' fill='#3DB36B'/><text x='320.0' y='26' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>−20</text><path d='M80 122 Q140.0 60 200 122' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='200.0,121.0 186.0,115.1 194.6,106.8' fill='#F0A030'/><text x='140.0' y='118' font-size='18' text-anchor='middle' fill='#F0A030' font-weight='bold'>+1</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "input",
+        "skill": "y3.mental-add-sub",
+        "prompt": "What is **365 + 99**?",
+        "inputMode": "numeric",
+        "answer": [
+          "464"
+        ],
+        "explanation": "365 + 100 = 465. Take 1 away: **464**."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **46 + 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "55"
+      ],
+      "explanation": "46 + 10 = 56, then take 1: **55**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **83 − 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "74"
+      ],
+      "explanation": "83 − 10 = 73, then add 1 back: **74**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **254 + 19**?",
+      "inputMode": "numeric",
+      "answer": [
+        "273"
+      ],
+      "explanation": "254 + 20 = 274, then take 1: **273**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "To add **99** in your head, what can you do?",
+      "choices": [
+        "Add 100, then add 1",
+        "Add 100, then take away 1",
+        "Take away 100, then add 1",
+        "Add 90, then take away 9"
+      ],
+      "answer": 1,
+      "explanation": "99 is 1 less than 100. Add 100, then take the extra 1 away."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Follow the jumps. Where do you land?",
+      "inputMode": "numeric",
+      "answer": [
+        "817"
+      ],
+      "image": "<svg viewBox='0 0 620 185' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><line x1='30' y1='130' x2='590' y2='130' stroke='#1F2A44' stroke-width='3'/><line x1='60' y1='120' x2='60' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='540' y1='120' x2='540' y2='140' stroke='#1F2A44' stroke-width='3'/><line x1='420' y1='120' x2='420' y2='140' stroke='#1F2A44' stroke-width='3'/><text x='60' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>718</text><text x='540' y='168' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>818</text><rect x='394' y='146' width='52' height='30' rx='4' fill='#FFF4D6' stroke='#E8504A' stroke-width='2.5'/><text x='420' y='168' font-size='20' text-anchor='middle' fill='#E8504A' font-weight='bold'>?</text><path d='M60 122 Q300.0 -50 540 122' fill='none' stroke='#3DB36B' stroke-width='3.5'/><polygon points='540.0,121.0 525.1,117.7 532.1,108.0' fill='#3DB36B'/><text x='300.0' y='26' font-size='20' text-anchor='middle' fill='#3DB36B' font-weight='bold'>+100</text><path d='M540 122 Q480.0 60 420 122' fill='none' stroke='#F0A030' stroke-width='3.5'/><polygon points='420.0,121.0 425.4,106.8 434.0,115.1' fill='#F0A030'/><text x='480.0' y='118' font-size='18' text-anchor='middle' fill='#F0A030' font-weight='bold'>−1</text></svg>",
+      "explanation": "718 + 100 = 818. 818 − 1 = **817**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **540 − 99**?",
+      "inputMode": "numeric",
+      "answer": [
+        "441"
+      ],
+      "explanation": "540 − 100 = 440. Add 1 back: **441**."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **375 − 19**?",
+      "inputMode": "numeric",
+      "answer": [
+        "356"
+      ],
+      "explanation": "375 − 20 = 355. Add 1 back: **356**."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which jumps show **620 − 19**?",
+      "choices": [
+        "−20, then −1",
+        "−10, then +9",
+        "−20, then +1",
+        "+20, then −1"
+      ],
+      "answer": 2,
+      "explanation": "Take away 20 (1 too many), then add 1 back. 620 − 20 + 1 = **601**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **2365 + 99**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2464"
+      ],
+      "explanation": "2365 + 100 = 2465. Take 1: **2464**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **4210 − 99**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4111"
+      ],
+      "explanation": "4210 − 100 = 4110. Add 1 back: **4111**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **687 + 29**?",
+      "inputMode": "numeric",
+      "answer": [
+        "716"
+      ],
+      "explanation": "687 + 30 = 717. Take 1: **716**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ava works out **350 + 99** as 350 + 100 + 1 = **451**. What went wrong?",
+      "choices": [
+        "Nothing, 451 is right",
+        "She should add 10: the answer is 460",
+        "She should take 100 away: the answer is 251",
+        "She should take 1 away: the answer is 449"
+      ],
+      "answer": 3,
+      "explanation": "Adding 100 is already 1 too many, so take 1 **away**: 450 − 1 = **449**."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A box had **812** paper clips. **99** were used. How many are left?",
+      "inputMode": "numeric",
+      "suffix": "paper clips",
+      "answer": [
+        "713"
+      ],
+      "explanation": "812 − 100 = 712. Add 1 back: **713** paper clips."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Tama had **$185**. He was given **$19** more. How much does he have now?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "204"
+      ],
+      "explanation": "185 + 20 = 205. Take 1: **$204**."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Choose **all** the ones that give the same answer as **436 + 99**.",
+      "choices": [
+        "336 + 199",
+        "435 + 100",
+        "436 + 100 − 1",
+        "436 + 100 + 1",
+        "437 + 99"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "436 + 99 = 535. 336 + 199, 435 + 100 and 436 + 100 − 1 are also 535. 436 + 100 + 1 = 537 and 437 + 99 = 536."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **3008 − 9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "2999"
+      ],
+      "explanation": "3008 − 10 = 2998. Add 1 back: **2999**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **1450 + 199**?",
+      "inputMode": "numeric",
+      "answer": [
+        "1649"
+      ],
+      "explanation": "199 is 1 less than 200. 1450 + 200 = 1650, then take 1: **1649**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **5000 − 199**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4801"
+      ],
+      "explanation": "5000 − 200 = 4800. Add 1 back: **4801**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "What is **762 − 98**?",
+      "choices": [
+        "664",
+        "660",
+        "666",
+        "674"
+      ],
+      "answer": 0,
+      "explanation": "98 is 2 less than 100. 762 − 100 = 662, then add **2** back: **664**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "A hall has **1206** seats. **99** are broken. How many seats can be used?",
+      "inputMode": "numeric",
+      "suffix": "seats",
+      "answer": [
+        "1107"
+      ],
+      "explanation": "1206 − 100 = 1106. Add 1 back: **1107** seats."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Ben says: “I added 99 to my number and got **800**.” What was his number?",
+      "inputMode": "numeric",
+      "answer": [
+        "701"
+      ],
+      "explanation": "Undo it: 800 − 99. 800 − 100 = 700, add 1 back: **701**. Check: 701 + 99 = 800."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which is the **easiest** way to work out **2470 + 990**?",
+      "choices": [
+        "Add 1000, then add 10",
+        "Add 1000, then take away 10",
+        "Add 900, then take away 90",
+        "Add 2000, then take away 1"
+      ],
+      "answer": 1,
+      "explanation": "990 is 10 less than 1000. 2470 + 1000 = 3470, then take 10: **3460**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Which two have the **same** answer?",
+      "choices": [
+        "580 + 99 and 800 − 99",
+        "620 + 59 and 900 − 199",
+        "580 + 99 and 900 − 199",
+        "800 − 99 and 900 − 199"
+      ],
+      "answer": 3,
+      "explanation": "800 − 99 = 701 and 900 − 199 = 701. (580 + 99 and 620 + 59 are both 679.)"
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.mental-add-sub",
+      "prompt": "Mia’s score was **3485**. She lost **199** points. What is her score now?",
+      "inputMode": "numeric",
+      "suffix": "points",
+      "answer": [
+        "3286"
+      ],
+      "explanation": "3485 − 200 = 3285. Add 1 back: **3286**."
+    }
+  ]
+}

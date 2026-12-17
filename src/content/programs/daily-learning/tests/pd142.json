@@ -1,0 +1,46 @@
+{
+  "id": "pd142",
+  "programId": "daily-learning",
+  "order": 2142,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Camping Shop Budget",
+  "blurb": "Spend your money wisely without going over.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "Ari has **$30** at the camping shop. He wants **three different** things from this list and wants to spend as **much** as he can **without going over** $30.\n\ntorch **$12.50**\nrope **$8.90**\nwater bottle **$9.40**\nmug **$6.75**\n\nWhich thing does he **leave out**?",
+      "choices": [
+        "torch",
+        "rope",
+        "water bottle",
+        "mug"
+      ],
+      "answer": 1,
+      "hint": "Leaving out one thing means buying the other three. Find the total for each way.",
+      "explanation": "1. All four cost $12.50 + $8.90 + $9.40 + $6.75 = **$37.55**.\n2. Leave out the torch: $25.05. Leave out the rope: **$28.65**. Leave out the water bottle: $28.15. Leave out the mug: $30.80, which is over $30.\n3. $28.65 is the most he can spend, so he leaves out the **rope**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Mei has **$20** at the garden market. Seedlings cost **$3** each and pots cost **$2.50** each. She buys the **same number** of seedlings and pots, as many as she can. Then she spends what she can of the rest on **extra seedlings**. How many seedlings does she buy altogether?",
+      "inputMode": "numeric",
+      "suffix": "seedlings",
+      "answer": [
+        "4"
+      ],
+      "hint": "One seedling and one pot together cost $5.50. How many of those pairs fit in $20?",
+      "explanation": "1. A seedling and a pot cost $3 + $2.50 = **$5.50**.\n2. 3 pairs cost $16.50. 4 pairs would cost $22, too much. So she buys 3 pairs and has $20 − $16.50 = **$3.50** left.\n3. $3.50 buys **1** more seedling ($3). Seedlings: 3 + 1 = **4**."
+    }
+  ]
+}

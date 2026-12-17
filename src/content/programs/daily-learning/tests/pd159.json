@@ -1,0 +1,47 @@
+{
+  "id": "pd159",
+  "programId": "daily-learning",
+  "order": 2159,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3M02",
+    "VC2M3SP01",
+    "VC2M3N08"
+  ],
+  "title": "Year 3 Review: Measuring and Shapes",
+  "blurb": "Read scales and picture 3D objects.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Sami needs **2 L 500 mL** of water in a pot for camp. He fills the jug to the level shown and pours it into the pot **3 times**. How much **more** water does the pot need?",
+      "image": "<svg viewBox='0 0 200 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M30 12 L140 12 L140 232 L30 232 Z' fill='white' stroke='#1F2A44' stroke-width='2.5'/><path d='M140 42 C180 42 180 142 140 142' fill='none' stroke='#1F2A44' stroke-width='5'/><rect x='32' y='88.5' width='106' height='142' fill='#8EC5FF' opacity='0.9'/><line x1='30' y1='211.5' x2='44' y2='211.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='30' y1='191' x2='56' y2='191' stroke='#1F2A44' stroke-width='2'/><text x='60' y='196' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>200 mL</text><line x1='30' y1='170.5' x2='44' y2='170.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='30' y1='150' x2='56' y2='150' stroke='#1F2A44' stroke-width='2'/><text x='60' y='155' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>400 mL</text><line x1='30' y1='129.5' x2='44' y2='129.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='30' y1='109' x2='56' y2='109' stroke='#1F2A44' stroke-width='2'/><text x='60' y='114' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>600 mL</text><line x1='30' y1='88.5' x2='44' y2='88.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='30' y1='68' x2='56' y2='68' stroke='#1F2A44' stroke-width='2'/><text x='60' y='73' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>800 mL</text><line x1='30' y1='47.5' x2='44' y2='47.5' stroke='#1F2A44' stroke-width='1.2'/><line x1='30' y1='27' x2='56' y2='27' stroke='#1F2A44' stroke-width='2'/><text x='60' y='32' font-size='13' text-anchor='start' fill='#1F2A44' font-weight='bold'>1 L</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "mL",
+      "answer": [
+        "400"
+      ],
+      "hint": "Read the jug first. Each small mark is 100 mL.",
+      "explanation": "1. The jug shows **700 mL**.\n2. 3 jugs: 3 × 700 mL = **2100 mL** = 2 L 100 mL.\n3. 2 L 500 mL − 2 L 100 mL = **400 mL** more."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ana folds this net to make a 3D object. How many **edges** will the object have?",
+      "image": "<svg viewBox='0 0 300 279.3' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='80' width='80' height='120' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='110' y='80' width='80' height='120' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><rect x='190' y='80' width='80' height='120' fill='#CFE3FF' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 80 L190 80 L150 10.7 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2.5'/><path d='M110 200 L190 200 L150 269.3 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "inputMode": "numeric",
+      "suffix": "edges",
+      "answer": [
+        "9"
+      ],
+      "hint": "First work out which object the net makes. Then count the edges around each triangle end.",
+      "explanation": "1. 2 triangles and 3 rectangles fold into a **triangular prism**.\n2. Each triangle end has **3** edges: 3 + 3 = 6.\n3. **3** more edges run from one end to the other. Total: 6 + 3 = **9** edges."
+    }
+  ]
+}

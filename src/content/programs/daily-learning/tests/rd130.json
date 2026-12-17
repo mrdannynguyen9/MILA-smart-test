@@ -1,0 +1,163 @@
+{
+  "id": "rd130",
+  "programId": "daily-learning",
+  "order": 1130,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Dawn Fraser: Queen of the Pool",
+  "blurb": "The life of the Balmain swimmer who won the same Olympic race three Games in a row.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Dawn Fraser: Queen of the Pool",
+      "kind": "Biography",
+      "body": "Dawn Fraser is one of the greatest swimmers Australia has ever produced. She won Olympic gold medals at three Olympic Games in a row, and she did it in the same race each time.\n\n**Growing up by the harbour**\n\nDawn Fraser was born in 1937 in Balmain, a suburb of Sydney close to the harbour. She was the youngest of eight children in a family that did not have much money. Dawn learnt to swim at the local harbour baths, a swimming area built into the water of Sydney Harbour. She spent hours there, swimming and racing the other kids.\n\n**Spotted by a coach**\n\nWhen Dawn was a teenager, a swimming coach noticed how fast she was and offered to train her. Training was hard work. She swam many kilometres every week, early in the morning and late in the afternoon. Dawn was strong and determined, and she hated to lose. Her times grew faster and faster.\n\n**Three Olympic Games**\n\nIn 1956, the Olympic Games were held in Melbourne. It was the first time the Olympics had been held in the southern hemisphere. Dawn, aged 19, won the 100 metres freestyle and broke the world record. She also won gold with Australia's 4 x 100 metres freestyle relay team.\n\nFour years later, at the 1960 Olympics in Rome, she won the 100 metres freestyle again. Then, at the 1964 Games in Tokyo, she won it for a third time. She became the first swimmer ever to win the same event at three Olympic Games in a row.\n\n**Under one minute**\n\nIn 1962, Dawn did something no woman had ever done before. She swam 100 metres freestyle in less than one minute. People had wondered whether it was even possible.\n\nIn 1964, she was named Australian of the Year.\n\n**A champion remembered**\n\nDawn was known for being cheeky and full of fun, and for saying exactly what she thought. Many people loved her for it.\n\nToday, the harbour baths in Balmain where Dawn first learnt to swim are called the Dawn Fraser Baths. Children still swim there every summer, in the same water where a young girl from a big family once dreamt of being a champion."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Where did Dawn Fraser learn to swim?",
+      "choices": [
+        "at a pool in Melbourne",
+        "at the harbour baths in Balmain",
+        "at a beach in Rome",
+        "at a swimming school in Tokyo"
+      ],
+      "answer": 1,
+      "explanation": "The text says \"Dawn learnt to swim at the local harbour baths\" in Balmain."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which race did Dawn win at three Olympic Games?",
+      "choices": [
+        "the 4 x 100 metres relay",
+        "the 200 metres backstroke",
+        "the 50 metres butterfly",
+        "the 100 metres freestyle"
+      ],
+      "answer": 3,
+      "explanation": "She won the 100 metres freestyle in 1956, 1960 and 1964."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Put these events from Dawn Fraser's life in order.",
+      "items": [
+        "Dawn was born in Balmain.",
+        "A coach noticed how fast she was.",
+        "She won gold at the Melbourne Olympics.",
+        "She won the same race in Rome.",
+        "She won for a third time in Tokyo."
+      ],
+      "explanation": "A biography usually tells a life in time order: born in 1937, coached as a teenager, then gold in 1956, 1960 and 1964."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Dawn was strong and **determined**.\" What does determined mean?",
+      "choices": [
+        "not giving up until you reach your goal",
+        "very tall",
+        "scared of losing",
+        "tired after training"
+      ],
+      "answer": 0,
+      "explanation": "A determined person keeps trying hard. Dawn trained early and late and \"hated to lose\"."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why was swimming 100 metres in under one minute such a big deal?",
+      "choices": [
+        "It was the first race ever held in Sydney.",
+        "It won her a gold medal in Rome.",
+        "No woman had ever done it before, and some people doubted it could be done.",
+        "It was the longest race in the Olympics."
+      ],
+      "answer": 2,
+      "explanation": "The text says \"no woman had ever done\" it and \"People had wondered whether it was even possible.\""
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out about Dawn's Olympic wins?",
+      "choices": [
+        "Growing up by the harbour",
+        "Three Olympic Games",
+        "Spotted by a coach",
+        "A champion remembered"
+      ],
+      "answer": 1,
+      "explanation": "The part headed **Three Olympic Games** tells about her wins in Melbourne, Rome and Tokyo."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why do you think the Balmain baths were named after Dawn Fraser?",
+      "choices": [
+        "because she owned the baths",
+        "because she built them herself",
+        "because she won a race there in 1956",
+        "to honour a great champion who first learnt to swim there"
+      ],
+      "answer": 3,
+      "explanation": "The baths are where Dawn \"first learnt to swim\". Naming them after her honours what she achieved."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author write this text?",
+      "choices": [
+        "to tell readers about the life and achievements of a real swimmer",
+        "to teach readers how to swim freestyle",
+        "to persuade readers to visit Rome",
+        "to tell a made-up story about a swimming race"
+      ],
+      "answer": 0,
+      "explanation": "This is a biography: it tells the true story of Dawn Fraser's life, in order."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "How does the last paragraph link back to the first part, **Growing up by the harbour**?",
+      "choices": [
+        "Dawn moved away from Balmain forever.",
+        "Dawn's brothers and sisters became champions too.",
+        "Children now swim in the same harbour baths where Dawn learnt as a child.",
+        "The baths were built after Dawn won her medals."
+      ],
+      "answer": 2,
+      "explanation": "The first part says Dawn learnt to swim at the harbour baths. The last paragraph says those same baths now carry her name."
+    }
+  ]
+}

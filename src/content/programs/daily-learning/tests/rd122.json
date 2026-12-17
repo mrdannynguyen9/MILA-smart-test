@@ -1,0 +1,153 @@
+{
+  "id": "rd122",
+  "programId": "daily-learning",
+  "order": 1122,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Numbats: Termite Hunters",
+  "blurb": "Meet the striped marsupial that hunts by day, has no pouch and eats thousands of termites.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Numbats: Termite Hunters",
+      "kind": "Information",
+      "body": "Imagine a small, striped animal with a bushy tail, trotting through the bush with its nose to the ground. It stops, sniffs, scratches at the dirt and then flicks out a long, sticky tongue. This is a numbat, one of Australia's most unusual marsupials.\n\n**What is a numbat?**\n\nA numbat has reddish-brown fur with white stripes across its back. A dark stripe runs across each eye, from its nose towards its ear, like a mask. Its long tail is fluffy, like a bottlebrush. The numbat is the animal emblem of Western Australia.\n\n**A termite diet**\n\nNumbats eat almost nothing but termites. Termites are tiny insects that live in huge groups in the ground and inside old wood. They travel through shallow tunnels just under the surface of the soil. A numbat uses its strong front claws to scratch these tunnels open. Then its long, thin tongue darts in and out, collecting the termites. A numbat can eat thousands of termites in a single day.\n\n**Out in the daytime**\n\nMost small Australian marsupials are nocturnal, which means they are active at night. The numbat is different. It hunts during the day, because that is when termites are busy in the tunnels close to the surface. At night, the numbat curls up inside a hollow log or a burrow, where it is safe and warm.\n\n**Babies without a pouch**\n\nMost marsupial mothers carry their babies in a pouch, but a female numbat has no pouch at all. Her tiny babies, up to four of them, hold on tightly to her belly, hidden under her fur. When they grow too big to carry around, she leaves them safely in a burrow while she goes out to feed.\n\n**Helping numbats**\n\nLong ago, numbats lived across much of southern Australia. Today they are endangered, and only small groups survive in the wild. Foxes and feral cats hunt them, and much of the bush where they once lived has been cleared for farms and towns. Rangers and scientists are working hard to help. They protect the bush, control foxes and cats, and move numbats into safe, fenced areas where they can raise their young.\n\nIf you are ever lucky enough to see a numbat, stay quiet and still. You might watch it sniff, scratch and slurp up its lunch."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What do numbats eat?",
+      "choices": [
+        "grass and leaves",
+        "almost only termites",
+        "small fish",
+        "berries and seeds"
+      ],
+      "answer": 1,
+      "explanation": "The text says \"Numbats eat almost nothing but termites.\""
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What does **nocturnal** mean?",
+      "choices": [
+        "active at night",
+        "living in a pouch",
+        "eating insects",
+        "active during the day"
+      ],
+      "answer": 0,
+      "explanation": "The text explains that nocturnal animals \"are active at night\"."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does the numbat hunt during the day instead of at night?",
+      "choices": [
+        "It is too scared of the dark.",
+        "It sleeps in a pouch at night.",
+        "Termites only come out at night.",
+        "Its food is easiest to reach in the daytime."
+      ],
+      "answer": 3,
+      "explanation": "Numbats hunt in the day \"because that is when termites are busy in the tunnels close to the surface\"."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out how a mother numbat looks after her young?",
+      "choices": [
+        "Babies without a pouch",
+        "A termite diet",
+        "Out in the daytime",
+        "What is a numbat?"
+      ],
+      "answer": 0,
+      "explanation": "The part headed **Babies without a pouch** tells how the babies hold on to their mother and stay in a burrow."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Why are numbats endangered? Choose **three**.",
+      "choices": [
+        "Foxes hunt them.",
+        "They eat too many termites.",
+        "Feral cats hunt them.",
+        "Much of the bush where they lived has been cleared.",
+        "They cannot see in the daytime."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The text says \"Foxes and feral cats hunt them\" and much of their bush \"has been cleared for farms and towns\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"Its long tail is fluffy, like a bottlebrush.\" Why does the author compare the tail to a bottlebrush?",
+      "choices": [
+        "to show that numbats clean bottles",
+        "to tell you the tail is very short",
+        "to help you picture how bushy and bristly the tail looks",
+        "to explain how numbats catch termites"
+      ],
+      "answer": 2,
+      "explanation": "A bottlebrush is long and bristly. The comparison helps you see the numbat's fluffy tail."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why does a numbat need strong front claws?",
+      "choices": [
+        "to climb to the tops of tall trees",
+        "to scratch open the tunnels where termites travel",
+        "to fight off foxes",
+        "to carry its babies"
+      ],
+      "answer": 1,
+      "explanation": "\"A numbat uses its strong front claws to scratch these tunnels open.\""
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why did the author write this text?",
+      "choices": [
+        "to tell a made-up story about a numbat",
+        "to teach you how to catch termites",
+        "to sell tickets to a wildlife park",
+        "to give facts about numbats and explain why they need help"
+      ],
+      "answer": 3,
+      "explanation": "It is an information text with headings and facts, ending with how people are helping numbats."
+    }
+  ]
+}

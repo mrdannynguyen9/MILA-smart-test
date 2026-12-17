@@ -1,0 +1,352 @@
+{
+  "id": "sk141",
+  "programId": "daily-learning",
+  "order": 141,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07"
+  ],
+  "title": "Fewest Coins and Notes",
+  "blurb": "Today you'll find the fewest coins and notes to make an amount of money.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Start with the biggest",
+      "body": "To use the **fewest** coins and notes, start with the **biggest** one that fits. Then do the same with what is left.\n\n**$8.70**: $5, then $2, then $1, then 50c, then 20c.\n\nThat is just **5** pieces.",
+      "image": "<svg viewBox='0 0 402 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='22' width='110' height='56' rx='6' fill='#E9A3D0' stroke='#1F2A44' stroke-width='2'/><rect x='17' y='29' width='96' height='42' rx='4' fill='none' stroke='#FFFFFF' stroke-width='2'/><text x='65' y='58' font-size='22' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text><circle cx='155' cy='50' r='23' fill='#F2C94C' stroke='#8A6508' stroke-width='2.5'/><text x='155' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2</text><circle cx='217' cy='50' r='27' fill='#F2C94C' stroke='#8A6508' stroke-width='2.5'/><text x='217' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$1</text><polygon points='316.9,58.0 308.9,71.9 295.0,79.9 279.0,79.9 265.1,71.9 257.1,58.0 257.1,42.0 265.1,28.1 279.0,20.1 295.0,20.1 308.9,28.1 316.9,42.0' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='287' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50c</text><circle cx='360' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='360' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text></svg>"
+    },
+    {
+      "title": "When one coin is not enough",
+      "body": "There is no 40c coin, so for **40c** use the biggest coin that fits, **20c**, and then another **20c**.\n\nTwo coins is the fewest for 40c. Four 10c coins work too, but they use more coins.",
+      "image": "<svg viewBox='0 0 300 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(73,0)'><circle cx='40' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='40' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text><circle cx='112' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='112' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text></g></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.money",
+        "prompt": "What is the **fewest** number of coins that make **60c**?",
+        "choices": [
+          "3",
+          "2",
+          "6",
+          "1"
+        ],
+        "answer": 1,
+        "explanation": "A 50c coin and a 10c coin make 60c. That is **2** coins."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which way makes **$3** with the **fewest** coins?",
+      "choices": [
+        "$1, $1 and $1",
+        "$2, 50c and 50c",
+        "$2 and $1",
+        "$1, $1, 50c and 50c"
+      ],
+      "answer": 2,
+      "explanation": "Start with the biggest coin that fits: $2. Then $1 more. Only **2** coins."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Abby needs to pay **70c** at the canteen. What is the smallest number of coins she can use?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A 50c coin and a 20c coin make 70c. That is **2** coins."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Dad pays **$25** for a haircut using notes only. What is the least number of notes he can use?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A $20 note and a $5 note make $25. That is **2** notes."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Chen wants to make **90c** with the fewest coins. Which coin should he start with?",
+      "choices": [
+        "50c",
+        "20c",
+        "$1",
+        "10c"
+      ],
+      "answer": 0,
+      "explanation": "Start with the **biggest** coin that is not more than 90c. $1 is too much, so start with **50c**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Raf puts exactly **$1.50** into a parking machine. What is the smallest number of coins he can use?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A $1 coin and a 50c coin make $1.50. That is **2** coins."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Which notes make **$60** with the **fewest** notes?",
+      "choices": [
+        "$20, $20 and $20",
+        "$50, $5 and $5",
+        "$10, $10, $10, $10, $10 and $10",
+        "$50 and $10"
+      ],
+      "answer": 3,
+      "explanation": "Start with the biggest note that fits: $50. Then $10 more. Only **2** notes."
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Find the smallest number of coins that add up to **15c**.",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "A 10c coin and a 5c coin make 15c. That is **2** coins."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Hana made **60c** with these coins. What is the **fewest** number of coins she could have used instead?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 300 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><g transform='translate(37,0)'><circle cx='40' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='40' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text><circle cx='112' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='112' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text><circle cx='184' cy='50' r='30' fill='#D9DEE6' stroke='#6B7385' stroke-width='2.5'/><text x='184' y='56' font-size='16' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20c</text></g></svg>",
+      "explanation": "A 50c coin and a 10c coin also make 60c. That is only **2** coins."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A drink from a machine costs **$3.80**. Leila pays with as few coins as possible. How many coins does she use?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "$2 + $1 + 50c + 20c + 10c = $3.80. That is **5** coins."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "What is the **fewest** number of notes that make **$85**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "$50 + $20 + $10 + $5 = $85. That is **4** notes."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Each group makes **$4.40**. Which group uses the **fewest** coins?",
+      "choices": [
+        "$2, $1, $1, 20c, 20c",
+        "$2, $2, 20c, 20c",
+        "$1, $1, $1, $1, 20c, 20c",
+        "$2, $2, 10c, 10c, 10c, 10c"
+      ],
+      "answer": 1,
+      "explanation": "Two $2 coins make $4, and two 20c coins make 40c. That is only **4** coins."
+    },
+    {
+      "id": "q12",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Choose **all** the amounts you can make with just **one** coin or note.",
+      "choices": [
+        "50c",
+        "40c",
+        "$2",
+        "$20",
+        "$3",
+        "$5"
+      ],
+      "answer": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "explanation": "There are 50c and $2 coins, and $5 and $20 notes. There is no 40c coin and no $3 coin or note."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Using as few coins as possible, how many coins do you need for **95c**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "50c + 20c + 20c + 5c = 95c. That is **4** coins."
+    },
+    {
+      "id": "q14",
+      "type": "order",
+      "skill": "y3.money",
+      "prompt": "Put these amounts in order, from the one that needs the **fewest** coins to the one that needs the **most** coins.",
+      "items": [
+        "50c",
+        "60c",
+        "80c",
+        "95c"
+      ],
+      "explanation": "50c needs 1 coin, 60c needs 2 (50c, 10c), 80c needs 3 (50c, 20c, 10c) and 95c needs 4 (50c, 20c, 20c, 5c)."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Ivy needs to pay **$9** using the fewest notes and coins. What should she use?",
+      "choices": [
+        "$5, $2, $2",
+        "$5, $2, $1, $1",
+        "$5, $1, $1, $1, $1",
+        "$2, $2, $2, $2, $1"
+      ],
+      "answer": 0,
+      "explanation": "$5 and two $2 coins make $9. That is only **3** pieces."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Mum needs to pay **$100**, but she has **no $100 note**. What is the fewest number of notes she can use?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "explanation": "Two $50 notes make $100. That is **2** notes."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A lunch box costs **$13.45**. Pita pays with a **$20** note. The shop gives the change using the **fewest** notes and coins. How many pieces is that?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "explanation": "The change is $20 − $13.45 = **$6.55**. Use $5, $1, 50c and 5c: **4** pieces."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Leo says the fewest coins for **40c** is **3** coins: 20c, 10c and 10c. What is his mistake?",
+      "choices": [
+        "He should use four 10c coins",
+        "Two 20c coins make 40c, so only 2 coins are needed",
+        "He is right",
+        "A 50c coin makes 40c"
+      ],
+      "answer": 1,
+      "explanation": "20c + 20c = 40c, which is only **2** coins. That is fewer than 3."
+    },
+    {
+      "id": "q19",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "What is the **fewest** number of notes and coins that make **$47.75**?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "explanation": "$20 + $20 + $5 + $2 + 50c + 20c + 5c = $47.75. That is **7** pieces."
+    },
+    {
+      "id": "q20",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Sam only has **$2** coins and **50c** coins. What is the fewest number of coins he can use to pay exactly **$7.50**?",
+      "choices": [
+        "4",
+        "5",
+        "9",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "Three $2 coins make $6. Then three 50c coins make $1.50 more. 3 + 3 = **6** coins."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "A money box has **no $5 notes**, but lots of coins. What is the fewest number of coins that make **$9**?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "explanation": "Four $2 coins make $8, and a $1 coin makes $9. That is **5** coins."
+    },
+    {
+      "id": "q22",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Choose **all** the amounts where the **fewest** coins you can use is exactly **3**.",
+      "choices": [
+        "35c",
+        "60c",
+        "90c",
+        "$1.10",
+        "$3.50"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "35c is 20c, 10c, 5c. 90c is 50c, 20c, 20c. $3.50 is $2, $1, 50c. 60c and $1.10 need only 2 coins."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Grandma pays exactly **$35** using exactly **three** notes. Which notes does she use?",
+      "choices": [
+        "$10, $10 and $10",
+        "$20, $5 and $5",
+        "$20, $10 and $5",
+        "$20, $10 and $10"
+      ],
+      "answer": 2,
+      "explanation": "$20 + $10 + $5 = $35. The others make $30, $30 and $40."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Tia wants to make **$2.85** using the fewest coins, but she has **no $2 coins**. How many coins does she need?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "explanation": "Use $1, $1, 50c, 20c, 10c and 5c. That makes $2.85 with **6** coins."
+    }
+  ]
+}

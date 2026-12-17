@@ -1,0 +1,44 @@
+{
+  "id": "pd125",
+  "programId": "daily-learning",
+  "order": 2125,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3A02",
+    "VC2M3N08"
+  ],
+  "title": "Tidy Totals",
+  "blurb": "Look for tens and hundreds to add lots of numbers.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Four Year 3 classes collect cans for recycling. They collect **37**, **45**, **63** and **55** cans. Their goal is **250** cans. How many **more** cans do they need?",
+      "inputMode": "numeric",
+      "suffix": "cans",
+      "answer": [
+        "50"
+      ],
+      "hint": "Look for two numbers that make a hundred together.",
+      "explanation": "1. 37 + 63 = **100** and 45 + 55 = **100**.\n2. Altogether they have 100 + 100 = **200** cans.\n3. 250 − 200 = **50** more cans."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "In this magic square, every row, every column and both diagonals add up to the **same total**. What number goes in the **★** square?",
+      "image": "<svg viewBox='0 0 274 274' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='20' width='78' height='78' rx='0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='59' y='67.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>120</text><rect x='98' y='20' width='78' height='78' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='176' y='20' width='78' height='78' rx='0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='215' y='67.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>160</text><rect x='20' y='98' width='78' height='78' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='98' y='98' width='78' height='78' rx='0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='137' y='145.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>150</text><rect x='176' y='98' width='78' height='78' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='20' y='176' width='78' height='78' rx='0' fill='white' stroke='#1F2A44' stroke-width='2'/><rect x='98' y='176' width='78' height='78' rx='0' fill='#FFF3D6' stroke='#1F2A44' stroke-width='2'/><text x='137' y='223.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>★</text><rect x='176' y='176' width='78' height='78' rx='0' fill='#E3F0FF' stroke='#1F2A44' stroke-width='2'/><text x='215' y='223.6' font-size='24' text-anchor='middle' fill='#1F2A44' font-weight='bold'>180</text></svg>",
+      "inputMode": "numeric",
+      "answer": [
+        "130"
+      ],
+      "hint": "One diagonal is already full. Add it up to find the total.",
+      "explanation": "1. The diagonal 120 + 150 + 180 = **450**, so every line adds to 450.\n2. The other diagonal: 160 + 150 + ? = 450, so the bottom-left square is **140**.\n3. Bottom row: 140 + ★ + 180 = 450, so ★ = 450 − 320 = **130**."
+    }
+  ]
+}

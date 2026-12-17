@@ -1,0 +1,353 @@
+{
+  "id": "sk156",
+  "programId": "daily-learning",
+  "order": 156,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N08"
+  ],
+  "title": "Strategy: Working Backwards",
+  "blurb": "Today you'll solve problems by starting at the end and undoing each step.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "Start at the end",
+      "body": "I think of a number. I **add 6**, then **double** it. I get **20**. What was my number?\n\nWork **backwards** from 20 and **undo** each step:\n\nUndo double: halve 20 → **10**.\nUndo add 6: 10 − 6 → **4**.\n\nCheck: 4 + 6 = 10, double 10 = 20. ✔",
+      "image": "<svg viewBox='0 0 460 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ 6</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 2</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text></svg>"
+    },
+    {
+      "title": "Undo in the opposite order",
+      "body": "Zoe spent **$5** on lunch. Then Gran gave her **$3**. Now she has **$10**.\n\nGo backwards: undo the last thing first.\n\nUndo \"got $3\": $10 − $3 = $7.\nUndo \"spent $5\": $7 + $5 = **$12**. Zoe started with $12.",
+      "image": "<svg viewBox='0 0 460 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>− $5</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ $3</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$10</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.word-problems",
+        "prompt": "What is the opposite (the **undo**) of **\"double it\"**?",
+        "choices": [
+          "Add 2",
+          "Halve it",
+          "Double it again",
+          "Take away 2"
+        ],
+        "answer": 1,
+        "explanation": "Doubling and **halving** undo each other: double 5 is 10, and half of 10 is 5 again."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "inputMode": "numeric",
+      "answer": [
+        "7"
+      ],
+      "image": "<svg viewBox='0 0 290 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ 5</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>12</text></svg>",
+      "explanation": "Undo + 5 by taking away 5: 12 − 5 = **7**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "choices": [
+        "7",
+        "23",
+        "13",
+        "25"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 290 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>− 8</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>15</text></svg>",
+      "explanation": "Undo − 8 by adding 8: 15 + 8 = **23**."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "inputMode": "numeric",
+      "answer": [
+        "9"
+      ],
+      "image": "<svg viewBox='0 0 290 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 2</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>18</text></svg>",
+      "explanation": "Undo × 2 by halving: half of 18 is **9**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "To work backwards, how do you **undo** \"add 7\"?",
+      "choices": [
+        "Add 7 again",
+        "Double it",
+        "Take away 1",
+        "Take away 7"
+      ],
+      "answer": 3,
+      "explanation": "Adding and taking away undo each other. To undo **+ 7**, do **− 7**."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "inputMode": "numeric",
+      "answer": [
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 460 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ 4</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 2</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text></svg>",
+      "explanation": "Undo × 2: 20 ÷ 2 = 10. Undo + 4: 10 − 4 = **6**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Nina had some marbles. She gave away **6** and now she has **14**. How many marbles did she have at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "Undo \"gave away 6\" by adding 6: 14 + 6 = **20**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "To work backwards, how do you **undo** \"halve it\"?",
+      "choices": [
+        "Double it",
+        "Halve it again",
+        "Take away 2",
+        "Add 1"
+      ],
+      "answer": 0,
+      "explanation": "Halving and **doubling** undo each other."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "At a party, **16** sandwiches were eaten and **9** were left on the plate. How many sandwiches were there at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "25"
+      ],
+      "explanation": "Put back the ones eaten: 9 + 16 = **25**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "inputMode": "numeric",
+      "answer": [
+        "5"
+      ],
+      "image": "<svg viewBox='0 0 460 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 3</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>− 4</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>11</text></svg>",
+      "explanation": "Undo − 4: 11 + 4 = 15. Undo × 3: 15 ÷ 3 = **5**."
+    },
+    {
+      "id": "q10",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Omar spent **$8** at the market. Then his aunt gave him **$5**. Now he has **$20**. How much money did he have at the start?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "23.00",
+        "23"
+      ],
+      "explanation": "Undo the $5: $20 − $5 = $15. Undo the $8: $15 + $8 = **$23**."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ruby's bus gets to school at **8:50 am**. The bus ride takes **25 minutes**. What time does the bus leave? (Write it like 7:15)",
+      "inputMode": "text",
+      "answer": [
+        "8:25",
+        "8:25am",
+        "8:25 am",
+        "8.25",
+        "8.25 am"
+      ],
+      "explanation": "25 minutes before 8:50: 8:50 − 20 minutes = 8:30, then 5 more minutes back is **8:25**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A number goes through this flowchart. To work **backwards** from the answer, what should you do?",
+      "choices": [
+        "Divide by 5, then take away 2",
+        "Add 2, then multiply by 5",
+        "Take away 2, then divide by 5",
+        "Take away 5, then divide by 2"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 360 302' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='10' width='320' height='48' rx='24' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='180' y='41' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Start number</text><line x1='180' y1='58' x2='180' y2='80' stroke='#1F2A44' stroke-width='2.5'/><polygon points='180,88 173,77 187,77' fill='#1F2A44'/><rect x='20' y='88' width='320' height='48' rx='6' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='180' y='119' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>× 5</text><line x1='180' y1='136' x2='180' y2='158' stroke='#1F2A44' stroke-width='2.5'/><polygon points='180,166 173,155 187,155' fill='#1F2A44'/><rect x='20' y='166' width='320' height='48' rx='6' fill='#E0EBFA' stroke='#1F2A44' stroke-width='2'/><text x='180' y='197' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>+ 2</text><line x1='180' y1='214' x2='180' y2='236' stroke='#1F2A44' stroke-width='2.5'/><polygon points='180,244 173,233 187,233' fill='#1F2A44'/><rect x='20' y='244' width='320' height='48' rx='24' fill='#E3F5EA' stroke='#1F2A44' stroke-width='2'/><text x='180' y='275' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Answer</text></svg>",
+      "explanation": "Undo the **last** step first. The last step was + 2, so take away 2. Then undo × 5 by dividing by 5."
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Jess thinks of a number. She **doubles** it, then **adds 10**. Her answer is **30**. What was her number?",
+      "inputMode": "numeric",
+      "answer": [
+        "10"
+      ],
+      "explanation": "Undo + 10: 30 − 10 = 20. Undo doubling: half of 20 is **10**."
+    },
+    {
+      "id": "q14",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "At the first stop, **7** people got off the bus. At the second stop, **4** people got on. Now there are **15** people on the bus. How many were on it at the start?",
+      "choices": [
+        "12",
+        "26",
+        "18",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Go backwards: 15 − 4 = 11 (before the 4 got on). 11 + 7 = **18** (before the 7 got off)."
+    },
+    {
+      "id": "q15",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Leo worked backwards for **? → + 9 → 20**. He said the start number is **29**. What did he do wrong?",
+      "choices": [
+        "He added 9 instead of taking away 9",
+        "He should have doubled 20",
+        "He forgot to add 1",
+        "Nothing, 29 is right"
+      ],
+      "answer": 0,
+      "explanation": "To undo + 9 you **take away** 9: 20 − 9 = **11**. Check: 11 + 9 = 20."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Kim baked some cupcakes. She sold **half** of them. Then she ate **2**. Now she has **8** left. How many cupcakes did she bake?",
+      "inputMode": "numeric",
+      "answer": [
+        "20"
+      ],
+      "explanation": "Undo \"ate 2\": 8 + 2 = 10. Undo \"sold half\": double 10 = **20**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ari must be at footy training at **5:15 pm**. It takes **20 minutes** to walk there and **15 minutes** to get ready. What is the **latest** time he can start getting ready? (Write it like 3:05)",
+      "inputMode": "text",
+      "answer": [
+        "4:40",
+        "4:40pm",
+        "4:40 pm",
+        "4.40",
+        "4.40 pm"
+      ],
+      "explanation": "20 + 15 = 35 minutes. 35 minutes before 5:15: 5:15 − 15 minutes = 5:00, then 20 more minutes back is **4:40 pm**."
+    },
+    {
+      "id": "q18",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "What number goes in the first box?",
+      "inputMode": "numeric",
+      "answer": [
+        "15"
+      ],
+      "image": "<svg viewBox='0 0 630 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>− 5</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 4</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='446' y1='68' x2='514' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='524,68 511,61 511,75' fill='#1F2A44'/><text x='485' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ 10</text><rect x='530' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='570' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>50</text></svg>",
+      "explanation": "Undo + 10: 40. Undo × 4: 40 ÷ 4 = 10. Undo − 5: 10 + 5 = **15**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "A number is **halved**, then **15** is added. The answer is **40**. What was the number?",
+      "choices": [
+        "25",
+        "110",
+        "35",
+        "50"
+      ],
+      "answer": 3,
+      "explanation": "Undo + 15: 40 − 15 = 25. Undo halving: double 25 = **50**."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ben spent **half** his money on a book, then **$4** on a drink. He had **$6** left. How much money did he start with?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "20.00",
+        "20"
+      ],
+      "explanation": "Undo the drink: $6 + $4 = $10. Undo \"half\": double $10 = **$20**."
+    },
+    {
+      "id": "q21",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Ella gave **half** of her stickers to her brother. Then a friend gave her **5** more. Now she has **17**. How many stickers did Ella have at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "24"
+      ],
+      "explanation": "Undo the 5 from her friend: 17 − 5 = 12. Undo \"gave half\": double 12 = **24**."
+    },
+    {
+      "id": "q22",
+      "type": "mc",
+      "skill": "y3.word-problems",
+      "prompt": "Which start number gives **25** when you multiply it by **5**, then take away **10**?",
+      "choices": [
+        "3",
+        "7",
+        "5",
+        "15"
+      ],
+      "answer": 1,
+      "explanation": "Undo − 10: 25 + 10 = 35. Undo × 5: 35 ÷ 5 = **7**. Check: 7 × 5 = 35, 35 − 10 = 25."
+    },
+    {
+      "id": "q23",
+      "type": "input",
+      "skill": "y3.word-problems",
+      "prompt": "Some children were in the library. **6** left, then **9** came in. Then **half** of them went to lunch, and **10** were still in the library. How many children were in the library at the start?",
+      "inputMode": "numeric",
+      "answer": [
+        "17"
+      ],
+      "explanation": "Undo the half: 10 × 2 = 20. Undo \"9 came in\": 20 − 9 = 11. Undo \"6 left\": 11 + 6 = **17**."
+    },
+    {
+      "id": "q24",
+      "type": "order",
+      "skill": "y3.word-problems",
+      "prompt": "Work backwards to find the start number. Put the steps in order.",
+      "items": [
+        "Start at 20",
+        "Add 6 to get 26",
+        "Halve 26 to get 13",
+        "Take away 8 to get 5"
+      ],
+      "image": "<svg viewBox='0 0 630 110' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='20' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='60' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>?</text><line x1='106' y1='68' x2='174' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='184,68 171,61 171,75' fill='#1F2A44'/><text x='145' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>+ 8</text><rect x='190' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='230' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='276' y1='68' x2='344' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='354,68 341,61 341,75' fill='#1F2A44'/><text x='315' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>× 2</text><rect x='360' y='40' width='80' height='56' rx='10' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2.5'/><text x='400' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'></text><line x1='446' y1='68' x2='514' y2='68' stroke='#1F2A44' stroke-width='3'/><polygon points='524,68 511,61 511,75' fill='#1F2A44'/><text x='485' y='54' font-size='22' text-anchor='middle' fill='#C0392B' font-weight='bold'>− 6</text><rect x='530' y='40' width='80' height='56' rx='10' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><text x='570' y='78' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>20</text></svg>",
+      "explanation": "Undo the steps from the **last** to the first: undo − 6, then undo × 2, then undo + 8. The start number is 5."
+    }
+  ]
+}

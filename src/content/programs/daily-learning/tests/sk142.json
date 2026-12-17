@@ -1,0 +1,385 @@
+{
+  "id": "sk142",
+  "programId": "daily-learning",
+  "order": 142,
+  "section": "skill",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Shopping on a Budget",
+  "blurb": "Today you'll add up prices and check what you can buy with the money you have.",
+  "timeLimitMin": 25,
+  "lesson": [
+    {
+      "title": "What is a budget?",
+      "body": "Your **budget** is the money you have to spend.\n\nAri has **$20**. He picks a book for **$12.50** and a pen for **$4**.\n\n$12.50 + $4 = **$16.50**. That is less than $20, so he can buy both.\n\n$20 − $16.50 = **$3.50** left over.",
+      "image": "<svg viewBox='0 0 342 125' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='10' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='28' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='85' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Book</text><text x='85' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$12.50</text><rect x='176' y='20' width='150' height='90' rx='12' fill='#FFF4D6' stroke='#1F2A44' stroke-width='2.5'/><circle cx='194' cy='38' r='6' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='251' y='58' font-size='18' text-anchor='middle' fill='#1F2A44'>Pen</text><text x='251' y='94' font-size='26' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$4</text></svg>"
+    },
+    {
+      "title": "Check before you pay",
+      "body": "Add up the prices **before** you get to the counter.\n\nIf the total is **more** than your budget, you need to swap or leave something out.\n\nA **quick estimate** helps: $5.90 is nearly $6.",
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "check": {
+        "id": "c1",
+        "type": "mc",
+        "skill": "y3.money",
+        "prompt": "Zara has **$10**. Can she buy a cap for **$6.50** and a ball for **$4**?",
+        "choices": [
+          "Yes, with $1 left",
+          "Yes, with no money left",
+          "No, she is 50c short",
+          "No, she is $1 short"
+        ],
+        "answer": 2,
+        "explanation": "$6.50 + $4 = $10.50. That is **50c more** than $10, so she can not buy both."
+      }
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Ari has **$5**. He buys a **yo-yo**. How much money does he have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.00",
+        "2"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$5 − $3 = **$2**."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Which item costs **more than $5**?",
+      "choices": [
+        "Slime",
+        "Yo-yo",
+        "Badge",
+        "Pencil case"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "The pencil case is **$6.20**. Everything else costs less than $5."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. How much do a **bookmark** and a **slime** cost together?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.00",
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$1.50 + $4.50 = **$6**."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Pia has **$10**. Can she buy a **pencil case** and a **slime**?",
+      "choices": [
+        "No, she is 70c short",
+        "Yes, with 70c left",
+        "Yes, with no money left",
+        "No, she is $1.70 short"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$6.20 + $4.50 = $10.70. That is **70c more** than $10."
+    },
+    {
+      "id": "q5",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. How much do **2 yo-yos** cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.00",
+        "6"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$3 + $3 = **$6**."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Lucas has **$4**. He buys a **bookmark**. How much does he have left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "2.50",
+        "2.5"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$4 − $1.50 = **$2.50**."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Which two items cost exactly **$7.50** together?",
+      "choices": [
+        "A bookmark and a slime",
+        "A yo-yo and a slime",
+        "A badge and a slime",
+        "A yo-yo and a badge"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$3 + $4.50 = **$7.50**. The others make $6, $6.90 and $5.40."
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Mo buys a **badge** and a **bookmark**. How much does he spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.90",
+        "3.9"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$2.40 + $1.50 = **$3.90**."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Aunty Mele has a budget of **$20**. She buys a **pencil case** and a **slime**. How much of her budget is left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "9.30",
+        "9.3"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$6.20 + $4.50 = $10.70. $20 − $10.70 = **$9.30**."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Mei has **$6**. Choose **all** the pairs she can afford.",
+      "choices": [
+        "Bookmark and yo-yo",
+        "Yo-yo and badge",
+        "Badge and slime",
+        "Bookmark and slime",
+        "Yo-yo and slime"
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "Bookmark and yo-yo: $4.50. Yo-yo and badge: $5.40. Bookmark and slime: exactly $6. The other pairs cost more than $6."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. How many **badges** can you buy with **$10**?",
+      "inputMode": "numeric",
+      "answer": [
+        "4"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "4 badges cost 4 × $2.40 = $9.60. 5 badges would cost $12, which is too much. So **4**."
+    },
+    {
+      "id": "q12",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Kai has a budget of **$15**. He picks things that cost **$4.95**, **$5.10** and **$3.90**. Which is true?",
+      "choices": [
+        "He is $1 over his budget",
+        "He is exactly on his budget",
+        "He is within his budget",
+        "He needs another $5"
+      ],
+      "answer": 2,
+      "explanation": "Estimate: about $5 + $5 + $4 = $14, which is less than $15. (The exact total is $13.95.)"
+    },
+    {
+      "id": "q13",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Sina buys **3 yo-yos** with a **$10** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.00",
+        "1"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "3 × $3 = $9. $10 − $9 = **$1**."
+    },
+    {
+      "id": "q14",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Ruby has **$12**. She wants a slime, a pencil case and a bookmark. How many more **cents** does she need?",
+      "inputMode": "numeric",
+      "suffix": "c",
+      "answer": [
+        "20"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "$4.50 + $6.20 + $1.50 = $12.20. That is **20c** more than $12."
+    },
+    {
+      "id": "q15",
+      "type": "order",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Put the items in order from **cheapest** to **dearest**.",
+      "items": [
+        "Bookmark",
+        "Badge",
+        "Yo-yo",
+        "Slime",
+        "Pencil case"
+      ],
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "Bookmark $1.50, badge $2.40, yo-yo $3, slime $4.50, pencil case $6.20."
+    },
+    {
+      "id": "q16",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "The Tran family has **$50** for a movie trip. They buy **3** tickets at **$10** each and **2** popcorns at **$4.50** each. How much money is left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "11.00",
+        "11"
+      ],
+      "explanation": "Tickets: 3 × $10 = $30. Popcorn: 2 × $4.50 = $9. $30 + $9 = $39. $50 − $39 = **$11**."
+    },
+    {
+      "id": "q17",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Noor has **$30** for a party. She buys **4** packets of balloons at **$3.50** each and a cake for **$12**. How much money is left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.00",
+        "4"
+      ],
+      "explanation": "4 × $3.50 = $14. $14 + $12 = $26. $30 − $26 = **$4**."
+    },
+    {
+      "id": "q18",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Omar has **$10**. He wants as many **different** items as he can get. What is the most items he can buy?",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "The 3 cheapest cost $1.50 + $2.40 + $3 = $6.90. Adding the next cheapest (slime) makes $11.40, which is too much. So **3**."
+    },
+    {
+      "id": "q19",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Ella has **$8**. Which **three** items can she buy?",
+      "choices": [
+        "Bookmark, badge and yo-yo",
+        "Bookmark, badge and slime",
+        "Bookmark, yo-yo and slime",
+        "Badge, yo-yo and slime"
+      ],
+      "answer": 0,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "Bookmark + badge + yo-yo = $6.90, which fits in $8. The others cost $8.40, $9 and $9.90."
+    },
+    {
+      "id": "q20",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Jun wants a scooter helmet that costs **$45**. She already has **$10** and saves **$5** every week. How many weeks until she has enough?",
+      "inputMode": "numeric",
+      "suffix": "weeks",
+      "answer": [
+        "7"
+      ],
+      "explanation": "She needs $45 − $10 = $35 more. $35 ÷ $5 = **7** weeks."
+    },
+    {
+      "id": "q21",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Tess has a **$20** note. She says she can buy **3 pencil cases**. Is she right?",
+      "choices": [
+        "No, she is 60c short",
+        "Yes, and she will have no money left",
+        "No, she needs $21",
+        "Yes, and she will have $1.40 left"
+      ],
+      "answer": 3,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "3 × $6.20 = $18.60. That is less than $20, and $20 − $18.60 = **$1.40** left."
+    },
+    {
+      "id": "q22",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "The art club has a budget of **$50**. They buy **5** tubes of paint at **$4** each and **10** brushes at **$2** each. How much of the budget is left?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "10.00",
+        "10"
+      ],
+      "explanation": "Paint: 5 × $4 = $20. Brushes: 10 × $2 = $20. $50 − $40 = **$10**."
+    },
+    {
+      "id": "q23",
+      "type": "mc",
+      "skill": "y3.money",
+      "prompt": "Look at the stall prices. Nadia buys **2 slimes** and **one other item**. She spends exactly **$10.50**. What else did she buy?",
+      "choices": [
+        "A badge",
+        "A yo-yo",
+        "A bookmark",
+        "A pencil case"
+      ],
+      "answer": 2,
+      "image": "<svg viewBox='0 0 350 326' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='175' y='27' font-size='20' text-anchor='middle' fill='#1F2A44' font-weight='bold'>School fete stall</text><rect x='10' y='40' width='200' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='110' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Item</text><rect x='210' y='40' width='130' height='46' rx='0' fill='#EEF2F8' stroke='#1F2A44' stroke-width='2'/><text x='275' y='69.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Price</text><rect x='10' y='86' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Bookmark</text><rect x='210' y='86' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='115.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$1.50</text><rect x='10' y='132' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Badge</text><rect x='210' y='132' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='161.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$2.40</text><rect x='10' y='178' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Yo-yo</text><rect x='210' y='178' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='207.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$3</text><rect x='10' y='224' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Slime</text><rect x='210' y='224' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='253.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$4.50</text><rect x='10' y='270' width='200' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='110' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Pencil case</text><rect x='210' y='270' width='130' height='46' rx='0' fill='#FFFFFF' stroke='#1F2A44' stroke-width='2'/><text x='275' y='299.84' font-size='19' text-anchor='middle' fill='#1F2A44'>$6.20</text></svg>",
+      "explanation": "2 × $4.50 = $9. $10.50 − $9 = $1.50, which is the price of a **bookmark**."
+    },
+    {
+      "id": "q24",
+      "type": "input",
+      "skill": "y3.money",
+      "prompt": "Max has **$25**. He buys **2** tickets at **$7.50** each. Then he spends **half** of what is left on food. How much money does he have now?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.00",
+        "5"
+      ],
+      "explanation": "2 × $7.50 = $15. $25 − $15 = $10. Half of $10 is $5, so he has **$5** left."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "pd160",
+  "programId": "daily-learning",
+  "order": 2160,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3ST02",
+    "VC2M3P01",
+    "VC2M3N07",
+    "VC2M3N08"
+  ],
+  "title": "Year 3 Review: Data, Chance and Money",
+  "blurb": "Read graphs, think about chance and work with money.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Class 3K sold cupcakes at the market for **$5 each**. The graph shows the money they got each day. How many **more cupcakes** did they sell on their **best** day than on their **worst** day?",
+      "image": "<svg viewBox='0 0 480 290' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><text x='240.0' y='22' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Cupcake money</text><line x1='60' y1='240' x2='470' y2='240' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='245' font-size='14' text-anchor='end' fill='#1F2A44'>0</text><line x1='60' y1='205.2' x2='470' y2='205.2' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='210.2' font-size='14' text-anchor='end' fill='#1F2A44'>10</text><line x1='60' y1='170.4' x2='470' y2='170.4' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='175.4' font-size='14' text-anchor='end' fill='#1F2A44'>20</text><line x1='60' y1='135.6' x2='470' y2='135.6' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='140.6' font-size='14' text-anchor='end' fill='#1F2A44'>30</text><line x1='60' y1='100.8' x2='470' y2='100.8' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='105.8' font-size='14' text-anchor='end' fill='#1F2A44'>40</text><line x1='60' y1='66' x2='470' y2='66' stroke='#D5DBE3' stroke-width='1'/><text x='52' y='71' font-size='14' text-anchor='end' fill='#1F2A44'>50</text><line x1='60' y1='66' x2='60' y2='240' stroke='#1F2A44' stroke-width='2'/><line x1='60' y1='240' x2='470' y2='240' stroke='#1F2A44' stroke-width='2'/><text x='20' y='48' font-size='13' text-anchor='start' fill='#1F2A44'>Dollars ($)</text><rect x='80' y='135.6' width='44' height='104.4' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='102' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Mon</text><rect x='160' y='83.4' width='44' height='156.6' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='182' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Tue</text><rect x='240' y='170.4' width='44' height='69.6' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='262' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Wed</text><rect x='320' y='118.2' width='44' height='121.8' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='342' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Thu</text><rect x='400' y='100.8' width='44' height='139.2' fill='#F2994A' stroke='#1F2A44' stroke-width='1.5'/><text x='422' y='262' font-size='15' text-anchor='middle' fill='#1F2A44' font-weight='bold'>Fri</text></svg>",
+      "inputMode": "numeric",
+      "suffix": "cupcakes",
+      "answer": [
+        "5"
+      ],
+      "hint": "Read the best and worst days. Then think: how many $5 cupcakes make the difference?",
+      "explanation": "1. Best day: Tuesday **$45**. Worst day: Wednesday **$20**.\n2. Difference: $45 − $20 = **$25**.\n3. Each cupcake is $5, and 25 ÷ 5 = **5** more cupcakes."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "At the fair, one spin of this spinner costs **$1**. You win the amount you land on. All 8 parts are the same size. Which sentence is **true**?",
+      "image": "<svg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><path d='M110 110 L110 20 A90 90 0 0 1 173.6 46.4 Z' fill='#F2C94C' stroke='#1F2A44' stroke-width='2'/><text x='131.4' y='64.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$5</text><path d='M110 110 L173.6 46.4 A90 90 0 0 1 200 110 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='161.6' y='94.6' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2</text><path d='M110 110 L200 110 A90 90 0 0 1 173.6 173.6 Z' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2'/><text x='161.6' y='137.3' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$2</text><path d='M110 110 L173.6 173.6 A90 90 0 0 1 110 200 Z' fill='#D5DBE3' stroke='#1F2A44' stroke-width='2'/><text x='131.4' y='167.5' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$0</text><path d='M110 110 L110 200 A90 90 0 0 1 46.4 173.6 Z' fill='#D5DBE3' stroke='#1F2A44' stroke-width='2'/><text x='88.6' y='167.5' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$0</text><path d='M110 110 L46.4 173.6 A90 90 0 0 1 20 110 Z' fill='#D5DBE3' stroke='#1F2A44' stroke-width='2'/><text x='58.4' y='137.3' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$0</text><path d='M110 110 L20 110 A90 90 0 0 1 46.4 46.4 Z' fill='#D5DBE3' stroke='#1F2A44' stroke-width='2'/><text x='58.4' y='94.6' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$0</text><path d='M110 110 L46.4 46.4 A90 90 0 0 1 110 20 Z' fill='#D5DBE3' stroke='#1F2A44' stroke-width='2'/><text x='88.6' y='64.4' font-size='17' text-anchor='middle' fill='#1F2A44' font-weight='bold'>$0</text><line x1='110' y1='110' x2='131' y2='78.6' stroke='#1F2A44' stroke-width='5' stroke-linecap='round'/><circle cx='110' cy='110' r='6' fill='#1F2A44'/></svg>",
+      "choices": [
+        "Winning nothing is unlikely.",
+        "Winning $5 is more likely than winning $2.",
+        "If Lucy spins 8 times and lands on each part once, she ends up $1 ahead.",
+        "Winning $5 and winning $2 are equally likely."
+      ],
+      "answer": 2,
+      "hint": "Count the parts for $5, $2 and $0. For the money sentence, find what she pays and what she wins.",
+      "explanation": "1. Parts: $5 has **1**, $2 has **2**, $0 has **5**. Winning nothing (5 of 8) is likely, so A is false. $2 has more parts than $5, so B and D are false.\n2. 8 spins cost 8 × $1 = **$8**. Landing on each part once wins $5 + $2 + $2 = **$9**.\n3. $9 − $8 = **$1** ahead, so **C is true**."
+    }
+  ]
+}

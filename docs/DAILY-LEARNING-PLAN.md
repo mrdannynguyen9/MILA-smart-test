@@ -1,6 +1,6 @@
 # Plan: two tiles, "Daily Test" and "Daily Learning"
 
-Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Terms 1–3 written and reviewed (Term 3 on 2026-12-17): Reading (120 texts), Maths Skill of the Day (120), Problem of the Day (120), Spelling (24 lists), Quick Write prompts (120). Next: Term 4. Decisions are recorded in section 9.
+Status: **phases 1–2 built** (2026-12-16): tiles, the daily checklist, Number Practice, My book, Quick Write, reviews and the parent day-by-day view. Year 3 Terms 1–4 written and reviewed (Terms 3–4 on 2026-12-17): Reading (160 texts), Maths Skill of the Day (160), Problem of the Day (160), Spelling (32 lists), Quick Write prompts (160). Next: Year 4 (to plan during 2027). Decisions are recorded in section 9.
 
 ---
 
@@ -331,7 +331,82 @@ Same rules: day N uses only maths from Skill of the Day 1…N.
 
 Prompts 81–120 added for Term 3.
 
-Later blocks (Term 4): more practice of all skills and NAPLAN-style mixed reviews.
+### Year 3, Term 4: Maths Skill of the Day (sk121–sk160)
+
+Same Level 3 codes. Term 4 practises every Year 3 skill again with bigger numbers and harder steps, adds
+problem-solving strategies, and ends with NAPLAN-style mixed reviews of the whole year. Still Level 3 only
+(times tables 2, 3, 4, 5 and 10; fractions 1/2, 1/3, 1/4, 1/5, 1/10 and their multiples; no area, perimeter or temperature).
+
+| Day | Skill | Skill key | Codes |
+|---|---|---|---|
+| 121 | Renaming numbers to 10 000 (4 thousands = 40 hundreds) | y3.place-value | VC2M3N02 |
+| 122 | Where does it go? Numbers to 10 000 on a number line | y3.place-value | VC2M3N02 |
+| 123 | Odd and even with bigger numbers and in times facts | y3.odd-even | VC2M3N01 |
+| 124 | Partitioning to add and subtract in your head | y3.partition | VC2M3N04 |
+| 125 | Adding three or more numbers (look for tens and hundreds) | y3.mental-add-sub | VC2M3A02 |
+| 126 | Adjusting: adding and subtracting 9, 19, 99 | y3.mental-add-sub | VC2M3A02, VC2M3N04 |
+| 127 | Column adding with 4-digit numbers | y3.written-add | VC2M3N04 |
+| 128 | Column subtracting with 4-digit numbers | y3.written-sub | VC2M3N04 |
+| 129 | Is the answer reasonable? Estimating with bigger numbers | y3.estimate | VC2M3N06 |
+| 130 | Missing numbers in adding and subtracting with balance pictures | y3.inverse | VC2M3A01 |
+| 131 | Times facts 2, 3, 4, 5 and 10: quick recall | y3.multiply | VC2M3A03 |
+| 132 | Doubling and halving to multiply (×4 = double, double) | y3.multiply | VC2M3A03 |
+| 133 | Missing numbers in times and division facts | y3.divide | VC2M3A03 |
+| 134 | 2-digit × 1-digit with arrays and the split strategy | y3.multiply | VC2M3N05 |
+| 135 | Remainders in real life: round up or round down? | y3.divide | VC2M3N05 |
+| 136 | Times or share? Choosing the operation in word problems | y3.word-problems | VC2M3N08 |
+| 137 | Growing patterns with shapes and tables | y3.patterns | VC2M3N09 |
+| 138 | Algorithms: follow the steps and spot the pattern | y3.patterns | VC2M3N09 |
+| 139 | Counting by fractions on a number line (1/4, 2/4, 3/4, 1) | y3.fractions | VC2M3N03 |
+| 140 | Fractions of shapes and collections mixed | y3.fractions | VC2M3N03, VC2M3N05 |
+| 141 | Money: fewest coins and notes | y3.money | VC2M3N07 |
+| 142 | Money: shopping on a budget | y3.money | VC2M3N07, VC2M3N08 |
+| 143 | Reading timetables | y3.time | VC2M3M03, VC2M3M04 |
+| 144 | Time units: minutes, hours, days, weeks, months | y3.time | VC2M3M03 |
+| 145 | Kilometres, metres and centimetres: choosing and estimating | y3.measure | VC2M3M01, VC2M3M02 |
+| 146 | Mass: balances and comparing in g and kg | y3.measure | VC2M3M02 |
+| 147 | Capacity: how many cups fill the jug? | y3.measure | VC2M3M02, VC2M3N08 |
+| 148 | Angles in turns, shapes and clock hands | y3.angles | VC2M3M05 |
+| 149 | Objects: guess the object from the clues | y3.objects | VC2M3SP01 |
+| 150 | Maps: grid references, turns and compass directions | y3.maps | VC2M3SP02 |
+| 151 | Graphs: how many more, how many altogether? | y3.data | VC2M3ST02 |
+| 152 | Choosing how to show data and what it tells us | y3.data | VC2M3ST02, VC2M3ST03 |
+| 153 | Chance: ordering events from impossible to certain | y3.chance | VC2M3P01 |
+| 154 | Chance experiments: spinners, dice and what we expect | y3.chance | VC2M3P02 |
+| 155 | Strategy: guess, check and improve | y3.word-problems | VC2M3N08 |
+| 156 | Strategy: working backwards | y3.word-problems | VC2M3N08 |
+| 157 | Strategy: make a list or table of all the ways | y3.word-problems | VC2M3N08 |
+| 158 | Year 3 review 1: number and algebra (NAPLAN style) | y3.word-problems | VC2M3N04, VC2M3N08 |
+| 159 | Year 3 review 2: measurement and space (NAPLAN style) | y3.measure | VC2M3M02, VC2M3SP02 |
+| 160 | Year 3 review 3: statistics, chance and money (NAPLAN style) | y3.data | VC2M3ST02, VC2M3P01 |
+
+### Year 3, Term 4: Reading (rd121–rd160)
+
+Same format and 5-day cycle (rd121 = story). Texts about 320–450 words, topics new (never the same topic as an
+earlier text), spread widely. Every fifth text (rd125, rd130, …) has one more question that compares or links
+ideas across paragraphs, as NAPLAN Year 3 does.
+
+### Year 3, Term 4: Problem of the Day (pd121–pd160)
+
+Same rules: day N uses only maths from Skill of the Day 1…N. Term 4 uses all the strategies (lists, tables,
+working backwards, guess and check, patterns, logic).
+
+### Year 3, Term 4: Spelling (sp025–sp032)
+
+| List | Pattern | Codes |
+|---|---|---|
+| sp025 | aw, au and al saying "or" (saw, August, walk) | VC2E3LY05 |
+| sp026 | o and ou saying "u" (mother, money, young, touch) | VC2E3LY05 |
+| sp027 | ear and eer saying "eer" (near, year, cheer) | VC2E3LY05 |
+| sp028 | Double letters in the middle (rabbit, butter, happen) | VC2E3LY03, VC2E3LY05 |
+| sp029 | Prefixes dis- and mis- (dislike, mistake) | VC2E3LY04 |
+| sp030 | Suffixes -ment and -ness (payment, kindness) | VC2E3LY04 |
+| sp031 | -tion at the end (section, option, attention) | VC2E3LY05 |
+| sp032 | Year 3 tricky words review (again, busy, eye, whose) | VC2E3LY06 |
+
+### Quick Write prompts (Term 4)
+
+Prompts 121–160 added for Term 4.
 
 ---
 

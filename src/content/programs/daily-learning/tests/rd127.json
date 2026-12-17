@@ -1,0 +1,152 @@
+{
+  "id": "rd127",
+  "programId": "daily-learning",
+  "order": 1127,
+  "section": "reading",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2E3LY09",
+    "VC2E3LY10",
+    "VC2E3LA03",
+    "VC2E3LA04",
+    "VC2E3LA11"
+  ],
+  "title": "Sound: Good Vibrations",
+  "blurb": "How every sound starts with a vibration, and how it travels, echoes and changes.",
+  "timeLimitMin": 15,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Sound: Good Vibrations",
+      "kind": "Information",
+      "body": "Clap your hands. Hum a tune. Tap on your desk. Every one of those sounds was made in the same way: by something moving backwards and forwards very quickly. This shaking movement is called a vibration, and without vibrations there would be no sound at all.\n\n**Feel the vibrations**\n\nGently rest your fingers on the front of your throat and hum. Can you feel a buzzing? That is your vocal cords vibrating. When a guitar string is plucked, it vibrates. When a drum is hit, the drum skin vibrates. Some vibrations are so fast that you cannot see them, but you can still hear them.\n\n**How sound travels**\n\nWhen something vibrates, it pushes on the air around it. The air passes the vibrations along, a bit like a ripple spreading across a pond, until they reach your ears. Sound can also travel through water and through solid things, such as wood and metal. Try putting your ear flat on a desk while a friend taps gently on the other end. The tapping sounds louder through the wood than through the air!\n\nSound needs something to travel through. In outer space there is no air, so there is no sound. Astronauts talk to each other by radio.\n\n**Loud and soft, high and low**\n\nBig vibrations make loud sounds, and small vibrations make soft sounds. Fast vibrations make high sounds, like a whistle or a bird's chirp. Slow vibrations make low sounds, like a big drum or a foghorn. Short, thin strings vibrate faster than long, thick ones, which is why the thinnest strings on a guitar make the highest notes.\n\n**Echoes**\n\nWhen sound hits something hard, such as a cliff or a brick wall, it can bounce back. The bounced sound is called an echo. Soft things, such as curtains, carpets and cushions, soak sound up instead, so rooms full of soft things sound quieter. Some bats use echoes to find their food in the dark. They make high squeaks and listen for the echoes bouncing off insects.\n\n**Sound reaches you last**\n\nLight travels much faster than sound. That is why, in a thunderstorm, you see a flash of lightning first and hear the rumble of thunder afterwards.\n\nNext time you hear a sound, remember: somewhere, something is vibrating."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "What is a **vibration**?",
+      "choices": [
+        "a very loud noise",
+        "a quick shaking movement backwards and forwards",
+        "a kind of musical instrument",
+        "a sound that bounces back"
+      ],
+      "answer": 1,
+      "explanation": "The text says \"This shaking movement is called a vibration\"."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "What does the author suggest you do to feel your vocal cords vibrating?",
+      "choices": [
+        "Clap your hands near your ear.",
+        "Put your ear on a desk.",
+        "Shout into a cave.",
+        "Rest your fingers on your throat and hum."
+      ],
+      "answer": 3,
+      "explanation": "The text says \"Gently rest your fingers on the front of your throat and hum.\""
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "y3.read.vocab",
+      "passageId": "p1",
+      "prompt": "\"The air passes the vibrations along, a bit like a ripple spreading across a pond.\" Why does the author compare sound to a ripple?",
+      "choices": [
+        "to help you picture how sound spreads out through the air",
+        "to show that sound is wet",
+        "to explain how ponds are made",
+        "to tell you that sound only travels over water"
+      ],
+      "answer": 0,
+      "explanation": "A ripple spreads out from where something hits the water. Sound spreads out through the air in a similar way."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why can't astronauts hear each other talk in outer space without a radio?",
+      "choices": [
+        "Their helmets are too thick.",
+        "Space is too noisy.",
+        "There is no air in space for the sound to travel through.",
+        "Sound travels too fast in space."
+      ],
+      "answer": 2,
+      "explanation": "\"Sound needs something to travel through. In outer space there is no air, so there is no sound.\""
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "skill": "y3.read.locate",
+      "passageId": "p1",
+      "prompt": "Which of these make **high** sounds, according to the text? Choose **two**.",
+      "choices": [
+        "a whistle",
+        "a big drum",
+        "a bird's chirp",
+        "a foghorn",
+        "a long, thick string"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "The text says fast vibrations make high sounds, \"like a whistle or a bird's chirp\"."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "y3.read.infer",
+      "passageId": "p1",
+      "prompt": "Why would a school hall with lots of curtains and cushions sound quieter than an empty hall?",
+      "choices": [
+        "Curtains make vibrations slower.",
+        "Cushions make sounds higher.",
+        "Soft things make their own echoes.",
+        "Soft things soak up sound instead of bouncing it back."
+      ],
+      "answer": 3,
+      "explanation": "The text says soft things \"soak sound up instead, so rooms full of soft things sound quieter\"."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "y3.read.structure",
+      "passageId": "p1",
+      "prompt": "Which heading would you read to find out how bats find insects in the dark?",
+      "choices": [
+        "Echoes",
+        "Feel the vibrations",
+        "How sound travels",
+        "Sound reaches you last"
+      ],
+      "answer": 0,
+      "explanation": "The part headed **Echoes** explains that bats listen for echoes bouncing off insects."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "y3.read.purpose",
+      "passageId": "p1",
+      "prompt": "Why does the author ask the reader to clap, hum and tap at the start?",
+      "choices": [
+        "to give instructions for a music lesson",
+        "to get readers interested by making sounds themselves",
+        "to show that the author is noisy",
+        "to tell a story about a band"
+      ],
+      "answer": 1,
+      "explanation": "Opening with things to try makes readers curious and helps them notice how sounds are made."
+    }
+  ]
+}

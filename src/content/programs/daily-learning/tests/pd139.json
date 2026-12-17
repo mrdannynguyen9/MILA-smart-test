@@ -1,0 +1,43 @@
+{
+  "id": "pd139",
+  "programId": "daily-learning",
+  "order": 2139,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N08"
+  ],
+  "title": "Counting in Parts",
+  "blurb": "Count by quarters and halves along a line.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "A bush track is **3 km** long. There is a marker post at the **start**, at the **end**, and every **1/4 km** in between. How many marker posts are there?",
+      "inputMode": "numeric",
+      "suffix": "posts",
+      "answer": [
+        "13"
+      ],
+      "hint": "How many quarter-kilometre gaps are in 1 km? In 3 km? Don't forget the post at the start.",
+      "explanation": "1. 1 km has **4** quarters, so 3 km has 3 × 4 = **12** gaps.\n2. Each gap ends at a post, and there is one more post at the start.\n3. 12 + 1 = **13** posts."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Ella counts in **quarters**: 1/4, 2/4, 3/4, 1, … Max counts in **halves**: 1/2, 1, 1 and 1/2, … They say their numbers **at the same time**. When Max says **4**, what number does Ella say?",
+      "inputMode": "numeric",
+      "answer": [
+        "2"
+      ],
+      "hint": "How many numbers has Max said when he reaches 4?",
+      "explanation": "1. Max says 2 halves for every 1, so to reach 4 he says 4 × 2 = **8** numbers.\n2. Ella also says 8 numbers: 8 quarters.\n3. 4 quarters make 1, so 8 quarters = **2**."
+    }
+  ]
+}

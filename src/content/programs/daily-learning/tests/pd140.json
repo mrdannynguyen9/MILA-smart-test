@@ -1,0 +1,48 @@
+{
+  "id": "pd140",
+  "programId": "daily-learning",
+  "order": 2140,
+  "section": "problem",
+  "kind": "quiz",
+  "yearLevel": 3,
+  "curriculum": [
+    "VC2M3N03",
+    "VC2M3N05",
+    "VC2M3N08"
+  ],
+  "title": "Fraction Mix",
+  "blurb": "Find fractions of shapes and of groups.",
+  "timeLimitMin": 5,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "y3.problem-solving",
+      "prompt": "What fraction of the **whole rectangle** is coloured?",
+      "image": "<svg viewBox='0 0 340 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='30' y='20' width='140' height='180' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='20' width='140' height='36' fill='white' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='56' width='140' height='36' fill='white' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='92' width='140' height='36' fill='#5B8DEF' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='128' width='140' height='36' fill='white' stroke='#1F2A44' stroke-width='2.5'/><rect x='170' y='164' width='140' height='36' fill='white' stroke='#1F2A44' stroke-width='2.5'/></svg>",
+      "choices": [
+        "2/6",
+        "6/10",
+        "1/2",
+        "1/6"
+      ],
+      "answer": 1,
+      "hint": "The parts are not all the same size. How many small strips would fit in the big coloured part?",
+      "explanation": "1. The right half is cut into 5 equal strips, so each strip is **1/10** of the rectangle.\n2. The left half is as big as 5 strips: **5/10**.\n3. Coloured: 5/10 + 1/10 = **6/10**."
+    },
+    {
+      "id": "q2",
+      "type": "input",
+      "skill": "y3.problem-solving",
+      "prompt": "Tess makes a bead bracelet. **1/2** of the beads are blue, **1/4** are red, **1/5** are white, and the rest are gold. There is just **1 gold bead**. How many beads are on the bracelet?",
+      "inputMode": "numeric",
+      "suffix": "beads",
+      "answer": [
+        "20"
+      ],
+      "hint": "The number of beads must split exactly into halves, quarters and fifths. Try the smallest number that does, and count the gold beads.",
+      "explanation": "1. The number must split into quarters and fifths, so try **20**.\n2. 1/2 of 20 = 10 blue, 1/4 of 20 = 5 red, 1/5 of 20 = 4 white: 10 + 5 + 4 = **19**.\n3. 20 − 19 = **1** gold bead ✓. So there are **20** beads."
+    }
+  ]
+}
