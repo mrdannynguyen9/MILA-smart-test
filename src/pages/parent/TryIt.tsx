@@ -4,15 +4,20 @@ import { isRealMode } from '../../logic/layout'
 import { useTryout } from '../../tryout'
 import type { Test } from '../../types'
 import { ACTIVITIES, PREP_ACTIVITIES } from '../../logic/learning'
+import { isPrep } from '../../logic/prep'
+import { useReadyData } from '../../data/AppData'
 
 /** Samples, built from the programs themselves so new programs and topics appear automatically. */
-function samplesFor(programId: string) {
+function samplesFor(programId: string, prep: boolean) {
   const p = content.programById[programId]
   const tests = content.testsByProgram[programId].filter((t) => !t.bonus)
   const out: { label: string; path: string; test?: Test; note?: string }[] = []
   if (p.routine) {
-    out.push({ label: '🌱 The whole day', path: '/daily-learning', note: 'Today’s tasks in order, as the children see them' })
-    for (const a of ACTIVITIES.filter((x) => x.ready)) out.push({ label: `${a.icon} ${a.name}`, path: `/dl/${a.id}`, note: `${a.minutes} · ${a.blurb}` })
+    if (!prep) {
+      out.push({ label: '🌱 The whole day', path: '/daily-learning', note: 'Today’s tasks in order, as the child sees them' })
+      for (const a of ACTIVITIES.filter((x) => x.ready)) out.push({ label: `${a.icon} ${a.name}`, path: `/dl/${a.id}`, note: `${a.minutes} · ${a.blurb}` })
+      return out
+    }
     // Prep: the same engine with the Prep tasks, tried as a child in Prep.
     out.push({ label: '🌱 Prep: the whole day', path: 'prep:/daily-learning', note: 'A Prep child’s first day, read aloud, tap answers' })
     const first = (section: string) => tests.filter((t) => t.section === section).sort((x, y) => x.order - y.order)[0]
@@ -46,20 +51,25 @@ const noteFor = (t?: Test) =>
 /** Parent area tab: try any kind of test exactly as the children get it, without saving anything. */
 export function TryIt() {
   const { start } = useTryout()
+  const { child } = useReadyData()
+  const prep = isPrep(child)
+  // Only what the selected child does: their programs (Settings), and Prep or school-year Daily Learning.
+  const programs = content.programs.filter((p) => child.activePrograms.includes(p.id))
   return (
     <div className="parent-body">
       <section className="panel">
-        <h3>🧪 Try a test yourself</h3>
+        <h3>🧪 Try {child.name}’s tests yourself</h3>
         <p className="muted">
           These open the real test screens, exactly as the children see them, with the same questions, timer, parts, flags
           and review. Nothing you do here is saved or counted. Use ✕ Exit at the top to come back.
         </p>
+        {programs.length === 0 && <p className="muted">{child.name} has no programs turned on yet (Settings).</p>}
       </section>
-      {content.programs.map((p) => (
+      {programs.map((p) => (
         <section key={p.id} className="panel">
           <h3>{p.title}</h3>
           <div className="try-list">
-            {samplesFor(p.id).map((s) => (
+            {samplesFor(p.id, prep).map((s) => (
               <div key={s.path} className="try-row">
                 <span>
                   <strong>{s.label}</strong>
@@ -69,7 +79,7 @@ export function TryIt() {
               </div>
             ))}
           </div>
-          <AnyTest programId={p.id} onTry={start} />
+          <AnyTest programId={p.id} prep={prep} onTry={start} />
         </section>
       ))}
     </div>
@@ -77,8 +87,12 @@ export function TryIt() {
 }
 
 /** Pick any other test in the program. */
-function AnyTest({ programId, onTry }: { programId: string; onTry: (path: string) => void }) {
-  const tests = content.testsByProgram[programId]
+const PREP_SECTIONS = ['sound', 'reader', 'mathsfun']
+
+function AnyTest({ programId, prep, onTry }: { programId: string; prep: boolean; onTry: (path: string) => void }) {
+  const routine = content.programById[programId].routine
+  // Daily Learning holds both the Prep and the school-year sequences: list only the child's own.
+  const tests = content.testsByProgram[programId].filter((t) => !routine || PREP_SECTIONS.includes(t.section) === prep)
   const [id, setId] = useState(tests[0]?.id ?? '')
   if (tests.length < 2) return null
   return (
@@ -91,7 +105,7 @@ function AnyTest({ programId, onTry }: { programId: string; onTry: (path: string
           </option>
         ))}
       </select>
-      <button className="mini-btn" onClick={() => onTry(`/do/${programId}/${id}`)}>Try ▶</button>
+      <button className="mini-btn" onClick={() => onTry(routine && prep ? `prep:/prep/${id}` : `/do/${programId}/${id}`)}>Try ▶</button>
     </div>
   )
 }
