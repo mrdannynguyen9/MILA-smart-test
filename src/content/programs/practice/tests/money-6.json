@@ -1,0 +1,176 @@
+{
+  "id": "money-6",
+  "programId": "practice",
+  "order": 28,
+  "section": "money",
+  "kind": "quiz",
+  "title": "Money · Practice 6",
+  "blurb": "Bigger amounts to $20: add prices, find change and save up.",
+  "timeLimitMin": 15,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "money.coins",
+      "prompt": "Jade has **nine dollars and five cents**. What should she type in a box that already shows **$**?",
+      "choices": [
+        "9.5",
+        "9.05",
+        "9 5c",
+        "905"
+      ],
+      "answer": 1,
+      "explanation": "Dollars, a point, then 2 digits of cents. 5 cents is 05, so she types 9.05. (9.5 means $9.50.)"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "money.compare",
+      "prompt": "Which two amounts are the **same**?",
+      "choices": [
+        "$6.50 and 650c",
+        "$6.50 and 65c",
+        "$6.05 and 650c",
+        "$65 and 650c"
+      ],
+      "answer": 0,
+      "explanation": "$6 is 600c, so $6.50 is 600c + 50c = 650c."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "money.count",
+      "prompt": "How much money is here?",
+      "image": "<svg viewBox='0 0 272.4 119.3' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='109.6' height='52' rx='4' fill='#86BDEB' stroke='#1F5A93' stroke-width='1.4'/><rect x='14.8' y='8' width='14.2' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='47.6' cy='32' rx='12.1' ry='16.6' fill='#fff' opacity='0.35' stroke='#1F5A93' stroke-opacity='0.4' stroke-width='0.8'/><text x='34.5' y='17' font-size='8' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><text x='87.1' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><rect x='123.6' y='6' width='104' height='52' rx='4' fill='#D7A3D3' stroke='#7B3A78' stroke-width='1.4'/><rect x='131.9' y='8' width='13.5' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='163.1' cy='32' rx='11.4' ry='16.6' fill='#fff' opacity='0.35' stroke='#7B3A78' stroke-opacity='0.4' stroke-width='0.8'/><text x='150.6' y='17' font-size='8' font-weight='bold' fill='#7B3A78' font-family='sans-serif'>$5</text><text x='200.6' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#7B3A78' font-family='sans-serif'>$5</text><circle cx='251' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='251' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='245.6' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 245.6 25.9)'/><text x='251' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><polygon points='89.7,95.7 83.6,106.3 73,112.4 60.8,112.4 50.2,106.3 44.1,95.7 44.1,83.5 50.2,72.9 60.8,66.8 73,66.8 83.6,72.9 89.7,83.5' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><polygon points='85.6,94.6 80.6,103.3 71.9,108.3 61.9,108.3 53.2,103.3 48.2,94.6 48.2,84.6 53.2,75.9 61.9,70.9 71.9,70.9 80.6,75.9 85.6,84.6' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='58.6' cy='80.2' rx='8.3' ry='4.3' fill='#fff' opacity='0.45' transform='rotate(-35 58.6 80.2)'/><text x='66.9' y='94.7' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#3E4852' font-family='sans-serif'>50c</text><circle cx='119.9' cy='89.6' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='119.9' cy='89.6' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='112.4' cy='81.1' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 112.4 81.1)'/><text x='119.9' y='94.3' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='170.6' cy='89.6' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='170.6' cy='89.6' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='163.1' cy='81.1' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 163.1 81.1)'/><text x='170.6' y='94.3' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='214.6' cy='89.6' r='14.6' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='214.6' cy='89.6' r='11.9' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='209.5' cy='83.8' rx='5.1' ry='2.6' fill='#fff' opacity='0.45' transform='rotate(-35 209.5 83.8)'/><text x='214.6' y='93.6' text-anchor='middle' font-size='11.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>5c</text></svg>",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "17.95"
+      ],
+      "explanation": "Biggest value first: $10, $15, $17, then $17.50, $17.70, $17.90, $17.95. Type 17.95."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "money.coins",
+      "prompt": "Tim's money box has **1250c** in it. How much is that in dollars?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "12.50"
+      ],
+      "explanation": "100c = $1, so 1200c = $12. 50c is left over. 1250c = $12.50. Type 12.50 (not 1250)."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "money.make",
+      "prompt": "Which group makes exactly **$13.40**?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 250.6 112.8' xmlns='http://www.w3.org/2000/svg'><g transform='translate(3.4 0)'><rect x='6' y='6' width='109.6' height='52' rx='4' fill='#86BDEB' stroke='#1F5A93' stroke-width='1.4'/><rect x='14.8' y='8' width='14.2' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='47.6' cy='32' rx='12.1' ry='16.6' fill='#fff' opacity='0.35' stroke='#1F5A93' stroke-opacity='0.4' stroke-width='0.8'/><text x='34.5' y='17' font-size='8' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><text x='87.1' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><circle cx='137' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='137' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='131.6' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 131.6 25.9)'/><text x='137' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><circle cx='173.7' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='173.7' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='168.3' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 168.3 25.9)'/><text x='173.7' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><circle cx='216.5' cy='32' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='216.5' cy='32' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='209' cy='23.5' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 209 23.5)'/><text x='216.5' y='36.7' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='121.9' cy='85.4' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='121.9' cy='85.4' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='114.4' cy='76.8' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 114.4 76.8)'/><text x='121.9' y='90' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text></g></svg>",
+        "<svg viewBox='0 0 250.6 112.8' xmlns='http://www.w3.org/2000/svg'><g transform='translate(0 3.7)'><rect x='6' y='6' width='109.6' height='52' rx='4' fill='#86BDEB' stroke='#1F5A93' stroke-width='1.4'/><rect x='14.8' y='8' width='14.2' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='47.6' cy='32' rx='12.1' ry='16.6' fill='#fff' opacity='0.35' stroke='#1F5A93' stroke-opacity='0.4' stroke-width='0.8'/><text x='34.5' y='17' font-size='8' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><text x='87.1' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><circle cx='137' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='137' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='131.6' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 131.6 25.9)'/><text x='137' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><circle cx='177.1' cy='32' r='18.8' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='177.1' cy='32' r='15.4' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='170.5' cy='24.5' rx='6.6' ry='3.4' fill='#fff' opacity='0.45' transform='rotate(-35 170.5 24.5)'/><text x='177.1' y='37.1' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$1</text><circle cx='223.2' cy='32' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='223.2' cy='32' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='215.7' cy='23.5' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 215.7 23.5)'/><text x='223.2' y='36.7' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='107.8' cy='81.7' r='17.7' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='107.8' cy='81.7' r='14.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='101.6' cy='74.6' rx='6.2' ry='3.2' fill='#fff' opacity='0.45' transform='rotate(-35 101.6 74.6)'/><text x='107.8' y='85.6' text-anchor='middle' font-size='11' font-weight='bold' fill='#3E4852' font-family='sans-serif'>10c</text><circle cx='146' cy='81.7' r='14.6' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='146' cy='81.7' r='11.9' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='140.9' cy='75.9' rx='5.1' ry='2.6' fill='#fff' opacity='0.45' transform='rotate(-35 140.9 75.9)'/><text x='146' y='85.7' text-anchor='middle' font-size='11.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>5c</text></g></svg>",
+        "<svg viewBox='0 0 250.6 112.8' xmlns='http://www.w3.org/2000/svg'><g transform='translate(19.5 0)'><rect x='6' y='6' width='109.6' height='52' rx='4' fill='#86BDEB' stroke='#1F5A93' stroke-width='1.4'/><rect x='14.8' y='8' width='14.2' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='47.6' cy='32' rx='12.1' ry='16.6' fill='#fff' opacity='0.35' stroke='#1F5A93' stroke-opacity='0.4' stroke-width='0.8'/><text x='34.5' y='17' font-size='8' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><text x='87.1' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><circle cx='137' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='137' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='131.6' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 131.6 25.9)'/><text x='137' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><polygon points='204.8,38.1 198.7,48.7 188.1,54.8 175.9,54.8 165.3,48.7 159.2,38.1 159.2,25.9 165.3,15.3 175.9,9.2 188.1,9.2 198.7,15.3 204.8,25.9' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><polygon points='200.7,37 195.7,45.7 187,50.7 177,50.7 168.3,45.7 163.3,37 163.3,27 168.3,18.3 177,13.3 187,13.3 195.7,18.3 200.7,27' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='173.7' cy='22.5' rx='8.3' ry='4.3' fill='#fff' opacity='0.45' transform='rotate(-35 173.7 22.5)'/><text x='182' y='37.1' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#3E4852' font-family='sans-serif'>50c</text><circle cx='81.4' cy='85.4' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='81.4' cy='85.4' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='73.9' cy='76.8' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 73.9 76.8)'/><text x='81.4' y='90' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='130.2' cy='85.4' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='130.2' cy='85.4' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='122.7' cy='76.8' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 122.7 76.8)'/><text x='130.2' y='90' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text></g></svg>",
+        "<svg viewBox='0 0 250.6 112.8' xmlns='http://www.w3.org/2000/svg'><g transform='translate(0 0)'><rect x='6' y='6' width='109.6' height='52' rx='4' fill='#86BDEB' stroke='#1F5A93' stroke-width='1.4'/><rect x='14.8' y='8' width='14.2' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='47.6' cy='32' rx='12.1' ry='16.6' fill='#fff' opacity='0.35' stroke='#1F5A93' stroke-opacity='0.4' stroke-width='0.8'/><text x='34.5' y='17' font-size='8' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><text x='87.1' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#1F5A93' font-family='sans-serif'>$10</text><circle cx='137' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='137' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='131.6' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 131.6 25.9)'/><text x='137' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><circle cx='177.1' cy='32' r='18.8' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='177.1' cy='32' r='15.4' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='170.5' cy='24.5' rx='6.6' ry='3.4' fill='#fff' opacity='0.45' transform='rotate(-35 170.5 24.5)'/><text x='177.1' y='37.1' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$1</text><circle cx='223.2' cy='32' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='223.2' cy='32' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='215.7' cy='23.5' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 215.7 23.5)'/><text x='223.2' y='36.7' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='125.3' cy='85.4' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='125.3' cy='85.4' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='117.8' cy='76.8' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 117.8 76.8)'/><text x='125.3' y='90' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text></g></svg>"
+      ],
+      "answer": 3,
+      "explanation": "D: $10, $12, $13, then $13.20, $13.40. A makes $14.40, B makes $13.35 and C makes $12.90."
+    },
+    {
+      "id": "q6",
+      "type": "input",
+      "skill": "money.problems",
+      "prompt": "At the bakery, Omar buys a loaf of bread for **$5.60** and a meat pie for **$6.40**. How much does he spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "12.00"
+      ],
+      "explanation": "Cents: 60c + 40c = 100c = $1. Dollars: $5 + $6 + $1 = $12. Type 12.00 (or 12)."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "money.problems",
+      "prompt": "At the canteen, Nina buys a wrap for **$5.50**, a juice for **$2.80** and an apple for **90c**. How much does she spend?",
+      "choices": [
+        "$8.20",
+        "$98.30",
+        "$9.20",
+        "$9.30"
+      ],
+      "answer": 2,
+      "explanation": "Cents: 50c + 80c + 90c = 220c = $2.20. Dollars: $5 + $2 = $7. $7 + $2.20 = $9.20. (The apple is 90 cents, not $90!)"
+    },
+    {
+      "id": "q8",
+      "type": "input",
+      "skill": "money.change",
+      "prompt": "At the newsagent, a puzzle book costs **$13.65**. Ivy pays with a **$20** note. How much change does she get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "6.35"
+      ],
+      "explanation": "Count up from $13.65: +35c is $14, +$6 is $20. $6 + 35c = $6.35 change."
+    },
+    {
+      "id": "q9",
+      "type": "mc",
+      "skill": "money.change",
+      "prompt": "At the bakery, Sam buys a cake for **$8.50** and a loaf of bread for **$4.20**. He pays with a **$20** note. How much change does he get?",
+      "choices": [
+        "$7.30",
+        "$8.30",
+        "$7.70",
+        "$12.70"
+      ],
+      "answer": 0,
+      "explanation": "First add: $8.50 + $4.20 = $12.70. Then count up from $12.70: +30c is $13, +$7 is $20. Change: $7.30."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "money.problems",
+      "prompt": "Max has **$6.50** pocket money. He wants a pencil case for **$4.75** and a pen for **$1.95**. Does he have enough?",
+      "choices": [
+        "Yes. He has 20c left over.",
+        "No. He needs 20c more.",
+        "Yes. It is exactly enough.",
+        "No. He needs $1.20 more."
+      ],
+      "answer": 1,
+      "explanation": "$4.75 + $1.95: cents 75c + 95c = 170c = $1.70, dollars $4 + $1 = $5, so $6.70. $6.70 is 20c more than $6.50."
+    },
+    {
+      "id": "q11",
+      "type": "input",
+      "skill": "money.problems",
+      "prompt": "Priya is saving for a book that costs **$15**. Her money box has **$9.65** in it. How much more does she need?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "5.35"
+      ],
+      "explanation": "Count up from $9.65: +35c is $10, +$5 is $15. She needs $5.35 more."
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "money.problems",
+      "prompt": "Cupcakes at the school fete cost **$1.80** each. How much do **5** cupcakes cost?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "9.00"
+      ],
+      "explanation": "5 × $1 = $5. 5 × 80c = 400c = $4. $5 + $4 = $9.00. Type 9.00 (or 9)."
+    }
+  ]
+}

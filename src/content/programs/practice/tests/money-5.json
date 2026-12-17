@@ -1,0 +1,175 @@
+{
+  "id": "money-5",
+  "programId": "practice",
+  "order": 27,
+  "section": "money",
+  "kind": "quiz",
+  "title": "Money · Practice 5",
+  "blurb": "Cents that make a new dollar, change from $10, and $ or c?",
+  "timeLimitMin": 15,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "money.coins",
+      "prompt": "How many cents is **$4.05**?",
+      "choices": [
+        "45c",
+        "405c",
+        "450c",
+        "4005c"
+      ],
+      "answer": 1,
+      "explanation": "$4 is 400c. Add 5c: 400c + 5c = 405c. (450c would be $4.50.)"
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "money.coins",
+      "prompt": "Which is the right way to write **seventy cents** with a dollar sign?",
+      "choices": [
+        "$70",
+        "$0.07",
+        "$7.0",
+        "$0.70"
+      ],
+      "answer": 3,
+      "explanation": "No whole dollars, so put 0 before the point, then 2 digits of cents: $0.70. $0.07 is only 7 cents."
+    },
+    {
+      "id": "q3",
+      "type": "input",
+      "skill": "money.count",
+      "prompt": "How much money is here?",
+      "image": "<svg viewBox='0 0 296.5 59.3' xmlns='http://www.w3.org/2000/svg'><polygon points='52.4,35.7 46.3,46.3 35.7,52.4 23.5,52.4 12.9,46.3 6.8,35.7 6.8,23.5 12.9,12.9 23.5,6.8 35.7,6.8 46.3,12.9 52.4,23.5' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><polygon points='48.3,34.6 43.3,43.3 34.6,48.3 24.6,48.3 15.9,43.3 10.9,34.6 10.9,24.6 15.9,15.9 24.6,10.9 34.6,10.9 43.3,15.9 48.3,24.6' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='21.4' cy='20.2' rx='8.3' ry='4.3' fill='#fff' opacity='0.45' transform='rotate(-35 21.4 20.2)'/><text x='29.6' y='34.7' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#3E4852' font-family='sans-serif'>50c</text><polygon points='107.7,35.7 101.6,46.3 91,52.4 78.8,52.4 68.2,46.3 62.1,35.7 62.1,23.5 68.2,12.9 78.8,6.8 91,6.8 101.6,12.9 107.7,23.5' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><polygon points='103.6,34.6 98.6,43.3 89.9,48.3 79.9,48.3 71.2,43.3 66.2,34.6 66.2,24.6 71.2,15.9 79.9,10.9 89.9,10.9 98.6,15.9 103.6,24.6' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='76.6' cy='20.2' rx='8.3' ry='4.3' fill='#fff' opacity='0.45' transform='rotate(-35 76.6 20.2)'/><text x='84.9' y='34.7' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#3E4852' font-family='sans-serif'>50c</text><circle cx='137.9' cy='29.6' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='137.9' cy='29.6' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='130.4' cy='21.1' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 130.4 21.1)'/><text x='137.9' y='34.3' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='188.6' cy='29.6' r='21.4' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='188.6' cy='29.6' r='17.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='181.1' cy='21.1' rx='7.5' ry='3.8' fill='#fff' opacity='0.45' transform='rotate(-35 181.1 21.1)'/><text x='188.6' y='34.3' text-anchor='middle' font-size='13.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>20c</text><circle cx='235.7' cy='29.6' r='17.7' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='235.7' cy='29.6' r='14.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='229.5' cy='22.5' rx='6.2' ry='3.2' fill='#fff' opacity='0.45' transform='rotate(-35 229.5 22.5)'/><text x='235.7' y='33.5' text-anchor='middle' font-size='11' font-weight='bold' fill='#3E4852' font-family='sans-serif'>10c</text><circle cx='276' cy='29.6' r='14.6' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='276' cy='29.6' r='11.9' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='270.9' cy='23.8' rx='5.1' ry='2.6' fill='#fff' opacity='0.45' transform='rotate(-35 270.9 23.8)'/><text x='276' y='33.6' text-anchor='middle' font-size='11.3' font-weight='bold' fill='#3E4852' font-family='sans-serif'>5c</text></svg>",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "1.55"
+      ],
+      "explanation": "Biggest value first: 50c, $1, then $1.20, $1.40, $1.50, $1.55. Type 1.55."
+    },
+    {
+      "id": "q4",
+      "type": "input",
+      "skill": "money.count",
+      "prompt": "How much money is here?",
+      "image": "<svg viewBox='0 0 298.9 64' xmlns='http://www.w3.org/2000/svg'><rect x='6' y='6' width='104' height='52' rx='4' fill='#D7A3D3' stroke='#7B3A78' stroke-width='1.4'/><rect x='14.3' y='8' width='13.5' height='48' fill='#F4FBFF' opacity='0.85'/><ellipse cx='45.5' cy='32' rx='11.4' ry='16.6' fill='#fff' opacity='0.35' stroke='#7B3A78' stroke-opacity='0.4' stroke-width='0.8'/><text x='33' y='17' font-size='8' font-weight='bold' fill='#7B3A78' font-family='sans-serif'>$5</text><text x='83' y='41' text-anchor='middle' font-size='25' font-weight='bold' fill='#7B3A78' font-family='sans-serif'>$5</text><circle cx='133.4' cy='32' r='15.4' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='133.4' cy='32' r='12.6' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='128' cy='25.9' rx='5.4' ry='2.8' fill='#fff' opacity='0.45' transform='rotate(-35 128 25.9)'/><text x='133.4' y='36.2' text-anchor='middle' font-size='12' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$2</text><circle cx='175.5' cy='32' r='18.8' fill='#E9BE55' stroke='#A57A12' stroke-width='1.6'/><circle cx='175.5' cy='32' r='15.4' fill='none' stroke='#C49425' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='168.9' cy='24.5' rx='6.6' ry='3.4' fill='#fff' opacity='0.45' transform='rotate(-35 168.9 24.5)'/><text x='175.5' y='37.1' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#5E4105' font-family='sans-serif'>$1</text><polygon points='248.7,38.1 242.6,48.7 232,54.8 219.8,54.8 209.2,48.7 203.1,38.1 203.1,25.9 209.2,15.3 219.8,9.2 232,9.2 242.6,15.3 248.7,25.9' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><polygon points='244.6,37 239.6,45.7 230.9,50.7 220.9,50.7 212.2,45.7 207.2,37 207.2,27 212.2,18.3 220.9,13.3 230.9,13.3 239.6,18.3 244.6,27' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='217.6' cy='22.5' rx='8.3' ry='4.3' fill='#fff' opacity='0.45' transform='rotate(-35 217.6 22.5)'/><text x='225.9' y='37.1' text-anchor='middle' font-size='14.6' font-weight='bold' fill='#3E4852' font-family='sans-serif'>50c</text><circle cx='275.2' cy='32' r='17.7' fill='#D8DDE2' stroke='#89929B' stroke-width='1.6'/><circle cx='275.2' cy='32' r='14.5' fill='none' stroke='#AEB6BE' stroke-width='0.9' stroke-dasharray='1.5 1.5'/><ellipse cx='269' cy='24.9' rx='6.2' ry='3.2' fill='#fff' opacity='0.45' transform='rotate(-35 269 24.9)'/><text x='275.2' y='35.9' text-anchor='middle' font-size='11' font-weight='bold' fill='#3E4852' font-family='sans-serif'>10c</text></svg>",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "8.60"
+      ],
+      "explanation": "Biggest value first: $5, then $7, $8, then $8.50, $8.60. Type 8.60."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "money.compare",
+      "prompt": "Four children counted their money boxes. Who has the **most**?",
+      "choices": [
+        "Ava: $1.15",
+        "Chloe: 98c",
+        "Ben: 120c",
+        "Dev: $1.08"
+      ],
+      "answer": 2,
+      "explanation": "Write them all the same way: 120c = $1.20. Then $1.20 is more than $1.15, $1.08 and $0.98. Ben has the most."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "money.compare",
+      "prompt": "At the school fete, a lucky dip costs **35c** and a balloon costs **45c**. How much for both?",
+      "choices": [
+        "80c",
+        "$80",
+        "8c",
+        "$8.00"
+      ],
+      "answer": 0,
+      "explanation": "35c + 45c = 80c. It is less than $1, so it stays in cents: 80c. $80 would be eighty dollars!"
+    },
+    {
+      "id": "q7",
+      "type": "input",
+      "skill": "money.problems",
+      "prompt": "At the fete, Lily buys a slice of cake for **$2.75** and a drink for **$1.25**. How much does she spend?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "4.00"
+      ],
+      "explanation": "Cents: 75c + 25c = 100c, which is $1. Dollars: $2 + $1 + $1 = $4. Type 4.00 (or 4)."
+    },
+    {
+      "id": "q8",
+      "type": "mc",
+      "skill": "money.problems",
+      "prompt": "At the newsagent, a glue stick costs **$3.45** and a ruler costs **$1.65**. How much for both?",
+      "choices": [
+        "$4.110",
+        "$4.10",
+        "$5.20",
+        "$5.10"
+      ],
+      "answer": 3,
+      "explanation": "Dollars: $3 + $1 = $4. Cents: 45c + 65c = 110c = $1.10. $4 + $1.10 = $5.10."
+    },
+    {
+      "id": "q9",
+      "type": "input",
+      "skill": "money.change",
+      "prompt": "At the newsagent, a birthday card costs **$4.40**. Jun pays with a **$5** note. How much change does he get?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "0.60",
+        ".60",
+        ".6"
+      ],
+      "explanation": "Count up from $4.40: +10c is $4.50, +50c is $5. 10c + 50c = 60c. In the $ box, 60 cents is 0.60."
+    },
+    {
+      "id": "q10",
+      "type": "mc",
+      "skill": "money.change",
+      "prompt": "A pack of stickers costs **$3.85**. Hana pays with a **$10** note. How much change does she get?",
+      "choices": [
+        "$6.15",
+        "$7.25",
+        "$6.25",
+        "$7.15"
+      ],
+      "answer": 0,
+      "explanation": "Count up from $3.85: +15c is $4, +$6 is $10. $6 + 15c = $6.15 change."
+    },
+    {
+      "id": "q11",
+      "type": "mc",
+      "skill": "money.make",
+      "prompt": "Zoe wants to put exactly **$1.40** in her money box using the **fewest** coins. Which coins should she use?",
+      "choices": [
+        "50c, 50c, 20c, 20c",
+        "$1, 20c, 10c, 10c",
+        "$1, 20c, 20c",
+        "$1, 40c"
+      ],
+      "answer": 2,
+      "explanation": "Coin worth the most that fits first: $1. 40c is left: 20c and 20c. That is 3 coins. (There is no 40c coin.)"
+    },
+    {
+      "id": "q12",
+      "type": "input",
+      "skill": "money.problems",
+      "prompt": "Sticker sheets cost **60c** each. Hamid buys **5** of them. How much does he pay?",
+      "inputMode": "numeric",
+      "prefix": "$",
+      "answer": [
+        "3.00"
+      ],
+      "explanation": "60c, $1.20, $1.80, $2.40, $3.00. Five lots of 60c is 300c = $3.00. Type 3.00 (or 3)."
+    }
+  ]
+}

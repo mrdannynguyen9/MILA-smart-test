@@ -672,19 +672,15 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ## Practice (`practice`)
 
-25 tests, 300 questions. Ongoing: add blocks over time.
+31 tests, 372 questions. Ongoing: add blocks over time.
 
 ### Questions per skill (lowest first)
 
 - Taking away without borrowing (`sub.no-borrow`): 3
 - Checking by adding back (`sub.check`): 3
 - Measuring from 0 (`measure.from-zero`): 3
-- Comparing amounts (`money.compare`): 4
 - Largest to smallest (`order.largest-smallest`): 4
 - Repeating patterns (`pattern.repeating`): 4
-- Making an amount (`money.make`): 5
-- Working out change (`money.change`): 5
-- Money word problems (`money.problems`): 5
 - Ordering in real life (`order.problems`): 5
 - Borrowing from the hundreds (`sub.borrow-hundreds`): 5
 - Comparing lengths (`measure.compare`): 5
@@ -696,17 +692,21 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 - Numbers on a number line (`order.number-line`): 7
 - Taking-away word problems (`sub.problems`): 7
 - Growing shape patterns (`pattern.shapes`): 7
-- Knowing coins and notes (`money.coins`): 8
 - Finding the rule (`pattern.rule`): 8
 - Time words (first, next, then, after, finally) (`seq.time-words`): 8
-- Counting money (`money.count`): 9
 - Borrowing from the tens (`sub.borrow-tens`): 9
 - Taking away across a zero (`sub.zeros`): 9
 - cm, m, mL, L, g, kg (`measure.units`): 9
+- Making an amount (`money.make`): 11
+- Comparing amounts (`money.compare`): 12
 - Growing number patterns (`pattern.growing`): 12
 - Measuring when it doesn't start at 0 (`measure.not-zero`): 14
+- Working out change (`money.change`): 16
+- Counting money (`money.count`): 17
+- Knowing coins and notes (`money.coins`): 19
 - Order of events in a story (`seq.story`): 21
 - Before and after (`seq.before-after`): 22
+- Money word problems (`money.problems`): 33
 - Recounts, diaries and life stories (`seq.recount`): 34
 - Steps in instructions (`seq.instructions`): 35
 
@@ -745,7 +745,7 @@ day01 Numeracy Full Test 1 · day02 Reading Full Test 1 · day03 Spelling & Gram
 
 ### Tests
 
-money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3 · sequencing-1 Putting Events in Order · Practice 1 · sequencing-2 Putting Events in Order · Practice 2 · sequencing-3 Putting Events in Order · Practice 3 · sequencing-4 Putting Events in Order · Practice 4 · sequencing-5 Putting Events in Order · Practice 5 · sequencing-6 Putting Events in Order · Practice 6 · sequencing-7 Putting Events in Order · Practice 7 · sequencing-8 Putting Events in Order · Practice 8 · sequencing-9 Putting Events in Order · Practice 9 · sequencing-10 Putting Events in Order · Practice 10
+money-1 Money · Practice 1 · money-2 Money · Practice 2 · money-3 Money · Practice 3 · ordering-1 Putting Numbers in Order · Practice 1 · ordering-2 Putting Numbers in Order · Practice 2 · ordering-3 Putting Numbers in Order · Practice 3 · subtraction-1 Taking Away with Borrowing · Practice 1 · subtraction-2 Taking Away with Borrowing · Practice 2 · subtraction-3 Taking Away with Borrowing · Practice 3 · measuring-1 Measuring with a Ruler · Practice 1 · measuring-2 Measuring with a Ruler · Practice 2 · measuring-3 Measuring with a Ruler · Practice 3 · patterns-1 Growing Patterns · Practice 1 · patterns-2 Growing Patterns · Practice 2 · patterns-3 Growing Patterns · Practice 3 · sequencing-1 Putting Events in Order · Practice 1 · sequencing-2 Putting Events in Order · Practice 2 · sequencing-3 Putting Events in Order · Practice 3 · sequencing-4 Putting Events in Order · Practice 4 · sequencing-5 Putting Events in Order · Practice 5 · sequencing-6 Putting Events in Order · Practice 6 · sequencing-7 Putting Events in Order · Practice 7 · sequencing-8 Putting Events in Order · Practice 8 · sequencing-9 Putting Events in Order · Practice 9 · sequencing-10 Putting Events in Order · Practice 10 · money-4 Money · Practice 4 · money-5 Money · Practice 5 · money-6 Money · Practice 6 · money-7 Money · Practice 7 · money-8 Money · Practice 8 · money-9 Money · Practice 9
 
 ## Selective Entry High School (`vic-selective`)
 
