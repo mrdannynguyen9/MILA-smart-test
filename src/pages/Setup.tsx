@@ -6,7 +6,7 @@ import { uid } from '../logic/util'
 import { startsFor, yearLevelOn, yearName } from '../logic/plan'
 import type { Child } from '../types'
 
-const AVATARS = ['🦊', '🐯', '🦁', '🐼', '🐨', '🦖', '🚀', '⚽', '🐬', '🦉']
+import { AVATARS } from '../logic/avatars'
 
 /** First-time setup, or (with `adding`) adding another child to the family. */
 export function Setup({ adding, onDone }: { adding?: boolean; onDone?: () => void } = {}) {

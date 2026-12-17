@@ -5,6 +5,7 @@ import { downloadBackup, makeBackup, parseBackup } from '../../logic/backup'
 import { useAppData } from '../../data/AppData'
 import { maskEmail } from '../../logic/util'
 import { LearningSettings } from './LearningSettings'
+import { AVATARS } from '../../logic/avatars'
 import { fmtDay, suggestedStart, yearLevelIn, yearLevelOn, yearName, startsOn } from '../../logic/plan'
 
 export function ParentSettings() {
@@ -89,6 +90,16 @@ export function ParentSettings() {
           <span>Name</span>
           <input value={name} onChange={(e) => setName(e.target.value)} onBlur={() => name.trim() && saveChild({ ...child, name: name.trim() })} />
         </label>
+        <div className="field">
+          <span>Picture</span>
+          <div className="avatar-row">
+            {AVATARS.map((a) => (
+              <button key={a} className={`avatar ${a === child.avatar ? 'picked' : ''}`} aria-label={`Picture ${a}`} onClick={() => saveChild({ ...child, avatar: a })}>
+                {a}
+              </button>
+            ))}
+          </div>
+        </div>
         <label className="field">
           <span>Date of birth</span>
           <input type="date" value={child.dob ?? ''} onChange={(e) => saveChild({ ...child, dob: e.target.value || undefined })} />
