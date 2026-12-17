@@ -1,0 +1,122 @@
+{
+  "id": "mf083",
+  "programId": "daily-learning",
+  "order": 6083,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN05"
+  ],
+  "title": "Doubles: Dominoes",
+  "blurb": "Find the dominoes with the same dots on both ends.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A double domino",
+      "body": "The same dots on both ends is a **double**. 3 and 3 make **6**.",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+      "say": "This is a domino. It has three dots on this end and three dots on that end. Both ends are the same, so it is a double. Three and three make six."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Which domino is a double?",
+      "say": "Which domino is a double? Look for the same dots on both ends.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='33.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The domino with two dots and two dots is a double. Both ends are the same."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many dots altogether?",
+      "say": "This domino has one dot on each end. How many dots altogether? Three, two or four?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/></svg>",
+      "choices": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Two dots. One and one make two. Double one is two."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many dots altogether?",
+      "say": "This domino has four dots on each end. How many dots altogether? Nine, six or eight?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='33.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+      "choices": [
+        "9",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Eight dots. Four and four make eight. Double four is eight."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Which domino shows double 3?",
+      "say": "Which domino shows double three? That is three dots and three dots.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+        "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The domino with three dots on each end shows double three."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many dots altogether?",
+      "say": "This domino has five dots on each end. How many dots altogether? Eight, ten or five?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='62.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='33.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='177.5' cy='65' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+      "choices": [
+        "8",
+        "10",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Ten dots. Five and five make ten. Double five is ten."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "How many dots altogether?",
+      "say": "This domino has two dots on each end. How many dots altogether? Four, five or two?",
+      "image": "<svg viewBox='0 0 240 130' xmlns='http://www.w3.org/2000/svg'><rect x='5' y='5' width='230' height='120' rx='16' fill='#FFFFFF' stroke='#263238' stroke-width='4'/><line x1='120' y1='14' x2='120' y2='116' stroke='#263238' stroke-width='4'/><circle class='spot' cx='33.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='91.5' cy='94' r='11' fill='#263238'/><circle class='spot' cx='148.5' cy='36' r='11' fill='#263238'/><circle class='spot' cx='206.5' cy='94' r='11' fill='#263238'/></svg>",
+      "choices": [
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "Four dots. Two and two make four. Double two is four."
+    }
+  ]
+}

@@ -233,13 +233,17 @@ function checkPrep(where, t, program) {
       const lw = w.toLowerCase()
       if (words.includes(lw)) continue
       // Sound pairs must be taught as pairs: "ship" needs sh, not s + h.
-      const pair = ['tch', 'sh', 'ch', 'th', 'ng', 'nk', 'qu', 'ck'].find((d) => lw.includes(d) && !sounds.includes(d))
+      const pair = ['tch', 'igh', 'sh', 'ch', 'th', 'ng', 'nk', 'qu', 'ck', 'wh', 'ph'].find((d) => lw.includes(d) && !sounds.includes(d))
+      // Taught vowel sounds written with 2–3 letters (ai, ee, igh, ar, er, ear …) are fine: blank them out before the
+      // "untaught sound" tests below. qu counts as one sound.
+      const rest = [...sounds].filter((g) => g.length > 1 && /[aeiou]/.test(g) && g !== 'qu').sort((x, y) => y.length - x.length)
+        .reduce((x, g) => x.split(g).join('#'), lw.replace(/qu/g, 'q'))
       if (pair) err(where, `"${w}" needs the sound "${pair}" (add it to needsSounds once it is taught)`)
       else if (!decodable(lw.replace(/'s$/, 's'), sounds)) err(where, `"${w}" can't be read with sounds [${sounds.join(' ')}] and isn't one of its Magic Words`)
       // Letters that look decodable but make sounds not taught in Prep: long vowels at the end (go, me, my),
       // vowel pairs (see, rain, out), vowel + w/y (saw, day), vowel + r (car, her, for) and a final y (funny).
       // (The u in qu is part of the qu sound, not a vowel.)
-      else if (/^[^aeiou]+[aeiouy]$/.test(lw.replace(/qu/g, 'q')) || /[aeiou][aeiou]|[aeiou][wy]|[aeiou]r(?![aeiou])|.y$/.test(lw.replace(/qu/g, 'q')))
+      else if (/^[^aeiou#]+[aeiouy]$/.test(rest) || /[aeiou][aeiou]|[aeiou][wy]|[aeiou]r(?![aeiou])|.y$/.test(rest))
         err(where, `"${w}" uses a sound not taught in Prep (long vowel, vowel pair, ar/er/or or y): use it only as a Magic Word (needsWords)`)
     }
     const count = (t.passages[0].body.match(/[A-Za-z']+/g) ?? []).length

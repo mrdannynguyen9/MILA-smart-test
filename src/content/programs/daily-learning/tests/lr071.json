@@ -1,0 +1,105 @@
+{
+  "id": "lr071",
+  "programId": "daily-learning",
+  "order": 5071,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Cook with Nan",
+  "blurb": "Nan and Lee cook. Oops! Where does the milk go?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "u",
+    "h",
+    "b",
+    "f",
+    "l",
+    "ll",
+    "j",
+    "w",
+    "x",
+    "y",
+    "ch",
+    "th",
+    "ee",
+    "oo"
+  ],
+  "needsWords": [
+    "I",
+    "a",
+    "the",
+    "and",
+    "we",
+    "they",
+    "said",
+    "have",
+    "could"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Cook with Nan",
+      "kind": "Story",
+      "body": "Nan and Lee will cook. Nan has a big cook book.\n\n\"We need milk and jam,\" said Nan.\n\nLee tips in the milk. Oops! Milk lands on Lee's foot!\n\n\"Could I mix it?\" said Lee. Nan and Lee mix and mix.\n\nSoon they have six hot jam buns.\n\nNan and Lee sit and munch. Yum! Good food!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='0' y='120' width='320' height='12' fill='#A0703C'/><rect x='60' y='88' width='50' height='34' fill='#FFF' stroke='#ADB5BD'/><line x1='85' y1='88' x2='85' y2='122' stroke='#ADB5BD'/><path d='M150.8 89.4 q12.6 3.6 7.2 18' fill='none' stroke='#FFF' stroke-width='3.6'/><path d='M127.4 84 L152.6 84 L154.4 120 L125.6 120 Z' fill='#FFF'/><polygon points='127.4,84 120.2,78.6 131,84' fill='#FFF'/><path d='M120 120 Q160 92 200 120 Z' fill='#ADB5BD'/><path d='M236 116 Q233 130 241 132 L259 132 Q267 130 264 116 A14 14 0 0 0 236 116 Z' fill='#DEE2E6'/><line x1='245' y1='158' x2='244' y2='180' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='255' y1='158' x2='256' y2='180' stroke='#495057' stroke-width='6' stroke-linecap='round'/><line x1='241' y1='136' x2='234' y2='154' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><line x1='259' y1='136' x2='266' y2='154' stroke='#F1C27D' stroke-width='5' stroke-linecap='round'/><rect x='240' y='130' width='20' height='30' rx='5' fill='#B197FC'/><circle cx='250' cy='116' r='12' fill='#F1C27D'/><path d='M238 114 Q250 96 262 114 Q250 106 238 114 Z' fill='#DEE2E6'/><circle cx='246' cy='117' r='1.6' fill='#333'/><circle cx='254' cy='117' r='1.6' fill='#333'/><path d='M246.5 122 Q250 126.2 253.5 122' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><line x1='196' y1='162.4' x2='195.2' y2='180' stroke='#495057' stroke-width='4.8' stroke-linecap='round'/><line x1='204' y1='162.4' x2='204.8' y2='180' stroke='#495057' stroke-width='4.8' stroke-linecap='round'/><line x1='192.8' y1='144.8' x2='187.2' y2='159.2' stroke='#F1C27D' stroke-width='4' stroke-linecap='round'/><line x1='207.2' y1='144.8' x2='212.8' y2='159.2' stroke='#F1C27D' stroke-width='4' stroke-linecap='round'/><rect x='192' y='140' width='16' height='24' rx='4' fill='#4DABF7'/><circle cx='200' cy='128.8' r='9.6' fill='#F1C27D'/><path d='M190.4 127.2 Q200 112.8 209.6 127.2 Q200 120.8 190.4 127.2 Z' fill='#5B3A29'/><circle cx='196.8' cy='129.6' r='1.3' fill='#333'/><circle cx='203.2' cy='129.6' r='1.3' fill='#333'/><path d='M197.2 133.6 Q200 137 202.8 133.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><ellipse cx='206' cy='182' rx='12' ry='4' fill='#FFF'/><ellipse cx='40' cy='111.7' rx='12.6' ry='7.2' fill='#E0A458'/><ellipse cx='40' cy='107.2' rx='7.2' ry='2.7' fill='#C2255C'/><ellipse cx='20' cy='111.7' rx='12.6' ry='7.2' fill='#E0A458'/><ellipse cx='20' cy='107.2' rx='7.2' ry='2.7' fill='#C2255C'/><text x='170' y='160' font-family='sans-serif' font-size='16' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>oops!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where does the milk land?",
+      "say": "Where does the milk land? On Tog, on the book, on Lee's foot or on a hat?",
+      "choices": [
+        "🐶",
+        "📖",
+        "🦶",
+        "🎩"
+      ],
+      "answer": 2,
+      "explanation": "The milk lands on Lee's foot."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What do Nan and Lee cook?",
+      "say": "What do Nan and Lee cook? Jam buns, pizza, biscuits or pancakes?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "explanation": "Nan and Lee cook six hot jam buns.",
+      "choiceImages": [
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><ellipse cx='38' cy='52' rx='28' ry='16' fill='#E0A458'/><ellipse cx='38' cy='42' rx='16' ry='6' fill='#C2255C'/><ellipse cx='82' cy='52' rx='28' ry='16' fill='#E0A458'/><ellipse cx='82' cy='42' rx='16' ry='6' fill='#C2255C'/><ellipse cx='60' cy='84' rx='28' ry='16' fill='#E0A458'/><ellipse cx='60' cy='74' rx='16' ry='6' fill='#C2255C'/></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><text x='60' y='62' font-size='80' text-anchor='middle' dominant-baseline='central'>🍕</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><text x='60' y='62' font-size='80' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+        "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><text x='60' y='62' font-size='80' text-anchor='middle' dominant-baseline='central'>🥞</text></svg>"
+      ]
+    }
+  ]
+}

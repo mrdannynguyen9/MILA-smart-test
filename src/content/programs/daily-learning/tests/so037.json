@@ -1,0 +1,136 @@
+{
+  "id": "so037",
+  "programId": "daily-learning",
+  "order": 4037,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ai",
+  "blurb": "Two letters, one sound: ai, like in rain!",
+  "timeLimitMin": 5,
+  "sound": "ai",
+  "lesson": [
+    {
+      "title": "ai",
+      "body": "**a** and **i** together: **ai**\n\n🌧️ r**ai**n   🐌 sn**ai**l   🚆 tr**ai**n",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ai</text></svg>",
+      "say": "Here are two letters that work together: the letter A and the letter I. They make the sound in the middle of rain, snail and train. Say them with me: rain, snail, train."
+    },
+    {
+      "title": "ran or rain?",
+      "body": "r**a**n   r**ai**n\n\nt**ai**l   w**ai**t",
+      "say": "Listen: ran and rain. They sound different in the middle. Rain has the letter A and the letter I, and ran has only the letter A. You can hear the rain sound in tail and wait too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ai",
+      "prompt": "Say **rain** slowly. Which picture has that sound in its middle?",
+      "say": "Which one has the same middle sound as rain? Cat, train, dog or bus?",
+      "choices": [
+        "🐱",
+        "🚆",
+        "🐶",
+        "🚌"
+      ],
+      "answer": 1,
+      "explanation": "Train has the same middle sound as rain. They both have the letter A and the letter I."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ai",
+      "prompt": "Find **two** pictures that sound like **snail** in the middle.",
+      "say": "Tap the two that have the same middle sound as snail. Rain, pig, train or fish?",
+      "choices": [
+        "🌧️",
+        "🐷",
+        "🚆",
+        "🐟"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Rain and train have the same middle sound as snail."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ai",
+      "prompt": "🐌 Which letters are in the middle of **snail**?",
+      "say": "Look at the snail. Which letters are in the middle of snail?",
+      "choices": [
+        "a",
+        "ai",
+        "i",
+        "e"
+      ],
+      "answer": 1,
+      "explanation": "Snail has the letter A and the letter I in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🌧️ Build the word. Tap the letters in order.",
+      "say": "Build the word rain. Tap the letters in order.",
+      "items": [
+        "r",
+        "ai",
+        "n"
+      ],
+      "explanation": "Rain is R, then the letter A and the letter I, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🚆 Build the word. Tap the letters in order.",
+      "say": "Build the word train. Tap the letters in order.",
+      "items": [
+        "t",
+        "r",
+        "ai",
+        "n"
+      ],
+      "explanation": "Train is T, R, then the letter A and the letter I, then N."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **snail**",
+      "say": "Read the word. Which picture matches it? Snake, snail, train or rain?",
+      "choices": [
+        "🐍",
+        "🐌",
+        "🚆",
+        "🌧️"
+      ],
+      "answer": 1,
+      "explanation": "The word says snail."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ai",
+      "prompt": "Tap the **two** words with **ai**.",
+      "say": "Find the two words with the letter A and the letter I. Tap them.",
+      "sentence": "We wait in the rain",
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Wait and rain have the letter A and the letter I."
+    }
+  ]
+}

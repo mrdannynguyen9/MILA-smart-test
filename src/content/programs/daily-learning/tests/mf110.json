@@ -1,0 +1,98 @@
+{
+  "id": "mf110",
+  "programId": "daily-learning",
+  "order": 6110,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Big but Light!",
+  "blurb": "Bigger is not always heavier!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Big but light",
+      "body": "The balloon is **big** but **light**. The rock is **small** but **heavy**.",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='180.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='180.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 180.6 Q 83.9 210.6 133.9 180.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='133.6' font-size='90' text-anchor='middle' dominant-baseline='central'>🎈</text><line x1='336.1' y1='141.4' x2='292.1' y2='243.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='243.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 243.4 Q 336.1 273.4 386.1 243.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='221.4' font-size='40' text-anchor='middle' dominant-baseline='central'>🪨</text></svg>",
+      "say": "Look! The balloon is big, but it is very light. The rock is small, but it is heavy. The rock side goes down. Bigger is not always heavier!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is heavier?",
+      "say": "Look at the balance. Which is heavier? The big balloon or the small apple?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='180.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='180.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 180.6 Q 83.9 210.6 133.9 180.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='133.6' font-size='90' text-anchor='middle' dominant-baseline='central'>🎈</text><line x1='336.1' y1='141.4' x2='292.1' y2='243.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='243.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 243.4 Q 336.1 273.4 386.1 243.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='222.4' font-size='38' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+      "choices": [
+        "🎈",
+        "🍎"
+      ],
+      "answer": 1,
+      "explanation": "The small apple is heavier. Its side went down."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is lighter?",
+      "say": "Look at the balance. Which is lighter? The small key or the big feather?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='141.4' x2='336.1' y2='78.6' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='141.4' x2='39.9' y2='243.4' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='141.4' x2='127.9' y2='243.4' stroke='#78909C' stroke-width='2'/><path d='M 33.9 243.4 Q 83.9 273.4 133.9 243.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='224.4' font-size='34' text-anchor='middle' dominant-baseline='central'>🔑</text><line x1='336.1' y1='78.6' x2='292.1' y2='180.6' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='78.6' x2='380.1' y2='180.6' stroke='#78909C' stroke-width='2'/><path d='M 286.1 180.6 Q 336.1 210.6 386.1 180.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='133.6' font-size='90' text-anchor='middle' dominant-baseline='central'>🪶</text></svg>",
+      "choices": [
+        "🔑",
+        "🪶"
+      ],
+      "answer": 1,
+      "explanation": "The big feather is lighter. Its side went up."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which box is heavier?",
+      "say": "The blue box is big and the red box is small. Look at the balance. Which box is heavier? Blue or red?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='190.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='190.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 190.6 Q 83.9 220.6 133.9 190.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><rect x='43.9' y='113.6' width='80' height='80' rx='4' fill='#1E88E5' stroke='#37474F' stroke-width='2'/><line x1='336.1' y1='141.4' x2='292.1' y2='253.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='253.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 253.4 Q 336.1 283.4 386.1 253.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><rect x='317.7' y='216.9' width='36.8' height='36.8' rx='4' fill='#E53935' stroke='#37474F' stroke-width='2'/></svg>",
+      "choices": [
+        "🟦",
+        "🟥"
+      ],
+      "answer": 1,
+      "explanation": "The small red box is heavier. Its side went down. Bigger is not always heavier."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which balance is right?",
+      "say": "A big balloon and a small rock. Which balance is right? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='141.4' x2='336.1' y2='78.6' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='141.4' x2='39.9' y2='233.4' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='141.4' x2='127.9' y2='233.4' stroke='#78909C' stroke-width='2'/><path d='M 33.9 233.4 Q 83.9 263.4 133.9 233.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='191.4' font-size='80' text-anchor='middle' dominant-baseline='central'>🎈</text><line x1='336.1' y1='78.6' x2='292.1' y2='170.6' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='78.6' x2='380.1' y2='170.6' stroke='#78909C' stroke-width='2'/><path d='M 286.1 170.6 Q 336.1 200.6 386.1 170.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='148.6' font-size='40' text-anchor='middle' dominant-baseline='central'>🪨</text></svg>",
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='170.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='170.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 170.6 Q 83.9 200.6 133.9 170.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='128.6' font-size='80' text-anchor='middle' dominant-baseline='central'>🎈</text><line x1='336.1' y1='141.4' x2='292.1' y2='233.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='233.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 233.4 Q 336.1 263.4 386.1 233.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='211.4' font-size='40' text-anchor='middle' dominant-baseline='central'>🪨</text></svg>",
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='80' y1='110' x2='340' y2='110' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='80' y1='110' x2='36' y2='202' stroke='#78909C' stroke-width='2'/><line x1='80' y1='110' x2='124' y2='202' stroke='#78909C' stroke-width='2'/><path d='M 30 202 Q 80 232 130 202 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='80' y='160' font-size='80' text-anchor='middle' dominant-baseline='central'>🎈</text><line x1='340' y1='110' x2='296' y2='202' stroke='#78909C' stroke-width='2'/><line x1='340' y1='110' x2='384' y2='202' stroke='#78909C' stroke-width='2'/><path d='M 290 202 Q 340 232 390 202 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='340' y='180' font-size='40' text-anchor='middle' dominant-baseline='central'>🪨</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "The middle balance. The small rock is heavier, so the rock side goes down."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Is bigger always heavier?",
+      "say": "Is the bigger thing always the heavier thing? Yes or no?",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "No. A big balloon is lighter than a small rock. Bigger is not always heavier."
+    }
+  ]
+}

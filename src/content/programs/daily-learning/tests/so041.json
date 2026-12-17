@@ -1,0 +1,132 @@
+{
+  "id": "so041",
+  "programId": "daily-learning",
+  "order": 4041,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "oo",
+  "blurb": "Two letters, two sounds: oo, like in moon and book!",
+  "timeLimitMin": 5,
+  "sound": "oo",
+  "lesson": [
+    {
+      "title": "oo as in moon",
+      "body": "**o** and **o** together: **oo**\n\n🌙 m**oo**n   z**oo**   🥄 sp**oo**n",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>oo</text></svg>",
+      "say": "Here are two letters that work together: O and O. They make the sound in the middle of moon and spoon, and at the end of zoo. Say them with me: moon, zoo, spoon."
+    },
+    {
+      "title": "oo as in book",
+      "body": "**oo** can make another sound too.\n\n📖 b**oo**k   🦶 f**oo**t   l**oo**k",
+      "say": "O and O can make a different sound too, like in book, foot and look. Say them with me: book, foot, look."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.oo",
+      "prompt": "**Moon** has a long sound in the middle. Find another one like it.",
+      "say": "Which one has the same middle sound as moon? Cat, spoon, frog or sun?",
+      "choices": [
+        "🐱",
+        "🥄",
+        "🐸",
+        "☀️"
+      ],
+      "answer": 1,
+      "explanation": "Spoon has the same middle sound as moon."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.oo",
+      "prompt": "**Book** has a short sound in the middle. Find the picture that has it too.",
+      "say": "Which one has the same middle sound as book? Dog, foot, bee or fish?",
+      "choices": [
+        "🐶",
+        "🦶",
+        "🐝",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Foot has the same middle sound as book."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.oo",
+      "prompt": "🥄 Which letters are in the middle of **spoon**?",
+      "say": "Look at the spoon. Which letters are in the middle of spoon?",
+      "choices": [
+        "o",
+        "oa",
+        "oo",
+        "ee"
+      ],
+      "answer": 2,
+      "explanation": "Spoon has O and O in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🌙 Build the word. Tap the letters in order.",
+      "say": "Build the word moon. Tap the letters in order.",
+      "items": [
+        "m",
+        "oo",
+        "n"
+      ],
+      "explanation": "Moon is M, then O O, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "📖 Build the word. Tap the letters in order.",
+      "say": "Build the word book. Tap the letters in order.",
+      "items": [
+        "b",
+        "oo",
+        "k"
+      ],
+      "explanation": "Book is B, then O O, then K."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **spoon**",
+      "say": "Read the word. Which picture matches it? Moon, book, spoon or foot?",
+      "choices": [
+        "🌙",
+        "📖",
+        "🥄",
+        "🦶"
+      ],
+      "answer": 2,
+      "explanation": "The word says spoon."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.oo",
+      "prompt": "Tap the **two** words with **oo**.",
+      "say": "Find the two words with O and O. Tap them.",
+      "sentence": "Look at the moon",
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Look and moon have O and O."
+    }
+  ]
+}

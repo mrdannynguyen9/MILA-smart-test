@@ -1,0 +1,96 @@
+{
+  "id": "lr063",
+  "programId": "daily-learning",
+  "order": 5063,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Night, Night",
+  "blurb": "Thump! What is that in the night?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "j",
+    "x",
+    "ch",
+    "th",
+    "ee",
+    "igh"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "he",
+    "what"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Night, Night",
+      "kind": "Story",
+      "body": "It is night. Max is in bed, but he can not sleep.\n\nThump! What is that? Max sits up. Is it a fox?\n\nMax flicks on his light.\n\nIt is not a fox. It is Kit the cat! Kit jumps on Max's bed.\n\nKit licks Max on the chin. Max grins.\n\nThen Max and Kit sleep tight. Night, night!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#3B4A7A'/><rect x='0' y='150' width='320' height='50' fill='#6B5B4B'/><rect x='30' y='26' width='70' height='60' fill='#243B6B' stroke='#FFF' stroke-width='4'/><circle cx='78' cy='44' r='10' fill='#FFF3BF'/><line x1='270' y1='150' x2='270' y2='106' stroke='#495057' stroke-width='3.3'/><polygon points='254.6,108.2 285.4,108.2 278.8,88.4 261.2,88.4' fill='#FFD43B'/><rect x='259' y='146.7' width='22' height='3.3' fill='#495057'/><circle cx='270' cy='106' r='20' fill='#FFF3BF' opacity='0.7'/><circle cx='270' cy='106' r='8' fill='#FFE066'/><rect x='75' y='146' width='150' height='18' rx='4' fill='#74C0FC'/><rect x='75' y='124' width='8' height='48' fill='#A0703C'/><rect x='217' y='138' width='8' height='34' fill='#A0703C'/><ellipse cx='97' cy='142' rx='14' ry='6' fill='#FFF'/><path d='M106.8 146.4 L126 146.4 L127.6 149.6' fill='none' stroke='#495057' stroke-width='4.8' stroke-linecap='round'/><line x1='117.2' y1='128.8' x2='124.4' y2='140' stroke='#F1C27D' stroke-width='4' stroke-linecap='round'/><rect x='102' y='124' width='16' height='22.4' rx='4' fill='#20C997'/><circle cx='110' cy='112.8' r='9.6' fill='#F1C27D'/><path d='M100.4 111.2 Q110 96.8 119.6 111.2 Q110 104.8 100.4 111.2 Z' fill='#7C4A1E'/><circle cx='106.8' cy='113.6' r='1.3' fill='#333'/><circle cx='113.2' cy='113.6' r='1.3' fill='#333'/><path d='M107.2 117.6 Q110 121 112.8 117.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M170.8 134.8 Q158 122 162.8 110.8' fill='none' stroke='#F4A340' stroke-width='4' stroke-linecap='round'/><ellipse cx='183.6' cy='134.8' rx='16' ry='10.4' fill='#F4A340'/><rect x='172.4' y='139.6' width='4.8' height='6.4' fill='#F4A340'/><rect x='191.6' y='139.6' width='4.8' height='6.4' fill='#F4A340'/><polygon points='196.4,117.2 198,106 204.4,114' fill='#F4A340'/><polygon points='207.6,114 214,106 215.6,117.2' fill='#F4A340'/><circle cx='206' cy='122' r='10.4' fill='#F4A340'/><circle cx='202' cy='120.4' r='1.6' fill='#333'/><circle cx='210' cy='120.4' r='1.6' fill='#333'/><circle cx='206' cy='125.2' r='1.4' fill='#E86A8B'/><text x='220' y='60' font-family='sans-serif' font-size='18' font-weight='bold' fill='#FFE066' text-anchor='middle'>thump!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who jumps on Max's bed?",
+      "say": "Who jumps on Max's bed? A fox, a dog, a cat or a frog?",
+      "choices": [
+        "🦊",
+        "🐶",
+        "🐱",
+        "🐸"
+      ],
+      "answer": 2,
+      "explanation": "Kit the cat jumps on Max's bed."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Max flick on?",
+      "say": "What does Max flick on? His light, a TV, a radio or the shower?",
+      "choices": [
+        "💡",
+        "📺",
+        "📻",
+        "🚿"
+      ],
+      "answer": 0,
+      "explanation": "Max flicks on his light."
+    }
+  ]
+}

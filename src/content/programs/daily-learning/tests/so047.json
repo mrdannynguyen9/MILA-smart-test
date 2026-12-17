@@ -1,0 +1,138 @@
+{
+  "id": "so047",
+  "programId": "daily-learning",
+  "order": 4047,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "er at the end",
+  "blurb": "Two letters at the end: er, like in sister!",
+  "timeLimitMin": 5,
+  "sound": "er",
+  "lesson": [
+    {
+      "title": "er",
+      "body": "**e** and **r** together at the **end**: **er**\n\n✉️ lett**er**   sist**er**   🔨 hamm**er**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>er</text></svg>",
+      "say": "Here are two letters that work together at the end of a word: E and R. They make the sound at the end of letter, sister and hammer. Say them with me: letter, sister, hammer."
+    },
+    {
+      "title": "er words",
+      "body": "summ**er**   dinn**er**   wint**er**",
+      "say": "You can hear it at the end of summer, dinner and winter too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.er",
+      "prompt": "Which one ends like **hammer**?",
+      "say": "Which one ends like hammer? Cat, dog, tiger or sun?",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐯",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "Tiger ends like hammer. They both end with the letters E and R."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.er",
+      "prompt": "Tap the **two** that end like **sister**.",
+      "say": "Tap the two that end like sister. Hammer, pig, tiger or duck?",
+      "choices": [
+        "🔨",
+        "🐷",
+        "🐯",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Hammer and tiger end like sister."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.er",
+      "prompt": "🔨 Which letters are at the end of **hammer**?",
+      "say": "Look at the hammer. Which letters are at the end of hammer?",
+      "choices": [
+        "ar",
+        "er",
+        "or",
+        "r"
+      ],
+      "answer": 1,
+      "explanation": "Hammer ends with the letters E and R."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word under. Tap the letters in order.",
+      "items": [
+        "u",
+        "n",
+        "d",
+        "er"
+      ],
+      "explanation": "Under is U, N, D, then the letters E and R."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word winter. Tap the letters in order.",
+      "items": [
+        "w",
+        "i",
+        "n",
+        "t",
+        "er"
+      ],
+      "explanation": "Winter is W, I, N, T, then the letters E and R."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **sister**.",
+      "say": "Find the word sister. Tap it.",
+      "choices": [
+        "sit",
+        "sister",
+        "winter",
+        "set"
+      ],
+      "answer": 1,
+      "explanation": "Sister is S, I, S, T, then the letters E and R."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.er",
+      "prompt": "Tap the **two** words that end with **er**.",
+      "say": "Find the two words that end with the letters E and R. Tap them.",
+      "sentence": "My sister has a letter",
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Sister and letter end with the letters E and R."
+    }
+  ]
+}

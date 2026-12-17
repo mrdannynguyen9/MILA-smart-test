@@ -1,0 +1,103 @@
+{
+  "id": "mf091",
+  "programId": "daily-learning",
+  "order": 6091,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN06"
+  ],
+  "title": "Sharing Between 2",
+  "blurb": "Share so both get the same.",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "One for you, one for me",
+      "body": "6 strawberries for 2 friends. Each gets **3**.",
+      "image": "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text></svg>",
+      "say": "Bear and bunny share six strawberries. One for bear, one for bunny. One for bear, one for bunny. One for bear, one for bunny. Each friend gets three. That is fair!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many cookies each?",
+      "say": "Bear and bunny share these four cookies fairly. How many cookies does each friend get? One, two or three?",
+      "image": "<svg viewBox='0 0 270 212' xmlns='http://www.w3.org/2000/svg'><rect x='16' y='6' width='238' height='76' rx='24' fill='#FFF3E0' stroke='#FFB74D' stroke-width='4'/><text x='57' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='109' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='161' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='213' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='70' y='126' font-size='50' text-anchor='middle' dominant-baseline='central'>🐻</text><ellipse cx='70' cy='182' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='200' y='126' font-size='50' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='200' cy='182' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Two cookies each. Two and two make four."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many apples each?",
+      "say": "Bear and bunny share these eight apples fairly. How many apples does each friend get? Three, four or five?",
+      "image": "<svg viewBox='0 0 310 264' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='6' width='290' height='128' rx='24' fill='#FFF3E0' stroke='#FFB74D' stroke-width='4'/><text x='51' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='103' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='155' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='207' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='259' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='103' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='155' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='207' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='90' y='178' font-size='50' text-anchor='middle' dominant-baseline='central'>🐻</text><ellipse cx='90' cy='234' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='220' y='178' font-size='50' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='220' cy='234' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/></svg>",
+      "choices": [
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "Four apples each. Four and four make eight."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many carrots each?",
+      "say": "Dog and cat share these two carrots fairly. How many carrots does each one get? Two, one or three?",
+      "image": "<svg viewBox='0 0 270 212' xmlns='http://www.w3.org/2000/svg'><rect x='68' y='6' width='134' height='76' rx='24' fill='#FFF3E0' stroke='#FFB74D' stroke-width='4'/><text x='109' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='161' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='70' y='126' font-size='50' text-anchor='middle' dominant-baseline='central'>🐶</text><ellipse cx='70' cy='182' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='200' y='126' font-size='50' text-anchor='middle' dominant-baseline='central'>🐱</text><ellipse cx='200' cy='182' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/></svg>",
+      "choices": [
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "One carrot each. One and one make two."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many bananas each?",
+      "say": "Bear and bunny share these ten bananas fairly. How many bananas does each friend get? Four, six or five?",
+      "image": "<svg viewBox='0 0 310 264' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='6' width='290' height='128' rx='24' fill='#FFF3E0' stroke='#FFB74D' stroke-width='4'/><text x='51' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='103' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='155' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='207' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='259' y='44' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='51' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='103' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='155' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='207' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='259' y='96' font-size='42' text-anchor='middle' dominant-baseline='central'>🍌</text><text x='90' y='178' font-size='50' text-anchor='middle' dominant-baseline='central'>🐻</text><ellipse cx='90' cy='234' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><text x='220' y='178' font-size='50' text-anchor='middle' dominant-baseline='central'>🐰</text><ellipse cx='220' cy='234' rx='52' ry='20' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/></svg>",
+      "choices": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Five bananas each. Five and five make ten."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which is a fair share of 6?",
+      "say": "Bear and bunny share six oranges. Which picture is fair, where both get the same?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='119' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='53' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text></svg>",
+        "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text></svg>",
+        "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='119' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='53' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍊</text></svg>"
+      ],
+      "answer": 1,
+      "explanation": "Three and three is fair. Bear and bunny both get three oranges."
+    }
+  ]
+}

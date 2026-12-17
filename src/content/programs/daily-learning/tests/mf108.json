@@ -1,0 +1,100 @@
+{
+  "id": "mf108",
+  "programId": "daily-learning",
+  "order": 6108,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Balance: Which Is Heavier?",
+  "blurb": "The heavy side goes down!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Using a balance",
+      "body": "The **heavier** side goes **down**. If both sides are the same, the balance stays **flat**.",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='80' y1='110' x2='340' y2='110' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='80' y1='110' x2='36' y2='180' stroke='#78909C' stroke-width='2'/><line x1='80' y1='110' x2='124' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 30 180 Q 80 210 130 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='80' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🍎</text><line x1='340' y1='110' x2='296' y2='180' stroke='#78909C' stroke-width='2'/><line x1='340' y1='110' x2='384' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 290 180 Q 340 210 390 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='340' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+      "say": "A balance helps us find out which thing is heavier. The heavier side goes down, and the lighter side goes up. Here, two apples weigh the same, so the balance stays flat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is heavier?",
+      "say": "Look at the balance. Which is heavier? The books or the sock?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='141.4' x2='336.1' y2='78.6' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='141.4' x2='39.9' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='141.4' x2='127.9' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 33.9 211.4 Q 83.9 241.4 133.9 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>📚</text><line x1='336.1' y1='78.6' x2='292.1' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='78.6' x2='380.1' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 286.1 148.6 Q 336.1 178.6 386.1 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🧦</text></svg>",
+      "choices": [
+        "📚",
+        "🧦"
+      ],
+      "answer": 0,
+      "explanation": "The books are heavier. The side with the books went down."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is lighter?",
+      "say": "Look at the balance. Which is lighter? The cherries or the watermelon?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 148.6 Q 83.9 178.6 133.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🍒</text><line x1='336.1' y1='141.4' x2='292.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 211.4 Q 336.1 241.4 386.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🍉</text></svg>",
+      "choices": [
+        "🍒",
+        "🍉"
+      ],
+      "answer": 0,
+      "explanation": "The cherries are lighter. Their side went up."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "What does the balance tell us?",
+      "say": "The balance is flat. What does it tell us? Is the orange heavier, is the pear heavier, or are they the same?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='80' y1='110' x2='340' y2='110' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='80' y1='110' x2='36' y2='180' stroke='#78909C' stroke-width='2'/><line x1='80' y1='110' x2='124' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 30 180 Q 80 210 130 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='80' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🍊</text><line x1='340' y1='110' x2='296' y2='180' stroke='#78909C' stroke-width='2'/><line x1='340' y1='110' x2='384' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 290 180 Q 340 210 390 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='340' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🍐</text></svg>",
+      "choices": [
+        "🍊",
+        "🍐",
+        "🟰 the same"
+      ],
+      "answer": 2,
+      "explanation": "They are the same. A flat balance means both sides weigh the same."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which balance is right?",
+      "say": "A rock is heavier than a leaf. Which balance shows that? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 148.6 Q 83.9 178.6 133.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🪨</text><line x1='336.1' y1='141.4' x2='292.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 211.4 Q 336.1 241.4 386.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🍃</text></svg>",
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='80' y1='110' x2='340' y2='110' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='80' y1='110' x2='36' y2='180' stroke='#78909C' stroke-width='2'/><line x1='80' y1='110' x2='124' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 30 180 Q 80 210 130 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='80' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🪨</text><line x1='340' y1='110' x2='296' y2='180' stroke='#78909C' stroke-width='2'/><line x1='340' y1='110' x2='384' y2='180' stroke='#78909C' stroke-width='2'/><path d='M 290 180 Q 340 210 390 180 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='340' y='153' font-size='50' text-anchor='middle' dominant-baseline='central'>🍃</text></svg>",
+        "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='141.4' x2='336.1' y2='78.6' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='141.4' x2='39.9' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='141.4' x2='127.9' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 33.9 211.4 Q 83.9 241.4 133.9 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🪨</text><line x1='336.1' y1='78.6' x2='292.1' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='78.6' x2='380.1' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 286.1 148.6 Q 336.1 178.6 386.1 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🍃</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "The last balance. The rock side goes down because the rock is heavier."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is heavier?",
+      "say": "Look at the balance. Which is heavier? The feather or the brick?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 148.6 Q 83.9 178.6 133.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🪶</text><line x1='336.1' y1='141.4' x2='292.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 211.4 Q 336.1 241.4 386.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🧱</text></svg>",
+      "choices": [
+        "🪶",
+        "🧱"
+      ],
+      "answer": 1,
+      "explanation": "The brick is heavier. The side with the brick went down."
+    }
+  ]
+}

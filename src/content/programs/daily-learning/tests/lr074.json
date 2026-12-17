@@ -1,0 +1,100 @@
+{
+  "id": "lr074",
+  "programId": "daily-learning",
+  "order": 5074,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Who Took the Toast?",
+  "blurb": "Dad's toast is not on the dish! Who took it?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "c",
+    "k",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "l",
+    "ff",
+    "j",
+    "w",
+    "sh",
+    "ch",
+    "th",
+    "ai",
+    "ee",
+    "oa",
+    "oo"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "to",
+    "my",
+    "no",
+    "he",
+    "said",
+    "who"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Who Took the Toast?",
+      "kind": "Story",
+      "body": "Dad has hot toast with jam. He sets it on a dish.\n\nDad looks at his book. Tog the dog creeps up. Sniff, sniff.\n\nSnap! Tog has the toast! He runs to his bed.\n\nDad looks up. No toast! \"Who took my toast?\" said Dad.\n\nDad looks at Tog. Tog has jam on his chin. Tog wags his tail.",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><path d='M65.6 165.8 L92 165.8 L94.2 170.2' fill='none' stroke='#495057' stroke-width='6.6' stroke-linecap='round'/><line x1='79.9' y1='141.6' x2='89.8' y2='157' stroke='#F1C27D' stroke-width='5.5' stroke-linecap='round'/><rect x='59' y='135' width='22' height='30.8' rx='5.5' fill='#40C057'/><circle cx='70' cy='119.6' r='13.2' fill='#F1C27D'/><path d='M56.8 117.4 Q70 97.6 83.2 117.4 Q70 108.6 56.8 117.4 Z' fill='#343A40'/><circle cx='65.6' cy='120.7' r='1.8' fill='#333'/><circle cx='74.4' cy='120.7' r='1.8' fill='#333'/><path d='M66.2 126.2 Q70 130.8 73.8 126.2' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M84 128 L102 124 L102 148 L84 152 Z' fill='#FFF' stroke='#868E96'/><path d='M102 124 L120 128 L120 152 L102 148 Z' fill='#FFF' stroke='#868E96'/><line x1='88' y1='134' x2='98' y2='132' stroke='#ADB5BD'/><line x1='106' y1='132' x2='116' y2='134' stroke='#ADB5BD'/><ellipse cx='150' cy='150' rx='22' ry='5' fill='#FFF' stroke='#ADB5BD'/><rect x='120' y='150' width='60' height='6' fill='#A0703C'/><rect x='146' y='156' width='8' height='30' fill='#A0703C'/><ellipse cx='250' cy='184' rx='52' ry='12' fill='#E03131'/><line x1='221.4' y1='157.8' x2='210.4' y2='144.6' stroke='#B07A4A' stroke-width='5.5' stroke-linecap='round'/><ellipse cx='241.2' cy='162.2' rx='24.2' ry='14.3' fill='#B07A4A'/><rect x='221.4' y='171' width='6.6' height='11' fill='#B07A4A'/><rect x='234.6' y='171' width='6.6' height='11' fill='#B07A4A'/><rect x='250' y='171' width='6.6' height='11' fill='#B07A4A'/><rect x='258.8' y='171' width='6.6' height='11' fill='#B07A4A'/><circle cx='269.8' cy='144.6' r='14.3' fill='#B07A4A'/><ellipse cx='281.9' cy='149' rx='8.8' ry='6.6' fill='#D9A877'/><circle cx='288.5' cy='146.8' r='2.8' fill='#333'/><ellipse cx='258.8' cy='144.6' rx='5.5' ry='11' fill='#6E4A2C'/><circle cx='272' cy='140.2' r='2.2' fill='#333'/><text x='282' y='152' font-size='20' text-anchor='middle' dominant-baseline='central'>🍞</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who took the toast?",
+      "say": "Who took the toast? A cat, an ant, a dog or a mouse?",
+      "choices": [
+        "🐱",
+        "🐜",
+        "🐶",
+        "🐭"
+      ],
+      "answer": 2,
+      "explanation": "Tog the dog took the toast."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Dad look at?",
+      "say": "What does Dad look at? A TV, a phone, a computer or a book?",
+      "choices": [
+        "📺",
+        "📱",
+        "🖥️",
+        "📖"
+      ],
+      "answer": 3,
+      "explanation": "Dad looks at his book."
+    }
+  ]
+}

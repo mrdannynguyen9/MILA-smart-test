@@ -1,0 +1,108 @@
+{
+  "id": "lr083",
+  "programId": "daily-learning",
+  "order": 5083,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "Look for the Big Cow",
+  "blurb": "Kit the cat sets off to Nan's farm. Can Kit get there?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "g",
+    "o",
+    "c",
+    "k",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "ff",
+    "ll",
+    "ss",
+    "sh",
+    "th",
+    "ee",
+    "igh",
+    "oa",
+    "oo",
+    "ar",
+    "ur",
+    "ow"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "to",
+    "no",
+    "me",
+    "you",
+    "said",
+    "look",
+    "there",
+    "for",
+    "called",
+    "asked"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Look for the Big Cow",
+      "kind": "Story",
+      "body": "Kit the cat sets off to Nan's farm. Nan said, \"Turn left at the shop. Turn right at the big oak tree. Then look for a big cow.\"\n\nKit turns left, then right. There is the big cow! But there is no farm.\n\n\"Can you help me?\" Kit asked the cow.\n\n\"Moo! Hop on,\" said the cow. The cow is called Bess.\n\nKit hops on Bess, and Bess trots up the hill to Nan's farm.",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(0 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(45 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(90 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(135 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(180 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(225 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(270 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(315 280 35)'/><circle cx='280' cy='35' r='18' fill='#FFD43B'/><rect x='0' y='150' width='320' height='50' fill='#9BD27A'/><path d='M170 150 Q250 10 330 150 Z' fill='#69B34C'/><rect x='240' y='75' width='40' height='25' fill='#C92A2A'/><polygon points='236,76 260,58 284,76' fill='#862E2E'/><rect x='253' y='85' width='14' height='15' fill='#FFF'/><line x1='253' y1='85' x2='267' y2='100' stroke='#C92A2A' stroke-width='1.5'/><rect x='10' y='96' width='54' height='54' fill='#FFC9C9'/><rect x='10' y='90' width='54' height='10' fill='#E03131'/><rect x='105.2' y='118' width='9.6' height='32' fill='#8B5A2B'/><circle cx='110' cy='103.6' r='22.4' fill='#51CF66'/><path d='M40 170 L150 170 L230 120' fill='none' stroke='#E9ECEF' stroke-width='5' stroke-dasharray='8 6'/><text x='190' y='140' font-size='50' text-anchor='middle' dominant-baseline='central'>🐄</text><path d='M188 109 Q180 101 183 94' fill='none' stroke='#F4A340' stroke-width='2.5' stroke-linecap='round'/><ellipse cx='196' cy='109' rx='10' ry='6.5' fill='#F4A340'/><rect x='189' y='112' width='3' height='4' fill='#F4A340'/><rect x='201' y='112' width='3' height='4' fill='#F4A340'/><polygon points='204,98 205,91 209,96' fill='#F4A340'/><polygon points='211,96 215,91 216,98' fill='#F4A340'/><circle cx='210' cy='101' r='6.5' fill='#F4A340'/><circle cx='207.5' cy='100' r='1' fill='#333'/><circle cx='212.5' cy='100' r='1' fill='#333'/><circle cx='210' cy='103' r='0.9' fill='#E86A8B'/></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who helps Kit?",
+      "say": "Who helps Kit? A dog, a pig, a horse or a cow?",
+      "choices": [
+        "🐶",
+        "🐷",
+        "🐴",
+        "🐄"
+      ],
+      "answer": 3,
+      "explanation": "Bess the cow helps Kit."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where does Kit turn right?",
+      "say": "Where does Kit turn right? At the shop, at a house, at the tree or at the lights?",
+      "choices": [
+        "🏪",
+        "🏠",
+        "🌳",
+        "🚦"
+      ],
+      "answer": 2,
+      "explanation": "Kit turns right at the oak tree."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "so038",
+  "programId": "daily-learning",
+  "order": 4038,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ee",
+  "blurb": "Two letters, one sound: ee, like in tree!",
+  "timeLimitMin": 5,
+  "sound": "ee",
+  "lesson": [
+    {
+      "title": "ee",
+      "body": "**e** and **e** together: **ee**\n\n🌳 tr**ee**   🐝 b**ee**   🐑 sh**ee**p",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ee</text></svg>",
+      "say": "Here are two letters that work together: E and E. They make the sound at the end of tree and bee, and in the middle of sheep. Say them with me: tree, bee, sheep."
+    },
+    {
+      "title": "ee words",
+      "body": "f**ee**t   s**ee**d   gr**ee**n",
+      "say": "You can hear the same sound in feet, seed and green."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ee",
+      "prompt": "Which one ends like **tree**?",
+      "say": "Which one ends like tree? Cat, dog, bee or sun?",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐝",
+        "☀️"
+      ],
+      "answer": 2,
+      "explanation": "Bee ends like tree. They both end with E and E."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ee",
+      "prompt": "**Sheep** has a long sound in its middle. Which **two** pictures have it too?",
+      "say": "Tap the two that have the sound from the middle of sheep. Tree, pig, cheese or duck?",
+      "choices": [
+        "🌳",
+        "🐷",
+        "🧀",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Tree and cheese have the same sound as sheep."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ee",
+      "prompt": "🐑 Which letters are in the middle of **sheep**?",
+      "say": "Look at the sheep. Which letters are in the middle of sheep?",
+      "choices": [
+        "e",
+        "ee",
+        "ai",
+        "i"
+      ],
+      "answer": 1,
+      "explanation": "Sheep has E and E in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🐑 Build the word. Tap the letters in order.",
+      "say": "Build the word sheep. Tap the letters in order.",
+      "items": [
+        "sh",
+        "ee",
+        "p"
+      ],
+      "explanation": "Sheep is S H, then E E, then P."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🌳 Build the word. Tap the letters in order.",
+      "say": "Build the word tree. Tap the letters in order.",
+      "items": [
+        "t",
+        "r",
+        "ee"
+      ],
+      "explanation": "Tree is T, R, then E E."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **bee**",
+      "say": "Read the word. Which picture matches it? Tree, bed, bee or sheep?",
+      "choices": [
+        "🌳",
+        "🛏️",
+        "🐝",
+        "🐑"
+      ],
+      "answer": 2,
+      "explanation": "The word says bee."
+    },
+    {
+      "id": "q7",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **feet**.",
+      "say": "Find the word feet. Tap it.",
+      "choices": [
+        "fit",
+        "seed",
+        "feet",
+        "fat"
+      ],
+      "answer": 2,
+      "explanation": "Feet is F, then E E, then T."
+    }
+  ]
+}

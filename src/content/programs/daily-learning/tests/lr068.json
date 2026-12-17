@@ -1,0 +1,94 @@
+{
+  "id": "lr068",
+  "programId": "daily-learning",
+  "order": 5068,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "The Goat in the Boat",
+  "blurb": "A goat, a frog, a duck and an ant in a little boat. Will it tip?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "ck",
+    "e",
+    "u",
+    "r",
+    "h",
+    "b",
+    "f",
+    "l",
+    "w",
+    "sh",
+    "th",
+    "nk",
+    "oa"
+  ],
+  "needsWords": [
+    "a",
+    "the",
+    "is",
+    "and",
+    "to",
+    "little",
+    "all"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Goat in the Boat",
+      "kind": "Story",
+      "body": "A goat sits in a little boat. The boat floats on the pond.\n\nA frog hops in. Then a duck hops in. The boat sinks a bit.\n\nThen Pip the ant hops in. Tip! The boat tips up!\n\nSplash! The goat, the frog and the duck swim to the bank.\n\nAnd Pip? Pip sits on the goat's back. Pip is not wet at all!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#DFF1FB'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(0 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(45 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(90 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(135 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(180 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(225 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(270 280 35)'/><line x1='280' y1='13' x2='280' y2='6' stroke='#F5B700' stroke-width='3' stroke-linecap='round' transform='rotate(315 280 35)'/><circle cx='280' cy='35' r='18' fill='#FFD43B'/><rect x='0' y='120' width='320' height='80' fill='#9BD27A'/><ellipse cx='170' cy='162' rx='150' ry='34' fill='#4DABF7'/><path d='M70 150.4 L150 150.4 L138.8 168 L81.2 168 Z' fill='#E8590C'/><rect x='70' y='148' width='80' height='4' fill='#FFF'/><ellipse cx='92' cy='144' rx='3' ry='5' fill='#4DABF7' transform='rotate(-40 92 144)'/><ellipse cx='100' cy='134' rx='3' ry='5' fill='#4DABF7' transform='rotate(-20 100 134)'/><ellipse cx='110' cy='130' rx='3' ry='5' fill='#4DABF7' transform='rotate(0 110 130)'/><ellipse cx='120' cy='134' rx='3' ry='5' fill='#4DABF7' transform='rotate(20 120 134)'/><ellipse cx='128' cy='144' rx='3' ry='5' fill='#4DABF7' transform='rotate(40 128 144)'/><text x='200' y='156' font-size='40' text-anchor='middle' dominant-baseline='central'>🐐</text><g transform='translate(4 12)'><line x1='203.2' y1='130.4' x2='199.7' y2='136' stroke='#333' stroke-width='1.1' stroke-linecap='round'/><line x1='206' y1='130.4' x2='206' y2='136' stroke='#333' stroke-width='1.1' stroke-linecap='round'/><line x1='208.8' y1='130.4' x2='212.3' y2='136' stroke='#333' stroke-width='1.1' stroke-linecap='round'/><ellipse cx='198.3' cy='128.3' rx='4.9' ry='4.2' fill='#5B3A29'/><ellipse cx='206' cy='128.3' rx='3.5' ry='3.1' fill='#5B3A29'/><circle cx='213' cy='126.2' r='3.8' fill='#5B3A29'/><path d='M214.4 123.4 Q216.5 117.8 219.3 118.5' fill='none' stroke='#333' stroke-width='1'/><circle cx='214.4' cy='125.5' r='1' fill='#fff'/></g><text x='250' y='168' font-size='22' text-anchor='middle' dominant-baseline='central'>🐸</text><text x='70' y='170' font-size='24' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='120' y='110' font-family='sans-serif' font-size='18' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>splash!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Who hops in last?",
+      "say": "Who hops in last? A frog, a duck, a goat or an ant?",
+      "choices": [
+        "🐸",
+        "🦆",
+        "🐐",
+        "🐜"
+      ],
+      "answer": 3,
+      "explanation": "Pip the ant hops in last."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "Where does Pip sit at the end?",
+      "say": "Where does Pip sit at the end? On the goat, on the frog, on the duck or on a log?",
+      "choices": [
+        "🐐",
+        "🐸",
+        "🦆",
+        "🪵"
+      ],
+      "answer": 0,
+      "explanation": "Pip sits on the goat's back."
+    }
+  ]
+}

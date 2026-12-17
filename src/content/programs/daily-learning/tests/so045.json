@@ -1,0 +1,136 @@
+{
+  "id": "so045",
+  "programId": "daily-learning",
+  "order": 4045,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ow",
+  "blurb": "Two letters, one sound: ow, like in cow!",
+  "timeLimitMin": 5,
+  "sound": "ow",
+  "lesson": [
+    {
+      "title": "ow",
+      "body": "**o** and **w** together: **ow**\n\n🐄 c**ow**   🦉 **ow**l   t**ow**n",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ow</text></svg>",
+      "say": "Here are two letters that work together: O and W. They make the sound at the end of cow, at the start of owl, and in the middle of town. Say them with me: cow, owl, town."
+    },
+    {
+      "title": "ow words",
+      "body": "h**ow**   n**ow**   d**ow**n   br**ow**n",
+      "say": "You can hear it in how, now, down and brown too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ow",
+      "prompt": "Which one has the sound you hear in **cow**?",
+      "say": "Which one has the sound you hear in cow? Frog, owl, fish or cat?",
+      "choices": [
+        "🐸",
+        "🦉",
+        "🐟",
+        "🐱"
+      ],
+      "answer": 1,
+      "explanation": "Owl has the sound you hear in cow. They both have the letter O and the letter W."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ow",
+      "prompt": "Tap the **two** with the sound you hear in **cow**.",
+      "say": "Tap the two that have the sound you hear in cow. Crown, dog, owl or bee?",
+      "choices": [
+        "👑",
+        "🐶",
+        "🦉",
+        "🐝"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Crown and owl have the sound you hear in cow."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ow",
+      "prompt": "👑 Which letters are in the middle of **crown**?",
+      "say": "Look at the crown. Which letters are in the middle of crown?",
+      "choices": [
+        "o",
+        "ow",
+        "oa",
+        "oo"
+      ],
+      "answer": 1,
+      "explanation": "Crown has the letter O and the letter W in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "👑 Build the word. Tap the letters in order.",
+      "say": "Build the word crown. Tap the letters in order.",
+      "items": [
+        "c",
+        "r",
+        "ow",
+        "n"
+      ],
+      "explanation": "Crown is C, R, then the letter O and the letter W, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word town. Tap the letters in order.",
+      "items": [
+        "t",
+        "ow",
+        "n"
+      ],
+      "explanation": "Town is T, then the letter O and the letter W, then N."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **owl**",
+      "say": "Read the word. Which picture matches it? Cow, moon, owl or crown?",
+      "choices": [
+        "🐄",
+        "🌙",
+        "🦉",
+        "👑"
+      ],
+      "answer": 2,
+      "explanation": "The word says owl."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ow",
+      "prompt": "Tap the **two** words with **ow**.",
+      "say": "Find the two words with the letter O and the letter W. Tap them.",
+      "sentence": "The cow is brown",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Cow and brown have the letter O and the letter W."
+    }
+  ]
+}

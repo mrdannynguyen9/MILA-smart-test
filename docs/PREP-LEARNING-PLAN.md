@@ -115,6 +115,38 @@ Same formats and rules as Term 1 (content guide, "Daily Learning: Prep"); writer
   and simple money (coins, buying one thing), 3D objects around us (ball, box, can, cone). Codes VC2MFN01–N06,
   VC2MFM01, VC2MFSP01.
 
+### Prep Term 3 (written and reviewed 2026-12-17)
+
+Same formats and rules; writers plus independent reviewers.
+- **Sound of the Day** so037–so048 (order 4037–4048), vowel sounds with two or three letters, in this order:
+  **ai, ee, igh, oa, oo, ar, or, ur, ow, oi, er, ear** (ai as in *rain*, ee *tree*, igh *night*, oa *boat*,
+  oo *moon* and *book*, ar *car*, or *fork*, ur *burn*, ow *cow*, oi *coin*, er *letter*, ear *ear*).
+  Codes VC2EFLY03–06.
+- **Little Reader** lr061–lr090 (order 5061–5090): stories that bring in these sounds as they arrive, 50–90 words,
+  Magic Words up to about number 60.
+- **Magic Words**: 20 more (51–70): could, would, should, people, called, asked, water, where, again, house,
+  about, many, any, two, once, friend, school, because, oh, their.
+- **Maths Fun** mf081–mf120 (order 6081–6120), 8 weekly topics: doubles to 10; making 10; equal groups and
+  sharing; following steps (robot moves, simple paths and directions); comparing and ordering lengths;
+  holds more and heavier (a balance); asking a yes/no question and showing the answers; review.
+  Codes VC2MFN04–N06, VC2MFA01, VC2MFM01, VC2MFSP02, VC2MFST01.
+
+### Prep Term 4 (written 2026-12-17)
+
+Same formats and rules; writers plus independent reviewers.
+- **Sound of the Day** so049–so060 (order 4049–4060), in this order: **air, ay, ou, oy, ir, ue, aw, ew, ea, ie, wh, ph**
+  (air *chair*, ay *day*, ou *cloud*, oy *boy*, ir *girl*, ue *blue*, aw *saw*, ew *new*, ea *eat* (only the sound in
+  *eat*), ie *pie*, wh *when*, ph *phone*). Codes VC2EFLY03–06.
+- **Little Reader** lr091–lr120 (order 5091–5120): stories that bring in these sounds, 60–110 words, more dialogue,
+  Magic Words up to about number 85; the last few are end-of-Prep celebration stories.
+- **Magic Words**: 20 more (71–90): very, every, pretty, only, other, does, goes, done, great, know, these, those,
+  eyes, laugh, half, buy, mother, father, brother, give.
+- **Maths Fun** mf121–mf160 (order 6121–6160), 8 weekly topics: counting on and back on a number line to 20;
+  counting bigger collections (to 30, in tens and ones); parts of numbers in stories; adding and taking away
+  stories (which one is it?); making and finding pattern rules; sorting shapes and objects by their features;
+  days, times and how long things take; end-of-Prep review. Codes VC2MFN01–N06, VC2MFA01, VC2MFM01, VC2MFM02,
+  VC2MFSP01, VC2MFST01.
+
 ## 8. How it is built (for the record)
 
 - The same **`daily-learning`** program and engine as his brother's (checklist, order, review screens, records saved as

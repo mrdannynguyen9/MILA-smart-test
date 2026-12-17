@@ -1,0 +1,96 @@
+{
+  "id": "mf112",
+  "programId": "daily-learning",
+  "order": 6112,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Which Answer Got More?",
+  "blurb": "Yes or no: which row is longer?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Which got more?",
+      "body": "The rows are lined up. **The longer row got more.**",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🎤</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><polygon points='150,85 154,94.5 164.3,95.4 156.4,102.1 158.8,112.1 150,106.8 141.2,112.1 143.6,102.1 135.7,95.4 146,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,85 200,94.5 210.3,95.4 202.4,102.1 204.8,112.1 196,106.8 187.2,112.1 189.6,102.1 181.7,95.4 192,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,85 246,94.5 256.3,95.4 248.4,102.1 250.8,112.1 242,106.8 233.2,112.1 235.6,102.1 227.7,95.4 238,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='288,85 292,94.5 302.3,95.4 294.4,102.1 296.8,112.1 288,106.8 279.2,112.1 281.6,102.1 273.7,95.4 284,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='334,85 338,94.5 348.3,95.4 340.4,102.1 342.8,112.1 334,106.8 325.2,112.1 327.6,102.1 319.7,95.4 330,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><polygon points='150,145 154,154.5 164.3,155.4 156.4,162.1 158.8,172.1 150,166.8 141.2,172.1 143.6,162.1 135.7,155.4 146,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,145 200,154.5 210.3,155.4 202.4,162.1 204.8,172.1 196,166.8 187.2,172.1 189.6,162.1 181.7,155.4 192,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+      "say": "We asked: do you like singing? The stars are lined up, so we can compare the rows. The yes row is longer. So more children said yes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "More yes or more no?",
+      "say": "We asked: do you like broccoli? Did more children say yes, or more say no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🥦</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='196' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='190.8' cy='97' r='1.8' fill='#333'/><circle cx='201.2' cy='97' r='1.8' fill='#333'/><path d='M 189.2 103 Q 196 109.8 202.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><circle cx='150' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='196' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='190.8' cy='157' r='1.8' fill='#333'/><circle cx='201.2' cy='157' r='1.8' fill='#333'/><path d='M 189.2 163 Q 196 169.8 202.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='242' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='236.8' cy='157' r='1.8' fill='#333'/><circle cx='247.2' cy='157' r='1.8' fill='#333'/><path d='M 235.2 163 Q 242 169.8 248.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='288' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='282.8' cy='157' r='1.8' fill='#333'/><circle cx='293.2' cy='157' r='1.8' fill='#333'/><path d='M 281.2 163 Q 288 169.8 294.8 163' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='334' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='328.8' cy='157' r='1.8' fill='#333'/><circle cx='339.2' cy='157' r='1.8' fill='#333'/><path d='M 327.2 163 Q 334 169.8 340.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "More children said no. The no row is longer."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which got fewer?",
+      "say": "We asked: do you have a cat? Which answer did fewer children give? Yes or no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🐱</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><circle cx='150' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='97' r='1.8' fill='#333'/><circle cx='155.2' cy='97' r='1.8' fill='#333'/><path d='M 143.2 103 Q 150 109.8 156.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='196' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='190.8' cy='97' r='1.8' fill='#333'/><circle cx='201.2' cy='97' r='1.8' fill='#333'/><path d='M 189.2 103 Q 196 109.8 202.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='242' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='236.8' cy='97' r='1.8' fill='#333'/><circle cx='247.2' cy='97' r='1.8' fill='#333'/><path d='M 235.2 103 Q 242 109.8 248.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='288' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='282.8' cy='97' r='1.8' fill='#333'/><circle cx='293.2' cy='97' r='1.8' fill='#333'/><path d='M 281.2 103 Q 288 109.8 294.8 103' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><circle cx='150' cy='160' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='144.8' cy='157' r='1.8' fill='#333'/><circle cx='155.2' cy='157' r='1.8' fill='#333'/><path d='M 143.2 163 Q 150 169.8 156.8 163' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "Fewer children said no. The no row is shorter."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Yes, no, or the same?",
+      "say": "We asked: do you like swimming? Did more say yes, more say no, or is it the same?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🏊</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><polygon points='150,85 154,94.5 164.3,95.4 156.4,102.1 158.8,112.1 150,106.8 141.2,112.1 143.6,102.1 135.7,95.4 146,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,85 200,94.5 210.3,95.4 202.4,102.1 204.8,112.1 196,106.8 187.2,112.1 189.6,102.1 181.7,95.4 192,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,85 246,94.5 256.3,95.4 248.4,102.1 250.8,112.1 242,106.8 233.2,112.1 235.6,102.1 227.7,95.4 238,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><polygon points='150,145 154,154.5 164.3,155.4 156.4,162.1 158.8,172.1 150,166.8 141.2,172.1 143.6,162.1 135.7,155.4 146,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,145 200,154.5 210.3,155.4 202.4,162.1 204.8,172.1 196,166.8 187.2,172.1 189.6,162.1 181.7,155.4 192,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,145 246,154.5 256.3,155.4 248.4,162.1 250.8,172.1 242,166.8 233.2,172.1 235.6,162.1 227.7,155.4 238,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no",
+        "🟰 the same"
+      ],
+      "answer": 2,
+      "explanation": "It is the same. Both rows have three stars."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many more said yes?",
+      "say": "We asked: do you like rainbows? How many more children said yes than no? Two, three or five?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🌈</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><polygon points='150,85 154,94.5 164.3,95.4 156.4,102.1 158.8,112.1 150,106.8 141.2,112.1 143.6,102.1 135.7,95.4 146,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,85 200,94.5 210.3,95.4 202.4,102.1 204.8,112.1 196,106.8 187.2,112.1 189.6,102.1 181.7,95.4 192,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,85 246,94.5 256.3,95.4 248.4,102.1 250.8,112.1 242,106.8 233.2,112.1 235.6,102.1 227.7,95.4 238,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='288,85 292,94.5 302.3,95.4 294.4,102.1 296.8,112.1 288,106.8 279.2,112.1 281.6,102.1 273.7,95.4 284,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='334,85 338,94.5 348.3,95.4 340.4,102.1 342.8,112.1 334,106.8 325.2,112.1 327.6,102.1 319.7,95.4 330,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><polygon points='150,145 154,154.5 164.3,155.4 156.4,162.1 158.8,172.1 150,166.8 141.2,172.1 143.6,162.1 135.7,155.4 146,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,145 200,154.5 210.3,155.4 202.4,162.1 204.8,172.1 196,166.8 187.2,172.1 189.6,162.1 181.7,155.4 192,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,145 246,154.5 256.3,155.4 248.4,162.1 250.8,172.1 242,166.8 233.2,172.1 235.6,162.1 227.7,155.4 238,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Two more said yes. Five said yes and three said no, so the yes row has two extra."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "More yes or more no?",
+      "say": "We asked: do you like puppies? Did more children say yes, or more say no?",
+      "image": "<svg viewBox='0 0 390 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='390' height='200' fill='#FFFFFF'/><rect x='0' y='0' width='390' height='60' rx='12' fill='#FFF6D6'/><text x='195' y='31' font-size='38' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='235' y='34' font-size='30' font-family='sans-serif' font-weight='bold' fill='#E07B2E' text-anchor='middle' dominant-baseline='central'>?</text><rect x='5' y='75' width='380' height='50' rx='10' fill='#E5F6E0'/><text x='35' y='100' font-size='28' text-anchor='middle' dominant-baseline='central'>👍</text><text x='85' y='100' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>yes</text><polygon points='150,85 154,94.5 164.3,95.4 156.4,102.1 158.8,112.1 150,106.8 141.2,112.1 143.6,102.1 135.7,95.4 146,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,85 200,94.5 210.3,95.4 202.4,102.1 204.8,112.1 196,106.8 187.2,112.1 189.6,102.1 181.7,95.4 192,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,85 246,94.5 256.3,95.4 248.4,102.1 250.8,112.1 242,106.8 233.2,112.1 235.6,102.1 227.7,95.4 238,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='288,85 292,94.5 302.3,95.4 294.4,102.1 296.8,112.1 288,106.8 279.2,112.1 281.6,102.1 273.7,95.4 284,94.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><rect x='5' y='135' width='380' height='50' rx='10' fill='#FDE7E2'/><text x='35' y='160' font-size='28' text-anchor='middle' dominant-baseline='central'>👎</text><text x='85' y='160' font-size='20' font-family='sans-serif' font-weight='bold' fill='#333' text-anchor='middle' dominant-baseline='central'>no</text><polygon points='150,145 154,154.5 164.3,155.4 156.4,162.1 158.8,172.1 150,166.8 141.2,172.1 143.6,162.1 135.7,155.4 146,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='196,145 200,154.5 210.3,155.4 202.4,162.1 204.8,172.1 196,166.8 187.2,172.1 189.6,162.1 181.7,155.4 192,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/><polygon points='242,145 246,154.5 256.3,155.4 248.4,162.1 250.8,172.1 242,166.8 233.2,172.1 235.6,162.1 227.7,155.4 238,154.5' fill='#FBC02D' stroke='#C77700' stroke-width='1.5' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "More children said yes. The yes row is longer."
+    }
+  ]
+}

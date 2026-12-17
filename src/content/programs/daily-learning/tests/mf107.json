@@ -1,0 +1,95 @@
+{
+  "id": "mf107",
+  "programId": "daily-learning",
+  "order": 6107,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFM01"
+  ],
+  "title": "Which Holds More?",
+  "blurb": "Big, bigger, biggest!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Holds more",
+      "body": "These buckets are the same shape. **The bigger bucket holds more.**",
+      "image": "<svg viewBox='0 0 370 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='370' height='260' fill='#FFFFFF'/><rect x='0' y='240' width='370' height='20' fill='#D7CCC8'/><polygon points='79.5,237 120.5,237 126.9,185.8 73.1,185.8' fill='#64B5F6'/><path d='M 66.8 170 L 75.5 240 L 124.5 240 L 133.2 170' fill='none' stroke='#E53935' stroke-width='5' stroke-linejoin='round'/><path d='M 66.8 170 Q 100 131.5 133.2 170' fill='none' stroke='#37474F' stroke-width='3'/><polygon points='221.5,237 318.5,237 332.9,121.8 207.1,121.8' fill='#64B5F6'/><path d='M 198.8 90 L 217.5 240 L 322.5 240 L 341.2 90' fill='none' stroke='#43A047' stroke-width='5' stroke-linejoin='round'/><path d='M 198.8 90 Q 270 7.5 341.2 90' fill='none' stroke='#37474F' stroke-width='3'/></svg>",
+      "say": "These two buckets are the same shape, but one is much bigger. The big green bucket holds more water. The small red bucket holds less."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which jug holds the most?",
+      "say": "These jugs are the same shape. Which jug holds the most? Red, blue or green?",
+      "image": "<svg viewBox='0 0 525 230' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='525' height='230' fill='#FFFFFF'/><rect x='0' y='210' width='525' height='20' fill='#D7CCC8'/><path d='M 52.5 104 L 62.5 120 L 62.5 210 L 132.5 210 L 132.5 110' fill='none' stroke='#E53935' stroke-width='5' stroke-linejoin='round'/><path d='M 132.5 130 C 162.5 130 162.5 180 132.5 180' fill='none' stroke='#E53935' stroke-width='6'/><path d='M 196.5 44 L 206.5 60 L 206.5 210 L 318.5 210 L 318.5 50' fill='none' stroke='#1E88E5' stroke-width='5' stroke-linejoin='round'/><path d='M 318.5 82 C 366.5 82 366.5 162 318.5 162' fill='none' stroke='#1E88E5' stroke-width='6'/><path d='M 393 134 L 403 150 L 403 210 L 452 210 L 452 140' fill='none' stroke='#43A047' stroke-width='5' stroke-linejoin='round'/><path d='M 452 154 C 473 154 473 189 452 189' fill='none' stroke='#43A047' stroke-width='6'/></svg>",
+      "choices": [
+        "🟥",
+        "🟦",
+        "🟩"
+      ],
+      "answer": 1,
+      "explanation": "The blue jug holds the most. It is the biggest jug."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which glass holds the least?",
+      "say": "These glasses are the same shape. Which glass holds the least? Purple, orange or green?",
+      "image": "<svg viewBox='0 0 420 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='240' fill='#FFFFFF'/><rect x='0' y='215' width='420' height='25' fill='#D7CCC8'/><path d='M 36.6 75 L 36.6 215 L 123.4 215 L 123.4 75' fill='none' stroke='#8E24AA' stroke-width='5' stroke-linejoin='round'/><path d='M 191.4 155 L 191.4 215 L 228.6 215 L 228.6 155' fill='none' stroke='#FB8C00' stroke-width='5' stroke-linejoin='round'/><path d='M 309 115 L 309 215 L 371 215 L 371 115' fill='none' stroke='#43A047' stroke-width='5' stroke-linejoin='round'/></svg>",
+      "choices": [
+        "🟪",
+        "🟧",
+        "🟩"
+      ],
+      "answer": 1,
+      "explanation": "The orange glass holds the least. It is the smallest glass."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Put them in order: holds the least first.",
+      "say": "Put the buckets in order. Tap the one that holds the least first, then the middle one, then the one that holds the most.",
+      "image": "<svg viewBox='0 0 540 260' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='540' height='260' fill='#FFFFFF'/><rect x='0' y='240' width='540' height='20' fill='#D7CCC8'/><path d='M 47.8 130 L 61.5 240 L 138.5 240 L 152.2 130' fill='none' stroke='#E53935' stroke-width='5' stroke-linejoin='round'/><path d='M 47.8 130 Q 100 69.5 152.2 130' fill='none' stroke='#37474F' stroke-width='3'/><path d='M 198.8 90 L 217.5 240 L 322.5 240 L 341.2 90' fill='none' stroke='#1E88E5' stroke-width='5' stroke-linejoin='round'/><path d='M 198.8 90 Q 270 7.5 341.2 90' fill='none' stroke='#37474F' stroke-width='3'/><path d='M 409.1 175 L 417.2 240 L 462.8 240 L 470.9 175' fill='none' stroke='#FDD835' stroke-width='5' stroke-linejoin='round'/><path d='M 409.1 175 Q 440 139.2 470.9 175' fill='none' stroke='#37474F' stroke-width='3'/></svg>",
+      "items": [
+        "🟨",
+        "🟥",
+        "🟦"
+      ],
+      "explanation": "The yellow bucket holds the least, then the red bucket, and the blue bucket holds the most."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.measure",
+      "prompt": "Put them in order: holds the most first.",
+      "say": "This time, start with the biggest! Tap the one that holds the most water first. A cup, a bath and a bucket.",
+      "items": [
+        "🛁",
+        "🪣",
+        "☕"
+      ],
+      "explanation": "A bath holds the most, then a bucket, and a cup holds the least."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which holds more?",
+      "say": "We filled the green jug and poured it all into the purple jug. Look, the purple jug is not full. Which holds more? Green or purple?",
+      "image": "<svg viewBox='0 0 440 250' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='440' height='250' fill='#FFFFFF'/><rect x='0' y='225' width='440' height='25' fill='#D7CCC8'/><path d='M 45 119 L 55 135 L 55 225 L 125 225 L 125 125' fill='none' stroke='#43A047' stroke-width='5' stroke-linejoin='round'/><path d='M 125 145 C 155 145 155 195 125 195' fill='none' stroke='#43A047' stroke-width='6'/><line x1='182' y1='110' x2='262' y2='110' stroke='#1E88E5' stroke-width='5' stroke-linecap='round'/><polyline points='248.1,118 262,110 248.1,102' fill='none' stroke='#1E88E5' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/><text x='222' y='80' font-size='26' text-anchor='middle' dominant-baseline='central'>💧</text><rect x='295.5' y='171.6' width='99' height='50.4' fill='#64B5F6'/><path d='M 282.5 69 L 292.5 85 L 292.5 225 L 397.5 225 L 397.5 75' fill='none' stroke='#8E24AA' stroke-width='5' stroke-linejoin='round'/><path d='M 397.5 105 C 442.5 105 442.5 180 397.5 180' fill='none' stroke='#8E24AA' stroke-width='6'/></svg>",
+      "choices": [
+        "🟩",
+        "🟪"
+      ],
+      "answer": 1,
+      "explanation": "The purple jug holds more. The water from the green jug did not fill it up."
+    }
+  ]
+}

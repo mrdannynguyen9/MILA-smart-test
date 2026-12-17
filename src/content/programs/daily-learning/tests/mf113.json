@@ -1,0 +1,103 @@
+{
+  "id": "mf113",
+  "programId": "daily-learning",
+  "order": 6113,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFST01"
+  ],
+  "title": "Make a Picture Graph",
+  "blurb": "One block for each answer!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A block graph",
+      "body": "Each child puts **one block** on their answer. **The tallest tower got the most.**",
+      "image": "<svg viewBox='0 0 340 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='340' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='325' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='60' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='246' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='238' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='270' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "say": "We asked: which pet do you like best? A cat, a dog or a fish? Each child put one block on top of the pet they chose. The tallest tower is the dog, so most children chose the dog."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which pet got the most?",
+      "say": "Look at the block graph. Which pet did the most children choose? Cat, dog or fish?",
+      "image": "<svg viewBox='0 0 340 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='340' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='325' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='60' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='246' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='238' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='270' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "The dog. The dog tower is the tallest, with five blocks."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many chose fish?",
+      "say": "Look at the block graph. How many children chose the fish? Three, one or two?",
+      "image": "<svg viewBox='0 0 340 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='340' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='325' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='60' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='246' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='238' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='270' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "3",
+        "1",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "Two children chose the fish. The fish tower has two blocks."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which graph is right?",
+      "say": "Four children chose apple and two children chose banana. Which graph shows that? Tap it.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 240 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='225' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍎</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍌</text></svg>",
+        "<svg viewBox='0 0 240 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='225' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍎</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍌</text></svg>",
+        "<svg viewBox='0 0 240 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='225' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍎</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🍌</text></svg>"
+      ],
+      "answer": 0,
+      "explanation": "The first graph. It has four blocks on the apple and two blocks on the banana."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Where does the block go?",
+      "say": "Sam likes cats best. Where should Sam put a block? On the cat, the dog or the fish?",
+      "image": "<svg viewBox='0 0 340 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='340' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='325' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐱</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='146' y='60' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐶</text><rect x='246' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='238' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='270' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐟</text></svg>",
+      "choices": [
+        "🐱",
+        "🐶",
+        "🐟"
+      ],
+      "answer": 0,
+      "explanation": "On the cat. Sam chose the cat, so his block goes on the cat tower."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "Which pet got the fewest?",
+      "say": "We asked another class. Which pet did the fewest children choose? Rabbit, turtle or bird?",
+      "image": "<svg viewBox='0 0 340 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='340' height='330' fill='#FFFFFF'/><line x1='15' y1='260' x2='325' y2='260' stroke='#37474F' stroke-width='3'/><rect x='46' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='46' y='100' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='38' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='70' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐰</text><rect x='146' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='138' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='170' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐢</text><rect x='246' y='220' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='180' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='246' y='140' width='48' height='40' rx='4' fill='#FB8C00' stroke='#37474F' stroke-width='2'/><rect x='238' y='268' width='64' height='54' rx='10' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='270' y='295' font-size='36' text-anchor='middle' dominant-baseline='central'>🐦</text></svg>",
+      "choices": [
+        "🐰",
+        "🐢",
+        "🐦"
+      ],
+      "answer": 1,
+      "explanation": "The turtle. The turtle tower is the shortest, with only one block."
+    }
+  ]
+}

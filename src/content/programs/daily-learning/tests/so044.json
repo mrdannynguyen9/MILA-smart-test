@@ -1,0 +1,135 @@
+{
+  "id": "so044",
+  "programId": "daily-learning",
+  "order": 4044,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ur",
+  "blurb": "Two letters, one sound: ur, like in surf!",
+  "timeLimitMin": 5,
+  "sound": "ur",
+  "lesson": [
+    {
+      "title": "ur",
+      "body": "**u** and **r** together: **ur**\n\nb**ur**n   t**ur**n   🏄 s**ur**f",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ur</text></svg>",
+      "say": "Here are two letters that work together: U and R. They make the sound in the middle of burn, turn and surf. Say them with me: burn, turn, surf."
+    },
+    {
+      "title": "ur words",
+      "body": "f**ur**   h**ur**t   ch**ur**ch",
+      "say": "You can hear it in fur, hurt and church too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.ur",
+      "prompt": "Which one has the same sound as the middle of **burn**?",
+      "say": "Which one has the same sound as the middle of burn? Cat, burger, duck or fish?",
+      "choices": [
+        "🐱",
+        "🍔",
+        "🦆",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Burger has the same sound as burn. They both have the letter U and the letter R."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.ur",
+      "prompt": "Listen for the sound in **surf**. Which **two** pictures have it?",
+      "say": "Tap the two that have the same sound as the middle of surf. Bus, burger, dog or turkey?",
+      "choices": [
+        "🚌",
+        "🍔",
+        "🐶",
+        "🦃"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Burger and turkey have the same sound as surf."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.ur",
+      "prompt": "Which letters are in the middle of **turn**?",
+      "say": "Listen: turn. Which letters are in the middle of turn?",
+      "choices": [
+        "u",
+        "ur",
+        "or",
+        "ar"
+      ],
+      "answer": 1,
+      "explanation": "Turn has the letter U and the letter R in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🏄 Build the word. Tap the letters in order.",
+      "say": "Build the word surf. Tap the letters in order.",
+      "items": [
+        "s",
+        "ur",
+        "f"
+      ],
+      "explanation": "Surf is S, then the letter U and the letter R, then F."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word burn. Tap the letters in order.",
+      "items": [
+        "b",
+        "ur",
+        "n"
+      ],
+      "explanation": "Burn is B, then the letter U and the letter R, then N."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **turn**.",
+      "say": "Find the word turn. Tap it.",
+      "choices": [
+        "torn",
+        "turn",
+        "tin",
+        "burn"
+      ],
+      "answer": 1,
+      "explanation": "Turn is T, then the letter U and the letter R, then N."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ur",
+      "prompt": "Tap the **two** words with **ur**.",
+      "say": "Find the two words with the letter U and the letter R. Tap them.",
+      "sentence": "I can surf and turn",
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "Surf and turn have the letter U and the letter R."
+    }
+  ]
+}

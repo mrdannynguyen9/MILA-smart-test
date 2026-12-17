@@ -201,6 +201,7 @@ dates, device, PIN, backup, countdown toggle).
 - **2026-12-17** A child's picture can be changed (parent area → Settings → Child → Picture); 56 pictures to choose from (was 10), in `src/logic/avatars.ts`.
 - **2026-12-17** **Prep Term 2** written by 4 writers and checked by 4 independent reviewers: Sound of the Day so025–so036 (v w x y z zz qu sh ch th ng nk), Little Reader lr031–lr060, Maths Fun mf041–mf080 (numbers to 10 and 20, quick counting, parts of 5 and 10, adding and taking away, how long things take, Australian $1/$2 coins, ball/box/can/cone), Magic Words 31–50. Story checker made stricter: long vowels, vowel pairs, ar/er/or, vowel+w/y, final y, tch and untaught sound pairs (sh, ch, th, ng, nk, qu, ck) are only allowed as Magic Words; qu counts as one sound.
 - **2026-12-17** The Daily Learning screen (opened directly when Daily Test is off, e.g. for a Prep child) now has 🔄 Switch child / "Not …?" like the home screen.
+- **2026-12-17** **Prep Term 3** written by 4 writers and checked by 4 independent reviewers: Sound of the Day so037–so048 (ai ee igh oa oo ar or ur ow oi er ear), Little Reader lr061–lr090, Maths Fun mf081–mf120 (doubles, making 10, sharing, bee-robot steps and map paths, comparing lengths, holds more and heavier, yes/no surveys, review), Magic Words 51–70. The story checker accepts taught vowel sound pairs. Magic Words 71–90 and Term 4 sound skills added for Term 4.
 
 ## 7. Open items / next steps
 - Write NAPLAN Full Tests batches 3 (days 41–60) and 4 (61–80) before they run out (rotation N, R, C, W).
@@ -209,7 +210,7 @@ dates, device, PIN, backup, countdown toggle).
 - Programs still to create when due (banner reminds): NAPLAN Year 5 (March 2029 for the elder child).
 - Year 3 NAPLAN 2027 confirmed 10–22 March (target date 10 March is right).
 - New question styles for real-test practice: drop-down lists, tap on a picture (hot spot), drag and drop.
-- Prep Daily Learning: write Prep Term 3 (vowel pairs ai ee igh oa oo, ar or er, more stories and Maths Fun) before Term 3 2027; add the younger child's profile and turn on Daily Learning when Prep starts.
+- Prep Daily Learning: Prep Term 4 is being written (sounds air ay ou oy ir ue aw ew ea ie wh ph); add the younger child's profile and turn on Daily Learning when Prep starts.
 - Add more practice topics as weak areas show up in reports (e.g. time, fractions).
 - Daily Learning next: Year 3 Term 3 blocks (sk081+, rd081+, pd081+, sp017+, Quick Write prompts 81+). See DAILY-LEARNING-PLAN.md.
 - Deferred: scheduled task that writes blocks automatically; "One more?" extra practice button.

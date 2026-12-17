@@ -1,0 +1,110 @@
+{
+  "id": "mf117",
+  "programId": "daily-learning",
+  "order": 6117,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN04",
+    "VC2MFN05",
+    "VC2MFN06",
+    "VC2MFA01",
+    "VC2MFSP02",
+    "VC2MFM01",
+    "VC2MFST01"
+  ],
+  "title": "Term 3 Review: Part 2",
+  "blurb": "Doubles, tens, sharing and more!",
+  "timeLimitMin": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.addsub",
+      "prompt": "Double four?",
+      "say": "This domino has four dots on each side. Double four. How many dots altogether? Eight, six or nine?",
+      "image": "<svg viewBox='0 0 320 170' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='170' fill='#FFFFFF'/><rect x='10' y='10' width='300' height='150' rx='18' fill='#FFFFFF' stroke='#37474F' stroke-width='4'/><line x1='160' y1='22' x2='160' y2='148' stroke='#37474F' stroke-width='3'/><circle cx='45' cy='45' r='13' fill='#37474F'/><circle cx='125' cy='45' r='13' fill='#37474F'/><circle cx='45' cy='125' r='13' fill='#37474F'/><circle cx='125' cy='125' r='13' fill='#37474F'/><circle cx='195' cy='45' r='13' fill='#37474F'/><circle cx='275' cy='45' r='13' fill='#37474F'/><circle cx='195' cy='125' r='13' fill='#37474F'/><circle cx='275' cy='125' r='13' fill='#37474F'/></svg>",
+      "choices": [
+        "8",
+        "6",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Eight. Double four is four and four more, and that makes eight."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.partwhole",
+      "prompt": "How many yellow?",
+      "say": "The ten frame is full. Some counters are red and some are yellow. How many counters are yellow? Four, six or five?",
+      "image": "<svg viewBox='0 0 240 108' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='240' height='108' fill='#FFFFFF'/><rect x='10' y='10' width='220' height='88' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><line x1='54' y1='10' x2='54' y2='98' stroke='#37474F' stroke-width='2'/><line x1='98' y1='10' x2='98' y2='98' stroke='#37474F' stroke-width='2'/><line x1='142' y1='10' x2='142' y2='98' stroke='#37474F' stroke-width='2'/><line x1='186' y1='10' x2='186' y2='98' stroke='#37474F' stroke-width='2'/><line x1='10' y1='54' x2='230' y2='54' stroke='#37474F' stroke-width='2'/><circle cx='32' cy='32' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='76' cy='32' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='120' cy='32' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='164' cy='32' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='208' cy='32' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='32' cy='76' r='15' fill='#E53935' stroke='#B0A000' stroke-width='0'/><circle cx='76' cy='76' r='15' fill='#FDD835' stroke='#B0A000' stroke-width='1.5'/><circle cx='120' cy='76' r='15' fill='#FDD835' stroke='#B0A000' stroke-width='1.5'/><circle cx='164' cy='76' r='15' fill='#FDD835' stroke='#B0A000' stroke-width='1.5'/><circle cx='208' cy='76' r='15' fill='#FDD835' stroke='#B0A000' stroke-width='1.5'/></svg>",
+      "choices": [
+        "4",
+        "6",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Four are yellow. Six red and four yellow make ten."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Is it fair?",
+      "say": "Three friends shared the biscuits. Is it a fair share? Yes or no?",
+      "image": "<svg viewBox='0 0 440 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='440' height='140' fill='#FFFFFF'/><ellipse cx='80' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='61' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='99' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><ellipse cx='220' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='201' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='239' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><ellipse cx='360' cy='70' rx='62' ry='48' fill='#FFFFFF' stroke='#90A4AE' stroke-width='3'/><text x='322' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='360' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='398' y='70' font-size='34' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "No, it is not fair. One plate has more biscuits than the others."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "Where does the bee go?",
+      "say": "The bee robot follows the arrows: up, across, across. Where does it stop? The apple, the star or the ball?",
+      "image": "<svg viewBox='0 0 230 310' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='230' height='310' fill='#FFFFFF'/><rect x='10' y='10' width='70' height='70' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><rect x='80' y='10' width='70' height='70' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><rect x='150' y='10' width='70' height='70' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><rect x='10' y='80' width='70' height='70' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><rect x='80' y='80' width='70' height='70' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><rect x='150' y='80' width='70' height='70' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><rect x='10' y='150' width='70' height='70' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><rect x='80' y='150' width='70' height='70' fill='#E3F2FD' stroke='#37474F' stroke-width='2'/><rect x='150' y='150' width='70' height='70' fill='#FFF8E1' stroke='#37474F' stroke-width='2'/><g transform='translate(45 185) rotate(-90) scale(0.88)'><polygon points='-23,-5 -34,0 -23,5' fill='#263238'/><ellipse cx='-4' cy='-19' rx='12' ry='8' fill='#FFFFFF' stroke='#90A4AE' stroke-width='2' opacity='0.9'/><ellipse cx='-4' cy='19' rx='12' ry='8' fill='#FFFFFF' stroke='#90A4AE' stroke-width='2' opacity='0.9'/><ellipse cx='0' cy='0' rx='25' ry='17' fill='#FFD54F' stroke='#263238' stroke-width='2.5'/><line x1='-8' y1='-15' x2='-8' y2='15' stroke='#263238' stroke-width='6'/><line x1='5' y1='-15' x2='5' y2='15' stroke='#263238' stroke-width='6'/><circle cx='26' cy='0' r='12' fill='#263238'/><circle cx='31' cy='-5' r='4' fill='#FFFFFF'/><circle cx='31' cy='5' r='4' fill='#FFFFFF'/><circle cx='32.5' cy='-5' r='1.8' fill='#263238'/><circle cx='32.5' cy='5' r='1.8' fill='#263238'/></g><text x='45' y='45' font-size='42' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='185' y='45' font-size='42' text-anchor='middle' dominant-baseline='central'>⭐</text><text x='185' y='115' font-size='42' text-anchor='middle' dominant-baseline='central'>⚽</text><rect x='23' y='240' width='56' height='56' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><g transform='translate(51 268) rotate(-90) scale(0.85)'><line x1='-22' y1='0' x2='18' y2='0' stroke='#1565C0' stroke-width='7' stroke-linecap='round'/><polyline points='6.6,-13.2 22,0 6.6,13.2' fill='none' stroke='#1565C0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='87' y='240' width='56' height='56' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><g transform='translate(115 268) rotate(0) scale(0.85)'><line x1='-22' y1='0' x2='18' y2='0' stroke='#1565C0' stroke-width='7' stroke-linecap='round'/><polyline points='6.6,-13.2 22,0 6.6,13.2' fill='none' stroke='#1565C0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='151' y='240' width='56' height='56' rx='10' fill='#FFFFFF' stroke='#37474F' stroke-width='3'/><g transform='translate(179 268) rotate(0) scale(0.85)'><line x1='-22' y1='0' x2='18' y2='0' stroke='#1565C0' stroke-width='7' stroke-linecap='round'/><polyline points='6.6,-13.2 22,0 6.6,13.2' fill='none' stroke='#1565C0' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+      "choices": [
+        "🍎",
+        "⭐",
+        "⚽"
+      ],
+      "answer": 2,
+      "explanation": "The ball. Up one square, then across two squares, and the bee is at the ball."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.measure",
+      "prompt": "Which is heavier?",
+      "say": "Look at the balance. Which is heavier? The duck or the teddy?",
+      "image": "<svg viewBox='0 0 420 330' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='420' height='330' fill='#FFFFFF'/><rect x='205' y='110' width='10' height='195' fill='#90A4AE'/><polygon points='160,320 260,320 235,300 185,300' fill='#78909C'/><line x1='83.9' y1='78.6' x2='336.1' y2='141.4' stroke='#546E7A' stroke-width='8' stroke-linecap='round'/><circle cx='210' cy='110' r='9' fill='#37474F'/><line x1='83.9' y1='78.6' x2='39.9' y2='148.6' stroke='#78909C' stroke-width='2'/><line x1='83.9' y1='78.6' x2='127.9' y2='148.6' stroke='#78909C' stroke-width='2'/><path d='M 33.9 148.6 Q 83.9 178.6 133.9 148.6 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='83.9' y='121.6' font-size='50' text-anchor='middle' dominant-baseline='central'>🦆</text><line x1='336.1' y1='141.4' x2='292.1' y2='211.4' stroke='#78909C' stroke-width='2'/><line x1='336.1' y1='141.4' x2='380.1' y2='211.4' stroke='#78909C' stroke-width='2'/><path d='M 286.1 211.4 Q 336.1 241.4 386.1 211.4 Z' fill='#B0BEC5' stroke='#546E7A' stroke-width='2'/><text x='336.1' y='184.4' font-size='50' text-anchor='middle' dominant-baseline='central'>🧸</text></svg>",
+      "choices": [
+        "🦆",
+        "🧸"
+      ],
+      "answer": 1,
+      "explanation": "The teddy is heavier. The teddy side went down."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.data",
+      "prompt": "How many chose strawberry?",
+      "say": "Look at the picture graph. How many children chose strawberry? Three, two or four?",
+      "image": "<svg viewBox='0 0 380 140' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='380' height='140' fill='#FFFFFF'/><rect x='5' y='14' width='370' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='19' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='40' font-size='30' text-anchor='middle' dominant-baseline='central'>🍓</text><line x1='95' y1='18' x2='95' y2='62' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='40' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119.8' cy='37' r='1.8' fill='#333'/><circle cx='130.2' cy='37' r='1.8' fill='#333'/><path d='M 118.2 43 Q 125 49.8 131.8 43' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='175' cy='40' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='169.8' cy='37' r='1.8' fill='#333'/><circle cx='180.2' cy='37' r='1.8' fill='#333'/><path d='M 168.2 43 Q 175 49.8 181.8 43' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='225' cy='40' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='219.8' cy='37' r='1.8' fill='#333'/><circle cx='230.2' cy='37' r='1.8' fill='#333'/><path d='M 218.2 43 Q 225 49.8 231.8 43' stroke='#333' stroke-width='1.5' fill='none'/><rect x='5' y='74' width='370' height='52' rx='10' fill='#F3F6FB'/><rect x='12' y='79' width='70' height='42' rx='8' fill='#FFFFFF' stroke='#9AA3B2' stroke-width='2'/><text x='47' y='100' font-size='30' text-anchor='middle' dominant-baseline='central'>🍇</text><line x1='95' y1='78' x2='95' y2='122' stroke='#9AA3B2' stroke-width='2'/><circle cx='125' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='119.8' cy='97' r='1.8' fill='#333'/><circle cx='130.2' cy='97' r='1.8' fill='#333'/><path d='M 118.2 103 Q 125 109.8 131.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='175' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='169.8' cy='97' r='1.8' fill='#333'/><circle cx='180.2' cy='97' r='1.8' fill='#333'/><path d='M 168.2 103 Q 175 109.8 181.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='225' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='219.8' cy='97' r='1.8' fill='#333'/><circle cx='230.2' cy='97' r='1.8' fill='#333'/><path d='M 218.2 103 Q 225 109.8 231.8 103' stroke='#333' stroke-width='1.5' fill='none'/><circle cx='275' cy='100' r='15' fill='#FFD36B' stroke='#C9962B' stroke-width='1.5'/><circle cx='269.8' cy='97' r='1.8' fill='#333'/><circle cx='280.2' cy='97' r='1.8' fill='#333'/><path d='M 268.2 103 Q 275 109.8 281.8 103' stroke='#333' stroke-width='1.5' fill='none'/></svg>",
+      "choices": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "Three children chose strawberry. There are three faces in the strawberry row."
+    }
+  ]
+}

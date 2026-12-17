@@ -1,0 +1,135 @@
+{
+  "id": "so043",
+  "programId": "daily-learning",
+  "order": 4043,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "or",
+  "blurb": "Two letters, one sound: or, like in fork!",
+  "timeLimitMin": 5,
+  "sound": "or",
+  "lesson": [
+    {
+      "title": "or",
+      "body": "**o** and **r** together: **or**\n\n🍴 f**or**k   h**or**n   🌽 c**or**n",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>or</text></svg>",
+      "say": "Here are two letters that work together: O and R. They make the sound in the middle of fork, horn and corn. Say them with me: fork, horn, corn."
+    },
+    {
+      "title": "or words",
+      "body": "sh**or**t   s**or**t   st**or**m",
+      "say": "You can hear it in short, sort and storm too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.or",
+      "prompt": "Stretch out **fork**. Which picture has the same sound after the f?",
+      "say": "Which one has the same middle sound as fork? Frog, cat, corn or fish?",
+      "choices": [
+        "🐸",
+        "🐱",
+        "🌽",
+        "🐟"
+      ],
+      "answer": 2,
+      "explanation": "Corn has the same middle sound as fork."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.or",
+      "prompt": "Pick the **two** pictures that sound like the middle of **corn**.",
+      "say": "Tap the two that have the same middle sound as corn. Duck, fork, dog or horse?",
+      "choices": [
+        "🦆",
+        "🍴",
+        "🐶",
+        "🐴"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Fork and horse have the same middle sound as corn."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.or",
+      "prompt": "🌽 Which letters are in the middle of **corn**?",
+      "say": "Look at the corn. Which letters are in the middle of corn?",
+      "choices": [
+        "o",
+        "ar",
+        "or",
+        "oa"
+      ],
+      "answer": 2,
+      "explanation": "Corn has the letter O and the letter R in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🌽 Build the word. Tap the letters in order.",
+      "say": "Build the word corn. Tap the letters in order.",
+      "items": [
+        "c",
+        "or",
+        "n"
+      ],
+      "explanation": "Corn is C, then the letter O and the letter R, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🍴 Build the word. Tap the letters in order.",
+      "say": "Build the word fork. Tap the letters in order.",
+      "items": [
+        "f",
+        "or",
+        "k"
+      ],
+      "explanation": "Fork is F, then the letter O and the letter R, then K."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **corn**",
+      "say": "Read the word. Which picture matches it? Car, corn, star or horse?",
+      "choices": [
+        "🚗",
+        "🌽",
+        "⭐",
+        "🐴"
+      ],
+      "answer": 1,
+      "explanation": "The word says corn."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.or",
+      "prompt": "Tap the **two** words with **or**.",
+      "say": "Find the two words with the letter O and the letter R. Tap them.",
+      "sentence": "The corn is short",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Corn and short have the letter O and the letter R."
+    }
+  ]
+}

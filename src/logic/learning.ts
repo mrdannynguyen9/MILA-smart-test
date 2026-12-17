@@ -31,7 +31,7 @@ export const ACTIVITIES: ActivityInfo[] = [
 /** Prep (docs/PREP-LEARNING-PLAN.md): short, read aloud, tap answers. Same engine, its own tasks. */
 export const PREP_ACTIVITIES: ActivityInfo[] = [
   { id: 'sound', name: 'Sound of the Day', icon: '🔤', minutes: '3 min', ready: true, blurb: 'Today’s letter and its sound, with pictures.' },
-  { id: 'reader', name: 'Little Reader', icon: '📖', minutes: '4 min', ready: true, blurb: 'A little story to listen to, then read.', waiting: 'Stories open once you know a few sounds' },
+  { id: 'reader', name: 'Little Reader', icon: '📖', minutes: '4 min', ready: true, blurb: 'A little story to listen to, then read.', waiting: 'The next story opens with your next new sound' },
   { id: 'words', name: 'Magic Words', icon: '⭐', minutes: '2 min', ready: true, blurb: 'Find the Magic Words.' },
   { id: 'numbers', name: 'Number Practice', icon: '🔢', minutes: '3 min', ready: true, blurb: 'Counting and numbers with pictures.' },
   { id: 'mathsfun', name: 'Maths Fun', icon: '🧩', minutes: '3 min', ready: true, blurb: 'Patterns, shapes and more.' },

@@ -1,0 +1,135 @@
+{
+  "id": "so039",
+  "programId": "daily-learning",
+  "order": 4039,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "igh",
+  "blurb": "Three letters, one sound: igh, like in night!",
+  "timeLimitMin": 5,
+  "sound": "igh",
+  "lesson": [
+    {
+      "title": "igh",
+      "body": "**i**, **g** and **h** together: **igh**\n\nn**igh**t   💡 l**igh**t   h**igh**",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>igh</text></svg>",
+      "say": "Here are three letters that work together: I, G and H. They make the sound in night, light and high. Say them with me: night, light, high."
+    },
+    {
+      "title": "igh words",
+      "body": "r**igh**t   t**igh**t   br**igh**t",
+      "say": "You can hear it in right, tight and bright too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **light**?",
+      "say": "Which one rhymes with light? Dog, kite, sun or bed?",
+      "choices": [
+        "🐶",
+        "🪁",
+        "☀️",
+        "🛏️"
+      ],
+      "answer": 1,
+      "explanation": "Kite rhymes with light. They end the same way."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.igh",
+      "prompt": "Which letters make the sound in the middle of **night**?",
+      "say": "Listen: night. Which letters make the sound in the middle of night?",
+      "choices": [
+        "i",
+        "ai",
+        "igh",
+        "ee"
+      ],
+      "answer": 2,
+      "explanation": "In night, the letters I, G and H make that sound."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.igh",
+      "prompt": "Tap the **two** words with **igh**.",
+      "say": "Tap the two words with the letters I, G and H.",
+      "choices": [
+        "light",
+        "lit",
+        "high",
+        "hat"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Light and high have the letters I, G and H."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "💡 Build the word. Tap the letters in order.",
+      "say": "Build the word light. Tap the letters in order.",
+      "items": [
+        "l",
+        "igh",
+        "t"
+      ],
+      "explanation": "Light is L, then I G H, then T."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word night. Tap the letters in order.",
+      "items": [
+        "n",
+        "igh",
+        "t"
+      ],
+      "explanation": "Night is N, then I G H, then T."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **light**",
+      "say": "Read the word. Which picture matches it? Kite, light, tree or snail?",
+      "choices": [
+        "🪁",
+        "💡",
+        "🌳",
+        "🐌"
+      ],
+      "answer": 1,
+      "explanation": "The word says light."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.igh",
+      "prompt": "Tap the **two** words with **igh**.",
+      "say": "Find the two words with the letters I, G and H. Tap them.",
+      "sentence": "It is night and the light is on",
+      "answer": [
+        2,
+        5
+      ],
+      "explanation": "Night and light have the letters I, G and H."
+    }
+  ]
+}

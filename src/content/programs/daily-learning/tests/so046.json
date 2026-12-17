@@ -1,0 +1,135 @@
+{
+  "id": "so046",
+  "programId": "daily-learning",
+  "order": 4046,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "oi",
+  "blurb": "Two letters, one sound: oi, like in coin!",
+  "timeLimitMin": 5,
+  "sound": "oi",
+  "lesson": [
+    {
+      "title": "oi",
+      "body": "**o** and **i** together: **oi**\n\n🪙 c**oi**n   b**oi**l   **oi**l",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>oi</text></svg>",
+      "say": "Here are two letters that work together: O and I. They make the sound in coin, boil and oil. Say them with me: coin, boil, oil."
+    },
+    {
+      "title": "oi words",
+      "body": "j**oi**n   s**oi**l   p**oi**nt",
+      "say": "You can hear it in join, soil and point too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "sound.oi",
+      "prompt": "**Coin** has a sound in its middle. Tap the picture with that sound.",
+      "say": "Which one has the same middle sound as coin? Cat, frog, toilet or fish?",
+      "choices": [
+        "🐱",
+        "🐸",
+        "🚽",
+        "🐟"
+      ],
+      "answer": 2,
+      "explanation": "Toilet has the same sound as coin. They both have the letter O and the letter I."
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "skill": "sound.oi",
+      "prompt": "Which **two** pictures have the same sound as the middle of **boil**?",
+      "say": "Tap the two that have the same sound as the middle of boil. Coin, dog, toilet or duck?",
+      "choices": [
+        "🪙",
+        "🐶",
+        "🚽",
+        "🦆"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Coin and toilet have the same sound as boil."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "sound.oi",
+      "prompt": "🪙 Which letters are in the middle of **coin**?",
+      "say": "Look at the coin. Which letters are in the middle of coin?",
+      "choices": [
+        "oa",
+        "oi",
+        "o",
+        "ow"
+      ],
+      "answer": 1,
+      "explanation": "Coin has the letter O and the letter I in the middle."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "🪙 Build the word. Tap the letters in order.",
+      "say": "Build the word coin. Tap the letters in order.",
+      "items": [
+        "c",
+        "oi",
+        "n"
+      ],
+      "explanation": "Coin is C, then the letter O and the letter I, then N."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word boil. Tap the letters in order.",
+      "items": [
+        "b",
+        "oi",
+        "l"
+      ],
+      "explanation": "Boil is B, then the letter O and the letter I, then L."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Find the word **oil**.",
+      "say": "Find the word oil. Tap it.",
+      "choices": [
+        "owl",
+        "oil",
+        "ill",
+        "on"
+      ],
+      "answer": 1,
+      "explanation": "Oil is the letter O and the letter I, then L."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.oi",
+      "prompt": "Tap the **two** words with **oi**.",
+      "say": "Find the two words with the letter O and the letter I. Tap them.",
+      "sentence": "The coin is in the soil",
+      "answer": [
+        1,
+        5
+      ],
+      "explanation": "Coin and soil have the letter O and the letter I."
+    }
+  ]
+}

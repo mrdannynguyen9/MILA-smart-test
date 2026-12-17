@@ -1,0 +1,100 @@
+{
+  "id": "mf095",
+  "programId": "daily-learning",
+  "order": 6095,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFN06"
+  ],
+  "title": "Is It Fair?",
+  "blurb": "Does everyone get the same?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Fair means the same",
+      "body": "Fair means everyone gets **the same**.",
+      "image": "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "say": "Sharing is fair when everyone gets the same. Bear has three cookies. Bunny has three cookies. That is fair!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Is it fair?",
+      "say": "Look at the two plates of cookies. Is this a fair share? Yes or no?",
+      "image": "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='119' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='53' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍪</text></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 1,
+      "explanation": "No, it is not fair. Bear has four cookies and bunny has only two."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Is it fair?",
+      "say": "Bear, bunny and dog share some apples. Is this a fair share? Yes or no?",
+      "image": "<svg viewBox='0 0 500 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='414' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><circle cx='414' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='414' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='381' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='414' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text><text x='447' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍎</text></svg>",
+      "choices": [
+        "👍 yes",
+        "👎 no"
+      ],
+      "answer": 0,
+      "explanation": "Yes, it is fair. Bear, bunny and dog have three apples each."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Who has more?",
+      "say": "Who has more strawberries? Bear or bunny?",
+      "image": "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='119' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='53' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text></svg>",
+      "choices": [
+        "🐻",
+        "🐰"
+      ],
+      "answer": 0,
+      "explanation": "Bear has more. Five strawberries is more than three."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "How many should bear give?",
+      "say": "Bear has five strawberries and bunny has three. How many should bear give to bunny to make it fair? One, two or three?",
+      "image": "<svg viewBox='0 0 336 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='119' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='53' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🍓</text></svg>",
+      "choices": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Bear gives one. Then bear and bunny both have four."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.share",
+      "prompt": "Which one is fair?",
+      "say": "Bear, bunny and dog share some carrots. Which picture is fair, where everyone gets the same?",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choiceImages": [
+        "<svg viewBox='0 0 500 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='414' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><circle cx='414' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='414' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='381' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='414' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='447' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text></svg>",
+        "<svg viewBox='0 0 500 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='86' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='250' y='143' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='414' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><circle cx='414' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='414' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='381' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='447' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text></svg>",
+        "<svg viewBox='0 0 500 222' xmlns='http://www.w3.org/2000/svg'><text x='86' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐻</text><circle cx='86' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='86' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='53' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='119' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='250' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐰</text><circle cx='250' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='250' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='217' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='283' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='414' y='36' font-size='52' text-anchor='middle' dominant-baseline='central'>🐶</text><circle cx='414' cy='143' r='70' fill='#FFFFFF' stroke='#B0BEC5' stroke-width='4'/><circle cx='414' cy='143' r='56' fill='none' stroke='#ECEFF1' stroke-width='3'/><text x='381' y='110' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text><text x='447' y='176' font-size='40' text-anchor='middle' dominant-baseline='central'>🥕</text></svg>"
+      ],
+      "answer": 2,
+      "explanation": "Two, two and two is fair. Everyone has two carrots."
+    }
+  ]
+}

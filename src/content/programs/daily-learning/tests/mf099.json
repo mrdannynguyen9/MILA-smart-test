@@ -1,0 +1,113 @@
+{
+  "id": "mf099",
+  "programId": "daily-learning",
+  "order": 6099,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01",
+    "VC2MFSP02"
+  ],
+  "title": "Paths on a Map",
+  "blurb": "Follow the path. Where does it go?",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "A map",
+      "body": "A map shows places, and the paths that join them.",
+      "image": "<svg viewBox='0 0 520 370' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='370' rx='16' fill='#DCEDC8'/><circle class='stone' cx='174' cy='242' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='220' cy='212' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='266' cy='182' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='312' cy='152' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='358' cy='122' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='196.5' cy='307.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='265' cy='309' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='333.5' cy='310.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='90' cy='226.4' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='190.8' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='155.2' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='119.6' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><text x='90' y='300' font-size='64' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='440' y='64' font-size='64' text-anchor='middle' dominant-baseline='central'>🏫</text><text x='440' y='310' font-size='64' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='90' y='46' font-size='60' text-anchor='middle' dominant-baseline='central'>🌳</text></svg>",
+      "say": "This is a map. It shows a house, a school, a beach and a park with a big tree. Paths of stepping stones join the house to each place."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "Follow the red path from the house.",
+      "say": "Follow the red path from the house. Where does it go? The school, the beach or the park?",
+      "image": "<svg viewBox='0 0 520 370' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='370' rx='16' fill='#DCEDC8'/><circle class='stone' cx='174' cy='242' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='220' cy='212' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='266' cy='182' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='312' cy='152' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='358' cy='122' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='196.5' cy='307.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='265' cy='309' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='333.5' cy='310.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='90' cy='226.4' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='190.8' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='155.2' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='119.6' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><text x='90' y='300' font-size='64' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='440' y='64' font-size='64' text-anchor='middle' dominant-baseline='central'>🏫</text><text x='440' y='310' font-size='64' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='90' y='46' font-size='60' text-anchor='middle' dominant-baseline='central'>🌳</text></svg>",
+      "choices": [
+        "🏫",
+        "🏖️",
+        "🌳"
+      ],
+      "answer": 0,
+      "explanation": "The red path goes to the school."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "Follow the blue path from the house.",
+      "say": "Follow the blue path from the house. Where does it go? The park, the school or the beach?",
+      "image": "<svg viewBox='0 0 520 370' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='370' rx='16' fill='#DCEDC8'/><circle class='stone' cx='174' cy='242' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='220' cy='212' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='266' cy='182' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='312' cy='152' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='358' cy='122' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='196.5' cy='307.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='265' cy='309' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='333.5' cy='310.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='90' cy='226.4' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='190.8' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='155.2' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='119.6' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><text x='90' y='300' font-size='64' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='440' y='64' font-size='64' text-anchor='middle' dominant-baseline='central'>🏫</text><text x='440' y='310' font-size='64' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='90' y='46' font-size='60' text-anchor='middle' dominant-baseline='central'>🌳</text></svg>",
+      "choices": [
+        "🌳",
+        "🏫",
+        "🏖️"
+      ],
+      "answer": 2,
+      "explanation": "The blue path goes to the beach."
+    },
+    {
+      "id": "q3",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "How many stones to the park?",
+      "say": "Count the yellow stepping stones from the house to the park. How many steps is that? Four, three or five?",
+      "image": "<svg viewBox='0 0 520 370' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='370' rx='16' fill='#DCEDC8'/><circle class='stone' cx='174' cy='242' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='220' cy='212' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='266' cy='182' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='312' cy='152' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='358' cy='122' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='196.5' cy='307.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='265' cy='309' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='333.5' cy='310.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='90' cy='226.4' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='190.8' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='155.2' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='119.6' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><text x='90' y='300' font-size='64' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='440' y='64' font-size='64' text-anchor='middle' dominant-baseline='central'>🏫</text><text x='440' y='310' font-size='64' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='90' y='46' font-size='60' text-anchor='middle' dominant-baseline='central'>🌳</text></svg>",
+      "choices": [
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Four stepping stones. One, two, three, four."
+    },
+    {
+      "id": "q4",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "Red path or blue path: fewer stones?",
+      "say": "Which path has fewer stepping stones, the red path or the blue path?",
+      "image": "<svg viewBox='0 0 520 370' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='370' rx='16' fill='#DCEDC8'/><circle class='stone' cx='174' cy='242' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='220' cy='212' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='266' cy='182' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='312' cy='152' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='358' cy='122' r='14' fill='#EF5350' stroke='#B71C1C' stroke-width='3'/><circle class='stone' cx='196.5' cy='307.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='265' cy='309' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='333.5' cy='310.5' r='14' fill='#42A5F5' stroke='#0D47A1' stroke-width='3'/><circle class='stone' cx='90' cy='226.4' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='190.8' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='155.2' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><circle class='stone' cx='90' cy='119.6' r='14' fill='#FFEE58' stroke='#F9A825' stroke-width='3'/><text x='90' y='300' font-size='64' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='440' y='64' font-size='64' text-anchor='middle' dominant-baseline='central'>🏫</text><text x='440' y='310' font-size='64' text-anchor='middle' dominant-baseline='central'>🏖️</text><text x='90' y='46' font-size='60' text-anchor='middle' dominant-baseline='central'>🌳</text></svg>",
+      "choices": [
+        "🟥",
+        "🟦"
+      ],
+      "answer": 1,
+      "explanation": "The blue path. It has three stones, and the red path has five."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "What do you pass first?",
+      "say": "Walk along the path from the house to the pond. What do you pass first? The dog, the flower or the tree?",
+      "image": "<svg viewBox='0 0 520 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='240' rx='16' fill='#DCEDC8'/><path d='M 60 130 C 140 60, 200 200, 270 130 S 380 60, 430 130' fill='none' stroke='#FFE0B2' stroke-width='34' stroke-linecap='round'/><ellipse cx='470' cy='150' rx='46' ry='34' fill='#81D4FA' stroke='#4FC3F7' stroke-width='3'/><text x='44' y='120' font-size='58' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='470' y='146' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='150' y='52' font-size='50' text-anchor='middle' dominant-baseline='central'>🌳</text><text x='270' y='190' font-size='46' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='375' y='58' font-size='46' text-anchor='middle' dominant-baseline='central'>🌸</text></svg>",
+      "choices": [
+        "🐶",
+        "🌸",
+        "🌳"
+      ],
+      "answer": 2,
+      "explanation": "The tree. It is the first thing after the house."
+    },
+    {
+      "id": "q6",
+      "type": "order",
+      "skill": "prep.steps",
+      "prompt": "Put them in the order you pass them.",
+      "say": "Walk along the path from the house to the pond. Put the things in the order you pass them: first, next, last. Here are the dog, the flower and the tree.",
+      "image": "<svg viewBox='0 0 520 240' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='520' height='240' rx='16' fill='#DCEDC8'/><path d='M 60 130 C 140 60, 200 200, 270 130 S 380 60, 430 130' fill='none' stroke='#FFE0B2' stroke-width='34' stroke-linecap='round'/><ellipse cx='470' cy='150' rx='46' ry='34' fill='#81D4FA' stroke='#4FC3F7' stroke-width='3'/><text x='44' y='120' font-size='58' text-anchor='middle' dominant-baseline='central'>🏠</text><text x='470' y='146' font-size='40' text-anchor='middle' dominant-baseline='central'>🦆</text><text x='150' y='52' font-size='50' text-anchor='middle' dominant-baseline='central'>🌳</text><text x='270' y='190' font-size='46' text-anchor='middle' dominant-baseline='central'>🐶</text><text x='375' y='58' font-size='46' text-anchor='middle' dominant-baseline='central'>🌸</text></svg>",
+      "items": [
+        "🌳",
+        "🐶",
+        "🌸"
+      ],
+      "explanation": "First the tree, next the dog, last the flower."
+    }
+  ]
+}

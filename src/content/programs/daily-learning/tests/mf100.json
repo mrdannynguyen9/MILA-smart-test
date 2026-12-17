@@ -1,0 +1,92 @@
+{
+  "id": "mf100",
+  "programId": "daily-learning",
+  "order": 6100,
+  "section": "mathsfun",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2MFA01",
+    "VC2MFSP02"
+  ],
+  "title": "Steps in Order",
+  "blurb": "First, next, last!",
+  "timeLimitMin": 5,
+  "lesson": [
+    {
+      "title": "Steps in order",
+      "body": "**First** bread, **next** cheese, **last** a sandwich!",
+      "image": "<svg viewBox='0 0 300 100' xmlns='http://www.w3.org/2000/svg'><text x='50' y='50' font-size='60' text-anchor='middle' dominant-baseline='central'>🍞</text><text x='100' y='50' font-size='36' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>→</text><text x='150' y='50' font-size='60' text-anchor='middle' dominant-baseline='central'>🧀</text><text x='200' y='50' font-size='36' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>→</text><text x='250' y='50' font-size='60' text-anchor='middle' dominant-baseline='central'>🥪</text></svg>",
+      "say": "Some jobs have steps that go in order. To make a sandwich, first get the bread. Next put on the cheese. Last, the sandwich is ready to eat!"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "order",
+      "skill": "prep.steps",
+      "prompt": "Put them in order.",
+      "say": "Put these in order: first, next, last. Here are a butterfly, an egg and a caterpillar.",
+      "items": [
+        "🥚",
+        "🐛",
+        "🦋"
+      ],
+      "explanation": "First the egg, next the caterpillar, last the butterfly."
+    },
+    {
+      "id": "q2",
+      "type": "order",
+      "skill": "prep.steps",
+      "prompt": "Put them in order.",
+      "say": "Put these in order: first, next, last. Here are a fluffy chick, an egg and a chick hatching.",
+      "items": [
+        "🥚",
+        "🐣",
+        "🐥"
+      ],
+      "explanation": "First the egg, next the chick hatching, last the fluffy chick."
+    },
+    {
+      "id": "q3",
+      "type": "order",
+      "skill": "prep.steps",
+      "prompt": "Put them in order.",
+      "say": "Put the weather in order: first, next, last. Here are a rainbow, a cloud and rain.",
+      "items": [
+        "☁️",
+        "🌧️",
+        "🌈"
+      ],
+      "explanation": "First the cloud, next the rain, last the rainbow."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.steps",
+      "prompt": "Put them in order.",
+      "say": "Send a letter. Put the steps in order: first, next, last. Here are the envelope, the post box and the pencil to write the letter.",
+      "items": [
+        "✏️",
+        "✉️",
+        "📮"
+      ],
+      "explanation": "First write the letter with the pencil, next put it in the envelope, last put it in the post box."
+    },
+    {
+      "id": "q5",
+      "type": "mc",
+      "skill": "prep.steps",
+      "prompt": "What comes last?",
+      "say": "Let’s make a cake! First we crack the eggs. Next we mix them in a bowl. What comes last? The cake, the eggs or the apple?",
+      "image": "<svg viewBox='0 0 300 100' xmlns='http://www.w3.org/2000/svg'><text x='50' y='50' font-size='60' text-anchor='middle' dominant-baseline='central'>🥚</text><text x='100' y='50' font-size='36' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>→</text><text x='150' y='50' font-size='60' text-anchor='middle' dominant-baseline='central'>🥣</text><text x='200' y='50' font-size='36' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>→</text><rect x='214' y='14' width='72' height='72' rx='12' fill='#FFFFFF' stroke='#37474F' stroke-width='3' stroke-dasharray='8 6'/><text x='250' y='50' font-size='40' font-family='sans-serif' font-weight='bold' fill='#37474F' text-anchor='middle' dominant-baseline='central'>?</text></svg>",
+      "choices": [
+        "🎂",
+        "🥚",
+        "🍎"
+      ],
+      "answer": 0,
+      "explanation": "The cake comes last. First the eggs, next mix in the bowl, last the cake."
+    }
+  ]
+}

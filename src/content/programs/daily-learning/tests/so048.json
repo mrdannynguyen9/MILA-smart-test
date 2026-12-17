@@ -1,0 +1,135 @@
+{
+  "id": "so048",
+  "programId": "daily-learning",
+  "order": 4048,
+  "section": "sound",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY03",
+    "VC2EFLY04",
+    "VC2EFLY05",
+    "VC2EFLY06"
+  ],
+  "title": "ear",
+  "blurb": "Three letters, one sound: ear, like in ear!",
+  "timeLimitMin": 5,
+  "sound": "ear",
+  "lesson": [
+    {
+      "title": "ear",
+      "body": "**e**, **a** and **r** together: **ear**\n\n👂 **ear**   h**ear**   b**ear**d",
+      "image": "<svg viewBox='0 0 300 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='5' y='5' width='290' height='140' rx='22' fill='#FFF4D6' stroke='#E0A526' stroke-width='4'/><text x='150' y='112' font-size='110' font-weight='bold' text-anchor='middle' fill='#2B4C9B'>ear</text></svg>",
+      "say": "Here are three letters that work together: the letter E, the letter A and the letter R. They make the sound in ear, hear and beard. You hear with your ear! Say them with me: ear, hear, beard."
+    },
+    {
+      "title": "ear words",
+      "body": "n**ear**   d**ear**   y**ear**",
+      "say": "You can hear it in near, dear and year too."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.listen",
+      "prompt": "Which one rhymes with **ear**?",
+      "say": "Which one rhymes with ear? Cat, deer, dog or fish?",
+      "choices": [
+        "🐱",
+        "🦌",
+        "🐶",
+        "🐟"
+      ],
+      "answer": 1,
+      "explanation": "Deer rhymes with ear. They end the same way."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "sound.ear",
+      "prompt": "Which letters come after the **h** in **hear**?",
+      "say": "Listen: hear. Which letters come after the H in hear?",
+      "choices": [
+        "ee",
+        "ear",
+        "ar",
+        "er"
+      ],
+      "answer": 1,
+      "explanation": "Hear is H, then the letter E, the letter A and the letter R."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "skill": "sound.ear",
+      "prompt": "Tap the **two** words with **ear**.",
+      "say": "Tap the two words with the letter E, the letter A and the letter R.",
+      "choices": [
+        "near",
+        "nut",
+        "year",
+        "yes"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Near and year have the letter E, the letter A and the letter R."
+    },
+    {
+      "id": "q4",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word beard. Tap the letters in order.",
+      "items": [
+        "b",
+        "ear",
+        "d"
+      ],
+      "explanation": "Beard is B, then the letter E, the letter A and the letter R, then D."
+    },
+    {
+      "id": "q5",
+      "type": "order",
+      "skill": "prep.blend",
+      "prompt": "Build the word. Tap the letters in order.",
+      "say": "Build the word clear. Tap the letters in order.",
+      "items": [
+        "c",
+        "l",
+        "ear"
+      ],
+      "explanation": "Clear is C, L, then the letter E, the letter A and the letter R."
+    },
+    {
+      "id": "q6",
+      "type": "mc",
+      "skill": "prep.blend",
+      "prompt": "Read the word: **ear**",
+      "say": "Read the word. Which picture matches it? Bear, pear, ear or deer?",
+      "choices": [
+        "🐻",
+        "🍐",
+        "👂",
+        "🦌"
+      ],
+      "answer": 2,
+      "explanation": "The word says ear."
+    },
+    {
+      "id": "q7",
+      "type": "tapword",
+      "skill": "sound.ear",
+      "prompt": "Tap the **two** words with **ear**.",
+      "say": "Find the two words with the letter E, the letter A and the letter R. Tap them.",
+      "sentence": "I can hear with my ear",
+      "answer": [
+        2,
+        5
+      ],
+      "explanation": "Hear and ear have the letter E, the letter A and the letter R."
+    }
+  ]
+}

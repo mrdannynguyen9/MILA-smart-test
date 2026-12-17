@@ -1,0 +1,99 @@
+{
+  "id": "lr077",
+  "programId": "daily-learning",
+  "order": 5077,
+  "section": "reader",
+  "kind": "quiz",
+  "yearLevel": 0,
+  "curriculum": [
+    "VC2EFLY05",
+    "VC2EFLY07",
+    "VC2EFLY09",
+    "VC2EFLY12"
+  ],
+  "title": "The Storm",
+  "blurb": "Boom! It is a big storm. What will Lee and Dad do?",
+  "timeLimitMin": 5,
+  "needsSounds": [
+    "s",
+    "a",
+    "t",
+    "p",
+    "i",
+    "n",
+    "m",
+    "d",
+    "g",
+    "o",
+    "k",
+    "e",
+    "u",
+    "h",
+    "b",
+    "l",
+    "ff",
+    "j",
+    "w",
+    "sh",
+    "ch",
+    "th",
+    "ee",
+    "oo",
+    "or"
+  ],
+  "needsWords": [
+    "I",
+    "a",
+    "the",
+    "is",
+    "and",
+    "they",
+    "said",
+    "like",
+    "look",
+    "do"
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Storm",
+      "kind": "Story",
+      "body": "It is a big storm. The wind huffs and puffs. Boom!\n\nLee jumps up on Dad's lap. \"I do not like storms,\" said Lee.\n\nDad gets a torch. Dad and Lee sit in a sheet tent. They look at a book with the torch.\n\nBoom! Lee hugs Dad. Dad hugs Lee.\n\nThen the storm stops. Lee is asleep in the tent. Dad is asleep too!",
+      "image": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='320' height='200' fill='#FFF3DC'/><rect x='0' y='150' width='320' height='50' fill='#D9B48A'/><rect x='24' y='24' width='90' height='70' fill='#495057' stroke='#FFF' stroke-width='4'/><polygon points='70,30 58,58 70,58 60,86 84,52 72,52 82,30' fill='#FFE066'/><polygon points='120,180 210,70 300,180' fill='#F1F3F5' stroke='#CED4DA' stroke-width='2'/><path d='M176.8 174.4 L196 174.4 L197.6 177.6' fill='none' stroke='#495057' stroke-width='4.8' stroke-linecap='round'/><line x1='187.2' y1='156.8' x2='194.4' y2='168' stroke='#F1C27D' stroke-width='4' stroke-linecap='round'/><rect x='172' y='152' width='16' height='22.4' rx='4' fill='#40C057'/><circle cx='180' cy='140.8' r='9.6' fill='#F1C27D'/><path d='M170.4 139.2 Q180 124.8 189.6 139.2 Q180 132.8 170.4 139.2 Z' fill='#343A40'/><circle cx='176.8' cy='141.6' r='1.3' fill='#333'/><circle cx='183.2' cy='141.6' r='1.3' fill='#333'/><path d='M177.2 145.6 Q180 149 182.8 145.6' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><path d='M219.6 174.8 L234 174.8 L235.2 177.2' fill='none' stroke='#495057' stroke-width='3.6' stroke-linecap='round'/><line x1='227.4' y1='161.6' x2='232.8' y2='170' stroke='#F1C27D' stroke-width='3' stroke-linecap='round'/><rect x='216' y='158' width='12' height='16.8' rx='3' fill='#4DABF7'/><circle cx='222' cy='149.6' r='7.2' fill='#F1C27D'/><path d='M214.8 148.4 Q222 137.6 229.2 148.4 Q222 143.6 214.8 148.4 Z' fill='#5B3A29'/><circle cx='219.6' cy='150.2' r='1' fill='#333'/><circle cx='224.4' cy='150.2' r='1' fill='#333'/><path d='M219.9 153.2 Q222 155.7 224.1 153.2' fill='none' stroke='#333' stroke-width='1.5' stroke-linecap='round'/><polygon points='238,142 290,124 290,160' fill='#FFF3BF' opacity='0.8'/><text x='70' y='130' font-family='sans-serif' font-size='20' font-weight='bold' fill='#5C7CFA' text-anchor='middle'>boom!</text></svg>"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What does Dad get?",
+      "say": "What does Dad get? An umbrella, a torch, a teddy or a ball?",
+      "choices": [
+        "☂️",
+        "🔦",
+        "🧸",
+        "⚽"
+      ],
+      "answer": 1,
+      "explanation": "Dad gets a torch."
+    },
+    {
+      "id": "q2",
+      "type": "mc",
+      "skill": "prep.read",
+      "passageId": "p1",
+      "prompt": "What do Dad and Lee sit in?",
+      "say": "What do Dad and Lee sit in? A box, a bath tub, a car or a tent?",
+      "choices": [
+        "📦",
+        "🛁",
+        "🚗",
+        "⛺"
+      ],
+      "answer": 3,
+      "explanation": "Dad and Lee sit in a sheet tent."
+    }
+  ]
+}
